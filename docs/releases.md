@@ -3,7 +3,7 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
-## 2026-11-28 — Group pages with toggles, and a table made for each category (preview)
+## 2026-11-28 — Group pages with toggles, and a table made for each category
 
 Visitors can now:
 - Open Discover, View, Listen or Read and switch between its categories with one tap; each has its own address to

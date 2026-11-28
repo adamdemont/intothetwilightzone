@@ -256,7 +256,9 @@ Each version keeps the search box and the ways in.
 
 ## Waiting on Adam
 
-- A look at the 22 separate Legacy kinds and the ten 404 lines (in the preview).
+- Approved by Adam 2026-11-28 19:31 UTC ("approved"): the preview, including the 22 Legacy kinds plus About the
+  show and Fellow anthologies, and the ten 404 lines.
+
 
 ## Found, for later
 
