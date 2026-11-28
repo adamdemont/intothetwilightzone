@@ -10,7 +10,7 @@ import SourcesPanel from './SourcesPanel.astro';
 import { catalog } from '../lib/catalog';
 import { groupTables } from '../lib/group-table';
 import { VERBS, togglesOf, catHref, CATEGORY } from '../lib/taxonomy.mjs';
-interface Props { group: string; toggle?: string }
+interface Props { group: string; toggle?: string; view?: 'feeds' | 'posts' }
 const { group } = Astro.props;
 const v = VERBS.find((x) => x.slug === group)!;
 const toggles: [string, string, string][] = togglesOf(group);
@@ -28,9 +28,10 @@ const readSub = cat === 'reading' ? CATEGORY.reading.subs.find((x: any) => x.slu
 const SOURCES_INTRO = 'Every website, blog, podcast, database and archive this site cites, with its feed where it has one. Download the feeds for your own reader, or read the latest posts from all of them in one place.';
 const intro = cat === 'sources' ? SOURCES_INTRO : cat === 'reading' ? two(readSub?.intro ?? readSub?.blurb) : two(cats.get(cat)?.intro?.[0] ?? cats.get(cat)?.description);
 const description = cat === 'sources' ? SOURCES_INTRO : cat === 'reading' ? (readSub?.blurb ?? v.blurb) : (cats.get(cat)?.description ?? v.blurb);
-const title = bare ? v.title : label;
+const posts = cat === 'sources' && Astro.props.view === 'posts';
+const title = bare ? v.title : posts ? 'Posts from every source' : label;
 ---
-<Base title={title} description={bare ? `${v.title}: ${v.blurb}` : description}>
+<Base title={title} description={bare ? `${v.title}: ${v.blurb}` : posts ? 'The newest posts from every website, blog and podcast this site cites, newest first, each linking to the original.' : description}>
   <header class="verb-head">
     <p class="breadcrumb" data-pagefind-ignore><a href="/">Home</a></p>
     <h1>{v.title}</h1>
@@ -44,7 +45,7 @@ const title = bare ? v.title : label;
     </ul>
   </nav>
   <div id="toggle-panel" data-toggle-panel={sub} data-title={label}>
-    {cat === 'sources' ? <SourcesPanel intro={intro} /> : (
+    {cat === 'sources' ? <SourcesPanel intro={intro} view={Astro.props.view} /> : (
       <GroupTable table={keyOf(cur)} heading={label}><p class="toggle-intro">{intro}</p></GroupTable>
     )}
   </div>

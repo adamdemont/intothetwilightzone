@@ -34,7 +34,7 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
 <section class="group-table" aria-labelledby="gt-h" data-pagefind-ignore>
   <h2 id="gt-h">{heading}</h2>
   <slot />
-  <p class="small muted">{n} {t.noun}, one row each, {t.def.key === 't' ? 'A to Z (ignoring a leading The, A or An)' : `by ${t.cols.find((c) => c.key === t.def.key)?.label.toLowerCase()}`}. Search, filter, or sort by a heading with arrows. Each row says why it is here; its page has the sources.</p>
+  <p class="small muted">{n} {t.noun}, one row each, {t.def.key === 't' ? 'A to Z (ignoring a leading The, A or An)' : `by ${t.cols.find((c) => c.key === t.def.key)?.label.toLowerCase()}`}. Search, filter, or sort by a heading with arrows.{t.rows.some((r) => r.r) && ' Each row says why it is here; its page has the sources.'}</p>
   {t.chips && (
     <div class="gt-chips" role="group" aria-label={`${t.cols.find((c) => c.key === t.chips)?.label}: show one`}>
       <button type="button" class="gt-chip" data-chip="" aria-pressed="true">All</button>
@@ -160,6 +160,8 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
     allBtn.addEventListener('click', go(() => { limit = Infinity; }));
     for (const b of table.tHead.querySelectorAll('button[data-sort]')) b.addEventListener('click', go(() => { const k = b.dataset.sort, c = cfg.cols.find((x) => x.key === k); dir = sort === k ? -dir : (c?.first === 'desc' ? -1 : 1); sort = k; }));
     for (const ch of chips) ch.addEventListener('click', go(() => { limit = cfg.page; f(cfg.chips).value = ch.dataset.chip; }));
+    // The rows the search and filters leave, for a page that offers them as a download (Sources' feed export).
+    section.gtHits = () => load().then(() => { render(false); return hits; });
     // Surprise me: a random row among those the filters and chips leave.
     section.querySelector('[data-surprise]')?.addEventListener('click', () => load().then(() => { render(false); const pool = hits.filter((r) => r.h); const r = pool[Math.floor(Math.random() * pool.length)]; if (r) { if (r.x) window.open(r.h, '_blank', 'noopener'); else location.href = r.h; } }));
     if ([...p.keys()].some((k) => k === 'q' || k === 'sort' || fcols.some((c) => c.key === k))) go()();

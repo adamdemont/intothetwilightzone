@@ -11,6 +11,25 @@ import { allPeople } from './data';
 import { slugify } from './slug';
 import { THEME, themesOfTags } from './themes';
 import { watchFor, watchShort } from './watch';
+import { podcastIndex } from './podcast-episodes';
+import { readFileSync, existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { parse as parseYaml } from 'yaml';
+
+/** A site's facts (data/sources/sites.yaml, keyed by host without www.): from the site's own home page. */
+export interface Site { name?: string; url?: string; kind?: string; owner?: string; official?: boolean; feed?: string; tz_feed?: string; about_show?: boolean; platform?: boolean; checked?: string; note?: string }
+export interface Post { s: string; t: string; u: string; d?: string; a?: string; y: string; g: string }
+let sitesCache: Record<string, Site> | undefined;
+export function loadSites(): Record<string, Site> {
+  if (sitesCache) return sitesCache;
+  const f = resolve(process.cwd(), 'data/sources/sites.yaml');
+  return (sitesCache = existsSync(f) ? parseYaml(readFileSync(f, 'utf8')) ?? {} : {});
+}
+export function loadPosts(): Post[] {
+  const f = resolve(process.cwd(), 'data/sources/posts.json');
+  return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).posts ?? [] : [];
+}
+export const hostOf = (u: string) => { try { return new URL(u).hostname.replace(/^(www|m)\./, '').toLowerCase(); } catch { return undefined; } };
 
 /** sort: how the heading sorts (none = not sortable); filter: a filter menu; show false: a filter only, no column. */
 export interface Col { key: string; label: string; sort?: 'text' | 'num' | 'date'; filter?: boolean; show?: boolean; narrow?: boolean; link?: boolean; first?: 'asc' | 'desc' }
@@ -508,13 +527,15 @@ export async function groupTables(): Promise<Map<string, Table>> {
       { key: 'ev', label: 'Evidence', filter: true, sort: 'num', narrow: true, first: 'desc' }, off], { chips: 'cat', first: 'Work' });
   }
 
-  // ---------- Sources (Discover, last) ----------
+  // ---------- Sources (Discover, last; plan section 4) ----------
   {
-    // One row per site cited anywhere on the site, with how many records cite it, its feed where one is recorded,
-    // and its page here where it has one. Kinds and feeds for the rest are the plan's Sources step.
+    // Feeds: one row per site cited anywhere on the site, and one per podcast. What each site is, who runs it and its
+    // feeds come from data/sources/sites.yaml (read from each site's own home page, scripts/research/source-feeds.mjs);
+    // how many records cite it is counted here. Posts: every post the feeds have given (scripts/source-posts.mjs,
+    // every 6 hours) and every podcast episode, newest first.
     const SELF = 'intothetwilightzone.com';
+    const sites = loadSites();
     const cited = new Map<string, Set<string>>();
-    const hostOf = (u: string) => { try { return new URL(u).hostname.replace(/^(www|m)\./, '').toLowerCase(); } catch { return undefined; } };
     const walk = (x: unknown, key: string): void => {
       if (Array.isArray(x)) { for (const y of x) walk(y, key); return; }
       if (!x || typeof x !== 'object') return;
@@ -524,23 +545,62 @@ export async function groupTables(): Promise<Map<string, Table>> {
       }
     };
     for (const [k, r] of R) walk(r.data, k);
-    const known = new Map<string, { t: string; h: string; kind: string; feed?: string }>();
-    for (const r of R.values()) if (r.col === 'podcasts') { const h = r.data.links?.website && hostOf(r.data.links.website); if (h) known.set(h, { t: r.data.title, h: `/podcasts/${r.id}/`, kind: 'Podcast', feed: r.data.links?.rss }); }
+    // A site's page here: an organization's record, or a website record in Legacy (its own address, not an archive copy).
+    const page = new Map<string, string>();
+    for (const r of R.values()) if (r.col === 'organizations') { const h = r.data.website && hostOf(r.data.website); if (h && !page.has(h)) page.set(h, `/organizations/${r.id}/`); }
     for (const e of get('homages').subs.find((x) => x.slug === 'websites')?.entries ?? []) {
-      const w = rec(e)?.data; const u = w?.links?.website ?? w?.links?.url ?? w?.sources?.find((x: any) => x.url)?.url;
-      const h = u && hostOf(u); if (h && !known.has(h)) known.set(h, { t: e.title, h: e.href ?? '', kind: (e.group ?? 'Website').replace(/s$/, '') });
+      const w = rec(e)?.data; const h = hostOf(w?.links?.website ?? w?.links?.url ?? '');
+      if (h && e.href && !page.has(h)) page.set(h, e.href);
     }
-    for (const r of R.values()) if (r.col === 'organizations') { const h = r.data.website && hostOf(r.data.website); if (h && !known.has(h)) known.set(h, { t: r.data.name, h: `/organizations/${r.id}/`, kind: 'Organization' }); }
+    const pod = await podcastIndex();
+    const podHosts = new Set<string>();
+    const latest = new Map<string, string>();
+    const posts = loadPosts();
+    for (const p of posts) if (p.d && (latest.get(p.s) ?? '') < p.d) latest.set(p.s, p.d);
     const b = new Builder();
+    for (const [i, p] of pod.podcasts.entries()) {
+      const d = R.get(`podcasts/${p.id}`)?.data ?? {};
+      if (p.kind === 'single-episode') continue; // one episode of another show: that show is the source, not a feed of its own
+      const h = hostOf(d.links?.website ?? '');
+      if (h && (cited.get(h)?.size ?? 0) <= 1 && !sites[h]?.platform) podHosts.add(h);
+      const newest = pod.rows.filter((r) => r.p === i && r.d).reduce((m, r) => (r.d! > m ? r.d! : m), '');
+      const feed = p.feed?.url ?? d.links?.rss;
+      b.add({ key: `podcast/${p.id}`, title: p.title, href: d.links?.website ?? p.href, external: Boolean(d.links?.website), sort: sortKey(p.title), official: d.official },
+        { v: { kind: 'Podcast', owner: who(d.hosts ?? d.host), hasfeed: feed ? 'Has a feed' : 'No feed' }, o: { latest: newest || undefined }, l: { feed: feed ? ['Feed', feed] : undefined, page: ['On this site', p.href] } });
+    }
     for (const [host, keys] of cited) {
-      const k = known.get(host);
-      const t = k?.t ?? host;
-      b.add({ key: `site/${host}`, title: t, href: `https://${host}/`, external: true, sort: sortKey(t), meta: k ? host : undefined },
-        { v: { kind: k?.kind ?? 'Not yet classified', hasfeed: k?.feed ? 'Has a feed' : 'No feed recorded yet' }, o: { n: keys.size }, l: { feed: k?.feed ? ['Feed', k.feed] : undefined, page: k?.h ? ['On this site', k.h] : undefined } });
+      if (podHosts.has(host)) continue;
+      const s = sites[host] ?? {};
+      const t = s.name ?? host;
+      const feed = s.tz_feed ?? s.feed;
+      b.add({ key: `site/${host}`, title: t, href: s.url ?? `https://${host}/`, external: true, sort: sortKey(t), meta: s.name ? host : undefined, official: s.official },
+        { v: { kind: s.kind ?? 'Not yet classified', owner: s.owner, hasfeed: feed ? 'Has a feed' : 'No feed' },
+          o: { n: keys.size, latest: latest.get(host) }, l: { feed: feed ? [s.tz_feed ? 'Twilight Zone feed' : 'Feed', feed] : undefined, page: page.get(host) ? ['On this site', page.get(host)!] : undefined } });
     }
     finish('sources/feeds', 'Sources', 'sources', b, [
-      { key: 'kind', label: 'Kind', filter: true }, { key: 'feed', label: 'Feed', link: true, narrow: true }, { key: 'hasfeed', label: 'Feed', filter: true, show: false },
-      { key: 'page', label: 'Page here', link: true, narrow: true }, { key: 'n', label: 'Cited by', sort: 'num', narrow: true, first: 'desc' }], { first: 'Source' });
+      { key: 'kind', label: 'Kind', filter: true }, { key: 'owner', label: 'Run by', narrow: true },
+      { key: 'feed', label: 'Feed', link: true, narrow: true }, { key: 'hasfeed', label: 'Feed', filter: true, show: false },
+      { key: 'page', label: 'Page here', link: true, narrow: true }, { key: 'n', label: 'Cited by', sort: 'num', narrow: true, first: 'desc' },
+      { key: 'latest', label: 'Latest post', sort: 'date', narrow: true, first: 'desc' }, off], { first: 'Source' });
+
+    // Posts: headline (linking to the original), source, author, date, type, kind of source. No post text is kept.
+    const pb = new Builder();
+    const kindOf = (h: string) => sites[h]?.kind ?? 'Not yet classified';
+    for (const p of posts) {
+      const src = sites[p.s]?.name ?? p.s;
+      pb.add({ key: `post/${p.s}/${p.g}`, title: p.t, href: p.u, external: true, sort: sortKey(p.t) },
+        { v: { src, who: p.a, type: p.y, kind: kindOf(p.s) }, o: { date: p.d, src: sortKey(src) } });
+    }
+    for (const r of pod.rows) {
+      if (!r.x) continue; // a single-episode record links to its page here; it is in Podcasts already
+      const p = pod.podcasts[r.p];
+      pb.add({ key: `ep/${p.id}/${r.u}`, title: r.t, href: r.u, external: true, sort: sortKey(r.t) },
+        { v: { src: p.title, type: 'Episode', kind: 'Podcast' }, o: { date: r.d, src: sortKey(p.title) } });
+    }
+    finish('sources/posts', 'Posts', 'posts', pb, [
+      { key: 'src', label: 'Source', filter: true, sort: 'text' }, { key: 'who', label: 'Author', narrow: true },
+      { key: 'date', label: 'Date', sort: 'date', narrow: true, first: 'desc' }, { key: 'type', label: 'Type', filter: true, narrow: true },
+      { key: 'kind', label: 'Kind of source', filter: true, narrow: true }], { def: { key: 'date', dir: -1 }, first: 'Headline' });
   }
   cache = out;
   return out;

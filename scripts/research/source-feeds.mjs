@@ -103,7 +103,12 @@ async function worker() {
     const h = hosts[i++];
     let r;
     try { r = await site(h); } catch (e) { r = { host: h, error: String(e.message ?? e).slice(0, 80) }; }
-    console.log(JSON.stringify(r));
+    // One compact tab-separated line per site, so the whole report fits in the job log:
+    // host, status or error, final address when it moved, name, title, software, copyright line, description,
+    // feeds (url items newest tz-items audio video, joined by " ; "), Twilight Zone tag feeds (same).
+    const fd = (l) => (l ?? []).map((f) => `${f.u} ${f.items} ${f.newest ?? '-'} tz${f.tz}${f.audio ? ` a${f.audio}` : ''}${f.video ? ` v${f.video}` : ''}`).join(' ; ');
+    const c = (x, n) => String(x ?? '').replace(/\t|\n/g, ' ').slice(0, n);
+    console.log(['@@', r.host, r.error ? `ERR ${c(r.error, 30)}` : r.status, c(r.final, 70), c(r.name, 50), c(r.title, 70), c(r.gen, 25), c(r.copy, 50), c(r.desc, 90), fd(r.feeds), fd(r.tzfeeds)].join('\t'));
   }
 }
 await Promise.all(Array.from({ length: N }, worker));

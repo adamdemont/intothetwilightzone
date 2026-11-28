@@ -769,8 +769,10 @@ html[data-cat-tab="fans"] :is(#real-people, #characters) { display: none; }
 #toggle-panel[aria-busy="true"] { opacity: .6; transition: opacity .15s; }
 .toggle-intro { max-width: 72ch; }
 .sub-toggles { display: flex; gap: 6px; margin: 0 0 var(--space-4); border-bottom: 1px solid var(--line); }
-.sub-toggles [role="tab"] { background: none; color: var(--text-soft); border: 1px solid transparent; border-bottom: 3px solid transparent; padding: 8px 16px; min-height: 44px; cursor: pointer; font: inherit; font-weight: 500; margin-bottom: -1px; }
-.sub-toggles [role="tab"][aria-selected="true"] { color: var(--brass); border-bottom-color: var(--brass); }
+.sub-toggles a { display: inline-flex; align-items: center; color: var(--text-soft); border-bottom: 3px solid transparent; padding: 8px 16px; min-height: 44px; font-weight: 500; margin-bottom: -1px; text-decoration: none; }
+.sub-toggles a:hover { color: var(--text); }
+.sub-toggles a[aria-current="page"] { color: var(--brass); border-bottom-color: var(--brass); }
+.gt-export { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); align-items: center; margin: 0 0 var(--space-3); }
 @media (max-width: 900px) {
   .toggles { margin-right: calc(-1 * var(--space-4)); }
   .toggles ul { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding-right: 40px; }
@@ -798,3 +800,7 @@ th.n { white-space: nowrap; }
 }
 .gt-surprise { order: 99; }
 @media (max-width: 900px) { .gt-surprise { order: -1; position: sticky; left: 0; z-index: 1; background: var(--surface-2); } }
+
+/* More to explore (record pages, src/components/MoreToExplore.astro) */
+.more-explore li { margin: 0 0 var(--space-2); }
+.more-explore .mte-more summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }

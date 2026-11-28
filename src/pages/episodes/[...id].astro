@@ -11,6 +11,7 @@ import EpisodeExtras from '../../components/fan/EpisodeExtras.astro';
 import WhereToWatch from '../../components/WhereToWatch.astro';
 import { watchFor } from '../../lib/watch';
 import ThemeList from '../../components/ThemeList.astro';
+import MoreToExplore from '../../components/MoreToExplore.astro';
 import { themesOfTags, THEME } from '../../lib/themes';
 import { getCollection } from 'astro:content';
 import { allEpisodes, formatDate, episodeNumber, personUrl, resolveRef, mediumOf, CONNECTION_VERBS, MEDIUM_ORDER, CONNECTION_LABELS, CONFIDENCE_LABELS, type Episode } from '../../lib/data';
@@ -58,6 +59,12 @@ const inPrintN = inPrint.reduce((n, [, l]) => n + l.length, 0);
 // Podcasts plan Q3: podcast episodes whose titles name this episode, from the episode table.
 const pods = await podcastsAbout(e.id);
 const podNames = [...new Map(pods.map((r) => [r.podcast.id, r.podcast])).values()].sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
+// More to explore: everyone credited, cast in credit order first; what the episode draws on (the story it is based
+// on is in the facts above).
+const moreWith: [string, string][] = [...d.cast.map((n) => [n, 'Cast'] as [string, string]), ...d.writers.map((n) => [n, 'Writer'] as [string, string]), ...d.source_authors.map((n) => [n, 'Story'] as [string, string]), ...d.directors.map((n) => [n, 'Director'] as [string, string]), ...(m?.composers ?? []).map((n) => [n, 'Composer'] as [string, string]), ...(d.narrator ? [[d.narrator, 'Narrator'] as [string, string]] : [])];
+const cameFrom = [
+  ...drawsOn.map(({ c, work }) => ({ title: work?.title ?? c.data.to, url: work?.url, label: `${(CONNECTION_VERBS[c.data.kind] ?? CONNECTION_LABELS[c.data.kind]).toLowerCase()}${work ? ` · ${work.kind.toLowerCase()}` : ''}`, confidence: c.data.confidence, vote: c.id })),
+];
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'TVEpisode',
@@ -127,6 +134,8 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
     </section>
   )}
 
+  <MoreToExplore self={`/episodes/${e.id}/`} people={moreWith} themes={themes} cameFrom={cameFrom} after={{ n: legacy.length + radio.length + onStage.length, href: '#legacy' }} />
+
   {inPrintN > 0 && (
     <section id="in-print">
       <h2>In print <span class="muted small">({inPrintN})</span></h2>
@@ -139,17 +148,6 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
           </ul>
         </>
       ))}
-    </section>
-  )}
-
-  {drawsOn.length > 0 && (
-    <section>
-      <h2>Draws on</h2>
-      <ul class="plain">
-        {drawsOn.map(({ c, work }) => (
-          <li>{CONNECTION_VERBS[c.data.kind] ?? CONNECTION_LABELS[c.data.kind]} {work ? <a href={work.url}>{work.title}</a> : c.data.to}{work && <span class="muted small"> · {work.kind.toLowerCase()}</span>} <span class={`tag ${c.data.confidence}`}>{CONFIDENCE_LABELS[c.data.confidence]}</span> <LinkVote id={c.id} /></li>
-        ))}
-      </ul>
     </section>
   )}
 
