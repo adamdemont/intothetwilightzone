@@ -38,7 +38,16 @@ const raw = new Map();
 // The parse API follows redirects (many episode articles moved), which action=raw does not.
 const wikitext = async (title, host = 'en.wikipedia.org', api = '/w/api.php') => {
   const k = `${host}|${title}`;
-  if (!raw.has(k)) raw.set(k, get(`https://${host}${api}?action=parse&page=${encodeURIComponent(title)}&prop=wikitext&redirects=1&format=json&formatversion=2`).then((t) => JSON.parse(t).parse?.wikitext ?? ''));
+  if (!raw.has(k)) raw.set(k, (async () => {
+    // The API answers a throttled request with an error object and status 200: wait and ask again.
+    for (let i = 0; i < 5; i++) {
+      const j = JSON.parse(await get(`https://${host}${api}?action=parse&page=${encodeURIComponent(title)}&prop=wikitext&redirects=1&format=json&formatversion=2&maxlag=5`));
+      if (j.parse?.wikitext != null) return j.parse.wikitext;
+      if (j.error?.code === 'missingtitle') return '';
+      await new Promise((r) => setTimeout(r, 4000 * (i + 1)));
+    }
+    throw new Error('wikipedia kept refusing');
+  })());
   return raw.get(k);
 };
 /** The Twilight Zone Wiki (fan wiki, a second source only): the episode's page, found by search. */
@@ -132,7 +141,7 @@ async function worker() {
           if (text.length > 1100) text = '…' + text.slice(-1100);
           out.plot = text;
           out.paras = paras.length;
-        } else out.plot_missing = true;
+        } else { out.plot_missing = true; out.heads = (w.match(/^={2,6}[^=\n]+={2,6}\s*$/gm) ?? []).slice(0, 12); out.len = w.length; }
       } else out.no_wiki = true;
     } catch (e) { out.error = String(e.message ?? e).slice(0, 80); }
     { const v = await vortex(d.title); if (v) out.vortex = v; }
@@ -141,5 +150,5 @@ async function worker() {
     console.log(JSON.stringify(out));
   }
 }
-await Promise.all(Array.from({ length: 3 }, worker));
+await Promise.all(Array.from({ length: Number(process.env.WORKERS ?? 2) }, worker));
 console.error(`done: ${eps.length} episodes`);
