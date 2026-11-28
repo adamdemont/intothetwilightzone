@@ -65,7 +65,7 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
         {first.map((r) => (
           <tr>
             <td>{r.h ? <a href={r.h} rel={r.x ? 'noopener' : undefined}>{r.t}</a> : r.t}{r.r && <div class="small muted">{r.r}</div>}{t.actions.length > 0 && <div class="gt-act">{t.actions.map(([list, label]) => <button type="button" class="mini" data-track={list} data-key={r.key} aria-pressed="false">{label}</button>)}</div>}</td>
-            {shown.map((c) => { const l = c.link ? r.l[c.key] : undefined; const x = l ? '' : cellText(r, c); return <td class={c.narrow ? 'n' : undefined}>{l ? <><span class="cell-label">{c.label}: </span><a href={l[1]}>{l[0]}</a></> : x && <><span class="cell-label">{c.label}: </span>{x}</>}</td>; })}
+            {shown.map((c) => { const l = c.link ? r.l[c.key] : undefined; const x = l ? '' : cellText(r, c); return <td class={c.narrow ? 'n' : undefined}>{l ? <><span class="cell-label">{c.label}: </span><a href={l[1]}>{l[0]}</a></> : x && <>{c.key !== 'off' && <span class="cell-label">{c.label}: </span>}{x}</>}</td>; })}
           </tr>
         ))}
       </tbody>
@@ -110,7 +110,7 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
       const l = c.link && r.l[c.key];
       if (l) { const ext = /^https?:/.test(l[1]); return `<td${c.narrow ? ' class="n"' : ''}><span class="cell-label">${esc(c.label)}: </span><a href="${esc(l[1])}"${ext ? EXT : ''}>${esc(l[0])}</a></td>`; }
       const x = text(r, c);
-      return `<td${c.narrow ? ' class="n"' : ''}>${x ? `<span class="cell-label">${esc(c.label)}: </span>${esc(x)}` : ''}</td>`;
+      return `<td${c.narrow ? ' class="n"' : ''}>${x ? `${c.key === 'off' ? '' : `<span class="cell-label">${esc(c.label)}: </span>`}${esc(x)}` : ''}</td>`;
     };
     const fanCell = (r) => { const x = fan?.[r.k]; return `<td class="n">${x ? `<span class="cell-label">Fan rating: </span>${x > 0 ? '+' : '−'}${Math.abs(x)}` : ''}</td>`; };
     const acts = (r) => cfg.actions.length ? `<div class="gt-act">${cfg.actions.map(([list, label]) => `<button type="button" class="mini" data-track="${list}" data-key="${esc(r.k)}" aria-pressed="false">${esc(label)}</button>`).join('')}</div>` : '';
@@ -130,7 +130,8 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
       // The fan rating column appears once anything has a rating.
       const head = table.tHead.rows[0];
       if (fan && !head.querySelector('[data-fan]')) { const th = document.createElement('th'); th.scope = 'col'; th.className = 'n'; th.dataset.fan = ''; th.innerHTML = '<button type="button" data-sort="fan">Fan rating</button>'; head.appendChild(th); th.querySelector('button').addEventListener('click', go(() => { dir = sort === 'fan' ? -dir : -1; sort = 'fan'; })); }
-      tbody.innerHTML = hits.slice(0, limit).map(row).join('');
+      // Nothing matches: say so in the table, with the way back, rather than leave an empty frame.
+      tbody.innerHTML = hits.length ? hits.slice(0, limit).map(row).join('') : `<tr class="gt-none"><td colspan="${head.cells.length}">Nothing here matches${q ? ` “${esc(q)}”` : ''}${fcols.some((c) => want[c.key]) ? ' with these filters' : ''}. Try fewer or other words, or Clear to see every row.</td></tr>`;
       if (window.tzTracker) window.tzTracker.set(window.tzTracker.get()); // mark the My Zone buttons already pressed
       const shownN = Math.min(limit, hits.length), fmt = (x) => x.toLocaleString('en-US');
       clearTimeout(timer);

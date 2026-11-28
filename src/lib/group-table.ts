@@ -252,8 +252,10 @@ export async function groupTables(): Promise<Map<string, Table>> {
       const r = rec(e); const d = r?.data ?? {};
       const isEp = r?.col === 'episodes';
       const intl = e.key.includes('#intl:');
-      const series = isEp ? SERIES_SHORT[d.series] : r?.col === 'series' ? SERIES_SHORT[r.id] ?? d.title : intl ? (SERIES_SHORT[e.group?.match(/^The Twilight Zone \((\d{4})/)?.[1] ?? ''] ?? e.group) : e.key.startsWith('night-gallery') || /night gallery/i.test(d.parent_series ?? '') ? 'Night Gallery' : SHELF_SERIES[s.slug] ?? (s.slug === 'twilight-zone' ? 'The Twilight Zone' : d.parent_series ?? e.group);
-      const type = isEp ? (/[a-z]$/i.test(String(d.episode)) ? 'Segment' : 'Episode') : r?.col === 'series' ? 'Series' : intl ? 'Title abroad' : KIND[d.kind] ?? (s.slug === 'pilots-unmade' ? 'Pilot or unmade' : undefined);
+      // A title abroad belongs to its series; the movie's titles abroad are on the movie's page, not in Television.
+      if (intl && r?.col !== 'series') continue;
+      const series = isEp ? SERIES_SHORT[d.series] : intl ? (SERIES_SHORT[e.group?.match(/^The Twilight Zone \((\d{4})/)?.[1] ?? ''] ?? e.group) : r?.col === 'series' ? SERIES_SHORT[r.id] ?? d.title : e.key.startsWith('night-gallery') || /night gallery/i.test(d.parent_series ?? '') ? 'Night Gallery' : SHELF_SERIES[s.slug] ?? (s.slug === 'twilight-zone' ? 'The Twilight Zone' : d.parent_series ?? e.group);
+      const type = isEp ? (/[a-z]$/i.test(String(d.episode)) ? 'Segment' : 'Episode') : intl ? 'Title abroad' : r?.col === 'series' ? 'Series' : KIND[d.kind] ?? (s.slug === 'pilots-unmade' ? 'Pilot or unmade' : undefined);
       const epNum = isEp ? parseInt(String(d.episode), 10) : undefined;
       const watch = isEp ? watchFor({ series: d.series }) : r?.col === 'series' ? watchFor({ series: r.id }) : r?.col === 'films' && (d.kind === 'tv-series' || d.parent_series) ? watchFor({ show: d.parent_series ?? d.title }) : undefined;
       const themes = isEp ? themesOfTags(d.themes).map((t) => THEME.get(t)?.label).filter(Boolean) as string[] : [];
@@ -446,8 +448,19 @@ export async function groupTables(): Promise<Map<string, Table>> {
     const b = new Builder();
     const medium = new Map((await getCollection('works')).filter((r: any) => r.data.details?.medium).map((r: any) => [`works/${r.id}`, String(r.data.details.medium)]));
     const SHELF: Record<string, string> = { 'home-media': 'Home video', 'trading-cards': 'Trading cards', 'masks-and-costumes': 'Masks', replicas: 'Prop replicas', 'other-merchandise': 'Other', books: 'Books', comics: 'Comics', magazines: 'Magazines', scripts: 'Scripts', soundtracks: 'Soundtrack albums', 'pinball-arcade': 'Pinball', 'video-games': 'Video games', 'board-games': 'Board games', 'card-games': 'Card games', 'trivia-games': 'Trivia games' };
-    for (const [slug, keep] of COLLECT_FROM) for (const s of shelvesOf(get(slug), keep)) for (const e of s.entries) {
-      const d = rec(e)?.data ?? {};
+    // One row per item (Adam, 2026-11-28): a release listed on two pages (two episodes of one boxed set, or a release on
+    // a series page that also has its own record) is one row, the record's own page first. A poster named only
+    // "Theatrical release poster" is named for its film.
+    const items = COLLECT_FROM.flatMap(([slug, keep]) => shelvesOf(get(slug), keep).flatMap((s) => s.entries.map((e) => ({ s, e }))));
+    items.sort((a, z) => Number(a.e.key.includes('#')) - Number(z.e.key.includes('#')));
+    const seenItem = new Set<string>();
+    for (const { s, e: e0 } of items) {
+      const d = rec(e0)?.data ?? {};
+      const e = /^(theatrical release )?poster$/i.test(e0.title) && d.title ? { ...e0, title: `${e0.title}: ${d.title}`, sort: sortKey(`${e0.title} ${d.title}`) } : e0;
+      const same = `${sortKey(e.title)}|${yearIn(d.year ?? d.published ?? d.cover_date ?? e.meta) ?? ''}|${EDITION_RE.filter(([re]) => re.test(`${e.title} ${e.meta ?? ''}`)).map(([, l]) => l).join()}`;
+      const base = same.replace(/\|[^|]*$/, '');
+      if (seenItem.has(same) || (e.key.includes('#release:') && seenItem.has(base))) continue;
+      seenItem.add(same); seenItem.add(base);
       const text = `${e.title} ${d.subtype ?? ''} ${e.meta ?? ''}`;
       // A shelf that joined two things is split per item, from what the item says it is.
       const cat = s.slug === 'props-costumes' ? (/costume|dress|suit|uniform|mask/i.test(text) ? 'Costumes' : 'Props')
@@ -598,9 +611,16 @@ export async function groupTables(): Promise<Map<string, Table>> {
     // Posts: headline (linking to the original), source, author, date, type, kind of source. No post text is kept.
     const pb = new Builder();
     const kindOf = (h: string) => sites[h]?.kind ?? 'Not yet classified';
+    // A site that answers at two addresses (tz-museum.com and twilightzonemuseum.com) gives the same post twice: keep one.
+    // Tracking tags (utm_...) are left off the link.
+    const seenPost = new Set<string>();
+    const clean = (u: string) => { try { const x = new URL(u); for (const k of [...x.searchParams.keys()]) if (/^utm_/i.test(k)) x.searchParams.delete(k); return x.toString(); } catch { return u; } };
     for (const p of posts) {
       const src = sites[p.s]?.name ?? p.s;
-      pb.add({ key: `post/${p.s}/${p.g}`, title: p.t, href: p.u, external: true, sort: sortKey(p.t) },
+      const u = clean(p.u);
+      if (seenPost.has(u)) continue;
+      seenPost.add(u);
+      pb.add({ key: `post/${p.s}/${p.g}`, title: p.t, href: u, external: true, sort: sortKey(p.t) },
         { v: { src, who: p.a, type: p.y, kind: kindOf(p.s) }, o: { date: p.d, src: sortKey(src) } });
     }
     for (const r of pod.rows) {
