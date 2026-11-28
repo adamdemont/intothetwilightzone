@@ -3,6 +3,26 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-28 — Fixes from the review of the live site
+
+Visitors can now:
+- Sign in on a 320 px phone without the page scrolling sideways: the "I am human" check is the compact one on screens
+  narrower than 380 px.
+- Trust the "Show 100 more" and "Show all" buttons: they no longer show on tables with 100 rows or fewer, or when a
+  search finds nothing. A search or filter that finds nothing now says so in the table, with the way back.
+- Filter Television by Type and get what they asked for: the 27 titles the series aired under abroad are "Title abroad",
+  no longer "Series", and the movie's titles abroad are on the movie's page instead of the Television table.
+- Read shows' titles without doubled brackets ("Back to the Nursery (Muppet Babies, 1984)", "Patterns (Kraft
+  Television Theatre)").
+- See each thing to collect once in Collect: a boxed set listed on two episodes, or a release that also has its own
+  page, is one row. Film posters are named for their film.
+- See each post once in Posts (the Twilight Zone Museum answers at two addresses), with links free of tracking tags.
+- Read 21 source names as the sites call themselves, not their cut-off page titles ("Aquarium Drunkard", "WNYC").
+- On phones, the Official column reads "Official", not "Official: Official".
+
+**Known not to work yet:** the questions in the review (one row per site in Sources, titles abroad as table rows, the
+four series at the top of Television) wait on Adam.
+
 ## 2026-11-28 — 70 more endings, from the Twilight Zone Wiki
 
 Visitors can now:

@@ -87,7 +87,9 @@ export async function turnstile(el: HTMLElement, siteKey?: string | null): Promi
   });
   try { await tsLoad; } catch { el.textContent = 'The "I am human" check could not load. Turn off any blocker for challenges.cloudflare.com and reload.'; return () => undefined; }
   const w = (window as any).turnstile;
-  const id = w.render(el, { sitekey: siteKey, theme: 'auto', size: 'flexible' });
+  // The full widget is at least 300 px wide, wider than a sign-in card on a phone narrower than 380 px (the
+  // card's inside is the screen less 74 px): there it is the compact one, so the page never scrolls sideways.
+  const id = w.render(el, { sitekey: siteKey, theme: 'auto', size: matchMedia('(max-width: 379px)').matches ? 'compact' : 'flexible' });
   return () => { const t = w.getResponse(id); return t || undefined; };
 }
 export function resetTurnstile() { try { (window as any).turnstile?.reset(); } catch { /* not loaded */ } }
