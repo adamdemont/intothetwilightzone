@@ -82,6 +82,8 @@ async function main() {
         let added = 0;
         for (const p of items) {
           if (!every && !TZ.test(`${p.t} ${p.c.join(' ')}`)) continue;
+          // A post dated after today is a listing (a broadcaster's schedule page), not something published yet.
+          if (p.d && p.d > today) continue;
           const key = `${host}|${p.g}`;
           const was = byKey.get(key);
           const row = { s: host, t: p.t, u: p.u, d: p.d ?? was?.d, a: p.a, y: p.y, g: p.g };
@@ -100,7 +102,7 @@ async function main() {
   }
   await Promise.all(Array.from({ length: 8 }, worker));
 
-  const posts = [...byKey.values()].sort((a, b) => (b.d ?? '').localeCompare(a.d ?? '') || a.s.localeCompare(b.s) || a.t.localeCompare(b.t));
+  const posts = [...byKey.values()].filter((p) => !p.d || p.d <= today).sort((a, b) => (b.d ?? '').localeCompare(a.d ?? '') || a.s.localeCompare(b.s) || a.t.localeCompare(b.t));
   console.log(report.sort().join('\n'));
   console.log(`${posts.length} posts from ${Object.keys(feeds).length} feeds (${posts.length - prev.posts.length} new)`);
   if (write) {
