@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-28 — Wikipedia citations and show names in titles
+
+Visitors can now:
+- Follow citations to Wikipedia itself: 9 links that went to copies of Wikipedia on IPFS now go to the article, with
+  labels that say so; four character pages lose a duplicate copy-link beside the real one.
+- Read sketch and segment titles that already end in brackets with the show after a colon ("Twilight Zone sketch
+  (Ariana Grande episode): Saturday Night Live, season 50 episode 3").
+
+**Known not to work yet:** four pinball rows in Play still say a nod to "The Twilight Zone or its 1993 pinball
+adaptation"; which one each means needs sources this environment cannot reach.
+
 ## 2026-11-28 — Fixes from the review of the live site
 
 Visitors can now:
