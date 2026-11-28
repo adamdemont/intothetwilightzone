@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-28 — 70 more endings, from the Twilight Zone Wiki
+
+Visitors can now:
+- Reveal how 70 more episodes end: 41 from the 1985 series, 29 from the 2002 series and "The Once and Future King".
+  Adam allowed the Twilight Zone Wiki as the source where no published review tells an ending; each is in our own
+  words, checked against the episode's synopsis, and links to the wiki page it came from. 266 endings in all.
+
+**Known not to work yet:** 64 episodes still have no ending (47 from 1985, 14 from 2002, 3 from 2019), because neither
+a review nor the wiki tells it; the list is in docs/plans/explore-framework-2026-11-28.md, section 7.
+
 ## 2026-11-28 — Sources with feeds and posts, More to explore, and spoilers
 
 Visitors can now:
