@@ -191,8 +191,7 @@ On every episode, film and record page, after the facts:
   8 of the 31 endings written before this plan said more than their sources do; they were rewritten to match.
 - **Fan wiki endings (Adam, 2026-11-28 21:42 UTC: "Yes"):** where no published review tells an ending, the Twilight
   Zone Wiki is the main source, each ending checked against the episode's own synopsis
-  (scripts/research/fandom-endings.mjs). 70 more endings: 41 of the 1985 series, 29 of the 2002 series and "The Once
-  and Future King". Total 266.
+  (scripts/research/fandom-endings.mjs). 70 more endings: 41 of the 1985 series and 29 of the 2002 series. Total 266.
 - **Still without an ending (64), because neither a published review nor the fan wiki tells it:** 47 of the 1985
   series (the wiki's page is missing, or its summary is empty, or, for "Night of the Meek" and "Shadow Play", the page
   is about the 1959 original), 14 of the 2002 series (the wiki gives one line: Developing, Dream Lover, Eye of the

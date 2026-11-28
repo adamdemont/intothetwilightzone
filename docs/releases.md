@@ -6,7 +6,7 @@ known not to work yet.
 ## 2026-11-28 — 70 more endings, from the Twilight Zone Wiki
 
 Visitors can now:
-- Reveal how 70 more episodes end: 41 from the 1985 series, 29 from the 2002 series and "The Once and Future King".
+- Reveal how 70 more episodes end: 41 from the 1985 series and 29 from the 2002 series.
   Adam allowed the Twilight Zone Wiki as the source where no published review tells an ending; each is in our own
   words, checked against the episode's synopsis, and links to the wiki page it came from. 266 endings in all.
 
