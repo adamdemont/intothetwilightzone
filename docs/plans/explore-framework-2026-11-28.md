@@ -189,10 +189,15 @@ On every episode, film and record page, after the facts:
   plot and its review on The Twilight Zone Vortex. 1985 series: 22, from Wikipedia. 2019 series: 17, from Den of Geek's
   reviews (and Wikipedia where its plot reaches the end). Twilight Zone: The Movie: all four segments. While checking,
   8 of the 31 endings written before this plan said more than their sources do; they were rewritten to match.
-- **Left out, no published source tells the ending:** all 43 episodes of the 2002 series (Wikipedia gives a one-line
-  teaser; only the Twilight Zone fan wiki tells the endings); 88 episodes of the 1985 series (the same teaser-only
-  list); and three of the 2019 series: "Six Degrees of Freedom" (no Den of Geek review), "Downtime" and "Among the
-  Untrodden" (the reviews don't state the twist). These pages show no spoiler panel.
+- **Fan wiki endings (Adam, 2026-11-28 21:42 UTC: "Yes"):** where no published review tells an ending, the Twilight
+  Zone Wiki is the main source, each ending checked against the episode's own synopsis
+  (scripts/research/fandom-endings.mjs). 70 more endings: 41 of the 1985 series and 29 of the 2002 series. Total 266.
+- **Still without an ending (64), because neither a published review nor the fan wiki tells it:** 47 of the 1985
+  series (the wiki's page is missing, or its summary is empty, or, for "Night of the Meek" and "Shadow Play", the page
+  is about the 1959 original), 14 of the 2002 series (the wiki gives one line: Developing, Dream Lover, Eye of the
+  Beholder, Harsh Mistress, Homecoming, Last Lap, One Night at Mercy, Sanctuary, Tagged, The Collection, The Lineman,
+  The Placebo Effect, Time Lapse, To Protect and Serve) and 3 of the 2019 series (Among the Untrodden, Downtime, Six
+  Degrees of Freedom). These pages show no spoiler panel.
 - **Reveal:** the hidden text sits behind a dark panel; on click the panel opens like a door onto a starfield and the
   text fades in, under a second. Original to this site, nothing taken from the shows' title designs. With reduced
   motion: a plain fade. The same reveal, at about half a second, shows the answer in the Trivia quiz.
@@ -287,8 +292,8 @@ Each version keeps the search box and the ways in.
   cite a named published review or guide (a fan wiki only as a second source; an episode with no source is left out
   and listed); no step needs a preview first: each ships when all checks pass ("None. Go."). Nothing waits on Adam.
 - Done: Adam published the 32 Easter egg links in the 2019 series (decision card, 2026-11-28 21:16 UTC).
-- Whether the Twilight Zone fan wiki may be the main source for the 2002 series' endings (and the 1985 teaser-only
-  ones), each checked against the episode; under the rule as it stands they stay out.
+- Done: Adam allowed the Twilight Zone Wiki as the main source for endings no published review tells (2026-11-28
+  21:42 UTC, "Yes").
 
 ## Found, for later
 

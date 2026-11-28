@@ -1,7 +1,9 @@
 # How each episode ends, in our own words. Shown only behind the spoiler toggle on episode and film pages, the twists
 # path and the quiz. Keyed by episode id (or films/<id>). Two or three sentences; describe, don't transcribe dialogue.
 # Every ending names the published sources it was written from (Adam, 2026-11-28: a named, published review or guide;
-# a fan wiki only as a second source; an episode with no such source is left out and listed in the plan).
+# a fan wiki only as a second source; an episode with no such source is left out and listed in the plan). Adam, 2026-11-28
+# 21:42 UTC: where no published review tells an ending, the Twilight Zone Wiki may be the main source, each ending
+# checked against the episode's own synopsis.
 1959/a-game-of-pool:
   sources:
   - title: Wikipedia, “A Game of Pool (The Twilight Zone, 1959)”
@@ -1212,6 +1214,13 @@
   text: Penny, who can stop time, freezes the world as nuclear missiles reach the United States, and sees one hanging in
     the sky above the town. She is left to choose between letting time run and dying, or living alone for ever in a silent
     world.
+1985/a-matter-of-minutes:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “A Matter of Minutes”
+    url: https://twilightzone.fandom.com/wiki/A_Matter_of_Minutes
+  text: The couple hide in a theatre ticket booth until the minute they belong to catches up with them. Just before the
+    foreman reaches them, a rush of wind carries them back into their own time, where they find one of the workers' blue
+    wrenches left behind as proof.
 1985/a-message-from-charity:
   sources:
   - title: Wikipedia, “A Message from Charity”
@@ -1225,18 +1234,81 @@
     url: https://en.wikipedia.org/wiki/A_Small_Talent_for_War
   text: The alien ambassador reveals that his people seeded humanity to breed warriors, and finds them too clumsy at war
     and too eager for peace. He orders Earth destroyed, thanking the Security Council for an amusing day.
+1985/act-break:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Act Break”
+    url: https://twilightzone.fandom.com/wiki/Act_Break
+  text: Back in Elizabethan England as Shakespeare's servant, Maury realises he will never be credited for anything he writes.
+    Shakespeare takes the amulet and wishes, without knowing its power, that Maury would write with him; every line of the
+    plays fills Maury's head, and he sits down to write Hamlet from memory.
+1985/aqua-vita:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Aqua Vita”
+    url: https://twilightzone.fandom.com/wiki/Aqua_Vita
+  text: Christine cannot stop drinking the water, and without it she looks old. Rather than let the difference in their
+    ages come between them, Marc drinks it too, and the two end up side by side on a park bench, aged before their time
+    but content together.
+1985/but-can-she-type:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “But Can She Type?”
+    url: https://twilightzone.fandom.com/wiki/But_Can_She_Type%3F
+  text: Karen is sent back to her own world by the copier, where her boss berates her and the job card she was given leads
+    nowhere. She runs to the copy room as workmen come to take the machine away, uses it once more, and returns to the world
+    where secretaries are prized, bound for the company's Paris office.
 1985/button-button:
   sources:
   - title: Wikipedia, “Button, Button (The Twilight Zone)”
     url: https://en.wikipedia.org/wiki/Button,_Button_(The_Twilight_Zone)
   text: Norma presses the button, a stranger dies and the couple receive the money. When the man comes to take the box back,
     he says it will now be given to someone they do not know.
+1985/chameleon:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Chameleon”
+    url: https://twilightzone.fandom.com/wiki/Chameleon
+  text: The creature, carrying the two men it has absorbed, turns itself into a working nuclear bomb. Lockridge promises
+    to let it go, and at the last second it takes Heilman's shape and leaves the building. It invites him to come along,
+    he refuses, and when he asks why it came, it says it was simply curious before rising away as a glowing cloud.
+1985/childrens-zoo:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Children's Zoo”
+    url: https://twilightzone.fandom.com/wiki/Children's_Zoo
+  text: The zoo turns out to hold parents on display, and the children who arrive choose new ones. Debbie passes over her
+    own quarrelling mother and father and picks a quiet couple who have learned from losing their son, leaving her parents
+    behind the glass.
 1985/crazy-as-a-soup-sandwich:
   sources:
   - title: Wikipedia, “Crazy as a Soup Sandwich”
     url: https://en.wikipedia.org/wiki/Crazy_as_a_Soup_Sandwich
   text: 'Nino traps the demon Volkerps in the stone box, but then his own eyes glow: he is a demon too. Arky realises that
     a deal with a demon king was a worse idea than a deal with a demon.'
+1985/dead-womans-shoes:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Dead Woman's Shoes”
+    url: https://twilightzone.fandom.com/wiki/Dead_Woman's_Shoes
+  text: Wearing the shoes, Maddie becomes the murdered Susan and confronts Kyle, but when she kicks the shoes off she is
+    herself again and throws them away. A maid next door finds them in the trash, puts them on, picks up the dropped gun
+    and walks into the Montgomery house; a shot is heard.
+1985/dealers-choice:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Dealer's Choice”
+    url: https://twilightzone.fandom.com/wiki/Dealer's_Choice
+  text: Pete plays the Devil for his soul at lowball and seems to lose when Nick turns up a Death card. Marty, not knowing
+    what it means, touches the card, and it shows itself as the fourth six Nick had disguised. Caught cheating, the Devil
+    leaves a feast, hints he will host them all one day, and the friends resolve to mend their ways.
+1985/devils-alphabet:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Devil's Alphabet”
+    url: https://twilightzone.fandom.com/wiki/Devil's_Alphabet
+  text: The members who try to cancel the yearly meeting die one by one. Frederick, the last alive, attends with the ghosts
+    of the other six, and together they vote unanimously to dissolve the society, freeing them from the oath, though he
+    believes they are all damned all the same.
+1985/dreams-for-sale:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Dreams For Sale”
+    url: https://twilightzone.fandom.com/wiki/Dreams_For_Sale
+  text: The picnic is a paid dream in a machine, and the woman is only on a break from her real job. When she goes back
+    in for her last minutes and asks to stay forever, the machine burns out before the technicians can free her, and she
+    dies inside the dream.
 1985/examination-day:
   sources:
   - title: Wikipedia, “Examination Day”
@@ -1249,18 +1321,93 @@
     url: https://en.wikipedia.org/wiki/Gramma_(The_Twilight_Zone)
   text: Gramma takes George's body as she dies, and the two seem to merge. When his mother comes home, George is reading
     Gramma's books, and his eyes glow red like hers.
+1985/healer:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Healer”
+    url: https://twilightzone.fandom.com/wiki/Healer
+  text: The stone stops working when Jackie tries to heal for money, and Duende tells him it only works for those who use
+    it unselfishly. Bleeding from an old wound, Jackie is healed by a deaf boy holding the stone, uses it to give the boy
+    his hearing, and returns it, his television ministry over but his outlook changed.
+1985/her-pilgrim-soul:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Her Pilgrim Soul”
+    url: https://twilightzone.fandom.com/wiki/Her_Pilgrim_Soul
+  text: Nola, aging in the hologram, reveals that Kevin is the reincarnation of Robert, the husband who grieved her early
+    death, and that she came back so he could let her go. Kevin reads their favourite Yeats passage, she fades away, and
+    he is reconciled with his wife Carol.
+1985/i-of-newton:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “I of Newton”
+    url: https://twilightzone.fandom.com/wiki/I_of_Newton
+  text: The demon offers Sam his soul back if he can set a task the demon cannot perform. Having learned that the demon
+    can go anywhere in space and time, Sam tells it to get lost; unable to find its way back, the demon vanishes, and Sam
+    goes back to his equations.
+1985/if-she-dies:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “If She Dies”
+    url: https://twilightzone.fandom.com/wiki/If_She_Dies
+  text: The father is given the teddy bear and brings his daughter Cathy home from the hospital, laying her in the orphanage
+    bed he bought for the ghost girl Sarah. The next morning Cathy wakes up.
+1985/joy-ride:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Joy Ride”
+    url: https://twilightzone.fandom.com/wiki/Joy_Ride
+  text: 'Greg jumps from the car and lands beside it exactly where they found it: they never drove anywhere. The car had
+    been used in a hold-up in which a policeman was shot, and its owner died without confessing; Alonzo had been reliving
+    that night.'
+1985/kentucky-rye:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Kentucky Rye”
+    url: https://twilightzone.fandom.com/wiki/Kentucky_Rye
+  text: Spindler buys the friendly tavern, and at once it goes silent. He wakes to find it derelict and learns he caused
+    a fatal crash that night; through the window he sees his own body loaded into an ambulance, and he is left locked inside
+    the bar with the bartender's laughing reflection.
+1985/little-boy-lost:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Little Boy Lost”
+    url: https://twilightzone.fandom.com/wiki/Little_Boy_Lost
+  text: Carol works out that Kenny is the son she would have had if she married Greg instead of taking the job. She chooses
+    the job; Kenny fades away, and his image disappears from the photographs of the two of them.
 1985/many-many-monkeys:
   sources:
   - title: Wikipedia, “Many, Many Monkeys”
     url: https://en.wikipedia.org/wiki/Many,_Many_Monkeys
   text: 'Doctors find a surgical cure for the blindness epidemic, but nurse Claire refuses it, believing it is a judgment.
     The doctor says surgery would not help her anyway: her eyes are clear, and her blindness is in her mind.'
+1985/monsters:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Monsters!”
+    url: https://twilightzone.fandom.com/wiki/Monsters!
+  text: Toby's family and neighbours fall ill and turn into monsters, and in the night they go to old Mr. Bendictson's house.
+    In the morning he is found dead, and no one remembers what they became; when Toby's father sneezes, Toby is frightened
+    that it is starting again.
 1985/nightcrawlers:
   sources:
   - title: Wikipedia, “Nightcrawlers (The Twilight Zone)”
     url: https://en.wikipedia.org/wiki/Nightcrawlers_(The_Twilight_Zone)
   text: Price, a veteran whose fears take bodily form, is shot by the phantom soldiers he has conjured, and they vanish
     as he dies. Bob, taken away from the ruined café, warns that Price spoke of four more men like him.
+1985/nightsong:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Nightsong”
+    url: https://twilightzone.fandom.com/wiki/Nightsong
+  text: 'Simon takes Andie to a remote cliff road and shows her a wrecked motorcycle and his own skeleton: he died in an
+    accident when he disappeared, and came back only because she played his song. Back at the station she plays it once
+    more, dedicated to him.'
+1985/one-life-furnished-in-early-poverty:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “One Life, Furnished in Early Poverty”
+    url: https://twilightzone.fandom.com/wiki/One_Life%2C_Furnished_in_Early_Poverty
+  text: Gus persuades his father to show young Gus some love, then tells the boy he must leave. The angry child vows to
+    become famous to show him, and Gus realises that the person he wanted to prove himself to all those years was his older
+    self. Back in the present, his taxi driver turns out to be one of his old bullies.
+1985/opening-day:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Opening Day”
+    url: https://twilightzone.fandom.com/wiki/Opening_Day
+  text: On the hunt, Joe thinks Carl is trying to kill him and refuses the rifle Carl holds out to him, and he drowns. Reality
+    settles back into its original order, with Carl married to Sally, and Sally comforts her husband while hiding her disappointment
+    that he lived.
 1985/paladin-of-the-lost-hour:
   sources:
   - title: Wikipedia, “Paladin of the Lost Hour”
@@ -1275,12 +1422,33 @@
   text: 'Fitzgerald, a historian from the future, saves Kennedy in Dallas and dies in his place: the body in the Dallas
     hospital is his. A fellow time traveller there knew this would happen, and in 2172 Kennedy lectures at Harvard, honouring
     Fitzgerald''s sacrifice.'
+1985/quarantine:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Quarantine”
+    url: https://twilightzone.fandom.com/wiki/Quarantine
+  text: The ship Matthew destroys was carrying back the people who started Earth's catastrophic war, and the community tricked
+    him into stopping it. He finds that it did carry weapons, but still feels an outsider; Sarah tells him he belongs, and
+    another survivor begins teaching him to travel with his mind as they do.
+1985/red-snow:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Red Snow”
+    url: https://twilightzone.fandom.com/wiki/Red_Snow
+  text: Ilyanov discovers that the town shelters vampires from all over Europe in exchange for protection. Offered a bargain
+    that serves both the vampires and the State, he returns to Moscow, blames the murders on the dead Titov and tells his
+    superior he will find more men like himself, smiling to show fangs.
 1985/shatterday:
   sources:
   - title: Wikipedia, “Shatterday”
     url: https://en.wikipedia.org/wiki/Shatterday
   text: The double who answered Peter's phone takes over his life and puts it in order. When the two finally meet, the original
     fades into a memory and vanishes.
+1985/shelter-skelter:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Shelter Skelter”
+    url: https://twilightzone.fandom.com/wiki/Shelter_Skelter
+  text: The blast that drove Dobbs into his shelter was an accidental bomb detonation at the nearby air base, not a war.
+    A year later the ruined town is sealed under a memorial dome built over the Dobbs house, and his wife and children leave
+    flowers there.
 1985/special-service:
   sources:
   - title: Wikipedia, “Special Service”
@@ -1293,28 +1461,110 @@
     url: https://en.wikipedia.org/wiki/Take_My_Life...Please!
   text: In the afterlife, the comedian Billy is made to tell an audience the most shameful things he did, and they roar
     with laughter. Because the act is a hit, he must perform it for two eons.
+1985/teachers-aide:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Teacher's Aide”
+    url: https://twilightzone.fandom.com/wiki/Teacher's_Aide
+  text: Miss Peters, changed by the gargoyle on the school roof, turns into a gargoyle herself and is about to kill the
+    gang member Wizard when she sees her reflection. Lightning destroys the rooftop gargoyle, she returns to normal, and
+    Wizard thanks her for sparing him.
+1985/the-after-hours:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The After Hours (1985)”
+    url: https://twilightzone.fandom.com/wiki/The_After_Hours_(1985)
+  text: Marsha learns she is herself one of the store's mannequins, given a month to live as a human. She is caught, turns
+    back to plastic, and the next day stands in the display while another mannequin leaves the store for her turn.
+1985/the-beacon:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Beacon”
+    url: https://twilightzone.fandom.com/wiki/The_Beacon
+  text: Dr. Barrows argues that the beacon is faulty and that the town's leader murders whoever it shines on to keep the
+    superstition alive. Because the girl the light chose has recovered, the townspeople decide someone else in the house
+    must die, and they kill Barrows.
+1985/the-burning-man:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Burning Man”
+    url: https://twilightzone.fandom.com/wiki/The_Burning_Man
+  text: Neva throws the rambling old man out of the car when he seems to be describing himself. On the drive home they pick
+    up a lost boy in a white suit, who turns out to be the same creature reborn; he leans forward to speak to her, and the
+    headlights go out.
 1985/the-call:
   sources:
   - title: Wikipedia, “The Call (The Twilight Zone)”
     url: https://en.wikipedia.org/wiki/The_Call_(The_Twilight_Zone)
   text: The woman Ed falls for over the phone will not meet him. When he tracks her down, she is a statue.
+1985/the-card:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Card”
+    url: https://twilightzone.fandom.com/wiki/The_Card
+  text: Having missed her payments, Linda finds the card company has taken back her children and pets, and every memory
+    of them. Her check to buy them back is cancelled, and her car, furniture and husband vanish; she cuts up the card, but
+    she and her house disappear too, leaving only the nameless card.
+1985/the-elevator:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Elevator”
+    url: https://twilightzone.fandom.com/wiki/The_Elevator
+  text: Following the tracks of something larger than the creatures they have already met, the brothers ride the old elevator.
+    Its doors open on an enormous spider, grown on their father's formula, which seizes them.
 1985/the-girl-i-married:
   sources:
   - title: Wikipedia, “The Girl I Married”
     url: https://en.wikipedia.org/wiki/The_Girl_I_Married
   text: The couple meet their younger selves and argue with them, and find they still love each other and have plenty of
     life left. Their younger selves fade away, and they talk about starting a family.
+1985/the-leprechaun-artist:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Leprechaun-Artist”
+    url: https://twilightzone.fandom.com/wiki/The_Leprechaun-Artist
+  text: The boys' last wish brings a limousine whose driver will not stop for the police; when it is finally halted the
+    driver's seat is empty and the car turns out to be stolen. At the station the leprechaun reverses that wish too, so
+    the police know nothing of the chase, and the boys walk out free.
+1985/the-library:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Library”
+    url: https://twilightzone.fandom.com/wiki/The_Library
+  text: Ellen rewrites her own book so that she and Lori live by the sea, and Lori drowns saving a boy. Gloria, who runs
+    the library, makes her undo every change and sends her away; Lori is waiting outside alive, and when Ellen goes back
+    to thank Gloria, the man at the door says no one of that name has lived there in ten years.
+1985/the-little-people-of-killany-woods:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Little People of Killany Woods”
+    url: https://twilightzone.fandom.com/wiki/The_Little_People_of_Killany_Woods
+  text: Mike forces Liam to hand over a piece of the little people's gold and follows him into the woods, where the little
+    people prove to be small aliens with a mushroom-shaped ship. Nobody at the pub believes Mike, least of all when his
+    gold turns to lead, and Liam leaves with the aliens for their planet.
 1985/the-misfortune-cookie:
   sources:
   - title: Wikipedia, “The Misfortune Cookie”
     url: https://en.wikipedia.org/wiki/The_Misfortune_Cookie
   text: Harry, who stormed out of Mr. Lee's after his fortune said he would die, is overcome with endless hunger on a street
     of Chinese restaurants. His next fortune cookie says he is dead, and his name appears on a tombstone in his own collection.
+1985/the-once-and-future-king:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Once and Future King”
+    url: https://twilightzone.fandom.com/wiki/The_Once_and_Future_King
+  text: After a car crash, the Elvis impersonator Gary wakes in the 1950s beside the young Elvis, who wants to sing ballads
+    rather than rock and roll. They fight and Elvis is accidentally killed; Gary buries him, takes his place and lives out
+    the whole career as he remembers it, ending up in Las Vegas telling the story to a fan.
+1985/the-shadow-man:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Shadow Man”
+    url: https://twilightzone.fandom.com/wiki/The_Shadow_Man
+  text: Danny lures the bully Eric to fight at night where the Shadow Man has been seen. The Shadow Man frightens Eric away
+    and then starts to strangle Danny, who protests that he promised never to harm him; the figure explains that he is a
+    different Shadow Man, from under someone else's bed.
 1985/the-trunk:
   sources:
   - title: Wikipedia, “The Trunk (The Twilight Zone)”
     url: https://en.wikipedia.org/wiki/The_Trunk_(The_Twilight_Zone)
   text: 'Ed''s wishing trunk makes him popular, but at his party he learns who his true friends are: no one.'
+1985/the-uncle-devil-show:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Uncle Devil Show”
+    url: https://twilightzone.fandom.com/wiki/The_Uncle_Devil_Show
+  text: Following the Devil's lessons on a videotape, Joey works one trick after another, ending with a wish that brings
+    his toy dinosaur to life outside the house. When the show ends things seem normal again, but as he goes to dinner the
+    tape starts a new episode set in Hell, and cockroaches crawl from the urn again.
 1985/time-and-teresa-golowitz:
   sources:
   - title: Wikipedia, “Time and Teresa Golowitz”
@@ -1322,12 +1572,240 @@
   text: The composer, sent back by the Devil, saves Teresa from stepping in front of a bus, and in the present she is a
     celebrated singer of his songs. Heaven punishes him for changing the past, and he lies low in Hell, which the Devil
     says was only a side benefit.
+1985/to-see-the-invisible-man:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “To See the Invisible Man”
+    url: https://twilightzone.fandom.com/wiki/To_See_the_Invisible_Man
+  text: Mitchell serves his year, suffering every misfortune of a man no one may acknowledge, and is restored to society.
+    Months later a young woman marked as invisible pleads with him in the street; he turns back and embraces her, declaring
+    that he sees her, even as drones warn him of a new sentence.
+1985/tooth-and-consequences:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Tooth and Consequences”
+    url: https://twilightzone.fandom.com/wiki/Tooth_and_Consequences
+  text: Mandel's wish is granted, but the new life leaves him worn out, and he runs away on a freight train. The men riding
+    with him say they are former dentists too, and that with them gone, the Tooth Fairy has more work.
+1985/wish-bank:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Wish Bank”
+    url: https://twilightzone.fandom.com/wiki/Wish_Bank
+  text: Janice's wish is lost in the bank's paperwork and queues, the clerk who handled it is fired, and at five o'clock
+    the whole office vanishes. Fed up, she wishes she had never seen the lamp, and finds herself back at the garage sale
+    moments before she found it; this time she goes elsewhere.
 1985/wongs-lost-and-found-emporium:
   sources:
   - title: Wikipedia, “Wong's Lost and Found Emporium”
     url: https://en.wikipedia.org/wiki/Wong%27s_Lost_and_Found_Emporium
   text: David, who came to find his lost compassion, decides to stay and help other lost souls. Melinda becomes his assistant,
     and the shop's new sign says it is under new management.
+1985/wordplay:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Wordplay”
+    url: https://twilightzone.fandom.com/wiki/Wordplay
+  text: By the end Bill can understand nothing anyone says, and his wife must handle everything when their feverish son
+    is taken to hospital. The boy recovers, and that night Bill sits in his son's room with an ABC book, beginning to learn
+    the language all over again.
+1985/ye-gods:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Ye Gods”
+    url: https://twilightzone.fandom.com/wiki/Ye_Gods
+  text: 'Todd reunites Cupid with Megaera, and the two gods leave him with his love still unanswered. Then a woman rear-ends
+    his new car: she is the one he has been pining for, and she has been looking for him too. Cupid and Megaera drive by,
+    waving, as they embrace.'
+2002/another-life:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Another Life”
+    url: https://twilightzone.fandom.com/wiki/Another_Life
+  text: The life as a successful rapper is in the mind of Dwayne, a man held and beaten by police over a shooting. His mind
+    finally breaks and he shows no sign of life; as the officers learn the real shooter has been arrested, they find his
+    notebook of lyrics about the dream life he imagined.
+2002/azoth-the-avenger-is-a-friend-of-mine:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Azoth the Avenger is a Friend of Mine”
+    url: https://twilightzone.fandom.com/wiki/Azoth_the_Avenger_is_a_Friend_of_Mine
+  text: Azoth tells Craig that his strength comes from within and that he must fight his own battles, and the boy sends
+    the hero back. When his father throws his mother to the ground and turns on him, Craig speaks the magic words and his
+    father vanishes; later Craig has a new figure on his shelf, his father fighting Azoth.
+2002/burned:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Burned”
+    url: https://twilightzone.fandom.com/wiki/Burned
+  text: The two children's ghosts set Scott's house ablaze around him, and he dies apologising. Kate takes his strongbox
+    of money home, falls asleep smoking beside it, and her apartment catches fire as the children watch.
+2002/chosen:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Chosen”
+    url: https://twilightzone.fandom.com/wiki/Chosen
+  text: Vince shoots the evangelist Michael, but the wound vanishes. Michael and Muriel show themselves as angels and carry
+    away Lea, Speed and the other chosen, leaving Vince behind as nuclear war breaks out and the world ends.
+2002/cold-fusion:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Cold Fusion”
+    url: https://twilightzone.fandom.com/wiki/Cold_Fusion
+  text: Thorson learns that his colleagues and Chandler are parts of his own mind, and that the Gemini project is in fact
+    the most powerful nuclear weapon ever conceived. To keep it from being finished he kills Chandler and so himself; the
+    Navy finds him dead and the files wiped, and the admiral says someone else will finish the work.
+2002/cradle-of-darkness:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Cradle of Darkness”
+    url: https://twilightzone.fandom.com/wiki/Cradle_of_Darkness
+  text: Andrea steals the baby Adolf and jumps with him into the river. The housemaid Kristina, who followed her, buys a
+    homeless woman's baby and passes it off as Adolf, so Andrea's act kills an innocent child and the boy who grows up as
+    Hitler is the substitute.
+2002/dead-mans-eyes:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Dead Man's Eyes”
+    url: https://twilightzone.fandom.com/wiki/Dead_Man's_Eyes
+  text: Through her husband's glasses Laurel watches the night he died again and again, first suspecting Stan, then Becca.
+    At last she sees that the killer, beating him with the trophy, was herself, and she ends in a cell, admitting it.
+2002/evergreen:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Evergreen”
+    url: https://twilightzone.fandom.com/wiki/Evergreen
+  text: Jenna learns that children who defy the community are taken to a plant and turned into fertilizer, as her friend
+    was. The council judges her a threat, and she is taken to the plant to be made evergreen herself.
+2002/fair-warning:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Fair Warning”
+    url: https://twilightzone.fandom.com/wiki/Fair_Warning
+  text: The two Georges turn out to be one man and his conscience, which had been trying to warn Tina. They merge and George
+    attacks her; she stabs him with shears, and as Henley's men take him away she tells him his conscience gave him away.
+2002/found-and-lost:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Found and Lost”
+    url: https://twilightzone.fandom.com/wiki/Found_and_Lost
+  text: Moore returns to the empty house of his youth, where Bess appears and he finds himself a teenager again on the day
+    he stole a baseball. This time he gives it back and leaves with Bess on their date, telling his father he has everything
+    he needs.
+2002/future-trade:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Future Trade”
+    url: https://twilightzone.fandom.com/wiki/Future_Trade
+  text: 'Martin trades his future for that of Jack, a rich executive, and only later learns why: Jack''s wife Francesca
+    is having an affair. She paralyses Martin with poison and her lover drops him face down in the pool, where he drowns.'
+2002/gabes-story:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Gabe's Story”
+    url: https://twilightzone.fandom.com/wiki/Gabe's_Story
+  text: Gabe confronts Roxanne, who arranges the small misfortunes of his life, and her superior in Management. With her
+    help he persuades them to let him run his own life. Back home he plans a business with his friend Luke and talks Nancy
+    into staying for the good times.
+2002/how-much-do-you-love-your-kid:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “How Much Do You Love Your Kid?”
+    url: https://twilightzone.fandom.com/wiki/How_Much_Do_You_Love_Your_Kid%3F
+  text: Donna tracks down the kidnapper, egged on by the host with a gun and more prize money, and finds it was her husband,
+    who did it for the money. In a rage she shoots him; the host congratulates her on winning a million dollars, and she
+    is arrested for murder.
+2002/hunted:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Hunted”
+    url: https://twilightzone.fandom.com/wiki/Hunted
+  text: The creature takes the team leader to its lair and reveals that the hunters, like their whole society, are cyborgs,
+    and that it is a human, the last of the species that built them. Another team member arrives, and together they kill
+    the last human on Earth, or so they hope.
+2002/into-the-light:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Into the Light”
+    url: https://twilightzone.fandom.com/wiki/Into_the_Light
+  text: Rachel sees a student, Ben, about to shoot from the school roof, and on her way up sees the same deathly glow on
+    her own reflection. She tackles him and both fall to their deaths; as she dies the glow fades from the students below,
+    and she says she sees the light.
+2002/its-still-a-good-life:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “It's Still a Good Life”
+    url: https://twilightzone.fandom.com/wiki/It's_Still_a_Good_Life
+  text: Anthony's daughter Audrey sides with him and banishes everyone in Peaksville to the cornfield. When Anthony admits
+    he misses them, she brings back not only the town but the whole world beyond it, a power he never had, and the two head
+    off to meet a couple who have stopped to ask directions, with plans to see the world.
+2002/memphis:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Memphis”
+    url: https://twilightzone.fandom.com/wiki/Memphis
+  text: Ray tries to reach Dr. King in time, but must choose between warning him and saving the boy Lucas from a car; he
+    saves Lucas, and hears the gunshot. Back in the present, he wakes after surgery and meets his new specialist, Dr. Lucas
+    Tyler, the boy he saved.
+2002/mr-motivation:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Mr. Motivation”
+    url: https://twilightzone.fandom.com/wiki/Mr._Motivation
+  text: Following the doll's lead, Charlie exposes his boss's fraud; the boss trips on a wire the doll laid, and Charlie
+    takes his job. When he starts bullying a junior colleague the way he was bullied, the doll rebukes him, and Charlie
+    apologises and praises the man instead.
+2002/night-route:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Night Route”
+    url: https://twilightzone.fandom.com/wiki/Night_Route
+  text: 'Melina''s fiancé, her ring and every trace of him vanish, and her dog runs out and boards the bus. After the bus
+    leaves she sees her own body and the dog''s on the road: both were killed by the car she thought she had escaped. The
+    dog revives, she does not, and she fades away, realising the bus had been her way back.'
+2002/rewind:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Rewind”
+    url: https://twilightzone.fandom.com/wiki/Rewind
+  text: Jonah uses the recorder to keep winning against the casino owner Trevor, and April leaves him when he will not stop.
+    On the last hand Trevor rewinds time with a recorder of his own, wins, has his men take Jonah's away and reminds him
+    that the house always wins.
+2002/sensuous-cindy:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Sensuous Cindy”
+    url: https://twilightzone.fandom.com/wiki/Sensuous_Cindy
+  text: Benjamin, who has been cheating on his fiancée with the virtual-reality program Cindy, at last finds a way to erase
+    her when she starts to stalk him. Then it turns out that his fiancée has been using the same program herself.
+2002/shades-of-guilt:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Shades of Guilt”
+    url: https://twilightzone.fandom.com/wiki/Shades_of_Guilt
+  text: McGreevey, now living as the murdered Professor Woodrell, is turned away by Woodrell's widow and attacked by thugs
+    in the rain. He pounds on the door of his own former self's car; this time the driver comes back and lets him in, because
+    it might have been him.
+2002/sunrise:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Sunrise”
+    url: https://twilightzone.fandom.com/wiki/Sunrise
+  text: The friends draw lots and Amber loses; the others hold her down and Marty kills her, and the sun rises once the
+    pot is reburied. The radio then reports that a rare stellar cloud had blocked the sun, and they swear never to tell
+    anyone, though they may have killed her for nothing.
+2002/the-executions-of-grady-finch:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Executions of Grady Finch”
+    url: https://twilightzone.fandom.com/wiki/The_Executions_of_Grady_Finch
+  text: Acquitted at his new trial, Grady privately admits to his lawyer that he did commit the murder, sure now that he
+    cannot be killed. As he walks out to his fans, a statue being hoisted above him falls and crushes him; it is the woman
+    from his visions, Nemesis, goddess of vengeance.
+2002/the-monsters-are-on-maple-street:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Monsters Are on Maple Street”
+    url: https://twilightzone.fandom.com/wiki/The_Monsters_Are_on_Maple_Street
+  text: The mob storms the newcomers' house. Watching on hidden cameras from a van, soldiers reveal that the government
+    cut the power as an experiment in how people behave in a crisis; every neighbourhood tested has reacted the same way,
+    and this one took only five hours.
+2002/the-path:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Path”
+    url: https://twilightzone.fandom.com/wiki/The_Path
+  text: Ali has come to depend on the fortune teller Kamayo for every decision. Searching for him one morning, she calls
+    to him from across the street; he turns towards her, steps out and is killed by a car, leaving her lost without him.
+2002/the-pharaohs-curse:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Pharaoh's Curse”
+    url: https://twilightzone.fandom.com/wiki/The_Pharaoh's_Curse
+  text: During the Pharaoh's Curse illusion the magician Harry and his protégé Mario switch bodies. Harry reveals he is
+    Cagliostro himself, who takes a young host each generation; he leaves with Shannon in Mario's young body, and Mario
+    is left in Harry's dying one.
+2002/the-pool-guy:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “The Pool Guy”
+    url: https://twilightzone.fandom.com/wiki/The_Pool_Guy
+  text: 'Richie is shot once more by the man from his dreams and never wakes, because he was never awake: he is a convicted
+    murderer in a laboratory experiment that makes him dream of being shot by his victim again and again, offered as an
+    answer to crowded prisons. A technician says he is getting off easy.'
+2002/upgrade:
+  sources:
+  - title: Twilight Zone Wiki (fan wiki), “Upgrade”
+    url: https://twilightzone.fandom.com/wiki/Upgrade
+  text: Annie's wished-for family plans to send her away, and she finds herself replaced by a smiling new Annie with no
+    memory of her old life. The family turns out to be characters in a computer game a little girl is playing, and upgrading.
 2019/8:
   sources:
   - author: Ryan Britt
