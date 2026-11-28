@@ -17,7 +17,8 @@ const PHYSICAL_RELEASE = /vhs|laserdisc|dvd|blu-ray|hd dvd|4k|ced|betamax/i;
 const HOME_VIDEO_OF: Record<string, string> = { 'series/1959': HOME_VIDEO_GROUPS[0], 'films/night-gallery': HOME_VIDEO_GROUPS[1], 'films/twilight-zone-the-movie': HOME_VIDEO_GROUPS[2], 'series/1985': HOME_VIDEO_GROUPS[3], 'series/2002': HOME_VIDEO_GROUPS[4], 'series/2019': HOME_VIDEO_GROUPS[5] };
 
 // A show named in brackets after a title loses its own brackets, so no title reads "Back to the Nursery (Muppet Babies
-// (1984))": it reads "Back to the Nursery (Muppet Babies, 1984)". A title that already names its show is left as it is.
+// (1984))": it reads "Back to the Nursery (Muppet Babies, 1984)". A title that already names its show is left as it is; one that
+// already ends in brackets names its show after a colon.
 const unnest = (s: string) => s.replace(/\s*\(([^()]*)\)/g, ', $1');
 
 export interface Entry {
@@ -169,7 +170,7 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
     switch (col) {
       case 'series': return base(col, r.id, `${d.title} (${d.years})`, { sort: String(d.order).padStart(3, '0'), meta: meta(d.network, d.host && `host ${d.host}`, `${d.seasons} seasons`), desc: d.summary, watch: watchShort(watchFor({ series: r.id }).w) });
       case 'episodes': return base(col, r.id, d.title, { meta: meta(`${d.series} series, ${episodeNumber(d)}`, yearOf(d.air_date), d.writers.length ? `written by ${d.writers.slice(0, 2).join(', ')}` : undefined), desc: d.synopsis });
-      case 'films': return base(col, r.id, d.parent_series && !d.title.toLowerCase().includes(d.parent_series.toLowerCase()) ? `${d.title} (${unnest(d.parent_series)})` : d.title, { sort: sortKey(d.title), facets: filmFacets(r.id, d), meta: meta(yearOf(d.release_date), d.kind !== 'film' && human(d.kind), d.directors.length ? `dir. ${d.directors.slice(0, 2).join(', ')}` : undefined), desc: d.summary, watch: d.kind === 'tv-series' && !d.parent_series ? watchShort(watchFor({ slug: tv.showByRecord(r.id)?.slug ?? `film-${r.id}` }).w) : undefined });
+      case 'films': return base(col, r.id, d.parent_series && !d.title.toLowerCase().includes(d.parent_series.toLowerCase()) ? (/\)$/.test(d.title) ? `${d.title}: ${unnest(d.parent_series)}` : `${d.title} (${unnest(d.parent_series)})`) : d.title, { sort: sortKey(d.title), facets: filmFacets(r.id, d), meta: meta(yearOf(d.release_date), d.kind !== 'film' && human(d.kind), d.directors.length ? `dir. ${d.directors.slice(0, 2).join(', ')}` : undefined), desc: d.summary, watch: d.kind === 'tv-series' && !d.parent_series ? watchShort(watchFor({ slug: tv.showByRecord(r.id)?.slug ?? `film-${r.id}` }).w) : undefined });
       case 'connections': {
         const t = `${titleOf(d.from)} → ${titleOf(d.to)}`;
         return base(col, r.id, t, { sort: sortKey(titleOf(d.from)), href: hrefOf(d.from), meta: meta(CONNECTION_LABELS[d.kind], CONFIDENCE_LABELS[d.confidence]), desc: d.summary ?? d.evidence });
