@@ -19,8 +19,8 @@ Visitors can now:
 - Find the site's sourcing policy at /policy/.
 
 **Known not to work yet:** the 2002 series, 88 episodes of the 1985 series and three of the 2019 series have no ending
-yet, because no published review tells it. Posts holds the podcast episodes until the first feed run after this change adds the other sites' posts. 32 Easter eggs in
-the 2019 series are written but wait on Adam's go-ahead, so Easter eggs shows one entry today.
+yet, because no published review tells it. Posts holds the podcast episodes until the first feed run after this change adds the other sites' posts. (Later the same day:
+Adam published the 32 Easter eggs in the 2019 series, so Easter eggs now lists 11 works with 33 links.)
 
 ## 2026-11-28 — Group pages with toggles, and a table made for each category
 
