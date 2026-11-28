@@ -131,7 +131,7 @@ async function worker() {
             try { const s2 = listSummary(await wikitext(lt), d.title); if (s2) { paras = [s2]; out.wiki = `https://en.wikipedia.org/wiki/${encodeURIComponent(lt.replace(/ /g, '_'))}`; } } catch {}
           }
         } else {
-          const sec = section(w, anchor ? (h) => norm(h) === norm(anchor) : (h) => /^(plot|plot summary|synopsis|summary|story|opening narration|plot and narration)$/i.test(h.trim()))
+          const sec = section(w, anchor ? (h) => norm(h) === norm(anchor) : (h) => /^(plot|plot summary|synopsis|summary|story|plot and narration)$/i.test(h.trim()))
             ?? (anchor ? undefined : section(w, (h) => /plot|synopsis/i.test(h)));
           if (sec) paras = plain(sec).filter((p) => !/^(Opening|Closing) narration/i.test(p));
         }
