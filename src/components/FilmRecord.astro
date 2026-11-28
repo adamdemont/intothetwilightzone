@@ -19,6 +19,7 @@ import { formatDate, personUrl, resolveRef, CONNECTION_LABELS, CONFIDENCE_LABELS
 import { tv, explorerEntries } from '../lib/television';
 import ThemeList from './ThemeList.astro';
 import MoreToExplore from './MoreToExplore.astro';
+import EpisodeExtras from './fan/EpisodeExtras.astro';
 import { filmHref } from '../lib/television';
 import { segmentThemes, inheritedThemes, topThemes, ordered } from '../lib/themes';
 import { assess, TIER_LABEL } from '../lib/assessments';
@@ -145,6 +146,7 @@ const watch = WATCHABLE.has(d.kind) && !(d.tags ?? []).includes('radio-only') &&
       {a && <p class="small muted">{TIER_LABEL[a.tier]}: {a.tier_reason}{a.source_url && <> <a href={a.source_url} rel="noopener" title={a.source_title}>{shortSource({ title: a.source_title, url: a.source_url })}</a></>}</p>}
     </aside>
   )}
+  <EpisodeExtras id={`films/${f.id}`} />
   <slot />
   {entries.length > 0 && (
     <section>

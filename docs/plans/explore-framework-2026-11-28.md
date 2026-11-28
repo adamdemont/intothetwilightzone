@@ -159,10 +159,12 @@ Found while building (Adam to confirm): two more kinds the existing records need
   today). Without it they would have to be called "Inspired by", which they are not.
 - **Fellow anthologies:** anthology series in the same tradition with a sourced tie, stated on each page (26).
 
-Today's counts by kind: About the show 411, References 365, Lyric mentions 96, Parodies 66, Inspired by 65, Homages
-54, Compared to 50, Samples 41, Fellow anthologies 26, Tributes 20, Adaptations 17, Covers 9, In everyday language 9,
-Remakes 8, Fan fiction 6, Named after 3, Fan films 1, Fan audio dramas 1, Fan edits 1, Supercuts 1. Quotations, Easter
-eggs, Fan art and In their own words have no records yet: the Legacy research round fills them.
+Counts by kind once step 6 is built (public site): About the show 411, References 365, Lyric mentions 96, Parodies
+66, Inspired by 60, Homages 54, Compared to 50, Samples 41, In their own words 34, Fellow anthologies 26, Tributes 20,
+Adaptations 17, Covers 9, In everyday language 9, Remakes 8, Fan fiction 6, Fan art 5, Named after 3, Quotations 2,
+Easter eggs 1, Fan films 1, Fan audio dramas 1, Fan edits 1, Supercuts 1. Another 32 Easter eggs (in the 2019 series,
+from TV Guide's, GameSpot's and MeTV's published lists) are written and sourced, and wait on Adam's include (Waiting on
+Adam).
 "In other shows" stops being a kind: it is a place, so those rows take Category = Television. Fan-made games are in
 Play only. The connection schema's `kind` gains the new values; the existing 583 connections keep theirs.
 
@@ -181,9 +183,17 @@ On every episode, film and record page, after the facts:
 
 ## 7. Spoilers and the reveal
 
-- Every sentence that gives away an ending is marked in the data and hidden until clicked: all 329 episodes (1959,
-  1985, 2002, 2019) and Twilight Zone: The Movie. 31 endings are written today (data/fan/endings.yaml); the rest are
-  written from each episode's sources.
+- Every sentence that gives away an ending is marked in the data and hidden until clicked, on episode and movie pages,
+  the twists paths and the quiz. Endings are in our own words and each cites the named, published sources it was
+  written from (Adam, 19:34: a fan wiki only as a second source; an episode with no such source is left out and listed).
+- **Built (2026-11-28):** 196 endings in data/fan/endings.yaml. 1959 series: all 156, from each episode's Wikipedia
+  plot and its review on The Twilight Zone Vortex. 1985 series: 22, from Wikipedia. 2019 series: 17, from Den of Geek's
+  reviews (and Wikipedia where its plot reaches the end). Twilight Zone: The Movie: all four segments. While checking,
+  8 of the 31 endings written before this plan said more than their sources do; they were rewritten to match.
+- **Left out, no published source tells the ending:** all 43 episodes of the 2002 series (Wikipedia gives a one-line
+  teaser; only the Twilight Zone fan wiki tells the endings); 88 episodes of the 1985 series (the same teaser-only
+  list); and three of the 2019 series: "Six Degrees of Freedom" (no Den of Geek review), "Downtime" and "Among the
+  Untrodden" (the reviews don't state the twist). These pages show no spoiler panel.
 - **Reveal:** the hidden text sits behind a dark panel; on click the panel opens like a door onto a starfield and the
   text fades in, under a second. Original to this site, nothing taken from the shows' title designs. With reduced
   motion: a plain fade. The same reveal, at about half a second, shows the answer in the Trivia quiz.
@@ -246,6 +256,21 @@ Each version keeps the search box and the ways in.
 13. Sources' Feeds table is built from every link the site cites (1,063 sites today). Podcasts, website records and
     organizations give 3 kinds and the known feeds; the rest show "Not yet classified" until the Sources step.
 
+14. Sources: every one of the 1,063 cited sites was read for its name, kind, owner and feeds (a research run on
+    GitHub, then a site-by-site pass by hand) into data/sources/sites.yaml. Kinds beyond the plan's twelve were
+    needed so none is mislabelled (Store, Publisher, Broadcaster, Museum, Streaming service, Podcast host and others).
+    One site is still "Not yet classified".
+15. Official in Sources means a Paramount host (cbs.com, paramount.com, paramountplus.com, paramountglobalcontent.com).
+16. A Blogger site whose home page turned the reader away is given Blogger's standard feed address.
+17. Posts: the refresh commits data/sources/posts.json to main every 6 hours (no setup on Adam's side).
+18. "If you liked this" and "Watch next" are replaced by More to explore; "Draws on" is folded into Branches.
+19. Fan art in Legacy is the unofficial works on Artwork's art and illustration shelf.
+20. Three connections were re-kinded to the new kinds: Keith Olbermann's Special Comment and The Dead Zone's
+    "Unreasonable Doubt" are Quotations; Fallout 76's "Time Enough at Last" note is an Easter egg.
+21. Easter eggs in the 2019 series come from three published lists (TV Guide, Amanda Bell, 2019; GameSpot; MeTV),
+    one connection per episode pair, each citing the lists that name it.
+22. Endings: the sourcing outcome in section 7, including which episodes have none.
+
 1. Record pages keep their addresses; only category and shelf pages move or go.
 2. People sort by surname (Serling, Rod); characters, organizations and everything else by name as written.
 3. Events default to date order, since order is the point there.
@@ -262,7 +287,10 @@ Each version keeps the search box and the ways in.
   the feeds give (articles, podcast episodes, videos) with a Type column; endings are written in our own words and
   cite a named published review or guide (a fan wiki only as a second source; an episode with no source is left out
   and listed); no step needs a preview first: each ships when all checks pass ("None. Go."). Nothing waits on Adam.
-
+- Include the 32 Easter egg links in the 2019 series (written and sourced; they show in the preview build only until
+  Adam's include is in data/review/decisions.json).
+- Whether the Twilight Zone fan wiki may be the main source for the 2002 series' endings (and the 1985 teaser-only
+  ones), each checked against the episode; under the rule as it stands they stay out.
 
 ## Found, for later
 
@@ -270,3 +298,5 @@ Each version keeps the search box and the ways in.
   they link to. Tagging them directly is a research round.
 - A "Collectors" count on Collect (how many members have each item) once My Zone has enough members.
 - One Legacy entry shows its address instead of a title (the Alan Wake "Night Springs" connection).
+- The endings research reads a 1985 episode's teaser from its season list only when the titles match exactly; about
+  60 segment titles differ in punctuation. The teasers rarely tell an ending, so nothing is lost today.

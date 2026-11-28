@@ -637,7 +637,7 @@ export { SERIES_LABEL };
 
 const CONN_SUB = {
   'official-adaptation': 'adaptations-remakes', remake: 'adaptations-remakes', 'inspired-by': 'inspired-by', compared: 'compared',
-  homage: 'homages', parody: 'parodies', reference: 'references', 'lyric-mention': 'references',
+  homage: 'homages', parody: 'parodies', reference: 'references', 'lyric-mention': 'references', quotation: 'references', 'easter-egg': 'references',
 };
 /** A real place's subcategory, from its kind. */
 const LOC_SUB = {

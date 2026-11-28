@@ -99,13 +99,21 @@ import { SERIES_LABEL } from '../lib/fan';
         if (b.textContent === q.answer) b.dataset.result = 'right';
         else if (b.textContent === o) b.dataset.result = 'wrong';
       }
+      // The answer appears with the site's reveal, the fast version (public/fan.css .reveal).
       const fb = $('quiz-feedback');
-      fb.replaceChildren(
+      const stars = Object.assign(document.createElement('span'), { className: 'reveal-stars' });
+      stars.setAttribute('aria-hidden', 'true');
+      const txt = Object.assign(document.createElement('span'), { className: 'reveal-text' });
+      txt.append(
         document.createTextNode(right ? 'Correct. ' : `Not quite: the answer is ${q.answer}. `),
         document.createTextNode('See it with its sources on the page for '),
         Object.assign(document.createElement('a'), { href: `/episodes/${q.ep.id}/`, textContent: q.ep.t }),
         document.createTextNode('.'),
       );
+      fb.classList.remove('play');
+      void fb.offsetWidth; // restart the animation for each answer
+      fb.classList.add('reveal', 'fast', 'play');
+      fb.replaceChildren(stars, txt);
       $('quiz-progress').textContent = `Question ${at + 1} of ${round.length} · Score ${score}`;
       const next = $('quiz-next') as HTMLButtonElement;
       next.textContent = at + 1 < round.length ? 'Next question' : 'See your score';
@@ -117,6 +125,7 @@ import { SERIES_LABEL } from '../lib/fan';
       $('quiz-progress').textContent = 'Round over';
       $('quiz-q').textContent = `You scored ${score} out of ${round.length}.`;
       $('quiz-options').replaceChildren();
+      $('quiz-feedback').classList.remove('play');
       $('quiz-feedback').textContent = score === round.length ? 'A perfect round. Rod Serling would approve.' : 'Start a new round for ten more questions.';
       ($('quiz-next') as HTMLButtonElement).hidden = true;
       $('quiz-q').focus();

@@ -203,7 +203,7 @@ CONF_TEXT = {"confirmed-by-creator": "the makers have said so", "documented": "a
              "fan-noted": "only fans have pointed it out; no source confirms it"}
 KIND_VERB = {"official-adaptation": "an official adaptation of", "remake": "a remake of", "inspired-by": "inspired by", "compared": "often compared with",
              "homage": "an homage to", "parody": "a parody of", "reference": "a reference to",
-             "lyric-mention": "a lyric mention of"}
+             "lyric-mention": "a lyric mention of", "quotation": "a quotation of", "easter-egg": "an Easter egg for"}
 
 
 def fan_rec(kind: str, summ: str, res: dict):
@@ -212,7 +212,7 @@ def fan_rec(kind: str, summ: str, res: dict):
         return ("include", "Shown as a comparison, not an influence: critics or fans compare it with the episode, and the evidence says what is known.")
     if res:
         return None
-    if kind in ("parody", "homage", "reference", "lyric-mention") and (not summ or len(summ) < 30 or " is a reference to " in summ or " is an homage to " in summ or " is a parody of " in summ):
+    if kind in ("parody", "homage", "reference", "lyric-mention", "quotation", "easter-egg") and (not summ or len(summ) < 30 or " is a reference to " in summ or " is an homage to " in summ or " is a parody of " in summ):
         return ("maybe", "Fan sources record it as a deliberate nod to the episode, but nobody has described what the nod is; check the scene before including.")
     if not summ or len(summ) < 30:
         return None
@@ -220,7 +220,7 @@ def fan_rec(kind: str, summ: str, res: dict):
         return ("maybe", "Only a critic's or list-writer's comparison supports it, not the makers. Include as a labelled resemblance if you like the comparison.")
     if kind in ("parody", "homage"):
         return ("include", "An explicit on-screen spoof or homage. Fan episode guides record it rather than the press, but anyone can confirm it by watching.")
-    if kind in ("reference", "lyric-mention"):
+    if kind in ("reference", "lyric-mention", "quotation", "easter-egg"):
         return ("maybe", "A passing mention of the show, recorded by fan sources. Keep if you want the Influence section to show how far the name travelled.")
     return None
 
@@ -741,7 +741,8 @@ ESSAY_SUB = {"journal-article": "Journal articles", "essay": "Essays", "book-cha
 REVIEW_SUB = {"contemporary": "Reviews: at release", "retrospective": "Reviews: retrospective", "ranking": "Rankings and best-of lists",
               "awards-citation": "Awards citations"}
 CONN_SUB = {"official-adaptation": "Official adaptations", "remake": "Remakes", "inspired-by": "Inspired by an episode",
-            "homage": "Homages", "parody": "Parodies", "reference": "References", "lyric-mention": "Lyric mentions"}
+            "homage": "Homages", "parody": "Parodies", "reference": "References", "lyric-mention": "Lyric mentions",
+            "quotation": "Quotations", "easter-egg": "Easter eggs"}
 
 
 def display_title(col: str, rid: str, d: dict) -> str:

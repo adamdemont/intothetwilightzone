@@ -3,7 +3,7 @@
 import type { APIRoute } from 'astro';
 import { groupTables } from '../../../lib/group-table';
 
-const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const esc = (s: unknown) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 export const GET: APIRoute = async () => {
   const t = (await groupTables()).get('sources/feeds')!;
   const rows = t.rows.filter((r) => r.l.feed).sort((a, b) => a.s.localeCompare(b.s));

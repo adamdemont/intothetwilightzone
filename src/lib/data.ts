@@ -18,6 +18,8 @@ export const CONNECTION_LABELS: Record<string, string> = {
   parody: 'Parody',
   reference: 'Reference',
   'lyric-mention': 'Lyric mention',
+  quotation: 'Quotation',
+  'easter-egg': 'Easter egg',
 };
 
 /** The medium a connected work belongs to, for grouping legacy lists: from resolveRef's `kind`. */
@@ -46,6 +48,8 @@ export const CONNECTION_VERBS: Record<string, string> = {
   parody: 'Parody of',
   reference: 'Refers to',
   'lyric-mention': 'Names',
+  quotation: 'Quotes',
+  'easter-egg': 'Easter egg for',
 };
 
 export const CONFIDENCE_LABELS: Record<string, string> = {

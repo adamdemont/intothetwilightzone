@@ -23,7 +23,10 @@ let sitesCache: Record<string, Site> | undefined;
 export function loadSites(): Record<string, Site> {
   if (sitesCache) return sitesCache;
   const f = resolve(process.cwd(), 'data/sources/sites.yaml');
-  return (sitesCache = existsSync(f) ? parseYaml(readFileSync(f, 'utf8')) ?? {} : {});
+  const raw: Record<string, Site> = existsSync(f) ? parseYaml(readFileSync(f, 'utf8')) ?? {} : {};
+  // A name such as 06880 reads as a number: every text field is text.
+  for (const s of Object.values(raw)) for (const k of ['name', 'url', 'kind', 'owner', 'feed', 'tz_feed', 'note'] as const) if (s[k] != null) s[k] = String(s[k]);
+  return (sitesCache = raw);
 }
 export function loadPosts(): Post[] {
   const f = resolve(process.cwd(), 'data/sources/posts.json');
@@ -95,7 +98,7 @@ const EDITION_RE: [RegExp, string][] = [[/\b4k\b|ultra hd/i, '4K'], [/blu-?ray/i
 const LEGACY_CAT_OF: Record<string, string> = { episodes: 'Television', series: 'Television', television: 'Television', films: 'Movies', songs: 'Music', radio: 'Radio', podcasts: 'Podcasts', books: 'Books', comics: 'Comics', magazines: 'Magazines', essays: 'Essays', works: 'Other' };
 const targetKey = (e: Entry) => { const m = e.href?.match(/^\/(\w+)\/([^/#]+)/); return m ? `${m[1]}/${m[2]}` : e.key; };
 /** The 22 kinds of link (plan section 5), from the connection's own kind. */
-const LINK_KIND: Record<string, string> = { 'official-adaptation': 'Adaptations', remake: 'Remakes', homage: 'Homages', parody: 'Parodies', reference: 'References', 'lyric-mention': 'Lyric mentions', 'inspired-by': 'Inspired by', compared: 'Compared to' };
+const LINK_KIND: Record<string, string> = { 'official-adaptation': 'Adaptations', remake: 'Remakes', homage: 'Homages', parody: 'Parodies', reference: 'References', 'lyric-mention': 'Lyric mentions', quotation: 'Quotations', 'easter-egg': 'Easter eggs', 'inspired-by': 'Inspired by', compared: 'Compared to' };
 const EVIDENCE: Record<string, string> = { 'confirmed-by-creator': 'Confirmed by its makers', documented: 'Documented', 'fan-noted': 'Noted by fans' };
 const EVIDENCE_RANK: Record<string, number> = { 'Confirmed by its makers': 3, Documented: 2, 'Noted by fans': 1 };
 
@@ -502,7 +505,7 @@ export async function groupTables(): Promise<Map<string, Table>> {
       lectures: { academic: 'About the show', classroom: 'About the show' },
       movies: { documentaries: 'About the show' },
       stage: { 'episode-stagings': 'Adaptations', 'live-readings': 'Adaptations', 'the-play': 'Adaptations' },
-      artwork: { 'art-illustration': 'Inspired by' },
+      artwork: { 'art-illustration': 'Fan art' },
       music: { 'music-videos': 'References' },
     };
     for (const slug of LEGACY_FROM) {
@@ -520,6 +523,15 @@ export async function groupTables(): Promise<Map<string, Table>> {
           : s.slug === 'songs-mention' ? (d.tz_connection === 'lyric-mention' ? 'Lyric mentions' : d.tz_connection === 'unclassified' ? 'Lyric mentions' : 'In everyday language') : kind;
         add(e, e.key, kind, { ev: slug === 'music' && d.tz_connection === 'unclassified' ? 'Not yet checked' : undefined });
       }
+    }
+    // In their own words: what the people the show inspired have said about it, each quote a row of its own (from
+    // the quotes records, each with its source).
+    for (const [k, r] of R) if (r.col === 'quotes' && !r.data.duplicate_of) {
+      const q = r.data; const eps = list(q.episodes).map((x) => epTitle(x)).filter(Boolean) as string[];
+      const t = `“${clip(q.text, 90)?.replace(/[“”"]/g, '')}”`;
+      b.add({ key: k, title: t, href: `/quotes/${r.id}/`, sort: sortKey(`${q.person} ${q.text}`), why: q.context },
+        { v: { kind: 'In their own words', cat: 'People', to: eps.length ? eps : 'The Twilight Zone', maker: q.person, ev: 'Documented' },
+          o: { year: yearIn(q.date), to: sortKey(eps[0] ?? 'The Twilight Zone'), ev: EVIDENCE_RANK.Documented } });
     }
     finish('legacy', 'Legacy', 'works it inspired', b, [
       { key: 'kind', label: 'Kind of link', filter: true }, { key: 'cat', label: 'Category', filter: true, narrow: true }, { key: 'to', label: 'Draws on', filter: true, sort: 'text' },
