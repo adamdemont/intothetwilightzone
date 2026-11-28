@@ -205,7 +205,7 @@ checked against the episode's synopsis before it ships:
 10. The Obsolete Man: "This page has been declared obsolete."
 Each version keeps the search box and the ways in.
 
-## Steps (one pull request each; a clickable preview of 1 to 3 goes to Adam first)
+## Steps (one pull request each; a clickable preview of 1 to 3 went to Adam first; 4 to 6 ship when checks pass)
 
 1. Group pages with toggles, the category tables in their new places, the menu, removal of category, shelf and
    redirect pages; the 404 page.
@@ -258,6 +258,10 @@ Each version keeps the search box and the ways in.
 
 - Approved by Adam 2026-11-28 19:31 UTC ("approved"): the preview, including the 22 Legacy kinds plus About the
   show and Fellow anthologies, and the ten 404 lines.
+- Adam's answers, 2026-11-28 19:34 UTC: Posts keeps every post with no age limit; Posts carries every content type
+  the feeds give (articles, podcast episodes, videos) with a Type column; endings are written in our own words and
+  cite a named published review or guide (a fan wiki only as a second source; an episode with no source is left out
+  and listed); no step needs a preview first: each ships when all checks pass ("None. Go."). Nothing waits on Adam.
 
 
 ## Found, for later
