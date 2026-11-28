@@ -1,0 +1,56 @@
+name: Source posts
+
+# Every 6 hours (Adam, 2026-11-28: "Every 6 hours, no setup"): reads every podcast feed (scripts/podcast-feeds.mjs)
+# and every other feed in Sources (scripts/source-posts.mjs), checks that the site still builds with them, and
+# commits the two data files to main when they changed. Cloudflare Pages then publishes the site with the new posts.
+# Only facts are kept: headline, link, date, author and type (link-only rule). Nothing is ever dropped.
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-posts
+  cancel-in-progress: false
+
+jobs:
+  posts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Read the podcast feeds
+        run: node scripts/podcast-feeds.mjs --write
+      - name: Read the other feeds
+        run: node scripts/source-posts.mjs --write
+      - name: Nothing to publish?
+        id: diff
+        run: |
+          git add data/podcasts/episodes.json data/sources/posts.json
+          if git diff --cached --quiet; then echo "changed=no" >> "$GITHUB_OUTPUT"; else echo "changed=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: Check the site still builds with them
+        if: steps.diff.outputs.changed == 'yes'
+        run: npm run check:data && npm run build
+      - name: Commit to main
+        if: steps.diff.outputs.changed == 'yes'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Posts and podcast episodes: feeds read $(date -u '+%F %H:%M') UTC"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
