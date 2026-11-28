@@ -1,30 +1,48 @@
 ---
-// Sources, the last toggle of Discover (plan section 4): two views, Feeds (every site this one cites, with its feed)
-// and Posts (the latest posts from every feed, headlines and links only). The Feeds table is built from every source
-// link on the site; the Posts reader and the feed research are the plan's Sources step.
+// Sources, the last toggle of Discover (plan section 4): two views, each at its own address. Feeds
+// (/discover/sources/): every site this one cites and every podcast, with its feed, and a download of the feeds as an
+// OPML file for any feed reader. Posts (/discover/sources/posts/): every post those feeds have given, newest first,
+// headline, source, author, date and type only, each linking to the original (scripts/source-posts.mjs, every 6 hours).
 import GroupTable from './GroupTable.astro';
-interface Props { intro: string }
+import { groupTables } from '../lib/group-table';
+interface Props { intro: string; view?: 'feeds' | 'posts' }
 const { intro } = Astro.props;
+const view = Astro.props.view ?? 'feeds';
+const tables = await groupTables();
+const nFeeds = tables.get('sources/feeds')!.rows.filter((r) => r.l.feed).length;
+const fmt = (n: number) => n.toLocaleString('en-US');
 ---
-<div class="sub-toggles" role="tablist" aria-label="Sources: feeds or posts" data-tabs hidden>
-  <button type="button" role="tab" id="tab-feeds" aria-controls="feeds" aria-selected="true">Feeds</button>
-  <button type="button" role="tab" id="tab-posts" aria-controls="posts" aria-selected="false" tabindex="-1">Posts</button>
-</div>
-<div id="feeds" role="tabpanel" aria-labelledby="tab-feeds">
-  <GroupTable table="sources/feeds" heading="Sources"><p class="toggle-intro">{intro}</p></GroupTable>
-</div>
-<div id="posts" role="tabpanel" aria-labelledby="tab-posts" hidden>
-  <h2>Posts</h2>
-  <p class="toggle-intro">The newest posts from every feed in Feeds, newest first: the headline, the source, the author and the date, each linking to the original.</p>
-  <p class="notice">Not built yet. This is the plan's Sources step, which comes after this preview.</p>
-</div>
+<nav class="sub-toggles" aria-label="Sources: feeds or posts">
+  <a href="/discover/sources/" aria-current={view === 'feeds' ? 'page' : undefined}>Feeds</a>
+  <a href="/discover/sources/posts/" aria-current={view === 'posts' ? 'page' : undefined}>Posts</a>
+</nav>
+{view === 'feeds' ? (
+  <GroupTable table="sources/feeds" heading="Feeds">
+    <p class="toggle-intro">{intro}</p>
+    <p class="gt-export"><a class="btn" href="/discover/sources/feeds.opml" download="intothetwilightzone-feeds.opml" data-opml>Download for your feed reader</a> <span class="small muted" data-opml-note>All {fmt(nFeeds)} feeds as one OPML file, the format Feedly, Inoreader, NetNewsWire and most readers import. Filter the table first to download only those feeds.</span></p>
+  </GroupTable>
+) : (
+  <GroupTable table="sources/posts" heading="Posts">
+    <p class="toggle-intro">The newest posts from every feed in Feeds, newest first: the headline, the source, the author and the date, each linking to the original. Read every 6 hours; nothing is ever taken down.</p>
+  </GroupTable>
+)}
 <script is:inline>
   (() => {
-    const bar = document.querySelector('.sub-toggles[data-tabs]'); if (!bar) return;
-    bar.hidden = false;
-    const tabs = [...bar.querySelectorAll('[role=tab]')];
-    const pick = (t) => { for (const x of tabs) { const on = x === t; x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; } };
-    bar.addEventListener('click', (e) => { const t = e.target.closest('[role=tab]'); if (t) pick(t); });
-    bar.addEventListener('keydown', (e) => { const i = tabs.indexOf(document.activeElement); if (i < 0 || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return; const t = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; t.focus(); pick(t); });
+    // With a search or filter in use, the download holds only the feeds the table shows.
+    const a = document.querySelector('[data-opml]'); if (!a) return;
+    const section = a.closest('.group-table');
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    a.addEventListener('click', (ev) => {
+      if (!location.search || !section?.gtHits) return; // the whole list: the file as published
+      ev.preventDefault();
+      section.gtHits().then((hits) => {
+        const rows = hits.filter((r) => r.l.feed);
+        const body = rows.map((r) => `    <outline type="rss" text="${esc(r.t)}" title="${esc(r.t)}" xmlUrl="${esc(r.l.feed[1])}"${r.h && r.x ? ` htmlUrl="${esc(r.h)}"` : ''}/>`).join('\n');
+        const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0">\n  <head>\n    <title>IntoTheTwilightZone.com sources (filtered)</title>\n    <dateCreated>${new Date().toUTCString()}</dateCreated>\n  </head>\n  <body>\n${body}\n  </body>\n</opml>\n`;
+        const url = URL.createObjectURL(new Blob([xml], { type: 'text/x-opml' }));
+        const tmp = document.createElement('a'); tmp.href = url; tmp.download = 'intothetwilightzone-feeds.opml'; document.body.appendChild(tmp); tmp.click(); tmp.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+    });
   })();
 </script>

@@ -216,12 +216,10 @@ B and D, read from each podcast's own RSS feed, plus each single episode on shel
 
 ## Waiting on Adam
 - (plan and Q1 to Q9 approved as suggested, 2026-11-24 03:12 UTC)
-- **How the weekly refresh reaches the site (Q8).** The weekly job reads every feed each Monday and keeps the result
-  as a run artifact; a podcast pull request commits the refreshed list to its own branch. Publishing the weekly
-  refresh on its own needs one of: (a) let the job commit the list straight to main after it passes the data check
-  and the build (suggested: it only ever touches data/podcasts/episodes.json); (b) turn on "Allow GitHub Actions to
-  create and approve pull requests" in the repository's Actions settings so it opens a pull request instead; or
-  (c) a Claude thread refreshes it weekly. Until then a podcast change picks up new episodes.
+- **How the refresh reaches the site (Q8): settled 2026-11-28.** Adam chose "Every 6 hours, no setup" for Sources'
+  Posts reader (docs/plans/explore-framework-2026-11-28.md), which is option (a): .github/workflows/source-posts.yml
+  reads every podcast feed and every other feed four times a day and commits the data files straight to main after the
+  data check and the build pass. The weekly Monday run is retired.
 - A commit made by the feed job starts the Checks workflow in "action required" state (GitHub asks the owner to
   approve runs triggered by the Actions bot). Nothing is blocked: the next commit by a person runs the checks.
 

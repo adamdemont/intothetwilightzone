@@ -261,7 +261,7 @@ const connections = defineCollection({
   schema: z.object({
     from: ref,
     to: ref,
-    kind: z.enum(['official-adaptation', 'remake', 'inspired-by', 'compared', 'homage', 'parody', 'reference', 'lyric-mention']),
+    kind: z.enum(['official-adaptation', 'remake', 'inspired-by', 'compared', 'homage', 'parody', 'reference', 'lyric-mention', 'quotation', 'easter-egg']),
     confidence: z.enum(['confirmed-by-creator', 'documented', 'fan-noted']),
     summary: z.string().optional(),
     evidence: z.string().optional(),

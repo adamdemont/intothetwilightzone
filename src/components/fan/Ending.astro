@@ -1,11 +1,19 @@
 ---
-// A hidden ending. Closed by default; the visitor opens it or switches spoilers on site-wide.
-interface Props { text?: string; label?: string }
-const { text, label = 'Reveal how it ends' } = Astro.props;
+// A hidden ending (plan section 7). Closed by default; the visitor opens it (it opens like a door onto a starfield,
+// public/fan.css .reveal) or switches spoilers on site-wide. Written in our own words, with its sources.
+import type { Ending } from '../../lib/fan';
+interface Props { ending?: Ending; label?: string }
+const { ending, label = 'Reveal how it ends' } = Astro.props;
 ---
-{text && (
+{ending && (
   <details class="spoiler" data-pagefind-ignore>
     <summary><span class="spoiler-label">{label}</span> <span class="small muted">(spoiler)</span></summary>
-    <p>{text}</p>
+    <div class="reveal">
+      <span class="reveal-stars" aria-hidden="true"></span>
+      <div class="reveal-text">
+        <p>{ending.text}</p>
+        {ending.sources.length > 0 && <p class="small muted ending-src">In our own words, from {ending.sources.map((s, i) => <>{i > 0 && (i === ending.sources.length - 1 ? ' and ' : ', ')}{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.author && ` (${s.author})`}</>)}.</p>}
+      </div>
+    </div>
   </details>
 )}

@@ -6,17 +6,15 @@ name: Podcast feeds
 # - On a pull request from this repository that touches podcasts, the refreshed file is committed back to that
 #   pull request's own branch, so it is reviewed and checked with the change. (A commit made by this job does not
 #   start the job again.)
-# - Every Monday (and on demand) it reads the feeds and keeps the refreshed file as a run artifact. Publishing that
-#   weekly refresh to the site needs Adam's choice of how it reaches main (plan, "Waiting on Adam"); until then a
-#   podcast pull request picks up the new episodes.
+# - On demand it reads the feeds and keeps the refreshed file as a run artifact.
+# - The site itself is refreshed every 6 hours by source-posts.yml, which reads these feeds and commits to main
+#   (Adam's choice, 2026-11-28).
 on:
   pull_request:
     paths:
       - 'scripts/podcast-feeds.mjs'
       - 'src/content/podcasts/**'
       - '.github/workflows/podcast-feeds.yml'
-  schedule:
-    - cron: '17 6 * * 1'
   workflow_dispatch:
 
 permissions:

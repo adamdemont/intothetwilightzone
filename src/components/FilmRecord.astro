@@ -18,6 +18,9 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { formatDate, personUrl, resolveRef, CONNECTION_LABELS, CONFIDENCE_LABELS } from '../lib/data';
 import { tv, explorerEntries } from '../lib/television';
 import ThemeList from './ThemeList.astro';
+import MoreToExplore from './MoreToExplore.astro';
+import EpisodeExtras from './fan/EpisodeExtras.astro';
+import { filmHref } from '../lib/television';
 import { segmentThemes, inheritedThemes, topThemes, ordered } from '../lib/themes';
 import { assess, TIER_LABEL } from '../lib/assessments';
 import { catalog, placesOf } from '../lib/catalog';
@@ -39,6 +42,11 @@ const ownThemes = ordered(segThemes.flat());
 const pointsTo = conns.map((c) => c.data.to).filter((t) => /^\d{4}\//.test(t));
 const inherited = ownThemes.length ? [] : await inheritedThemes(pointsTo);
 const fromSegs = entries.some((e) => e.themesFrom === 'segments');
+// More to explore: everyone credited (cast first, then writers, directors, composers, segment credits), its themes,
+// and how many later works point to it.
+const P = (l: string[] | undefined, r: string) => (l ?? []).map((n) => [n, r] as [string, string]);
+const moreWith = [...P(d.cast, 'Cast'), ...d.segments.flatMap((sg) => P(sg.cast, 'Cast')), ...P(d.presented_by, 'Host'), ...P(d.created_by, 'Creator'), ...P(d.writers, 'Writer'), ...d.segments.flatMap((sg) => P(sg.writers, 'Writer')), ...P(d.source_authors, 'Story'), ...P(d.directors, 'Director'), ...d.segments.flatMap((sg) => P(sg.directors, 'Director')), ...P(d.composer, 'Composer')];
+const laterN = (await getCollection('connections')).filter((c) => c.data.to === `films/${f.id}`).length;
 const TAGS: Record<string, string> = { 'anthology-family': 'Fellow anthology', 'tz-writers': 'Made by Twilight Zone writers', 'tz-makers': 'By Twilight Zone makers', 'fan-made': 'Fan-made', 'radio-only': 'Radio only', 'compared-by-critics': 'Compared by critics', 'cited-by-makers': 'Cited by its makers' };
 const tags = (d.tags ?? []).map((t: string) => TAGS[t]).filter(Boolean);
 const host = d.parent_series ? tv.showOf(f.id) : undefined;
@@ -138,6 +146,7 @@ const watch = WATCHABLE.has(d.kind) && !(d.tags ?? []).includes('radio-only') &&
       {a && <p class="small muted">{TIER_LABEL[a.tier]}: {a.tier_reason}{a.source_url && <> <a href={a.source_url} rel="noopener" title={a.source_title}>{shortSource({ title: a.source_title, url: a.source_url })}</a></>}</p>}
     </aside>
   )}
+  <EpisodeExtras id={`films/${f.id}`} />
   <slot />
   {entries.length > 0 && (
     <section>
@@ -146,6 +155,7 @@ const watch = WATCHABLE.has(d.kind) && !(d.tags ?? []).includes('radio-only') &&
     </section>
   )}
   <slot name="after" />
+  <MoreToExplore self={filmHref(f.id)} people={moreWith} themes={ownThemes.length ? ownThemes : inherited} after={laterN ? { n: laterN, href: `/legacy/?to=${encodeURIComponent(d.title).replace(/%20/g, '+')}` } : undefined} />
   <HistoryAndIntl history={d.history} intl={d.international_titles} releases={d.releases} historyTitle={d.kind === 'stage' ? 'Productions' : undefined} />
   {productions.length > 0 && (
     <section>

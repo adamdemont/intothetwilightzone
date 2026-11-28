@@ -16,7 +16,7 @@ export const UTILITY_LINKS: [string, string][] = [
 export const FOOTER_COLUMNS: { title: string; links: [string, string][] }[] = [
   { title: 'Explore', links: [['Start here', '/start/'], ['Viewing paths', '/paths/'], ['Episode finder', '/finder/'], ['Themes', '/themes/'], ['Episode of the day', '/today/'], ['Map', '/map/'], ['Six degrees', '/degrees/']] },
   { title: 'Reference', links: [['Media Library', '/media/'], ['Timeline', '/timeline/'], ['Rod Serling', '/rod-serling/'], ['Night Gallery', '/night-gallery/'], ['Everything A to Z', '/categories/'], ['Search', '/search/']] },
-  { title: 'This site', links: [['About', '/about/'], ['Sources and policy', '/sources/'], ['Contribute', '/contribute/'], ['Support hosting', '/support/'], ['My Zone', '/my-zone/']] },
+  { title: 'This site', links: [['About', '/about/'], ['Sources and policy', '/policy/'], ['Contribute', '/contribute/'], ['Support hosting', '/support/'], ['My Zone', '/my-zone/']] },
 ];
 
 /** Extra footer links (terms, privacy, community rules...). The accounts work adds its pages here. */

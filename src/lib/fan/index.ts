@@ -19,10 +19,14 @@ export function fanPaths(): FanPath[] {
   return pathsCache;
 }
 
-let endingsCache: Record<string, string> | undefined;
-export function endingOf(id: string): string | undefined {
-  endingsCache ??= read('endings.yaml') as Record<string, string>;
-  return endingsCache[id];
+/** An ending in our own words, with the published sources it is written from (Adam, 2026-11-28). */
+export interface Ending { text: string; sources: { title: string; url?: string; author?: string }[] }
+let endingsCache: Record<string, string | Ending> | undefined;
+export function endingOf(id: string): Ending | undefined {
+  endingsCache ??= read('endings.yaml') as Record<string, string | Ending>;
+  const x = endingsCache[id];
+  if (!x) return undefined;
+  return typeof x === 'string' ? { text: x, sources: [] } : { text: x.text, sources: x.sources ?? [] };
 }
 
 export const SERIES_LABEL: Record<string, string> = {
@@ -45,37 +49,6 @@ export async function resolvePath(p: FanPath) {
 /** Which curated paths an episode is on, for a badge on its page. */
 export function pathsFor(id: string) {
   return fanPaths().filter((p) => p.steps.some((s) => s.ref === id));
-}
-
-/** "If you liked this": other episodes scored by shared writer, source author, director, themes and cast. */
-export async function relatedEpisodes(e: Episode, limit = 6) {
-  const eps = await allEpisodes();
-  const d = e.data;
-  const scored = [] as { e: Episode; score: number; why: string[] }[];
-  for (const o of eps) {
-    if (o.id === e.id) continue;
-    const od = o.data;
-    let score = 0;
-    const why: string[] = [];
-    const share = (a: string[], b: string[]) => a.filter((x) => b.includes(x));
-    // Serling wrote most of the original series, so sharing him there is only a weak signal.
-    const serlingOnly = (n: string) => n === 'Rod Serling' && d.series === '1959' && od.series === '1959';
-    const allW = share(d.writers, od.writers);
-    const w = allW.filter((n) => !serlingOnly(n));
-    if (w.length) { score += 3; why.push(`also written by ${w.join(' and ')}`); }
-    else if (allW.length) score += 0.5;
-    const sa = share(d.source_authors, od.source_authors);
-    if (sa.length) { score += 2.5; why.push(`based on a story by ${sa.join(' and ')}`); }
-    const dir = share(d.directors, od.directors);
-    if (dir.length) { score += 1; why.push(`directed by ${dir.join(' and ')}`); }
-    const th = share(themesOfTags(d.themes), themesOfTags(od.themes)).map((t) => THEME.get(t)!.label.toLowerCase());
-    if (th.length) { score += 2 * th.length; why.push(`${th.length > 1 ? 'themes' : 'theme'}: ${th.join(', ')}`); }
-    const cast = share(d.cast, od.cast);
-    if (cast.length) { score += 1.5 * cast.length; why.push(`with ${cast.slice(0, 3).join(', ')}`); }
-    if (od.title === d.title && od.series !== d.series) { score += 4; why.unshift(`the ${od.series} version of the same title`); }
-    if (score >= 2.5 && why.length) scored.push({ e: o, score, why });
-  }
-  return scored.sort((a, b) => b.score - a.score || (a.e.data.air_date ?? '').localeCompare(b.e.data.air_date ?? '')).slice(0, limit);
 }
 
 /** Compact rows for the episode finder, episode of the day and on-this-day tools. */

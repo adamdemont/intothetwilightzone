@@ -125,3 +125,30 @@ details.spoiler p { margin: 8px 0 4px; }
   nav a { display: inline-block; padding: 6px 0; }
   .step-head .mini { margin-left: 0; }
 }
+
+/* The reveal (plan section 7): an ending, or a Trivia answer, opens like a door onto a starfield and the text fades
+   in, in under a second (Trivia: about half a second). Original to this site; nothing from the shows' title designs.
+   With reduced motion it is a plain fade. */
+.reveal { position: relative; overflow: hidden; isolation: isolate; }
+.reveal::before, .reveal::after { content: ''; position: absolute; top: 0; bottom: 0; width: 50.5%; background: var(--bg-2); z-index: 2; pointer-events: none; transform: translateX(-101%); }
+.reveal::before { left: 0; border-right: 1px solid var(--brass-soft); }
+.reveal::after { right: 0; border-left: 1px solid var(--brass-soft); transform: translateX(101%); }
+.reveal > .reveal-text { position: relative; z-index: 1; }
+.reveal > .reveal-stars { position: absolute; inset: 0; z-index: 0; opacity: 0; pointer-events: none;
+  background-image: radial-gradient(var(--text) 1px, transparent 1.6px), radial-gradient(var(--text-soft) 1px, transparent 1.4px);
+  background-size: 37px 41px, 23px 29px; background-position: 0 0, 11px 17px; }
+details.spoiler[open] .reveal::before, .reveal.play::before { animation: tz-door-l var(--reveal-time, 800ms) cubic-bezier(.6, 0, .3, 1) both; }
+details.spoiler[open] .reveal::after, .reveal.play::after { animation: tz-door-r var(--reveal-time, 800ms) cubic-bezier(.6, 0, .3, 1) both; }
+details.spoiler[open] .reveal > .reveal-stars, .reveal.play > .reveal-stars { animation: tz-stars var(--reveal-time, 800ms) ease-out both; }
+details.spoiler[open] .reveal > .reveal-text, .reveal.play > .reveal-text { animation: tz-text var(--reveal-time, 800ms) ease-out both; }
+.reveal.fast { --reveal-time: 480ms; }
+@keyframes tz-door-l { from { transform: translateX(0); } to { transform: translateX(-101%); } }
+@keyframes tz-door-r { from { transform: translateX(0); } to { transform: translateX(101%); } }
+@keyframes tz-stars { 0% { opacity: 0; } 35% { opacity: .9; } 100% { opacity: 0; } }
+@keyframes tz-text { 0%, 45% { opacity: 0; } 100% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal::before, .reveal::after, .reveal > .reveal-stars { display: none; }
+  details.spoiler[open] .reveal > .reveal-text, .reveal.play > .reveal-text { animation: tz-fade 300ms ease-out both; }
+}
+@keyframes tz-fade { from { opacity: 0; } to { opacity: 1; } }
+.spoiler .ending-src { margin: 4px 0 0; }

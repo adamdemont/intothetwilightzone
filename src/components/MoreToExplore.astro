@@ -1,0 +1,96 @@
+---
+// More to explore (docs/plans/explore-framework-2026-11-28.md, section 6; Adam, 2026-11-28): after a record's facts,
+//   - More with each person: up to 3 other things each credited person made that have pages here, linking to the
+//     person's page for the rest. Cast in credit order first, then writers, directors and composers; the first 6
+//     people show and the rest open with "Show everyone".
+//   - Themes: each theme links to its page (every item carrying it), with up to 3 episodes that share the most themes
+//     with this record, each shown once where enough others exist.
+//   - Branches: what the record came from, and how many later works point to it (the Legacy list below).
+// Nothing here repeats the page itself.
+import { allPeople, allEpisodes } from '../lib/data';
+import { slugify } from '../lib/slug';
+import { THEME, themeHref, episodeThemes } from '../lib/themes';
+import { sortKey } from '../lib/categories';
+import LinkVote from './fan/LinkVote.astro';
+import { CONFIDENCE_LABELS } from '../lib/data';
+interface Branch { title: string; url?: string; label: string; confidence?: string; vote?: string }
+interface Props { self: string; people?: [string, string][]; themes?: string[]; cameFrom?: Branch[]; after?: { n: number; href: string } }
+const { self, people = [], themes = [], cameFrom = [], after } = Astro.props;
+
+const index = await allPeople();
+const seenPerson = new Set<string>();
+const withMore: { name: string; href: string; role: string; items: { title: string; url: string; detail?: string }[]; total: number }[] = [];
+for (const [name, role] of people) {
+  const p = index.get(slugify(name));
+  if (!p || seenPerson.has(p.slug)) continue;
+  seenPerson.add(p.slug);
+  const others = new Map<string, { title: string; url: string; detail?: string; date?: string; ep: boolean }>();
+  for (const c of p.credits) if (c.url && c.url !== self && !others.has(c.url)) others.set(c.url, { title: c.title, url: c.url, detail: c.detail, date: c.date, ep: c.url.startsWith('/episodes/') });
+  if (!others.size) continue;
+  // Episodes first, in air order, then everything else by date: the closest kin of an episode page come first.
+  const sorted = [...others.values()].sort((a, b) => Number(b.ep) - Number(a.ep) || (a.date ?? '9999').localeCompare(b.date ?? '9999') || sortKey(a.title).localeCompare(sortKey(b.title)));
+  withMore.push({ name: p.name, href: `/people/${p.slug}/`, role, items: sorted.slice(0, 3), total: others.size });
+}
+const FIRST = 6;
+
+// Themes: episodes sharing the most themes with this record, distinct across themes where possible.
+const epThemes = await episodeThemes();
+const eps = new Map((await allEpisodes()).map((e) => [e.id, e]));
+const mine = new Set(themes);
+const used = new Set<string>();
+const byTheme = themes.filter((t) => THEME.has(t)).map((t) => {
+  const pool = [...epThemes].filter(([id, ts]) => `/episodes/${id}/` !== self && ts.includes(t) && eps.has(id))
+    .map(([id, ts]) => ({ id, shared: ts.filter((x) => mine.has(x)).length, date: eps.get(id)!.data.air_date ?? '' }))
+    .sort((a, b) => b.shared - a.shared || a.date.localeCompare(b.date));
+  const fresh = pool.filter((x) => !used.has(x.id));
+  const pick = [...fresh, ...pool.filter((x) => used.has(x.id))].slice(0, 3);
+  for (const x of pick) used.add(x.id);
+  return { slug: t, label: THEME.get(t)!.label, n: pool.length, items: pick.map((x) => ({ title: eps.get(x.id)!.data.title, url: `/episodes/${x.id}/`, series: eps.get(x.id)!.data.series })) };
+}).filter((x) => x.items.length);
+const any = withMore.length || byTheme.length || cameFrom.length || (after && after.n > 0);
+---
+{any && (
+  <section class="more-explore" aria-labelledby="mte-h">
+    <h2 id="mte-h">More to explore</h2>
+    {withMore.length > 0 && (
+      <>
+        <h3>More with the people who made it</h3>
+        <ul class="plain mte-people">
+          {withMore.slice(0, FIRST).map((p) => (
+            <li><a href={p.href}>{p.name}</a> <span class="muted small">({p.role.toLowerCase()})</span>: {p.items.map((x, i) => <>{i > 0 && ', '}<a href={x.url}>{x.title}</a></>)}{p.total > p.items.length && <> · <a href={p.href} class="small">all {p.total}</a></>}</li>
+          ))}
+        </ul>
+        {withMore.length > FIRST && (
+          <details class="mte-more">
+            <summary>Show everyone ({withMore.length - FIRST} more)</summary>
+            <ul class="plain mte-people">
+              {withMore.slice(FIRST).map((p) => (
+                <li><a href={p.href}>{p.name}</a> <span class="muted small">({p.role.toLowerCase()})</span>: {p.items.map((x, i) => <>{i > 0 && ', '}<a href={x.url}>{x.title}</a></>)}{p.total > p.items.length && <> · <a href={p.href} class="small">all {p.total}</a></>}</li>
+              ))}
+            </ul>
+          </details>
+        )}
+      </>
+    )}
+    {byTheme.length > 0 && (
+      <>
+        <h3>Themes</h3>
+        <ul class="plain mte-themes">
+          {byTheme.map((t) => (
+            <li><a href={themeHref(t.slug)}>{t.label}</a> <span class="muted small">({t.n + (mine.has(t.slug) ? 1 : 0)} episodes)</span>: {t.items.map((x, i) => <>{i > 0 && ', '}<a href={x.url}>{x.title}</a> <span class="muted small">({x.series})</span></>)}</li>
+          ))}
+        </ul>
+        <p class="small muted">Themes are our editors’ reading of the story, not a claim by its makers. The episodes shown share the most themes with this one.</p>
+      </>
+    )}
+    {(cameFrom.length > 0 || (after && after.n > 0)) && (
+      <>
+        <h3>Branches</h3>
+        <dl class="facts mte-branches">
+          {cameFrom.length > 0 && <><dt>Came from</dt><dd><ul class="plain">{cameFrom.map((b) => <li>{b.url ? <a href={b.url}>{b.title}</a> : b.title} <span class="muted small">{b.label}</span>{b.confidence && <> <span class={`tag ${b.confidence}`}>{CONFIDENCE_LABELS[b.confidence]}</span></>}{b.vote && <> <LinkVote id={b.vote} /></>}</li>)}</ul></dd></>}
+          {after && after.n > 0 && <><dt>What came after</dt><dd><a href={after.href}>{after.n.toLocaleString('en-US')} {after.n === 1 ? 'later work' : 'later works'}</a> <span class="muted small">adapt, remake, honor or refer to it</span></dd></>}
+        </dl>
+      </>
+    )}
+  </section>
+)}

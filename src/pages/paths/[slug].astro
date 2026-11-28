@@ -39,7 +39,7 @@ const shown = p.ranked ? [...steps].reverse() : steps;
           <button type="button" class="mini" data-track="watched" data-key={`episodes/${s.e.id}`} aria-pressed="false" aria-label={`Watched ${s.e.data.title}`}><span aria-hidden="true" class="tick"></span>Watched</button>
         </div>
         <p>{s.note}</p>
-        {p.spoilers && <Ending text={endingOf(s.e.id)} />}
+        {p.spoilers && <Ending ending={endingOf(s.e.id)} />}
       </li>
     ))}
   </ol>

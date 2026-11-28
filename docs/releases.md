@@ -3,6 +3,25 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-28 — Sources with feeds and posts, More to explore, and spoilers
+
+Visitors can now:
+- Browse every site this site cites (1,063) in Discover > Sources, with what kind of site it is, who runs it, how many
+  records cite it and its feed, and download every feed (or the filtered ones) as an OPML file for a feed reader.
+- Read Posts: the newest headlines from those feeds, with source, author, date and type, each linking to the original.
+  It refreshes every 6 hours; general news sites contribute only their posts about the show.
+- Find "More to explore" on episode and record pages: more with each person in the credits, related items by theme,
+  and Branches (what the episode came from and what came after it).
+- Read how an episode ends, hidden until a click opens the panel: every 1959 episode, 22 from 1985, 17 from 2019 and
+  Twilight Zone: The Movie, each in our own words and citing the published reviews it was written from. The same
+  reveal shows the answer in the Trivia quiz.
+- See Quotations, Fan art and In their own words in Legacy as kinds of their own.
+- Find the site's sourcing policy at /policy/.
+
+**Known not to work yet:** the 2002 series, 88 episodes of the 1985 series and three of the 2019 series have no ending
+yet, because no published review tells it. Posts holds the podcast episodes until the first feed run after this change adds the other sites' posts. 32 Easter eggs in
+the 2019 series are written but wait on Adam's go-ahead, so Easter eggs shows one entry today.
+
 ## 2026-11-28 — Group pages with toggles, and a table made for each category
 
 Visitors can now:

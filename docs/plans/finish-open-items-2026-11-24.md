@@ -86,7 +86,7 @@ second-pass-2026-11-24.md, and every "Known not to work yet" line in docs/releas
 - **Can't:** Of Shadow and Substance publishes no feed; Strange Highways and Ear of the Beholder feeds cap what they
   list and no full archive was found; the Foundation's "Talking Rod's Legacy" post (28 June 2025) has no audio or video
   link and does not say which it is; the five fiction podcasts are titles only.
-- **Adam:** Q8, how the weekly refresh reaches the site (needs a repository setting only he can change).
+- **Done (2026-11-28):** Q8, how the refresh reaches the site: every 6 hours, committed to main (Adam's choice for Sources' Posts).
 - **Decided here:** season-and-episode matching and "wrong match" corrections wait for fan reports through the
   existing contribute form rather than a new tool.
 
