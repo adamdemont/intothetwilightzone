@@ -162,9 +162,8 @@ Found while building (Adam to confirm): two more kinds the existing records need
 Counts by kind once step 6 is built (public site): About the show 411, References 365, Lyric mentions 96, Parodies
 66, Inspired by 60, Homages 54, Compared to 50, Samples 41, In their own words 34, Fellow anthologies 26, Tributes 20,
 Adaptations 17, Covers 9, In everyday language 9, Remakes 8, Fan fiction 6, Fan art 5, Named after 3, Quotations 2,
-Easter eggs 1, Fan films 1, Fan audio dramas 1, Fan edits 1, Supercuts 1. Another 32 Easter eggs (in the 2019 series,
-from TV Guide's, GameSpot's and MeTV's published lists) are written and sourced, and wait on Adam's include (Waiting on
-Adam).
+Easter eggs 11 (33 links: 32 in the 2019 series from TV Guide's, GameSpot's and MeTV's published lists, published by
+Adam 2026-11-28 21:16 UTC, and Fallout 76), Fan films 1, Fan audio dramas 1, Fan edits 1, Supercuts 1.
 "In other shows" stops being a kind: it is a place, so those rows take Category = Television. Fan-made games are in
 Play only. The connection schema's `kind` gains the new values; the existing 583 connections keep theirs.
 
@@ -287,8 +286,7 @@ Each version keeps the search box and the ways in.
   the feeds give (articles, podcast episodes, videos) with a Type column; endings are written in our own words and
   cite a named published review or guide (a fan wiki only as a second source; an episode with no source is left out
   and listed); no step needs a preview first: each ships when all checks pass ("None. Go."). Nothing waits on Adam.
-- Include the 32 Easter egg links in the 2019 series (written and sourced; they show in the preview build only until
-  Adam's include is in data/review/decisions.json).
+- Done: Adam published the 32 Easter egg links in the 2019 series (decision card, 2026-11-28 21:16 UTC).
 - Whether the Twilight Zone fan wiki may be the main source for the 2002 series' endings (and the 1985 teaser-only
   ones), each checked against the episode; under the rule as it stands they stay out.
 
