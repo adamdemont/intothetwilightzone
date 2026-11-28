@@ -134,6 +134,8 @@ async function worker() {
           const sec = section(w, anchor ? (h) => norm(h) === norm(anchor) : (h) => /^(plot|plot summary|synopsis|summary|story|plot and narration)$/i.test(h.trim()))
             ?? (anchor ? undefined : section(w, (h) => /plot|synopsis/i.test(h)));
           if (sec) paras = plain(sec).filter((p) => !/^(Opening|Closing) narration/i.test(p));
+          // Many revival episodes' articles redirect to the season list: read the episode's entry there.
+          if (!paras?.length && /\{\{\s*Episode list/i.test(w)) { const sm = listSummary(w, d.title); if (sm) paras = [sm]; }
         }
         out.wiki ??= wiki;
         if (paras?.length) {
@@ -151,4 +153,10 @@ async function worker() {
   }
 }
 await Promise.all(Array.from({ length: Number(process.env.WORKERS ?? 2) }, worker));
+// Twilight Zone: The Movie (1983): every paragraph of its plot, one segment after another.
+try {
+  const w = await wikitext('Twilight Zone: The Movie');
+  const sec = section(w, (h) => /^plot$/i.test(h.trim()));
+  console.log(JSON.stringify({ id: 'films/twilight-zone-the-movie', title: 'Twilight Zone: The Movie', wiki: 'https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie', paras: sec ? plain(sec) : [] }));
+} catch (e) { console.log(JSON.stringify({ id: 'films/twilight-zone-the-movie', error: String(e.message ?? e) })); }
 console.error(`done: ${eps.length} episodes`);
