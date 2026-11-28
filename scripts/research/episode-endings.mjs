@@ -35,7 +35,28 @@ function plain(w) {
   return s.split(/\n{2,}/).map((p) => p.replace(/\s+/g, ' ').trim()).filter((p) => p && !p.startsWith('='));
 }
 const raw = new Map();
-const wikitext = async (title) => { if (!raw.has(title)) raw.set(title, get(`https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(title)}&action=raw`)); return raw.get(title); };
+// The parse API follows redirects (many episode articles moved), which action=raw does not.
+const wikitext = async (title, host = 'en.wikipedia.org', api = '/w/api.php') => {
+  const k = `${host}|${title}`;
+  if (!raw.has(k)) raw.set(k, get(`https://${host}${api}?action=parse&page=${encodeURIComponent(title)}&prop=wikitext&redirects=1&format=json&formatversion=2`).then((t) => JSON.parse(t).parse?.wikitext ?? ''));
+  return raw.get(k);
+};
+/** The Twilight Zone Wiki (fan wiki, a second source only): the episode's page, found by search. */
+async function fandom(title, series) {
+  try {
+    const j = JSON.parse(await get(`https://twilightzone.fandom.com/api.php?action=query&list=search&srsearch=${encodeURIComponent(title)}&srlimit=8&format=json&formatversion=2`));
+    const hits = (j.query?.search ?? []).map((x) => x.title);
+    const want = hits.find((h) => norm(h.replace(/\s*\(.*\)$/, '')) === norm(title) && h.includes(series)) ?? hits.find((h) => norm(h.replace(/\s*\(.*\)$/, '')) === norm(title));
+    if (!want) return undefined;
+    const w = await wikitext(want, 'twilightzone.fandom.com', '/api.php');
+    const sec = section(w, (h) => /^(plot|synopsis|summary|story|plot summary)$/i.test(h.trim()));
+    const paras = sec ? plain(sec).filter((p) => !/narration/i.test(p.slice(0, 40))) : [];
+    if (!paras.length) return { page: `https://twilightzone.fandom.com/wiki/${encodeURIComponent(want.replace(/ /g, '_'))}` };
+    let text = paras.slice(-2).join(' ');
+    if (text.length > 1100) text = '…' + text.slice(-1100);
+    return { page: `https://twilightzone.fandom.com/wiki/${encodeURIComponent(want.replace(/ /g, '_'))}`, plot: text };
+  } catch { return undefined; }
+}
 const norm = (s) => String(s).toLowerCase().replace(/&amp;/g, '&').replace(/[^a-z0-9]+/g, ' ').replace(/^(the|a|an) /, '').trim();
 
 /** The section whose heading matches (Plot, Plot summary, Synopsis; or the anchor's own heading). */
@@ -65,9 +86,9 @@ function listSummary(w, title) {
 
 async function vortex(title) {
   try {
-    const j = JSON.parse(await get(`https://twilightzonevortex.blogspot.com/feeds/posts/default?alt=json&max-results=10&q=${encodeURIComponent(`"${title}"`)}`));
+    const j = JSON.parse(await get(`https://twilightzonevortex.blogspot.com/feeds/posts/default?alt=json&max-results=25&q=${encodeURIComponent(title)}`));
     const posts = (j.feed?.entry ?? []).map((e) => ({ t: e.title?.$t ?? '', u: e.link?.find((l) => l.rel === 'alternate')?.href, d: e.published?.$t?.slice(0, 10), a: e.author?.[0]?.name?.$t }));
-    const hit = posts.find((p) => norm(p.t).includes(norm(title)) && !/podcast|top \d|list|ranking|marathon/i.test(p.t));
+    const hit = posts.find((p) => norm(p.t.replace(/[“”"]/g, '')) === norm(title)) ?? posts.find((p) => norm(p.t).includes(norm(title)) && !/podcast|top \d|list|ranking|marathon|guide|season/i.test(p.t));
     return hit;
   } catch { return undefined; }
 }
@@ -114,9 +135,11 @@ async function worker() {
         } else out.plot_missing = true;
       } else out.no_wiki = true;
     } catch (e) { out.error = String(e.message ?? e).slice(0, 80); }
-    if (d.series === '1959') { const v = await vortex(d.title); if (v) out.vortex = v; }
+    { const v = await vortex(d.title); if (v) out.vortex = v; }
+    // No ending in Wikipedia (the revival lists give only a teaser): the fan wiki's plot, to be checked against a review.
+    if (!out.plot || d.series === '2002' || d.series === '2019') { const f = await fandom(d.title, d.series); if (f) out.fandom = f; }
     console.log(JSON.stringify(out));
   }
 }
-await Promise.all(Array.from({ length: 4 }, worker));
+await Promise.all(Array.from({ length: 3 }, worker));
 console.error(`done: ${eps.length} episodes`);
