@@ -252,14 +252,15 @@ export async function groupTables(): Promise<Map<string, Table>> {
       const r = rec(e); const d = r?.data ?? {};
       const isEp = r?.col === 'episodes';
       const intl = e.key.includes('#intl:');
-      // A title abroad belongs to its series; the movie's titles abroad are on the movie's page, not in Television.
-      if (intl && r?.col !== 'series') continue;
+      // Titles abroad are content about a series or the movie, shown on its page, not rows of their own (Adam, 2026-11-29).
+      if (intl) continue;
       const series = isEp ? SERIES_SHORT[d.series] : intl ? (SERIES_SHORT[e.group?.match(/^The Twilight Zone \((\d{4})/)?.[1] ?? ''] ?? e.group) : r?.col === 'series' ? SERIES_SHORT[r.id] ?? d.title : e.key.startsWith('night-gallery') || /night gallery/i.test(d.parent_series ?? '') ? 'Night Gallery' : SHELF_SERIES[s.slug] ?? (s.slug === 'twilight-zone' ? 'The Twilight Zone' : d.parent_series ?? e.group);
       const type = isEp ? (/[a-z]$/i.test(String(d.episode)) ? 'Segment' : 'Episode') : intl ? 'Title abroad' : r?.col === 'series' ? 'Series' : KIND[d.kind] ?? (s.slug === 'pilots-unmade' ? 'Pilot or unmade' : undefined);
       const epNum = isEp ? parseInt(String(d.episode), 10) : undefined;
       const watch = isEp ? watchFor({ series: d.series }) : r?.col === 'series' ? watchFor({ series: r.id }) : r?.col === 'films' && (d.kind === 'tv-series' || d.parent_series) ? watchFor({ show: d.parent_series ?? d.title }) : undefined;
       const themes = isEp ? themesOfTags(d.themes).map((t) => THEME.get(t)?.label).filter(Boolean) as string[] : [];
-      b.add(e, { v: { series, type, writer: who(d.writers), director: who(d.directors), theme: themes, se: isEp ? `S${d.season} E${d.episode}` : undefined },
+      // The four series file under T like everything else, not first (Adam, 2026-11-29: A to Z everywhere).
+      b.add(r?.col === 'series' ? { ...e, sort: sortKey(e.title) } : e, { v: { series, type, writer: who(d.writers), director: who(d.directors), theme: themes, se: isEp ? `S${d.season} E${d.episode}` : undefined },
         o: { se: isEp ? `${d.series}-${String(d.season).padStart(2, '0')}-${String(epNum).padStart(3, '0')}${String(d.episode).replace(/^\d+/, '')}` : undefined, aired: iso(d.air_date ?? d.release_date ?? d.years), runtime: d.runtime_min },
         l: { watch: watch ? [watchShort(watch.w) ?? 'Find where to watch', watch.w?.justwatch ?? watch.search.justwatch] : undefined } });
     }
