@@ -26,7 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data/review/submissions.json"
 LEDGER = ROOT / "data/review/decisions.json"
-REPO = "fortechsupport/intothetwilightzone"
+REPO = "adamdemont/intothetwilightzone"
 
 FIELD_KEYS = {
     "page": "page", "what is wrong or missing": "problem", "what it should say": "fix", "source": "source",
