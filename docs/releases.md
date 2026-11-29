@@ -21,6 +21,17 @@ Known not to work yet:
 - The picture credits page is long and slow to load on a phone.
 - No theme music plays yet: every upload of the Twilight Zone themes found so far is a fan's, so they stay links.
 
+## 2026-11-29 — Citations to a private copy of Wikipedia now go to Wikipedia; Discover counts fixed
+
+Visitors can now:
+- Follow 22 citations (awards, rankings and early reviews of the 1959 series) to the Wikipedia article itself. They
+  pointed to a copy of Wikipedia on a private server, some labelled with a magazine's name; each now says
+  "The Twilight Zone (1959 TV series) - Wikipedia". The copy no longer appears in Sources.
+- See the right counts for People (2,466) and Characters (922) on the home page and in the Discover menu. Characters
+  read 0 and People counted the characters too.
+
+**Known not to work yet:** nothing new.
+
 ## 2026-11-29 — Where people were born and died, and links to IMDb and Wikidata
 
 Visitors can now:
