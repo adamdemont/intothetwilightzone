@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — Citations to a private copy of Wikipedia now go to Wikipedia
+
+Visitors can now:
+- Follow 22 citations (awards, rankings and early reviews of the 1959 series) to the Wikipedia article itself. They
+  pointed to a copy of Wikipedia on a private server, some labelled with a magazine's name; each now says
+  "The Twilight Zone (1959 TV series) - Wikipedia". The copy no longer appears in Sources.
+
+**Known not to work yet:** nothing new.
+
 ## 2026-11-29 — Characters in Discover, and one row per site in Sources
 
 Visitors can now:
