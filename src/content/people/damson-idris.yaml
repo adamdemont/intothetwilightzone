@@ -2,17 +2,25 @@ name: Damson Idris
 roles:
 - actor
 born: '1991-09-02'
+born_place: "Peckham, United Kingdom"
 bio: >-
   Damson Idris played Dorian, the college-bound son whose mother (Sanaa Lathan) uses a camcorder that rewinds time
   to try to save him from a racist state trooper, in "Replay" (2019), one of the most discussed episodes of the
   first season of the Jordan Peele Twilight Zone. The British actor starred as Franklin Saint in John Singleton's
   Snowfall and later appeared in the Formula One film F1 (2025).
 relevance: core
+ids:
+  wikidata: Q30218855
+  imdb: nm5072010
 sources:
 - title: Damson Idris - Wikipedia
   url: https://en.wikipedia.org/wiki/Damson_Idris
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Damson Idris"
+  url: https://www.wikidata.org/wiki/Q30218855
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

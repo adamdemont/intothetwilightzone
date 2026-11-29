@@ -8,12 +8,17 @@ tz_credits:
   ref: 1959/judgment-night
 born: '1934-01-31'
 died: '1991-07-08'
+born_place: "Clayton, Missouri"
+died_place: "North Hollywood, California"
 bio: >-
   James Franciscus played Lt. Mueller, the U-boat officer who wonders whether the men who sink a defenceless ship
   will be damned for it, in "Judgment Night" (1959). A Yale graduate, he became a television lead in the 1960s as
   a detective on Naked City and as the idealistic teacher in Mr. Novak, and later starred as a blind insurance investigator
   in Longstreet. On film he headed the cast of Beneath the Planet of the Apes (1970) and appeared in Marooned (1969).
 relevance: core
+ids:
+  wikidata: Q955219
+  imdb: nm0002082
 sources:
 - title: James Franciscus - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Franciscus
@@ -21,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Judgment_Night_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: James Franciscus"
+  url: https://www.wikidata.org/wiki/Q955219
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

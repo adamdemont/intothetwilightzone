@@ -1,5 +1,6 @@
 name: McG
 born: '1968-08-09'
+born_place: "Kalamazoo, Michigan"
 roles:
 - director
 - producer
@@ -9,9 +10,16 @@ bio: >-
   music videos and directed Charlie's Angels and its sequel, Terminator Salvation and The Babysitter, and produced
   The O.C. and Supernatural.
 relevance: tangential
+ids:
+  wikidata: Q385058
+  imdb: nm0629334
 sources:
 - title: McG - Wikipedia
   url: https://en.wikipedia.org/wiki/McG
+- title: "Wikidata: McG"
+  url: https://www.wikidata.org/wiki/Q385058
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

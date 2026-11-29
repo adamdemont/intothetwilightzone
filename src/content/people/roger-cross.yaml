@@ -1,14 +1,22 @@
 name: Roger Cross
 born: '1969'
+born_place: "Christiana, Jamaica"
 roles:
 - actor
 bio: >-
   Roger Cross appeared in "Eye of the Beholder" (2003), the 2002 revival's remake of the classic episode. The Jamaican-born
   Canadian actor is known as Curtis Manning on 24 and for Continuum and Dark Matter.
 relevance: core
+ids:
+  wikidata: Q1093611
+  imdb: nm0003078
 sources:
 - title: Roger Cross - Wikipedia
   url: https://en.wikipedia.org/wiki/Roger_Cross
+- title: "Wikidata: Roger Cross"
+  url: https://www.wikidata.org/wiki/Q1093611
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

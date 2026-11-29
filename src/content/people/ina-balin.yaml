@@ -1,6 +1,8 @@
 name: Ina Balin
 born: '1937-11-12'
 died: '1990-06-20'
+born_place: "Brooklyn, New York"
+died_place: "New Haven, Connecticut"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   Black Orchid, The Comancheros and The Greatest Story Ever Told, and helped airlift orphans out of Saigon in 1975,
   a story later dramatized in The Children of An Lac.
 relevance: related
+ids:
+  wikidata: Q510363
+  imdb: nm0000839
 sources:
 - title: Ina Balin - Wikipedia
   url: https://en.wikipedia.org/wiki/Ina_Balin
+- title: "Wikidata: Ina Balin"
+  url: https://www.wikidata.org/wiki/Q510363
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

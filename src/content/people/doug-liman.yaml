@@ -1,5 +1,6 @@
 name: Doug Liman
 born: '1965-07-24'
+born_place: "New York City, New York"
 roles:
 - director
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   same day of an alien invasion each time he dies, a premise in the line of Twilight Zone time-loop stories. He
   broke through with Swingers and Go, then directed The Bourne Identity and Mr. & Mrs. Smith.
 relevance: tangential
+ids:
+  wikidata: Q349339
+  imdb: nm0510731
 sources:
 - title: Doug Liman - Wikipedia
   url: https://en.wikipedia.org/wiki/Doug_Liman
+- title: "Wikidata: Doug Liman"
+  url: https://www.wikidata.org/wiki/Q349339
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Tim Thomerson
 born: '1946'
+born_place: "Coronado, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   himself performing for an afterlife audience. A stand-up comic turned actor, he is best known as Jack Deth in
   the Trancers films and for Near Dark.
 relevance: core
+ids:
+  wikidata: Q2434326
+  imdb: nm0859772
 sources:
 - title: Tim Thomerson - Wikipedia
   url: https://en.wikipedia.org/wiki/Tim_Thomerson
+- title: "Wikidata: Tim Thomerson"
+  url: https://www.wikidata.org/wiki/Q2434326
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

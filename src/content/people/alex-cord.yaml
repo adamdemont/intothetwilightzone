@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1933-05-03'
 died: '2021-08-09'
+born_place: "Floral Park, New York"
+died_place: "Valley View, Texas"
 bio: >-
   Alex Cord starred in the Night Gallery segment "Keep in Touch - We'll Think of Something" (1971), playing a man
   obsessed with a woman he has seen only in dreams. He played the Ringo Kid in the 1966 remake of Stagecoach and
   was Michael Archangel, the eye-patched intelligence chief, on Airwolf (1984-86). He later wrote western novels.
 relevance: related
+ids:
+  wikidata: Q949100
+  imdb: nm0179376
 sources:
 - title: Alex Cord - Wikipedia
   url: https://en.wikipedia.org/wiki/Alex_Cord
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Alex Cord"
+  url: https://www.wikidata.org/wiki/Q949100
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

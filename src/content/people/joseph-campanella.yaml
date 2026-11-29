@@ -1,6 +1,8 @@
 name: Joseph Campanella
 born: '1924-11-21'
 died: '2018-05-16'
+born_place: "New York City, New York"
+died_place: "Sherman Oaks, California"
 roles:
 - actor
 - narrator
@@ -10,9 +12,16 @@ bio: >-
   a regular on The Lawyers segment of The Bold Ones, and Harper Deveraux on Days of Our Lives. He narrated many
   documentaries and was nominated for Emmy Awards for The Nurses and The Lawyers.
 relevance: related
+ids:
+  wikidata: Q1343823
+  imdb: nm0132103
 sources:
 - title: Joseph Campanella - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Campanella
+- title: "Wikidata: Joseph Campanella"
+  url: https://www.wikidata.org/wiki/Q1343823
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

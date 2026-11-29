@@ -2,15 +2,23 @@ name: Rob Estes
 roles:
 - actor
 born: '1963-07-22'
+born_place: "Norfolk, Virginia"
 bio: >-
   Rob Estes guest-starred in "Sanctuary" (2002), an episode of the UPN revival. He starred on Silk Stalkings and
   Melrose Place and played Harry Wilson on the 2008 reboot of 90210.
 relevance: core
+ids:
+  wikidata: Q468871
+  imdb: nm0004900
 sources:
 - title: Rob Estes - Wikipedia
   url: https://en.wikipedia.org/wiki/Rob_Estes
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
+- title: "Wikidata: Rob Estes"
+  url: https://www.wikidata.org/wiki/Q468871
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

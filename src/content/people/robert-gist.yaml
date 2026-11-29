@@ -2,18 +2,27 @@ name: Robert Gist
 roles:
 - director
 - actor
-born: '1917-01-03'
-died: '1998-04-21'
+born: '1917-10-01'
+died: '1998-05-21'
+born_place: "Miami, Florida"
+died_place: "Magalia, California"
 bio: >-
   Robert Gist directed "I Dream of Genie" (1963), the fourth-season hour in which Howard Morris's meek office worker
   finds a lamp and agonizes over his single wish. As an actor he appeared in Operation Petticoat and Jack Webb's
   Pete Kelly's Blues before moving into television directing.
 relevance: core
+ids:
+  wikidata: Q2157306
+  imdb: nm0321143
 sources:
 - title: Robert Gist - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Gist
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Robert Gist"
+  url: https://www.wikidata.org/wiki/Q2157306
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1917-01-03 to 1917-10-01: Wikidata and the Wikipedia article (revision 1385830235) agree. Corrects died from 1998-04-21 to 1998-05-21: Wikidata and the Wikipedia article (revision 1385830235) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

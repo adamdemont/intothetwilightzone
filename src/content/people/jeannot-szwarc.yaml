@@ -1,5 +1,8 @@
 name: Jeannot Szwarc
 born: '1937-11-21'
+died: '2025-01-14'
+born_place: "6th arrondissement of Paris, France"
+died_place: "Loches, France"
 roles:
 - director
 bio: >-
@@ -10,11 +13,18 @@ bio: >-
   Somewhere in Time (1980), followed by Supergirl. He continued as a busy television director on Smallville, Bones
   and many other series.
 relevance: core
+ids:
+  wikidata: Q336024
+  imdb: nm0844358
 sources:
 - title: Jeannot Szwarc - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeannot_Szwarc
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Jeannot Szwarc"
+  url: https://www.wikidata.org/wiki/Q336024
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

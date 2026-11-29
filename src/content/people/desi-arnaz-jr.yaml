@@ -3,16 +3,24 @@ roles:
 - actor
 - musician
 born: '1953-01-19'
+born_place: "Los Angeles, California"
 bio: >-
   Desi Arnaz Jr. played Doran, a fugitive who hides out with a strange mortician, in Night Gallery's "Death in the
   Family" (1971). The son of Lucille Ball and Desi Arnaz, he was a teen pop star with Dino, Desi & Billy and acted
   in Red Sky at Morning and Marco.
 relevance: related
+ids:
+  wikidata: Q324882
+  imdb: nm0036107
 sources:
 - title: Desi Arnaz Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Desi_Arnaz_Jr.
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Desi Arnaz Jr."
+  url: https://www.wikidata.org/wiki/Q324882
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

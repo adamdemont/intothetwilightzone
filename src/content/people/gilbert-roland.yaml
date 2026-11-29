@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1905-12-11'
 died: '1994-05-15'
+born_place: "Ciudad Juárez, Mexico"
+died_place: "Beverly Hills, California"
 bio: >-
   Gilbert Roland appeared in Rod Serling's Night Gallery segment "The Waiting Room" (1972), in which gunfighters
   gather in a saloon and slowly realize they are dead. The Mexican-born actor was a romantic lead of the silent
   era, played the Cisco Kid in a run of 1940s westerns, and gave notable performances in The Bad and the Beautiful
   and The Sea Hawk.
 relevance: related
+ids:
+  wikidata: Q919206
+  imdb: nm0738042
 sources:
 - title: Gilbert Roland - Wikipedia
   url: https://en.wikipedia.org/wiki/Gilbert_Roland
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Gilbert Roland"
+  url: https://www.wikidata.org/wiki/Q919206
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,6 +1,8 @@
 name: Fay Spain
 born: '1932-10-06'
 died: '1983-05-08'
+born_place: "Phoenix, Arizona"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   of vanished celebrities. She worked often in 1950s and 60s westerns and crime films and played Mrs. Marcia Roth
   in The Godfather Part II.
 relevance: related
+ids:
+  wikidata: Q638495
+  imdb: nm0816670
 sources:
 - title: Fay Spain - Wikipedia
   url: https://en.wikipedia.org/wiki/Fay_Spain
+- title: "Wikidata: Fay Spain"
+  url: https://www.wikidata.org/wiki/Q638495
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

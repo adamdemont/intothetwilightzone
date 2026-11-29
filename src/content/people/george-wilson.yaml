@@ -1,4 +1,7 @@
 name: George Wilson
+born: '1921-08-02'
+died: '1999-12-07'
+born_place: "Columbus, Ohio"
 bio: >-
   Painter of many of Western Publishing's Dell and Gold Key covers, nicknamed 'Gold Key's Rembrandt'. He painted
   the cover of Gold Key's The Twilight Zone #1 (1962) and many later issues; his original gouache for #24 (1968)
@@ -8,6 +11,8 @@ roles:
 - comic cover painter
 relevance: core
 research_confidence: medium
+ids:
+  wikidata: Q99359232
 sources:
 - title: Wikipedia - George Wilson (artist)
   url: https://en.wikipedia.org/wiki/George_Wilson_(artist)
@@ -15,4 +20,8 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2013/01/the-twilight-zone-in-four-colors.html
 - title: '13th Dimension - Gold Key''s Rembrandt: 13 essential covers by George Wilson'
   url: https://13thdimension.com/gold-keys-rembrandt-13-essential-comic-book-covers-by-george-wilson/
+- title: "Wikidata: George Wilson (artist)"
+  url: https://www.wikidata.org/wiki/Q99359232
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'

@@ -1,14 +1,22 @@
 name: Nadia Hilker
 born: '1988-12-01'
+born_place: "Munich, Germany"
 roles:
 - actor
 bio: >-
   Nadia Hilker appeared in "8," a 2020 episode of the Jordan Peele revival about an Arctic research team stalked
   by a cunning octopus. The German actress is known as Luna on The 100 and Magna on The Walking Dead.
 relevance: core
+ids:
+  wikidata: Q1371627
+  imdb: nm3758734
 sources:
 - title: Nadia Hilker - Wikipedia
   url: https://en.wikipedia.org/wiki/Nadia_Hilker
+- title: "Wikidata: Nadia Hilker"
+  url: https://www.wikidata.org/wiki/Q1371627
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

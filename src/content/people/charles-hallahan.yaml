@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1943-07-29'
 died: '1997-11-25'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Los Angeles, California"
 bio: >-
   Charles Hallahan played one of Bill Connor's bar companions in "Time Out," John Landis's segment of Twilight Zone:
   The Movie (1983). A stage-trained character actor, he appeared in John Carpenter's The Thing and played Captain
   Charlie Devane on the police drama Hunter.
 relevance: core
+ids:
+  wikidata: Q730943
+  imdb: nm0356251
 sources:
 - title: Charles Hallahan - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Hallahan
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
+- title: "Wikidata: Charles Hallahan"
+  url: https://www.wikidata.org/wiki/Q730943
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

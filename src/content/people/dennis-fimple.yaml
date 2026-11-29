@@ -1,6 +1,8 @@
 name: Dennis Fimple
 born: '1940'
 died: '2002'
+born_place: "Taft, California"
+died_place: "Frazier Park, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   lured into a town where no one dies. A character actor in westerns and comedies, he is remembered as Grandpa Hugo
   in Rob Zombie's House of 1000 Corpses.
 relevance: core
+ids:
+  wikidata: Q5258412
+  imdb: nm0277344
 sources:
 - title: Dennis Fimple - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Fimple
+- title: "Wikidata: Dennis Fimple"
+  url: https://www.wikidata.org/wiki/Q5258412
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

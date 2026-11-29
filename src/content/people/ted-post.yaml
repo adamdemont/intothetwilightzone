@@ -20,6 +20,8 @@ tz_credits:
   ref: 1959/the-fear
 born: '1918'
 died: '2013'
+born_place: "Brooklyn, New York"
+died_place: "Santa Monica, California"
 bio: >-
   Ted Post directed four original-series episodes, A World of Difference in the first season and three
   in the final season: Probe 7, Over and Out, Mr. Garrity and the Graves and The Fear. A prolific television
@@ -27,7 +29,14 @@ bio: >-
   Beneath the Planet of the Apes.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ted_Post
+ids:
+  wikidata: Q1338869
+  imdb: nm0692872
 sources:
 - title: Ted Post - Wikipedia
   url: https://en.wikipedia.org/wiki/Ted_Post
+- title: "Wikidata: Ted Post"
+  url: https://www.wikidata.org/wiki/Q1338869
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

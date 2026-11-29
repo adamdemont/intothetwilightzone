@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1917-10-17'
 died: '2022-09-07'
+born_place: "Chicago, Illinois"
+died_place: "Sherman Oaks, California"
 bio: >-
   Marsha Hunt played the older Anne Henderson, the embittered woman in black who tries to stop her younger self
   from making a fateful choice, in Richard Matheson's "Spur of the Moment" (1964). A 1940s MGM actress in Pride
   and Prejudice and The Human Comedy, she was blacklisted in the McCarthy era and became a lifelong humanitarian
   activist.
 relevance: core
+ids:
+  wikidata: Q267814
+  imdb: nm0402554
 sources:
 - title: Marsha Hunt (actress, born 1917) - Wikipedia
   url: https://en.wikipedia.org/wiki/Marsha_Hunt_(actress,_born_1917)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Marsha Hunt (actress, born 1917)"
+  url: https://www.wikidata.org/wiki/Q267814
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -4,16 +4,24 @@ roles:
 - producer
 - host
 born: '1968'
+born_place: "Cherry Hill, New Jersey"
 bio: >-
   J.D. Roth appeared as a young actor in "Time and Teresa Golowitz" (1987), a 1980s-revival segment about a composer
   who bargains with the devil to relive his youth. He later hosted children's game shows such as Fun House and became
   a reality-television producer, co-creating The Biggest Loser.
 relevance: core
+ids:
+  wikidata: Q6104048
+  imdb: nm0744870
 sources:
 - title: J. D. Roth - Wikipedia
   url: https://en.wikipedia.org/wiki/J._D._Roth
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: J. D. Roth"
+  url: https://www.wikidata.org/wiki/Q6104048
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

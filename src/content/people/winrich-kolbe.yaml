@@ -1,6 +1,7 @@
 name: Winrich Kolbe
 born: '1940'
 died: '2012'
+born_place: "Germany"
 roles:
 - director
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   is best known for his many Star Trek episodes, including the Next Generation finale "All Good Things...," which
   won a Hugo Award.
 relevance: core
+ids:
+  wikidata: Q178387
+  imdb: nm0463926
 sources:
 - title: Winrich Kolbe - Wikipedia
   url: https://en.wikipedia.org/wiki/Winrich_Kolbe
+- title: "Wikidata: Winrich Kolbe"
+  url: https://www.wikidata.org/wiki/Q178387
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

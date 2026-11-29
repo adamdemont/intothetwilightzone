@@ -12,13 +12,22 @@ tz_credits:
   ref: 1959/a-penny-for-your-thoughts
 born: '1928-09-04'
 died: '1992-02-20'
+born_place: "Fort Wayne, Indiana"
+died_place: "East Grand Rapids, Michigan"
 bio: >-
   Dick York was the original Darrin Stephens on Bewitched and appeared in films such as Inherit the Wind.
   He played a WWII officer who can foresee which soldiers will die in "The Purple Testament" and a bank
   clerk who suddenly reads minds in "A Penny for Your Thoughts".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Dick_York
+ids:
+  wikidata: Q708140
+  imdb: nm0948685
 sources:
 - title: Dick York - Wikipedia
   url: https://en.wikipedia.org/wiki/Dick_York
+- title: "Wikidata: Dick York"
+  url: https://www.wikidata.org/wiki/Q708140
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -1,6 +1,8 @@
 name: Peter Whitney
 born: '1916-05-24'
 died: '1972-03-30'
+born_place: "Long Branch, New Jersey"
+died_place: "Santa Barbara, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   in the 1940s, he played Buck Sinclair on the western series The Rough Riders and was a familiar western heavy
   on television.
 relevance: related
+ids:
+  wikidata: Q7177697
+  imdb: nm0926338
 sources:
 - title: Peter Whitney - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Whitney
+- title: "Wikidata: Peter Whitney"
+  url: https://www.wikidata.org/wiki/Q7177697
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

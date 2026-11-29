@@ -2,16 +2,24 @@ name: Greta Lee
 roles:
 - actor
 born: '1983'
+born_place: "Los Angeles, California"
 bio: >-
   Greta Lee appeared in "You Might Also Like" (2020), the second-season finale of the 2019 Twilight Zone, a consumer-culture
   satire that brings back the Kanamits of "To Serve Man." She is known for Russian Doll and The Morning Show, and
   received a Golden Globe nomination for starring in Celine Song's Past Lives (2023).
 relevance: core
+ids:
+  wikidata: Q19517962
+  imdb: nm2336966
 sources:
 - title: Greta Lee - Wikipedia
   url: https://en.wikipedia.org/wiki/Greta_Lee
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Greta Lee"
+  url: https://www.wikidata.org/wiki/Q19517962
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

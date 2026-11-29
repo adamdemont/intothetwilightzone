@@ -1,5 +1,6 @@
 name: Paul Williams
 born: '1940-09-19'
+born_place: "Omaha, Nebraska"
 roles:
 - actor
 - composer
@@ -10,11 +11,18 @@ bio: >-
   Movie as well as Carpenters hits such as "We've Only Just Begun." He later became president of the performing-rights
   organization ASCAP.
 relevance: related
+ids:
+  wikidata: Q927415
+  imdb: nm0931437
 sources:
 - title: Paul Williams (songwriter) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Williams_(songwriter)
 - title: Phantom of the Paradise - Wikipedia
   url: https://en.wikipedia.org/wiki/Phantom_of_the_Paradise
+- title: "Wikidata: Paul Williams (songwriter)"
+  url: https://www.wikidata.org/wiki/Q927415
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

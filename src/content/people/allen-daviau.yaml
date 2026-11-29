@@ -12,15 +12,24 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1942'
 died: '2020'
+born_place: "New Orleans, Louisiana"
+died_place: "Motion Picture & Television Country House and Hospital, California"
 bio: >-
   Allen Daviau photographed two segments of Twilight Zone: The Movie (1983), Steven Spielberg's Kick the Can and
   George Miller's Nightmare at 20,000 Feet. He was Spielberg's cinematographer on E.T. the Extra- Terrestrial, The
   Color Purple and Empire of the Sun, and received five Academy Award nominations. He died in 2020.
+ids:
+  wikidata: Q720068
+  imdb: nm0005679
 sources:
 - title: 'Wikipedia: Allen Daviau'
   url: https://en.wikipedia.org/wiki/Allen_Daviau
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: Allen Daviau"
+  url: https://www.wikidata.org/wiki/Q720068
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 relevance: core
 last_verified: '2026-11-20'

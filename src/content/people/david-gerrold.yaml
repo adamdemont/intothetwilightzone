@@ -11,13 +11,21 @@ tz_credits:
   role: teleplay
   ref: 1985/a-saucer-of-loneliness
 born: '1944'
+born_place: "Chicago, Illinois"
 bio: >-
   Science fiction writer David Gerrold, author of Star Trek's The Trouble with Tribbles, wrote two segments
   for the 1985 revival: A Day in Beaumont, an affectionate pastiche of 1950s alien-invasion films, and
   A Saucer of Loneliness, adapted from Theodore Sturgeon's story.
 links:
   wikipedia: https://en.wikipedia.org/wiki/David_Gerrold
+ids:
+  wikidata: Q1174539
+  imdb: nm0314775
 sources:
 - title: David Gerrold - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Gerrold
+- title: "Wikidata: David Gerrold"
+  url: https://www.wikidata.org/wiki/Q1174539
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

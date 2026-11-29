@@ -1,14 +1,22 @@
 name: Samantha Mathis
 born: '1970-05-12'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
   Samantha Mathis appeared in "Into the Light" (2003), an episode of the 2002 Twilight Zone revival. She starred
   in Pump Up the Volume, The Thing Called Love, Little Women (1994) and American Psycho.
 relevance: core
+ids:
+  wikidata: Q237190
+  imdb: nm0000526
 sources:
 - title: Samantha Mathis - Wikipedia
   url: https://en.wikipedia.org/wiki/Samantha_Mathis
+- title: "Wikidata: Samantha Mathis"
+  url: https://www.wikidata.org/wiki/Q237190
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

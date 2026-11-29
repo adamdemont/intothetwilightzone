@@ -2,14 +2,22 @@ name: Tamra Davis
 roles:
 - director
 born: '1962-01-22'
+born_place: "Studio City, California"
 bio: >-
   Tamra Davis directed the music video for Young MC's "Bust a Move" (1989), which /Film reports was inspired by
   The Twilight Zone. She went on to direct the features CB4, Billy Madison and Crossroads, and the documentary Jean-Michel
   Basquiat: The Radiant Child (2010).
 relevance: tangential
+ids:
+  wikidata: Q2624537
+  imdb: nm0205542
 sources:
 - title: Tamra Davis - Wikipedia
   url: https://en.wikipedia.org/wiki/Tamra_Davis
+- title: "Wikidata: Tamra Davis"
+  url: https://www.wikidata.org/wiki/Q2624537
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

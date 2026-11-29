@@ -2,16 +2,24 @@ name: Andrew Divoff
 roles:
 - actor
 born: '1955-07-02'
+born_place: "Anzoátegui, Venezuela"
 bio: >-
   Andrew Divoff appeared in "Red Snow" (1986), the 1980s revival's story of a KGB investigator who finds vampires
   in a remote Siberian town. A multilingual character actor often cast as villains, he played the Djinn in Wishmaster
   (1997) and its sequel and the Russian Mikhail Bakunin on Lost.
 relevance: core
+ids:
+  wikidata: Q465628
+  imdb: nm0228678
 sources:
 - title: Andrew Divoff - Wikipedia
   url: https://en.wikipedia.org/wiki/Andrew_Divoff
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Andrew Divoff"
+  url: https://www.wikidata.org/wiki/Q465628
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

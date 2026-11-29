@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1907-06-16'
 died: '1981-11-25'
+born_place: "Malden, Massachusetts"
+died_place: "Hollywood, California"
 bio: >-
   Jack Albertson played Jerry Harlowe, one of the neighbors who turn on the doctor with the only bomb shelter, in
   "The Shelter" (1961), and returned as the genie in "I Dream of Genie" (1963). He also acted in the Night Gallery
@@ -10,6 +12,9 @@ bio: >-
   The Subject Was Roses, and an Emmy for Chico and the Man, making him one of the few performers with the triple
   crown of acting. Family audiences know him as Grandpa Joe in Willy Wonka & the Chocolate Factory (1971).
 relevance: core
+ids:
+  wikidata: Q344735
+  imdb: nm0016776
 sources:
 - title: Jack Albertson - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Albertson
@@ -17,6 +22,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Jack Albertson"
+  url: https://www.wikidata.org/wiki/Q344735
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,6 +1,8 @@
 name: David Dukes
 born: '1945-06-06'
 died: '2000-10-09'
+born_place: "San Francisco, California"
+died_place: "Lakewood, Washington"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   of War and War and Remembrance and starred in M. Butterfly on Broadway. He was a regular on Sisters and died suddenly
   while filming the Stephen King miniseries Rose Red.
 relevance: core
+ids:
+  wikidata: Q2013721
+  imdb: nm0241232
 sources:
 - title: David Dukes - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Dukes
+- title: "Wikidata: David Dukes"
+  url: https://www.wikidata.org/wiki/Q2013721
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Carter Scholz
 born: '1953'
+born_place: "New York City, New York"
 roles:
 - writer
 - author
@@ -9,9 +10,16 @@ bio: >-
   Radiance and story collections have been nominated for major genre awards, and who has written stories in collaboration
   with Jonathan Lethem.
 relevance: core
+ids:
+  wikidata: Q5047212
+  imdb: nm1004967
 sources:
 - title: Carter Scholz - Wikipedia
   url: https://en.wikipedia.org/wiki/Carter_Scholz
+- title: "Wikidata: Carter Scholz"
+  url: https://www.wikidata.org/wiki/Q5047212
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

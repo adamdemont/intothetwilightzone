@@ -2,17 +2,25 @@ name: Linda Marsh
 roles:
 - actor
 born: '1939-02-08'
+born_place: "New York City, New York"
 bio: >-
   Linda Marsh played Pamela, the strange young woman who draws a psychiatrist to a mysterious farmhouse, in Night
   Gallery's "The Phantom Farmhouse" (1971), adapted from Seabury Quinn's werewolf story. She made her film debut
   in Elia Kazan's America America (1963) and worked in theatre and television, later becoming a writer and story
   editor.
 relevance: related
+ids:
+  wikidata: Q6551797
+  imdb: nm0550604
 sources:
 - title: Linda Marsh - Wikipedia
   url: https://en.wikipedia.org/wiki/Linda_Marsh
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Linda Marsh"
+  url: https://www.wikidata.org/wiki/Q6551797
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

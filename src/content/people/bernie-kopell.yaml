@@ -1,14 +1,22 @@
 name: Bernie Kopell
 born: '1933-06-21'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
   Bernie Kopell appeared in "The Boy Who Predicted Earthquakes" (1971), the Night Gallery segment about a boy whose
   TV forecasts come true. He played Doc Adam Bricker on The Love Boat and the KAOS agent Siegfried on Get Smart.
 relevance: related
+ids:
+  wikidata: Q2354691
+  imdb: nm0465728
 sources:
 - title: Bernie Kopell - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernie_Kopell
+- title: "Wikidata: Bernie Kopell"
+  url: https://www.wikidata.org/wiki/Q2354691
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

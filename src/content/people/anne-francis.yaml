@@ -12,13 +12,22 @@ tz_credits:
   ref: 1959/jess-belle
 born: '1930-09-16'
 died: '2011-01-02'
+born_place: "Ossining, New York"
+died_place: "Santa Barbara, California"
 bio: >-
   Anne Francis rose to fame as Altaira in Forbidden Planet and later won a Golden Globe as TV's private
   eye Honey West. In The Twilight Zone she played a department-store shopper who learns an uncanny truth
   in "The After Hours" and the lovesick mountain girl turned witch in the hour-long "Jess-Belle".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Anne_Francis
+ids:
+  wikidata: Q235467
+  imdb: nm0004282
 sources:
 - title: Anne Francis - Wikipedia
   url: https://en.wikipedia.org/wiki/Anne_Francis
+- title: "Wikidata: Anne Francis"
+  url: https://www.wikidata.org/wiki/Q235467
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

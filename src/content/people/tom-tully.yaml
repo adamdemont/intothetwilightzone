@@ -1,15 +1,24 @@
 name: Tom Tully
 born: '1908-08-21'
 died: '1982-04-27'
+born_place: "Durango, Colorado"
+died_place: "Newport Beach, California"
 roles:
 - actor
 bio: >-
   Tom Tully guest-starred on Rod Serling's western The Loner in "Hunt the Man Down" (1965). He received an Academy
   Award nomination as Captain DeVriess in The Caine Mutiny and co-starred on the police series The Lineup.
 relevance: related
+ids:
+  wikidata: Q744381
+  imdb: nm0876451
 sources:
 - title: Tom Tully - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Tully
+- title: "Wikidata: Tom Tully"
+  url: https://www.wikidata.org/wiki/Q744381
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

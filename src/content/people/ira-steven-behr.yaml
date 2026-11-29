@@ -23,16 +23,24 @@ tz_credits:
   role: writer
   ref: 2002/the-executions-of-grady-finch
 born: '1953'
+born_place: "New York City, New York"
 bio: >-
   Ira Steven Behr, fresh from running Star Trek: Deep Space Nine, was one of the executive producers of
   the 2002 UPN revival and wrote several of its episodes, most notably It's Still a Good Life, the sequel
   to the 1961 classic that brought back Bill Mumy and Cloris Leachman and cast Mumy's daughter Liliana
   as Anthony Fremont's even more powerful child. He later worked as an executive producer on Outlander.
+ids:
+  wikidata: Q6066272
+  imdb: nm0066985
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: Ira Steven Behr - Wikipedia
   url: https://en.wikipedia.org/wiki/Ira_Steven_Behr
+- title: "Wikidata: Ira Steven Behr"
+  url: https://www.wikidata.org/wiki/Q6066272
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: >-

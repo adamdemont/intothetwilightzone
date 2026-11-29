@@ -3,17 +3,25 @@ roles:
 - actor
 - author
 born: '1975-01-03'
+born_place: "La Jolla, California"
 bio: >-
   Danica McKellar appeared as a child in two episodes of the 1980s revival: "Her Pilgrim Soul" (1985), in which
   a holographic image of a baby grows into a woman before a scientist's eyes, and "Shelter Skelter" (1987). She
   became famous as Winnie Cooper on The Wonder Years (1988-93), studied mathematics at UCLA, and has written a series
   of best-selling math books for girls.
 relevance: core
+ids:
+  wikidata: Q242949
+  imdb: nm0005211
 sources:
 - title: Danica McKellar - Wikipedia
   url: https://en.wikipedia.org/wiki/Danica_McKellar
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Danica McKellar"
+  url: https://www.wikidata.org/wiki/Q242949
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

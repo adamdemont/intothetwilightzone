@@ -1,6 +1,8 @@
 name: Bruno Kirby
 born: '1949-04-28'
 died: '2006-08-14'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - voice actor
@@ -11,11 +13,18 @@ bio: >-
   Slickers and Good Morning, Vietnam. He also appeared in Donnie Brasco and earned an Emmy nomination for The Larry
   Sanders Show. He died of leukemia at 57.
 relevance: related
+ids:
+  wikidata: Q517379
+  imdb: nm0456124
 sources:
 - title: Bruno Kirby - Wikipedia
   url: https://en.wikipedia.org/wiki/Bruno_Kirby
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Bruno Kirby"
+  url: https://www.wikidata.org/wiki/Q517379
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

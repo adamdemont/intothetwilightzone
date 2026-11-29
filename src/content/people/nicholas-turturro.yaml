@@ -2,16 +2,24 @@ name: Nicholas Turturro
 roles:
 - actor
 born: '1962'
+born_place: "Brooklyn, New York"
 bio: >-
   Nicholas Turturro appeared in "Chosen" (2002), an episode of the UPN Twilight Zone revival hosted by Forest Whitaker.
   He is best known as Detective James Martinez on NYPD Blue (1993-2000), and later starred in Blue Bloods; he is
   the younger brother of actor John Turturro.
 relevance: core
+ids:
+  wikidata: Q2342292
+  imdb: nm0878155
 sources:
 - title: Nicholas Turturro - Wikipedia
   url: https://en.wikipedia.org/wiki/Nicholas_Turturro
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Nicholas Turturro"
+  url: https://www.wikidata.org/wiki/Q2342292
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

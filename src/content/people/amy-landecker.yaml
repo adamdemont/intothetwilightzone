@@ -2,15 +2,23 @@ name: Amy Landecker
 roles:
 - actor
 born: '1969-09-30'
+born_place: "Chicago, Illinois"
 bio: >-
   Amy Landecker appeared in "The Blue Scorpion" (2019), a first-season episode of Jordan Peele's revival, alongside
   Chris O'Dowd. She is known for the Coens' A Serious Man and for playing Sarah Pfefferman on Transparent.
 relevance: core
+ids:
+  wikidata: Q2844564
+  imdb: nm0484541
 sources:
 - title: Amy Landecker - Wikipedia
   url: https://en.wikipedia.org/wiki/Amy_Landecker
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Amy Landecker"
+  url: https://www.wikidata.org/wiki/Q2844564
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

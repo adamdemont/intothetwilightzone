@@ -4,17 +4,26 @@ roles:
 - writer
 born: '1901-05-03'
 died: '1980-04-06'
+born_place: "London, United Kingdom"
+died_place: "Pacific Palisades, California"
 bio: >-
   John Collier wrote "The Chaser," the short short story about a love potion and its sinister sequel that became
   the first-season episode of the same name (1960), adapted by Robert Presnell Jr. The British-born writer was celebrated
   for sly, macabre tales collected in Fancies and Goodnights, which won an International Fantasy Award, and also
   wrote novels and Hollywood screenplays.
 relevance: core
+ids:
+  wikidata: Q2305122
+  imdb: nm0171924
 sources:
 - title: John Collier (fiction writer) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Collier_(fiction_writer)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: John Collier (fiction writer)"
+  url: https://www.wikidata.org/wiki/Q2305122
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

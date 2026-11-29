@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1928-10-01'
 died: '1973-11-25'
+born_place: "Joniškis, Lithuania"
+died_place: "London, United Kingdom"
 bio: >-
   Laurence Harvey starred in "The Caterpillar" (1972), one of Night Gallery's most notorious segments, as a man
   in colonial Borneo whose plot to have an earwig placed in a rival's ear goes horribly wrong. He received an Academy
   Award nomination for Room at the Top (1959) and starred in The Manchurian Candidate (1962) and Butterfield 8.
   He died of cancer the year after The Caterpillar aired.
 relevance: related
+ids:
+  wikidata: Q374045
+  imdb: nm0002131
 sources:
 - title: Laurence Harvey - Wikipedia
   url: https://en.wikipedia.org/wiki/Laurence_Harvey
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Laurence Harvey"
+  url: https://www.wikidata.org/wiki/Q374045
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

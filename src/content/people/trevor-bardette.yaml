@@ -1,4 +1,8 @@
 name: Trevor Bardette
+born: '1902-11-19'
+died: '1977-11-28'
+born_place: "Nashville, Arkansas"
+died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   character actor in westerns from the 1930s onward, he is best remembered as the outlaw patriarch Old Man Clanton
   on The Life and Legend of Wyatt Earp.
 relevance: core
+ids:
+  wikidata: Q2412911
+  imdb: nm0054253
 sources:
 - title: Trevor Bardette - Wikipedia
   url: https://en.wikipedia.org/wiki/Trevor_Bardette
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/One_More_Pallbearer
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Trevor Bardette"
+  url: https://www.wikidata.org/wiki/Q2412911
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

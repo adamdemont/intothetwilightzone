@@ -3,6 +3,7 @@ roles:
 - actor
 - director
 born: '1952-08-19'
+born_place: "Bellefonte, Pennsylvania"
 bio: >-
   Jonathan Frakes has a Twilight Zone credit on each side of the camera: he acted in "But Can She Type?" (1985),
   the revival comedy about a secretary who finds a world where secretaries are celebrities, and directed "The Lineman"
@@ -10,11 +11,18 @@ bio: >-
   directed the feature films Star Trek: First Contact and Star Trek: Insurrection as well as many episodes of later
   Star Trek series.
 relevance: core
+ids:
+  wikidata: Q346595
+  imdb: nm0000408
 sources:
 - title: Jonathan Frakes - Wikipedia
   url: https://en.wikipedia.org/wiki/Jonathan_Frakes
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Jonathan Frakes"
+  url: https://www.wikidata.org/wiki/Q346595
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,16 +2,24 @@ name: Ruta Lee
 roles:
 - actor
 born: '1935-05-30'
+born_place: "Montreal, Canada"
 bio: >-
   Ruta Lee played Flora Gordon, the young wife whose aging husband takes a youth serum that works too well, in Rod
   Serling's "A Short Drink from a Certain Fountain" (1963). She danced in Seven Brides for Seven Brothers, appeared
   in Witness for the Prosecution and Sergeants 3, and co-hosted the game show High Rollers.
 relevance: core
+ids:
+  wikidata: Q459211
+  imdb: nm0498181
 sources:
 - title: Ruta Lee - Wikipedia
   url: https://en.wikipedia.org/wiki/Ruta_Lee
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Ruta Lee"
+  url: https://www.wikidata.org/wiki/Q459211
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

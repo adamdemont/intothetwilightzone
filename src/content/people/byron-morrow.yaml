@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1911-09-08'
 died: '2006-05-11'
+born_place: "Chicago, Illinois"
+died_place: "Woodland Hills, California"
 bio: >-
   Byron Morrow appeared in "Eyes," the Steven Spielberg-directed segment of the 1969 Night Gallery pilot film, in
   which a blind, rich woman (Joan Crawford) buys a stranger's eyes for a few hours of sight. A veteran character
   actor, he often played authority figures, including Admiral Komack in Star Trek.
 relevance: related
+ids:
+  wikidata: Q1018624
+  imdb: nm0607465
 sources:
 - title: Byron Morrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Byron_Morrow
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Byron Morrow"
+  url: https://www.wikidata.org/wiki/Q1018624
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

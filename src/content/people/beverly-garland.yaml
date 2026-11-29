@@ -1,6 +1,8 @@
 name: Beverly Garland
 born: '1926-10-17'
 died: '2008-12-05'
+born_place: "Santa Cruz, California"
+died_place: "Hollywood Hills, California"
 roles:
 - actor
 - voice actor
@@ -10,11 +12,18 @@ bio: >-
   It Conquered the World, led the policewoman series Decoy (1957), and played Barbara Douglas on My Three Sons and
   Ellen Lane on Lois & Clark. She also gave her name to a Hollywood hotel she ran with her husband.
 relevance: related
+ids:
+  wikidata: Q508986
+  imdb: nm0307500
 sources:
 - title: Beverly Garland - Wikipedia
   url: https://en.wikipedia.org/wiki/Beverly_Garland
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Beverly Garland"
+  url: https://www.wikidata.org/wiki/Q508986
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

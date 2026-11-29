@@ -39,6 +39,8 @@ tz_credits:
   ref: 1959/number-12-looks-just-like-you
 born: '1929-01-02'
 died: '1967-02-21'
+born_place: "Chicago, Illinois"
+died_place: "Woodland Hills, California"
 bio: >-
   Born Charles Leroy Nutt, Charles Beaumont was a central figure in the circle of Southern California
   writers who supplied The Twilight Zone with many of its best scripts, receiving credit on about two
@@ -48,9 +50,16 @@ bio: >-
   of Dr. Lao and The Masque of the Red Death, and died at just 38.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Charles_Beaumont
+ids:
+  wikidata: Q2958511
+  imdb: nm0064579
 sources:
 - title: Charles Beaumont - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Beaumont
+- title: "Wikidata: Charles Beaumont"
+  url: https://www.wikidata.org/wiki/Q2958511
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Charles Beaumont: The Short Life of Twilight Zone''s Magic Man (2010)'

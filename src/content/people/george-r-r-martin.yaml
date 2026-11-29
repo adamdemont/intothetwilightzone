@@ -24,6 +24,7 @@ tz_credits:
   role: writer
   ref: 1985/the-road-less-traveled
 born: '1948-09-20'
+born_place: "Bayonne, New Jersey"
 bio: >-
   Before A Song of Ice and Fire made him world-famous, George R. R. Martin worked on staff for the 1985
   revival, his first television job. He adapted Roger Zelazny's The Last Defender of Camelot and wrote
@@ -31,7 +32,14 @@ bio: >-
   led him to Beauty and the Beast and a decade in Hollywood before his return to novels.
 links:
   wikipedia: https://en.wikipedia.org/wiki/George_R._R._Martin
+ids:
+  wikidata: Q181677
+  imdb: nm0552333
 sources:
 - title: George R. R. Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/George_R._R._Martin
+- title: "Wikidata: George R. R. Martin"
+  url: https://www.wikidata.org/wiki/Q181677
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

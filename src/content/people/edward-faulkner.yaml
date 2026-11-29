@@ -1,14 +1,24 @@
 name: Edward Faulkner
-born: '1932-02-09'
+born: '1932-02-29'
+died: '2025-08-26'
+born_place: "Lexington, Kentucky"
+died_place: "Vista, California"
 roles:
 - actor
 bio: >-
   Edward Faulkner guest-starred on Rod Serling's western The Loner in "The Lonely Calico Queen" (1965). He was a
   member of John Wayne's stock company, appearing in McLintock!, The Green Berets and Rio Lobo.
 relevance: related
+ids:
+  wikidata: Q5342872
+  imdb: nm0269067
 sources:
 - title: Edward Faulkner - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_Faulkner
+- title: "Wikidata: Edward Faulkner"
+  url: https://www.wikidata.org/wiki/Q5342872
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1932-02-09 to 1932-02-29: Wikidata and the Wikipedia article (revision 1382464443) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

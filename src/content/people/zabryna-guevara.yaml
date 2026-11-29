@@ -1,4 +1,6 @@
 name: Zabryna Guevara
+born: '1972-01-12'
+born_place: "United States"
 roles:
 - actor
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   "Point of Origin" (2019), a first-season episode of Jordan Peele's revival. She played Captain Sarah Essen on
   Gotham and has appeared in Burn Notice and the film Sweet Thing.
 relevance: core
+ids:
+  wikidata: Q18390633
+  imdb: nm1478285
 sources:
 - title: Zabryna Guevara - Wikipedia
   url: https://en.wikipedia.org/wiki/Zabryna_Guevara
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Zabryna Guevara"
+  url: https://www.wikidata.org/wiki/Q18390633
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

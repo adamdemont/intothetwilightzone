@@ -3,15 +3,23 @@ roles:
 - actor
 - model
 born: '1973-05-25'
+born_place: "Murray, Kentucky"
 bio: >-
   Molly Sims starred in the 2003 remake of "Eye of the Beholder" for the UPN revival. A model turned actress, she
   played Delinda Deline on Las Vegas and hosted Project Runway All Stars.
 relevance: core
+ids:
+  wikidata: Q236537
+  imdb: nm0801356
 sources:
 - title: Molly Sims - Wikipedia
   url: https://en.wikipedia.org/wiki/Molly_Sims
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
+- title: "Wikidata: Molly Sims"
+  url: https://www.wikidata.org/wiki/Q236537
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

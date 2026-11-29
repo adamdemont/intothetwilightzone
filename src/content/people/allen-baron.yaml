@@ -1,5 +1,6 @@
 name: Allen Baron
 born: '1927'
+born_place: "Brooklyn, New York"
 roles:
 - director
 - writer
@@ -10,11 +11,18 @@ bio: >-
   directing and starring in the independent noir Blast of Silence (1961), and later directed a great deal of episodic
   television.
 relevance: related
+ids:
+  wikidata: Q970442
+  imdb: nm0056191
 sources:
 - title: Allen Baron - Wikipedia
   url: https://en.wikipedia.org/wiki/Allen_Baron
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
+- title: "Wikidata: Allen Baron"
+  url: https://www.wikidata.org/wiki/Q970442
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

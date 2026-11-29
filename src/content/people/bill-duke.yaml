@@ -3,16 +3,24 @@ roles:
 - director
 - actor
 born: '1943-02-26'
+born_place: "Poughkeepsie, New York"
 bio: >-
   Bill Duke directed "The Junction" (1987), a 1980s-revival segment about two miners from different eras trapped
   together underground. Known as an imposing screen actor in Commando and Predator, he became a respected director
   of television and of features including A Rage in Harlem, Deep Cover and Sister Act 2.
 relevance: core
+ids:
+  wikidata: Q722312
+  imdb: nm0004886
 sources:
 - title: Bill Duke - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Duke
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Bill Duke"
+  url: https://www.wikidata.org/wiki/Q722312
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

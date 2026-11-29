@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1899-02-15'
 died: '1985-08-14'
+born_place: "Litchfield, Minnesota"
+died_place: "Woodland Hills, California"
 bio: >-
   Gale Sondergaard appeared in "The Dark Boy" (1971), the Night Gallery ghost story set in a frontier schoolhouse,
   during the late-career return that followed her blacklisting. She won the first Academy Award for Best Supporting
@@ -10,11 +12,18 @@ bio: >-
   career stalled after her husband, director Herbert Biberman, was jailed as one of the Hollywood Ten and she refused
   to testify before HUAC.
 relevance: related
+ids:
+  wikidata: Q233845
+  imdb: nm0814216
 sources:
 - title: Gale Sondergaard - Wikipedia
   url: https://en.wikipedia.org/wiki/Gale_Sondergaard
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Gale Sondergaard"
+  url: https://www.wikidata.org/wiki/Q233845
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

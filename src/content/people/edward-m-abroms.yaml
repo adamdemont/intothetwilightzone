@@ -4,11 +4,16 @@ roles:
 - editor
 born: '1935'
 died: '2018'
+born_place: "Los Angeles, California"
+died_place: "Thousand Oaks, California"
 bio: >-
   Edward M. Abroms directed "Something in the Woodwork" (1973), a late Night Gallery hour about a lonely woman (Geraldine
   Page) who befriends a ghost in her attic. An Emmy-winning editor, he cut Steven Spielberg's early work including
   The Sugarland Express and was nominated for an Academy Award for editing Blue Thunder (1983).
 relevance: related
+ids:
+  wikidata: Q15453655
+  imdb: nm0002155
 sources:
 - title: Edward M. Abroms - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_M._Abroms
@@ -16,6 +21,10 @@ sources:
   url: https://deadinadecade.blogspot.com/2018/02/edward-m-abroms-obit.html
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Edward M. Abroms"
+  url: https://www.wikidata.org/wiki/Q15453655
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

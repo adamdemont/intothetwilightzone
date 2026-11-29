@@ -1,5 +1,6 @@
 name: Marshall Allman
 born: '1984'
+born_place: "Austin, Texas"
 roles:
 - actor
 - voice actor
@@ -8,11 +9,18 @@ bio: >-
   in the Dark," "Nick of Time," "Black Leather Jackets" and "He's Alive." On screen he played L.J. Burrows on Prison
   Break and Tommy Mickens on True Blood.
 relevance: related
+ids:
+  wikidata: Q297348
+  imdb: nm1483867
 sources:
 - title: Marshall Allman - Wikipedia
   url: https://en.wikipedia.org/wiki/Marshall_Allman
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Marshall Allman"
+  url: https://www.wikidata.org/wiki/Q297348
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

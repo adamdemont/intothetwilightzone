@@ -4,6 +4,8 @@ roles:
 - producer
 born: '1918'
 died: '2014'
+born_place: "Humboldt, Nebraska"
+died_place: "Olympia, Washington"
 bio: >-
   Don Ingalls was the most frequent writer of The Sixth Sense (1972), credited on seven episodes including "The
   Man Who Died at Three and Nine" and "With Affection, Jack the Ripper"; the series' episodes were later cut down
@@ -11,11 +13,18 @@ bio: >-
   Korean War veteran, he wrote and produced westerns such as Have Gun - Will Travel and Gunsmoke, wrote two Star
   Trek episodes including "A Private Little War," and later produced Fantasy Island.
 relevance: related
+ids:
+  wikidata: Q25913018
+  imdb: nm0408681
 sources:
 - title: Don Ingalls - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Ingalls
 - title: Star Trek Screenwriter Don Ingalls Has Died - Dead in a Decade
   url: https://deadinadecade.blogspot.com/2014/03/don-ingalls-obit.html
+- title: "Wikidata: Don Ingalls"
+  url: https://www.wikidata.org/wiki/Q25913018
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

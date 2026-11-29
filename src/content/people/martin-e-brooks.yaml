@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1925-11-30'
 died: '2015-12-07'
+born_place: "The Bronx, New York"
+died_place: "Studio City, California"
 bio: >-
   Martin E. Brooks appeared in "The Last Laurel" (1971), a first-season Night Gallery segment about a paralyzed
   former athlete who uses astral projection to spy on his wife. He is best known as Dr. Rudy Wells, the scientist
   who oversees the bionic agents in The Six Million Dollar Man and The Bionic Woman, and played Arthur Cogswell
   on Dallas.
 relevance: related
+ids:
+  wikidata: Q3850056
+  imdb: nm0112138
 sources:
 - title: Martin E. Brooks - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_E._Brooks
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Martin E. Brooks"
+  url: https://www.wikidata.org/wiki/Q3850056
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

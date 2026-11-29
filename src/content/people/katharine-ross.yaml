@@ -2,17 +2,25 @@ name: Katharine Ross
 roles:
 - actor
 born: '1940-01-29'
+born_place: "Hollywood, California"
 bio: >-
   Katharine Ross guest-starred in "Widow on the Evening Stage" (1965), an episode of Rod Serling's post- Civil War
   western series The Loner, early in her career. Soon after, she earned an Academy Award nomination as Elaine Robinson
   in The Graduate and played Etta Place in Butch Cassidy and the Sundance Kid; she also starred in The Stepford
   Wives.
 relevance: related
+ids:
+  wikidata: Q232837
+  imdb: nm0001684
 sources:
 - title: Katharine Ross - Wikipedia
   url: https://en.wikipedia.org/wiki/Katharine_Ross
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Katharine Ross"
+  url: https://www.wikidata.org/wiki/Q232837
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

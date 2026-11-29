@@ -3,16 +3,24 @@ roles:
 - actor
 - voice actor
 born: '1967'
+born_place: "Odessa, Texas"
 bio: >-
   Stephnie Weir voiced roles in two Twilight Zone Radio Dramas, the full-cast audio remakes of the original series:
   Earl Hamner Jr.'s Ozark witch tale "Jess-Belle" and "Stopover in a Quiet Town." A Chicago improv performer, she
   was a cast member of MADtv from 2000 to 2006 and later appeared in The Comedians and other comedies.
 relevance: related
+ids:
+  wikidata: Q3550728
+  imdb: nm0918633
 sources:
 - title: Stephnie Weir - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephnie_Weir
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Stephnie Weir"
+  url: https://www.wikidata.org/wiki/Q3550728
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

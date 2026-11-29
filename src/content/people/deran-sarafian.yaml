@@ -2,16 +2,24 @@ name: Deran Sarafian
 roles:
 - director
 born: '1958'
+born_place: "Los Angeles, California"
 bio: >-
   Deran Sarafian directed "Mr. Motivation" (2002), an episode of the UPN revival of The Twilight Zone. The son of
   director Richard C. Sarafian, he directed the features Terminal Velocity and Gunmen and became a prolific television
   director, notably on House and CSI: Miami.
 relevance: core
+ids:
+  wikidata: Q951523
+  imdb: nm0764776
 sources:
 - title: Deran Sarafian - Wikipedia
   url: https://en.wikipedia.org/wiki/Deran_Sarafian
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Deran Sarafian"
+  url: https://www.wikidata.org/wiki/Q951523
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

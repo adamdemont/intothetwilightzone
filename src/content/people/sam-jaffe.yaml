@@ -1,6 +1,8 @@
 name: Sam Jaffe
 born: '1891-03-10'
 died: '1984-03-24'
+born_place: "New York City, New York"
+died_place: "Beverly Hills, California"
 roles:
 - actor
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   was nominated for an Academy Award for The Asphalt Jungle and played the title role in Gunga Din, the High Lama
   in Lost Horizon and Dr. Zorba on Ben Casey. He was blacklisted in the 1950s.
 relevance: related
+ids:
+  wikidata: Q719247
+  imdb: nm0415488
 sources:
 - title: Sam Jaffe - Wikipedia
   url: https://en.wikipedia.org/wiki/Sam_Jaffe
 - title: Night Gallery (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery_(film)
+- title: "Wikidata: Sam Jaffe"
+  url: https://www.wikidata.org/wiki/Q719247
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

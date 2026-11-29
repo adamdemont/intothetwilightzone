@@ -1,4 +1,6 @@
 name: Perry Lang
+born: '1959-12-24'
+born_place: "Palo Alto, California"
 roles:
 - director
 - actor
@@ -7,11 +9,18 @@ bio: >-
   worked as an actor in Steven Spielberg's 1941 and Samuel Fuller's The Big Red One before becoming a prolific television
   director.
 relevance: core
+ids:
+  wikidata: Q3900088
+  imdb: nm0485878
 sources:
 - title: Perry Lang - Wikipedia
   url: https://en.wikipedia.org/wiki/Perry_Lang
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Perry Lang"
+  url: https://www.wikidata.org/wiki/Q3900088
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

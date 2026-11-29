@@ -1,4 +1,8 @@
 name: Dee Hartford
+born: '1928-04-21'
+died: '2018-10-21'
+born_place: "Salt Lake City, Utah"
+died_place: "Palm Desert, California"
 roles:
 - actor
 bio: >-
@@ -6,9 +10,16 @@ bio: >-
   pool, in "The Bewitchin' Pool," the last episode produced for the original series. A fashion model before she
   acted, she was married for a time to director Howard Hawks and made many television guest appearances in the 1960s.
 relevance: core
+ids:
+  wikidata: Q5249911
+  imdb: nm0366690
 sources:
 - title: Dee Hartford - Wikipedia
   url: https://en.wikipedia.org/wiki/Dee_Hartford
+- title: "Wikidata: Dee Hartford"
+  url: https://www.wikidata.org/wiki/Q5249911
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

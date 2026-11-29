@@ -1,6 +1,8 @@
 name: Walter Burke
-born: '1909-08-25'
+born: '1908-08-25'
 died: '1984-08-04'
+born_place: "Brooklyn, New York"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   early network dramas to cast a Black actor in the lead without making race the subject. A small, wiry character
   actor, he appeared in All the King's Men and dozens of television series from the 1950s through the 1970s.
 relevance: core
+ids:
+  wikidata: Q7964422
+  imdb: nm0121900
 sources:
 - title: Walter Burke - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Burke
+- title: "Wikidata: Walter Burke"
+  url: https://www.wikidata.org/wiki/Q7964422
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1909-08-25 to 1908-08-25: Wikidata and the Wikipedia article (revision 1378398704) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

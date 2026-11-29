@@ -2,18 +2,27 @@ name: Bruce Bilson
 roles:
 - director
 born: '1928'
-died: '2025'
+died: '2026-01-16'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Bruce Bilson directed "Welcome to Winfield" (1986), a comic 1980s-revival segment about the Angel of Death chasing
   a runaway patient to a sleepy Western town. He won an Emmy for directing Get Smart and directed hundreds of sitcom
   episodes, including Hogan's Heroes and The Andy Griffith Show; he was the grandfather of actress Rachel Bilson.
   He died at 97.
 relevance: core
+ids:
+  wikidata: Q991544
+  imdb: nm0082676
 sources:
 - title: Bruce Bilson - Wikipedia
   url: https://en.wikipedia.org/wiki/Bruce_Bilson
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Bruce Bilson"
+  url: https://www.wikidata.org/wiki/Q991544
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2025 to 2026-01-16: Wikidata and the Wikipedia article (revision 1372218921) agree. Read 2026-11-29."
 media:
 - title: Remembering Bruce Bilson - Television Academy Foundation The Interviews
   url: https://interviews.televisionacademy.com/news/remembering-bruce-bilson

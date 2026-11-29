@@ -1,6 +1,8 @@
 name: Seymour Cassel
 born: '1935-01-22'
 died: '2019-04-07'
+born_place: "Detroit, Michigan"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   a man who discovers he can trade traits with other people. He was a key member of John Cassavetes' company, nominated
   for an Academy Award for Faces, and later worked often with Wes Anderson.
 relevance: core
+ids:
+  wikidata: Q708153
+  imdb: nm0001025
 sources:
 - title: Seymour Cassel - Wikipedia
   url: https://en.wikipedia.org/wiki/Seymour_Cassel
+- title: "Wikidata: Seymour Cassel"
+  url: https://www.wikidata.org/wiki/Q708153
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

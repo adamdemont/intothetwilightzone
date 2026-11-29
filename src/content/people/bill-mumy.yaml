@@ -23,6 +23,7 @@ tz_credits:
   role: Anthony Fremont
   ref: 2002/its-still-a-good-life
 born: '1954-02-01'
+born_place: "San Gabriel, California"
 bio: >-
   Bill Mumy began acting as a child and went on to star as Will Robinson in Lost in Space and Lennier
   in Babylon 5, as well as working as a musician and writer. He is the franchise's most-revisited actor:
@@ -30,9 +31,16 @@ bio: >-
   in Twilight Zone: The Movie, and a return as the adult Anthony in the 2003 sequel.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Bill_Mumy
+ids:
+  wikidata: Q748584
+  imdb: nm0612621
 sources:
 - title: Bill Mumy - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Mumy
+- title: "Wikidata: Bill Mumy"
+  url: https://www.wikidata.org/wiki/Q748584
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Bill Mumy interview, The Interviews: An Oral History of Television'

@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1914-06-18'
 died: '1998-08-24'
+born_place: "Owatonna, Minnesota"
+died_place: "Bedford, New York"
 bio: >-
   E. G. Marshall starred in "Death in the Family" (1971), the Night Gallery season-two opener written by Rod Serling,
   as a lonely small-town mortician who gives his corpses a family life. He was Juror No. 4 in 12 Angry Men, won
   two Emmys as the lawyer Lawrence Preston on The Defenders, and hosted the CBS Radio Mystery Theater.
 relevance: related
+ids:
+  wikidata: Q706165
+  imdb: nm0550855
 sources:
 - title: E. G. Marshall - Wikipedia
   url: https://en.wikipedia.org/wiki/E._G._Marshall
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: E. G. Marshall"
+  url: https://www.wikidata.org/wiki/Q706165
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

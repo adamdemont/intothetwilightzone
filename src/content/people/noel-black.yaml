@@ -1,6 +1,8 @@
 name: Noel Black
 born: '1937-06-30'
 died: '2014-07-05'
+born_place: "Chicago, Illinois"
+died_place: "Santa Barbara, California"
 roles:
 - director
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   Silverberg's story, and "Song of the Younger World" (1987). He is best known for the cult thriller Pretty Poison
   (1968), with Anthony Perkins and Tuesday Weld.
 relevance: core
+ids:
+  wikidata: Q3342653
+  imdb: nm0085457
 sources:
 - title: Noel Black - Wikipedia
   url: https://en.wikipedia.org/wiki/Noel_Black
+- title: "Wikidata: Noel Black"
+  url: https://www.wikidata.org/wiki/Q3342653
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

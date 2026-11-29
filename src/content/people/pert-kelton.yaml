@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1907-10-14'
 died: '1968-10-30'
+born_place: "Great Falls, Montana"
+died_place: "Ridgewood, New Jersey"
 bio: >-
   Pert Kelton played Mrs. Grinstead, the worried mother of Robert Duvall's lonely clerk who falls for a figure in
   a museum dollhouse, in the hour-long "Miniature" (1963). She was the first Alice Kramden in The Honeymooners sketches
   on DuMont's Cavalcade of Stars before being blacklisted, and played Mrs. Paroo in The Music Man on Broadway and
   film.
 relevance: core
+ids:
+  wikidata: Q7170789
+  imdb: nm0447125
 sources:
 - title: Pert Kelton - Wikipedia
   url: https://en.wikipedia.org/wiki/Pert_Kelton
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Pert Kelton"
+  url: https://www.wikidata.org/wiki/Q7170789
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

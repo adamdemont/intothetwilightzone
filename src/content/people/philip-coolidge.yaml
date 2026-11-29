@@ -1,4 +1,8 @@
 name: Philip Coolidge
+born: '1908-08-05'
+died: '1967-05-23'
+born_place: "Concord, Massachusetts"
+died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   character actor in the 1950s and 1960s. He played the theatre owner Ollie Higgins in William Castle's The Tingler
   (1959) and a doctor in Hitchcock's North by Northwest (1959).
 relevance: core
+ids:
+  wikidata: Q16005786
+  imdb: nm0177642
 sources:
 - title: Philip Coolidge - Wikipedia
   url: https://en.wikipedia.org/wiki/Philip_Coolidge
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/A_Piano_in_the_House
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Philip Coolidge"
+  url: https://www.wikidata.org/wiki/Q16005786
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

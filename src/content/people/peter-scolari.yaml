@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1955-09-12'
 died: '2021-10-22'
+born_place: "New Rochelle, New York"
+died_place: "Manhattan, New York"
 bio: >-
   Peter Scolari starred in "The Trance" (1988), a third-season revival episode about a phony channeler who begins
   to speak for something genuinely evil. He co-starred with Tom Hanks in Bosom Buddies (1980-82), played the producer
   Michael Harris on Newhart, and late in his career won an Emmy for playing Lena Dunham's father on Girls.
 relevance: core
+ids:
+  wikidata: Q1740243
+  imdb: nm0778642
 sources:
 - title: Peter Scolari - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Scolari
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Peter Scolari"
+  url: https://www.wikidata.org/wiki/Q1740243
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -1,14 +1,22 @@
 name: Mel Rodriguez
 born: '1973-06-12'
+born_place: "Miami, Florida"
 roles:
 - actor
 bio: >-
   Mel Rodriguez appeared in "The Who of You" (2020), the 2019 revival episode about a struggling actor who can jump
   into other people's bodies. He is known for The Last Man on Earth, Better Call Saul and Getting On.
 relevance: core
+ids:
+  wikidata: Q28717
+  imdb: nm0735440
 sources:
 - title: Mel Rodriguez - Wikipedia
   url: https://en.wikipedia.org/wiki/Mel_Rodriguez
+- title: "Wikidata: Mel Rodriguez"
+  url: https://www.wikidata.org/wiki/Q28717
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

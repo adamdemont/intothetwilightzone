@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1926-05-08'
 died: '2017-04-06'
+born_place: "Queens, New York"
+died_place: "Beverly Hills, California"
 bio: >-
   Don Rickles played one of the boorish barroom bettors who mock Burgess Meredith's meek vacuum-cleaner salesman
   in "Mr. Dingle, the Strong" (1961), before aliens hand Dingle superhuman strength. The insult comic of Las Vegas
   and the Tonight Show, he also acted in Run Silent, Run Deep, Kelly's Heroes and Casino, and voiced Mr. Potato
   Head in the Toy Story films.
 relevance: core
+ids:
+  wikidata: Q269890
+  imdb: nm0725543
 sources:
 - title: Don Rickles - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Rickles
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Don Rickles"
+  url: https://www.wikidata.org/wiki/Q269890
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

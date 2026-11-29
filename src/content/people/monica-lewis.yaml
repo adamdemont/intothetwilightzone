@@ -4,16 +4,25 @@ roles:
 - singer
 born: '1922-05-05'
 died: '2015-06-12'
+born_place: "Chicago, Illinois"
+died_place: "Woodland Hills, California"
 bio: >-
   Monica Lewis played the mother of a disfigured boy in Rod Serling's Night Gallery segment "The Different Ones"
   (1971), opposite Dana Andrews. A big-band and radio singer who recorded for Decca and voiced the Chiquita Banana
   jingle, she acted in MGM films and was married to Universal executive Jennings Lang.
 relevance: related
+ids:
+  wikidata: Q4961917
+  imdb: nm0507569
 sources:
 - title: Monica Lewis - Wikipedia
   url: https://en.wikipedia.org/wiki/Monica_Lewis
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Monica Lewis"
+  url: https://www.wikidata.org/wiki/Q4961917
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

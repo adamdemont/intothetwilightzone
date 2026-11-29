@@ -1,6 +1,8 @@
 name: Joseph Pevney
 born: '1911-09-15'
 died: '2008-05-18'
+born_place: "New York City, New York"
+died_place: "Palm Desert, California"
 roles:
 - director
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   some of the best-loved episodes of the original Star Trek, including "The City on the Edge of Forever," "Amok
   Time" and "The Trouble with Tribbles."
 relevance: related
+ids:
+  wikidata: Q1350636
+  imdb: nm0678928
 sources:
 - title: Joseph Pevney - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Pevney
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Joseph Pevney"
+  url: https://www.wikidata.org/wiki/Q1350636
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,4 +1,6 @@
 name: Lance E. Nichols
+born: '1955-07-13'
+born_place: "New Orleans, Louisiana"
 roles:
 - actor
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   "Dead Man's Shoes," with Helen Mirren as the shy clerk possessed by a murdered woman's spirit. A New Orleans-based
   character actor, he is best known as Larry Williams on HBO's Treme.
 relevance: core
+ids:
+  wikidata: Q6483378
+  imdb: nm0629634
 sources:
 - title: Lance E. Nichols - Wikipedia
   url: https://en.wikipedia.org/wiki/Lance_E._Nichols
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Lance E. Nichols"
+  url: https://www.wikidata.org/wiki/Q6483378
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,15 +1,24 @@
 name: Joseph Whipp
+born: '1941-07-12'
+born_place: "San Francisco, California"
 roles:
 - actor
 bio: >-
   Joseph Whipp appeared in "Wordplay" (1985), the Wes Craven-directed premiere segment of the 1985 revival. He also
   played Sergeant Parker in Craven's A Nightmare on Elm Street (1984).
 relevance: core
+ids:
+  wikidata: Q255676
+  imdb: nm0924178
 sources:
 - title: Joseph Whipp - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Whipp
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Joseph Whipp"
+  url: https://www.wikidata.org/wiki/Q255676
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

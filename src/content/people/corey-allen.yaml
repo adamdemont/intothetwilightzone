@@ -1,6 +1,8 @@
 name: Corey Allen
 born: '1934-06-29'
 died: '2010-06-27'
+born_place: "Cleveland, Ohio"
+died_place: "Hollywood, California"
 roles:
 - actor
 - director
@@ -9,9 +11,16 @@ bio: >-
   played the doomed gang leader Buzz in Rebel Without a Cause; he later became a television director, winning an
   Emmy for Hill Street Blues and directing the pilot of Star Trek: The Next Generation.
 relevance: related
+ids:
+  wikidata: Q1132617
+  imdb: nm0001904
 sources:
 - title: Corey Allen - Wikipedia
   url: https://en.wikipedia.org/wiki/Corey_Allen
+- title: "Wikidata: Corey Allen"
+  url: https://www.wikidata.org/wiki/Q1132617
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

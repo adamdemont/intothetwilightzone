@@ -1,6 +1,8 @@
 name: Joseph Schildkraut
 born: '1896-03-22'
 died: '1964-01-21'
+born_place: "Vienna, Austria"
+died_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -11,9 +13,16 @@ bio: >-
   Emile Zola (1937) and played Otto Frank on stage and screen in The Diary of Anne Frank. His Twilight Zone episodes
   were among his last work; he died in 1964.
 relevance: core
+ids:
+  wikidata: Q93632
+  imdb: nm0771584
 sources:
 - title: Joseph Schildkraut - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Schildkraut
+- title: "Wikidata: Joseph Schildkraut"
+  url: https://www.wikidata.org/wiki/Q93632
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

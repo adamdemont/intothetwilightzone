@@ -1,5 +1,6 @@
 name: Lisa Jakub
 born: '1978-12-27'
+born_place: "Toronto, Canada"
 roles:
 - actor
 - author
@@ -8,9 +9,16 @@ bio: >-
   season. The Canadian actress is best known as Lydia Hillard, the eldest daughter, in Mrs. Doubtfire, and appeared
   in Independence Day. She later left acting and wrote the memoir You Look Like That Girl.
 relevance: core
+ids:
+  wikidata: Q253785
+  imdb: nm0004356
 sources:
 - title: Lisa Jakub - Wikipedia
   url: https://en.wikipedia.org/wiki/Lisa_Jakub
+- title: "Wikidata: Lisa Jakub"
+  url: https://www.wikidata.org/wiki/Q253785
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -2,16 +2,24 @@ name: Morena Baccarin
 roles:
 - actor
 born: '1979-06-02'
+born_place: "Rio de Janeiro, Brazil"
 bio: >-
   Morena Baccarin starred in "Downtime" (2020), a second-season episode of the 2019 Twilight Zone in which a hotel
   manager learns that her life is a simulation. The Brazilian-born actress played Inara Serra in Firefly and Serenity,
   Jessica Brody on Homeland, and Vanessa in the Deadpool films.
 relevance: core
+ids:
+  wikidata: Q231091
+  imdb: nm1072555
 sources:
 - title: Morena Baccarin - Wikipedia
   url: https://en.wikipedia.org/wiki/Morena_Baccarin
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Morena Baccarin"
+  url: https://www.wikidata.org/wiki/Q231091
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

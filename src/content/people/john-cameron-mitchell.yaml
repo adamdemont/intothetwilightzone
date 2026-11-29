@@ -2,16 +2,24 @@ name: John Cameron Mitchell
 roles:
 - actor
 born: '1963-04-21'
+born_place: "El Paso, Texas"
 bio: >-
   John Cameron Mitchell appeared early in his career in "The Last Defender of Camelot" (1986), the 1985 revival's
   adaptation of Roger Zelazny's story about Lancelot surviving into the modern world, scripted by George R. R. Martin.
   He later wrote, directed and starred in Hedwig and the Angry Inch, and directed Shortbus and Rabbit Hole.
 relevance: core
+ids:
+  wikidata: Q443995
+  imdb: nm0593463
 sources:
 - title: John Cameron Mitchell - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Cameron_Mitchell
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: John Cameron Mitchell"
+  url: https://www.wikidata.org/wiki/Q443995
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

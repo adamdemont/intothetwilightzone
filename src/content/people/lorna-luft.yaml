@@ -3,16 +3,24 @@ roles:
 - actor
 - singer
 born: '1952-11-21'
+born_place: "Santa Monica, California"
 bio: >-
   Lorna Luft appeared in "Children's Zoo" (1985), the 1980s-revival segment in which an unhappy girl gets to choose
   new parents from a zoo of caged adults. The daughter of Judy Garland and Sid Luft, she is a cabaret and stage
   performer who starred in Grease 2.
 relevance: core
+ids:
+  wikidata: Q448983
+  imdb: nm0005167
 sources:
 - title: Lorna Luft - Wikipedia
   url: https://en.wikipedia.org/wiki/Lorna_Luft
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Lorna Luft"
+  url: https://www.wikidata.org/wiki/Q448983
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Lloyd Bochner
 born: '1924-07-29'
 died: '2005-10-29'
+born_place: "Toronto, Canada"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   Serve Man really is, in the 1962 episode "To Serve Man." The Canadian actor later played Cecil Colby on Dynasty
   and appeared in The Naked Gun 2 1/2; his son is actor Hart Bochner.
 relevance: core
+ids:
+  wikidata: Q602872
+  imdb: nm0001957
 sources:
 - title: Lloyd Bochner - Wikipedia
   url: https://en.wikipedia.org/wiki/Lloyd_Bochner
 - title: To Serve Man (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/To_Serve_Man_(The_Twilight_Zone)
+- title: "Wikidata: Lloyd Bochner"
+  url: https://www.wikidata.org/wiki/Q602872
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

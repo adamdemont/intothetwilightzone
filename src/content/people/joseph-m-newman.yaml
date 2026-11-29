@@ -1,6 +1,8 @@
 name: Joseph M. Newman
-born: '1909-08-07'
+born: '1909-08-17'
 died: '2006-01-23'
+born_place: "Logan, Utah"
+died_place: "Simi Valley, California"
 roles:
 - director
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   director at MGM in the 1920s and became a solid studio director of films such as 711 Ocean Drive and the science-fiction
   classic This Island Earth (1955).
 relevance: core
+ids:
+  wikidata: Q466631
+  imdb: nm0628149
 sources:
 - title: Joseph M. Newman - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_M._Newman
+- title: "Wikidata: Joseph M. Newman"
+  url: https://www.wikidata.org/wiki/Q466631
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1909-08-07 to 1909-08-17: Wikidata and the Wikipedia article (revision 1360449774) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

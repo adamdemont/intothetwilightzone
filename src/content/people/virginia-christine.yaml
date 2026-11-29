@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1920-03-05'
 died: '1996-07-24'
+born_place: "Stanton, Iowa"
+died_place: "Los Angeles, California"
 bio: >-
   Virginia Christine played Ethel Bedeker, the long-suffering wife of hypochondriac Walter Bedeker, in the first-season
   episode "Escape Clause" (1959). She appeared in Invasion of the Body Snatchers and Guess Who's Coming to Dinner
   and was famous for two decades as Mrs. Olson in Folgers coffee commercials.
 relevance: core
+ids:
+  wikidata: Q275543
+  imdb: nm0160417
 sources:
 - title: Virginia Christine - Wikipedia
   url: https://en.wikipedia.org/wiki/Virginia_Christine
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Virginia Christine"
+  url: https://www.wikidata.org/wiki/Q275543
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

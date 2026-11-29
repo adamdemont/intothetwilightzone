@@ -2,16 +2,24 @@ name: Larenz Tate
 roles:
 - actor
 born: '1975-09-08'
+born_place: "Chicago, Illinois"
 bio: >-
   Larenz Tate appeared as a child actor in the 1985 remake of "Night of the Meek," starring Richard Mulligan as
   the department-store Santa whose bag dispenses whatever people need. As an adult he became known for O-Dog in
   Menace II Society, Love Jones and Ray, and played Councilman Rashad Tate on Power.
 relevance: core
+ids:
+  wikidata: Q1805906
+  imdb: nm0005478
 sources:
 - title: Larenz Tate - Wikipedia
   url: https://en.wikipedia.org/wiki/Larenz_Tate
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Larenz Tate"
+  url: https://www.wikidata.org/wiki/Q1805906
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

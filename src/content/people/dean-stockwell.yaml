@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/a-quality-of-mercy
 born: '1936-03-05'
 died: '2021-11-07'
+born_place: "North Hollywood, California"
+died_place: "Whangārei, New Zealand"
 bio: >-
   Dean Stockwell was a child star at MGM who matured into a Cannes-winning actor and an Oscar nominee
   for Married to the Mob, later beloved as Al Calavicci on Quantum Leap. In "A Quality of Mercy" he played
@@ -15,7 +17,14 @@ bio: >-
   to the franchise in the late-1980s revival.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Dean_Stockwell
+ids:
+  wikidata: Q345212
+  imdb: nm0001777
 sources:
 - title: Dean Stockwell - Wikipedia
   url: https://en.wikipedia.org/wiki/Dean_Stockwell
+- title: "Wikidata: Dean Stockwell"
+  url: https://www.wikidata.org/wiki/Q345212
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -3,17 +3,26 @@ roles:
 - director
 born: '1919-06-09'
 died: '1989-05-22'
+born_place: "Berlin, Germany"
+died_place: "Los Angeles, California"
 bio: >-
   Gerd Oswald directed two first-season episodes of the 1980s Twilight Zone revival, "The Beacon" and "The Star"
   (1985), the latter adapted from Arthur C. Clarke's story. The son of German director Richard Oswald, he made the
   film noir A Kiss Before Dying (1956) and became one of the defining directors of The Outer Limits, directing fourteen
   of its episodes; he also directed Star Trek's "The Conscience of the King."
 relevance: core
+ids:
+  wikidata: Q316957
+  imdb: nm0652631
 sources:
 - title: Gerd Oswald - Wikipedia
   url: https://en.wikipedia.org/wiki/Gerd_Oswald
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Gerd Oswald"
+  url: https://www.wikidata.org/wiki/Q316957
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

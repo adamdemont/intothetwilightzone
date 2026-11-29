@@ -16,6 +16,8 @@ tz_credits:
   ref: 1959/jess-belle
 born: '1926-07-26'
 died: '2015-04-06'
+born_place: "Powderly, Kentucky"
+died_place: "Hickory, North Carolina"
 bio: >-
   James Best guest-starred in hundreds of TV episodes and Westerns before becoming famous as Sheriff Rosco
   P. Coltrane on The Dukes of Hazzard; he was also a longtime acting teacher and painter. He appeared
@@ -23,9 +25,16 @@ bio: >-
   in "The Last Rites of Jeff Myrtlebank".
 links:
   wikipedia: https://en.wikipedia.org/wiki/James_Best
+ids:
+  wikidata: Q268084
+  imdb: nm0078940
 sources:
 - title: James Best - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Best
 - title: The Grave (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Grave_(The_Twilight_Zone)
+- title: "Wikidata: James Best"
+  url: https://www.wikidata.org/wiki/Q268084
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

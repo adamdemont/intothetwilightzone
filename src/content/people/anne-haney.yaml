@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1934-03-04'
 died: '2001-05-26'
+born_place: "Memphis, Tennessee"
+died_place: "Studio City, California"
 bio: >-
   Anne Haney played the mother of a profoundly disabled son who can summon any object he sees in "The Toys of Caliban"
   (1986), George R. R. Martin's script for the 1985 revival. A character actress, she played the court- appointed
   social worker in Mrs. Doubtfire and the judge in Liar Liar.
 relevance: core
+ids:
+  wikidata: Q530627
+  imdb: nm0359774
 sources:
 - title: Anne Haney - Wikipedia
   url: https://en.wikipedia.org/wiki/Anne_Haney
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Anne Haney"
+  url: https://www.wikidata.org/wiki/Q530627
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

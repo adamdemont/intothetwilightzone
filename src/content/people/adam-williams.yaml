@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1922-11-26'
 died: '2006-12-04'
+born_place: "Wall Lake, Iowa"
+died_place: "Los Angeles, California"
 bio: >-
   Adam Williams played the friendly sailor whom the frightened driver Nan Adams picks up in "The Hitch-Hiker" (1960),
   and appeared in "A Most Unusual Camera" the same year. A dependable heavy of 1950s films, he is best remembered
   as Valerian, one of the thugs pursuing Cary Grant in North by Northwest (1959).
 relevance: core
+ids:
+  wikidata: Q4679979
+  imdb: nm0929965
 sources:
 - title: Adam Williams (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Adam_Williams_(actor)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Adam Williams (actor)"
+  url: https://www.wikidata.org/wiki/Q4679979
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

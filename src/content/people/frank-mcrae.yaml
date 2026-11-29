@@ -1,6 +1,8 @@
 name: Frank McRae
 born: '1944-03-18'
 died: '2021-04-29'
+born_place: "Memphis, Tennessee"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   season. A former NFL player, he became a familiar action-film character actor, as Captain Haden in 48 Hrs., Sharkey
   in the James Bond film Licence to Kill and Lieutenant Dekker in Last Action Hero.
 relevance: core
+ids:
+  wikidata: Q461691
+  imdb: nm0574433
 sources:
 - title: Frank McRae - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_McRae
+- title: "Wikidata: Frank McRae"
+  url: https://www.wikidata.org/wiki/Q461691
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,14 +2,22 @@ name: Barbara Eden
 roles:
 - actor
 born: '1931-08-23'
+born_place: "Tucson, Arizona"
 bio: >-
   Barbara Eden co-starred with Pat Boone as the wife of a kidnapped baby's father in The Yellow Canary (1963), a
   thriller with a screenplay by Rod Serling. She became a television icon as Jeannie on I Dream of Jeannie (1965-70),
   and also starred in 7 Faces of Dr. Lao and Harper Valley PTA.
 relevance: related
+ids:
+  wikidata: Q232298
+  imdb: nm0001174
 sources:
 - title: Barbara Eden - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Eden
+- title: "Wikidata: Barbara Eden"
+  url: https://www.wikidata.org/wiki/Q232298
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

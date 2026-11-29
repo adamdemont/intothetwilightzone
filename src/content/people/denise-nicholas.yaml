@@ -1,5 +1,6 @@
 name: Denise Nicholas
 born: '1944-07-12'
+born_place: "Detroit, Michigan"
 roles:
 - actor
 - author
@@ -7,9 +8,16 @@ bio: >-
   Denise Nicholas appeared in the Night Gallery segment "Logoda's Heads" (1971). She starred as Liz McIntyre on
   Room 222 and as Harriet DeLong on In the Heat of the Night, and wrote the novel Freshwater Road.
 relevance: related
+ids:
+  wikidata: Q919604
+  imdb: nm0629370
 sources:
 - title: Denise Nicholas - Wikipedia
   url: https://en.wikipedia.org/wiki/Denise_Nicholas
+- title: "Wikidata: Denise Nicholas"
+  url: https://www.wikidata.org/wiki/Q919604
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

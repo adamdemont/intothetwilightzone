@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1911-05-27'
 died: '1993-10-25'
+born_place: "St. Louis, Missouri"
+died_place: "Los Angeles, California"
 bio: >-
   Vincent Price starred in two Night Gallery segments: "Class of '99" (1971), as a professor administering a chilling
   final exam, and "The Return of the Sorcerer" (1972), from Clark Ashton Smith's story. His horror career intertwined
@@ -10,11 +12,18 @@ bio: >-
   and The Masque of the Red Death by Charles Beaumont, and The Last Man on Earth was adapted from Matheson's I Am
   Legend. He also acted in Serling's Playhouse 90 drama "Forbidden Area" (1956).
 relevance: related
+ids:
+  wikidata: Q219640
+  imdb: nm0001637
 sources:
 - title: Vincent Price - Wikipedia
   url: https://en.wikipedia.org/wiki/Vincent_Price
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Vincent Price"
+  url: https://www.wikidata.org/wiki/Q219640
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

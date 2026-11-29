@@ -3,16 +3,24 @@ roles:
 - actor
 - musician
 born: '1973-11-03'
+born_place: "Kings County Hospital Center, New York"
 bio: >-
   Rapper and actor Sticky Fingaz appeared in "Harsh Mistress" (2002), an episode of the UPN Twilight Zone revival.
   A founding member of the hip-hop group Onyx, known for "Slam" (1993), he played the title role in Blade: The Series
   (2006) and acted in films such as Clockers and Next Friday.
 relevance: core
+ids:
+  wikidata: Q704742
+  imdb: nm0277727
 sources:
 - title: Sticky Fingaz - Wikipedia
   url: https://en.wikipedia.org/wiki/Sticky_Fingaz
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Sticky Fingaz"
+  url: https://www.wikidata.org/wiki/Q704742
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

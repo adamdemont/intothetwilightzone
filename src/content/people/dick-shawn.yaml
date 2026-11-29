@@ -1,6 +1,8 @@
 name: Dick Shawn
 born: '1923-12-01'
 died: '1987-04-17'
+born_place: "Buffalo, New York"
+died_place: "San Diego, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   in Mel Brooks's The Producers and as Ethel Merman's son in It's a Mad, Mad, Mad, Mad World. He collapsed and died
   on stage during a stand-up performance in San Diego.
 relevance: core
+ids:
+  wikidata: Q3026633
+  imdb: nm0790071
 sources:
 - title: Dick Shawn - Wikipedia
   url: https://en.wikipedia.org/wiki/Dick_Shawn
+- title: "Wikidata: Dick Shawn"
+  url: https://www.wikidata.org/wiki/Q3026633
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

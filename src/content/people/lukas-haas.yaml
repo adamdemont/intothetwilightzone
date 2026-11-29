@@ -1,5 +1,6 @@
 name: Lukas Haas
 born: '1976-04-16'
+born_place: "West Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   Are Friends For?" and as an adult in the 2002 episode "Harsh Mistress." He broke through as the Amish boy in Witness
   (1985) and has since appeared in Mars Attacks!, Brick, Inception and First Man.
 relevance: core
+ids:
+  wikidata: Q532169
+  imdb: nm0001305
 sources:
 - title: Lukas Haas - Wikipedia
   url: https://en.wikipedia.org/wiki/Lukas_Haas
+- title: "Wikidata: Lukas Haas"
+  url: https://www.wikidata.org/wiki/Q532169
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,4 +1,6 @@
 name: Lisa Schrage
+born: '1963-03-02'
+born_place: "Vancouver, Canada"
 roles:
 - actor
 bio: >-
@@ -6,9 +8,16 @@ bio: >-
   Zone revival. The Canadian actress is best known to horror audiences as Mary Lou Maloney, the vengeful prom queen
   of Hello Mary Lou: Prom Night II (1987).
 relevance: core
+ids:
+  wikidata: Q139971161
+  imdb: nm0775076
 sources:
 - title: Lisa Schrage - Wikipedia
   url: https://en.wikipedia.org/wiki/Lisa_Schrage
+- title: "Wikidata: Lisa Schrage"
+  url: https://www.wikidata.org/wiki/Q139971161
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -4,6 +4,8 @@ roles:
 - producer
 born: '1926-04-05'
 died: '2024-05-09'
+born_place: "Detroit, Michigan"
+died_place: "Santa Monica, California"
 bio: >-
   Roger Corman directed several films written by Twilight Zone's leading writers: House of Usher (1960) from Richard
   Matheson's screenplay, The Intruder (1962) from Charles Beaumont's novel and script with William Shatner, and
@@ -11,11 +13,18 @@ bio: >-
   he produced hundreds of low-budget films, launched the careers of Francis Ford Coppola, Martin Scorsese and Jack
   Nicholson, and received an honorary Academy Award in 2009.
 relevance: related
+ids:
+  wikidata: Q318292
+  imdb: nm0000339
 sources:
 - title: Roger Corman - Wikipedia
   url: https://en.wikipedia.org/wiki/Roger_Corman
 - title: The Intruder (1962 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Intruder_(1962_film)
+- title: "Wikidata: Roger Corman"
+  url: https://www.wikidata.org/wiki/Q318292
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

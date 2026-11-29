@@ -2,16 +2,24 @@ name: Steve Kanaly
 roles:
 - actor
 born: '1946-03-14'
+born_place: "Burbank, California"
 bio: >-
   Steve Kanaly appeared in "Stranger in Possum Meadows" (1989), a third-season episode of the 1985 revival produced
   in Canada for syndication. He is best known as Ray Krebbs, the ranch foreman and half-brother of J. R. Ewing,
   on Dallas, and appeared in John Milius's Dillinger and The Wind and the Lion.
 relevance: core
+ids:
+  wikidata: Q471957
+  imdb: nm0437076
 sources:
 - title: Steve Kanaly - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Kanaly
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Steve Kanaly"
+  url: https://www.wikidata.org/wiki/Q471957
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

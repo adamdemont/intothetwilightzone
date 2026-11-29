@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1931-07-04'
 died: '1977-06-02'
+born_place: "Glengormley, United Kingdom"
+died_place: "Northridge, California"
 bio: >-
   Stephen Boyd starred as agent Grant in Fantastic Voyage (1966), based on a story by Twilight Zone writer Jerome
   Bixby and Otto Klement. The Northern Irish actor won a Golden Globe as Messala in Ben-Hur and appeared in The
   Fall of the Roman Empire.
 relevance: related
+ids:
+  wikidata: Q683299
+  imdb: nm0000963
 sources:
 - title: Stephen Boyd - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_Boyd
 - title: Fantastic Voyage - Wikipedia
   url: https://en.wikipedia.org/wiki/Fantastic_Voyage
+- title: "Wikidata: Stephen Boyd"
+  url: https://www.wikidata.org/wiki/Q683299
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

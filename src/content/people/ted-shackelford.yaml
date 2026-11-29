@@ -2,16 +2,24 @@ name: Ted Shackelford
 roles:
 - actor
 born: '1946-06-23'
+born_place: "Oklahoma City, Oklahoma"
 bio: >-
   Ted Shackelford starred in "The Crossing" (1988), a third-season episode of the 1985 revival about a priest haunted
   by a vision connected to a fatal accident in his past. He is best known as Gary Ewing on Dallas and its long-running
   spinoff Knots Landing.
 relevance: core
+ids:
+  wikidata: Q1969220
+  imdb: nm0787114
 sources:
 - title: Ted Shackelford - Wikipedia
   url: https://en.wikipedia.org/wiki/Ted_Shackelford
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Ted Shackelford"
+  url: https://www.wikidata.org/wiki/Q1969220
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

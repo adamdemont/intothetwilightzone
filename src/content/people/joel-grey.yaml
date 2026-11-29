@@ -2,17 +2,25 @@ name: Joel Grey
 roles:
 - actor
 born: '1932-04-11'
+born_place: "Cleveland, Ohio"
 bio: >-
   Joel Grey starred in "There Aren't Any More MacBanes" (1972), a Night Gallery segment about a spoiled young man
   who uses a sorcerer's book from his family's past to rid himself of his uncle. He won both a Tony Award (1967)
   and an Academy Award (1972) as the Master of Ceremonies in Cabaret, and later originated the Wizard in the Broadway
   musical Wicked.
 relevance: related
+ids:
+  wikidata: Q316641
+  imdb: nm0001297
 sources:
 - title: Joel Grey - Wikipedia
   url: https://en.wikipedia.org/wiki/Joel_Grey
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Joel Grey"
+  url: https://www.wikidata.org/wiki/Q316641
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

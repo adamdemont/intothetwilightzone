@@ -5,17 +5,26 @@ roles:
 - designer
 born: '1937-09-21'
 died: '2020-09-21'
+born_place: "Los Angeles, California"
+died_place: "Sydney, Australia"
 bio: >-
   Ron Cobb co-wrote, with his wife Robin Love, "Shelter Skelter" (1987), the 1985 revival segment about a survivalist
   who rides out an apparent nuclear war in his backyard bomb shelter, an idea that echoes the original series' "The
   Shelter." An influential political cartoonist and film designer, he worked on Dark Star, the Star Wars cantina
   creatures, Alien, Conan the Barbarian, The Abyss and the Back to the Future time machine.
 relevance: core
+ids:
+  wikidata: Q3441378
+  imdb: nm0167803
 sources:
 - title: Ron Cobb - Wikipedia
   url: https://en.wikipedia.org/wiki/Ron_Cobb
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Ron Cobb"
+  url: https://www.wikidata.org/wiki/Q3441378
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

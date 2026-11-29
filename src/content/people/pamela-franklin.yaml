@@ -2,14 +2,22 @@ name: Pamela Franklin
 roles:
 - actor
 born: '1950-02-03'
+born_place: "Yokohama, Japan"
 bio: >-
   Pamela Franklin played the medium Florence Tanner in The Legend of Hell House (1973), scripted by Richard Matheson
   from his novel Hell House. She made her debut as Flora in The Innocents (1961) and appeared in The Prime of Miss
   Jean Brodie and The Food of the Gods.
 relevance: tangential
+ids:
+  wikidata: Q447688
+  imdb: nm0291512
 sources:
 - title: Pamela Franklin - Wikipedia
   url: https://en.wikipedia.org/wiki/Pamela_Franklin
+- title: "Wikidata: Pamela Franklin"
+  url: https://www.wikidata.org/wiki/Q447688
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

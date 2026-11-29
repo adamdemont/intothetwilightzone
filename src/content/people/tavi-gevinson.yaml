@@ -1,5 +1,6 @@
 name: Tavi Gevinson
 born: '1996-04-21'
+born_place: "Oak Park, Illinois"
 roles:
 - actor
 - writer
@@ -8,9 +9,16 @@ bio: >-
   form of a grieving couple's dead daughter. She became famous as a pre-teen fashion blogger with Style Rookie and
   founded the online magazine Rookie. She has acted on Broadway in This Is Our Youth and on the Gossip Girl revival.
 relevance: core
+ids:
+  wikidata: Q443207
+  imdb: nm3157887
 sources:
 - title: Tavi Gevinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Tavi_Gevinson
+- title: "Wikidata: Tavi Gevinson"
+  url: https://www.wikidata.org/wiki/Q443207
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

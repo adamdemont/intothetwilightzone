@@ -3,14 +3,23 @@ roles:
 - actor
 born: '1919-11-03'
 died: '1994-08-02'
+born_place: "The Bronx, New York"
+died_place: "Sechelt, Canada"
 bio: >-
   Bert Freed appeared in "Hunt the Man Down," an episode of Rod Serling's western The Loner (1965-66). A stocky
   character actor, he appeared in Paths of Glory and Detective Story, starred as Rufe Ryker in the 1966 television
   series Shane, and made many guest appearances on 1960s television.
 relevance: related
+ids:
+  wikidata: Q2800403
+  imdb: nm0293099
 sources:
 - title: Bert Freed - Wikipedia
   url: https://en.wikipedia.org/wiki/Bert_Freed
+- title: "Wikidata: Bert Freed"
+  url: https://www.wikidata.org/wiki/Q2800403
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

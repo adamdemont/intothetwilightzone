@@ -4,17 +4,26 @@ roles:
 - singer
 born: '1936-05-14'
 died: '1973-12-20'
+born_place: "East Harlem, New York"
+died_place: "Cedars-Sinai Medical Center, California"
 bio: >-
   Bobby Darin starred in the Night Gallery segment "Dead Weight" (1972), opposite Jack Albertson, about a gangster
   who seeks a hiding place from a sinister undertaker. The singer of "Splish Splash," "Mack the Knife" and "Beyond
   the Sea" also earned an Academy Award nomination for Captain Newman, M.D. (1963); "Dead Weight" was among his
   final screen roles before his death at 37.
 relevance: related
+ids:
+  wikidata: Q311267
+  imdb: nm0201239
 sources:
 - title: Bobby Darin - Wikipedia
   url: https://en.wikipedia.org/wiki/Bobby_Darin
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Bobby Darin"
+  url: https://www.wikidata.org/wiki/Q311267
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

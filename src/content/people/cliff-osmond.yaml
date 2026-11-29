@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1937-02-26'
 died: '2012-12-22'
+born_place: "Jersey City, New Jersey"
+died_place: "Pacific Palisades, California"
 bio: >-
   Cliff Osmond played Manolo, one of the frightened villagers in the Mexican border town of "The Gift" (1962), where
   a stranded alien's offering is destroyed out of fear. He became a favourite of Billy Wilder, appearing in Irma
   la Douce, Kiss Me, Stupid, The Fortune Cookie and The Front Page, and later taught acting and wrote on screen
   performance.
 relevance: core
+ids:
+  wikidata: Q1101158
+  imdb: nm0652109
 sources:
 - title: Cliff Osmond - Wikipedia
   url: https://en.wikipedia.org/wiki/Cliff_Osmond
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Cliff Osmond"
+  url: https://www.wikidata.org/wiki/Q1101158
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,5 +1,6 @@
 name: Jim McBride
 born: '1941-09-16'
+born_place: "New York City, New York"
 roles:
 - director
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   travels back in time and meets the young Elvis Presley. His films include David Holzman's Diary, Breathless (1983),
   The Big Easy and Great Balls of Fire!.
 relevance: core
+ids:
+  wikidata: Q1670475
+  imdb: nm0564319
 sources:
 - title: Jim McBride - Wikipedia
   url: https://en.wikipedia.org/wiki/Jim_McBride
+- title: "Wikidata: Jim McBride"
+  url: https://www.wikidata.org/wiki/Q1670475
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

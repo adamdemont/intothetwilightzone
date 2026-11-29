@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1901-03-25'
 died: '1970-04-28'
+born_place: "Hartford, Connecticut"
+died_place: "Hollywood, California"
 bio: >-
   Ed Begley played William Briggs, the aging executive hounded by his ruthless boss, in Rod Serling's breakthrough
   "Patterns," both the live Kraft Television Theatre broadcast of January 1955 and the 1956 film version. A veteran
   of radio and Broadway, he won the Academy Award for best supporting actor for Sweet Bird of Youth (1962) and also
   appeared in 12 Angry Men. He was the father of actor Ed Begley Jr.
 relevance: related
+ids:
+  wikidata: Q318312
+  imdb: nm0003225
 sources:
 - title: Ed Begley - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Begley
 - title: Patterns (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patterns_(film)
+- title: "Wikidata: Ed Begley"
+  url: https://www.wikidata.org/wiki/Q318312
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

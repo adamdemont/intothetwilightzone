@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1915-04-07'
 died: '1977-04-27'
+born_place: "New York City, New York"
+died_place: "Santa Monica, California"
 bio: >-
   Stanley Adams played one of the townspeople of a dusty western town visited by a man who can raise the dead in
   "Mr. Garrity and the Graves" (1964), one of the last episodes of the original series. A heavyset character actor,
   he is best known as the trader Cyrano Jones in Star Trek's "The Trouble with Tribbles" and appeared in Lilies
   of the Field and Breakfast at Tiffany's.
 relevance: core
+ids:
+  wikidata: Q7599424
+  imdb: nm0011366
 sources:
 - title: Stanley Adams (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Stanley_Adams_(actor)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Stanley Adams (actor)"
+  url: https://www.wikidata.org/wiki/Q7599424
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

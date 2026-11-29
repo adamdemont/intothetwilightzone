@@ -2,17 +2,26 @@ name: James Sikking
 roles:
 - actor
 born: '1934-03-05'
-died: '2024-04-13'
+died: '2024-07-13'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   James Sikking (later billed as James B. Sikking) appeared in two Night Gallery segments: "The Nature of the Enemy"
   (1970), as part of a lunar mission control team, and "Death in the Family" (1971). He became best known as the
   hawkish SWAT commander Howard Hunter on Hill Street Blues and as the father on Doogie Howser, M.D.
 relevance: related
+ids:
+  wikidata: Q1681105
+  imdb: nm0797725
 sources:
 - title: James B. Sikking - Wikipedia
   url: https://en.wikipedia.org/wiki/James_B._Sikking
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: James B. Sikking"
+  url: https://www.wikidata.org/wiki/Q1681105
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2024-04-13 to 2024-07-13: Wikidata and the Wikipedia article (revision 1387051038) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

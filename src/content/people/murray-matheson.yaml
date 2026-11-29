@@ -1,6 +1,8 @@
 name: Murray Matheson
 born: '1912-07-01'
 died: '1985-04-25'
+born_place: "Australia"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   of Death." The Australian-born actor was a regular as the bookstore owner Felix Mulholland on Banacek and worked
   often on stage and in television.
 relevance: core
+ids:
+  wikidata: Q6939366
+  imdb: nm0558569
 sources:
 - title: Murray Matheson - Wikipedia
   url: https://en.wikipedia.org/wiki/Murray_Matheson
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
+- title: "Wikidata: Murray Matheson"
+  url: https://www.wikidata.org/wiki/Q6939366
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

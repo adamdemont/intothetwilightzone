@@ -4,17 +4,25 @@ roles:
 - actor
 - producer
 born: '1965-11-30'
+born_place: "New York City, New York"
 bio: >-
   Ben Stiller was reported in June 2025 to be attached to direct Warner Bros.' long-gestating Twilight Zone feature
   film, the latest name in a project that had passed through Matt Reeves and Joseph Kosinski. The son of comedians
   Jerry Stiller and Anne Meara, he directed Reality Bites, Zoolander, Tropic Thunder and The Secret Life of Walter
   Mitty, and won acclaim directing the Apple TV+ series Severance.
 relevance: core
+ids:
+  wikidata: Q47100
+  imdb: nm0001774
 sources:
 - title: Ben Stiller - Wikipedia
   url: https://en.wikipedia.org/wiki/Ben_Stiller
 - title: JoBlo - Ben Stiller to direct a new Twilight Zone movie?
   url: https://www.joblo.com/ben-stiller-twilight-zone/
+- title: "Wikidata: Ben Stiller"
+  url: https://www.wikidata.org/wiki/Q47100
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

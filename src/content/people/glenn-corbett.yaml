@@ -1,6 +1,8 @@
 name: Glenn Corbett
 born: '1933-08-17'
 died: '1993-01-16'
+born_place: "El Monte, California"
+died_place: "San Antonio, Texas"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   played Zefram Cochrane, the inventor of warp drive, in Star Trek's "Metamorphosis," and appeared in John Wayne's
   Chisum and Big Jake.
 relevance: related
+ids:
+  wikidata: Q478443
+  imdb: nm0179148
 sources:
 - title: Glenn Corbett - Wikipedia
   url: https://en.wikipedia.org/wiki/Glenn_Corbett
+- title: "Wikidata: Glenn Corbett"
+  url: https://www.wikidata.org/wiki/Q478443
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

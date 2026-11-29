@@ -3,17 +3,26 @@ roles:
 - author
 born: '1915-06-06'
 died: '1980-08-31'
+born_place: "Maryland, United States"
+died_place: "Las Vegas, Nevada"
 bio: >-
   Tom Godwin wrote "The Cold Equations" (1954), the famous Astounding Science Fiction story of a stowaway girl on
   an emergency rocket whose extra weight dooms her, adapted by Alan Brennert for the 1980s revival in 1989. The
   story is one of the most anthologized and argued-over in science fiction; Godwin also wrote the novels The Survivors
   and The Space Barbarians.
 relevance: core
+ids:
+  wikidata: Q1171128
+  imdb: nm0324264
 sources:
 - title: Tom Godwin - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Godwin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Tom Godwin"
+  url: https://www.wikidata.org/wiki/Q1171128
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

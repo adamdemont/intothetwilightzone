@@ -1,6 +1,8 @@
 name: Stuart Whitman
 born: '1928-02-01'
 died: '2020-03-16'
+born_place: "San Francisco, California"
+died_place: "Montecito, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   The Longest Day and Those Magnificent Men in Their Flying Machines. He starred in the western series Cimarron
   Strip.
 relevance: related
+ids:
+  wikidata: Q470998
+  imdb: nm0926183
 sources:
 - title: Stuart Whitman - Wikipedia
   url: https://en.wikipedia.org/wiki/Stuart_Whitman
+- title: "Wikidata: Stuart Whitman"
+  url: https://www.wikidata.org/wiki/Q470998
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

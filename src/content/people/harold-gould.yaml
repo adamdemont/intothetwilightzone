@@ -8,12 +8,17 @@ tz_credits:
   ref: 1959/probe-7-over-and-out
 born: '1923-12-10'
 died: '2010-09-11'
+born_place: "Schenectady, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Harold Gould played General Larrabee, the commander who tells the stranded astronaut Cook by radio that his world
   is ending, in "Probe 7, Over and Out" (1963). A former theatre professor with a doctorate, he became one of television's
   most familiar character actors. He played Rhoda's father Martin Morgenstern on The Mary Tyler Moore Show and Rhoda,
   the gangster Kid Twist in The Sting (1973), and Miles Webber, Rose's boyfriend, on The Golden Girls.
 relevance: core
+ids:
+  wikidata: Q954950
+  imdb: nm0332390
 sources:
 - title: Harold Gould - Wikipedia
   url: https://en.wikipedia.org/wiki/Harold_Gould
@@ -21,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Probe_
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Harold Gould"
+  url: https://www.wikidata.org/wiki/Q954950
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

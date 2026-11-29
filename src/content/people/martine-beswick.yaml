@@ -1,5 +1,6 @@
 name: Martine Beswick
 born: '1941-09-26'
+born_place: "Port Antonio, Jamaica"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   actress appeared in the James Bond films From Russia with Love and Thunderball and in Hammer's One Million Years
   B.C. and Dr. Jekyll and Sister Hyde.
 relevance: related
+ids:
+  wikidata: Q434602
+  imdb: nm0000936
 sources:
 - title: Martine Beswick - Wikipedia
   url: https://en.wikipedia.org/wiki/Martine_Beswick
+- title: "Wikidata: Martine Beswick"
+  url: https://www.wikidata.org/wiki/Q434602
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

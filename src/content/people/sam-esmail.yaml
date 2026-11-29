@@ -1,5 +1,6 @@
 name: Sam Esmail
 born: '1977-09-17'
+born_place: "Hoboken, New Jersey"
 roles:
 - director
 - writer
@@ -9,9 +10,16 @@ bio: >-
   suburban dread to The Twilight Zone. Esmail created the hacker drama Mr. Robot, which won a Golden Globe and a
   Peabody, and the psychological thriller series Homecoming.
 relevance: tangential
+ids:
+  wikidata: Q20685410
+  imdb: nm1322753
 sources:
 - title: Sam Esmail - Wikipedia
   url: https://en.wikipedia.org/wiki/Sam_Esmail
+- title: "Wikidata: Sam Esmail"
+  url: https://www.wikidata.org/wiki/Q20685410
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -12,12 +12,17 @@ tz_credits:
   ref: 1959/you-drive
 born: '1928-04-03'
 died: '2005-07-09'
+born_place: "Chicago, Illinois"
+died_place: "Grants Pass, Oregon"
 bio: >-
   Kevin Hagen appeared twice in the original series: as one of the three astronauts stranded on a strangely Earth-like
   asteroid in "Elegy" (1960), and as Pete Radcliff, the coworker who is blamed for Edward Andrews's hit-and-run
   in "You Drive" (1964). A prolific television character actor, he played Inspector Kobick on Land of the Giants.
   He is best remembered as the kindly Doc Baker on Little House on the Prairie (1974-83).
 relevance: core
+ids:
+  wikidata: Q740933
+  imdb: nm0353419
 sources:
 - title: Kevin Hagen - Wikipedia
   url: https://en.wikipedia.org/wiki/Kevin_Hagen
@@ -27,6 +32,10 @@ sources:
   url: https://en.wikipedia.org/wiki/You_Drive
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Kevin Hagen"
+  url: https://www.wikidata.org/wiki/Q740933
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

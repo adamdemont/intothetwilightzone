@@ -1,5 +1,6 @@
 name: James Remar
 born: '1953-12-31'
+born_place: "Boston, Massachusetts"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   time to kill the infant Adolf Hitler. He is known for The Warriors, 48 Hrs., Dexter (Harry Morgan) and Sex and
   the City.
 relevance: core
+ids:
+  wikidata: Q441913
+  imdb: nm0001664
 sources:
 - title: James Remar - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Remar
+- title: "Wikidata: James Remar"
+  url: https://www.wikidata.org/wiki/Q441913
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

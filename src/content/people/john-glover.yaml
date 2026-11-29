@@ -1,5 +1,6 @@
 name: John Glover
 born: '1944-08-07'
+born_place: "Kingston, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   judge humanity's fitness to survive. He is known as Lionel Luthor on Smallville and for Gremlins 2, Scrooged and
   the Broadway Love! Valour! Compassion!, which won him a Tony.
 relevance: core
+ids:
+  wikidata: Q281621
+  imdb: nm0001278
 sources:
 - title: John Glover (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Glover_(actor)
+- title: "Wikidata: John Glover (actor)"
+  url: https://www.wikidata.org/wiki/Q281621
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

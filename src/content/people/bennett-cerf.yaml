@@ -4,17 +4,26 @@ roles:
 - publisher
 born: '1898-05-25'
 died: '1971-08-27'
+born_place: "Manhattan, New York"
+died_place: "Mount Kisco, New York"
 bio: >-
   Bennett Cerf receives source credit on "Twenty-Two" (1961) because Rod Serling based the episode on a ghost story
   ("Room for One More") that Cerf retold in his anthology Famous Ghost Stories. The tale, an old piece of folklore,
   concerns a dream of a morgue attendant who says there is room for one more. Cerf co-founded Random House and was
   a fixture on television as a panelist on What's My Line? from 1951 to 1967.
 relevance: core
+ids:
+  wikidata: Q3403682
+  imdb: nm0148569
 sources:
 - title: Bennett Cerf - Wikipedia
   url: https://en.wikipedia.org/wiki/Bennett_Cerf
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Bennett Cerf"
+  url: https://www.wikidata.org/wiki/Q3403682
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

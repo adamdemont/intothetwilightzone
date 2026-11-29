@@ -1,18 +1,27 @@
 name: E. J. André
 roles:
 - actor
-born: '1908-06-16'
+born: '1908-08-14'
 died: '1984-09-06'
+born_place: "Detroit, Michigan"
+died_place: "Hollywood, California"
 bio: >-
   E. J. André appeared in "The Little Black Bag" (1970), the Night Gallery adaptation of C. M. Kornbluth's story
   about a disgraced alcoholic doctor (Burgess Meredith) who finds a medical kit from the future. A character actor
   in films and television from the 1950s, he is best remembered as Eugene Bullock on Dallas.
 relevance: related
+ids:
+  wikidata: Q97844616
+  imdb: nm0029191
 sources:
 - title: E. J. André - Wikipedia
   url: https://en.wikipedia.org/wiki/E._J._André
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: E. J. André"
+  url: https://www.wikidata.org/wiki/Q97844616
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1908-06-16 to 1908-08-14: Wikidata and the Wikipedia article (revision 1385842611) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

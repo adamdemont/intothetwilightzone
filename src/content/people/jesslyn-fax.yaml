@@ -1,6 +1,8 @@
 name: Jesslyn Fax
-born: '1893-12-04'
+born: '1893-01-04'
 died: '1975-02-16'
+born_place: "Toronto, Canada"
+died_place: "Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   The Twilight Zone. A character actress usually cast as fussy older women, she is remembered as the sculptor known
   as "Miss Hearing Aid" in Hitchcock's Rear Window.
 relevance: related
+ids:
+  wikidata: Q61698030
+  imdb: nm0269537
 sources:
 - title: Jesslyn Fax - Wikipedia
   url: https://en.wikipedia.org/wiki/Jesslyn_Fax
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
+- title: "Wikidata: Jesslyn Fax"
+  url: https://www.wikidata.org/wiki/Q61698030
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1893-12-04 to 1893-01-04: Wikidata and the Wikipedia article (revision 1379742393) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

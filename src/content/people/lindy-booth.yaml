@@ -2,6 +2,7 @@ name: Lindy Booth
 roles:
 - actor
 born: '1979-04-02'
+born_place: "Oakville, Canada"
 bio: >-
   Lindy Booth is a Canadian actress from Oakville, Ontario, who played Shannon, the young wife of an aging
   magician, in the 2002 revival episode "The Pharaoh's Curse". She is best known as Cassandra Cillian on The
@@ -9,12 +10,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Lindy_Booth
 relevance: core
+ids:
+  wikidata: Q260490
+  imdb: nm0095751
 sources:
 - title: "Lindy Booth - Wikipedia"
   url: https://en.wikipedia.org/wiki/Lindy_Booth
   note: "Filmography lists The Twilight Zone (2003), Shannon, episode \"The Pharaoh's Curse\"."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Lindy Booth"
+  url: https://www.wikidata.org/wiki/Q260490
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

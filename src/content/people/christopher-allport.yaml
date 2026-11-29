@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1947-06-17'
 died: '2008-01-25'
+born_place: "Boston, Massachusetts"
+died_place: "Wrightwood, California"
 bio: >-
   Christopher Allport played the father of a boy facing a government intelligence test on his twelfth birthday in
   "Examination Day" (1985), from Henry Slesar's story. A busy television actor, he appeared in Jack Frost and Dead
   and Buried; he died in an avalanche while skiing in 2008.
 relevance: core
+ids:
+  wikidata: Q2432123
+  imdb: nm0021597
 sources:
 - title: Christopher Allport - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Allport
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Christopher Allport"
+  url: https://www.wikidata.org/wiki/Q2432123
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

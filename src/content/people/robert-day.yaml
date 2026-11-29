@@ -3,6 +3,8 @@ roles:
 - director
 born: '1922-09-11'
 died: '2017-03-17'
+born_place: "East Sheen, United Kingdom"
+died_place: "Bainbridge Island, Washington"
 bio: >-
   Robert Day directed four episodes of The Sixth Sense (1972), including "The Man Who Died at Three and Nine" and
   "With Affection, Jack the Ripper"; the series was later syndicated in cut-down form within the Night Gallery package.
@@ -10,9 +12,16 @@ bio: >-
   then directed widely for American television, including Dallas, and made the feature The Man with Bogart's Face
   (1980).
 relevance: related
+ids:
+  wikidata: Q2156864
+  imdb: nm0206560
 sources:
 - title: Robert Day (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Day_(director)
+- title: "Wikidata: Robert Day (director)"
+  url: https://www.wikidata.org/wiki/Q2156864
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

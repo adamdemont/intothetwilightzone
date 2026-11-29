@@ -1,4 +1,6 @@
 name: Richard P. Rubinstein
+born: '1947-06-15'
+born_place: "Brooklyn, New York"
 roles:
 - producer
 - executive producer
@@ -9,11 +11,18 @@ bio: >-
   Dead and the anthology film Creepshow. His later productions include Pet Sematary (1989) and the miniseries Frank
   Herbert's Dune (2000).
 relevance: tangential
+ids:
+  wikidata: Q734155
+  imdb: nm0748283
 sources:
 - title: Richard P. Rubinstein - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_P._Rubinstein
 - title: Tales from the Darkside - Wikipedia
   url: https://en.wikipedia.org/wiki/Tales_from_the_Darkside
+- title: "Wikidata: Richard P. Rubinstein"
+  url: https://www.wikidata.org/wiki/Q734155
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

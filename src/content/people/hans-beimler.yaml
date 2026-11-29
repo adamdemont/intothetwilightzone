@@ -1,4 +1,6 @@
 name: Hans Beimler
+born: '1953-07-10'
+born_place: "Mexico City, Mexico"
 roles:
 - writer
 - producer
@@ -7,11 +9,18 @@ bio: >-
   partner of Ira Steven Behr, he wrote for Star Trek: The Next Generation and was a writer-producer on Star Trek:
   Deep Space Nine.
 relevance: core
+ids:
+  wikidata: Q5649804
+  imdb: nm0067234
 sources:
 - title: Hans Beimler (screenwriter) - Wikipedia
   url: https://en.wikipedia.org/wiki/Hans_Beimler_(screenwriter)
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Hans Beimler (screenwriter)"
+  url: https://www.wikidata.org/wiki/Q5649804
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

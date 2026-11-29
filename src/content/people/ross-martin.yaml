@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1920-03-22'
 died: '1981-07-03'
+born_place: "Gródek, Poland"
+died_place: "Ramona, California"
 bio: >-
   Ross Martin played Johnny Foster, one of the faces stolen by a shape-shifting con man, in "The Four of Us Are
   Dying" (1960), and Lieutenant Mason, one of three astronauts who find their own wreckage, in Richard Matheson's
   "Death Ship" (1963). On Night Gallery he played the strange Mr. Gingold in "Camera Obscura" and appeared in "The
   Other Way Out." He is best known as master of disguise Artemus Gordon on The Wild Wild West.
 relevance: core
+ids:
+  wikidata: Q284944
+  imdb: nm0553014
 sources:
 - title: Ross Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/Ross_Martin
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Ross Martin"
+  url: https://www.wikidata.org/wiki/Q284944
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

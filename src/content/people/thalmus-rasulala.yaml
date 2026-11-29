@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1939-11-15'
 died: '1991-10-09'
+born_place: "Miami, Florida"
+died_place: "Albuquerque, New Mexico"
 bio: >-
   Thalmus Rasulala appeared in "The Brain Center at Whipple's" (1964), Rod Serling's parable of automation, credited
   under his birth name, Jack Crowder. He took the name Thalmus Rasulala in the late 1960s and became known for Blacula
   (1972), Cool Breeze and Roots, and played Rerun's father on What's Happening!!
 relevance: core
+ids:
+  wikidata: Q371943
+  imdb: nm0711560
 sources:
 - title: Thalmus Rasulala - Wikipedia
   url: https://en.wikipedia.org/wiki/Thalmus_Rasulala
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Thalmus Rasulala"
+  url: https://www.wikidata.org/wiki/Q371943
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -12,14 +12,22 @@ tz_credits:
   role: director
   ref: 2019/blurryman
 born: '1973'
+born_place: "London, United Kingdom"
 bio: >-
   Writer-producer Simon Kinberg co-developed the 2019 revival with Jordan Peele and Marco Ramirez and
   executive produced it through his company Genre Films; he also directed the first-season finale, Blurryman,
   a meta-story set partly in the show's own writers' room. Kinberg is best known as a writer and producer
   of the X-Men film series, which he also directed with Dark Phoenix (2019), and of The Martian.
+ids:
+  wikidata: Q219507
+  imdb: nm1334526
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: Simon Kinberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Simon_Kinberg
+- title: "Wikidata: Simon Kinberg"
+  url: https://www.wikidata.org/wiki/Q219507
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

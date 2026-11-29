@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1920-11-13'
 died: '2003-10-20'
+born_place: "Miami, Arizona"
+died_place: "Ashland, Oregon"
 bio: >-
   Jack Elam played Avery, the rambling, mischievous old bus passenger stranded at a snowbound diner, in "Will the
   Real Martian Please Stand Up?" (1961). With his wandering eye he was one of the great western heavies, in films
   such as High Noon and Once Upon a Time in the West, before turning to comedy in Support Your Local Sheriff! and
   The Cannonball Run.
 relevance: core
+ids:
+  wikidata: Q500155
+  imdb: nm0001181
 sources:
 - title: Jack Elam - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Elam
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Jack Elam"
+  url: https://www.wikidata.org/wiki/Q500155
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

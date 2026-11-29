@@ -2,17 +2,26 @@ name: Hope Summers
 roles:
 - actor
 born: '1902-06-07'
-died: '1979-07-22'
+died: '1979-06-22'
+born_place: "Mattoon, Illinois"
+died_place: "Woodland Hills, California"
 bio: >-
   Hope Summers acted in "The Dark Boy" (1971), the Night Gallery ghost story set in a frontier schoolhouse. A prolific
   character actress, she is best known as Clara Edwards, Aunt Bee's friend and rival, on The Andy Griffith Show,
   and played one of the Bramford's elderly residents, Mrs. Gilmore, in Rosemary's Baby (1968).
 relevance: related
+ids:
+  wikidata: Q442374
+  imdb: nm0814064
 sources:
 - title: Hope Summers - Wikipedia
   url: https://en.wikipedia.org/wiki/Hope_Summers
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Hope Summers"
+  url: https://www.wikidata.org/wiki/Q442374
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1979-07-22 to 1979-06-22: Wikidata and the Wikipedia article (revision 1388348809) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

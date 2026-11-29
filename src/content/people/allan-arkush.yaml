@@ -3,17 +3,25 @@ roles:
 - director
 - producer
 born: '1948-04-30'
+born_place: "Jersey City, New Jersey"
 bio: >-
   Allan Arkush directed "The Misfortune Cookie" (1986), the revival's adaptation of Charles E. Fritch's story about
   a vicious food critic undone by a Chinese restaurant's fortune cookies. A Roger Corman alumnus, he directed Rock
   'n' Roll High School (1979) and Get Crazy, then became a prolific television director and producer on Moonlighting,
   Ally McBeal and Heroes.
 relevance: core
+ids:
+  wikidata: Q2837668
+  imdb: nm0035106
 sources:
 - title: Allan Arkush - Wikipedia
   url: https://en.wikipedia.org/wiki/Allan_Arkush
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Allan Arkush"
+  url: https://www.wikidata.org/wiki/Q2837668
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

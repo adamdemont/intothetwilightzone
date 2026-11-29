@@ -1,5 +1,6 @@
 name: Angel Tompkins
 born: '1942-12-20'
+born_place: "Albany, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   opposite Lee Marvin and Gene Hackman in Prime Cut (1972). She worked widely in 1970s television and later served
   as an officer of the Screen Actors Guild.
 relevance: related
+ids:
+  wikidata: Q4762289
+  imdb: nm0866986
 sources:
 - title: Angel Tompkins - Wikipedia
   url: https://en.wikipedia.org/wiki/Angel_Tompkins
+- title: "Wikidata: Angel Tompkins"
+  url: https://www.wikidata.org/wiki/Q4762289
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

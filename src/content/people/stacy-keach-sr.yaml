@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1914-05-29'
 died: '2003-02-13'
+born_place: "Chicago, Illinois"
+died_place: "Burbank, California"
 bio: >-
   Stacy Keach Sr. appeared in "Wong's Lost and Found Emporium" (1985), the 1985 revival's adaptation of William
   F. Wu's story about a young Chinese American searching a mystical shop for his lost compassion. A stage director
   and actor, he coached actors at Universal, created the radio series Tales of the Texas Rangers, and was the father
   of actors Stacy Keach and James Keach.
 relevance: core
+ids:
+  wikidata: Q7596038
+  imdb: nm0443762
 sources:
 - title: Stacy Keach Sr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Stacy_Keach_Sr.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Stacy Keach Sr."
+  url: https://www.wikidata.org/wiki/Q7596038
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

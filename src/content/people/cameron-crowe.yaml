@@ -3,17 +3,25 @@ roles:
 - director
 - writer
 born: '1957-07-13'
+born_place: "Palm Springs, California"
 bio: >-
   Cameron Crowe directed Vanilla Sky (2001), in which a television in the hero's nightmare plays a Twilight Zone
   episode, foreshadowing the film's own dream-trap reveal. A former Rolling Stone writer, he wrote Fast Times at
   Ridgemont High, directed Say Anything and Jerry Maguire, and won the Academy Award for the screenplay of Almost
   Famous.
 relevance: tangential
+ids:
+  wikidata: Q318287
+  imdb: nm0001081
 sources:
 - title: Cameron Crowe - Wikipedia
   url: https://en.wikipedia.org/wiki/Cameron_Crowe
 - title: TV Tropes - Referenced By / The Twilight Zone
   url: https://tvtropes.org/pmwiki/pmwiki.php/ReferencedBy/TheTwilightZone
+- title: "Wikidata: Cameron Crowe"
+  url: https://www.wikidata.org/wiki/Q318287
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

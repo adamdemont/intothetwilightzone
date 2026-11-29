@@ -3,12 +3,17 @@ roles:
 - writer
 born: '1950'
 died: '2023'
+born_place: "San Bernardino, California"
+died_place: "Los Angeles, California"
 bio: >-
   Michael Reaves wrote two segments of the 1980s revival, "Nightsong" (1986) and "Street of Shadows" (1989). He
   was a central writer of 1990s animation, sharing an Emmy for Batman: The Animated Series and helping create Disney's
   Gargoyles, and wrote fantasy novels and several Star Wars books. He died in 2023 after living with Parkinson's
   disease.
 relevance: core
+ids:
+  wikidata: Q1191315
+  imdb: nm0714184
 sources:
 - title: Michael Reaves - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Reaves
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: Michael Reaves (1950-2023) - Locus
   url: https://locusmag.com/2023/03/michael-reaves-1950-2023
+- title: "Wikidata: Michael Reaves"
+  url: https://www.wikidata.org/wiki/Q1191315
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

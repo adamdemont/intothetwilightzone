@@ -4,16 +4,25 @@ roles:
 - director
 born: '1907-01-03'
 died: '1986-03-10'
+born_place: "Neath, United Kingdom"
+died_place: "Torrance, California"
 bio: >-
   Ray Milland played Dr. Ravadon, the surgeon asked to amputate a hand its owner insists has a murderous will of
   its own, in Night Gallery's "The Hand of Borgus Weems" (1971). He won the Academy Award for The Lost Weekend (1945)
   and starred in Dial M for Murder and, late in his career, Roger Corman's X: The Man with the X-Ray Eyes.
 relevance: related
+ids:
+  wikidata: Q181774
+  imdb: nm0001537
 sources:
 - title: Ray Milland - Wikipedia
   url: https://en.wikipedia.org/wiki/Ray_Milland
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Ray Milland"
+  url: https://www.wikidata.org/wiki/Q181774
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

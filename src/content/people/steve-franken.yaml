@@ -1,15 +1,24 @@
 name: Steve Franken
 born: '1932-05-27'
 died: '2012-08-24'
+born_place: "Brooklyn, New York"
+died_place: "Canoga Park, California"
 roles:
 - actor
 bio: >-
   Steve Franken appeared in "The House" (1970), the Night Gallery segment about a woman who dreams of a house she
   later finds is real. He was a familiar comic face on The Many Loves of Dobie Gillis and in The Party.
 relevance: related
+ids:
+  wikidata: Q1346639
+  imdb: nm0291266
 sources:
 - title: Steve Franken - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Franken
+- title: "Wikidata: Steve Franken"
+  url: https://www.wikidata.org/wiki/Q1346639
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

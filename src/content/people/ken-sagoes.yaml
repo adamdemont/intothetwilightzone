@@ -1,4 +1,6 @@
 name: Ken Sagoes
+born: '1967'
+born_place: "Atlanta, Georgia"
 roles:
 - actor
 bio: >-
@@ -7,9 +9,16 @@ bio: >-
   in A Nightmare on Elm Street 3 and its sequel The Dream Master. He was a regular on the sitcom What's Happening
   Now!!
 relevance: core
+ids:
+  wikidata: Q11738702
+  imdb: nm0756209
 sources:
 - title: Ken Sagoes - Wikipedia
   url: https://en.wikipedia.org/wiki/Ken_Sagoes
+- title: "Wikidata: Ken Sagoes"
+  url: https://www.wikidata.org/wiki/Q11738702
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

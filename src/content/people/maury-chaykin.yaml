@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1949-07-27'
 died: '2010-07-27'
+born_place: "Brooklyn, New York"
+died_place: "Toronto, Canada"
 bio: >-
   Maury Chaykin played James Howard "Fats" Brown, the dead pool champion summoned for a match, opposite Esai Morales
   in the 1989 remake of "A Game of Pool," which used George Clayton Johnson's original ending. The Canadian actor
   appeared in Dances with Wolves and The Sweet Hereafter, and starred as Nero Wolfe in the A&E series.
 relevance: core
+ids:
+  wikidata: Q951634
+  imdb: nm0001999
 sources:
 - title: Maury Chaykin - Wikipedia
   url: https://en.wikipedia.org/wiki/Maury_Chaykin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Maury Chaykin"
+  url: https://www.wikidata.org/wiki/Q951634
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

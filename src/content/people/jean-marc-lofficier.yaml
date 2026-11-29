@@ -1,4 +1,6 @@
 name: Jean-Marc Lofficier
+born: '1954-06-22'
+born_place: "Toulon, France"
 roles:
 - author
 - historian
@@ -9,11 +11,18 @@ bio: >-
   and related works. The French-born writer and translator is known for his Doctor Who programme guides, his comics
   writing for American and French publishers, and his English translations of French bande dessinée and pulp fiction.
 relevance: related
+ids:
+  wikidata: Q3167421
+  imdb: nm0517392
 sources:
 - title: 'Lofficier.com: Into the Twilight Zone'
   url: https://www.lofficier.com/twilight.htm
 - title: Jean-Marc Lofficier - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean-Marc_Lofficier
+- title: "Wikidata: Jean-Marc Lofficier"
+  url: https://www.wikidata.org/wiki/Q3167421
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

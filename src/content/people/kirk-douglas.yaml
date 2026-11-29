@@ -1,6 +1,8 @@
 name: Kirk Douglas
 born: '1916-12-09'
 died: '2020-02-05'
+born_place: "Amsterdam, New York"
+died_place: "Beverly Hills, California"
 roles:
 - actor
 - producer
@@ -11,11 +13,18 @@ bio: >-
   and Lust for Life, and starred in Spartacus and Paths of Glory. He received an honorary Oscar in 1996 and lived
   to 103.
 relevance: related
+ids:
+  wikidata: Q104027
+  imdb: nm0000018
 sources:
 - title: Kirk Douglas - Wikipedia
   url: https://en.wikipedia.org/wiki/Kirk_Douglas
 - title: Seven Days in May - Wikipedia
   url: https://en.wikipedia.org/wiki/Seven_Days_in_May
+- title: "Wikidata: Kirk Douglas"
+  url: https://www.wikidata.org/wiki/Q104027
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

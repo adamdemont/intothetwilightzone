@@ -2,14 +2,22 @@ name: Melora Hardin
 roles:
 - actor
 born: '1967-06-29'
+born_place: "Houston, Texas"
 bio: >-
   Melora Hardin appeared in Disney's Tower of Terror (1997), the TV film based on the Twilight Zone Tower of Terror
   ride, set around five people who vanished from a Hollywood hotel elevator on Halloween 1939. She played Jan Levinson
   on The Office and Tammy Cashman on Transparent, and was an early child actor in Little House on the Prairie.
 relevance: core
+ids:
+  wikidata: Q269901
+  imdb: nm0002124
 sources:
 - title: Melora Hardin - Wikipedia
   url: https://en.wikipedia.org/wiki/Melora_Hardin
+- title: "Wikidata: Melora Hardin"
+  url: https://www.wikidata.org/wiki/Q269901
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

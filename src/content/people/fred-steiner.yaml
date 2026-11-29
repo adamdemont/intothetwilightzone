@@ -35,6 +35,8 @@ tz_credits:
   ref: 1985/a-day-in-beaumont
 born: '1923-02-24'
 died: '2011-06-23'
+born_place: "New York City, New York"
+died_place: "Ajijic, Mexico"
 bio: >-
   Fred Steiner was one of the composers whose music filled the CBS library that The Twilight Zone drew on, and his
   work was heard, often uncredited, across dozens of episodes such as A Penny for Your Thoughts, Five Characters
@@ -43,6 +45,9 @@ bio: >-
   and became a respected film-music historian.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Fred_Steiner
+ids:
+  wikidata: Q979738
+  imdb: nm0006301
 sources:
 - title: Fred Steiner - Wikipedia
   url: https://en.wikipedia.org/wiki/Fred_Steiner
@@ -59,6 +64,10 @@ sources:
   url: https://store.intrada.com/s.nl/it.A/id.10063/.f
 - title: 'Television Academy Foundation – The Interviews: Fred Steiner'
   url: https://interviews.televisionacademy.com/node/14640
+- title: "Wikidata: Fred Steiner"
+  url: https://www.wikidata.org/wiki/Q979738
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: medium

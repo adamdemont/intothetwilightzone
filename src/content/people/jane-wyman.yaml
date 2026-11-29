@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1917-01-05'
 died: '2007-09-10'
+born_place: "St. Joseph, Missouri"
+died_place: "Palm Springs, California"
 bio: >-
   Jane Wyman starred as the ruthless vintner Angela Channing on Falcon Crest (1981-90), the prime-time soap created
   by Twilight Zone writer Earl Hamner Jr., and earlier guest-starred in "If I Should Die Before I Wake," an episode
@@ -10,11 +12,18 @@ bio: >-
   for Best Actress for Johnny Belinda (1948) and was nominated for The Yearling, Magnificent Obsession and The Blue
   Veil.
 relevance: related
+ids:
+  wikidata: Q95055
+  imdb: nm0943837
 sources:
 - title: Jane Wyman - Wikipedia
   url: https://en.wikipedia.org/wiki/Jane_Wyman
 - title: Falcon Crest - Wikipedia
   url: https://en.wikipedia.org/wiki/Falcon_Crest
+- title: "Wikidata: Jane Wyman"
+  url: https://www.wikidata.org/wiki/Q95055
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

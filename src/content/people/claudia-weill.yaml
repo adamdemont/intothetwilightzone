@@ -2,17 +2,25 @@ name: Claudia Weill
 roles:
 - director
 born: '1947'
+born_place: "New York City, New York"
 bio: >-
   Claudia Weill directed "A Small Talent for War" (1986), a 1985 revival segment in which an alien envoy tells the
   United Nations that humanity has been engineered for war and must prove its worth. Her independent feature Girlfriends
   (1978) became a landmark of American women's filmmaking, and she later directed It's My Turn and episodes of thirtysomething
   and Girls.
 relevance: core
+ids:
+  wikidata: Q5129279
+  imdb: nm0918041
 sources:
 - title: Claudia Weill - Wikipedia
   url: https://en.wikipedia.org/wiki/Claudia_Weill
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Claudia Weill"
+  url: https://www.wikidata.org/wiki/Q5129279
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

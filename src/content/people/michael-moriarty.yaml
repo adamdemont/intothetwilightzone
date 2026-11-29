@@ -1,5 +1,6 @@
 name: Michael Moriarty
 born: '1941-04-05'
+born_place: "Detroit, Michigan"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   him see the near future. He won Emmys for The Glass Menagerie and Holocaust, a Tony for Find Your Way Home, and
   played prosecutor Ben Stone in the first four seasons of Law & Order.
 relevance: core
+ids:
+  wikidata: Q531869
+  imdb: nm0605363
 sources:
 - title: Michael Moriarty - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Moriarty
+- title: "Wikidata: Michael Moriarty"
+  url: https://www.wikidata.org/wiki/Q531869
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

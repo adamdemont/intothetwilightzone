@@ -1,6 +1,8 @@
 name: Michael Lerner
 born: '1941-06-22'
 died: '2023-04-08'
+born_place: "Brooklyn, New York"
+died_place: "Burbank, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   inventor who keeps reviving his dead wife. He received an Academy Award nomination as studio boss Jack Lipnick
   in Barton Fink and appeared in Eight Men Out and Elf.
 relevance: related
+ids:
+  wikidata: Q527303
+  imdb: nm0503627
 sources:
 - title: Michael Lerner (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Lerner_(actor)
+- title: "Wikidata: Michael Lerner (actor)"
+  url: https://www.wikidata.org/wiki/Q527303
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

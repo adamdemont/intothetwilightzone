@@ -4,17 +4,26 @@ roles:
 - editor
 born: '1922-09-19'
 died: '2002-04-15'
+born_place: "Baker City, Oregon"
+died_place: "Eugene, Oregon"
 bio: >-
   Damon Knight wrote "To Serve Man" (1950), the Galaxy story whose punchline about an alien book became one of the
   most quoted twists in television when Rod Serling adapted it in 1962. An influential critic and editor, Knight
   founded the Science Fiction Writers of America, co-founded the Milford and Clarion writers' workshops, and edited
   the Orbit anthologies; SFWA's Grand Master award bears his name.
 relevance: core
+ids:
+  wikidata: Q534599
+  imdb: nm0460856
 sources:
 - title: Damon Knight - Wikipedia
   url: https://en.wikipedia.org/wiki/Damon_Knight
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Damon Knight"
+  url: https://www.wikidata.org/wiki/Q534599
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

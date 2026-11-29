@@ -1,6 +1,8 @@
 name: Frank Silvera
 born: '1914-07-24'
 died: '1970-06-11'
+born_place: "Kingston, Jamaica"
+died_place: "Pasadena, California"
 roles:
 - actor
 bio: >-
@@ -10,9 +12,16 @@ bio: >-
   Fear and Desire and Killer's Kiss, and The Mountain Road. He played Don Sebastian Montoya on The High Chaparral
   and co-founded the Theatre of Being in Los Angeles. He died in a household electrical accident.
 relevance: core
+ids:
+  wikidata: Q3751926
+  imdb: nm0798826
 sources:
 - title: Frank Silvera - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_Silvera
+- title: "Wikidata: Frank Silvera"
+  url: https://www.wikidata.org/wiki/Q3751926
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

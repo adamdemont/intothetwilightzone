@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1909-07-18'
 died: '1994-10-02'
+born_place: "Des Moines, Iowa"
+died_place: "Laguna Beach, California"
 bio: >-
   Harriet Nelson starred with her husband Ozzie Nelson in "You Can Come Up Now, Mrs. Millikan" (1972), a third-season
   Night Gallery comedy about a failed inventor and his long-suffering wife. A big-band singer in Ozzie's orchestra,
   she co-starred with him and their sons David and Ricky on The Adventures of Ozzie and Harriet on radio and then
   television (1952-66), the longest-running live-action sitcom of its era.
 relevance: related
+ids:
+  wikidata: Q1266200
+  imdb: nm0384948
 sources:
 - title: Harriet Nelson - Wikipedia
   url: https://en.wikipedia.org/wiki/Harriet_Nelson
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Harriet Nelson"
+  url: https://www.wikidata.org/wiki/Q1266200
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

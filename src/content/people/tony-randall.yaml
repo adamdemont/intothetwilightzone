@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1920-02-26'
 died: '2004-05-17'
+born_place: "Tulsa, Oklahoma"
+died_place: "New York City, New York"
 bio: >-
   Tony Randall played the title role and six other characters in 7 Faces of Dr. Lao (1964), George Pal's fantasy
   film scripted by Charles Beaumont from Charles G. Finney's novel. Randall is best remembered as Felix Unger on
   The Odd Couple, which won him an Emmy, and for comedies opposite Doris Day and Rock Hudson.
 relevance: related
+ids:
+  wikidata: Q286717
+  imdb: nm0709704
 sources:
 - title: Tony Randall - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Randall
 - title: 7 Faces of Dr. Lao - Wikipedia
   url: https://en.wikipedia.org/wiki/7_Faces_of_Dr._Lao
+- title: "Wikidata: Tony Randall"
+  url: https://www.wikidata.org/wiki/Q286717
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

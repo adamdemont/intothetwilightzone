@@ -1,5 +1,6 @@
 name: Kristoffer Tabori
 born: '1952-08-04'
+born_place: "Malibu, California"
 roles:
 - actor
 - director
@@ -10,9 +11,16 @@ bio: >-
   The son of director Don Siegel and actress Viveca Lindfors, he acted widely in 1970s television and later directed
   episodic TV. He is also a prolific, award-winning audiobook narrator.
 relevance: core
+ids:
+  wikidata: Q3199820
+  imdb: nm0846070
 sources:
 - title: Kristoffer Tabori - Wikipedia
   url: https://en.wikipedia.org/wiki/Kristoffer_Tabori
+- title: "Wikidata: Kristoffer Tabori"
+  url: https://www.wikidata.org/wiki/Q3199820
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

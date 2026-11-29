@@ -3,11 +3,16 @@ roles:
 - actor
 born: '1919-11-02'
 died: '2012-03-27'
+born_place: "Clarks Summit, Pennsylvania"
+died_place: "Sherman Oaks, California"
 bio: >-
   Warren Stevens played Nate Bledsoe, the derelict who puts on a dead gangster's shoes and is taken over by him,
   in "Dead Man's Shoes" (1962); he returned for the 1980s revival's "A Day in Beaumont" (1986) and guest-starred
   on Rod Serling's The Loner. He played Doc Ostrow in Forbidden Planet.
 relevance: core
+ids:
+  wikidata: Q1892408
+  imdb: nm0828838
 sources:
 - title: Warren Stevens - Wikipedia
   url: https://en.wikipedia.org/wiki/Warren_Stevens
@@ -17,6 +22,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Warren Stevens"
+  url: https://www.wikidata.org/wiki/Q1892408
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

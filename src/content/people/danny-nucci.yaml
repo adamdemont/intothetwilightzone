@@ -1,14 +1,22 @@
 name: Danny Nucci
-born: '1968-02-15'
+born: '1968-09-15'
+born_place: "Klagenfurt am Wörthersee, Austria"
 roles:
 - actor
 bio: >-
   Danny Nucci appeared as a teenager in "The Leprechaun-Artist" (1986), a comic 1985-revival segment in which three
   boys capture a leprechaun. He later played Fabrizio in Titanic and appeared in Crimson Tide and The Rock.
 relevance: core
+ids:
+  wikidata: Q89552
+  imdb: nm0001572
 sources:
 - title: Danny Nucci - Wikipedia
   url: https://en.wikipedia.org/wiki/Danny_Nucci
+- title: "Wikidata: Danny Nucci"
+  url: https://www.wikidata.org/wiki/Q89552
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1968-02-15 to 1968-09-15: Wikidata and the Wikipedia article (revision 1380053922) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

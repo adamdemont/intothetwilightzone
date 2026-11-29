@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1916-11-29'
 died: '2000-01-15'
+born_place: "Los Angeles, California"
+died_place: "Burbank, California"
 bio: >-
   Fran Ryan played one of the witches in Night Gallery's comic segment "Witches' Feast" (1971), a coven gathered
   around a cauldron to swap recipes. A familiar character actress, she was Doris Ziffel on Green Acres, Miss Hannah
   on Gunsmoke and later appeared in Days of Our Lives and Pale Rider.
 relevance: related
+ids:
+  wikidata: Q3080456
+  imdb: nm0752539
 sources:
 - title: Fran Ryan - Wikipedia
   url: https://en.wikipedia.org/wiki/Fran_Ryan
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Fran Ryan"
+  url: https://www.wikidata.org/wiki/Q3080456
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,4 +1,6 @@
 name: Zack Stentz
+born: '1969'
+born_place: "Fort Bragg, California"
 roles:
 - writer
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   partner Ashley Edward Miller. The pair wrote for Andromeda and Fringe and shared screenplay credits on Thor (2011),
   X-Men: First Class and Agent Cody Banks.
 relevance: core
+ids:
+  wikidata: Q7475875
+  imdb: nm0826714
 sources:
 - title: Zack Stentz - Wikipedia
   url: https://en.wikipedia.org/wiki/Zack_Stentz
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Zack Stentz"
+  url: https://www.wikidata.org/wiki/Q7475875
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

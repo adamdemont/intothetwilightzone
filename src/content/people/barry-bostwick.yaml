@@ -1,5 +1,6 @@
 name: Barry Bostwick
 born: '1945-02-24'
+born_place: "San Mateo, California"
 roles:
 - actor
 - voice actor
@@ -9,11 +10,18 @@ bio: >-
   Randall Winston on Spin City. On Broadway he created Danny Zuko in Grease and won a Tony Award for The Robber
   Bridegroom.
 relevance: core
+ids:
+  wikidata: Q809019
+  imdb: nm0000960
 sources:
 - title: Barry Bostwick - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Bostwick
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Barry Bostwick"
+  url: https://www.wikidata.org/wiki/Q809019
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,6 +3,8 @@ roles:
 - voice actor
 born: '1917-09-18'
 died: '2017-07-26'
+born_place: "Springfield, Massachusetts"
+died_place: "Los Angeles, California"
 bio: >-
   June Foray provided the voice of Talky Tina, the doll that threatens Telly Savalas in "Living Doll" (1963), giving
   the show one of its most quoted lines. She also worked on "The Bewitchin' Pool" (1964), the series' last episode,
@@ -10,6 +12,9 @@ bio: >-
   she was Rocky the Flying Squirrel and Natasha Fatale for Jay Ward and Granny for Warner Bros., among hundreds
   of roles. She helped found the Annie Awards and campaigned for the Academy Award for Best Animated Feature.
 relevance: core
+ids:
+  wikidata: Q241646
+  imdb: nm0004931
 sources:
 - title: June Foray - Wikipedia
   url: https://en.wikipedia.org/wiki/June_Foray
@@ -17,6 +22,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Living_Doll_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: June Foray"
+  url: https://www.wikidata.org/wiki/Q241646
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

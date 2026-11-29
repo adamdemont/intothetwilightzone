@@ -1,6 +1,8 @@
 name: Theodore J. Flicker
 born: '1930-06-06'
 died: '2014-09-12'
+born_place: "Freehold, New Jersey"
+died_place: "Santa Fe, New Mexico"
 roles:
 - writer
 - director
@@ -12,11 +14,18 @@ bio: >-
   He wrote and directed the cult political satire The President's Analyst (1967) with James Coburn. In television
   he co-created Barney Miller with Danny Arnold.
 relevance: core
+ids:
+  wikidata: Q7781843
+  imdb: nm0282291
 sources:
 - title: Theodore J. Flicker - Wikipedia
   url: https://en.wikipedia.org/wiki/Theodore_J._Flicker
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Theodore J. Flicker"
+  url: https://www.wikidata.org/wiki/Q7781843
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

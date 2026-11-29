@@ -1,5 +1,8 @@
 name: Tom Skerritt
 born: '1933-08-25'
+died: '2026-10-21'
+born_place: "Detroit, Michigan"
+died_place: "Seattle, Washington"
 roles:
 - actor
 bio: >-
@@ -8,9 +11,16 @@ bio: >-
   in Robert Altman's M*A*S*H. He won an Emmy as Sheriff Jimmy Brock on Picket Fences, and his films also include
   Steel Magnolias and A River Runs Through It.
 relevance: core
+ids:
+  wikidata: Q320093
+  imdb: nm0000643
 sources:
 - title: Tom Skerritt - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Skerritt
+- title: "Wikidata: Tom Skerritt"
+  url: https://www.wikidata.org/wiki/Q320093
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

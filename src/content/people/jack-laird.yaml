@@ -11,6 +11,8 @@ tz_credits:
   role: writer
 born: '1923-05-08'
 died: '1991-12-03'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Jack Laird was the producer of Rod Serling's Night Gallery on NBC, and the man most responsible for
   its direction after the pilot. A fan of Universal's classic monster films, he favoured the network's
@@ -19,11 +21,18 @@ bio: >-
   control left the series' creator frustrated with a show that bore his name.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jack_Laird
+ids:
+  wikidata: Q3157240
+  imdb: nm0213991
 sources:
 - title: Night Gallery - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery
 - title: Jack Laird - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Laird
+- title: "Wikidata: Jack Laird"
+  url: https://www.wikidata.org/wiki/Q3157240
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Night Gallery: show page, The Interviews'

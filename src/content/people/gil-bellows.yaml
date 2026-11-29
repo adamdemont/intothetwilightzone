@@ -2,16 +2,24 @@ name: Gil Bellows
 roles:
 - actor
 born: '1967-06-28'
+born_place: "Vancouver, Canada"
 bio: >-
   Gil Bellows has appeared in two Twilight Zone revivals: "Homecoming" (2003) on the UPN series and "You Might Also
   Like" (2020), the second-season finale of the Jordan Peele series. The Canadian actor played the young convict
   Tommy Williams in The Shawshank Redemption (1994) and Billy Thomas on Ally McBeal.
 relevance: core
+ids:
+  wikidata: Q360313
+  imdb: nm0004743
 sources:
 - title: Gil Bellows - Wikipedia
   url: https://en.wikipedia.org/wiki/Gil_Bellows
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Gil Bellows"
+  url: https://www.wikidata.org/wiki/Q360313
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

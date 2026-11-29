@@ -2,14 +2,22 @@ name: Jon Turteltaub
 roles:
 - director
 born: '1963-08-08'
+born_place: "New York City, New York"
 bio: >-
   Jon Turteltaub directed Disney's The Kid (2000), in which Bruce Willis's cynical image consultant meets his own
   eight-year-old self, a premise writers compare to the Twilight Zone episode "Nightmare as a Child." His other
   films include Cool Runnings, While You Were Sleeping, Phenomenon, National Treasure and The Meg.
 relevance: tangential
+ids:
+  wikidata: Q470251
+  imdb: nm0005509
 sources:
 - title: Jon Turteltaub - Wikipedia
   url: https://en.wikipedia.org/wiki/Jon_Turteltaub
+- title: "Wikidata: Jon Turteltaub"
+  url: https://www.wikidata.org/wiki/Q470251
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

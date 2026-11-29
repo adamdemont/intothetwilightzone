@@ -3,16 +3,24 @@ roles:
 - director
 - writer
 born: '1940-09-11'
+born_place: "Newark, New Jersey"
 bio: >-
   Brian De Palma wrote and directed Phantom of the Paradise (1974), the rock-opera horror film whose opening narration
   was spoken, uncredited, by Rod Serling. De Palma became one of the defining American directors of the 1970s and
   1980s with Carrie, Dressed to Kill, Blow Out, Scarface and The Untouchables, and later Mission: Impossible (1996).
 relevance: related
+ids:
+  wikidata: Q189526
+  imdb: nm0000361
 sources:
 - title: Brian De Palma - Wikipedia
   url: https://en.wikipedia.org/wiki/Brian_De_Palma
 - title: Phantom of the Paradise - Wikipedia
   url: https://en.wikipedia.org/wiki/Phantom_of_the_Paradise
+- title: "Wikidata: Brian De Palma"
+  url: https://www.wikidata.org/wiki/Q189526
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

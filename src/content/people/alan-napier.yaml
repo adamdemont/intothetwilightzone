@@ -1,6 +1,8 @@
 name: Alan Napier
 born: '1903-01-07'
 died: '1988-08-08'
+born_place: "Kings Norton, United Kingdom"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   in films such as Cat People and Julius Caesar, but is best remembered as Alfred Pennyworth, Bruce Wayne's butler,
   on the 1960s Batman series.
 relevance: core
+ids:
+  wikidata: Q373306
+  imdb: nm0621002
 sources:
 - title: Alan Napier - Wikipedia
   url: https://en.wikipedia.org/wiki/Alan_Napier
+- title: "Wikidata: Alan Napier"
+  url: https://www.wikidata.org/wiki/Q373306
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

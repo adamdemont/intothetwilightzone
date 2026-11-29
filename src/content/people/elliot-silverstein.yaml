@@ -20,6 +20,8 @@ tz_credits:
   ref: 1959/spur-of-the-moment
 born: '1927-08-03'
 died: '2023-11-24'
+born_place: "Boston, Massachusetts"
+died_place: "Los Angeles, California"
 bio: >-
   Elliot Silverstein directed four original-series episodes, including The Obsolete Man, with Burgess
   Meredith as a librarian condemned by a totalitarian state, the Civil War ghost story The Passersby and
@@ -27,9 +29,16 @@ bio: >-
   he went on to direct A Man Called Horse (1970).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Elliot_Silverstein
+ids:
+  wikidata: Q289055
+  imdb: nm0799033
 sources:
 - title: Elliot Silverstein - Wikipedia
   url: https://en.wikipedia.org/wiki/Elliot_Silverstein
 - title: Elliot Silverstein, Cat Ballou and Twilight Zone Director, Dies at 96 - TheWrap
   url: https://thewrap.com/elliot-silverstein-dead-dies-obit-twilight-zone-cat-ballou
+- title: "Wikidata: Elliot Silverstein"
+  url: https://www.wikidata.org/wiki/Q289055
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

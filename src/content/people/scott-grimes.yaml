@@ -3,15 +3,23 @@ roles:
 - actor
 - singer
 born: '1971-07-09'
+born_place: "Lowell, Massachusetts"
 bio: >-
   Scott Grimes appeared as a child actor in "Little Boy Lost" (1985), an early segment of the 1980s revival. He
   went on to Critters, Band of Brothers, ER and The Orville, and voices Steve Smith on American Dad!
 relevance: core
+ids:
+  wikidata: Q316231
+  imdb: nm0342241
 sources:
 - title: Scott Grimes - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Grimes
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Scott Grimes"
+  url: https://www.wikidata.org/wiki/Q316231
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

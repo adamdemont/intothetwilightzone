@@ -1,6 +1,8 @@
 name: Tom Troupe
 born: '1928'
 died: 2025-07
+born_place: "North Kansas City, Missouri"
+died_place: "Beverly Hills, California"
 roles:
 - actor
 bio: >-
@@ -8,12 +10,19 @@ bio: >-
   (Raymond Massey) and his son. A stage actor and teacher, he played Lt. Harold in Star Trek's "Arena" and was married
   for decades to actress Carole Cook. He died in July 2025 at 97.
 relevance: related
+ids:
+  wikidata: Q1322365
+  imdb: nm0873773
 sources:
 - title: Tom Troupe - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Troupe
 - title: Tom Troupe
   url: >-
     https://www.broadwayworld.com/article/Tom-Troupe-Star-of-Stage-Screen-Husband-of-Carole-Cook-Has-Passed-20250720
+- title: "Wikidata: Tom Troupe"
+  url: https://www.wikidata.org/wiki/Q1322365
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

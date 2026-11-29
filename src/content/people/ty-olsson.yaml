@@ -1,5 +1,6 @@
 name: Ty Olsson
 born: '1974'
+born_place: "Halifax, Canada"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   actor is a familiar face in Vancouver-shot science fiction, including Battlestar Galactica, Supernatural and Stargate
   SG-1.
 relevance: core
+ids:
+  wikidata: Q552972
+  imdb: nm0648153
 sources:
 - title: Ty Olsson - Wikipedia
   url: https://en.wikipedia.org/wiki/Ty_Olsson
+- title: "Wikidata: Ty Olsson"
+  url: https://www.wikidata.org/wiki/Q552972
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

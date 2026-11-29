@@ -3,15 +3,23 @@ roles:
 - actor
 - voice actor
 born: '1952-04-19'
+born_place: "Havana, Cuba"
 bio: >-
   Tony Plana voiced roles in The Twilight Zone Radio Dramas' versions of "The Mirror" and "Young Man's Fancy." The
   Cuban-born actor is known as Ignacio Suarez on Ugly Betty and for films including Salvador and Born in East L.A.
 relevance: core
+ids:
+  wikidata: Q544692
+  imdb: nm0686470
 sources:
 - title: Tony Plana - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Plana
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Tony Plana"
+  url: https://www.wikidata.org/wiki/Q544692
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

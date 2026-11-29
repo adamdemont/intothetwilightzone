@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1930-03-21'
 died: '1987-02-25'
+born_place: "New York City, New York"
+died_place: "New York City, New York"
 bio: >-
   James Coco played Maxwell Turner, one half of a struggling playwriting team, in "Act Break" (1985), a story in
   which a magic amulet sends his partner back to Shakespeare's time. He won an Emmy for St. Elsewhere, was nominated
   for an Academy Award for Only When I Laugh, and was a Neil Simon regular on Broadway in Last of the Red Hot Lovers.
 relevance: core
+ids:
+  wikidata: Q769205
+  imdb: nm0168394
 sources:
 - title: James Coco - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Coco
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: James Coco"
+  url: https://www.wikidata.org/wiki/Q769205
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

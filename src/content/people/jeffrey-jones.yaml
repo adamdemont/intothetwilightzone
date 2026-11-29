@@ -1,5 +1,6 @@
 name: Jeffrey Jones
 born: '1946-09-28'
+born_place: "Buffalo, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   on the first day of duck season. He is known for playing Emperor Joseph II in Amadeus, the dean Ed Rooney in Ferris
   Bueller's Day Off and Charles Deetz in Beetlejuice, and he had a recurring role on Deadwood.
 relevance: core
+ids:
+  wikidata: Q377662
+  imdb: nm0000470
 sources:
 - title: Jeffrey Jones - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeffrey_Jones
+- title: "Wikidata: Jeffrey Jones"
+  url: https://www.wikidata.org/wiki/Q377662
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

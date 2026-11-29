@@ -1,6 +1,8 @@
 name: Bill Erwin
 born: '1914-12-02'
 died: '2010-12-29'
+born_place: "Honey Grove, Texas"
+died_place: "Studio City, California"
 roles:
 - actor
 - voice actor
@@ -10,9 +12,16 @@ bio: >-
   without Slumbering." A character actor for more than sixty years, he earned an Emmy nomination for playing the
   cranky retiree Sid Fields on Seinfeld and was also in Somewhere in Time and Home Alone.
 relevance: core
+ids:
+  wikidata: Q183101
+  imdb: nm0259984
 sources:
 - title: Bill Erwin - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Erwin
+- title: "Wikidata: Bill Erwin"
+  url: https://www.wikidata.org/wiki/Q183101
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

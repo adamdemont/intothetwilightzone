@@ -2,17 +2,25 @@ name: Lindsay Wagner
 roles:
 - actor
 born: '1949-06-22'
+born_place: "Los Angeles, California"
 bio: >-
   Lindsay Wagner appeared early in her career in "Smile, Please" (1972), a brief comic Night Gallery vignette about
   a photographer trying to capture a vampire on film. She became a television star as Jaime Sommers in The Six Million
   Dollar Man and its spinoff The Bionic Woman, winning the 1977 Emmy for Lead Actress in a Drama Series, and starred
   in The Paper Chase (1973).
 relevance: related
+ids:
+  wikidata: Q234456
+  imdb: nm0905993
 sources:
 - title: Lindsay Wagner - Wikipedia
   url: https://en.wikipedia.org/wiki/Lindsay_Wagner
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Lindsay Wagner"
+  url: https://www.wikidata.org/wiki/Q234456
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

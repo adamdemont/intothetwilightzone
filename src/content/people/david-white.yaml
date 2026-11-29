@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1916-04-04'
 died: '1990-11-27'
+born_place: "Denver, Colorado"
+died_place: "North Hollywood, California"
 bio: >-
   David White played Brinkley, one of the film crew in the movie-set world that Howard Duff's businessman discovers
   he is living in, in "A World of Difference" (1960). He is best remembered as the ad-agency boss Larry Tate on
   Bewitched and also appeared in Sweet Smell of Success and The Apartment.
 relevance: core
+ids:
+  wikidata: Q535967
+  imdb: nm0924668
 sources:
 - title: David White (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/David_White_(actor)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: David White (actor)"
+  url: https://www.wikidata.org/wiki/Q535967
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,4 +1,6 @@
 name: Annette McCarthy
+born: '1958-04-12'
+died: '2023-01-09'
 roles:
 - actor
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   serial in 1940s Hollywood starts conjuring its sound effects into reality. She is best known for playing the scheming
   Evelyn Marsh on Twin Peaks (1990-91).
 relevance: core
+ids:
+  wikidata: Q104764626
+  imdb: nm0565057
 sources:
 - title: Annette McCarthy - Wikipedia
   url: https://en.wikipedia.org/wiki/Annette_McCarthy
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Annette McCarthy"
+  url: https://www.wikidata.org/wiki/Q104764626
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

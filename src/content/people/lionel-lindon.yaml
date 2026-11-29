@@ -8,14 +8,23 @@ tz_credits:
   ref: films/night-gallery
 born: '1905'
 died: '1971'
+born_place: "San Francisco, California"
+died_place: "Van Nuys, California"
 bio: >-
   Lionel Lindon was one of the directors of photography on Night Gallery at Universal. He won the Academy Award
   for Around the World in 80 Days and shot John Frankenheimer's The Manchurian Candidate. He died in 1971.
+ids:
+  wikidata: Q1827244
+  imdb: nm0512068
 sources:
 - title: 'Wikipedia: Lionel Lindon'
   url: https://en.wikipedia.org/wiki/Lionel_Lindon
 - title: 'Sci-Fi-Movies: Night Gallery (1970-73) series credits'
   url: https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/
+- title: "Wikidata: Lionel Lindon"
+  url: https://www.wikidata.org/wiki/Q1827244
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: related
 last_verified: '2026-11-20'

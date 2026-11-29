@@ -1,18 +1,26 @@
 name: Robert Sorrells
 roles:
 - actor
-born: '1930-06-26'
+born: '1930-06-29'
+died: '2019-06-11'
 bio: >-
   Robert Sorrells played Casey, the robot pitcher built to look human who joins a hapless minor-league team, in
   "The Mighty Casey" (1960); the episode was reshot after the original lead, Paul Douglas, died before it aired.
   A busy television character actor of the 1950s through the 1980s, he was convicted in 2004 of the murder of a
   man in a Simi Valley bar.
 relevance: core
+ids:
+  wikidata: Q7349923
+  imdb: nm0815171
 sources:
 - title: Robert Sorrells - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Sorrells
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Robert Sorrells"
+  url: https://www.wikidata.org/wiki/Q7349923
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, identifiers (Wikidata, IMDb). Corrects born from 1930-06-26 to 1930-06-29: Wikidata and the Wikipedia article (revision 1378779251) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

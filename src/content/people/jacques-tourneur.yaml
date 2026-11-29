@@ -1,6 +1,8 @@
 name: Jacques Tourneur
 born: '1904-11-12'
 died: '1977-12-19'
+born_place: "12th arrondissement of Paris, France"
+died_place: "Bergerac, France"
 roles:
 - director
 bio: >-
@@ -10,9 +12,16 @@ bio: >-
   with a Zombie and The Leopard Man, and he later made the noir classic Out of the Past and the British horror film
   Night of the Demon.
 relevance: core
+ids:
+  wikidata: Q55393
+  imdb: nm0869664
 sources:
 - title: Jacques Tourneur - Wikipedia
   url: https://en.wikipedia.org/wiki/Jacques_Tourneur
+- title: "Wikidata: Jacques Tourneur"
+  url: https://www.wikidata.org/wiki/Q55393
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,4 +1,6 @@
 name: Betty Gabriel
+born: '1981-01-06'
+born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
 bio: >-
@@ -7,11 +9,18 @@ bio: >-
   playing the housekeeper Georgina in Peele's Get Out (2017), and also appeared in Upgrade, Unfriended: Dark Web
   and The Purge: Election Year.
 relevance: core
+ids:
+  wikidata: Q28812610
+  imdb: nm3340597
 sources:
 - title: Betty Gabriel - Wikipedia
   url: https://en.wikipedia.org/wiki/Betty_Gabriel
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Betty Gabriel"
+  url: https://www.wikidata.org/wiki/Q28812610
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

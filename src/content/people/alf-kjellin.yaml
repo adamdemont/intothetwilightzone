@@ -1,6 +1,8 @@
 name: Alf Kjellin
 born: '1920-02-28'
 died: '1988-04-05'
+born_place: "Lund, Sweden"
+died_place: "Los Angeles, California"
 roles:
 - director
 - actor
@@ -10,11 +12,18 @@ bio: >-
   in Alf Sjöberg's Torment (1944), written by Ingmar Bergman, then moved to American television, where he directed
   episodes of many series from the 1960s on, Alfred Hitchcock Presents among them.
 relevance: related
+ids:
+  wikidata: Q518995
+  imdb: nm0458033
 sources:
 - title: Alf Kjellin - Wikipedia
   url: https://en.wikipedia.org/wiki/Alf_Kjellin
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
+- title: "Wikidata: Alf Kjellin"
+  url: https://www.wikidata.org/wiki/Q518995
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

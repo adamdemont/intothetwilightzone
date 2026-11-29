@@ -1,6 +1,8 @@
 name: Jack Arnold
 born: '1916-10-14'
 died: '1992-03-17'
+born_place: "New Haven, Connecticut"
+died_place: "Woodland Hills, California"
 roles:
 - director
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   Lagoon and Tarantula. He later directed The Mouse That Roared and much episodic television, including Gilligan's
   Island.
 relevance: related
+ids:
+  wikidata: Q1351968
+  imdb: nm0000791
 sources:
 - title: Jack Arnold (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Arnold_(director)
 - title: The Incredible Shrinking Man - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Incredible_Shrinking_Man
+- title: "Wikidata: Jack Arnold (director)"
+  url: https://www.wikidata.org/wiki/Q1351968
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

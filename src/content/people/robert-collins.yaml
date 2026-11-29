@@ -1,4 +1,6 @@
 name: Robert Collins
+born: '1930-06-01'
+died: '2011-10-21'
 roles:
 - writer
 - director
@@ -9,11 +11,18 @@ bio: >-
   package. He also wrote and directed that show's "Whisper of Evil," created NBC's Police Woman (1974-78), and directed
   the television film Gideon's Trumpet (1980).
 relevance: related
+ids:
+  wikidata: Q106627168
+  imdb: nm0172642
 sources:
 - title: Robert Collins, Writer, Director, Creator of Police Woman - Television Academy
   url: https://emmys.com/node/33419
 - title: Robert L. Collins - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_L._Collins
+- title: "Wikidata: Robert L. Collins"
+  url: https://www.wikidata.org/wiki/Q106627168
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

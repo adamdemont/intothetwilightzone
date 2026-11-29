@@ -1,6 +1,8 @@
 name: Edmond O'Brien
 born: '1915-09-10'
 died: '1985-05-09'
+born_place: "New York City, New York"
+died_place: "Inglewood, California"
 roles:
 - actor
 - director
@@ -11,11 +13,18 @@ bio: >-
   Contessa and was nominated again for Seven Days in May (1964), the political thriller Serling scripted. His other
   films include D.O.A., White Heat and The Wild Bunch.
 relevance: related
+ids:
+  wikidata: Q119935
+  imdb: nm0639529
 sources:
 - title: Edmond O'Brien - Wikipedia
   url: https://en.wikipedia.org/wiki/Edmond_O'Brien
 - title: The Comedian (Playhouse 90) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Comedian_(Playhouse_90)
+- title: "Wikidata: Edmond O'Brien"
+  url: https://www.wikidata.org/wiki/Q119935
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -6,14 +6,22 @@ tz_credits:
   work: Mirror Image
   role: Millicent Barnes
   ref: 1959/mirror-image
-born: '1929-08-23'
+born: '1930-08-23'
+born_place: "Boise City, Oklahoma"
 bio: >-
   Vera Miles was a Hitchcock favorite, starring in The Wrong Man and playing Lila Crane in Psycho, and
   appeared opposite John Wayne in The Searchers. In "Mirror Image" she plays a young woman in a bus depot
   who becomes convinced that her exact double from a parallel world is trying to replace her.
+ids:
+  wikidata: Q237864
+  imdb: nm0587256
 sources:
 - title: Mirror Image (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Mirror_Image_(The_Twilight_Zone)
 - title: Vera Miles - Wikipedia
   url: https://en.wikipedia.org/wiki/Vera_Miles
+- title: "Wikidata: Vera Miles"
+  url: https://www.wikidata.org/wiki/Q237864
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1929-08-23 to 1930-08-23: Wikidata and the Wikipedia article (revision 1387940122) agree. Read 2026-11-29."
 last_verified: '2026-11-19'
