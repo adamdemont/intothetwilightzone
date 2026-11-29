@@ -7,7 +7,8 @@ known not to work yet.
 
 Visitors can now:
 - Jump straight to a section of a long episode, film or record page from the "On this page" bar under its facts
-  (Synopsis, How it ends, Legacy, Sources and the rest). It lists only the sections that page has.
+  (Synopsis, How it ends, Legacy, Sources and the rest). It lists only the sections that page has. The series
+  pages' section bar now wraps the same way instead of scrolling sideways.
 - See the seven groups on the home page as four over three, each with the same icon as the menu.
 - Read every column of a table at the same size: short columns such as Series or Official were set in the tiny grey
   used for counts. On wide screens the title column has more room, so titles wrap less.
@@ -15,7 +16,7 @@ Visitors can now:
   of running off the edge.
 - Read "Did you know" and other running lists at a comfortable line length on wide screens.
 
-**Known not to work yet:** the series pages keep their own section bar, which still scrolls sideways on phones.
+**Known not to work yet:** person pages use their own "On this page" list in the facts panel, not the bar.
 
 ## 2026-11-29 — Person pages rebuilt, and icons across the site
 
