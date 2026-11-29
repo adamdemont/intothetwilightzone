@@ -418,6 +418,10 @@ const people = defineCollection({
     aka: names, // other names the person is credited under; their credits fold into this page
     born: z.string().optional(),
     died: z.string().optional(),
+    // Where they were born and died, as "City, State" in the US and "City, Country" elsewhere; the record's sources
+    // cover them (People plan 2026-11-29: Wikidata through the Wikipedia article the record cites).
+    born_place: z.string().optional(),
+    died_place: z.string().optional(),
     bio: z.string().optional(),
     roles: names,
     // Credits that no episode or film record carries (composers, producers, crew, hosts, historians).
