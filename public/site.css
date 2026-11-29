@@ -764,6 +764,7 @@ ol.rank li { padding: 4px 0; border-bottom: 1px solid var(--line); }
 .page-tabs ul { display: flex; gap: var(--space-4); list-style: none; margin: 0; padding: var(--space-2) 0; overflow-x: auto; white-space: nowrap; scrollbar-width: thin; }
 .page-tabs a { text-decoration: none; color: var(--text-soft); font-weight: 500; }
 .page-tabs a:hover { color: var(--text); text-decoration: underline; }
+@media (max-width: 640px) { .page-tabs ul { flex-wrap: wrap; white-space: normal; gap: 6px var(--space-4); overflow: visible; } }
 .people-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-5); }
 .people-tally { margin: var(--space-2) 0; padding: 0; list-style: none; }
 .people-tally li { padding: 3px 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: var(--space-2); }

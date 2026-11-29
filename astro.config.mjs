@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import unlinkHidden from './integrations/unlink-hidden.mjs';
 import externalLinks from './integrations/external-links.mjs';
+import pageContents from './integrations/page-contents.mjs';
 import recordIndex from './integrations/record-index.mjs';
 import sitemap from './integrations/sitemap.mjs';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -44,5 +45,5 @@ export default defineConfig({
   site: 'https://intothetwilightzone.com',
   trailingSlash: 'ignore',
   redirects,
-  integrations: [unlinkHidden(), externalLinks(), recordIndex(), sitemap()],
+  integrations: [unlinkHidden(), externalLinks(), pageContents(), recordIndex(), sitemap()],
 });

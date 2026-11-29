@@ -115,6 +115,7 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
     <ThemeList slugs={themes} />
     <WhereToWatch info={watchFor({ series: d.series, justwatch: d.links?.justwatch })} note={`Season ${d.season} of the ${d.series} series.`} />
   </dl>
+  <nav class="page-tabs" aria-label="On this page" data-pagefind-ignore data-auto-contents><ul></ul></nav>
 
   {d.synopsis ? (
     <section><h2>Synopsis</h2><p>{d.synopsis}</p></section>
