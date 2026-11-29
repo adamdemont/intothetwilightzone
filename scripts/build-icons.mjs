@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds the site's icon set from Font Awesome Free (icons CC BY 4.0, code MIT; https://fontawesome.com/license/free),
-// self-hosted, no kit and no request to another site (decision 0019). Adam asked for Font Awesome icons on
+// self-hosted, no kit and no request to another site (decision 0020). Adam asked for Font Awesome icons on
 // 2026-11-29. Writes:
 //   - src/lib/icons.generated.ts: every icon below as [width, height, path], for src/components/Icon.astro, which
 //     draws it inline (no extra download, nothing shifts when it arrives);
@@ -28,7 +28,7 @@ export const ICONS = [
   'play', 'pause', 'backward', 'forward', 'volume-high', 'volume-xmark', 'magnifying-glass-plus', 'magnifying-glass-minus',
   'expand', 'compress', 'image', 'regular/image', 'images', 'regular/images', 'download',
 ];
-// Link kind -> icon (decision 0012 keeps one icon per kind of site; 0019 draws them from Font Awesome).
+// Link kind -> icon (decision 0012 keeps one icon per kind of site; 0020 draws them from Font Awesome).
 export const LINK_ICONS = {
   encyclopedia: 'book-atlas', screen: 'film', watch: 'circle-play', video: 'video', audio: 'podcast', music: 'music',
   books: 'book', archive: 'box-archive', scholarship: 'graduation-cap', map: 'location-dot', shop: 'tag',

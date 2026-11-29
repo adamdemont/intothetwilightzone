@@ -1,4 +1,4 @@
-# 0019 Icons from Font Awesome Free, self-hosted
+# 0020 Icons from Font Awesome Free, self-hosted
 
 **Date:** 2026-11-29. **Decided by:** Adam, in the thread "Polish site design and deepen People" (21:13 UTC): "Font
 awesome icons, etc. too." How they are hosted and used was decided in the thread. Amends decision 0012 (the link
