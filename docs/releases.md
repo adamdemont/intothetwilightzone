@@ -3,6 +3,24 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — 784 more credited pictures and 20 players
+
+Visitors can now:
+- See a picture on 784 more pages: 778 people (actors, writers, directors and crew) and 6 organizations
+  that had none. Each opens in the picture viewer and names its photographer or publisher, its license and its
+  Wikimedia Commons page; all are listed on the picture credits page.
+- Watch or listen right on the page to 20 videos and recordings posted by their own makers or keepers: Rod Serling's
+  UCLA talks (1966, 1971) and his 1969 Cal State Fullerton lecture, Anne Serling's 2025 Great Lives talk, the 1968
+  Smokey Bear PSA, Key & Peele's "Airplane Continental", the Late Show's "Just the Twists", The Carousel, official music
+  videos (2 Unlimited, 311, Ministry, Rage, Rockwell, Rush), and songs and a podcast episode from their own releases. Nothing loads from YouTube, Vimeo, Spotify or the Internet Archive until
+  Play is pressed.
+
+Known not to work yet:
+- Many people still have no picture: their Wikipedia article has no freely licensed lead photo, or the only one was a
+  frame from a film or episode, a cover, or showed someone else, and those were left out on purpose.
+- The picture credits page is long and slow to load on a phone.
+- No theme music plays yet: every upload of the Twilight Zone themes found so far is a fan's, so they stay links.
+
 ## 2026-11-29 — Citations to a private copy of Wikipedia now go to Wikipedia; Discover counts fixed
 
 Visitors can now:

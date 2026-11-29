@@ -765,9 +765,11 @@ media:
 - type: "video"
   title: "Tone Travelers – Twilight Zone"
   url: "https://youtu.be/WrmMlV_dbSM"
+  embed: true
+  uploader: "TONE TRAVELERS - Topic"
   host: "YouTube"
   date: "2023-10-22"
-  rights: "link-only"
+  rights: licensed
   note: "Linked on the Rod Serling Memorial Foundation's Media page (22 October 2023): \"a haunting tribute to the Twilight Zone by the Tone Travelers\"."
 - type: "video"
   title: "Other Twilight Zone Movies (Atomic Abe)"
@@ -779,9 +781,11 @@ media:
 - type: "video"
   title: "Stephen Colbert's Twilight Zone Tribute Volume 2"
   url: "https://youtu.be/7w797Aj4uZM"
+  embed: true
+  uploader: "The Late Show with Stephen Colbert"
   host: "YouTube"
   date: "2024-02-04"
-  rights: "link-only"
+  rights: licensed
   note: "Linked on the Rod Serling Memorial Foundation's Media page (4 February 2024): \"Just the twists!\" Who made it is not stated."
 - type: interview
   title: Rod Serling interviewed by Mike Wallace, The Mike Wallace Interview (ABC)
