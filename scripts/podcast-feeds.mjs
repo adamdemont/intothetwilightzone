@@ -147,7 +147,7 @@ for (const { id, d } of records) {
     // its Apple Podcasts page instead, matched by the feed's guid (or title). Episodes Apple doesn't list link to their audio
     // file in the feed, which the podcaster hosts.
     const apple = d.episode_links === 'apple' ? await appleEpisodes(d).catch(() => new Map()) : new Map();
-    for (const e of eps) byKey.set(`${id}|${e.guid}`, { p: id, t: e.title, d: e.date, s: e.seconds, n: e.number, se: e.season, u: d.episode_links === 'apple' ? (apple.get(e.guid) ?? apple.get(e.title) ?? e.audio ?? e.url) : e.url, g: e.guid });
+    for (const e of eps) byKey.set(`${id}|${e.guid}`, { p: id, t: e.title, d: e.date, s: e.seconds, n: e.number, se: e.season, u: d.episode_links === 'apple' ? (apple.get(e.guid) ?? apple.get(e.title) ?? e.audio ?? e.url) : e.url, g: e.guid, ...(/^https:\/\//.test(e.audio ?? '') ? { a: e.audio } : {}) });
     report.push([id, 'ok', `${eps.length} episodes${keep ? ` (of ${parsed.episodes.length}, filter /${d.feed_filter}/)` : ''}, ${dates[0] ?? '?'} to ${dates.at(-1) ?? '?'} · "${parsed.title}" · ${f.via} · ${f.url}`]);
   } catch (e) {
     feeds[id] = { ...(feeds[id] ?? {}), url: f.url, via: f.via, status: 'unreadable', last_tried: today };
@@ -160,6 +160,6 @@ for (const [id, r, note] of report) console.log(`${r.padEnd(13)} ${id.padEnd(48)
 console.log(`\n${report.filter((r) => r[1] === 'ok').length} feeds read, ${episodes.length} episodes in all.`);
 if (write) {
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, JSON.stringify({ generated: today, note: 'Facts only (title, date, length, link) from each podcast\'s own RSS feed; see scripts/podcast-feeds.mjs.', feeds, episodes }, null, 0) + '\n');
+  fs.writeFileSync(out, JSON.stringify({ generated: today, note: 'Facts only (title, date, length, link, and the audio file the feed offers for playback) from each podcast\'s own RSS feed; see scripts/podcast-feeds.mjs.', feeds, episodes }, null, 0) + '\n');
   console.log(`Wrote ${path.relative(root, out)}.`);
 }

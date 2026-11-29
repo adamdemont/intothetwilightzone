@@ -79,8 +79,10 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
     <link rel="stylesheet" href="/site.css" />
     <link rel="stylesheet" href="/fan.css" />
     <link rel="stylesheet" href="/account.css" />
+    <link rel="stylesheet" href="/media-players.css" />
     <script is:inline src="/fan.js" defer></script>
     <script is:inline src="/account.js" defer></script>
+    <script is:inline src="/media-players.js" defer></script>
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
   </head>
   <body>

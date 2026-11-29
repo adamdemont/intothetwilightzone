@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — Picture viewer, play buttons and podcast audio
+
+Visitors can now:
+- Press any picture on a record page to open it large, move through all of that page's pictures with the arrows (or
+  the arrow keys, or a swipe on a phone), zoom in and out with the buttons (or + and -, 0 to fit), and read each
+  picture's full credit underneath. Pages with more than four pictures get a "View all" button.
+- Play a podcast episode right on the page: Play buttons on each podcast's page, in the podcast episode table and on
+  each Twilight Zone episode's "Podcasts" line open a player bar at the bottom of the screen. The audio streams from
+  the podcast's own feed.
+- Play videos and audio that their rights holders offer for embedding, with a play button that loads the host's
+  player only when pressed (decision 0019). The first ones are switched on in the next change.
+
+**Known not to work yet:** 169 of the 3,599 podcast episodes have no Play button, because their podcast's feed can't
+be read or lists no audio file; they still link to the episode's own page.
 ## 2026-11-29 — Person pages rebuilt, and icons across the site
 
 Visitors can now:
@@ -144,12 +158,9 @@ Visitors can now:
 
 **Known not to work yet:**
 - Without JavaScript a table shows its first 100 rows only; the shelf pages list everything.
-<<<<<<< HEAD
 - Physical or digital is "Not stated" for one item, the 2004 Tower of Terror promotional PC game: its only source
   names no disc or download.
-=======
 - Physical or digital is "Not stated" for 25 items whose records do not say.
->>>>>>> 336f4cd655029363425119b675e77778ca40a913
 
 ## 2026-11-28 — Post-launch check: dead links replaced, three accessibility fixes
 
