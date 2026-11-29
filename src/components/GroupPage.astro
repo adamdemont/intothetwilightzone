@@ -26,8 +26,9 @@ const cats = await catalog();
 const two = (s?: string) => (s ? (s.replace(/<[^>]+>/g, '').match(/^(.*?[.!?])(\s+.*?[.!?])?(?=\s|$)/)?.[0] ?? s) : '');
 const readSub = cat === 'reading' ? CATEGORY.reading.subs.find((x: any) => x.slug === sub) : undefined;
 const SOURCES_INTRO = 'Every website, blog, podcast, database and archive this site cites, with its feed where it has one. Download the feeds for your own reader, or read the latest posts from all of them in one place.';
-const intro = cat === 'sources' ? SOURCES_INTRO : cat === 'reading' ? two(readSub?.intro ?? readSub?.blurb) : two(cats.get(cat)?.intro?.[0] ?? cats.get(cat)?.description);
-const description = cat === 'sources' ? SOURCES_INTRO : cat === 'reading' ? (readSub?.blurb ?? v.blurb) : (cats.get(cat)?.description ?? v.blurb);
+const charSub = cat === 'characters' ? CATEGORY.people.subs.find((x: any) => x.slug === 'characters') : undefined;
+const intro = charSub ? two(charSub.intro) : cat === 'sources' ? SOURCES_INTRO : cat === 'reading' ? two(readSub?.intro ?? readSub?.blurb) : two(cats.get(cat)?.intro?.[0] ?? cats.get(cat)?.description);
+const description = charSub ? charSub.blurb : cat === 'sources' ? SOURCES_INTRO : cat === 'reading' ? (readSub?.blurb ?? v.blurb) : (cats.get(cat)?.description ?? v.blurb);
 const posts = cat === 'sources' && Astro.props.view === 'posts';
 const title = bare ? v.title : posts ? 'Posts from every source' : label;
 ---

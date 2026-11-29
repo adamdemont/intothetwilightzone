@@ -559,6 +559,7 @@ export function catHref(cat, sub) {
   const title = sub && CATEGORY[cat]?.subs.find((x) => x.slug === sub)?.title;
   const q = (key, value) => `?${key}=${value.replace(/ /g, '+')}`; // '+' reads as a space; no shelf title holds & or #
   if (cat === 'sources') return '/discover/sources/';
+  if (cat === 'characters' || (cat === 'people' && sub === 'characters')) return '/discover/characters/';
   if (cat === 'reading') {
     if (sub && READ_ORDER.includes(sub)) return `/read/${sub}/`;
     return title ? `/read/${READ_ORDER[0]}/${q('coll', title)}` : '/read/';
@@ -580,7 +581,8 @@ export function togglesOf(group) {
   if (group === 'read') return READ_ORDER.map((s) => ['reading', s, READ_TITLES[s]]);
   const g = VERBS.find((v) => v.slug === group);
   const out = (g?.categories ?? []).map((c) => [c.slug, TOGGLE_SLUG[c.slug] ?? c.slug, c.slug === 'series' ? 'Television' : c.title]);
-  if (group === 'discover') out.push(['sources', 'sources', 'Sources']);
+  // Characters follow People (Adam, 2026-11-29): a shelf of People with a table of its own.
+  if (group === 'discover') { const i = out.findIndex((t) => t[0] === 'people'); out.splice(i + 1, 0, ['characters', 'characters', 'Characters']); out.push(['sources', 'sources', 'Sources']); }
   return out;
 }
 /** Categories merged into another, and where their landing pages now point (shelves redirect through MOVES). */

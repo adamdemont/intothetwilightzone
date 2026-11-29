@@ -189,8 +189,9 @@ export async function groupTables(): Promise<Map<string, Table>> {
     const ent = new Map((await entityRows('people')).map((r) => [r.key, r]));
     const ROLE: Record<string, string> = { Cast: 'Actor', 'Radio cast': 'Voice actor', 'Source story': 'Writer', 'Series creator': 'Producer', 'Radio adaptation': 'Writer', 'Original writer': 'Writer', 'Radio writer': 'Writer', 'Radio writer (never produced)': 'Writer', 'Radio host': 'Host', 'Comics writer': 'Writer', 'Comics artist': 'Artist', 'Cover artist': 'Illustrator' };
     const SHELF_ROLE: Record<string, string[]> = { actors: ['Actor'], artists: ['Artist'], composers: ['Composer'], crew: ['Crew'], directors: ['Director'], 'game-makers': ['Game maker'], family: ['Family'], fans: ['Fan'], 'inspired-creators': ['Creator it inspired'], 'narrators-hosts': [], producers: ['Producer'], 'scholars-historians': [], 'voice-actors': ['Voice actor'], writers: ['Writer'] };
-    for (const s of shelvesOf(c)) for (const e of s.entries) {
-      const isChar = e.key.startsWith('characters/');
+    // Characters have their own table, after People (Adam, 2026-11-29).
+    for (const s of shelvesOf(c)) for (const e of s.entries.filter((x) => !x.key.startsWith('characters/'))) {
+      const isChar = false;
       const p = people.get(e.key.replace(/^people\//, ''));
       const d = rec(e)?.data ?? p?.record?.data ?? {};
       const roles = new Set<string>(SHELF_ROLE[s.slug] ?? []);
@@ -207,6 +208,22 @@ export async function groupTables(): Promise<Map<string, Table>> {
     finish('people', 'People', 'people', b, [
       { key: 'kind', label: 'Kind', filter: true, narrow: true }, { key: 'role', label: 'Roles', filter: true }, { key: 'where', label: 'Appears in', filter: true },
       { key: 'born', label: 'Born', sort: 'date', narrow: true }, { key: 'died', label: 'Died', sort: 'date', narrow: true }, { key: 'n', label: 'Credits', sort: 'num', narrow: true, first: 'desc' }], { first: 'Name' });
+  }
+  {
+    // Characters: what kind of being, who played them, where they appear and how often (Adam, 2026-11-29).
+    const b = new Builder();
+    const KIND: Record<string, string> = { human: 'Human', alien: 'Alien', robot: 'Robot or machine', supernatural: 'Supernatural being', animal: 'Animal', object: 'Object', other: 'Other' };
+    const titleAt = (x: string) => (/^\d{4}\//.test(x) ? R.get(`episodes/${x}`)?.data.title : R.get(x)?.data.title) as string | undefined;
+    const whereOf = (x: string) => (/^\d{4}\//.test(x) ? SERIES_SHORT[x.slice(0, 4)] : ({ films: 'Movies', radio: 'Radio', comics: 'Comics' } as Record<string, string>)[x.split('/')[0]]);
+    for (const e of get('people').subs.find((x) => x.slug === 'characters')?.entries ?? []) {
+      const d = rec(e)?.data ?? {};
+      const at = list(d.appears_in);
+      b.add(e, { v: { kind: KIND[d.kind] ?? 'Other', played: list(d.played_by), where: [...new Set(at.map(whereOf).filter(Boolean) as string[])], first: at.map(titleAt).filter(Boolean).slice(0, 3) as string[] },
+        o: { n: at.length || undefined } });
+    }
+    finish('characters', 'Characters', 'characters', b, [
+      { key: 'kind', label: 'Kind', filter: true, narrow: true }, { key: 'played', label: 'Played by', filter: true }, { key: 'first', label: 'Appears in' },
+      { key: 'where', label: 'Series or medium', filter: true, narrow: true }, { key: 'n', label: 'Appearances', sort: 'num', narrow: true, first: 'desc' }], { first: 'Character' });
   }
   {
     // Places: kind, city, region, country, status, how many episodes and films were made there, its map.
@@ -594,14 +611,37 @@ export async function groupTables(): Promise<Map<string, Table>> {
       b.add({ key: `podcast/${p.id}`, title: p.title, href: d.links?.website ?? p.href, external: Boolean(d.links?.website), sort: sortKey(p.title), official: d.official },
         { v: { kind: 'Podcast', owner: who(d.hosts ?? d.host), hasfeed: feed ? 'Has a feed' : 'No feed' }, o: { latest: newest || undefined }, l: { feed: feed ? ['Feed', feed] : undefined, page: ['On this site', p.href] } });
     }
-    for (const [host, keys] of cited) {
+    // One row per site (Adam, 2026-11-29): the addresses a site answers at (wikipedia.org, en.wikipedia.org; youtube.com,
+    // youtu.be) share its name in sites.yaml and are one row, its addresses listed under the name. A site that is also a
+    // podcast here adds its citations to the podcast's row.
+    const podRow = new Map(pod.podcasts.filter((p) => p.kind !== 'single-episode').map((p) => [sortKey(p.title), `podcast/${p.id}`]));
+    const bySite = new Map<string, string[]>();
+    for (const host of cited.keys()) {
       if (podHosts.has(host)) continue;
-      const s = sites[host] ?? {};
-      const t = s.name ?? host;
-      const feed = s.tz_feed ?? s.feed;
-      b.add({ key: `site/${host}`, title: t, href: s.url ?? `https://${host}/`, external: true, sort: sortKey(t), meta: s.name ? host : undefined, official: s.official },
-        { v: { kind: s.kind ?? 'Not yet classified', owner: s.owner, hasfeed: feed ? 'Has a feed' : 'No feed' },
-          o: { n: keys.size, latest: latest.get(host) }, l: { feed: feed ? [s.tz_feed ? 'Twilight Zone feed' : 'Feed', feed] : undefined, page: page.get(host) ? ['On this site', page.get(host)!] : undefined } });
+      const k = sortKey(sites[host]?.name ?? host) || host;
+      bySite.set(k, [...(bySite.get(k) ?? []), host]);
+    }
+    for (const [k, hosts] of bySite) {
+      // The address most records cite leads; the others follow it.
+      hosts.sort((a, z) => cited.get(z)!.size - cited.get(a)!.size || a.length - z.length);
+      const keys = new Set(hosts.flatMap((h) => [...cited.get(h)!]));
+      const newest = hosts.map((h) => latest.get(h) ?? '').reduce((m, d) => (d > m ? d : m), '') || undefined;
+      const pk = podRow.get(k);
+      const fh = hosts.find((h) => sites[h]?.tz_feed) ?? hosts.find((h) => sites[h]?.feed);
+      const feed = fh ? sites[fh].tz_feed ?? sites[fh].feed : undefined;
+      const pr = pk && b.rows.get(pk);
+      if (pr) {
+        pr.o.n = keys.size;
+        if (feed && !pr.l.feed) { pr.l.feed = ['Feed', feed]; pr.v.hasfeed = ['Has a feed']; }
+        continue;
+      }
+      const lead = hosts[0], s = sites[lead] ?? {};
+      const t = s.name ?? lead;
+      const any = (f: (x: Site) => string | undefined) => hosts.map((h) => (sites[h] ? f(sites[h]) : undefined)).find(Boolean);
+      const pg = hosts.map((h) => page.get(h)).find(Boolean);
+      b.add({ key: `site/${lead}`, title: t, href: s.url ?? `https://${lead}/`, external: true, sort: sortKey(t), meta: s.name || hosts.length > 1 ? hosts.join(', ') : undefined, official: s.official ?? hosts.map((h) => sites[h]?.official).find((x) => x !== undefined) },
+        { v: { kind: s.kind ?? any((x) => x.kind) ?? 'Not yet classified', owner: s.owner ?? any((x) => x.owner), hasfeed: feed ? 'Has a feed' : 'No feed' },
+          o: { n: keys.size, latest: newest }, l: { feed: feed ? [sites[fh!].tz_feed ? 'Twilight Zone feed' : 'Feed', feed] : undefined, page: pg ? ['On this site', pg] : undefined } });
     }
     finish('sources/feeds', 'Sources', 'sources', b, [
       { key: 'kind', label: 'Kind', filter: true }, { key: 'owner', label: 'Run by', narrow: true },

@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — Characters in Discover, and one row per site in Sources
+
+Visitors can now:
+- Open Characters in Discover, after People: all 922 characters in one table, with what kind of being each is, who
+  played them, the episodes or films they appear in, the series, and how many appearances. People now lists real
+  people and fans only.
+- See each site once in Sources: a site that answers at several addresses (Wikipedia, IMDb, YouTube, the Internet
+  Archive and about 35 more) is one row, its addresses listed under its name and its citations counted together.
+  1,100 rows become 1,051, and the feed download lists each site's feed once.
+
+**Known not to work yet:** nothing new.
+
 ## 2026-11-29 — Television strictly A to Z, and what each pinball nod refers to
 
 Visitors can now:
