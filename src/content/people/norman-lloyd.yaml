@@ -5,16 +5,25 @@ roles:
 - director
 born: '1914-11-08'
 died: '2021-05-11'
+born_place: "Jersey City, New Jersey"
+died_place: "Brentwood, California"
 bio: >-
   Norman Lloyd appeared in "A Feast of Blood" (1972), a Night Gallery segment about a gift brooch that turns predatory.
   An original member of Orson Welles's Mercury Theatre, he played the saboteur who falls from the Statue of Liberty
   in Hitchcock's Saboteur, produced Alfred Hitchcock Presents, and played Dr. Auschlander on St. Elsewhere.
 relevance: related
+ids:
+  wikidata: Q1999640
+  imdb: nm0516093
 sources:
 - title: Norman Lloyd - Wikipedia
   url: https://en.wikipedia.org/wiki/Norman_Lloyd
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Norman Lloyd"
+  url: https://www.wikidata.org/wiki/Q1999640
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

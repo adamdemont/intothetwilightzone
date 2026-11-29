@@ -4,16 +4,25 @@ roles:
 - voice actor
 born: '1946-03-07'
 died: '2017-07-21'
+born_place: "Washington, D.C., District of Columbia"
+died_place: "Palo Alto, California"
 bio: >-
   John Heard voiced roles in The Twilight Zone Radio Dramas adaptations of "In His Image" and "You Drive." He played
   the father in Home Alone and its sequel, and is admired for Cutter's Way, Big, Chilly Scenes of Winter and Beaches.
   His role as the corrupt detective Vin Makazian on The Sopranos earned him an Emmy nomination.
 relevance: related
+ids:
+  wikidata: Q462327
+  imdb: nm0001334
 sources:
 - title: John Heard (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Heard_(actor)
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: John Heard (actor)"
+  url: https://www.wikidata.org/wiki/Q462327
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

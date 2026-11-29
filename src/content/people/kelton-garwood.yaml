@@ -1,4 +1,6 @@
 name: Kelton Garwood
+born: '1928-05-21'
+died: '1991-07-28'
 roles:
 - actor
 tz_credits:
@@ -11,6 +13,9 @@ bio: >-
   in Search of an Exit" (1961). His most familiar television role was Percy Crump, the undertaker of Dodge City,
   in a long run of Gunsmoke episodes. He also worked later under the name Jonathan Harper.
 relevance: core
+ids:
+  wikidata: Q113537159
+  imdb: nm0308839
 sources:
 - title: Kelton Garwood - Wikipedia
   url: https://en.wikipedia.org/wiki/Kelton_Garwood
@@ -18,6 +23,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Five_Characters_in_Search_of_an_Exit
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Kelton Garwood"
+  url: https://www.wikidata.org/wiki/Q113537159
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1903-05-18'
 died: '1967-05-26'
+born_place: "Łódź, Poland"
+died_place: "Woodland Hills, California"
 bio: >-
   George E. Stone played Professor Gilbert, the scientist whose time-travel helmet sends Buster Keaton's janitor
   from 1890 to 1962, in "Once Upon a Time" (1961). Born in Poland, he was a fixture of Warner Bros. gangster pictures,
   as Otero in Little Caesar (1931), and played the Runt in the Boston Blackie film series.
 relevance: core
+ids:
+  wikidata: Q554443
+  imdb: nm0831889
 sources:
 - title: George E. Stone - Wikipedia
   url: https://en.wikipedia.org/wiki/George_E._Stone
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: George E. Stone"
+  url: https://www.wikidata.org/wiki/Q554443
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -2,17 +2,26 @@ name: David Lowell Rich
 roles:
 - director
 born: '1920-08-31'
-died: '2001-11-07'
+died: '2001-10-21'
+born_place: "New York City, New York"
+died_place: "Raleigh, North Carolina"
 bio: >-
   David Lowell Rich directed "Of Late I Think of Cliffordville" (1963), Rod Serling's hour-long adaptation of a
   Malcolm Jameson story about a ruthless tycoon who bargains with the devil to relive his youth. He directed many
   television films and series episodes and the feature The Concorde ... Airport '79.
 relevance: core
+ids:
+  wikidata: Q3018326
+  imdb: nm0723629
 sources:
 - title: David Lowell Rich - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Lowell_Rich
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: David Lowell Rich"
+  url: https://www.wikidata.org/wiki/Q3018326
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2001-11-07 to 2001-10-21: Wikidata and the Wikipedia article (revision 1368895537) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

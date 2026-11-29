@@ -4,6 +4,7 @@ roles:
 - writer
 - director
 born: '1980-10-30'
+born_place: "Toronto, Canada"
 bio: >-
   Sarah Carter is a Canadian actress, writer and director from Toronto who played Amber, one of the five cursed
   students, in the 2002 revival episode "Sunrise". She is known for Alicia Baker on Smallville, Madeleine Poe on
@@ -11,12 +12,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Sarah_Carter
 relevance: core
+ids:
+  wikidata: Q238319
+  imdb: nm0141931
 sources:
 - title: "Sarah Carter - Wikipedia"
   url: https://en.wikipedia.org/wiki/Sarah_Carter
   note: "Filmography lists The Twilight Zone (2003), Amber, episode \"Sunrise\"."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Sarah Carter"
+  url: https://www.wikidata.org/wiki/Q238319
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

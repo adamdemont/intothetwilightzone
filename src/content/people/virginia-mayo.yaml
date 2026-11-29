@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1920-11-30'
 died: '2005-01-17'
+born_place: "St. Louis, Missouri"
+died_place: "Thousand Oaks, California"
 bio: >-
   Virginia Mayo appeared in "The Diary" (1971), the Night Gallery segment in which a cruel television gossip (Patty
   Duke) receives a diary that writes the future. A Warner Bros. and Goldwyn star of the 1940s, she played the faithless
   wife in The Best Years of Our Lives (1946) and James Cagney's moll in White Heat (1949), and co-starred with Danny
   Kaye in several comedies.
 relevance: related
+ids:
+  wikidata: Q232245
+  imdb: nm0562920
 sources:
 - title: Virginia Mayo - Wikipedia
   url: https://en.wikipedia.org/wiki/Virginia_Mayo
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Virginia Mayo"
+  url: https://www.wikidata.org/wiki/Q232245
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

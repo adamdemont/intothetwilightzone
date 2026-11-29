@@ -1,6 +1,8 @@
 name: Ann Blyth
-born: '1928-08-16'
+born: '1927-08-16'
 died: '2026'
+born_place: "Mount Kisco, New York"
+died_place: "Rancho Santa Fe, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   in "Queen of the Nile" (1964). She earned an Academy Award nomination at sixteen as Joan Crawford's scheming daughter
   Veda in Mildred Pierce and starred in musicals such as The Student Prince and Kismet. She died in 2026 at 98.
 relevance: core
+ids:
+  wikidata: Q255378
+  imdb: nm0001955
 sources:
 - title: Ann Blyth - Wikipedia
   url: https://en.wikipedia.org/wiki/Ann_Blyth
 - title: Ann Blyth, teen star of 'Mildred Pierce,' dead at 98 - WTOP
   url: https://wtop.com/national/2026/06/ann-blyth-teen-star-of-mildred-pierce-dead-at-98/
+- title: "Wikidata: Ann Blyth"
+  url: https://www.wikidata.org/wiki/Q255378
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1928-08-16 to 1927-08-16: Wikidata and the Wikipedia article (revision 1388244131) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

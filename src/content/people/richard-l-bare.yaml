@@ -35,6 +35,8 @@ tz_credits:
   ref: 1959/whats-in-the-box
 born: '1913'
 died: '2015'
+born_place: "Modesto, California"
+died_place: "Newport Beach, California"
 bio: >-
   Richard L. Bare directed seven original-series episodes, among them the classics To Serve Man, The Purple
   Testament, Third from the Sun and the William Shatner fortune-teller story Nick of Time. He later directed
@@ -42,9 +44,16 @@ bio: >-
   to the age of 101.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Richard_L._Bare
+ids:
+  wikidata: Q3430944
+  imdb: nm0054374
 sources:
 - title: Richard L. Bare - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_L._Bare
 - title: Remembering Richard L. Bare - Television Academy Interviews
   url: https://interviews.televisionacademy.com/news/remembering-richard-l-bare
+- title: "Wikidata: Richard L. Bare"
+  url: https://www.wikidata.org/wiki/Q3430944
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

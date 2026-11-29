@@ -1,4 +1,6 @@
 name: Joel Polis
+born: '1951-10-03'
+born_place: "Philadelphia, Pennsylvania"
 roles:
 - actor
 bio: >-
@@ -6,9 +8,16 @@ bio: >-
   Devil. He is best known as Fuchs, the young biologist of the Antarctic research team, in John Carpenter's The
   Thing (1982), and has made many television appearances.
 relevance: core
+ids:
+  wikidata: Q330349
+  imdb: nm0689177
 sources:
 - title: Joel Polis - Wikipedia
   url: https://en.wikipedia.org/wiki/Joel_Polis
+- title: "Wikidata: Joel Polis"
+  url: https://www.wikidata.org/wiki/Q330349
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Rhea Seehorn
 born: '1972-05-12'
+born_place: "Norfolk, Virginia"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   to drive the men of a town to violence. She is best known as Kim Wexler on Better Call Saul and as the lead of
   Vince Gilligan's Pluribus.
 relevance: core
+ids:
+  wikidata: Q4502477
+  imdb: nm0781533
 sources:
 - title: Rhea Seehorn - Wikipedia
   url: https://en.wikipedia.org/wiki/Rhea_Seehorn
+- title: "Wikidata: Rhea Seehorn"
+  url: https://www.wikidata.org/wiki/Q4502477
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

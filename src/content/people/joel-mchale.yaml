@@ -1,5 +1,6 @@
 name: Joel McHale
 born: '1971-11-20'
+born_place: "Rome, Italy"
 roles:
 - actor
 - host
@@ -8,9 +9,16 @@ bio: >-
   a highly intelligent octopus. He hosted E!'s clip show The Soup for over a decade and starred as Jeff Winger on
   the sitcom Community.
 relevance: core
+ids:
+  wikidata: Q311993
+  imdb: nm0570364
 sources:
 - title: Joel McHale - Wikipedia
   url: https://en.wikipedia.org/wiki/Joel_McHale
+- title: "Wikidata: Joel McHale"
+  url: https://www.wikidata.org/wiki/Q311993
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -13,11 +13,16 @@ tz_credits:
     'The Misfortune Cookie', 'Kentucky Rye'
 born: '1934-02-14'
 died: '2008-10-24'
+born_place: "San Mateo, California"
+died_place: "San Francisco, California"
 bio: >-
   Keyboardist Merl Saunders, a frequent collaborator of the Grateful Dead's Jerry Garcia, co-created and performed
   the 1985 revival's main title theme with the band, and their music was used in episodes of the series.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Merl_Saunders
+ids:
+  wikidata: Q1921889
+  imdb: nm0766905
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -35,6 +40,10 @@ sources:
   url: https://www.jambase.com/article/grateful-dead-merl-saunders-twilight-zone-soundtrack
 - title: DeadDisc – Twilight Zone (release)
   url: https://deaddisc.com/disc/Twilight_Zone.htm
+- title: "Wikidata: Merl Saunders"
+  url: https://www.wikidata.org/wiki/Q1921889
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: medium

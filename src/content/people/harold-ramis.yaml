@@ -5,16 +5,25 @@ roles:
 - actor
 born: '1944-11-21'
 died: '2014-02-24'
+born_place: "Chicago, Illinois"
+died_place: "Chicago, Illinois"
 bio: >-
   Harold Ramis directed and co-wrote Groundhog Day (1993), the time-loop comedy often paired with the original series'
   "Shadow Play," about a man condemned to relive his execution dream night after night. He co-wrote Animal House
   and Ghostbusters, played Egon Spengler, and directed Caddyshack and Analyze This.
 relevance: tangential
+ids:
+  wikidata: Q286890
+  imdb: nm0000601
 sources:
 - title: Harold Ramis - Wikipedia
   url: https://en.wikipedia.org/wiki/Harold_Ramis
 - title: Groundhog Day (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Groundhog_Day_(film)
+- title: "Wikidata: Harold Ramis"
+  url: https://www.wikidata.org/wiki/Q286890
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

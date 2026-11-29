@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1932-01-17'
 died: '2005-11-04'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Sheree North guest-starred in "Escort for a Dead Man" (1965), an episode of Rod Serling's western The Loner. Once
   groomed by 20th Century-Fox as a successor to Marilyn Monroe, she became a respected dramatic actress, Emmy-nominated
   for Lou Grant and Archie Bunker's Place, and played Kramer's mother on Seinfeld.
 relevance: related
+ids:
+  wikidata: Q468435
+  imdb: nm0636065
 sources:
 - title: Sheree North - Wikipedia
   url: https://en.wikipedia.org/wiki/Sheree_North
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Sheree North"
+  url: https://www.wikidata.org/wiki/Q468435
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

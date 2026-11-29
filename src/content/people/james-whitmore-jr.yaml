@@ -1,5 +1,6 @@
 name: James Whitmore Jr.
 born: '1948-10-24'
+born_place: "Manhattan, New York"
 roles:
 - actor
 - director
@@ -18,6 +19,9 @@ bio: >-
   acted in Baa Baa Black Sheep and other series before becoming a prolific television director on shows including
   Quantum Leap, The X-Files and NCIS.
 relevance: core
+ids:
+  wikidata: Q3161487
+  imdb: nm0926215
 sources:
 - title: Nightcrawlers (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Nightcrawlers_(The_Twilight_Zone)
@@ -25,6 +29,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Girl_I_Married
 - title: James Whitmore Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Whitmore_Jr.
+- title: "Wikidata: James Whitmore Jr."
+  url: https://www.wikidata.org/wiki/Q3161487
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

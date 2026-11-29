@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1908-03-29'
 died: '1981-05-18'
+born_place: "Manhattan, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Arthur O'Connell appeared in "The Painted Mirror" (1971), the Night Gallery segment in which an antique mirror
   opens onto a prehistoric world, with Zsa Zsa Gabor. He was nominated twice for the Academy Award for Best Supporting
   Actor, for Picnic (1955) and Anatomy of a Murder (1959), and was later the face of Crest toothpaste ads as the
   pharmacist Mr. Goodbody.
 relevance: related
+ids:
+  wikidata: Q710888
+  imdb: nm0640023
 sources:
 - title: Arthur O'Connell - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_O%27Connell
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Arthur O'Connell"
+  url: https://www.wikidata.org/wiki/Q710888
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -16,6 +16,8 @@ tz_credits:
   ref: 1985/the-elevator
 born: '1920-08-22'
 died: '2012-06-05'
+born_place: "Waukegan, Illinois"
+died_place: "Los Angeles, California"
 bio: >-
   Ray Bradbury's only produced script for the original Twilight Zone was I Sing the Body Electric (1962),
   the series' 100th episode, about a family who acquire a robot grandmother. His stories were adapted
@@ -24,9 +26,16 @@ bio: >-
   1992.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ray_Bradbury
+ids:
+  wikidata: Q40640
+  imdb: nm0001969
 sources:
 - title: Ray Bradbury - Wikipedia
   url: https://en.wikipedia.org/wiki/Ray_Bradbury
+- title: "Wikidata: Ray Bradbury"
+  url: https://www.wikidata.org/wiki/Q40640
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: Why Bradbury didn't write more Twilight Zone episodes

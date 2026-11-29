@@ -2,16 +2,24 @@ name: Stephen McHattie
 roles:
 - actor
 born: '1947-02-03'
+born_place: "Antigonish, Canada"
 bio: >-
   Stephen McHattie appeared in "Rendezvous in a Dark Place" (1989), a third-season revival episode about a woman
   who haunts funerals and falls for Death. The Canadian actor, known for his gaunt intensity, starred in Pontypool
   (2008), played the original Nite Owl, Hollis Mason, in Watchmen, and appeared in A History of Violence.
 relevance: core
+ids:
+  wikidata: Q1321265
+  imdb: nm0565569
 sources:
 - title: Stephen McHattie - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_McHattie
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Stephen McHattie"
+  url: https://www.wikidata.org/wiki/Q1321265
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

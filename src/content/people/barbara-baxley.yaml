@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1923-01-01'
 died: '1990-06-07'
+born_place: "Porterville, California"
+died_place: "Manhattan, New York"
 bio: >-
   Barbara Baxley played Cora Wheaton, the sheriff's wife who tries to replace her own lost child with a telepathic
   orphan girl, in the hour-long "Mute" (1963), Richard Matheson's script. A Broadway actress, she is remembered
   on film as Lady Pearl in Robert Altman's Nashville (1975).
 relevance: core
+ids:
+  wikidata: Q4858739
+  imdb: nm0062642
 sources:
 - title: Barbara Baxley - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Baxley
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Barbara Baxley"
+  url: https://www.wikidata.org/wiki/Q4858739
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

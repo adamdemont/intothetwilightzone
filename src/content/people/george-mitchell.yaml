@@ -1,6 +1,8 @@
 name: George Mitchell
 born: '1905'
 died: '1972'
+born_place: "Larchmont, New York"
+died_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   Earl Hamner's "Jess-Belle" (1963), and "Ring-a-Ding Girl" (1963). He worked mostly in television westerns and
   rural dramas, typically as farmers, preachers and old-timers.
 relevance: core
+ids:
+  wikidata: Q5542519
+  imdb: nm0593355
 sources:
 - title: George Mitchell (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Mitchell_(actor)
+- title: "Wikidata: George Mitchell (actor)"
+  url: https://www.wikidata.org/wiki/Q5542519
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

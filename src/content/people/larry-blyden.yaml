@@ -4,6 +4,8 @@ roles:
 - host
 born: '1925-06-23'
 died: '1975-06-06'
+born_place: "Houston, Texas"
+died_place: "Agadir, Morocco"
 bio: >-
   Larry Blyden starred in two original Twilight Zone comedies: as Rocky Valentine, the small-time crook who thinks
   he has reached heaven, in "A Nice Place to Visit," and as the vain TV cowboy pulled into the real Old West in
@@ -11,11 +13,18 @@ bio: >-
   on the Way to the Forum. He also hosted game shows, including the syndicated What's My Line? in its final years,
   and died after a car accident in Morocco in 1975.
 relevance: core
+ids:
+  wikidata: Q3218026
+  imdb: nm0089980
 sources:
 - title: Larry Blyden - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Blyden
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Larry Blyden"
+  url: https://www.wikidata.org/wiki/Q3218026
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

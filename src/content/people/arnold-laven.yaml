@@ -1,6 +1,8 @@
 name: Arnold Laven
-born: '1922-02-23'
+born: '1922-02-03'
 died: '2009-09-13'
+born_place: "Chicago, Illinois"
+died_place: "Tarzana, California"
 roles:
 - director
 - producer
@@ -9,11 +11,18 @@ bio: >-
   starring Paul Newman. With partners Jules Levy and Arthur Gardner he produced television westerns including The
   Rifleman and The Big Valley.
 relevance: related
+ids:
+  wikidata: Q695676
+  imdb: nm0491852
 sources:
 - title: Arnold Laven - Wikipedia
   url: https://en.wikipedia.org/wiki/Arnold_Laven
 - title: The Rack (1956 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Rack_(1956_film)
+- title: "Wikidata: Arnold Laven"
+  url: https://www.wikidata.org/wiki/Q695676
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1922-02-23 to 1922-02-03: Wikidata and the Wikipedia article (revision 1373374284) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

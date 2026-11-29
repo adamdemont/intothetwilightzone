@@ -1,4 +1,6 @@
 name: Isaac Ezban
+born: '1986-04-15'
+born_place: "Mexico City, Mexico"
 roles:
 - director
 - writer
@@ -7,9 +9,16 @@ bio: >-
   bus passengers stranded in a storm in 1968 who begin to change, which critics described as a tribute to Rod Serling's
   series. His earlier feature The Incident (El incidente, 2014) also used a Twilight Zone-like loop structure.
 relevance: tangential
+ids:
+  wikidata: Q60609251
+  imdb: nm3533685
 sources:
 - title: Isaac Ezban - Wikipedia
   url: https://en.wikipedia.org/wiki/Isaac_Ezban
+- title: "Wikidata: Isaac Ezban"
+  url: https://www.wikidata.org/wiki/Q60609251
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,17 +1,25 @@
 name: Barbara Stock
 roles:
 - actor
-born: '1956-02-26'
+born: '1956-05-26'
+born_place: "Los Angeles, California"
 bio: >-
   Barbara Stock appeared in "Memories" (1988), a third-season segment of the 1980s revival about a woman who can
   bring back people's forgotten past lives. She is best known as Susan Silverman on Spenser: For Hire and appeared
   on Dallas.
 relevance: core
+ids:
+  wikidata: Q433348
+  imdb: nm0830712
 sources:
 - title: Barbara Stock - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Stock
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Barbara Stock"
+  url: https://www.wikidata.org/wiki/Q433348
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1956-02-26 to 1956-05-26: Wikidata and the Wikipedia article (revision 1386244484) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

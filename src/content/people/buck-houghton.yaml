@@ -7,6 +7,7 @@ tz_credits:
   role: producer
 born: '1915-05-04'
 died: '1999-05-14'
+born_place: "Denver, Colorado"
 bio: >-
   Buck Houghton produced the first three seasons of The Twilight Zone, the half-hour years that established
   the show's look and tone, and is widely credited as Serling's indispensable partner in running the production
@@ -15,9 +16,16 @@ bio: >-
   Boone Show and wrote the guide What a Producer Does (1992).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Buck_Houghton
+ids:
+  wikidata: Q2927449
+  imdb: nm0396443
 sources:
 - title: Buck Houghton - Wikipedia
   url: https://en.wikipedia.org/wiki/Buck_Houghton
+- title: "Wikidata: Buck Houghton"
+  url: https://www.wikidata.org/wiki/Q2927449
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Buck Houghton: mentions and clips, The Interviews'

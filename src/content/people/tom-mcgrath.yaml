@@ -3,17 +3,25 @@ roles:
 - director
 - voice actor
 born: '1964-08-07'
+born_place: "Lynnwood, Washington"
 bio: >-
   Tom McGrath co-directed DreamWorks Animation's Madagascar (2005), which slips in a Twilight Zone joke: a panicked
   lemur waves a book titled "To Serve Lemur" and shrieks that it is a cookbook, the punchline of the episode "To
   Serve Man." McGrath also voices Skipper of the film's penguins, and directed the sequels, Megamind (2010) and
   The Boss Baby (2017).
 relevance: tangential
+ids:
+  wikidata: Q74227
+  imdb: nm0569891
 sources:
 - title: Tom McGrath (animator) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_McGrath_(animator)
 - title: Madagascar (2005 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Madagascar_(2005_film)
+- title: "Wikidata: Tom McGrath (animator)"
+  url: https://www.wikidata.org/wiki/Q74227
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

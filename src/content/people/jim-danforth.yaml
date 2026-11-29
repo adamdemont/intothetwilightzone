@@ -1,4 +1,6 @@
 name: Jim Danforth
+born: '1940-07-13'
+born_place: "Ohio, United States"
 roles:
 - visual effects
 tz_credits:
@@ -10,11 +12,18 @@ bio: >-
   Jim Danforth worked on the visual effects for George Miller's Nightmare at 20,000 Feet segment of Twilight Zone:
   The Movie (1983). A stop-motion animator and matte painter, he had been nominated for Academy Awards for 7 Faces
   of Dr. Lao and When Dinosaurs Ruled the Earth.
+ids:
+  wikidata: Q1681112
+  imdb: nm0199453
 sources:
 - title: 'Wikipedia: Jim Danforth'
   url: https://en.wikipedia.org/wiki/Jim_Danforth
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: Jim Danforth"
+  url: https://www.wikidata.org/wiki/Q1681112
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: core
 last_verified: '2026-11-20'

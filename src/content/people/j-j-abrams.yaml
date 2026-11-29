@@ -5,15 +5,23 @@ roles:
 - producer
 - inspired creator
 born: '1966-06-27'
+born_place: "New York City, New York"
 bio: >-
   J.J. Abrams wrote and directed Super 8 (2011), a story of kids filming a monster movie in 1979, which press coverage
   tied to his love of The Twilight Zone; he has named "Walking Distance" among his favorite episodes. Abrams co-created
   Lost and Fringe, both steeped in Twilight Zone-style twists, and directed Star Trek (2009) and Star Wars: The
   Force Awakens (2015).
 relevance: tangential
+ids:
+  wikidata: Q188137
+  imdb: nm0009190
 sources:
 - title: J. J. Abrams - Wikipedia
   url: https://en.wikipedia.org/wiki/J._J._Abrams
+- title: "Wikidata: J. J. Abrams"
+  url: https://www.wikidata.org/wiki/Q188137
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -3,14 +3,23 @@ roles:
 - actor
 born: '1902-11-23'
 died: '1982-02-12'
+born_place: "Dawson City, Canada"
+died_place: "Santa Monica, California"
 bio: >-
   Victor Jory appeared in "The Burden of the Badge," a late episode of Rod Serling's western The Loner (1966). He
   played Oberon in A Midsummer Night's Dream (1935), the overseer Jonas Wilkerson in Gone with the Wind, and starred
   in the syndicated police series Manhunt.
 relevance: related
+ids:
+  wikidata: Q1367933
+  imdb: nm0430460
 sources:
 - title: Victor Jory - Wikipedia
   url: https://en.wikipedia.org/wiki/Victor_Jory
+- title: "Wikidata: Victor Jory"
+  url: https://www.wikidata.org/wiki/Q1367933
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

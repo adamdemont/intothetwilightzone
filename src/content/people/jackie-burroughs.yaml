@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1939-02-02'
 died: '2010-09-22'
+born_place: "Lancashire, United Kingdom"
+died_place: "Toronto, Canada"
 bio: >-
   Jackie Burroughs appeared in "Many, Many Monkeys" (1989), a final-season segment of the 1980s revival about an
   epidemic of blindness. The English-born Canadian actress won a Genie Award for The Grey Fox and played Hetty King
   on Road to Avonlea.
 relevance: core
+ids:
+  wikidata: Q137634
+  imdb: nm0123201
 sources:
 - title: Jackie Burroughs - Wikipedia
   url: https://en.wikipedia.org/wiki/Jackie_Burroughs
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Jackie Burroughs"
+  url: https://www.wikidata.org/wiki/Q137634
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

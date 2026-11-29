@@ -1,6 +1,8 @@
 name: Marty Allen
 born: '1922-03-23'
 died: '2018-02-12'
+born_place: "Pittsburgh, Pennsylvania"
+died_place: "Las Vegas, Nevada"
 roles:
 - actor
 - comedian
@@ -9,9 +11,16 @@ bio: >-
   writer's block. He was half of the comedy team Allen & Rossi, famous for his "Hello dere!" catchphrase, and a
   frequent game-show panelist.
 relevance: related
+ids:
+  wikidata: Q6777353
+  imdb: nm0004702
 sources:
 - title: Marty Allen - Wikipedia
   url: https://en.wikipedia.org/wiki/Marty_Allen
+- title: "Wikidata: Marty Allen"
+  url: https://www.wikidata.org/wiki/Q6777353
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

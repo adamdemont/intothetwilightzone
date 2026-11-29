@@ -1,14 +1,22 @@
 name: Lally Cadeau
 born: '1948'
+born_place: "Burlington, Canada"
 roles:
 - actor
 bio: >-
   Lally Cadeau appeared in "Something in the Walls" (1989), a third-season episode of the 1985 revival. The Canadian
   actress won awards for the TV film You've Come a Long Way, Katie and played Janet King on Road to Avonlea.
 relevance: core
+ids:
+  wikidata: Q6480502
+  imdb: nm0128119
 sources:
 - title: Lally Cadeau - Wikipedia
   url: https://en.wikipedia.org/wiki/Lally_Cadeau
+- title: "Wikidata: Lally Cadeau"
+  url: https://www.wikidata.org/wiki/Q6480502
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

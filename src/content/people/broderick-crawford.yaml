@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1911-12-09'
 died: '1986-04-26'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Rancho Mirage, California"
 bio: >-
   Broderick Crawford starred with Cloris Leachman as the wealthy couple who brutalize their android servants in
   the Night Gallery segment "You Can't Get Help Like That Anymore" (1972). He won the Academy Award for Best Actor
   as Willie Stark in All the King's Men (1949) and starred as Dan Mathews on the syndicated police series Highway
   Patrol.
 relevance: related
+ids:
+  wikidata: Q182349
+  imdb: nm0002024
 sources:
 - title: Broderick Crawford - Wikipedia
   url: https://en.wikipedia.org/wiki/Broderick_Crawford
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Broderick Crawford"
+  url: https://www.wikidata.org/wiki/Q182349
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

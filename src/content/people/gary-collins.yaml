@@ -1,6 +1,8 @@
 name: Gary Collins
 born: '1938-04-30'
 died: '2012-10-13'
+born_place: "Venice, California"
+died_place: "Biloxi, Mississippi"
 roles:
 - actor
 - host
@@ -11,11 +13,18 @@ bio: >-
   Army and Iron Horse, and later starred in the series Born Free. He later became a familiar host, fronting the
   daytime talk show Hour Magazine and the Miss America pageant for a decade.
 relevance: related
+ids:
+  wikidata: Q1354169
+  imdb: nm0004833
 sources:
 - title: Gary Collins (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Gary_Collins_(actor)
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
+- title: "Wikidata: Gary Collins (actor)"
+  url: https://www.wikidata.org/wiki/Q1354169
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,4 +1,6 @@
 name: Glen Morgan
+born: '1961-07-12'
+born_place: "El Cajon, California"
 roles:
 - executive producer
 - writer
@@ -28,9 +30,16 @@ bio: >-
   the second-season creature story 8. His other credits include co-writing Final Destination.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Glen_Morgan
+ids:
+  wikidata: Q954319
+  imdb: nm0604688
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: Glen Morgan - Wikipedia
   url: https://en.wikipedia.org/wiki/Glen_Morgan
+- title: "Wikidata: Glen Morgan"
+  url: https://www.wikidata.org/wiki/Q954319
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

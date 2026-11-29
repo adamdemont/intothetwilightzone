@@ -1,6 +1,8 @@
 name: Ava Gardner
 born: '1922-12-24'
 died: '1990-01-25'
+born_place: "Grabtown, North Carolina"
+died_place: "Westminster, United Kingdom"
 roles:
 - actor
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   in The Killers, Show Boat, The Barefoot Contessa and The Night of the Iguana. Her marriages to Mickey Rooney,
   Artie Shaw and Frank Sinatra kept her in the headlines.
 relevance: related
+ids:
+  wikidata: Q164487
+  imdb: nm0001257
 sources:
 - title: Ava Gardner - Wikipedia
   url: https://en.wikipedia.org/wiki/Ava_Gardner
 - title: Seven Days in May - Wikipedia
   url: https://en.wikipedia.org/wiki/Seven_Days_in_May
+- title: "Wikidata: Ava Gardner"
+  url: https://www.wikidata.org/wiki/Q164487
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

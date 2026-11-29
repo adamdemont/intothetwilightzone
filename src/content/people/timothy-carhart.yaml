@@ -2,15 +2,23 @@ name: Timothy Carhart
 roles:
 - actor
 born: '1953-12-24'
+born_place: "Washington, D.C., District of Columbia"
 bio: >-
   Timothy Carhart appeared in "Upgrade" (2002), an episode of the UPN revival. He played Harlan, the would-be rapist
   shot by Louise in Thelma & Louise, and Eddie Willows on CSI: Crime Scene Investigation.
 relevance: core
+ids:
+  wikidata: Q941712
+  imdb: nm0137114
 sources:
 - title: Timothy Carhart - Wikipedia
   url: https://en.wikipedia.org/wiki/Timothy_Carhart
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Timothy Carhart"
+  url: https://www.wikidata.org/wiki/Q941712
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

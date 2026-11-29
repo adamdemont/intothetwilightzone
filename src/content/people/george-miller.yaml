@@ -7,14 +7,22 @@ tz_credits:
   role: director
   ref: films/twilight-zone-the-movie
 born: '1945-03-03'
+born_place: "Chinchilla, Australia"
 bio: >-
   Australian filmmaker George Miller, fresh from Mad Max 2, directed the final and most acclaimed segment
   of Twilight Zone: The Movie, a remake of Nightmare at 20,000 Feet with John Lithgow as a terrified airline
   passenger who sees a creature tearing at the wing. A former medical doctor, Miller went on to the Mad
   Max: Fury Road saga, Babe and the Oscar-winning animated film Happy Feet.
+ids:
+  wikidata: Q446960
+  imdb: nm0004306
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: George Miller (filmmaker) - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Miller_(filmmaker)
+- title: "Wikidata: George Miller (filmmaker)"
+  url: https://www.wikidata.org/wiki/Q446960
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

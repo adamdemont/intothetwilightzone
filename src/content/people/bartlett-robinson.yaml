@@ -1,6 +1,8 @@
 name: Bartlett Robinson
 born: '1912-12-09'
 died: '1986-03-26'
+born_place: "Manhattan, New York"
+died_place: "Fallbrook, California"
 roles:
 - actor
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   who played Perry Mason on the air, he became a steady supporting player in television dramas and westerns of the
   1950s and 60s.
 relevance: related
+ids:
+  wikidata: Q15051786
+  imdb: nm0732397
 sources:
 - title: Bartlett Robinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Bartlett_Robinson
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
+- title: "Wikidata: Bartlett Robinson"
+  url: https://www.wikidata.org/wiki/Q15051786
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

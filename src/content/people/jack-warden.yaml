@@ -12,6 +12,8 @@ tz_credits:
   ref: 1959/the-mighty-casey
 born: '1920-09-18'
 died: '2006-07-19'
+born_place: "Newark, New Jersey"
+died_place: "New York City, New York"
 bio: >-
   Jack Warden was a gravel-voiced character actor whose breakout came as Juror No. 7 in 12 Angry Men and
   who later earned two Oscar nominations. He starred twice in the first season of The Twilight Zone: as
@@ -19,7 +21,14 @@ bio: >-
   pitcher in "The Mighty Casey".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jack_Warden
+ids:
+  wikidata: Q373968
+  imdb: nm0912001
 sources:
 - title: Jack Warden - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Warden
+- title: "Wikidata: Jack Warden"
+  url: https://www.wikidata.org/wiki/Q373968
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -1,17 +1,26 @@
 name: Arthur Batanides
 roles:
 - actor
-born: '1923-10-14'
+born: '1923-04-09'
 died: '2000'
+born_place: "Tacoma, Washington"
+died_place: "Los Angeles, California"
 bio: >-
   Arthur Batanides played one of the revolutionaries around Peter Falk's dictator in "The Mirror" (1961). A character
   actor with hundreds of television credits, he later played Mr. Kirkland in the first Police Academy films.
 relevance: core
+ids:
+  wikidata: Q708595
+  imdb: nm0060701
 sources:
 - title: Arthur Batanides - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_Batanides
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Arthur Batanides"
+  url: https://www.wikidata.org/wiki/Q708595
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1923-10-14 to 1923-04-09: Wikidata and the Wikipedia article (revision 1371636710) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

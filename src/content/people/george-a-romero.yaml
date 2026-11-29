@@ -1,6 +1,8 @@
 name: George A. Romero
 born: '1940-02-04'
 died: '2017-07-16'
+born_place: "New York City, New York"
+died_place: "Toronto, Canada"
 roles:
 - writer
 - director
@@ -12,11 +14,18 @@ bio: >-
   King he made the anthology film Creepshow (1982), but he is best known for inventing the modern zombie film with
   Night of the Living Dead (1968) and its sequels.
 relevance: tangential
+ids:
+  wikidata: Q51511
+  imdb: nm0001681
 sources:
 - title: George A. Romero - Wikipedia
   url: https://en.wikipedia.org/wiki/George_A._Romero
 - title: Tales from the Darkside - Wikipedia
   url: https://en.wikipedia.org/wiki/Tales_from_the_Darkside
+- title: "Wikidata: George A. Romero"
+  url: https://www.wikidata.org/wiki/Q51511
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

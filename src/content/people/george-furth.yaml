@@ -4,17 +4,26 @@ roles:
 - writer
 born: '1932-12-14'
 died: '2008-08-11'
+born_place: "Chicago, Illinois"
+died_place: "Santa Monica, California"
 bio: >-
   George Furth acted in "The Little Black Bag," Rod Serling's Night Gallery adaptation (1970) of C. M. Kornbluth's
   story about a derelict doctor who finds a medical bag from the future. A familiar comic character actor in films
   such as Butch Cassidy and the Sundance Kid and Blazing Saddles, he is best known as the librettist of Stephen
   Sondheim's musicals Company (1970), which won him a Tony Award, and Merrily We Roll Along.
 relevance: related
+ids:
+  wikidata: Q1383628
+  imdb: nm0299149
 sources:
 - title: George Furth - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Furth
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: George Furth"
+  url: https://www.wikidata.org/wiki/Q1383628
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,5 +1,6 @@
 name: John R. Leonetti
 born: '1956'
+born_place: "Los Angeles, California"
 roles:
 - director
 - cinematographer
@@ -8,11 +9,18 @@ bio: >-
   lineage that runs back to the original series' Talky Tina. A cinematographer on The Conjuring and Insidious, he
   also directed Mortal Kombat Annihilation and Wish Upon.
 relevance: tangential
+ids:
+  wikidata: Q361290
+  imdb: nm0502954
 sources:
 - title: John R. Leonetti - Wikipedia
   url: https://en.wikipedia.org/wiki/John_R._Leonetti
 - title: Annabelle (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Annabelle_(film)
+- title: "Wikidata: John R. Leonetti"
+  url: https://www.wikidata.org/wiki/Q361290
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

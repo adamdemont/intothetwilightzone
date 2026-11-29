@@ -4,16 +4,25 @@ roles:
 - director
 born: '1934-07-01'
 died: '2008-05-26'
+born_place: "Lafayette, Indiana"
+died_place: "Pacific Palisades, California"
 bio: >-
   Sydney Pollack, then a young actor, played Willie Ross, the brash director who clashes with aging star Booth Templeton,
   in "The Trouble with Templeton" (1960). He became a leading director, winning Academy Awards for directing and
   producing Out of Africa, and making They Shoot Horses, Don't They?, Three Days of the Condor and Tootsie.
 relevance: core
+ids:
+  wikidata: Q51522
+  imdb: nm0001628
 sources:
 - title: Sydney Pollack - Wikipedia
   url: https://en.wikipedia.org/wiki/Sydney_Pollack
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Sydney Pollack"
+  url: https://www.wikidata.org/wiki/Q51522
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

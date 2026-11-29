@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1908-07-25'
 died: '1985-03-30'
+born_place: "San Leandro, California"
+died_place: "Torrance Memorial Medical Center, California"
 bio: >-
   Harold Peary guest-starred in "The Sheriff of Fetterman's Crossing" (1965), a comic episode of Rod Serling's western
   The Loner. He was famous for creating Throckmorton P. Gildersleeve on radio's Fibber McGee and Molly and its spin-off
   The Great Gildersleeve.
 relevance: related
+ids:
+  wikidata: Q3127630
+  imdb: nm0669433
 sources:
 - title: Harold Peary - Wikipedia
   url: https://en.wikipedia.org/wiki/Harold_Peary
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Harold Peary"
+  url: https://www.wikidata.org/wiki/Q3127630
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

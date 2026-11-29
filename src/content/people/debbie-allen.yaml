@@ -7,13 +7,21 @@ tz_credits:
   role: director
   ref: 2002/the-monsters-are-on-maple-street
 born: '1950-01-16'
+born_place: "Houston, Texas"
 bio: >-
   Dancer, choreographer, actress and director Debbie Allen directed The Monsters Are on Maple Street for
   the 2002 revival, an update of Serling's 1960 parable of mob paranoia recast in a post-9/11 suburb.
   She is best known for Fame and for producing and directing A Different World and Grey's Anatomy.
+ids:
+  wikidata: Q263501
+  imdb: nm0000739
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: Debbie Allen - Wikipedia
   url: https://en.wikipedia.org/wiki/Debbie_Allen
+- title: "Wikidata: Debbie Allen"
+  url: https://www.wikidata.org/wiki/Q263501
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

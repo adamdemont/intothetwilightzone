@@ -9,10 +9,17 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Andrew_Guest
 relevance: core
+ids:
+  wikidata: Q4757191
+  imdb: nm2314834
 sources:
 - title: Andrew Guest - Wikipedia
   url: https://en.wikipedia.org/wiki/Andrew_Guest
   note: Filmography table lists The Twilight Zone (2019), episode "The Wunderkind", as writer.
+- title: "Wikidata: Andrew Guest"
+  url: https://www.wikidata.org/wiki/Q4757191
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

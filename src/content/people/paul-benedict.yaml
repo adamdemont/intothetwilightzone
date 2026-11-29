@@ -1,6 +1,8 @@
 name: Paul Benedict
 born: '1938-09-17'
 died: '2008-12-01'
+born_place: "Silver City, New Mexico"
+died_place: "Martha's Vineyard, Massachusetts"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   who escape by turning into wolves. He played the neighbor Harry Bentley on The Jeffersons and the Mad Painter
   on Sesame Street.
 relevance: core
+ids:
+  wikidata: Q1645740
+  imdb: nm0070801
 sources:
 - title: Paul Benedict - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Benedict
+- title: "Wikidata: Paul Benedict"
+  url: https://www.wikidata.org/wiki/Q1645740
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

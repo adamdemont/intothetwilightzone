@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1916-09-12'
 died: '1990-12-04'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Brewster, New York"
 bio: >-
   Edward Binns played Colonel Bob Donlin, the commander of a crashed spaceship crew who turn on each other, in "I
   Shot an Arrow into the Air" (1960), and appeared in "The Long Morrow" (1964) and in "The Trial in Paradise," an
   episode of Serling's western The Loner. A familiar face in authority roles, he was Juror No. 6 in 12 Angry Men
   (1957) and also appeared in Fail-Safe, Patton and The Verdict.
 relevance: core
+ids:
+  wikidata: Q1291706
+  imdb: nm0083081
 sources:
 - title: Edward Binns - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_Binns
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Edward Binns"
+  url: https://www.wikidata.org/wiki/Q1291706
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

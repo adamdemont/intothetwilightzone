@@ -1,6 +1,8 @@
 name: Franklin J. Schaffner
 born: '1920-05-30'
 died: '1989-07-02'
+born_place: "Tokyo, Japan"
+died_place: "Santa Monica, California"
 roles:
 - director
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   the film's famous Statue of Liberty ending is often traced to Serling. Schaffner came out of live television,
   winning Emmys for Studio One's Twelve Angry Men, and later won the Academy Award for directing Patton.
 relevance: related
+ids:
+  wikidata: Q51503
+  imdb: nm0769874
 sources:
 - title: Franklin J. Schaffner - Wikipedia
   url: https://en.wikipedia.org/wiki/Franklin_J._Schaffner
 - title: Planet of the Apes (1968 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Planet_of_the_Apes_(1968_film)
+- title: "Wikidata: Franklin J. Schaffner"
+  url: https://www.wikidata.org/wiki/Q51503
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

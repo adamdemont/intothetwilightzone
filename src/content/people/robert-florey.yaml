@@ -16,13 +16,22 @@ tz_credits:
   ref: 1959/the-long-morrow
 born: '1900-09-14'
 died: '1979-05-16'
+born_place: "9th arrondissement of Paris, France"
+died_place: "Santa Monica, California"
 bio: >-
   French-born Robert Florey, a Hollywood director since the silent era, directed three original-series
   episodes: Perchance to Dream, The Fever and The Long Morrow. His earlier career included co-directing
   the Marx Brothers' first film, The Cocoanuts (1929), and Universal's Murders in the Rue Morgue (1932).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Robert_Florey
+ids:
+  wikidata: Q1349886
+  imdb: nm0282984
 sources:
 - title: Robert Florey - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Florey
+- title: "Wikidata: Robert Florey"
+  url: https://www.wikidata.org/wiki/Q1349886
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

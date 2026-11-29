@@ -11,6 +11,8 @@ tz_credits:
   role: voice cast
 born: '1936-05-27'
 died: '2024-03-29'
+born_place: "Brooklyn, New York"
+died_place: "Santa Monica, California"
 aka:
 - Lou Gossett Jr.
 bio: >-
@@ -19,11 +21,18 @@ bio: >-
   also starred in Enemy Mine and the Iron Eagle films. He voiced the leads in the radio dramas "Probe 7, Over and
   Out" and "Steel."
 relevance: related
+ids:
+  wikidata: Q329719
+  imdb: nm0001283
 sources:
 - title: Louis Gossett Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Louis_Gossett_Jr.
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Louis Gossett Jr."
+  url: https://www.wikidata.org/wiki/Q329719
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-24'
 tags:
 - radio

@@ -7,17 +7,26 @@ tz_credits:
 - series: The Twilight Zone (1959)
   work: series
   role: director and animator, season 1 title sequence (UPA)
-born: '1915'
+born: '1916-02-12'
 died: '2010'
+born_place: "El Paso, Texas"
+died_place: "Irvine, California"
 bio: >-
   Rudy Larriva directed and animated the first-season title sequence of the original Twilight Zone, produced by
   UPA. An animator who had worked under Chuck Jones at Warner Bros., he directed for UPA in the 1950s, including
   Mr. Magoo, and later directed a series of Road Runner cartoons for Format Films. He died in 2010.
+ids:
+  wikidata: Q3446799
+  imdb: nm0488643
 sources:
 - title: 'Wikipedia: Rudy Larriva'
   url: https://en.wikipedia.org/wiki/Rudy_Larriva
 - title: 'Twilight Zone Museum: The Twilight Zone title'
   url: https://web.archive.org/web/20250818184347/https://www.twilightzonemuseum.com/media/title.php
+- title: "Wikidata: Rudy Larriva"
+  url: https://www.wikidata.org/wiki/Q3446799
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1915 to 1916-02-12: Wikidata and the Wikipedia article (revision 1370515704) agree. Read 2026-11-29."
 research_confidence: medium
 relevance: core
 last_verified: '2026-11-20'

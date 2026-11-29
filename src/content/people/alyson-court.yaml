@@ -1,5 +1,6 @@
 name: Alyson Court
 born: '1973'
+born_place: "Toronto, Canada"
 roles:
 - actor
 - voice actor
@@ -8,9 +9,16 @@ bio: >-
   Canadian performer is known as Loonette the Clown on The Big Comfy Couch, as the voice of Jubilee on X-Men: The
   Animated Series and as Claire Redfield in the Resident Evil games.
 relevance: core
+ids:
+  wikidata: Q2840683
+  imdb: nm0183750
 sources:
 - title: Alyson Court - Wikipedia
   url: https://en.wikipedia.org/wiki/Alyson_Court
+- title: "Wikidata: Alyson Court"
+  url: https://www.wikidata.org/wiki/Q2840683
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

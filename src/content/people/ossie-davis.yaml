@@ -1,6 +1,8 @@
 name: Ossie Davis
 born: '1917-12-18'
 died: '2005-02-04'
+born_place: "Cogdell, Georgia"
+died_place: "Miami, Florida"
 roles:
 - actor
 - writer
@@ -12,11 +14,18 @@ bio: >-
   movement, and he delivered the eulogy at Malcolm X's funeral. Later audiences know him from Spike Lee's Do the
   Right Thing and Jungle Fever.
 relevance: related
+ids:
+  wikidata: Q515632
+  imdb: nm0001115
 sources:
 - title: Ossie Davis - Wikipedia
   url: https://en.wikipedia.org/wiki/Ossie_Davis
 - title: Night Gallery (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery_(film)
+- title: "Wikidata: Ossie Davis"
+  url: https://www.wikidata.org/wiki/Q515632
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

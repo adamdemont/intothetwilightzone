@@ -24,15 +24,24 @@ tz_credits:
   ref: 1959/death-ship
 born: '1917-11-26'
 died: '2012-12-12'
+born_place: "Detroit, Michigan"
+died_place: "Los Angeles, California"
 bio: >-
   Don Medford directed five original-series episodes, including A Passage for Trumpet, The Man in the
   Bottle, Deaths-Head Revisited, The Mirror and the hour-long Death Ship. He later directed the celebrated
   two-part finale of The Fugitive and other dramas and westerns.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Don_Medford
+ids:
+  wikidata: Q3035858
+  imdb: nm0575546
 sources:
 - title: Don Medford - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Medford
 - title: Don Medford, The Fugitive director, dies - The Hollywood Reporter
   url: https://www.hollywoodreporter.com/news/don-medford-fugitive-director-dies-407598
+- title: "Wikidata: Don Medford"
+  url: https://www.wikidata.org/wiki/Q3035858
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -1,4 +1,6 @@
 name: Nicky Guadagni
+born: '1952-08-01'
+born_place: "Montreal, Canada"
 roles:
 - actor
 bio: >-
@@ -6,9 +8,16 @@ bio: >-
   adapted from Tom Godwin's classic science-fiction story about a stowaway on an emergency spaceship. The Canadian
   stage and screen actress is known to cult film fans as Holloway, the doctor in Vincenzo Natali's Cube (1997).
 relevance: core
+ids:
+  wikidata: Q4951210
+  imdb: nm0309914
 sources:
 - title: Nicky Guadagni - Wikipedia
   url: https://en.wikipedia.org/wiki/Nicky_Guadagni
+- title: "Wikidata: Nicky Guadagni"
+  url: https://www.wikidata.org/wiki/Q4951210
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

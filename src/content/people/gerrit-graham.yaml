@@ -1,5 +1,8 @@
 name: Gerrit Graham
-born: '1949-11-27'
+born: '1948-11-27'
+died: '2026-09-15'
+born_place: "New York City, New York"
+died_place: "Rhinebeck, New York"
 roles:
 - actor
 - writer
@@ -9,9 +12,16 @@ bio: >-
   As an actor he is known for Brian De Palma films (Greetings, Hi, Mom!, Phantom of the Paradise, where he played
   the glam rocker Beef), Used Cars, Terrorvision and Child's Play 2, and for guest roles in the Star Trek series.
 relevance: core
+ids:
+  wikidata: Q1354875
+  imdb: nm0334057
 sources:
 - title: Gerrit Graham - Wikipedia
   url: https://en.wikipedia.org/wiki/Gerrit_Graham
+- title: "Wikidata: Gerrit Graham"
+  url: https://www.wikidata.org/wiki/Q1354875
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1949-11-27 to 1948-11-27: Wikidata and the Wikipedia article (revision 1384530801) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

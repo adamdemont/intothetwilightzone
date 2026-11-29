@@ -14,6 +14,9 @@ roles:
 - musician
 - composer
 - sound designer
+ids:
+  wikidata: Q522201
+  imdb: nm0366449
 sources:
 - title: JamBase – The Twilight Zone soundtrack recorded by Merl Saunders & Grateful Dead
   url: https://www.jambase.com/article/grateful-dead-merl-saunders-twilight-zone-soundtrack
@@ -25,7 +28,12 @@ sources:
   url: https://en.wikipedia.org/wiki/Mickey_Hart
 - title: 'Sci-Fi-Movies: The Twilight Zone (1985) credits'
   url: https://www.scifi-movies.com/en/credits/0000456/the-twilight-zone-1985/
+- title: "Wikidata: Mickey Hart"
+  url: https://www.wikidata.org/wiki/Q522201
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 born: '1943'
+born_place: "Brooklyn, New York"
 categories:
 - people/composers
 - people/crew

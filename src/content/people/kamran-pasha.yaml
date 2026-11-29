@@ -4,17 +4,25 @@ roles:
 - producer
 - novelist
 born: '1972'
+born_place: "Karachi, Pakistan"
 bio: >-
   Kamran Pasha wrote two episodes of the 2002 UPN revival, "Cradle of Darkness," in which a time traveler goes back
   to kill the infant Adolf Hitler, and "To Protect and Serve." The Pakistani-born, Dartmouth- educated writer later
   worked on Sleeper Cell, Kings and Bionic Woman and wrote the historical novels Mother of the Believers and Shadow
   of the Swords.
 relevance: core
+ids:
+  wikidata: Q4014504
+  imdb: nm1245501
 sources:
 - title: Kamran Pasha - Wikipedia
   url: https://en.wikipedia.org/wiki/Kamran_Pasha
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
+- title: "Wikidata: Kamran Pasha"
+  url: https://www.wikidata.org/wiki/Q4014504
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

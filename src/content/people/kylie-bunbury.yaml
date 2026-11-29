@@ -1,14 +1,22 @@
 name: Kylie Bunbury
 born: '1989-01-30'
+born_place: "Hamilton, Canada"
 roles:
 - actor
 bio: >-
   Kylie Bunbury starred in "Try, Try" (2020), the 2019 revival episode about a woman who meets a man who seems to
   know everything about her day. She is known for Pitch, When They See Us and Big Sky.
 relevance: core
+ids:
+  wikidata: Q13858351
+  imdb: nm3954896
 sources:
 - title: Kylie Bunbury - Wikipedia
   url: https://en.wikipedia.org/wiki/Kylie_Bunbury
+- title: "Wikidata: Kylie Bunbury"
+  url: https://www.wikidata.org/wiki/Q13858351
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

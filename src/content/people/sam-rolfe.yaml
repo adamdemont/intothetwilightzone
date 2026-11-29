@@ -1,6 +1,8 @@
 name: Sam Rolfe
 born: '1924-02-18'
 died: '1993-07-10'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - writer
 - producer
@@ -10,11 +12,18 @@ bio: >-
   an Academy Award for co-writing the western The Naked Spur (1953). He co-created Have Gun – Will Travel and developed
   The Man from U.N.C.L.E., serving as its first-season producer.
 relevance: core
+ids:
+  wikidata: Q3470540
+  imdb: nm0738222
 sources:
 - title: Sam Rolfe - Wikipedia
   url: https://en.wikipedia.org/wiki/Sam_Rolfe
 - title: A Quality of Mercy (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/A_Quality_of_Mercy_(The_Twilight_Zone)
+- title: "Wikidata: Sam Rolfe"
+  url: https://www.wikidata.org/wiki/Q3470540
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

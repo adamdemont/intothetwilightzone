@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1924-08-21'
 died: '1996-05-03'
+born_place: "Cleveland, Ohio"
+died_place: "New York City, New York"
 bio: >-
   Jack Weston played Charlie Farnsworth, the jittery neighbor who fires the first fatal shot, in "The Monsters Are
   Due on Maple Street" (1960), and Julius Moomer, the hack writer who conjures William Shakespeare to write a TV
   script, in "The Bard" (1963). His film work included Wait Until Dark, The Thomas Crown Affair and The Ritz, and
   he earned a Tony nomination for Neil Simon's The Floating Light Bulb.
 relevance: core
+ids:
+  wikidata: Q957754
+  imdb: nm0922967
 sources:
 - title: Jack Weston - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Weston
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Jack Weston"
+  url: https://www.wikidata.org/wiki/Q957754
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

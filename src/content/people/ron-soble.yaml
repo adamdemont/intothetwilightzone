@@ -2,17 +2,25 @@ name: Ron Soble
 roles:
 - actor
 born: '1928-03-28'
-died: '2002-05-03'
+died: '2002-05-02'
+born_place: "Chicago, Illinois"
 bio: >-
   Ron Soble guest-starred in "The Vespers," the second episode of Rod Serling's western The Loner (1965). A gaunt
   character actor often cast in westerns, he played Dirty Jim on The Monroes and Wyatt Earp in the Star Trek episode
   "Spectre of the Gun."
 relevance: related
+ids:
+  wikidata: Q62029804
+  imdb: nm0811824
 sources:
 - title: Ron Soble - Wikipedia
   url: https://en.wikipedia.org/wiki/Ron_Soble
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Ron Soble"
+  url: https://www.wikidata.org/wiki/Q62029804
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects died from 2002-05-03 to 2002-05-02: Wikidata and the Wikipedia article (revision 1381703285) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

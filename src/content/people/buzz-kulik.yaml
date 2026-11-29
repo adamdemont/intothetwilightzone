@@ -39,6 +39,8 @@ tz_credits:
   ref: 1959/on-thursday-we-leave-for-home
 born: '1922'
 died: '1999'
+born_place: "Kearny, New Jersey"
+died_place: "Los Angeles, California"
 bio: >-
   Buzz Kulik directed nine original-series episodes, including King Nine Will Not Return, which opened
   the second season, the two-hander A Game of Pool, and the hour-long Jess-Belle and On Thursday We Leave
@@ -46,7 +48,14 @@ bio: >-
   for Brian's Song (1971).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Buzz_Kulik
+ids:
+  wikidata: Q1018355
+  imdb: nm0474539
 sources:
 - title: Buzz Kulik - Wikipedia
   url: https://en.wikipedia.org/wiki/Buzz_Kulik
+- title: "Wikidata: Buzz Kulik"
+  url: https://www.wikidata.org/wiki/Q1018355
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -12,6 +12,8 @@ tz_credits:
   ref: 1985/many-many-monkeys
 born: '1922-05-26'
 died: '2013-08-25'
+born_place: "New York City, New York"
+died_place: "Sarasota, Florida"
 bio: >-
   William Froug took over as producer of The Twilight Zone partway through its fifth and final season,
   after Bert Granet left with thirteen episodes completed. He shelved several scripts already in development
@@ -20,6 +22,9 @@ bio: >-
   he later taught screenwriting at UCLA and wrote several books on the craft.
 links:
   wikipedia: https://en.wikipedia.org/wiki/William_Froug
+ids:
+  wikidata: Q8009452
+  imdb: nm0296618
 sources:
 - title: William Froug - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Froug
@@ -27,6 +32,10 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2021/03/season-five-1963-1964.html
 - title: William Froug - Television Academy Interviews
   url: https://interviews.televisionacademy.com/node/26823
+- title: "Wikidata: William Froug"
+  url: https://www.wikidata.org/wiki/Q8009452
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'William Froug interview, The Interviews: An Oral History of Television'

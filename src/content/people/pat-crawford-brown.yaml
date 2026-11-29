@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1929-06-29'
 died: '2019-07-02'
+born_place: "New York City, New York"
+died_place: "Corona, California"
 bio: >-
   Pat Crawford Brown appeared in "The Little People of Killany Woods" (1986), the 1980s revival's Irish fairy tale
   with a science-fiction twist. A late-blooming character actress, she played Ida Greenberg on Desperate Housewives
   and appeared in Sister Act and Coach.
 relevance: core
+ids:
+  wikidata: Q433138
+  imdb: nm0114390
 sources:
 - title: Pat Crawford Brown - Wikipedia
   url: https://en.wikipedia.org/wiki/Pat_Crawford_Brown
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Pat Crawford Brown"
+  url: https://www.wikidata.org/wiki/Q433138
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

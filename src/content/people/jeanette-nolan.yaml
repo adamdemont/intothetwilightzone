@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1911-12-30'
 died: '1998-06-05'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Jeanette Nolan played Rachel Simpson, the wife of the old hunter, in Earl Hamner Jr.'s "The Hunt" (1962), and
   later played witches in two Night Gallery segments: the soul-swapping housekeeper in "The Housekeeper" (1970)
   and the title aunt in "Since Aunt Ada Came to Stay" (1971). A radio star, she played Lady Macbeth in Orson Welles's
   Macbeth and was a regular on The Virginian.
 relevance: core
+ids:
+  wikidata: Q442980
+  imdb: nm0634282
 sources:
 - title: Jeanette Nolan - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeanette_Nolan
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Jeanette Nolan"
+  url: https://www.wikidata.org/wiki/Q442980
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

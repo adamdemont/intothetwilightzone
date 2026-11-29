@@ -1,6 +1,8 @@
 name: Jack Carson
 born: '1910-10-27'
 died: '1963-01-02'
+born_place: "Carman, Canada"
+died_place: "Encino, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Crawford in Mildred Pierce and later gave strong supporting performances in A Star Is Born (1954) and Cat on a
   Hot Tin Roof. He died of stomach cancer two years after his Twilight Zone appearance.
 relevance: core
+ids:
+  wikidata: Q1393256
+  imdb: nm0007217
 sources:
 - title: Jack Carson - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Carson
+- title: "Wikidata: Jack Carson"
+  url: https://www.wikidata.org/wiki/Q1393256
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

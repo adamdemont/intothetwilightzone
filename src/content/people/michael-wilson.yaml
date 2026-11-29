@@ -3,17 +3,26 @@ roles:
 - writer
 born: '1914-07-01'
 died: '1978-04-09'
+born_place: "McAlester, Oklahoma"
+died_place: "Los Angeles, California"
 bio: >-
   Michael Wilson shares screenplay credit with Rod Serling on Planet of the Apes (1968); Serling's drafts supplied
   the structure and the famous Statue of Liberty ending, and Wilson reworked the dialogue and the primitive ape
   society. Wilson won an Academy Award for A Place in the Sun and, while blacklisted, co- wrote The Bridge on the
   River Kwai and Lawrence of Arabia uncredited; his credits were later restored.
 relevance: related
+ids:
+  wikidata: Q25871
+  imdb: nm0933858
 sources:
 - title: Michael Wilson (writer) - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Wilson_(writer)
 - title: Planet of the Apes (1968 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Planet_of_the_Apes_(1968_film)
+- title: "Wikidata: Michael Wilson (writer)"
+  url: https://www.wikidata.org/wiki/Q25871
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

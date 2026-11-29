@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1918-01-25'
 died: '1987-06-30'
+born_place: "Manhattan, New York"
+died_place: "Branford, Connecticut"
 bio: >-
   King Donovan acted opposite his wife, Imogene Coca, in "The Merciful" (1971), a two-person Night Gallery segment
   in which a wife walls her husband into the cellar. He is best remembered as Jack Belicec, the friend who finds
   the first pod duplicate, in Invasion of the Body Snatchers (1956).
 relevance: related
+ids:
+  wikidata: Q11021151
+  imdb: nm0233014
 sources:
 - title: King Donovan - Wikipedia
   url: https://en.wikipedia.org/wiki/King_Donovan
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: King Donovan"
+  url: https://www.wikidata.org/wiki/Q11021151
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

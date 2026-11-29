@@ -2,16 +2,24 @@ name: Lorraine Gary
 roles:
 - actor
 born: '1937-08-16'
+born_place: "New York City, New York"
 bio: >-
   Lorraine Gary starred in "She'll Be Company for You" (1972), the third-season Night Gallery segment from Andrew
   Benedict's story about a widower and his late wife's sinister cat. She is best known as Ellen Brody in Jaws and
   its sequels and was married to Universal president Sid Sheinberg.
 relevance: related
+ids:
+  wikidata: Q266942
+  imdb: nm0308882
 sources:
 - title: Lorraine Gary - Wikipedia
   url: https://en.wikipedia.org/wiki/Lorraine_Gary
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Lorraine Gary"
+  url: https://www.wikidata.org/wiki/Q266942
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

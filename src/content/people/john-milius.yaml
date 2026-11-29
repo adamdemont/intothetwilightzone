@@ -4,16 +4,24 @@ roles:
 - writer
 - actor
 born: '1944-04-11'
+born_place: "St. Louis, Missouri"
 bio: >-
   John Milius directed "Opening Day" (1985), a segment of the 1980s revival's first season, and made a cameo in
   it. A screenwriter of Apocalypse Now (Oscar-nominated), Jeremiah Johnson and Magnum Force, he directed Big Wednesday,
   Conan the Barbarian and Red Dawn and co-created HBO's Rome.
 relevance: core
+ids:
+  wikidata: Q83859
+  imdb: nm0587518
 sources:
 - title: John Milius - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Milius
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: John Milius"
+  url: https://www.wikidata.org/wiki/Q83859
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

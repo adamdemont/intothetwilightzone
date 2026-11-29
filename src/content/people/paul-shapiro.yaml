@@ -12,6 +12,9 @@ links:
   wikipedia: https://en.wikipedia.org/wiki/Paul_Shapiro_(director)
   imdb: https://www.imdb.com/name/nm0788610/
 relevance: core
+ids:
+  wikidata: Q7153544
+  imdb: nm0788610
 sources:
 - title: Paul Shapiro (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Shapiro_(director)
@@ -19,6 +22,10 @@ sources:
 - title: Paul Shapiro (I) - IMDb
   url: https://www.imdb.com/name/nm0788610/
   note: Same director (The Lotus Eaters, 24, Heroes). The page view seen did not show the Twilight Zone credit; a search for the episode returned this page. Identity is likely but not fully confirmed.
+- title: "Wikidata: Paul Shapiro (director)"
+  url: https://www.wikidata.org/wiki/Q7153544
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-21'
 categories:

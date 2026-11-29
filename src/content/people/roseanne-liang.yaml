@@ -1,4 +1,5 @@
 name: Roseanne Liang
+born_place: "New Zealand"
 roles:
 - director
 - writer
@@ -8,11 +9,18 @@ bio: >-
   of "Nightmare at 20,000 Feet." The New Zealand filmmaker earlier made the romantic comedy My Wedding and Other
   Secrets, drawn from her own life.
 relevance: tangential
+ids:
+  wikidata: Q52707025
+  imdb: nm1755396
 sources:
 - title: Roseanne Liang - Wikipedia
   url: https://en.wikipedia.org/wiki/Roseanne_Liang
 - title: Shadow in the Cloud - Wikipedia
   url: https://en.wikipedia.org/wiki/Shadow_in_the_Cloud
+- title: "Wikidata: Roseanne Liang"
+  url: https://www.wikidata.org/wiki/Q52707025
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

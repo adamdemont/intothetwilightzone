@@ -2,16 +2,24 @@ name: Tim Russ
 roles:
 - actor
 born: '1956-06-22'
+born_place: "Washington, D.C., District of Columbia"
 bio: >-
   Tim Russ appeared in two segments of the 1985 revival: "Kentucky Rye" (1985), about a drunk driver trapped in
   a ghostly bar, and "Voices in the Earth" (1987). He is best known as the Vulcan security officer Tuvok on Star
   Trek: Voyager.
 relevance: core
+ids:
+  wikidata: Q452232
+  imdb: nm0750913
 sources:
 - title: Tim Russ - Wikipedia
   url: https://en.wikipedia.org/wiki/Tim_Russ
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Tim Russ"
+  url: https://www.wikidata.org/wiki/Q452232
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

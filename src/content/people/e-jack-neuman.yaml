@@ -8,13 +8,22 @@ tz_credits:
   ref: 1959/the-trouble-with-templeton
 born: '1921-02-27'
 died: '1998-01-15'
+born_place: "Toledo, Ohio"
+died_place: "Los Angeles, California"
 bio: >-
   E. Jack Neuman wrote the second-season episode The Trouble with Templeton (1960), in which an aging
   Broadway star longs to return to the past. A productive television writer-producer, he went on to create
   Police Story, Sam Benedict and Petrocelli and produced the Peabody-winning Mr. Novak.
 links:
   wikipedia: https://en.wikipedia.org/wiki/E._Jack_Neuman
+ids:
+  wikidata: Q61749615
+  imdb: nm0626981
 sources:
 - title: E. Jack Neuman - Wikipedia
   url: https://en.wikipedia.org/wiki/E._Jack_Neuman
+- title: "Wikidata: E. Jack Neuman"
+  url: https://www.wikidata.org/wiki/Q61749615
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

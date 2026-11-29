@@ -1,4 +1,6 @@
 name: Christy Marx
+born: '1952'
+born_place: "Las Vegas, Nevada"
 roles:
 - writer
 bio: >-
@@ -6,9 +8,16 @@ bio: >-
   a cat transformed into a man. She created the animated series Jem and wrote for G.I. Joe, Teenage Mutant Ninja
   Turtles and Babylon 5, and has written comics and video games, including the Sierra adventure series Conquests.
 relevance: core
+ids:
+  wikidata: Q5113660
+  imdb: nm0555601
 sources:
 - title: Christy Marx - Wikipedia
   url: https://en.wikipedia.org/wiki/Christy_Marx
+- title: "Wikidata: Christy Marx"
+  url: https://www.wikidata.org/wiki/Q5113660
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

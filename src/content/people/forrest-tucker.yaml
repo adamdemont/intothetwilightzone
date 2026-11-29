@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1919-02-12'
 died: '1986-10-25'
+born_place: "Plainfield, Indiana"
+died_place: "Woodland Hills, California"
 bio: >-
   Forrest Tucker starred as the quack frontier medicine seller in "Dr. Stringfellow's Rejuvenator" (1971), a Night
   Gallery segment written by Rod Serling about a con man pressed to cure a dying child. He played Sergeant O'Rourke
   on F Troop and appeared in Sands of Iwo Jima and Auntie Mame, and starred on Broadway and on tour in The Music
   Man.
 relevance: related
+ids:
+  wikidata: Q937247
+  imdb: nm0875861
 sources:
 - title: Forrest Tucker - Wikipedia
   url: https://en.wikipedia.org/wiki/Forrest_Tucker
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Forrest Tucker"
+  url: https://www.wikidata.org/wiki/Q937247
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

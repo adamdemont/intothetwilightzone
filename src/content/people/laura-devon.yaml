@@ -1,4 +1,8 @@
 name: Laura Devon
+born: '1931-05-23'
+died: '2007-07-19'
+born_place: "Chicago, Illinois"
+died_place: "Beverly Hills, California"
 roles:
 - actor
 tz_credits:
@@ -11,6 +15,9 @@ bio: >-
   Earl Hamner Jr.'s hour-long Appalachian folk tale. She was an actress and singer who worked in film and television
   in the 1960s, including Howard Hawks's racing drama Red Line 7000 (1965).
 relevance: core
+ids:
+  wikidata: Q6498851
+  imdb: nm0222873
 sources:
 - title: Laura Devon - Wikipedia
   url: https://en.wikipedia.org/wiki/Laura_Devon
@@ -18,6 +25,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Jess-Belle
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Laura Devon"
+  url: https://www.wikidata.org/wiki/Q6498851
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

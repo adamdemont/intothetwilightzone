@@ -3,6 +3,8 @@ roles:
 - director
 born: '1914-10-22'
 died: '1996-02-11'
+born_place: "Los Angeles, California"
+died_place: "Santa Monica, California"
 bio: >-
   William F. Claxton directed four original Twilight Zone episodes: "The Last Flight" (1960), about a World War
   I pilot who lands in the future; "The Jungle" and "The Little People"; and Ray Bradbury's "I Sing the Body Electric"
@@ -10,11 +12,18 @@ bio: >-
   decades in television westerns, directing many episodes of Bonanza and Little House on the Prairie, and directed
   the killer-rabbit film Night of the Lepus (1972).
 relevance: core
+ids:
+  wikidata: Q3568599
+  imdb: nm0165493
 sources:
 - title: William F. Claxton - Wikipedia
   url: https://en.wikipedia.org/wiki/William_F._Claxton
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: William F. Claxton"
+  url: https://www.wikidata.org/wiki/Q3568599
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

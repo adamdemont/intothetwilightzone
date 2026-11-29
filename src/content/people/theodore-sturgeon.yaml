@@ -1,6 +1,8 @@
 name: Theodore Sturgeon
 born: '1918-02-26'
 died: '1985-05-08'
+born_place: "Staten Island, New York"
+died_place: "Eugene, Oregon"
 roles:
 - author
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   of Minutes." One of the great writers of science fiction's golden age, he wrote More Than Human, scripted "Amok
   Time" and "Shore Leave" for Star Trek, and coined Sturgeon's Law.
 relevance: core
+ids:
+  wikidata: Q240253
+  imdb: nm0836318
 sources:
 - title: Theodore Sturgeon - Wikipedia
   url: https://en.wikipedia.org/wiki/Theodore_Sturgeon
+- title: "Wikidata: Theodore Sturgeon"
+  url: https://www.wikidata.org/wiki/Q240253
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

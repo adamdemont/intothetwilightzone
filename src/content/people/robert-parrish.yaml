@@ -4,17 +4,26 @@ roles:
 - editor
 born: '1916-01-04'
 died: '1995-12-04'
+born_place: "Columbus, Georgia"
+died_place: "Southampton, New York"
 bio: >-
   Robert Parrish directed three first-season episodes: "One for the Angels" (1959), "A Stop at Willoughby" (1960)
   and "The Mighty Casey" (1960). A former child actor and Oscar-winning film editor (Body and Soul, 1947), he had
   earlier directed Saddle the Wind (1958), a western scripted by Rod Serling, and later made the science-fiction
   film Journey to the Far Side of the Sun (1969).
 relevance: core
+ids:
+  wikidata: Q1386549
+  imdb: nm0663577
 sources:
 - title: Robert Parrish - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Parrish
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Robert Parrish"
+  url: https://www.wikidata.org/wiki/Q1386549
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

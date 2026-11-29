@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1911-12-23'
 died: '2002-09-16'
+born_place: "The Bronx, New York"
+died_place: "Sedona, Arizona"
 bio: >-
   James Gregory played the Air Force general who explains Mike Ferris's ordeal in the series premiere, "Where Is
   Everybody?" (1959), and the wounded Confederate sergeant in "The Passersby" (1961). He also appeared in Night
   Gallery's "Stop Killing Me" and in "A Question of Guilt" on Serling's The Loner. He played Senator Iselin in The
   Manchurian Candidate and Inspector Luger on Barney Miller.
 relevance: core
+ids:
+  wikidata: Q1359895
+  imdb: nm0339834
 sources:
 - title: James Gregory (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Gregory_(actor)
@@ -18,6 +23,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: James Gregory (actor)"
+  url: https://www.wikidata.org/wiki/Q1359895
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,8 @@
 name: Jean Marsh
 born: '1934-07-01'
+died: '2025-04-13'
+born_place: "Stoke Newington, United Kingdom"
+died_place: "London, United Kingdom"
 roles:
 - actor
 - writer
@@ -8,11 +11,18 @@ bio: >-
   of the first Twilight Zone episodes. She co-created Upstairs, Downstairs and won an Emmy as the housemaid Rose;
   she also appeared in Frenzy, Willow and Return to Oz, and in Doctor Who.
 relevance: core
+ids:
+  wikidata: Q271448
+  imdb: nm0550577
 sources:
 - title: Jean Marsh - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_Marsh
 - title: The Lonely (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Lonely_(The_Twilight_Zone)
+- title: "Wikidata: Jean Marsh"
+  url: https://www.wikidata.org/wiki/Q271448
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Walter Pidgeon
 born: '1897-09-23'
 died: '1984-09-25'
+born_place: "Saint John, Canada"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   The Rack (1956), MGM's film of Rod Serling's teleplay. He was nominated for Academy Awards for Mrs. Miniver and
   Madame Curie and played Dr. Morbius in Forbidden Planet.
 relevance: related
+ids:
+  wikidata: Q350640
+  imdb: nm0682074
 sources:
 - title: Walter Pidgeon - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Pidgeon
 - title: The Rack (1956 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Rack_(1956_film)
+- title: "Wikidata: Walter Pidgeon"
+  url: https://www.wikidata.org/wiki/Q350640
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

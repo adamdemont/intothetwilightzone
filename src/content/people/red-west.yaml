@@ -1,6 +1,8 @@
 name: Red West
 born: '1936-03-08'
 died: '2017-07-18'
+born_place: "Memphis, Tennessee"
+died_place: "Memphis, Tennessee"
 roles:
 - actor
 - crew
@@ -10,9 +12,16 @@ bio: >-
   bodyguard and a core member of the "Memphis Mafia" for two decades, and he co-wrote the 1977 memoir Elvis: What
   Happened? He was also a stuntman and character actor in Road House and Goodbye Solo.
 relevance: core
+ids:
+  wikidata: Q1648686
+  imdb: nm0922307
 sources:
 - title: Red West - Wikipedia
   url: https://en.wikipedia.org/wiki/Red_West
+- title: "Wikidata: Red West"
+  url: https://www.wikidata.org/wiki/Q1648686
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

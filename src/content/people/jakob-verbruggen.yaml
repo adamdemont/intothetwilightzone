@@ -1,4 +1,6 @@
 name: Jakob Verbruggen
+born: '1980'
+born_place: "Merksem, Belgium"
 roles:
 - director
 bio: >-
@@ -6,9 +8,16 @@ bio: >-
   launching for Mars as nuclear war breaks out on Earth. He has directed episodes of Black Mirror, The Alienist
   and House of Cards, and the miniseries London Spy.
 relevance: core
+ids:
+  wikidata: Q4584624
+  imdb: nm1347708
 sources:
 - title: Jakob Verbruggen - Wikipedia
   url: https://en.wikipedia.org/wiki/Jakob_Verbruggen
+- title: "Wikidata: Jakob Verbruggen"
+  url: https://www.wikidata.org/wiki/Q4584624
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

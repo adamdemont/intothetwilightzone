@@ -1,6 +1,8 @@
 name: Don Taylor
 born: '1920-12-13'
 died: '1998-12-29'
+born_place: "Freeport, Pennsylvania"
+died_place: "Los Angeles, California"
 roles:
 - director
 - actor
@@ -10,9 +12,16 @@ bio: >-
   he played Elizabeth Taylor's fiance in Father of the Bride and appeared in Stalag 17. As a director he made Escape
   from the Planet of the Apes, The Island of Dr. Moreau (1977), Damien: Omen II and The Final Countdown.
 relevance: related
+ids:
+  wikidata: Q558149
+  imdb: nm0852279
 sources:
 - title: Don Taylor (American filmmaker) - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Taylor_(American_filmmaker)
+- title: "Wikidata: Don Taylor (American filmmaker)"
+  url: https://www.wikidata.org/wiki/Q558149
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

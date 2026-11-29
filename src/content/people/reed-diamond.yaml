@@ -1,5 +1,6 @@
 name: Reed Diamond
 born: '1967-07-20'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   Kellerman on Homicide: Life on the Street and Laurence Dominic on Joss Whedon's Dollhouse, with many other television
   and film roles.
 relevance: core
+ids:
+  wikidata: Q977086
+  imdb: nm0224703
 sources:
 - title: Reed Diamond - Wikipedia
   url: https://en.wikipedia.org/wiki/Reed_Diamond
+- title: "Wikidata: Reed Diamond"
+  url: https://www.wikidata.org/wiki/Q977086
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

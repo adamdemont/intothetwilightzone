@@ -1,5 +1,6 @@
 name: Danny Cooksey
 born: '1975-11-02'
+born_place: "Moore, Oklahoma"
 roles:
 - actor
 - voice actor
@@ -9,9 +10,16 @@ bio: >-
   about an aunt and nephew who meet a strange hitchhiker on a scorching day. He played Tim Connor in Terminator
   2, voiced Jack Spicer on Xiaolin Showdown, and fronts the band Bad4Good.
 relevance: core
+ids:
+  wikidata: Q3015230
+  imdb: nm0177528
 sources:
 - title: Danny Cooksey - Wikipedia
   url: https://en.wikipedia.org/wiki/Danny_Cooksey
+- title: "Wikidata: Danny Cooksey"
+  url: https://www.wikidata.org/wiki/Q3015230
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

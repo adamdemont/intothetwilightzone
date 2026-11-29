@@ -1,6 +1,8 @@
 name: Peter Zinner
 born: '1919-07-24'
 died: '2007-11-13'
+born_place: "Vienna, Austria"
+died_place: "Santa Monica, California"
 roles:
 - director
 - editor
@@ -10,11 +12,18 @@ bio: >-
   was one of Hollywood's leading film editors, cutting The Godfather and The Godfather Part II and winning the Academy
   Award for The Deer Hunter. He also won an Emmy for editing War and Remembrance.
 relevance: related
+ids:
+  wikidata: Q214066
+  imdb: nm0957038
 sources:
 - title: Peter Zinner - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Zinner
 - title: The Salamander (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Salamander_(film)
+- title: "Wikidata: Peter Zinner"
+  url: https://www.wikidata.org/wiki/Q214066
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

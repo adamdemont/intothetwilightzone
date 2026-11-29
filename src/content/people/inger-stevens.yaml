@@ -12,6 +12,8 @@ tz_credits:
   ref: 1959/the-lateness-of-the-hour
 born: '1934-10-18'
 died: '1970-04-30'
+born_place: "Stockholm, Sweden"
+died_place: "Los Angeles, California"
 bio: >-
   Swedish-born Inger Stevens starred in films such as The World, the Flesh and the Devil and won a Golden
   Globe for the sitcom The Farmer's Daughter. She headlined two first- and second-season Twilight Zone
@@ -19,7 +21,14 @@ bio: >-
   discovers what she really is in "The Lateness of the Hour".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Inger_Stevens
+ids:
+  wikidata: Q434453
+  imdb: nm0828447
 sources:
 - title: Inger Stevens - Wikipedia
   url: https://en.wikipedia.org/wiki/Inger_Stevens
+- title: "Wikidata: Inger Stevens"
+  url: https://www.wikidata.org/wiki/Q434453
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

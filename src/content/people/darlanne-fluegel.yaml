@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1953-11-25'
 died: '2017-12-15'
+born_place: "Wilkes-Barre, Pennsylvania"
+died_place: "Orlando, Florida"
 bio: >-
   Darlanne Fluegel played the mother who leaves her son alone with his monstrous grandmother in "Gramma" (1986),
   Harlan Ellison's adaptation of Stephen King's story for the 1985 revival. She appeared in Once Upon a Time in
   America, To Live and Die in L.A. and Running Scared, and on television in Crime Story.
 relevance: core
+ids:
+  wikidata: Q460646
+  imdb: nm0283311
 sources:
 - title: Darlanne Fluegel - Wikipedia
   url: https://en.wikipedia.org/wiki/Darlanne_Fluegel
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Darlanne Fluegel"
+  url: https://www.wikidata.org/wiki/Q460646
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

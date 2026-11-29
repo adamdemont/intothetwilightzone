@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1938-08-30'
 died: '1974-12-04'
+born_place: "Boston, Massachusetts"
+died_place: "Palm Beach, Florida"
 bio: >-
   Lee Kinsolving played Scott, the alien biker who falls in love with a suburban girl (Shelley Fabares) and turns
   against his comrades' plan to poison the town's water, in "Black Leather Jackets" (1964). He earned a Golden Globe
   nomination for The Dark at the Top of the Stairs (1960) and appeared in The Explosive Generation before his early
   death.
 relevance: core
+ids:
+  wikidata: Q1699775
+  imdb: nm0455924
 sources:
 - title: Lee Kinsolving - Wikipedia
   url: https://en.wikipedia.org/wiki/Lee_Kinsolving
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Lee Kinsolving"
+  url: https://www.wikidata.org/wiki/Q1699775
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

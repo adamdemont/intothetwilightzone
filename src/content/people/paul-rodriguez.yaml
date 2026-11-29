@@ -3,17 +3,25 @@ roles:
 - actor
 - comedian
 born: '1955-01-19'
+born_place: "Culiacán, Mexico"
 bio: >-
   Comedian Paul Rodriguez appeared in "Tagged" (2003), an episode of the UPN Twilight Zone revival. The Mexican-born
   stand-up became one of the best-known Latino comics in the United States in the 1980s, starring in the sitcom
   a.k.a. Pablo (1984) and films such as Born in East L.A. and Tortilla Soup, and was one of the Original Latin Kings
   of Comedy.
 relevance: core
+ids:
+  wikidata: Q326939
+  imdb: nm0735467
 sources:
 - title: Paul Rodriguez (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Rodriguez_(actor)
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Paul Rodriguez (actor)"
+  url: https://www.wikidata.org/wiki/Q326939
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

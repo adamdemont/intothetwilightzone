@@ -1,5 +1,6 @@
 name: Kirsten Dunst
 born: '1982-04-30'
+born_place: "Point Pleasant, New Jersey"
 roles:
 - actor
 bio: >-
@@ -8,11 +9,18 @@ bio: >-
   partly shot there. She had broken through in Interview with the Vampire and went on to Spider- Man, Marie Antoinette,
   Melancholia, Fargo and The Power of the Dog, which earned her an Academy Award nomination.
 relevance: core
+ids:
+  wikidata: Q76478
+  imdb: nm0000379
 sources:
 - title: Kirsten Dunst - Wikipedia
   url: https://en.wikipedia.org/wiki/Kirsten_Dunst
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
+- title: "Wikidata: Kirsten Dunst"
+  url: https://www.wikidata.org/wiki/Q76478
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

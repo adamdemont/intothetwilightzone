@@ -2,16 +2,24 @@ name: Ed Marinaro
 roles:
 - actor
 born: '1950-03-31'
+born_place: "New York City, New York"
 bio: >-
   Ed Marinaro starred in "Father and Son Game" (1989), a third-season revival episode about a dying tycoon who transfers
   his mind into an android body. A record-setting Cornell running back and Heisman Trophy runner-up who played in
   the NFL, he became an actor and played Officer Joe Coffey on Hill Street Blues.
 relevance: core
+ids:
+  wikidata: Q1155535
+  imdb: nm0547544
 sources:
 - title: Ed Marinaro - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Marinaro
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Ed Marinaro"
+  url: https://www.wikidata.org/wiki/Q1155535
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

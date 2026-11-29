@@ -2,17 +2,25 @@ name: Esai Morales
 roles:
 - actor
 born: '1962-10-01'
+born_place: "Brooklyn, New York"
 bio: >-
   Esai Morales starred as the ambitious pool player Jesse Cardiff opposite Maury Chaykin's ghostly champion Fats
   Brown in the 1989 remake of George Clayton Johnson's "A Game of Pool," which used Johnson's original ending rather
   than the one aired in 1961. He came to prominence in La Bamba (1987), played Lt. Tony Rodriguez on NYPD Blue,
   and was the villain Gabriel in Mission: Impossible - Dead Reckoning (2023).
 relevance: core
+ids:
+  wikidata: Q974064
+  imdb: nm0005246
 sources:
 - title: Esai Morales - Wikipedia
   url: https://en.wikipedia.org/wiki/Esai_Morales
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Esai Morales"
+  url: https://www.wikidata.org/wiki/Q974064
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

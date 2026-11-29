@@ -4,16 +4,25 @@ roles:
 - director
 born: '1916-01-20'
 died: '2001-07-29'
+born_place: "Ossining, New York"
+died_place: "Montecito, California"
 bio: >-
   Alex Nicol played Alex Walker, the new husband who cannot escape his dead mother's hold in Richard Matheson's
   "Young Man's Fancy" (1962). A Universal contract player in westerns such as The Man from Laramie, he also directed
   the low-budget horror film The Screaming Skull (1958).
 relevance: core
+ids:
+  wikidata: Q2622125
+  imdb: nm0630132
 sources:
 - title: Alex Nicol - Wikipedia
   url: https://en.wikipedia.org/wiki/Alex_Nicol
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Alex Nicol"
+  url: https://www.wikidata.org/wiki/Q2622125
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

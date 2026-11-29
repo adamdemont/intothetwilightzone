@@ -1,6 +1,8 @@
 name: Geraldine Page
 born: '1924-11-22'
 died: '1987-06-13'
+born_place: "Kirksville, Missouri"
+died_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   hires her son out as a sin-eater, "Stop Killing Me" (1972) and "Something in the Woodwork" (1973). One of the
   great American stage and film actresses, she was nominated for eight Academy Awards and won for The Trip to Bountiful.
 relevance: related
+ids:
+  wikidata: Q228650
+  imdb: nm0656183
 sources:
 - title: Geraldine Page - Wikipedia
   url: https://en.wikipedia.org/wiki/Geraldine_Page
+- title: "Wikidata: Geraldine Page"
+  url: https://www.wikidata.org/wiki/Q228650
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

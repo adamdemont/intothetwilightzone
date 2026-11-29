@@ -1,6 +1,8 @@
 name: René Auberjonois
 born: '1940-06-01'
 died: '2019-12-08'
+born_place: "Manhattan, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - voice actor
@@ -9,9 +11,16 @@ bio: >-
   about his town, in "Camera Obscura" (1971), a Night Gallery segment. He played Father Mulcahy in M*A*S*H (1970),
   Clayton Endicott III on Benson and Odo on Star Trek: Deep Space Nine, and voiced Chef Louis in The Little Mermaid.
 relevance: related
+ids:
+  wikidata: Q348445
+  imdb: nm0041281
 sources:
 - title: René Auberjonois - Wikipedia
   url: https://en.wikipedia.org/wiki/Ren%C3%A9_Auberjonois
+- title: "Wikidata: René Auberjonois"
+  url: https://www.wikidata.org/wiki/Q348445
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1928-07-05'
 died: '1982-04-03'
+born_place: "Depoy, Kentucky"
+died_place: "Los Angeles, California"
 bio: >-
   Warren Oates appeared twice in the original series: as the jeep driver who takes Lieutenant Fitzgerald on his
   last trip in "The Purple Testament" (1960), and as Corporal Langsford, one of three National Guardsmen who slip
   back to Custer's last stand, in "The 7th Is Made Up of Phantoms" (1963). A favourite of Sam Peckinpah and Monte
   Hellman, he starred in The Wild Bunch, Two-Lane Blacktop and Bring Me the Head of Alfredo Garcia.
 relevance: core
+ids:
+  wikidata: Q709133
+  imdb: nm0643105
 sources:
 - title: Warren Oates - Wikipedia
   url: https://en.wikipedia.org/wiki/Warren_Oates
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Warren Oates"
+  url: https://www.wikidata.org/wiki/Q709133
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

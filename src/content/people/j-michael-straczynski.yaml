@@ -34,17 +34,25 @@ tz_credits:
   role: writer
   ref: 1985/the-wall
 born: '1954-07-17'
+born_place: "Paterson, New Jersey"
 bio: >-
   J. Michael Straczynski joined the 1985 revival for its Canadian-produced syndicated third season, first
   as a story editor and then as its sole story editor, and wrote more of that season's episodes than anyone
   else, including The Curious Case of Edgar Witherspoon, Dream Me a Life and The Wall. He went on to create
   Babylon 5, co-create Sense8 and write the screenplay for Changeling, as well as long runs on Marvel
   comics.
+ids:
+  wikidata: Q126941
+  imdb: nm0833089
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
 - title: J. Michael Straczynski - Wikipedia
   url: https://en.wikipedia.org/wiki/J._Michael_Straczynski
+- title: "Wikidata: J. Michael Straczynski"
+  url: https://www.wikidata.org/wiki/Q126941
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'J. Michael Straczynski interview, The Interviews: An Oral History of Television'

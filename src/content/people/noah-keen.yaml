@@ -1,15 +1,23 @@
 name: Noah Keen
 born: '1920'
 died: '2019'
+born_place: "Cincinnati, Ohio"
 roles:
 - actor
 bio: >-
   Noah Keen appeared in "The Trade-Ins" (1962), Serling's episode about an elderly couple who can afford to move
   only one of them into a young body. He was a busy television character actor and a regular on Arrest and Trial.
 relevance: core
+ids:
+  wikidata: Q13420678
+  imdb: nm0444607
 sources:
 - title: Noah Keen - Wikipedia
   url: https://en.wikipedia.org/wiki/Noah_Keen
+- title: "Wikidata: Noah Keen"
+  url: https://www.wikidata.org/wiki/Q13420678
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Raymond Massey
 born: '1896-08-30'
 died: '1983-07-29'
+born_place: "Toronto, Canada"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Canadian-born actor was nominated for an Oscar for Abe Lincoln in Illinois, starred in Things to Come and East
   of Eden, and played Dr. Gillespie on Dr. Kildare.
 relevance: related
+ids:
+  wikidata: Q531461
+  imdb: nm0557339
 sources:
 - title: Raymond Massey - Wikipedia
   url: https://en.wikipedia.org/wiki/Raymond_Massey
+- title: "Wikidata: Raymond Massey"
+  url: https://www.wikidata.org/wiki/Q531461
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

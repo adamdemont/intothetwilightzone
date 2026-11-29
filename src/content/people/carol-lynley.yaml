@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1942-02-13'
 died: '2019-09-03'
+born_place: "Manhattan, New York"
+died_place: "Pacific Palisades, California"
 bio: >-
   Carol Lynley starred in the Night Gallery segment "Last Rites for a Dead Druid" (1972), as a wife whose husband
   is gradually taken over by a statue of a druid. A teenage model and Broadway actress, she became a film star in
   Blue Denim (1959) and The Cardinal, and is best remembered for Bunny Lake Is Missing (1965) and as the singer
   Nonnie in The Poseidon Adventure (1972). She also appeared in The Night Stalker (1972).
 relevance: related
+ids:
+  wikidata: Q447426
+  imdb: nm0528595
 sources:
 - title: Carol Lynley - Wikipedia
   url: https://en.wikipedia.org/wiki/Carol_Lynley
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Carol Lynley"
+  url: https://www.wikidata.org/wiki/Q447426
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

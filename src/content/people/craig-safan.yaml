@@ -1,4 +1,6 @@
 name: Craig Safan
+born: '1948-12-17'
+born_place: "Los Angeles, California"
 bio: >-
   Film and TV composer (The Last Starfighter, Cheers) and the most prolific contributor to the 1985 series on record,
   with seven scores on the Intrada set.
@@ -29,6 +31,9 @@ tz_credits:
 relevance: core
 research_confidence: high
 last_verified: '2026-11-20'
+ids:
+  wikidata: Q465612
+  imdb: nm0006268
 sources:
 - title: Intrada – The Twilight Zone (3CD) ISC 348
   url: https://store.intrada.com/s.nl/it.A/id.10063/.f
@@ -38,5 +43,9 @@ sources:
   url: https://en.wikipedia.org/wiki/Craig_Safan
 - title: 'Sci-Fi-Movies: The Twilight Zone (1985) credits'
   url: https://www.scifi-movies.com/en/credits/0000456/the-twilight-zone-1985/
+- title: "Wikidata: Craig Safan"
+  url: https://www.wikidata.org/wiki/Q465612
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 categories:
 - people/composers

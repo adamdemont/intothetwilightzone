@@ -1,6 +1,8 @@
 name: Walter Reed
 born: '1916-02-10'
 died: '2001-08-20'
+born_place: "Bainbridge Island, Washington"
+died_place: "Santa Cruz, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   becomes obsessed with a fortune-telling machine in a small-town diner. A dependable supporting actor, he worked
   in John Ford westerns and dozens of 1950s films and TV series.
 relevance: core
+ids:
+  wikidata: Q3565867
+  imdb: nm0715748
 sources:
 - title: Walter Reed (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Reed_(actor)
+- title: "Wikidata: Walter Reed (actor)"
+  url: https://www.wikidata.org/wiki/Q3565867
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

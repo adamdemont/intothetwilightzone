@@ -1,6 +1,8 @@
 name: Jack Donohue
 born: '1908-11-03'
 died: '1984-03-27'
+born_place: "Brooklyn, New York"
+died_place: "Marina del Rey, California"
 roles:
 - director
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   Finney's novel. A former dancer and choreographer, he directed musicals and comedies and much television, including
   The Red Skelton Show and Chico and the Man.
 relevance: related
+ids:
+  wikidata: Q774661
+  imdb: nm0232902
 sources:
 - title: Jack Donohue (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Donohue_(director)
 - title: Assault on a Queen - Wikipedia
   url: https://en.wikipedia.org/wiki/Assault_on_a_Queen
+- title: "Wikidata: Jack Donohue (director)"
+  url: https://www.wikidata.org/wiki/Q774661
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,4 +1,6 @@
 name: Jason Rothenberg
+born: '1967-05-10'
+born_place: "Detroit, Michigan"
 roles:
 - writer
 - producer
@@ -7,9 +9,16 @@ bio: >-
   feature film, a project that has cycled through directors and scripts since 2011 without reaching production.
   He created The CW's post-apocalyptic series The 100 (2014-2020).
 relevance: core
+ids:
+  wikidata: Q21063576
+  imdb: nm1003202
 sources:
 - title: Jason Rothenberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Jason_Rothenberg
+- title: "Wikidata: Jason Rothenberg"
+  url: https://www.wikidata.org/wiki/Q21063576
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

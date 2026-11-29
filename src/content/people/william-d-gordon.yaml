@@ -1,4 +1,7 @@
 name: William D. Gordon
+born: '1918-01-04'
+died: '1991-08-12'
+born_place: "Santa Clara, California"
 roles:
 - actor
 - writer
@@ -8,11 +11,18 @@ bio: >-
   Janet Tyler's bandages in "Eye of the Beholder" (1960), his face kept in shadow until the reveal. He later worked
   as a television writer and producer.
 relevance: core
+ids:
+  wikidata: Q56254397
+  imdb: nm0330664
 sources:
 - title: William D. Gordon (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/William_D._Gordon_(actor)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: William D. Gordon (actor)"
+  url: https://www.wikidata.org/wiki/Q56254397
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

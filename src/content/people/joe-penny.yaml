@@ -2,16 +2,24 @@ name: Joe Penny
 roles:
 - actor
 born: '1956-06-24'
+born_place: "London, United Kingdom"
 bio: >-
   Joe Penny starred in "The Convict's Piano" (1986), a revival episode in which a prison inmate finds that an old
   piano lets him travel into the lives of the musicians who once played it. He is best known as Nick Ryder on Riptide
   and Jake's partner Derek Mitchell on Jake and the Fatman.
 relevance: core
+ids:
+  wikidata: Q1385662
+  imdb: nm0672242
 sources:
 - title: Joe Penny - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Penny
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Joe Penny"
+  url: https://www.wikidata.org/wiki/Q1385662
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

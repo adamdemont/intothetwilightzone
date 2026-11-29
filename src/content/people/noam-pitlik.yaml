@@ -1,6 +1,8 @@
 name: Noam Pitlik
 born: '1932-11-04'
 died: '1999-02-18'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - director
@@ -9,9 +11,16 @@ bio: >-
   with a mortician who keeps a family of corpses. A character actor through the 1960s, he became a television director
   and won an Emmy for directing Barney Miller.
 relevance: related
+ids:
+  wikidata: Q7045526
+  imdb: nm0685736
 sources:
 - title: Noam Pitlik - Wikipedia
   url: https://en.wikipedia.org/wiki/Noam_Pitlik
+- title: "Wikidata: Noam Pitlik"
+  url: https://www.wikidata.org/wiki/Q7045526
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

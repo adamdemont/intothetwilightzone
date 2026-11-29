@@ -1,6 +1,8 @@
 name: Vladimir Sokoloff
 born: '1889-12-26'
-died: '1962-02-14'
+died: '1962-02-15'
+born_place: "Moscow, Russia"
+died_place: "West Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   role. Born in Moscow and trained at the Moscow Art Theatre, he became one of Hollywood's busiest character actors,
   playing the old man in The Magnificent Seven and roles in For Whom the Bell Tolls and Mr. Sardonicus.
 relevance: core
+ids:
+  wikidata: Q1855635
+  imdb: nm0812453
 sources:
 - title: Vladimir Sokoloff - Wikipedia
   url: https://en.wikipedia.org/wiki/Vladimir_Sokoloff
+- title: "Wikidata: Vladimir Sokoloff"
+  url: https://www.wikidata.org/wiki/Q1855635
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1962-02-14 to 1962-02-15: Wikidata and the Wikipedia article (revision 1352452416) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

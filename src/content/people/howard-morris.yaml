@@ -1,6 +1,8 @@
 name: Howard Morris
 born: '1919-09-04'
 died: '2005-05-21'
+born_place: "The Bronx, New York"
+died_place: "Hollywood, California"
 roles:
 - actor
 - voice actor
@@ -11,9 +13,16 @@ bio: >-
   the hillbilly Ernest T. Bass on The Andy Griffith Show, and voiced Atom Ant, Mr. Peebles and many other cartoon
   characters. He also directed films and television episodes.
 relevance: core
+ids:
+  wikidata: Q322266
+  imdb: nm0606593
 sources:
 - title: Howard Morris - Wikipedia
   url: https://en.wikipedia.org/wiki/Howard_Morris
+- title: "Wikidata: Howard Morris"
+  url: https://www.wikidata.org/wiki/Q322266
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

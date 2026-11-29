@@ -2,16 +2,24 @@ name: Dean Winters
 roles:
 - actor
 born: '1964-07-20'
+born_place: "New York City, New York"
 bio: >-
   Dean Winters appeared in "Future Trade" (2002), an episode of the UPN Twilight Zone revival. He played the scheming
   inmate Ryan O'Reily on HBO's Oz, Liz Lemon's ex Dennis Duffy on 30 Rock, and the chaos-causing "Mayhem" in Allstate's
   long-running commercials.
 relevance: core
+ids:
+  wikidata: Q515415
+  imdb: nm0935921
 sources:
 - title: Dean Winters - Wikipedia
   url: https://en.wikipedia.org/wiki/Dean_Winters
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Dean Winters"
+  url: https://www.wikidata.org/wiki/Q515415
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

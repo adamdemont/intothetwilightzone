@@ -1,4 +1,7 @@
 name: Murray Golden
+born: '1912-10-24'
+died: '1991-08-05'
+born_place: "New York City, New York"
 roles:
 - associate producer
 - director
@@ -11,11 +14,18 @@ bio: >-
   staff that kept the anthology running on the MGM lot. He was mainly a television director, working across the
   episodic dramas and westerns of the 1960s; his credits include the Star Trek episode Requiem for Methuselah. Little
   has been written about his specific duties on the series, so this record stays brief.
+ids:
+  wikidata: Q16012606
+  imdb: nm0325476
 sources:
 - title: 'Wikipedia: Murray Golden'
   url: https://en.wikipedia.org/wiki/Murray_Golden
 - title: 'TVMaze: The Twilight Zone (1959) crew'
   url: https://www.tvmaze.com/shows/787/the-twilight-zone/crew
+- title: "Wikidata: Murray Golden"
+  url: https://www.wikidata.org/wiki/Q16012606
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 relevance: core
 last_verified: '2026-11-20'

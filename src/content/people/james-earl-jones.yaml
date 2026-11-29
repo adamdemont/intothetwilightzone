@@ -9,14 +9,23 @@ tz_credits:
   ref: films/the-twilight-zone-rod-serlings-lost-classics
 born: '1931-01-17'
 died: '2024-09-09'
+born_place: "Arkabutla, Mississippi"
+died_place: "Pawling, New York"
 bio: >-
   James Earl Jones, whose bass voice was famous from Darth Vader and countless narrations, hosted and
   narrated Twilight Zone: Rod Serling's Lost Classics, the 1994 CBS anthology film built from two unproduced
   Serling works. One of the most honored American actors, he won Tony Awards for The Great White Hope
   and Fences and received an honorary Academy Award.
+ids:
+  wikidata: Q203960
+  imdb: nm0000469
 sources:
 - title: 'Twilight Zone: Rod Serling''s Lost Classics - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_Rod_Serling%27s_Lost_Classics
 - title: James Earl Jones - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Earl_Jones
+- title: "Wikidata: James Earl Jones"
+  url: https://www.wikidata.org/wiki/Q203960
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

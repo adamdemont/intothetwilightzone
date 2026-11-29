@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1931-08-18'
 died: '1985-07-28'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Grant Williams starred as Scott Carey in The Incredible Shrinking Man (1957), the Universal science-fiction classic
   adapted by Richard Matheson from his own novel, which preceded Matheson's work for The Twilight Zone and shares
   its existential tone. He also starred in The Monolith Monsters and played Greg MacKenzie on Hawaiian Eye.
 relevance: tangential
+ids:
+  wikidata: Q542058
+  imdb: nm0930695
 sources:
 - title: Grant Williams (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Grant_Williams_(actor)
 - title: The Incredible Shrinking Man - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Incredible_Shrinking_Man
+- title: "Wikidata: Grant Williams (actor)"
+  url: https://www.wikidata.org/wiki/Q542058
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

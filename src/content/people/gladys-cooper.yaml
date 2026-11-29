@@ -16,6 +16,8 @@ tz_credits:
   ref: 1959/night-call
 born: '1888-12-18'
 died: '1971-11-17'
+born_place: "Hither Green, United Kingdom"
+died_place: "Henley-on-Thames, United Kingdom"
 bio: >-
   Dame Gladys Cooper was a leading London stage star and theatre manager who later became a three-time
   Oscar-nominated Hollywood character actress. She appeared in three Twilight Zone episodes, including
@@ -23,7 +25,14 @@ bio: >-
   in "Night Call".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Gladys_Cooper
+ids:
+  wikidata: Q235299
+  imdb: nm0178066
 sources:
 - title: Gladys Cooper - Wikipedia
   url: https://en.wikipedia.org/wiki/Gladys_Cooper
+- title: "Wikidata: Gladys Cooper"
+  url: https://www.wikidata.org/wiki/Q235299
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -1,5 +1,6 @@
 name: Melanie Mayron
 born: '1952-10-20'
+born_place: "Philadelphia, Pennsylvania"
 roles:
 - actor
 - director
@@ -8,9 +9,16 @@ bio: >-
   an abused wife and a mysterious statue. She won an Emmy as Melissa Steadman on thirtysomething and starred in
   Girlfriends (1978); she has since become a prolific television director.
 relevance: core
+ids:
+  wikidata: Q267243
+  imdb: nm0563039
 sources:
 - title: Melanie Mayron - Wikipedia
   url: https://en.wikipedia.org/wiki/Melanie_Mayron
+- title: "Wikidata: Melanie Mayron"
+  url: https://www.wikidata.org/wiki/Q267243
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

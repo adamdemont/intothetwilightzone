@@ -1,5 +1,6 @@
 name: David Eigenberg
 born: '1964-05-17'
+born_place: "Manhasset, New York"
 roles:
 - actor
 - voice actor
@@ -8,11 +9,18 @@ bio: >-
   Your Thoughts." He is best known as Steve Brady, Miranda's bartender husband on Sex and the City, and as firefighter
   Christopher Herrmann on Chicago Fire.
 relevance: core
+ids:
+  wikidata: Q1174314
+  imdb: nm0251678
 sources:
 - title: David Eigenberg - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Eigenberg
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: David Eigenberg"
+  url: https://www.wikidata.org/wiki/Q1174314
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

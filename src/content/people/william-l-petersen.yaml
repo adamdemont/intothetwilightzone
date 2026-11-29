@@ -2,16 +2,24 @@ name: William L. Petersen
 roles:
 - actor
 born: '1953-02-21'
+born_place: "Evanston, Illinois"
 bio: >-
   William L. Petersen starred in "Need to Know" (1986), a 1980s-revival segment written by Sidney Sheldon's daughter
   Mary Sheldon, about a census taker investigating a town where a secret drives people mad. He starred in To Live
   and Die in L.A. and Manhunter and later played Gil Grissom on CSI: Crime Scene Investigation.
 relevance: core
+ids:
+  wikidata: Q311892
+  imdb: nm0676973
 sources:
 - title: William Petersen - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Petersen
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: William Petersen"
+  url: https://www.wikidata.org/wiki/Q311892
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

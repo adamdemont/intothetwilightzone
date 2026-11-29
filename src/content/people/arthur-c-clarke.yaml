@@ -4,6 +4,8 @@ roles:
 - writer
 born: '1917-12-16'
 died: '2008-03-19'
+born_place: "Minehead, United Kingdom"
+died_place: "Colombo, Sri Lanka"
 bio: >-
   Arthur C. Clarke wrote "The Star" (1955), the Hugo-winning short story about a Jesuit astrophysicist who discovers
   that the star of Bethlehem was a supernova that destroyed a civilization; it was adapted as a segment of the 1985
@@ -11,6 +13,9 @@ bio: >-
   Childhood's End, Rendezvous with Rama and The Fountains of Paradise, co-wrote 2001: A Space Odyssey with Stanley
   Kubrick, and first proposed geostationary communications satellites in 1945.
 relevance: core
+ids:
+  wikidata: Q47087
+  imdb: nm0002009
 sources:
 - title: Arthur C. Clarke - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_C._Clarke
@@ -18,6 +23,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Star_(Clarke_short_story)
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Arthur C. Clarke"
+  url: https://www.wikidata.org/wiki/Q47087
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

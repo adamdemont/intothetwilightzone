@@ -1,5 +1,6 @@
 name: Anne Archer
 born: '1947-08-24'
+born_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   nomination for Fatal Attraction and starred in Patriot Games and Short Cuts. Her father, John Archer, appeared
   in the original Twilight Zone.
 relevance: related
+ids:
+  wikidata: Q230199
+  imdb: nm0000271
 sources:
 - title: Anne Archer - Wikipedia
   url: https://en.wikipedia.org/wiki/Anne_Archer
+- title: "Wikidata: Anne Archer"
+  url: https://www.wikidata.org/wiki/Q230199
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

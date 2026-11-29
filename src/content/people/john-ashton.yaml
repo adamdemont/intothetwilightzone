@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1948-02-22'
 died: '2024-09-26'
+born_place: "Springfield, Massachusetts"
+died_place: "Fort Collins, Colorado"
 bio: >-
   John Ashton appeared in "Chameleon" (1985), a segment of the revival's second broadcast in which an astronaut
   returns from orbit carrying an alien that can take on any form. He is best remembered as Sergeant Taggart in Beverly
   Hills Cop and its sequel and as the bounty hunter Marvin Dorfler in Midnight Run.
 relevance: core
+ids:
+  wikidata: Q955818
+  imdb: nm0039226
 sources:
 - title: John Ashton (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Ashton_(actor)
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: John Ashton (actor)"
+  url: https://www.wikidata.org/wiki/Q955818
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

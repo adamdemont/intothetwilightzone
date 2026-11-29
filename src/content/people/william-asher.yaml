@@ -1,6 +1,8 @@
 name: William Asher
 born: '1921-08-08'
 died: '2012-07-16'
+born_place: "Manhattan, New York"
+died_place: "Palm Desert, California"
 roles:
 - director
 - producer
@@ -10,9 +12,16 @@ bio: >-
   I Love Lucy and produced and directed Bewitched, starring his then-wife Elizabeth Montgomery. He also directed
   the Beach Party films for American International.
 relevance: core
+ids:
+  wikidata: Q2662683
+  imdb: nm0038906
 sources:
 - title: William Asher - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Asher
+- title: "Wikidata: William Asher"
+  url: https://www.wikidata.org/wiki/Q2662683
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

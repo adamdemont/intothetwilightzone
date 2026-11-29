@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/number-12-looks-just-like-you
 born: '1930-03-26'
 died: '2014-11-25'
+born_place: "Los Angeles, California"
+died_place: "Long Beach, California"
 bio: >-
   John Tomerlin, a friend and frequent collaborator of Charles Beaumont, adapted Beaumont's story The
   Beautiful People into the fifth-season episode Number 12 Looks Just Like You. He wrote the script largely
@@ -16,7 +18,14 @@ bio: >-
   and the 1973 TV film The Picture of Dorian Gray.
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Tomerlin
+ids:
+  wikidata: Q53835418
+  imdb: nm0866634
 sources:
 - title: John Tomerlin - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Tomerlin
+- title: "Wikidata: John Tomerlin"
+  url: https://www.wikidata.org/wiki/Q53835418
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

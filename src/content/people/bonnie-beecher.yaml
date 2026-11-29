@@ -3,16 +3,24 @@ roles:
 - actor
 - singer
 born: '1941'
+born_place: "Minneapolis, Minnesota"
 bio: >-
   Bonnie Beecher played Mary Rachel, the backwoods girl whose haunting ballad lures a rockabilly singer to his doom,
   in "Come Wander with Me" (1964); she sang the title song herself. A Minneapolis folk singer and early girlfriend
   of Bob Dylan, she later married the activist Wavy Gravy and co-founded the Seva Foundation.
 relevance: core
+ids:
+  wikidata: Q11898550
+  imdb: nm1502201
 sources:
 - title: Bonnie Beecher - Wikipedia
   url: https://en.wikipedia.org/wiki/Bonnie_Beecher
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Bonnie Beecher"
+  url: https://www.wikidata.org/wiki/Q11898550
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

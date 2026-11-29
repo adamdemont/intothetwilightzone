@@ -3,16 +3,26 @@ roles:
 - actor
 - singer
 born: '1944-01-19'
+died: '2026-08-22'
+born_place: "Santa Monica, California"
+died_place: "Los Angeles, California"
 bio: >-
   Shelley Fabares played Ellen Tillman, the girl next door who falls for one of a trio of motorcycle-riding aliens,
   in "Black Leather Jackets" (1964). She played Mary Stone on The Donna Reed Show, had a number-one hit with "Johnny
   Angel," starred opposite Elvis Presley in three films, and played Christine Armstrong on Coach.
 relevance: core
+ids:
+  wikidata: Q456187
+  imdb: nm0001193
 sources:
 - title: Shelley Fabares - Wikipedia
   url: https://en.wikipedia.org/wiki/Shelley_Fabares
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Shelley Fabares"
+  url: https://www.wikidata.org/wiki/Q456187
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

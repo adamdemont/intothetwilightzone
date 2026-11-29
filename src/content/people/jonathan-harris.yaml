@@ -1,6 +1,8 @@
 name: Jonathan Harris
 born: '1914-11-06'
 died: '2002-11-03'
+born_place: "The Bronx, New York"
+died_place: "Encino, California"
 roles:
 - actor
 - voice actor
@@ -12,9 +14,16 @@ bio: >-
   life he became a busy voice actor, including Manny the praying mantis in A Bug's Life and the toy cleaner in Toy
   Story 2.
 relevance: core
+ids:
+  wikidata: Q1287014
+  imdb: nm0364893
 sources:
 - title: Jonathan Harris - Wikipedia
   url: https://en.wikipedia.org/wiki/Jonathan_Harris
+- title: "Wikidata: Jonathan Harris"
+  url: https://www.wikidata.org/wiki/Q1287014
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/queen-of-the-nile
 born: '1897-02-21'
 died: '1979-10-12'
+born_place: "Vienna, Austria"
+died_place: "Los Angeles, California"
 bio: >-
   Celia Lovsky played Viola Draper, the old woman introduced as the mother of Ann Blyth's ageless film star but
   who is really her daughter, in "Queen of the Nile" (1964). Born in Vienna, she acted on the Austrian and German
@@ -15,6 +17,9 @@ bio: >-
   T'Pau in the Star Trek episode "Amok Time," and she also played Lon Chaney's mother in Man of a Thousand Faces
   (1957).
 relevance: core
+ids:
+  wikidata: Q85232
+  imdb: nm0522767
 sources:
 - title: Celia Lovsky - Wikipedia
   url: https://en.wikipedia.org/wiki/Celia_Lovsky
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Queen_of_the_Nile_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Celia Lovsky"
+  url: https://www.wikidata.org/wiki/Q85232
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

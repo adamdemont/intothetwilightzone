@@ -17,6 +17,8 @@ tz_credits:
   ref: 1959/queen-of-the-nile
 born: '1913-12-02'
 died: '2002-11-04'
+born_place: "Los Angeles, California"
+died_place: "Thousand Oaks, California"
 bio: >-
   Science fiction novelist and screenwriter Jerry Sohl received no on-screen credit on The Twilight Zone,
   yet he wrote three episodes that aired under Charles Beaumont's name after Beaumont's illness left him
@@ -25,6 +27,9 @@ bio: >-
   The Haploids and Night Slaves.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jerry_Sohl
+ids:
+  wikidata: Q1687871
+  imdb: nm0812257
 sources:
 - title: Jerry Sohl - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerry_Sohl
@@ -32,4 +37,8 @@ sources:
     Why Several Episodes of The Twilight Zone Required the Services of Uncredited Ghostwriters - SYFY
   url: >-
     https://www.syfy.com/index%2ephp/syfy-wire/why-several-twilight-zone-episodes-required-uncredited-ghostwriters
+- title: "Wikidata: Jerry Sohl"
+  url: https://www.wikidata.org/wiki/Q1687871
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

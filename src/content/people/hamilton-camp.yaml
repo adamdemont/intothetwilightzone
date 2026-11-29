@@ -1,6 +1,8 @@
 name: Hamilton Camp
 born: '1934-10-30'
 died: '2005-10-02'
+born_place: "London, United Kingdom"
+died_place: "Hancock Park, California"
 roles:
 - actor
 - voice actor
@@ -10,9 +12,16 @@ bio: >-
   in an Irish village. A folk singer of the early 1960s turned character actor, he voiced characters in Smurfs and
   DuckTales and appeared in Star Trek: Deep Space Nine.
 relevance: core
+ids:
+  wikidata: Q323503
+  imdb: nm0131985
 sources:
 - title: Hamilton Camp - Wikipedia
   url: https://en.wikipedia.org/wiki/Hamilton_Camp
+- title: "Wikidata: Hamilton Camp"
+  url: https://www.wikidata.org/wiki/Q323503
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

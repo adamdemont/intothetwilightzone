@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1943-08-23'
 died: '2019'
+born_place: "Los Angeles, California"
+died_place: "Thousand Oaks, California"
 bio: >-
   Bobby Diamond played the young Pip, the version of the dying son his father Max Phillips (Jack Klugman) sees in
   a deserted amusement park, in "In Praise of Pip" (1963), the opening episode of the fifth season. He starred as
   the boy Joey on the 1950s family series Fury and had a recurring role on The Many Loves of Dobie Gillis; he later
   left acting and practised law.
 relevance: core
+ids:
+  wikidata: Q3938248
+  imdb: nm0224593
 sources:
 - title: Bobby Diamond - Wikipedia
   url: https://en.wikipedia.org/wiki/Bobby_Diamond
@@ -16,6 +21,10 @@ sources:
   url: https://www.hollywoodreporter.com/news/bobby-diamond-dead-fury-actor-was-75-1213438
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Bobby Diamond"
+  url: https://www.wikidata.org/wiki/Q3938248
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

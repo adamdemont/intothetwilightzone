@@ -3,14 +3,23 @@ roles:
 - actor
 born: '1919-01-10'
 died: '2006-07-05'
+born_place: "Oklahoma City, Oklahoma"
+died_place: "Spokane, Washington"
 bio: >-
   Amzie Strickland played the elderly Sally Shine in Disney's Tower of Terror (1997), the TV film built around the
   Twilight Zone Tower of Terror ride. A prolific character actress, she began in radio and appeared in hundreds
   of television episodes from the 1950s onward, including The Andy Griffith Show and Matlock.
 relevance: core
+ids:
+  wikidata: Q4749595
+  imdb: nm0834351
 sources:
 - title: Amzie Strickland - Wikipedia
   url: https://en.wikipedia.org/wiki/Amzie_Strickland
+- title: "Wikidata: Amzie Strickland"
+  url: https://www.wikidata.org/wiki/Q4749595
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,5 +1,6 @@
 name: Nigel Bennett
 born: '1949'
+born_place: "Wolverhampton, United Kingdom"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   make people remember their past lives. The English-born actor is best known as the vampire LaCroix on Forever
   Knight.
 relevance: core
+ids:
+  wikidata: Q715606
+  imdb: nm0000911
 sources:
 - title: Nigel Bennett - Wikipedia
   url: https://en.wikipedia.org/wiki/Nigel_Bennett
+- title: "Wikidata: Nigel Bennett"
+  url: https://www.wikidata.org/wiki/Q715606
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

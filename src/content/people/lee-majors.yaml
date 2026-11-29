@@ -2,17 +2,25 @@ name: Lee Majors
 roles:
 - actor
 born: '1939-04-23'
+born_place: "Wyandotte, Michigan"
 bio: >-
   Lee Majors guest-starred in "With This Ring, I Thee Kill!", an episode of The Sixth Sense (1972), the Universal
   psychic-investigator series later recut into the syndicated Night Gallery package. Majors had starred in The Big
   Valley and The Virginian, and became one of television's biggest stars as astronaut Steve Austin in The Six Million
   Dollar Man (1974-78) and as stuntman Colt Seavers in The Fall Guy.
 relevance: related
+ids:
+  wikidata: Q454088
+  imdb: nm0000516
 sources:
 - title: Lee Majors - Wikipedia
   url: https://en.wikipedia.org/wiki/Lee_Majors
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
+- title: "Wikidata: Lee Majors"
+  url: https://www.wikidata.org/wiki/Q454088
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

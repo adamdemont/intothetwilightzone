@@ -1,5 +1,6 @@
 name: Jason Priestley
 born: '1969-08-28'
+born_place: "Vancouver, Canada"
 roles:
 - actor
 - director
@@ -8,11 +9,18 @@ bio: >-
   an episode set behind the scenes of The Twilight Zone itself. The Canadian actor became a teen idol as Brandon
   Walsh on Beverly Hills, 90210, and later directed television and starred in Call Me Fitz and Private Eyes.
 relevance: core
+ids:
+  wikidata: Q311769
+  imdb: nm0000594
 sources:
 - title: Jason Priestley - Wikipedia
   url: https://en.wikipedia.org/wiki/Jason_Priestley
 - title: The Twilight Zone (2019) - Jason Priestley - TVmaze
   url: https://www.tvmaze.com/characters/629889/the-twilight-zone-jason-priestley
+- title: "Wikidata: Jason Priestley"
+  url: https://www.wikidata.org/wiki/Q311769
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

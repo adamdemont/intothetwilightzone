@@ -1,4 +1,8 @@
 name: Hedley Mattingly
+born: '1915-05-07'
+died: '1998-03-03'
+born_place: "London, United Kingdom"
+died_place: "Encino, California"
 roles:
 - actor
 bio: >-
@@ -6,9 +10,16 @@ bio: >-
   survivor of the Titanic who turns out to be adrift in time. The English actor played District Officer Hedley on
   Daktari and appeared in many American TV series of the 1960s.
 relevance: related
+ids:
+  wikidata: Q5697485
+  imdb: nm0560321
 sources:
 - title: Hedley Mattingly - Wikipedia
   url: https://en.wikipedia.org/wiki/Hedley_Mattingly
+- title: "Wikidata: Hedley Mattingly"
+  url: https://www.wikidata.org/wiki/Q5697485
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,5 +1,6 @@
 name: Joan Van Ark
 born: '1943-06-16'
+born_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   role she began on Dallas and played for 13 seasons on its spinoff Knots Landing. She earned a Tony nomination
   for The School for Wives and voiced Spider-Woman in the 1979 cartoon.
 relevance: related
+ids:
+  wikidata: Q272007
+  imdb: nm0005521
 sources:
 - title: Joan Van Ark - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Van_Ark
+- title: "Wikidata: Joan Van Ark"
+  url: https://www.wikidata.org/wiki/Q272007
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

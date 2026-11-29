@@ -3,15 +3,24 @@ roles:
 - actor
 born: '1907-09-21'
 died: '1984-07-23'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Lloyd Gough appeared in "Widow on the Evening Stage," an episode of Rod Serling's western The Loner (1965-66).
   Blacklisted in the early 1950s after refusing to testify to the House Un-American Activities Committee, he returned
   to screen work in the 1960s, notably as the newspaper reporter Mike Axford on The Green Hornet. He had earlier
   played Morino in Sunset Boulevard.
 relevance: related
+ids:
+  wikidata: Q3257528
+  imdb: nm0332221
 sources:
 - title: Lloyd Gough - Wikipedia
   url: https://en.wikipedia.org/wiki/Lloyd_Gough
+- title: "Wikidata: Lloyd Gough"
+  url: https://www.wikidata.org/wiki/Q3257528
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

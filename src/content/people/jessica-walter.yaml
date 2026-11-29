@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1941-01-31'
 died: '2021-03-24'
+born_place: "Brooklyn, New York"
+died_place: "Manhattan, New York"
 bio: >-
   Jessica Walter guest-starred in "The Heart That Wouldn't Stay Buried," an episode of The Sixth Sense (1972), the
   Universal psychic-investigator series whose episodes were later recut into the syndicated Night Gallery package
@@ -10,11 +12,18 @@ bio: >-
   Emmy for Amy Prentiss, and became beloved late in her career as Lucille Bluth on Arrested Development and Malory
   Archer on Archer.
 relevance: related
+ids:
+  wikidata: Q259468
+  imdb: nm0910055
 sources:
 - title: Jessica Walter - Wikipedia
   url: https://en.wikipedia.org/wiki/Jessica_Walter
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
+- title: "Wikidata: Jessica Walter"
+  url: https://www.wikidata.org/wiki/Q259468
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1907-03-19'
 died: '1985-04-23'
+born_place: "New York City, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Kent Smith appeared in two Night Gallery stories: "Deliveries in the Rear" (1972), about a surgeon who buys bodies
   from grave robbers, and "Whisper" (1973), with Sally Field. He is best remembered as the husband in Val Lewton's
   Cat People (1942) and its sequel, and played Edgar Scoville, an ally of the hero, in The Invaders.
 relevance: related
+ids:
+  wikidata: Q974947
+  imdb: nm0808949
 sources:
 - title: Kent Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Kent_Smith
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Kent Smith"
+  url: https://www.wikidata.org/wiki/Q974947
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

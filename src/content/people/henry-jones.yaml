@@ -1,6 +1,8 @@
 name: Henry Jones
 born: '1912-08-01'
 died: '1999-05-17'
+born_place: "New Jersey, United States"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   He won a Tony Award for Sunrise at Campobello. On screen he is remembered as the coroner in Vertigo and appeared
   in The Bad Seed and Butch Cassidy and the Sundance Kid; on television he was a regular on Phyllis and Mrs. Columbo.
 relevance: core
+ids:
+  wikidata: Q1375484
+  imdb: nm0428216
 sources:
 - title: Henry Jones (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Jones_(actor)
+- title: "Wikidata: Henry Jones (actor)"
+  url: https://www.wikidata.org/wiki/Q1375484
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

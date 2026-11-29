@@ -4,17 +4,26 @@ roles:
 - voice actor
 born: '1927-04-16'
 died: '2021-01-14'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Los Angeles, California"
 bio: >-
   Peter Mark Richman starred as Trooper Robert Franklin, who investigates strange sightings with a nervous New York
   fashion editor, in "The Fear" (1964), a fifth-season two-hander, and decades later voiced parts in the Twilight
   Zone Radio Dramas "Uncle Simon" and "He's Alive." A Method-trained stage actor, he played the lawyer Andrew Laird
   on Dynasty and appeared in hundreds of television episodes, and was also a painter and playwright.
 relevance: core
+ids:
+  wikidata: Q591205
+  imdb: nm0725052
 sources:
 - title: Peter Mark Richman - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Mark_Richman
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Peter Mark Richman"
+  url: https://www.wikidata.org/wiki/Q591205
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

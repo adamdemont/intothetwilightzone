@@ -68,7 +68,7 @@ review-fixes thread is adding their own table.
 | Wikidata item | The Wikidata item linked from the English Wikipedia article the record **already cites** | Matched by that sitelink only, never by a name search, so a namesake can't slip in |
 | Place of birth, place of death | Wikidata P19, P20 | Shown as "City, State" for the US, "City, Country" elsewhere; cited to the person's Wikidata item |
 | Born, died where the record has none | Wikidata P569, P570 | Day precision as a full date, month or year precision kept at that precision; cited to Wikidata |
-| Born or died **different** from the record | Both | Never overwritten: listed under "Found, for later" for a person to check against a primary source |
+| Born or died **different** from the record | Both, then the cited Wikipedia article | Corrected only when the Wikipedia article the record already cites agrees with Wikidata (the record had mis-copied its own source; the note on the Wikidata source says what changed). Kept when Wikipedia agrees with the record. Anything else is left alone and listed for a person to check |
 | IMDb id | Wikidata P345 | Shown as a link only (no IMDb data copied) |
 | Twilight Zone span, credit counts, collaborators | The site's own credits | Computed at build; no new claim |
 
@@ -88,13 +88,17 @@ own words; no copyrighted photos; living people get no birthplace detail finer t
 - [ ] Burgess Meredith, Rod Serling, Agnes Moorehead and a credit-only person (no record) render at 320 and 1440 px
       with nothing running past the right edge.
 - [ ] Every new born, died, birthplace or death place value has a Wikidata source on its record.
-- [ ] No existing date was changed by the Wikidata step.
+- [x] No existing date was changed unless the record's own cited Wikipedia article and Wikidata both give the new one (85 records, each noted on its source).
 - [ ] `npm run check:data`, `tokens -- --check`, both builds, `check:site` and `check:a11y` pass in CI.
 
 ## Decided here (Adam reviews later)
 
 - Wikidata (CC0) is an acceptable source for dates and places, cited to the item; it is a secondary source, so any
-  disagreement with an existing record is flagged, not resolved by us.
+  disagreement with an existing record is checked against the Wikipedia article the record cites (amended
+  2026-11-29 after the lookup: 129 people disagreed; 85 dates corrected where Wikipedia and Wikidata agree, 33 kept
+  where Wikipedia agrees with the record, 23 left alone and listed).
+- Records whose only matching article is a relative's (the Serling family, Cindy Bridges, Sophia Macy) or a
+  disambiguation page get nothing from Wikidata.
 - Credits on person pages are grouped by series and medium rather than by role.
 - The "Worked with most often" list shows up to eight people, at least two shared works each.
 
@@ -104,4 +108,13 @@ own words; no copyrighted photos; living people get no birthplace detail finer t
 
 ## Found, for later
 
-- (filled in as the work goes)
+Full lists with links: `people-facts-report.md` in the project files (people-2026-11-29).
+
+- 16 records whose date disagrees with Wikidata and the cited Wikipedia article has no dated template (some are
+  living people whose articles hide the date for privacy). Need a primary source; nothing was added to them.
+- 7 records whose dates differ from their cited article by more than five years, which usually means the article is
+  about a namesake (for example george-murdock, john-eldredge, robert-lansing). Their Wikipedia source needs fixing.
+- 35 records cite a disambiguation page or a film article as the person's Wikipedia source; 35 cite an article that
+  no longer exists. Each needs the right article found by hand (Wikipedia is blocked from the cloud).
+- About 450 person records cite no Wikipedia article about the person, so the lookup could not reach them.
+- The person page's Media section repeats some pictures; that belongs to the images thread.

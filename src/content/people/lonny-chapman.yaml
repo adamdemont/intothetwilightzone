@@ -1,6 +1,8 @@
 name: Lonny Chapman
 born: '1920-10-01'
-died: '2012-10-12'
+died: '2007-10-12'
+born_place: "Tulsa, Oklahoma"
+died_place: "North Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   and in The Loner episode "The Burden of the Badge." A stage-trained character actor, he appeared in Baby Doll,
   The Birds and The Reivers, and ran the Group Repertory Theatre in Los Angeles for decades.
 relevance: related
+ids:
+  wikidata: Q1699103
+  imdb: nm0152452
 sources:
 - title: Lonny Chapman - Wikipedia
   url: https://en.wikipedia.org/wiki/Lonny_Chapman
+- title: "Wikidata: Lonny Chapman"
+  url: https://www.wikidata.org/wiki/Q1699103
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2012-10-12 to 2007-10-12: Wikidata and the Wikipedia article (revision 1378818135) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

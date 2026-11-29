@@ -1,5 +1,6 @@
 name: Jake Busey
 born: '1971-06-15'
+born_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   known for Starship Troopers, The Frighteners, Contact and Enemy of the State, and later for Stranger Things and
   The Predator.
 relevance: core
+ids:
+  wikidata: Q708824
+  imdb: nm0000998
 sources:
 - title: Jake Busey - Wikipedia
   url: https://en.wikipedia.org/wiki/Jake_Busey
+- title: "Wikidata: Jake Busey"
+  url: https://www.wikidata.org/wiki/Q708824
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

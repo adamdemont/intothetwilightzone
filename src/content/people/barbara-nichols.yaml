@@ -1,14 +1,19 @@
 name: Barbara Nichols
 roles:
 - actor
-born: '1928-12-30'
+born: '1928-12-10'
 died: '1976-10-05'
+born_place: "Mineola, New York"
+died_place: "Hollywood, California"
 bio: >-
   Barbara Nichols starred in "Twenty-Two" (1961) as Liz Powell, the hospitalized dancer who keeps dreaming of a
   nurse inviting her down to the morgue, "Room for one more, honey." The episode, adapted by Serling from a story
   in Bennett Cerf's collection, was one of the season's videotaped shows. A former model and burlesque dancer, she
   specialised in brassy blonde roles in films such as Sweet Smell of Success, Pal Joey and The Pajama Game.
 relevance: core
+ids:
+  wikidata: Q467735
+  imdb: nm0629539
 sources:
 - title: Barbara Nichols - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Nichols
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Twenty_Two_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Barbara Nichols"
+  url: https://www.wikidata.org/wiki/Q467735
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1928-12-30 to 1928-12-10: Wikidata and the Wikipedia article (revision 1383886011) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

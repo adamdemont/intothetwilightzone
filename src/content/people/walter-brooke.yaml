@@ -1,4 +1,8 @@
 name: Walter Brooke
+born: '1914-10-23'
+died: '1986-08-20'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   he is best remembered as Mr. McGuire, the guest who tells Dustin Hoffman that the future is "plastics" in The
   Graduate (1967). On television he played District Attorney Frank Scanlon on The Green Hornet.
 relevance: core
+ids:
+  wikidata: Q3565697
+  imdb: nm0111754
 sources:
 - title: Walter Brooke - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Brooke
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/A_Short_Drink_from_a_Certain_Fountain
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Walter Brooke"
+  url: https://www.wikidata.org/wiki/Q3565697
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

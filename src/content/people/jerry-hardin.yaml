@@ -2,16 +2,24 @@ name: Jerry Hardin
 roles:
 - actor
 born: '1929-11-20'
+born_place: "Dallas, Texas"
 bio: >-
   Jerry Hardin appeared in "Profile in Silver" (1986), the 1980s-revival segment in which a time-traveling historian
   intervenes in the Kennedy assassination. A prolific character actor, he is best known as the informant Deep Throat
   on The X-Files and appeared in Tightrope and The Firm.
 relevance: core
+ids:
+  wikidata: Q2733992
+  imdb: nm0362222
 sources:
 - title: Jerry Hardin - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerry_Hardin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Jerry Hardin"
+  url: https://www.wikidata.org/wiki/Q2733992
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

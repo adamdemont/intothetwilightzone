@@ -3,6 +3,8 @@ roles:
 - director
 born: '1894-12-17'
 died: '1979-06-14'
+born_place: "San Francisco, California"
+died_place: "Arcadia, California"
 bio: >-
   David Butler directed "The Bard" (1963), the hour-long fourth-season comedy in which Jack Weston conjures William
   Shakespeare to write his television scripts, with Burt Reynolds parodying Marlon Brando. Butler was a veteran
@@ -10,11 +12,18 @@ bio: >-
   Eyes and The Little Colonel, Bob Hope and Bing Crosby's Road to Morocco, and Doris Day musicals including Calamity
   Jane (1953). He spent his last working years in television.
 relevance: core
+ids:
+  wikidata: Q983092
+  imdb: nm0124877
 sources:
 - title: David Butler (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Butler_(director)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: David Butler (director)"
+  url: https://www.wikidata.org/wiki/Q983092
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

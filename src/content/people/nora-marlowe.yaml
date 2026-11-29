@@ -1,18 +1,27 @@
 name: Nora Marlowe
 roles:
 - actor
-born: '1915-08-13'
+born: '1915-09-05'
 died: '1977-12-31'
+born_place: "Worcester, Massachusetts"
+died_place: "Los Angeles, California"
 bio: >-
   Nora Marlowe played Margaret Phillips, the housekeeper of an elderly invalid who receives mysterious phone calls
   in "Night Call" (1964), Richard Matheson's script directed by Jacques Tourneur. A radio and character actress,
   she later played Flossie Brimmer on The Waltons, Earl Hamner Jr.'s series.
 relevance: core
+ids:
+  wikidata: Q7050123
+  imdb: nm0549313
 sources:
 - title: Nora Marlowe - Wikipedia
   url: https://en.wikipedia.org/wiki/Nora_Marlowe
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Nora Marlowe"
+  url: https://www.wikidata.org/wiki/Q7050123
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1915-08-13 to 1915-09-05: Wikidata and the Wikipedia article (revision 1380362094) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

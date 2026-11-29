@@ -8,14 +8,23 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1950-06-03'
 died: '2015-11-04'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Screenwriter Melissa Mathison, who had just written E.T. the Extra-Terrestrial for Steven Spielberg,
   rewrote the script for his Kick the Can segment of Twilight Zone: The Movie and took screen credit under
   the pseudonym Josh Rogan, alongside George Clayton Johnson and Richard Matheson. Her other screenplays
   included The Black Stallion, The Indian in the Cupboard, Kundun and The BFG.
+ids:
+  wikidata: Q435696
+  imdb: nm0558953
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: Melissa Mathison - Wikipedia
   url: https://en.wikipedia.org/wiki/Melissa_Mathison
+- title: "Wikidata: Melissa Mathison"
+  url: https://www.wikidata.org/wiki/Q435696
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

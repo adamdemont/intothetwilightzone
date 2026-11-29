@@ -1,6 +1,8 @@
 name: Lurene Tuttle
 born: '1907-08-29'
 died: '1986-05-28'
+born_place: "Pleasant Lake, Indiana"
+died_place: "Encino, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   man who comes to fear every sound. A star of radio drama, she played Effie Perine opposite Howard Duff's Sam Spade
   and was a sought-after acting coach; on screen she appeared in Psycho and the sitcom Julia.
 relevance: core
+ids:
+  wikidata: Q456357
+  imdb: nm0878354
 sources:
 - title: Lurene Tuttle - Wikipedia
   url: https://en.wikipedia.org/wiki/Lurene_Tuttle
+- title: "Wikidata: Lurene Tuttle"
+  url: https://www.wikidata.org/wiki/Q456357
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

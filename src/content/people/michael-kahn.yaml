@@ -6,16 +6,24 @@ tz_credits:
   work: Kick the Can
   role: editor (Spielberg segment)
   ref: films/twilight-zone-the-movie
-born: '1935'
+born: '1930-12-08'
+born_place: "New York City, New York"
 bio: >-
   Michael Kahn edited Steven Spielberg's Kick the Can segment of Twilight Zone: The Movie (1983). He has edited
   nearly all of Spielberg's films since Close Encounters of the Third Kind and won Academy Awards for Raiders of
   the Lost Ark, Schindler's List and Saving Private Ryan.
+ids:
+  wikidata: Q692550
+  imdb: nm0434883
 sources:
 - title: 'Wikipedia: Michael Kahn (film editor)'
   url: https://en.wikipedia.org/wiki/Michael_Kahn_(film_editor)
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: Michael Kahn (film editor)"
+  url: https://www.wikidata.org/wiki/Q692550
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1935 to 1930-12-08: Wikidata and the Wikipedia article (revision 1388484044) agree. Read 2026-11-29."
 research_confidence: high
 relevance: core
 last_verified: '2026-11-20'

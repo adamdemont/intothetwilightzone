@@ -1,6 +1,8 @@
 name: Van Johnson
 born: '1916-08-25'
 died: '2008-12-12'
+born_place: "Newport, Rhode Island"
+died_place: "Nyack, New York"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   TV movie about an altitude-triggered bomb, which was blamed for real copycat extortion threats. An MGM star of
   the 1940s, he appeared in Thirty Seconds over Tokyo, Battleground and The Caine Mutiny.
 relevance: related
+ids:
+  wikidata: Q436638
+  imdb: nm0004496
 sources:
 - title: Van Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/Van_Johnson
 - title: The Doomsday Flight - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Doomsday_Flight
+- title: "Wikidata: Van Johnson"
+  url: https://www.wikidata.org/wiki/Q436638
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

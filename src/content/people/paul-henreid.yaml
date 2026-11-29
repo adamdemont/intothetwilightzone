@@ -4,17 +4,26 @@ roles:
 - actor
 born: '1908-01-10'
 died: '1992-03-29'
+born_place: "Trieste, Italy"
+died_place: "Santa Monica, California"
 bio: >-
   Paul Henreid directed two episodes of Rod Serling's western The Loner (1965-66), "One of the Wounded" and "The
   Ordeal of Bud Windom." Austrian-born, he became a Hollywood star in the 1940s as Victor Laszlo in Casablanca and
   as the man who lights two cigarettes in Now, Voyager. From the 1950s he worked mostly as a director, staging many
   episodes of Alfred Hitchcock Presents and the Bette Davis thriller Dead Ringer (1964).
 relevance: related
+ids:
+  wikidata: Q93467
+  imdb: nm0002134
 sources:
 - title: Paul Henreid - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Henreid
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Paul Henreid"
+  url: https://www.wikidata.org/wiki/Q93467
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1917-01-03'
 died: '1997-01-09'
+born_place: "Buffalo, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Jesse White was in the cast of Rod Serling's "The Time Element" (1958), the Desilu Playhouse play that led to
   The Twilight Zone, and later appeared in two original-series comedies: as the repairman in "Once Upon a Time,"
@@ -10,11 +12,18 @@ bio: >-
   Harvey (1950) and dozens of films, he became familiar to a generation as the lonely Maytag repairman in commercials
   from 1967 to 1988.
 relevance: core
+ids:
+  wikidata: Q507664
+  imdb: nm0924964
 sources:
 - title: Jesse White (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jesse_White_(actor)
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
+- title: "Wikidata: Jesse White (actor)"
+  url: https://www.wikidata.org/wiki/Q507664
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

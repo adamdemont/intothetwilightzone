@@ -3,16 +3,24 @@ roles:
 - actor
 - voice actor
 born: '1928-02-22'
+born_place: "Parkersburg, West Virginia"
 bio: >-
   Paul Dooley voiced a role in The Twilight Zone Radio Dramas adaptation of "The Mighty Casey," Rod Serling's baseball
   fantasy about a robot pitcher. He played the father in Breaking Away and Sixteen Candles, was a frequent member
   of Robert Altman's and Christopher Guest's ensembles, and voiced Sarge in Pixar's Cars.
 relevance: related
+ids:
+  wikidata: Q708097
+  imdb: nm0233209
 sources:
 - title: Paul Dooley - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Dooley
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Paul Dooley"
+  url: https://www.wikidata.org/wiki/Q708097
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

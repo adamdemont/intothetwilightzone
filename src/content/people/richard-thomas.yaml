@@ -1,5 +1,6 @@
 name: Richard Thomas
 born: '1951-06-13'
+born_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -9,11 +10,18 @@ bio: >-
   as a sin-eater. He later played Bill Denbrough in the miniseries It (1990) and the FBI agent Frank Gaad on The
   Americans, and has a long Broadway career.
 relevance: related
+ids:
+  wikidata: Q492238
+  imdb: nm0001796
 sources:
 - title: Richard Thomas (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Thomas_(actor)
 - title: The Waltons - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Waltons
+- title: "Wikidata: Richard Thomas (actor)"
+  url: https://www.wikidata.org/wiki/Q492238
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

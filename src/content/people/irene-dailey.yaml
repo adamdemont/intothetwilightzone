@@ -8,12 +8,17 @@ tz_credits:
   ref: 1959/mute
 born: '1920-09-12'
 died: '2008-09-24'
+born_place: "New York City, New York"
+died_place: "Santa Rosa, California"
 bio: >-
   Irene Dailey played Miss Frank, the schoolteacher whose harsh methods force the telepathic Ilse to speak, in "Mute"
   (1963). A New York stage actress and the sister of the song-and-dance star Dan Dailey, she worked mainly in theatre
   and television. Her best-known role was the meddling Liz Matthews on the soap opera Another World, which brought
   her a Daytime Emmy in 1979.
 relevance: core
+ids:
+  wikidata: Q6068983
+  imdb: nm0197320
 sources:
 - title: Irene Dailey - Wikipedia
   url: https://en.wikipedia.org/wiki/Irene_Dailey
@@ -21,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Mute_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Irene Dailey"
+  url: https://www.wikidata.org/wiki/Q6068983
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

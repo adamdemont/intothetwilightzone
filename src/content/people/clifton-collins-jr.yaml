@@ -2,16 +2,24 @@ name: Clifton Collins Jr.
 roles:
 - actor
 born: '1970-06-16'
+born_place: "Los Angeles, California"
 bio: >-
   Clifton Collins Jr. guest-starred in "Last Lap" (2002), an episode of the UPN revival. A grandson of character
   actor Pedro Gonzalez Gonzalez, he played Perry Smith in Capote, appeared in Traffic and Pacific Rim, and played
   Lawrence on Westworld.
 relevance: core
+ids:
+  wikidata: Q935167
+  imdb: nm0004286
 sources:
 - title: Clifton Collins Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Clifton_Collins_Jr.
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
+- title: "Wikidata: Clifton Collins Jr."
+  url: https://www.wikidata.org/wiki/Q935167
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

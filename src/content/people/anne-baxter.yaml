@@ -1,6 +1,8 @@
 name: Anne Baxter
 born: '1923-05-07'
 died: '1985-12-12'
+born_place: "Michigan City, Indiana"
+died_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   Award for The Razor's Edge, was nominated for All About Eve, and played Nefretiri in The Ten Commandments; on
   television she was Batman's Zelda and Olga and, at the end of her life, a lead on Hotel.
 relevance: related
+ids:
+  wikidata: Q228906
+  imdb: nm0000879
 sources:
 - title: Anne Baxter - Wikipedia
   url: https://en.wikipedia.org/wiki/Anne_Baxter
+- title: "Wikidata: Anne Baxter"
+  url: https://www.wikidata.org/wiki/Q228906
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

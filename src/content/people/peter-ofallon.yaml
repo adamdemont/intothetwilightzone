@@ -1,4 +1,5 @@
 name: Peter O'Fallon
+born_place: "Denver, Colorado"
 roles:
 - director
 - writer
@@ -6,9 +7,16 @@ bio: >-
   Peter O'Fallon directed two episodes of the 2002 Twilight Zone revival, "Dream Lover" and "One Night at Mercy."
   He directed the film Suicide Kings (1997) and many episodes of network television drama.
 relevance: core
+ids:
+  wikidata: Q7176168
+  imdb: nm0640964
 sources:
 - title: Peter O'Fallon - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_O%27Fallon
+- title: "Wikidata: Peter O'Fallon"
+  url: https://www.wikidata.org/wiki/Q7176168
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

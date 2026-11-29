@@ -12,6 +12,8 @@ tz_credits:
   ref: 1959/the-arrival
 born: '1923'
 died: '1981'
+born_place: "Dnipro, Ukraine"
+died_place: "Timberline Lodge, Oregon"
 bio: >-
   Ukrainian-born director Boris Sagal directed two original-series episodes, The Silence and The Arrival.
   He worked prolifically in television and also directed the film The Omega Man (1971), based on Richard
@@ -19,7 +21,14 @@ bio: >-
   World War III.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Boris_Sagal
+ids:
+  wikidata: Q893766
+  imdb: nm0755963
 sources:
 - title: Boris Sagal - Wikipedia
   url: https://en.wikipedia.org/wiki/Boris_Sagal
+- title: "Wikidata: Boris Sagal"
+  url: https://www.wikidata.org/wiki/Q893766
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

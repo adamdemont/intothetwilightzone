@@ -4,6 +4,7 @@ roles:
 - voice actor
 - writer
 born: '1953-04-24'
+born_place: "Woburn, Massachusetts"
 bio: >-
   Eric Bogosian starred in "Healer" (1985), the revival episode about a small-time thief who steals an ancient healing
   relic, and later voiced leads in two Twilight Zone Radio Dramas: Serling's "The Four of Us Are Dying" and Charles
@@ -11,11 +12,18 @@ bio: >-
   Stone film 1988) and solo shows such as Drinking in America. On screen he played Captain Danny Ross on Law & Order:
   Criminal Intent and appeared in Billions and Uncut Gems.
 relevance: core
+ids:
+  wikidata: Q352708
+  imdb: nm0091899
 sources:
 - title: Eric Bogosian - Wikipedia
   url: https://en.wikipedia.org/wiki/Eric_Bogosian
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Eric Bogosian"
+  url: https://www.wikidata.org/wiki/Q352708
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

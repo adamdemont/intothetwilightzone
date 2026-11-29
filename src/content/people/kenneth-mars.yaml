@@ -1,6 +1,8 @@
 name: Kenneth Mars
-born: '1935-04-14'
+born: '1935-04-04'
 died: '2011-02-12'
+born_place: "Chicago, Illinois"
+died_place: "Granada Hills, California"
 roles:
 - actor
 - voice actor
@@ -9,9 +11,16 @@ bio: >-
   Tooth Fairy. He played the Nazi playwright Franz Liebkind in The Producers and Inspector Kemp in Young Frankenstein,
   and voiced King Triton in The Little Mermaid.
 relevance: core
+ids:
+  wikidata: Q1356690
+  imdb: nm0550318
 sources:
 - title: Kenneth Mars - Wikipedia
   url: https://en.wikipedia.org/wiki/Kenneth_Mars
+- title: "Wikidata: Kenneth Mars"
+  url: https://www.wikidata.org/wiki/Q1356690
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1935-04-14 to 1935-04-04: Wikidata and the Wikipedia article (revision 1386239790) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

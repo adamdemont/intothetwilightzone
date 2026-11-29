@@ -5,17 +5,26 @@ roles:
 - narrator
 born: '1916-04-26'
 died: '1989-07-04'
+born_place: "Menomonee Falls, Wisconsin"
+died_place: "Los Angeles, California"
 bio: >-
   Vic Perrin appeared in "People Are Alike All Over" (1960), in which an astronaut finds the Martians have built
   him a zoo cage, and in "Ring-a-Ding Girl" (1963). He is best known as the Control Voice that opened every episode
   of The Outer Limits ("There is nothing wrong with your television set"), and did extensive radio, cartoon and
   dubbing work, including the voice of Nomad on Star Trek.
 relevance: core
+ids:
+  wikidata: Q3556847
+  imdb: nm0674775
 sources:
 - title: Vic Perrin - Wikipedia
   url: https://en.wikipedia.org/wiki/Vic_Perrin
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Vic Perrin"
+  url: https://www.wikidata.org/wiki/Q3556847
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

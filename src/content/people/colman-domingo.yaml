@@ -1,5 +1,6 @@
 name: Colman Domingo
 born: '1969-11-28'
+born_place: "Philadelphia, Pennsylvania"
 roles:
 - actor
 - writer
@@ -9,9 +10,16 @@ bio: >-
   for Sing Sing. He won an Emmy for Euphoria and is known for Fear the Walking Dead, Ma Rainey's Black Bottom and
   The Color Purple (2023). He is also a Tony-nominated stage actor and playwright.
 relevance: core
+ids:
+  wikidata: Q5147723
+  imdb: nm0231458
 sources:
 - title: Colman Domingo - Wikipedia
   url: https://en.wikipedia.org/wiki/Colman_Domingo
+- title: "Wikidata: Colman Domingo"
+  url: https://www.wikidata.org/wiki/Q5147723
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

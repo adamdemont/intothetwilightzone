@@ -1,6 +1,8 @@
 name: Susan Oliver
 born: '1932-02-13'
 died: '1990-05-10'
+born_place: "New York City, New York"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 - director
@@ -10,9 +12,16 @@ bio: >-
   as Vina, the green-skinned Orion illusion of the original pilot "The Cage." She was a regular on Peyton Place
   and later directed television. An accomplished pilot, she flew solo across the Atlantic in 1967.
 relevance: core
+ids:
+  wikidata: Q273180
+  imdb: nm0647010
 sources:
 - title: Susan Oliver - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Oliver
+- title: "Wikidata: Susan Oliver"
+  url: https://www.wikidata.org/wiki/Q273180
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

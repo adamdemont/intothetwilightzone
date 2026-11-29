@@ -3,14 +3,23 @@ roles:
 - director
 born: '1920-01-30'
 died: '2018-04-25'
+born_place: "London, United Kingdom"
+died_place: "Vancouver, Canada"
 bio: >-
   Michael Anderson directed Logan's Run (1976), MGM's film of the novel by William F. Nolan and Twilight Zone writer
   George Clayton Johnson. The English director made The Dam Busters, earned an Academy Award nomination for Around
   the World in 80 Days (1956), and directed 1984 (1956) and Orca.
 relevance: tangential
+ids:
+  wikidata: Q539685
+  imdb: nm0027183
 sources:
 - title: Michael Anderson (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Anderson_(director)
+- title: "Wikidata: Michael Anderson (director)"
+  url: https://www.wikidata.org/wiki/Q539685
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

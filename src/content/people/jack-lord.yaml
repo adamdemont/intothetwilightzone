@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1920-12-30'
 died: '1998-01-21'
+born_place: "Brooklyn, New York"
+died_place: "Honolulu, Hawaii"
 bio: >-
   Jack Lord appeared in two Rod Serling productions: "The Vespers," the second episode of Serling's western The
   Loner (1965), and the Serling-scripted TV movie The Doomsday Flight (1966), as the investigator trying to find
   a barometric bomb hidden aboard an airliner. He played Felix Leiter in the first James Bond film, Dr. No, and
   became a television icon as Steve McGarrett on Hawaii Five-O (1968-80).
 relevance: related
+ids:
+  wikidata: Q704473
+  imdb: nm0520437
 sources:
 - title: Jack Lord - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Lord
 - title: The Doomsday Flight - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Doomsday_Flight
+- title: "Wikidata: Jack Lord"
+  url: https://www.wikidata.org/wiki/Q704473
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

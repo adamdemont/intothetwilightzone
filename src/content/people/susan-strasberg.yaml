@@ -1,6 +1,8 @@
 name: Susan Strasberg
 born: '1938-05-22'
 died: '1999-01-21'
+born_place: "New York City, New York"
+died_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   The daughter of acting teacher Lee Strasberg, she originated the title role in The Diary of Anne Frank on Broadway
   and starred in Picnic and the Hammer thriller Taste of Fear.
 relevance: related
+ids:
+  wikidata: Q265706
+  imdb: nm0001782
 sources:
 - title: Susan Strasberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Strasberg
+- title: "Wikidata: Susan Strasberg"
+  url: https://www.wikidata.org/wiki/Q265706
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

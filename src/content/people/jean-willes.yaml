@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1923-04-15'
 died: '1989-01-03'
+born_place: "Los Angeles, California"
+died_place: "Van Nuys, California"
 bio: >-
   Jean Willes played one of the stranded bus passengers suspected of being a Martian in "Will the Real Martian Please
   Stand Up?" (1961). A character actress of the 1950s, she appeared in Invasion of the Body Snatchers (1956), From
   Here to Eternity and Ocean's 11 (1960), the heist film that grew from a story by Twilight Zone writer George Clayton
   Johnson.
 relevance: core
+ids:
+  wikidata: Q6171678
+  imdb: nm0929795
 sources:
 - title: Jean Willes - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_Willes
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Jean Willes"
+  url: https://www.wikidata.org/wiki/Q6171678
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

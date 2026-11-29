@@ -12,13 +12,22 @@ tz_credits:
   ref: 1959/cavender-is-coming
 born: '1913'
 died: '1993'
+born_place: "Los Angeles, California"
+died_place: "Temecula, California"
 bio: >-
   Christian Nyby, credited director of the 1951 science fiction classic The Thing from Another World and
   earlier the Oscar-nominated editor of Red River, directed two comic third-season Twilight Zone episodes:
   Showdown with Rance McGrew and Cavender Is Coming. He spent most of his later career directing television.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Christian_Nyby
+ids:
+  wikidata: Q366703
+  imdb: nm0638528
 sources:
 - title: Christian Nyby - Wikipedia
   url: https://en.wikipedia.org/wiki/Christian_Nyby
+- title: "Wikidata: Christian Nyby"
+  url: https://www.wikidata.org/wiki/Q366703
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

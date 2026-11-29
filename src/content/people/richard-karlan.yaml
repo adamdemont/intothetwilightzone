@@ -1,4 +1,8 @@
 name: Richard Karlan
+born: '1919-04-24'
+died: '2004-09-10'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -7,11 +11,18 @@ bio: >-
   Peter Falk. A character actor in film and television from the 1940s to the 1970s, he often played heavies and
   foreign officials in crime dramas and westerns.
 relevance: core
+ids:
+  wikidata: Q21283234
+  imdb: nm0439463
 sources:
 - title: Richard Karlan - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Karlan
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Richard Karlan"
+  url: https://www.wikidata.org/wiki/Q21283234
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

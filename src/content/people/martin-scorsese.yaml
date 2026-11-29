@@ -2,16 +2,24 @@ name: Martin Scorsese
 roles:
 - director
 born: '1942-11-17'
+born_place: "Queens, New York"
 bio: >-
   Martin Scorsese directed After Hours (1985) and Shutter Island (2010), two films critics have grouped among movies
   with a Twilight Zone flavor of nightmare logic and unreliable perception. One of the most celebrated American
   directors, he made Taxi Driver, Raging Bull and Goodfellas and won the Academy Award for The Departed.
 relevance: tangential
+ids:
+  wikidata: Q41148
+  imdb: nm0000217
 sources:
 - title: Martin Scorsese - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Scorsese
 - title: 10 Great Twilight Zone Style Movies - Flickering Myth
   url: https://www.flickeringmyth.com/10-great-twilight-zone-style-movies/
+- title: "Wikidata: Martin Scorsese"
+  url: https://www.wikidata.org/wiki/Q41148
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

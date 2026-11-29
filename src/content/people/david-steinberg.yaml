@@ -1,5 +1,6 @@
 name: David Steinberg
 born: '1942-08-09'
+born_place: "Winnipeg, Canada"
 roles:
 - director
 - actor
@@ -9,9 +10,16 @@ bio: >-
   Brothers Comedy Hour), he became a sitcom director of Seinfeld, Mad About You and Curb Your Enthusiasm and hosted
   Inside Comedy.
 relevance: core
+ids:
+  wikidata: Q3018825
+  imdb: nm0825731
 sources:
 - title: David Steinberg - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Steinberg
+- title: "Wikidata: David Steinberg"
+  url: https://www.wikidata.org/wiki/Q3018825
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

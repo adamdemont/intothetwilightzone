@@ -4,17 +4,26 @@ roles:
 - singer
 born: '1926-03-19'
 died: '2016-04-03'
+born_place: "Chicago, Illinois"
+died_place: "Los Angeles, California"
 bio: >-
   Bill Henderson appeared in "Night of the Meek" (1985), the revival's remake of Rod Serling's Christmas episode,
   with Richard Mulligan in Art Carney's old role as the department-store Santa. A jazz singer who recorded with
   Horace Silver ("Senor Blues"), Henderson moved into acting and appeared in films such as Clue, City Slickers and
   White Men Can't Jump.
 relevance: core
+ids:
+  wikidata: Q862184
+  imdb: nm0376347
 sources:
 - title: Bill Henderson (performer) - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Henderson_(performer)
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Bill Henderson (performer)"
+  url: https://www.wikidata.org/wiki/Q862184
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

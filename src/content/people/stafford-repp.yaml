@@ -1,6 +1,8 @@
 name: Stafford Repp
 born: '1918-04-26'
 died: '1974-11-05'
+born_place: "San Francisco, California"
+died_place: "Inglewood, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   as one of the townsmen who goad the gunman into visiting a dead outlaw's grave, and "Caesar and Me" (1964). A
   heavyset character actor, he is best remembered as Chief O'Hara on the 1966-68 Batman series and its feature film.
 relevance: core
+ids:
+  wikidata: Q3496348
+  imdb: nm0720106
 sources:
 - title: Stafford Repp - Wikipedia
   url: https://en.wikipedia.org/wiki/Stafford_Repp
+- title: "Wikidata: Stafford Repp"
+  url: https://www.wikidata.org/wiki/Q3496348
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,17 +2,25 @@ name: James Frain
 roles:
 - actor
 born: '1968-03-14'
+born_place: "Leeds, United Kingdom"
 bio: >-
   James Frain appeared in "Point of Origin" (2019), the first-season episode of the 2019 Twilight Zone in which
   a wealthy suburban mother (Ginnifer Goodwin) is detained by mysterious immigration agents. The English actor played
   Thomas Cromwell in The Tudors, the vampire Franklin Mott on True Blood, Theo Galavan on Gotham and Sarek on Star
   Trek: Discovery.
 relevance: core
+ids:
+  wikidata: Q535507
+  imdb: nm0289656
 sources:
 - title: James Frain - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Frain
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: James Frain"
+  url: https://www.wikidata.org/wiki/Q535507
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

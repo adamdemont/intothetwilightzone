@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1926-11-13'
 died: '2017-04-24'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Don Gordon starred as Salvadore Ross, the brutish man who discovers he can trade anything, including youth and
   character, in "The Self-Improvement of Salvadore Ross" (1964). A close friend of Steve McQueen, he appeared with
   him in Bullitt, Papillon and The Towering Inferno, and made memorable appearances in The Outer Limits.
 relevance: core
+ids:
+  wikidata: Q1649350
+  imdb: nm0330150
 sources:
 - title: Don Gordon (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Gordon_(actor)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Don Gordon (actor)"
+  url: https://www.wikidata.org/wiki/Q1649350
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

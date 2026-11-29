@@ -1,5 +1,6 @@
 name: Meg Foster
 born: '1948-05-10'
+born_place: "Reading, Pennsylvania"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   TV movie and appeared in They Live, The Osterman Weekend and Masters of the Universe, as Evil-Lyn. She later had
   recurring roles in Pretty Little Liars and Twin Peaks: The Return.
 relevance: core
+ids:
+  wikidata: Q261526
+  imdb: nm0001236
 sources:
 - title: Meg Foster - Wikipedia
   url: https://en.wikipedia.org/wiki/Meg_Foster
+- title: "Wikidata: Meg Foster"
+  url: https://www.wikidata.org/wiki/Q261526
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

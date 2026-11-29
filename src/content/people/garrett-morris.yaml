@@ -2,16 +2,24 @@ name: Garrett Morris
 roles:
 - actor
 born: '1937-02-01'
+born_place: "Morgan City, Louisiana"
 bio: >-
   Garrett Morris was one of the poker players in "Dealer's Choice" (1985), the revival episode in which a friendly
   card game turns out to include the Devil. An original Not Ready for Prime Time Player on Saturday Night Live (1975-80),
   he later appeared on The Jeff Foxworthy Show, Martin and 2 Broke Girls.
 relevance: core
+ids:
+  wikidata: Q2916869
+  imdb: nm0606541
 sources:
 - title: Garrett Morris - Wikipedia
   url: https://en.wikipedia.org/wiki/Garrett_Morris
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Garrett Morris"
+  url: https://www.wikidata.org/wiki/Q2916869
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

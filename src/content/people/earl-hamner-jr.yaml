@@ -39,6 +39,8 @@ tz_credits:
   ref: 1959/the-bewitchin-pool
 born: '1923-07-10'
 died: '2016-03-24'
+born_place: "Schuyler, Virginia"
+died_place: "Los Angeles, California"
 bio: >-
   Earl Hamner Jr. wrote eight episodes for the original Twilight Zone's last three seasons, often drawing
   on the rural Southern settings of his Virginia upbringing in stories such as The Hunt and Jess-Belle.
@@ -46,9 +48,16 @@ bio: >-
   outstanding drama series, and later created the prime-time soap Falcon Crest.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Earl_Hamner_Jr.
+ids:
+  wikidata: Q948870
+  imdb: nm0358839
 sources:
 - title: Earl Hamner Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Earl_Hamner_Jr.
+- title: "Wikidata: Earl Hamner Jr."
+  url: https://www.wikidata.org/wiki/Q948870
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Earl Hamner, Jr. interview, The Interviews: An Oral History of Television'

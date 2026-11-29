@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1917-11-13'
 died: '2006-05-30'
+born_place: "New Castle, Pennsylvania"
+died_place: "Brentwood, California"
 bio: >-
   Robert Sterling played Douglas Winter, the despairing newspaper editor who sells his soul to a strange linotype
   operator (Burgess Meredith), in "Printer's Devil" (1963), Charles Beaumont's adaptation of his own story. He played
   George Kerby on the television series Topper and starred in MGM's Show Boat (1951).
 relevance: core
+ids:
+  wikidata: Q327828
+  imdb: nm0827577
 sources:
 - title: Robert Sterling - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Sterling
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Robert Sterling"
+  url: https://www.wikidata.org/wiki/Q327828
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,6 +1,8 @@
 name: George Grizzard
 born: '1928-04-01'
 died: '2007-10-02'
+born_place: "Roanoke Rapids, North Carolina"
+died_place: "Manhattan, New York"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   He was a distinguished stage actor who created Nick in Who's Afraid of Virginia Woolf? and won a Tony for Edward
   Albee's Three Tall Women. He won an Emmy for the TV film The Oldest Living Graduate and appeared in Advise & Consent.
 relevance: core
+ids:
+  wikidata: Q249925
+  imdb: nm0342732
 sources:
 - title: George Grizzard - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Grizzard
+- title: "Wikidata: George Grizzard"
+  url: https://www.wikidata.org/wiki/Q249925
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

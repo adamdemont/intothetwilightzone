@@ -4,16 +4,25 @@ roles:
 - writer
 born: '1939-09-26'
 died: '2007-11-14'
+born_place: "Minneapolis, Minnesota"
+died_place: "Los Angeles, California"
 bio: >-
   Michael Blodgett played John Fearing, the hypnotized subject whose doctor can make him die and return, in "The
   Dead Man," a segment of Night Gallery's first episode (1970). He starred in Beyond the Valley of the Dolls, then
   left acting to write novels and screenplays such as Rent-a-Cop.
 relevance: related
+ids:
+  wikidata: Q6828698
+  imdb: nm0088793
 sources:
 - title: Michael Blodgett - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Blodgett
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Michael Blodgett"
+  url: https://www.wikidata.org/wiki/Q6828698
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

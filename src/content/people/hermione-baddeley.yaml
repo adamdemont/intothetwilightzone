@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1906-11-13'
 died: '1986-08-19'
+born_place: "Broseley, United Kingdom"
+died_place: "Los Angeles, California"
 bio: >-
   Hermione Baddeley appeared in "A Feast of Blood" (1972), a Night Gallery segment about a woman given a sinister
   fur brooch by a rejected suitor. The English actress was nominated for an Academy Award for a few minutes on screen
   in Room at the Top (1959), played the maid Ellen in Mary Poppins, and was Mrs. Naugatuck on Maude.
 relevance: related
+ids:
+  wikidata: Q443030
+  imdb: nm0045968
 sources:
 - title: Hermione Baddeley - Wikipedia
   url: https://en.wikipedia.org/wiki/Hermione_Baddeley
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Hermione Baddeley"
+  url: https://www.wikidata.org/wiki/Q443030
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

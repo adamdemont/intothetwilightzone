@@ -4,6 +4,8 @@ roles:
 - singer
 born: '1915-12-12'
 died: '1998-05-14'
+born_place: "Hoboken, New Jersey"
+died_place: "Los Angeles, California"
 bio: >-
   Frank Sinatra starred in two films with Twilight Zone writer connections: Ocean's 11 (1960), which grew from a
   story by George Clayton Johnson and Jack Golden Russell, and Assault on a Queen (1966), whose screenplay was written
@@ -11,11 +13,18 @@ bio: >-
   most popular singers of the twentieth century, he won the Academy Award for From Here to Eternity (1953) and starred
   in The Manchurian Candidate and The Man with the Golden Arm.
 relevance: related
+ids:
+  wikidata: Q40912
+  imdb: nm0000069
 sources:
 - title: Frank Sinatra - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_Sinatra
 - title: Assault on a Queen - Wikipedia
   url: https://en.wikipedia.org/wiki/Assault_on_a_Queen
+- title: "Wikidata: Frank Sinatra"
+  url: https://www.wikidata.org/wiki/Q40912
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

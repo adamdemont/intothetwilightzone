@@ -25,16 +25,25 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1907-11-16'
 died: '1997-09-09'
+born_place: "Cleveland, Ohio"
+died_place: "Malibu, California"
 bio: >-
   Burgess Meredith starred in four episodes of the original series, more than almost any other actor,
   including the near-sighted bookworm of Time Enough at Last and the condemned librarian of The Obsolete
   Man. For Twilight Zone: The Movie he stepped into Rod Serling's old role as the film's narrator. His
   long career ran from Broadway in the 1930s to the Penguin on Batman and Mickey in Rocky.
+ids:
+  wikidata: Q343633
+  imdb: nm0580565
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: Burgess Meredith - Wikipedia
   url: https://en.wikipedia.org/wiki/Burgess_Meredith
+- title: "Wikidata: Burgess Meredith"
+  url: https://www.wikidata.org/wiki/Q343633
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: Burgess Meredith, 1907-1997

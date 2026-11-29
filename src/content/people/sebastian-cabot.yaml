@@ -1,6 +1,8 @@
 name: Sebastian Cabot
 born: '1918-07-06'
 died: '1977-08-22'
+born_place: "London, United Kingdom"
+died_place: "British Columbia, Canada"
 roles:
 - actor
 - narrator
@@ -10,9 +12,16 @@ bio: >-
   as the gentleman's gentleman Mr. French on Family Affair. He narrated Disney's Winnie the Pooh featurettes and
   voiced Bagheera in The Jungle Book, and hosted the anthology Ghost Story (1972).
 relevance: core
+ids:
+  wikidata: Q1233327
+  imdb: nm0001982
 sources:
 - title: Sebastian Cabot (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Sebastian_Cabot_(actor)
+- title: "Wikidata: Sebastian Cabot (actor)"
+  url: https://www.wikidata.org/wiki/Q1233327
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

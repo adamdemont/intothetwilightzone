@@ -1,5 +1,6 @@
 name: Christopher Titus
-born: '1964-09-05'
+born: '1964-10-01'
+born_place: "Castro Valley, California"
 roles:
 - actor
 - writer
@@ -8,9 +9,16 @@ bio: >-
   built the Fox sitcom Titus (2000-2002) out of his own dysfunctional family history and starred in it. His stand-up
   specials include Norman Rockwell Is Bleeding.
 relevance: core
+ids:
+  wikidata: Q718870
+  imdb: nm0864541
 sources:
 - title: Christopher Titus - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Titus
+- title: "Wikidata: Christopher Titus"
+  url: https://www.wikidata.org/wiki/Q718870
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1964-09-05 to 1964-10-01: Wikidata and the Wikipedia article (revision 1383907688) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

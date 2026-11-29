@@ -1,14 +1,22 @@
 name: Joseph Kosinski
 born: '1974-05-03'
+born_place: "Marshalltown, Iowa"
 roles:
 - director
 bio: >-
   Joseph Kosinski entered talks in 2013 to direct Warner Bros.' planned Twilight Zone feature film, one of several
   directors attached to the long-developing project. He directed Tron: Legacy, Oblivion, Top Gun: Maverick and F1.
 relevance: core
+ids:
+  wikidata: Q2444076
+  imdb: nm2676052
 sources:
 - title: Joseph Kosinski - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Kosinski
+- title: "Wikidata: Joseph Kosinski"
+  url: https://www.wikidata.org/wiki/Q2444076
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

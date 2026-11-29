@@ -2,19 +2,28 @@ name: Fernando Lamas
 roles:
 - actor
 - director
-born: '1916-01-09'
+born: '1915-01-09'
 died: '1982-10-08'
+born_place: "Buenos Aires, Argentina"
+died_place: "Los Angeles, California"
 bio: >-
   Fernando Lamas appeared in "Hatred unto Death" (1973), one of the last Night Gallery segments, about a safari
   couple and a vengeful gorilla. The Argentine leading man starred in MGM musicals such as The Merry Widow (1952),
   directed episodes of television series, and inspired Billy Crystal's "You look marvelous" impression. He was the
   father of actor Lorenzo Lamas.
 relevance: related
+ids:
+  wikidata: Q1146217
+  imdb: nm0482881
 sources:
 - title: Fernando Lamas - Wikipedia
   url: https://en.wikipedia.org/wiki/Fernando_Lamas
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Fernando Lamas"
+  url: https://www.wikidata.org/wiki/Q1146217
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1916-01-09 to 1915-01-09: Wikidata and the Wikipedia article (revision 1388237198) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -17,6 +17,7 @@ tz_credits:
   role: writer/director
   ref: films/twilight-zone-the-movie
 born: '1950-08-03'
+born_place: "Chicago, Illinois"
 bio: >-
   John Landis co-produced Twilight Zone: The Movie with Steven Spielberg and wrote and directed both its
   prologue, with Dan Aykroyd and Albert Brooks, and its first segment, Time Out, about a bigot forced
@@ -25,9 +26,16 @@ bio: >-
   of child-labor law. Landis and four others were tried for manslaughter and acquitted in 1987; the tragedy
   changed safety practice across the industry. He is otherwise known for comedies such as Animal House
   and The Blues Brothers and for An American Werewolf in London.
+ids:
+  wikidata: Q51564
+  imdb: nm0000484
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: John Landis - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Landis
+- title: "Wikidata: John Landis"
+  url: https://www.wikidata.org/wiki/Q51564
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

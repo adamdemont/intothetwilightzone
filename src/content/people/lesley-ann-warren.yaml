@@ -1,5 +1,6 @@
 name: Lesley Ann Warren
 born: '1946-08-16'
+born_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   Night Gallery segment directed by Leonard Nimoy. She starred in Rodgers and Hammerstein's Cinderella (1965), joined
   Mission: Impossible, and was nominated for an Academy Award for Victor/Victoria.
 relevance: related
+ids:
+  wikidata: Q237214
+  imdb: nm0000690
 sources:
 - title: Lesley Ann Warren - Wikipedia
   url: https://en.wikipedia.org/wiki/Lesley_Ann_Warren
+- title: "Wikidata: Lesley Ann Warren"
+  url: https://www.wikidata.org/wiki/Q237214
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

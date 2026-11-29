@@ -4,17 +4,25 @@ roles:
 - producer
 - writer
 born: '1963-05-15'
+born_place: "Los Angeles, California"
 bio: >-
   Grant Heslov acted early in his career in "Time and Teresa Golowitz" (1987), the 1985 revival segment about a
   dying songwriter who makes a deal to relive a day of his youth. He became George Clooney's producing partner,
   co-wrote and produced Good Night, and Good Luck and won the Academy Award for Best Picture as a producer of Argo
   (2012).
 relevance: core
+ids:
+  wikidata: Q710180
+  imdb: nm0381416
 sources:
 - title: Grant Heslov - Wikipedia
   url: https://en.wikipedia.org/wiki/Grant_Heslov
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Grant Heslov"
+  url: https://www.wikidata.org/wiki/Q710180
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

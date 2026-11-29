@@ -1,6 +1,8 @@
 name: James Westerfield
 born: '1913-03-22'
 died: '1971-09-20'
+born_place: "New York City, New York"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   played by Burgess Meredith, is given superhuman strength by visiting Martians. A burly character actor, he was
   in On the Waterfront, The Shaggy Dog and True Grit.
 relevance: core
+ids:
+  wikidata: Q3161480
+  imdb: nm0922599
 sources:
 - title: James Westerfield - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Westerfield
+- title: "Wikidata: James Westerfield"
+  url: https://www.wikidata.org/wiki/Q3161480
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

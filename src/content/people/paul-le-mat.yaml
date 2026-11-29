@@ -2,16 +2,24 @@ name: Paul Le Mat
 roles:
 - actor
 born: '1945-09-22'
+born_place: "Rahway, New Jersey"
 bio: >-
   Paul Le Mat starred in "Appointment on Route 17" (1988), a third-season revival episode about a heart transplant
   recipient drawn to the life of his donor. He played the hot-rodder John Milner in American Graffiti (1973), winning
   a Golden Globe for new star of the year, and starred in Melvin and Howard (1980).
 relevance: core
+ids:
+  wikidata: Q2060901
+  imdb: nm0494432
 sources:
 - title: Paul Le Mat - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Le_Mat
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Paul Le Mat"
+  url: https://www.wikidata.org/wiki/Q2060901
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

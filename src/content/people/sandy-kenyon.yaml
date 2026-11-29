@@ -1,4 +1,8 @@
 name: Sandy Kenyon
+born: '1922-08-05'
+died: '2010-02-20'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +11,16 @@ bio: >-
   and "Valley of the Shadow" (1963). A versatile character actor, he worked steadily in television from the 1950s
   to the 1990s.
 relevance: core
+ids:
+  wikidata: Q2763760
+  imdb: nm0449017
 sources:
 - title: Sandy Kenyon - Wikipedia
   url: https://en.wikipedia.org/wiki/Sandy_Kenyon
+- title: "Wikidata: Sandy Kenyon"
+  url: https://www.wikidata.org/wiki/Q2763760
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

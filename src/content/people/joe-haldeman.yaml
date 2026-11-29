@@ -2,16 +2,24 @@ name: Joe Haldeman
 roles:
 - author
 born: '1943-06-09'
+born_place: "Oklahoma City, Oklahoma"
 bio: >-
   Joe Haldeman wrote the story "I of Newton," adapted by Alan Brennert for the 1985 revival segment in which a math
   professor (Ron Glass) accidentally summons the Devil (Sherman Hemsley) and must stump him to save his soul. A
   Vietnam veteran, Haldeman won Hugo and Nebula awards for The Forever War and was named an SFWA Grand Master.
 relevance: core
+ids:
+  wikidata: Q347461
+  imdb: nm0354807
 sources:
 - title: Joe Haldeman - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Haldeman
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Joe Haldeman"
+  url: https://www.wikidata.org/wiki/Q347461
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

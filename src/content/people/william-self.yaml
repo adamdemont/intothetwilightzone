@@ -8,6 +8,8 @@ tz_credits:
   role: CBS executive in charge
 born: '1921'
 died: '2010'
+born_place: "Dayton, Ohio"
+died_place: "Los Angeles, California"
 bio: >-
   Former actor William Self was a CBS programming executive in Hollywood when The Twilight Zone was developed,
   and he was involved in getting the 1959 pilot Where Is Everybody? made and recommended Buck Houghton
@@ -16,6 +18,9 @@ bio: >-
   history.
 links:
   wikipedia: https://en.wikipedia.org/wiki/William_Edwin_Self
+ids:
+  wikidata: Q8008495
+  imdb: nm0783116
 sources:
 - title: William Self - Television Academy Interviews
   url: https://interviews.televisionacademy.com/interviews/william-self
@@ -23,4 +28,8 @@ sources:
   url: https://en.wikipedia.org/wiki/Buck_Houghton
 - title: William Edwin Self - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Edwin_Self
+- title: "Wikidata: William Edwin Self"
+  url: https://www.wikidata.org/wiki/Q8008495
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

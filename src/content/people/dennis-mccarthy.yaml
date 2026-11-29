@@ -1,4 +1,6 @@
 name: Dennis McCarthy
+born: '1945-07-03'
+born_place: "Los Angeles, California"
 roles:
 - composer
 tz_credits:
@@ -12,6 +14,9 @@ bio: >-
   Dennis McCarthy wrote music for the 1985 Twilight Zone. He went on to score more Star Trek than any other composer,
   writing for The Next Generation, Deep Space Nine, Voyager and Enterprise, and composed the theme of Deep Space
   Nine.
+ids:
+  wikidata: Q1189355
+  imdb: nm0565103
 sources:
 - title: Intrada – The Twilight Zone (3CD) ISC 348
   url: https://store.intrada.com/s.nl/it.A/id.10063/.f
@@ -21,5 +26,9 @@ sources:
   url: https://en.wikipedia.org/wiki/Dennis_McCarthy_(composer)
 - title: 'Sci-Fi-Movies: The Twilight Zone (1985) credits'
   url: https://www.scifi-movies.com/en/credits/0000456/the-twilight-zone-1985/
+- title: "Wikidata: Dennis McCarthy (composer)"
+  url: https://www.wikidata.org/wiki/Q1189355
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 categories:
 - people/composers

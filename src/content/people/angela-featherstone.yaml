@@ -3,6 +3,7 @@ roles:
 - actor
 - writer
 born: '1965-04-03'
+born_place: "Hamilton, Canada"
 bio: >-
   Angela Featherstone is a Canadian actress, writer and curator from Hamilton, Ontario, who began as a fashion
   model. She played Kate Graham in the 2002 revival episode "Burned". She is known for Linda in The Wedding
@@ -11,12 +12,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Angela_Featherstone
 relevance: core
+ids:
+  wikidata: Q447036
+  imdb: nm0004911
 sources:
 - title: "Angela Featherstone - Wikipedia"
   url: https://en.wikipedia.org/wiki/Angela_Featherstone
   note: "Filmography lists The Twilight Zone (2003), Kate Graham, episode \"Burned\"."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Angela Featherstone"
+  url: https://www.wikidata.org/wiki/Q447036
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

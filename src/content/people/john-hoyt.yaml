@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1905-10-05'
 died: '1991-09-15'
+born_place: "Bronxville, New York"
+died_place: "Santa Cruz, California"
 bio: >-
   John Hoyt appeared twice in the original Twilight Zone: as Dr. Loren, the inventor whose household is run by lifelike
   robots, in "The Lateness of the Hour," and as one of the snowbound diner customers in "Will the Real Martian Please
@@ -10,11 +12,18 @@ bio: >-
   character actor, he played Decius Brutus in MGM's Julius Caesar (1953), Dr. Boyce in the original Star Trek pilot
   "The Cage," and the grandfather on the sitcom Gimme a Break!
 relevance: core
+ids:
+  wikidata: Q1700513
+  imdb: nm0398466
 sources:
 - title: John Hoyt - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Hoyt
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: John Hoyt"
+  url: https://www.wikidata.org/wiki/Q1700513
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

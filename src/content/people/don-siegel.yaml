@@ -12,15 +12,24 @@ tz_credits:
   ref: 1959/the-self-improvement-of-salvadore-ross
 born: '1912-10-26'
 died: '1991-04-20'
+born_place: "Chicago, Illinois"
+died_place: "Nipomo, California"
 bio: >-
   Don Siegel, director of Invasion of the Body Snatchers (1956), directed two fifth-season Twilight Zone
   episodes, Uncle Simon and The Self-Improvement of Salvadore Ross. He later formed a long partnership
   with Clint Eastwood, directing Coogan's Bluff, The Beguiled, Dirty Harry and Escape from Alcatraz.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Don_Siegel
+ids:
+  wikidata: Q358322
+  imdb: nm0796923
 sources:
 - title: Don Siegel - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Siegel
 - title: Season Five (1963-1964) - The Twilight Zone Vortex
   url: https://twilightzonevortex.blogspot.com/2021/03/season-five-1963-1964.html
+- title: "Wikidata: Don Siegel"
+  url: https://www.wikidata.org/wiki/Q358322
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

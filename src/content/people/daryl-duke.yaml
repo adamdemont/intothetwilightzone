@@ -2,17 +2,26 @@ name: Daryl Duke
 roles:
 - director
 born: '1929-03-08'
-died: '2006-11-21'
+died: '2006-10-21'
+born_place: "Vancouver, Canada"
+died_place: "West Vancouver, Canada"
 bio: >-
   Daryl Duke directed "The Last Laurel" (1971), a first-season Night Gallery segment about a paralyzed man who uses
   astral projection to try to kill his wife's lover. The Canadian director made the thriller The Silent Partner
   (1978) and the miniseries The Thorn Birds.
 relevance: related
+ids:
+  wikidata: Q3016658
+  imdb: nm0241174
 sources:
 - title: Daryl Duke - Wikipedia
   url: https://en.wikipedia.org/wiki/Daryl_Duke
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Daryl Duke"
+  url: https://www.wikidata.org/wiki/Q3016658
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2006-11-21 to 2006-10-21: Wikidata and the Wikipedia article (revision 1340823784) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

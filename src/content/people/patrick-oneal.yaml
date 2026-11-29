@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1927-09-26'
 died: '1994-09-09'
+born_place: "Ocala, Florida"
+died_place: "Manhattan, New York"
 bio: >-
   Patrick O'Neal played Harmon Gordon, the aging husband who takes a youth serum and regresses into an infant, in
   "A Short Drink from a Certain Fountain" (1963), and later starred in "A Fear of Spiders" (1971), a Night Gallery
@@ -10,11 +12,18 @@ bio: >-
   role of the defrocked minister Shannon in Tennessee Williams's The Night of the Iguana on Broadway and appeared
   in King Rat and The Way We Were.
 relevance: core
+ids:
+  wikidata: Q543762
+  imdb: nm0641929
 sources:
 - title: Patrick O'Neal (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patrick_O%27Neal_(actor)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Patrick O'Neal (actor)"
+  url: https://www.wikidata.org/wiki/Q543762
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

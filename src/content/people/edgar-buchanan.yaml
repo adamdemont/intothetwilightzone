@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/the-last-rites-of-jeff-myrtlebank
 born: '1903-03-20'
 died: '1979-04-04'
+born_place: "Humansville, Missouri"
+died_place: "Palm Desert, California"
 bio: >-
   Edgar Buchanan played Doc Bolton, the town doctor who pronounced Jeff Myrtlebank dead and cannot explain his return,
   in "The Last Rites of Jeff Myrtlebank" (1962). Trained as a dentist before turning to acting, he became one of
@@ -15,6 +17,9 @@ bio: >-
   he played Red Connors on Hopalong Cassidy and Uncle Joe Carson on Petticoat Junction, a role he also played on
   Green Acres and The Beverly Hillbillies.
 relevance: core
+ids:
+  wikidata: Q950397
+  imdb: nm0118000
 sources:
 - title: Edgar Buchanan - Wikipedia
   url: https://en.wikipedia.org/wiki/Edgar_Buchanan
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Last_Rites_of_Jeff_Myrtlebank
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Edgar Buchanan"
+  url: https://www.wikidata.org/wiki/Q950397
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

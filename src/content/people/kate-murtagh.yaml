@@ -1,4 +1,8 @@
 name: Kate Murtagh
+born: '1920-10-29'
+died: '2017-09-10'
+born_place: "Los Angeles, California"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   She is also widely recognised as the waitress holding a tray of orange juice on the cover of Supertramp's album
   Breakfast in America (1979).
 relevance: core
+ids:
+  wikidata: Q1735700
+  imdb: nm0615421
 sources:
 - title: Kate Murtagh - Wikipedia
   url: https://en.wikipedia.org/wiki/Kate_Murtagh
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Mr._Garrity_and_the_Graves
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Kate Murtagh"
+  url: https://www.wikidata.org/wiki/Q1735700
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

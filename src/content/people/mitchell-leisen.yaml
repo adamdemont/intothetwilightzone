@@ -16,6 +16,8 @@ tz_credits:
   ref: 1959/people-are-alike-all-over
 born: '1898-10-06'
 died: '1972-10-28'
+born_place: "Menominee, Michigan"
+died_place: "Woodland Hills, California"
 bio: >-
   Mitchell Leisen, a former costume and set designer for Cecil B. DeMille who became one of Paramount's
   top directors of the 1930s and 1940s, directed three first-season Twilight Zone episodes late in his
@@ -23,7 +25,14 @@ bio: >-
   include Midnight (1939) and Hold Back the Dawn (1941).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Mitchell_Leisen
+ids:
+  wikidata: Q276130
+  imdb: nm0500552
 sources:
 - title: Mitchell Leisen - Wikipedia
   url: https://en.wikipedia.org/wiki/Mitchell_Leisen
+- title: "Wikidata: Mitchell Leisen"
+  url: https://www.wikidata.org/wiki/Q276130
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -1,14 +1,22 @@
 name: Wood Harris
 born: '1969-10-17'
+born_place: "Chicago, Illinois"
 roles:
 - actor
 bio: >-
   Wood Harris appeared in "Another Life" (2003), an episode of the 2002 Twilight Zone revival. He is best known
   as drug kingpin Avon Barksdale on The Wire and for Remember the Titans and the Creed films.
 relevance: core
+ids:
+  wikidata: Q1321005
+  imdb: nm0365445
 sources:
 - title: Wood Harris - Wikipedia
   url: https://en.wikipedia.org/wiki/Wood_Harris
+- title: "Wikidata: Wood Harris"
+  url: https://www.wikidata.org/wiki/Q1321005
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

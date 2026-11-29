@@ -1,6 +1,8 @@
 name: David Wayne
 born: '1914-01-30'
 died: '1995-02-09'
+born_place: "Traverse City, Michigan"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   won the first Tony Award for a featured actor (Finian's Rainbow), originated Sakini in The Teahouse of the August
   Moon, and played the Mad Hatter on Batman and Digger Barnes on Dallas.
 relevance: core
+ids:
+  wikidata: Q1177111
+  imdb: nm0915536
 sources:
 - title: David Wayne - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Wayne
 - title: Escape Clause - Wikipedia
   url: https://en.wikipedia.org/wiki/Escape_Clause
+- title: "Wikidata: David Wayne"
+  url: https://www.wikidata.org/wiki/Q1177111
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

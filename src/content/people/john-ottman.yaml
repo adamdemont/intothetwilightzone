@@ -1,5 +1,6 @@
 name: John Ottman
 born: '1964-07-06'
+born_place: "San Diego, California"
 roles:
 - director
 - composer
@@ -9,9 +10,16 @@ bio: >-
   of "Nightmare at 20,000 Feet." Best known as Bryan Singer's longtime editor and composer, he edited and scored
   The Usual Suspects and X2, and won the Academy Award for editing Bohemian Rhapsody.
 relevance: tangential
+ids:
+  wikidata: Q956822
+  imdb: nm0653211
 sources:
 - title: John Ottman - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Ottman
+- title: "Wikidata: John Ottman"
+  url: https://www.wikidata.org/wiki/Q956822
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

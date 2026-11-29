@@ -2,17 +2,26 @@ name: Eric Christmas
 roles:
 - actor
 born: '1916-03-19'
-died: '2000-07-14'
+died: '2000-07-22'
+born_place: "London, United Kingdom"
+died_place: "Camarillo, California"
 bio: >-
   Eric Christmas appeared in "House - with Ghost" (1971), a Night Gallery comedy about a philanderer who buys an
   English country house in hopes its ghost will scare off his wife. The English-born character actor was the priest
   in Harold and Maude and appeared in the Porky's films.
 relevance: related
+ids:
+  wikidata: Q3056247
+  imdb: nm0160452
 sources:
 - title: Eric Christmas - Wikipedia
   url: https://en.wikipedia.org/wiki/Eric_Christmas
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Eric Christmas"
+  url: https://www.wikidata.org/wiki/Q3056247
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2000-07-14 to 2000-07-22: Wikidata and the Wikipedia article (revision 1368008358) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

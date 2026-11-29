@@ -3,16 +3,24 @@ roles:
 - actor
 - singer
 born: '1942-06-24'
+born_place: "Los Angeles, California"
 bio: >-
   Michele Lee played Joan, the young wife whose husband's elderly Aunt Ada turns out to be a witch seeking a new
   body, in Night Gallery's "Since Aunt Ada Came to Stay" (1971). A Tony nominee for Seesaw, she co- starred in The
   Love Bug and is best known as Karen Fairgate MacKenzie throughout the run of Knots Landing.
 relevance: related
+ids:
+  wikidata: Q269106
+  imdb: nm0497891
 sources:
 - title: Michele Lee - Wikipedia
   url: https://en.wikipedia.org/wiki/Michele_Lee
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Michele Lee"
+  url: https://www.wikidata.org/wiki/Q269106
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,17 +3,26 @@ roles:
 - director
 born: '1916-12-08'
 died: '2006-03-25'
+born_place: "Brooklyn, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Richard Fleischer directed Fantastic Voyage (1966), the 20th Century Fox film about a miniaturized crew sent through
   a human body, made from a story by Jerome Bixby, who wrote the story behind the Twilight Zone classic "It's a
   Good Life," and Otto Klement. The son of animator Max Fleischer, he directed 20,000 Leagues Under the Sea (1954),
   Compulsion, The Vikings, The Boston Strangler and Soylent Green (1973).
 relevance: related
+ids:
+  wikidata: Q262735
+  imdb: nm0281507
 sources:
 - title: Richard Fleischer - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Fleischer
 - title: Fantastic Voyage - Wikipedia
   url: https://en.wikipedia.org/wiki/Fantastic_Voyage
+- title: "Wikidata: Richard Fleischer"
+  url: https://www.wikidata.org/wiki/Q262735
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

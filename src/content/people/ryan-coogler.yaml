@@ -4,14 +4,22 @@ roles:
 - writer
 - inspired creator
 born: '1986-05-23'
+born_place: "Oakland, California"
 bio: >-
   Ryan Coogler wrote and directed Sinners (2025), about twin brothers who open a juke joint in 1930s Mississippi
   and face a vampiric threat; several outlets traced a key inspiration to a Twilight Zone episode. He made his name
   with Fruitvale Station (2013) and directed Creed and Black Panther and its sequel.
 relevance: tangential
+ids:
+  wikidata: Q7383978
+  imdb: nm3363032
 sources:
 - title: Ryan Coogler - Wikipedia
   url: https://en.wikipedia.org/wiki/Ryan_Coogler
+- title: "Wikidata: Ryan Coogler"
+  url: https://www.wikidata.org/wiki/Q7383978
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

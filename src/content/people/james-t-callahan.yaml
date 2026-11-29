@@ -1,4 +1,8 @@
 name: James T. Callahan
+born: '1930-10-04'
+died: '2007-08-03'
+born_place: "Grand Rapids, Michigan"
+died_place: "Fallbrook, California"
 roles:
 - actor
 tz_credits:
@@ -11,6 +15,9 @@ bio: >-
   is unhealthy, in "Ninety Years Without Slumbering" (1963). He went on to a long television career in series and
   guest roles. He is best known as Walter Powell, the grandfather in the household on the sitcom Charles in Charge.
 relevance: core
+ids:
+  wikidata: Q15486579
+  imdb: nm0130210
 sources:
 - title: James Callahan (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Callahan_(actor)
@@ -18,6 +25,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Ninety_Years_Without_Slumbering
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: James Callahan (actor)"
+  url: https://www.wikidata.org/wiki/Q15486579
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

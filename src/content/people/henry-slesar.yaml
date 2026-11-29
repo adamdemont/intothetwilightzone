@@ -16,6 +16,8 @@ tz_credits:
   ref: 1985/examination-day
 born: '1927-06-12'
 died: '2002-04-02'
+born_place: "Brooklyn, New York"
+died_place: "New York City, New York"
 bio: >-
   Prolific mystery and suspense writer Henry Slesar supplied the source stories for two fifth-season Twilight
   Zone episodes, The Old Man in the Cave and The Self-Improvement of Salvadore Ross, both scripted by
@@ -23,7 +25,14 @@ bio: >-
   of Alfred Hitchcock Presents and won an Emmy as head writer of the soap opera The Edge of Night.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Henry_Slesar
+ids:
+  wikidata: Q94280
+  imdb: nm0805748
 sources:
 - title: Henry Slesar - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Slesar
+- title: "Wikidata: Henry Slesar"
+  url: https://www.wikidata.org/wiki/Q94280
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

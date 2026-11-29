@@ -43,6 +43,8 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1926-02-20'
 died: '2013-06-23'
+born_place: "Allendale, New Jersey"
+died_place: "Los Angeles, California"
 bio: >-
   Richard Matheson wrote 16 episodes of the original Twilight Zone, among them Nightmare at 20,000 Feet,
   Steel, Little Girl Lost and The Invaders, and he wrote or co-wrote the screenplays for the Kick the
@@ -53,11 +55,18 @@ bio: >-
   Shrinking Man and Hell House and the writer of Spielberg's Duel.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Richard_Matheson
+ids:
+  wikidata: Q325130
+  imdb: nm0558577
 sources:
 - title: Richard Matheson - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Matheson
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
+- title: "Wikidata: Richard Matheson"
+  url: https://www.wikidata.org/wiki/Q325130
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Richard Matheson interview, The Interviews: An Oral History of Television'

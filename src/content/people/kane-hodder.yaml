@@ -3,17 +3,25 @@ roles:
 - actor
 - stunt performer
 born: '1955-04-08'
+born_place: "Auburn, California"
 bio: >-
   Kane Hodder is credited in "Gramma" (1986), Harlan Ellison's adaptation of Stephen King's story about a boy left
   alone with his monstrous grandmother, a segment directed by Bradford May. A veteran stunt performer, he became
   the horror genre's most frequent Jason Voorhees, playing him in four Friday the 13th films, and later played Victor
   Crowley in the Hatchet series.
 relevance: core
+ids:
+  wikidata: Q465134
+  imdb: nm0387987
 sources:
 - title: Kane Hodder - Wikipedia
   url: https://en.wikipedia.org/wiki/Kane_Hodder
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Kane Hodder"
+  url: https://www.wikidata.org/wiki/Q465134
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

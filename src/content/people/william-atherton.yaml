@@ -1,5 +1,6 @@
 name: William Atherton
 born: '1947-07-30'
+born_place: "Orange, Connecticut"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   in Ghostbusters and the reporter Richard Thornburg in Die Hard; he also starred in The Sugarland Express and The
   Day of the Locust.
 relevance: core
+ids:
+  wikidata: Q495487
+  imdb: nm0040472
 sources:
 - title: William Atherton - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Atherton
+- title: "Wikidata: William Atherton"
+  url: https://www.wikidata.org/wiki/Q495487
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

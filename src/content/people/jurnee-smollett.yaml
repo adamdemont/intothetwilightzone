@@ -1,5 +1,6 @@
 name: Jurnee Smollett
 born: '1986-10-01'
+born_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   star after a stranger gives her a coin. She first won notice as a child in Eve's Bayou, and starred in Friday
   Night Lights, Birds of Prey and Lovecraft Country.
 relevance: core
+ids:
+  wikidata: Q2350967
+  imdb: nm0810619
 sources:
 - title: Jurnee Smollett - Wikipedia
   url: https://en.wikipedia.org/wiki/Jurnee_Smollett
+- title: "Wikidata: Jurnee Smollett"
+  url: https://www.wikidata.org/wiki/Q2350967
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

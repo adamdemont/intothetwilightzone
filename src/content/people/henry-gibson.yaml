@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1935-09-21'
 died: '2009-09-14'
+born_place: "Germantown, Pennsylvania"
+died_place: "Malibu, California"
 bio: >-
   Henry Gibson appeared in "Welcome to Winfield" (1986), the 1985 revival's comedy about the Angel of Death chasing
   a dying man who has hidden in a small western town. He became famous reciting his deadpan poems on Rowan & Martin's
   Laugh-In, earned a Golden Globe nomination as the country singer Haven Hamilton in Nashville, led the Illinois
   Nazis in The Blues Brothers, and voiced Wilbur in Charlotte's Web (1973).
 relevance: core
+ids:
+  wikidata: Q225657
+  imdb: nm0002099
 sources:
 - title: Henry Gibson - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Gibson
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Henry Gibson"
+  url: https://www.wikidata.org/wiki/Q225657
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1908-12-13'
 died: '1971-07-23'
+born_place: "Walters, Oklahoma"
+died_place: "Hollywood, California"
 bio: >-
   Van Heflin starred as Fred Staples, the young engineer brought into a cutthroat corporation, in the 1956 film
   of Rod Serling's Patterns, and led Serling's Playhouse 90 drama "The Rank and File" (1959) as a union man corrupted
   by power. He won the Academy Award for Johnny Eager (1942) and is remembered as the homesteader in Shane and in
   3:10 to Yuma.
 relevance: related
+ids:
+  wikidata: Q350678
+  imdb: nm0001336
 sources:
 - title: Van Heflin - Wikipedia
   url: https://en.wikipedia.org/wiki/Van_Heflin
 - title: Patterns (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patterns_(film)
+- title: "Wikidata: Van Heflin"
+  url: https://www.wikidata.org/wiki/Q350678
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

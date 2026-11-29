@@ -4,17 +4,26 @@ roles:
 - singer
 born: '1901-07-28'
 died: '1986-07-03'
+born_place: "Island Pond, Vermont"
+died_place: "North Hollywood, California"
 bio: >-
   Rudy Vallée appeared with Robert Morse in "Marmalade Wine" (1971), the Night Gallery segment written and directed
   by Jerrold Freedman from Joan Aiken's story about a man who claims to see the future. One of the first crooners
   and radio stars of the 1920s and 1930s, he later won new fame as the company president J. B. Biggley in How to
   Succeed in Business Without Really Trying on stage and film.
 relevance: related
+ids:
+  wikidata: Q973228
+  imdb: nm0884964
 sources:
 - title: Rudy Vallée - Wikipedia
   url: https://en.wikipedia.org/wiki/Rudy_Vallée
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Rudy Vallée"
+  url: https://www.wikidata.org/wiki/Q973228
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

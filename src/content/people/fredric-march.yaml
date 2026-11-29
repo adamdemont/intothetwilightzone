@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1897-08-31'
 died: '1975-04-14'
+born_place: "Racine, Wisconsin"
+died_place: "Los Angeles, California"
 bio: >-
   Fredric March played President Jordan Lyman, who uncovers a military coup plot, in Seven Days in May (1964), the
   political thriller Rod Serling adapted from the Knebel-Bailey novel for director John Frankenheimer. March won
   two Academy Awards, for Dr. Jekyll and Mr. Hyde and The Best Years of Our Lives, and two Tonys.
 relevance: related
+ids:
+  wikidata: Q181819
+  imdb: nm0545298
 sources:
 - title: Fredric March - Wikipedia
   url: https://en.wikipedia.org/wiki/Fredric_March
 - title: Seven Days in May - Wikipedia
   url: https://en.wikipedia.org/wiki/Seven_Days_in_May
+- title: "Wikidata: Fredric March"
+  url: https://www.wikidata.org/wiki/Q181819
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

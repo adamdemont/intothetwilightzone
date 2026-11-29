@@ -1,5 +1,8 @@
 name: Alf Humphreys
 died: 2018-01
+born: '1953-08-09'
+born_place: "Haileybury, Canada"
+died_place: "Stratford, Canada"
 roles:
 - actor
 bio: >-
@@ -8,6 +11,9 @@ bio: >-
   slasher film My Bloody Valentine (1981). He worked steadily in Canadian film and television, much of it in productions
   shot in Ontario. He died in January 2018.
 relevance: core
+ids:
+  wikidata: Q2834731
+  imdb: nm0401969
 sources:
 - title: Alf Humphreys - Wikipedia
   url: https://en.wikipedia.org/wiki/Alf_Humphreys
@@ -15,6 +21,10 @@ sources:
   url: https://www.baytoday.ca/local-news/local-actor-alf-humphreys-passes-827765
 - title: 'R.I.P.: My Bloody Valentine''s Alf Humphreys has passed away - JoBlo'
   url: https://www.joblo.com/r-i-p-my-bloody-valentine-s-alf-humphreys-has-passed-away-133/
+- title: "Wikidata: Alf Humphreys"
+  url: https://www.wikidata.org/wiki/Q2834731
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

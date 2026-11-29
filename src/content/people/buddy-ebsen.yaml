@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1908-04-02'
 died: '2003-07-06'
+born_place: "Belleville, Illinois"
+died_place: "Torrance, California"
 bio: >-
   Buddy Ebsen played Jimbo Cobb, the diner cook whose telekinetic power his greedy partner uses to gamble, in "The
   Prime Mover" (1961), and returned to Serling's world in the Night Gallery segment "The Waiting Room" (1972). A
@@ -10,11 +12,18 @@ bio: >-
   made him ill, he became a television star as Jed Clampett on The Beverly Hillbillies and as the detective Barnaby
   Jones.
 relevance: core
+ids:
+  wikidata: Q1001214
+  imdb: nm0001171
 sources:
 - title: Buddy Ebsen - Wikipedia
   url: https://en.wikipedia.org/wiki/Buddy_Ebsen
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Buddy Ebsen"
+  url: https://www.wikidata.org/wiki/Q1001214
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

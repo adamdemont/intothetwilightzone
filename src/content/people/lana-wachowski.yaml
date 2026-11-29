@@ -3,14 +3,22 @@ roles:
 - director
 - writer
 born: '1965-06-21'
+born_place: "Chicago, Illinois"
 bio: >-
   Lana Wachowski co-wrote and co-directed The Matrix (1999) with her sister Lilly, a film critics often grouped
   with the Twilight Zone-style false-reality stories of its era. The Wachowskis also made Bound, the Matrix sequels,
   Cloud Atlas and the series Sense8, and Lana directed The Matrix Resurrections (2021).
 relevance: tangential
+ids:
+  wikidata: Q9545711
+  imdb: nm0905154
 sources:
 - title: Lana Wachowski - Wikipedia
   url: https://en.wikipedia.org/wiki/Lana_Wachowski
+- title: "Wikidata: Lana Wachowski"
+  url: https://www.wikidata.org/wiki/Q9545711
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:
