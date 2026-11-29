@@ -1,6 +1,8 @@
 name: William Demarest
 born: '1892-02-27'
 died: '1983-12-28'
+born_place: "Saint Paul, Minnesota"
+died_place: "Palm Springs, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   "What's in the Box" (1964). A veteran of Preston Sturges comedies, he was nominated for an Oscar for The Jolson
   Story and played Uncle Charley on My Three Sons.
 relevance: core
+ids:
+  wikidata: Q1395104
+  imdb: nm0218131
 sources:
 - title: William Demarest - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Demarest
+- title: "Wikidata: William Demarest"
+  url: https://www.wikidata.org/wiki/Q1395104
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

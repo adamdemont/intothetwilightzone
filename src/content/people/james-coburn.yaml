@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1928-08-31'
 died: '2002-11-18'
+born_place: "Laurel, Nebraska"
+died_place: "Beverly Hills, California"
 bio: >-
   James Coburn played Major French, the soldier who leads post-nuclear survivors to defy the computer that has kept
   them alive, in "The Old Man in the Cave" (1963). He starred in The Magnificent Seven, Our Man Flint and Pat Garrett
   and Billy the Kid, and won the Academy Award for Best Supporting Actor for Affliction (1998).
 relevance: core
+ids:
+  wikidata: Q4227
+  imdb: nm0000336
 sources:
 - title: James Coburn - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Coburn
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: James Coburn"
+  url: https://www.wikidata.org/wiki/Q4227
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

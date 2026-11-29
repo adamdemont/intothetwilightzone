@@ -1,6 +1,8 @@
 name: Claudia Bryar
 born: '1918'
 died: '2011'
+born_place: "Guymon, Oklahoma"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   speech. A character actress in film and television from the 1950s, she is best known as Mrs. Spool in Psycho II
   (1983). She was married to actor Paul Bryar, who appeared in Serling's The Time Element.
 relevance: core
+ids:
+  wikidata: Q1097356
+  imdb: nm0117267
 sources:
 - title: Claudia Bryar - Wikipedia
   url: https://en.wikipedia.org/wiki/Claudia_Bryar
+- title: "Wikidata: Claudia Bryar"
+  url: https://www.wikidata.org/wiki/Q1097356
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

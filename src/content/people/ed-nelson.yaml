@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1928-12-21'
 died: '2014-08-09'
+born_place: "New Orleans, Louisiana"
+died_place: "Greensboro, North Carolina"
 bio: >-
   Ed Nelson starred as Philip Redfield, a reporter who stumbles into a small town guarding a secret matter-transmission
   technology, in "Valley of the Shadow" (1963), and appeared in the Night Gallery segment "Little Girl Lost" (1972).
   After many roles in Roger Corman's low-budget films of the 1950s, he became a television star as Dr. Michael Rossi
   on Peyton Place (1964-69).
 relevance: core
+ids:
+  wikidata: Q543693
+  imdb: nm0625343
 sources:
 - title: Ed Nelson - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Nelson
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Ed Nelson"
+  url: https://www.wikidata.org/wiki/Q543693
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

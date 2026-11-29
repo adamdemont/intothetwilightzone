@@ -1,6 +1,8 @@
 name: Robert Morse
 born: '1931-05-18'
 died: '2022-04-20'
+born_place: "Newton, Massachusetts"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   for playing Truman Capote in Tru, which also brought him an Emmy. Late in his career he played Bert Cooper on
   Mad Men.
 relevance: core
+ids:
+  wikidata: Q218122
+  imdb: nm0607666
 sources:
 - title: Robert Morse - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Morse
+- title: "Wikidata: Robert Morse"
+  url: https://www.wikidata.org/wiki/Q218122
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Cornel Wilde
 born: '1912-10-13'
 died: '1989-10-16'
+born_place: "Prievidza, Slovakia"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - director
@@ -9,9 +11,16 @@ bio: >-
   ask where his cadavers come from. Oscar-nominated for playing Chopin in A Song to Remember, he also starred in
   Leave Her to Heaven and directed and starred in The Naked Prey.
 relevance: related
+ids:
+  wikidata: Q727740
+  imdb: nm0664273
 sources:
 - title: Cornel Wilde - Wikipedia
   url: https://en.wikipedia.org/wiki/Cornel_Wilde
+- title: "Wikidata: Cornel Wilde"
+  url: https://www.wikidata.org/wiki/Q727740
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

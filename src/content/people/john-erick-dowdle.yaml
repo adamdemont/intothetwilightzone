@@ -1,5 +1,6 @@
 name: John Erick Dowdle
 born: '1973'
+born_place: "Saint Paul, Minnesota"
 roles:
 - director
 - writer
@@ -8,9 +9,16 @@ bio: >-
   stalled elevator, often listed among films in the Twilight Zone vein. He works with his brother Drew Dowdle, with
   whom he made the found-footage horror films Quarantine and As Above, So Below and the thriller No Escape.
 relevance: tangential
+ids:
+  wikidata: Q3181441
+  imdb: nm0235719
 sources:
 - title: John Erick Dowdle - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Erick_Dowdle
+- title: "Wikidata: John Erick Dowdle"
+  url: https://www.wikidata.org/wiki/Q3181441
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

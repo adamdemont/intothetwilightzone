@@ -1,5 +1,6 @@
 name: Beau Bridges
 born: '1941-12-09'
+born_place: "Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +9,18 @@ bio: >-
   for Without Warning: The James Brady Story and The Second Civil War and starred in The Fabulous Baker Boys and
   Stargate SG-1.
 relevance: related
+ids:
+  wikidata: Q309640
+  imdb: nm0000977
 sources:
 - title: Beau Bridges - Wikipedia
   url: https://en.wikipedia.org/wiki/Beau_Bridges
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Beau Bridges"
+  url: https://www.wikidata.org/wiki/Q309640
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

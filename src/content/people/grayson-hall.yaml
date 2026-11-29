@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1922-09-18'
 died: '1985-08-07'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "New York City, New York"
 bio: >-
   Grayson Hall appeared in "Certain Shadows on the Wall" (1970), the Night Gallery segment in which a murdered woman's
   shadow remains on the wall of the house, alongside Agnes Moorehead and Louis Hayward. She earned an Academy Award
   nomination for The Night of the Iguana (1964) and played Dr. Julia Hoffman on the gothic soap Dark Shadows.
 relevance: related
+ids:
+  wikidata: Q468426
+  imdb: nm0355621
 sources:
 - title: Grayson Hall - Wikipedia
   url: https://en.wikipedia.org/wiki/Grayson_Hall
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Grayson Hall"
+  url: https://www.wikidata.org/wiki/Q468426
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

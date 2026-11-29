@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1907-06-27'
 died: '1991-01-30'
+born_place: "Spokane, Washington"
+died_place: "Pasadena, California"
 bio: >-
   John McIntire played the shabby professor who sells a lovesick man a potion, and then a far costlier "glove cleaner,"
   in "The Chaser" (1960), adapted from John Collier's story. A veteran of radio, he narrated and acted in Naked
   City and succeeded Ward Bond as wagonmaster Chris Hale on Wagon Train; his film roles include the sheriff in Psycho.
 relevance: core
+ids:
+  wikidata: Q1277934
+  imdb: nm0570615
 sources:
 - title: John McIntire - Wikipedia
   url: https://en.wikipedia.org/wiki/John_McIntire
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: John McIntire"
+  url: https://www.wikidata.org/wiki/Q1277934
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

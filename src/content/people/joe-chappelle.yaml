@@ -1,5 +1,6 @@
 name: Joe Chappelle
 born: '1961'
+born_place: "New Jersey, United States"
 roles:
 - director
 - producer
@@ -7,9 +8,16 @@ bio: >-
   Joe Chappelle directed two episodes of the 2002 Twilight Zone revival, "Upgrade" and "To Protect and Serve." He
   directed Halloween: The Curse of Michael Myers and Phantoms and became a director-producer on The Wire and Fringe.
 relevance: core
+ids:
+  wikidata: Q1381885
+  imdb: nm0152640
 sources:
 - title: Joe Chappelle - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Chappelle
+- title: "Wikidata: Joe Chappelle"
+  url: https://www.wikidata.org/wiki/Q1381885
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

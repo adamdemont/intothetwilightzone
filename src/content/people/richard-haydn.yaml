@@ -1,6 +1,8 @@
 name: Richard Haydn
 born: '1905-03-10'
 died: '1985-04-25'
+born_place: "London, United Kingdom"
+died_place: "Pacific Palisades, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   friend, in The Sound of Music and as the record-keeping Herr Falkstein in Young Frankenstein. He also voiced the
   Caterpillar in Disney's Alice in Wonderland.
 relevance: core
+ids:
+  wikidata: Q1355379
+  imdb: nm0370821
 sources:
 - title: Richard Haydn - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Haydn
+- title: "Wikidata: Richard Haydn"
+  url: https://www.wikidata.org/wiki/Q1355379
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Frank Whaley
 born: '1963-07-20'
+born_place: "Syracuse, New York"
 roles:
 - actor
 - director
@@ -7,9 +8,16 @@ bio: >-
   Frank Whaley appeared in "Future Trade" (2002), the 2002 revival episode about a man who buys a new life in a
   world of his choosing. He is known for The Doors, Career Opportunities, Pulp Fiction and Swimming with Sharks.
 relevance: core
+ids:
+  wikidata: Q240774
+  imdb: nm0001844
 sources:
 - title: Frank Whaley - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_Whaley
+- title: "Wikidata: Frank Whaley"
+  url: https://www.wikidata.org/wiki/Q240774
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

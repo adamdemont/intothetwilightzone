@@ -2,15 +2,23 @@ name: Andre Gower
 roles:
 - actor
 born: '1973-04-27'
+born_place: "Los Angeles, California"
 bio: >-
   Andre Gower played Neal, the boy who with his aunt picks up a strange hitchhiker during a heat wave, in Ray Bradbury's
   "The Burning Man" (1985). He is best known as Sean, leader of The Monster Squad (1987), and as Wesley on Mr. Belvedere.
 relevance: core
+ids:
+  wikidata: Q2846270
+  imdb: nm0332967
 sources:
 - title: Andre Gower - Wikipedia
   url: https://en.wikipedia.org/wiki/Andre_Gower
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Andre Gower"
+  url: https://www.wikidata.org/wiki/Q2846270
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

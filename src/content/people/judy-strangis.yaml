@@ -2,16 +2,24 @@ name: Judy Strangis
 roles:
 - actor
 born: '1949'
+born_place: "Los Angeles County, California"
 bio: >-
   Judy Strangis appeared as a child in "The Bard" (1963), the fourth-season comedy in which a hack writer conjures
   up William Shakespeare. She is best known as the student Helen Loomis on Room 222 and as Dyna Girl in the Saturday-morning
   series Electra Woman and Dyna Girl (1976).
 relevance: core
+ids:
+  wikidata: Q6304611
+  imdb: nm0833405
 sources:
 - title: Judy Strangis - Wikipedia
   url: https://en.wikipedia.org/wiki/Judy_Strangis
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Judy Strangis"
+  url: https://www.wikidata.org/wiki/Q6304611
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

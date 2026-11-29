@@ -1,5 +1,6 @@
 name: Buddy Joe Hooker
 born: '1942'
+born_place: "Vallejo, California"
 roles:
 - actor
 - special effects
@@ -8,9 +9,16 @@ bio: >-
   Donald Pleasence's retired teacher is visited by the ghosts of former students. He became one of Hollywood's best-known
   stuntmen and stunt coordinators, with work on Hooper, To Live and Die in L.A. and many action films.
 relevance: core
+ids:
+  wikidata: Q2927529
+  imdb: nm0366179
 sources:
 - title: Buddy Joe Hooker - Wikipedia
   url: https://en.wikipedia.org/wiki/Buddy_Joe_Hooker
+- title: "Wikidata: Buddy Joe Hooker"
+  url: https://www.wikidata.org/wiki/Q2927529
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

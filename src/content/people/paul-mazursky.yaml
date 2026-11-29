@@ -1,6 +1,8 @@
 name: Paul Mazursky
 born: '1930-04-25'
 died: '2014-06-30'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - director
@@ -11,9 +13,16 @@ bio: >-
   & Ted & Alice, Harry and Tonto, An Unmarried Woman and Down and Out in Beverly Hills, earning five Academy Award
   nominations. He also continued to act, in films such as A Star Is Born (1976) and on Curb Your Enthusiasm.
 relevance: core
+ids:
+  wikidata: Q270560
+  imdb: nm0005196
 sources:
 - title: Paul Mazursky - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Mazursky
+- title: "Wikidata: Paul Mazursky"
+  url: https://www.wikidata.org/wiki/Q270560
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

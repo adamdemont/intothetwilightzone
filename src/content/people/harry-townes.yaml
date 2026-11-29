@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1914-09-18'
 died: '2001-05-23'
+born_place: "Huntsville, Alabama"
+died_place: "Huntsville, Alabama"
 bio: >-
   Harry Townes played the small-time con man Arch Hammer, who can change his face at will, in "The Four of Us Are
   Dying" (1960), and the district attorney Henry Ritchie, who begins to suspect a condemned man's dream is real,
@@ -10,6 +12,9 @@ bio: >-
   A busy character actor of 1950s and 1960s television, he appeared in Star Trek's "The Return of the Archons."
   In 1974 he was ordained an Episcopal priest while continuing to act.
 relevance: core
+ids:
+  wikidata: Q5672878
+  imdb: nm0870038
 sources:
 - title: Harry Townes - Wikipedia
   url: https://en.wikipedia.org/wiki/Harry_Townes
@@ -19,6 +24,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Harry Townes"
+  url: https://www.wikidata.org/wiki/Q5672878
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

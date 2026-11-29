@@ -2,18 +2,27 @@ name: Parke Godwin
 roles:
 - author
 born: '1929-01-28'
-died: '2013-07-19'
+died: '2013-06-19'
+born_place: "New York City, New York"
+died_place: "Auburn, California"
 bio: >-
   Parke Godwin wrote the short story "Time and Teresa Golowitz," adapted as a 1987 segment of the 1985 revival in
   which a dying songwriter bargains with the Devil to relive a single day of his youth. A fantasy and science-fiction
   novelist, he is known for his Arthurian novels Firelord and Beloved Exile and for his Robin Hood books; his novella
   "The Fire When It Comes" won the World Fantasy Award.
 relevance: core
+ids:
+  wikidata: Q3365451
+  imdb: nm1096908
 sources:
 - title: Parke Godwin - Wikipedia
   url: https://en.wikipedia.org/wiki/Parke_Godwin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Parke Godwin"
+  url: https://www.wikidata.org/wiki/Q3365451
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2013-07-19 to 2013-06-19: Wikidata and the Wikipedia article (revision 1371382661) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

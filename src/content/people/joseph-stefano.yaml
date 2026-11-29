@@ -1,6 +1,8 @@
 name: Joseph Stefano
 born: '1922-05-05'
 died: '2006-08-25'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Thousand Oaks, California"
 roles:
 - writer
 - producer
@@ -11,11 +13,18 @@ bio: >-
   Zanti Misfits" and "The Forms of Things Unknown." Before that he wrote the screenplay for Alfred Hitchcock's Psycho
   (1960), and he later wrote for the 1990s Outer Limits revival.
 relevance: tangential
+ids:
+  wikidata: Q326681
+  imdb: nm0825010
 sources:
 - title: Joseph Stefano - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Stefano
 - title: The Outer Limits (1963 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Outer_Limits_(1963_TV_series)
+- title: "Wikidata: Joseph Stefano"
+  url: https://www.wikidata.org/wiki/Q326681
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -3,6 +3,7 @@ roles:
 - director
 - writer
 born: '1939-02-12'
+born_place: "Kansas City, Missouri"
 bio: >-
   John D. Hancock directed five segments of the 1985 revival: "If She Dies," in which a grieving father finds the
   spirit of a dying girl in an antique bed, "A Saucer of Loneliness" (from Theodore Sturgeon's story), "Kentucky
@@ -10,11 +11,18 @@ bio: >-
   and the baseball drama Bang the Drum Slowly (1973), and was the original director of Jaws 2 before being replaced
   early in production.
 relevance: core
+ids:
+  wikidata: Q1762240
+  imdb: nm0359386
 sources:
 - title: John D. Hancock - Wikipedia
   url: https://en.wikipedia.org/wiki/John_D._Hancock
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: John D. Hancock"
+  url: https://www.wikidata.org/wiki/Q1762240
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

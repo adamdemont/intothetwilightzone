@@ -2,18 +2,27 @@ name: Joseph Ruskin
 roles:
 - actor
 born: '1924-04-14'
-died: '2013-05-28'
+died: '2013-12-28'
+born_place: "Haverhill, Massachusetts"
+died_place: "Santa Monica, California"
 bio: >-
   Joseph Ruskin played the genie who grants a struggling antique dealer four wishes in "The Man in the Bottle" (1960),
   and he is also credited with providing the voice of the Kanamit in "To Serve Man" (1962). A character actor with
   a distinctive voice, he made many Star Trek appearances across the franchise, starting as Galt in "The Gamesters
   of Triskelion," and was a long-serving Screen Actors Guild board member.
 relevance: core
+ids:
+  wikidata: Q15483637
+  imdb: nm0750826
 sources:
 - title: Joseph Ruskin - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Ruskin
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Joseph Ruskin"
+  url: https://www.wikidata.org/wiki/Q15483637
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2013-05-28 to 2013-12-28: Wikidata and the Wikipedia article (revision 1381045600) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

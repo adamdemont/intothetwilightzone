@@ -1,6 +1,8 @@
 name: Godfrey Cambridge
 born: '1933-02-26'
 died: '1976-11-29'
+born_place: "New York City, New York"
+died_place: "Burbank, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   miracle-worker's help to make audiences laugh. A stand-up comedian and Obie-winning stage actor, he starred in
   Watermelon Man and Cotton Comes to Harlem.
 relevance: related
+ids:
+  wikidata: Q5576395
+  imdb: nm0131387
 sources:
 - title: Godfrey Cambridge - Wikipedia
   url: https://en.wikipedia.org/wiki/Godfrey_Cambridge
+- title: "Wikidata: Godfrey Cambridge"
+  url: https://www.wikidata.org/wiki/Q5576395
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

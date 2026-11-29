@@ -2,6 +2,7 @@ name: Alexandra Barreto
 roles:
 - actor
 born: '1975-10-14'
+born_place: "Staten Island, New York"
 bio: >-
   Alexandra Barreto is a Puerto Rican actress who played Maria Hernandez in the 2002 revival episode "Time
   Lapse". She is known for Ana Gutierrez on The Fosters and Antonia Pena on Mayans M.C., and earlier for The
@@ -9,12 +10,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Alexandra_Barreto
 relevance: core
+ids:
+  wikidata: Q4720585
+  imdb: nm0056987
 sources:
 - title: "Alexandra Barreto - Wikipedia"
   url: https://en.wikipedia.org/wiki/Alexandra_Barreto
   note: "Filmography lists The Twilight Zone (2002), Maria Hernandez, episode \"Time Lapse\"."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Alexandra Barreto"
+  url: https://www.wikidata.org/wiki/Q4720585
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

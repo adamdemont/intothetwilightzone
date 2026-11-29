@@ -1,5 +1,6 @@
 name: Chris Diamantopoulos
 born: '1975-05-09'
+born_place: "Toronto, Canada"
 roles:
 - actor
 - voice actor
@@ -8,9 +9,16 @@ bio: >-
   episode, as an airline passenger alongside Adam Scott. He is known as Moe in The Three Stooges (2012), Russ Hanneman
   on Silicon Valley and the voice of Mickey Mouse in the 2013 Mickey Mouse shorts.
 relevance: core
+ids:
+  wikidata: Q311980
+  imdb: nm0224565
 sources:
 - title: Chris Diamantopoulos - Wikipedia
   url: https://en.wikipedia.org/wiki/Chris_Diamantopoulos
+- title: "Wikidata: Chris Diamantopoulos"
+  url: https://www.wikidata.org/wiki/Q311980
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

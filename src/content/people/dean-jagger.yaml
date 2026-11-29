@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1903-11-07'
 died: '1991-02-05'
+born_place: "Columbus Grove, Ohio"
+died_place: "Santa Monica, California"
 bio: >-
   Dean Jagger played Ed Lindsay, an aging bachelor whose old radio picks up programs from his youth and offers him
   a second chance at love, in Charles Beaumont's "Static" (1961). He won the Academy Award for Twelve O'Clock High
   (1949) and appeared in White Christmas and Elmer Gantry.
 relevance: core
+ids:
+  wikidata: Q471309
+  imdb: nm0415591
 sources:
 - title: Dean Jagger - Wikipedia
   url: https://en.wikipedia.org/wiki/Dean_Jagger
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Dean Jagger"
+  url: https://www.wikidata.org/wiki/Q471309
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

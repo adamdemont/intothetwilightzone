@@ -1,6 +1,8 @@
 name: Chuck Connors
 born: '1921-04-10'
 died: '1992-11-10'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   organization and the Boston Celtics, he became a star as Lucas McCain on The Rifleman (1958-1963). He later earned
   an Emmy nomination as the slave owner Tom Moore in Roots.
 relevance: related
+ids:
+  wikidata: Q705738
+  imdb: nm0168035
 sources:
 - title: Chuck Connors - Wikipedia
   url: https://en.wikipedia.org/wiki/Chuck_Connors
+- title: "Wikidata: Chuck Connors"
+  url: https://www.wikidata.org/wiki/Q705738
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

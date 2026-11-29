@@ -1,6 +1,7 @@
 name: Robert Presnell Jr.
 born: '1914'
 died: '1986'
+born_place: "Chicago, Illinois"
 roles:
 - writer
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   a lovesick man who buys a love potion and learns what the old pharmacist really sells. He was a Hollywood screenwriter
   of 1950s and 1960s features and television. His father, Robert Presnell Sr., was also a screenwriter.
 relevance: core
+ids:
+  wikidata: Q60830266
+  imdb: nm0696189
 sources:
 - title: Robert Presnell Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Presnell_Jr.
+- title: "Wikidata: Robert Presnell Jr."
+  url: https://www.wikidata.org/wiki/Q60830266
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

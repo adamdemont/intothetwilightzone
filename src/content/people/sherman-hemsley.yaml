@@ -3,15 +3,24 @@ roles:
 - actor
 born: '1938-02-01'
 died: '2012-07-24'
+born_place: "South Philadelphia, Pennsylvania"
+died_place: "El Paso, Texas"
 bio: >-
   Sherman Hemsley played the Devil, summoned by a math professor's careless remark, in "I of Newton" (1985). He
   was George Jefferson on All in the Family and The Jeffersons, and later starred in Amen.
 relevance: core
+ids:
+  wikidata: Q941960
+  imdb: nm0376200
 sources:
 - title: Sherman Hemsley - Wikipedia
   url: https://en.wikipedia.org/wiki/Sherman_Hemsley
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Sherman Hemsley"
+  url: https://www.wikidata.org/wiki/Q941960
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

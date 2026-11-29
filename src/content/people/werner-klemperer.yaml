@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1920-03-22'
 died: '2000-12-06'
+born_place: "Cologne, Germany"
+died_place: "New York City, New York"
 bio: >-
   Werner Klemperer played the vampire client who books a funeral parlor for an unusual ceremony in Night Gallery's
   comic "The Funeral" (1972), written by Richard Matheson. The son of conductor Otto Klemperer, he won two Emmys
   as Colonel Klink on Hogan's Heroes.
 relevance: related
+ids:
+  wikidata: Q77566
+  imdb: nm0459252
 sources:
 - title: Werner Klemperer - Wikipedia
   url: https://en.wikipedia.org/wiki/Werner_Klemperer
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Werner Klemperer"
+  url: https://www.wikidata.org/wiki/Q77566
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

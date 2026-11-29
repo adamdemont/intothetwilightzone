@@ -2,18 +2,27 @@ name: Phyllis Eisenstein
 roles:
 - author
 born: '1946-02-26'
-died: '2020-12-08'
+died: '2020-12-07'
+born_place: "Chicago, Illinois"
+died_place: "Chicago, Illinois"
 bio: >-
   Phyllis Eisenstein wrote the short story "Lost and Found," which became a 1986 segment of the 1985 revival in
   which a college student finds her lost belongings are being taken by time travelers. A science-fiction and fantasy
   author, she is known for the Book of Elementals and for the minstrel novels Born to Exile and In the Red Lord's
   Reach, and she taught writing at Columbia College Chicago.
 relevance: core
+ids:
+  wikidata: Q768776
+  imdb: nm1096461
 sources:
 - title: Phyllis Eisenstein - Wikipedia
   url: https://en.wikipedia.org/wiki/Phyllis_Eisenstein
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Phyllis Eisenstein"
+  url: https://www.wikidata.org/wiki/Q768776
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2020-12-08 to 2020-12-07: Wikidata and the Wikipedia article (revision 1371698008) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

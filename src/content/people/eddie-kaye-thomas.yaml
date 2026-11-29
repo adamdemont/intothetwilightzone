@@ -1,5 +1,6 @@
 name: Eddie Kaye Thomas
 born: '1980-10-31'
+born_place: "Staten Island, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   that turns back time. He is best known as Paul Finch in the American Pie films and Rosenberg in the Harold & Kumar
   films, and starred in the CBS series Scorpion.
 relevance: core
+ids:
+  wikidata: Q350811
+  imdb: nm0858776
 sources:
 - title: Eddie Kaye Thomas - Wikipedia
   url: https://en.wikipedia.org/wiki/Eddie_Kaye_Thomas
+- title: "Wikidata: Eddie Kaye Thomas"
+  url: https://www.wikidata.org/wiki/Q350811
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

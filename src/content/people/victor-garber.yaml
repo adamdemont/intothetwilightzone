@@ -2,16 +2,24 @@ name: Victor Garber
 roles:
 - actor
 born: '1949-03-16'
+born_place: "London, Canada"
 bio: >-
   Victor Garber starred in "A Day in Beaumont" (1986), the 1985 revival's affectionate homage to 1950s science-
   fiction movies, in which a young couple in a small town discover an alien invasion. He played Jesus in the film
   of Godspell, Thomas Andrews in Titanic and Jack Bristow on Alias, and has earned four Tony nominations.
 relevance: core
+ids:
+  wikidata: Q270664
+  imdb: nm0001255
 sources:
 - title: Victor Garber - Wikipedia
   url: https://en.wikipedia.org/wiki/Victor_Garber
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Victor Garber"
+  url: https://www.wikidata.org/wiki/Q270664
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

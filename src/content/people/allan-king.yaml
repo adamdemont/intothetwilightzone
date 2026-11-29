@@ -3,17 +3,26 @@ roles:
 - director
 born: '1930-02-06'
 died: '2009-06-15'
+born_place: "Vancouver, Canada"
+died_place: "Toronto, Canada"
 bio: >-
   Allan King directed "Dream Me a Life" (1988), a third-season revival episode made in Toronto, about a widower
   who helps a young woman haunted by her past. One of Canada's most important documentary filmmakers, he made the
   pioneering observational films Warrendale (1967) and A Married Couple (1969), and also directed dramatic features
   and television.
 relevance: core
+ids:
+  wikidata: Q202240
+  imdb: nm0454437
 sources:
 - title: Allan King - Wikipedia
   url: https://en.wikipedia.org/wiki/Allan_King
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Allan King"
+  url: https://www.wikidata.org/wiki/Q202240
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1919-08-02'
 died: '2022-04-05'
+born_place: "Jerusalem, Israel"
+died_place: "San Luis Obispo, California"
 bio: >-
   Nehemiah Persoff played Carl Lanser, the confused passenger on a 1942 freighter who turns out to be the U-boat
   commander who sank it, condemned to relive the attack, in Rod Serling's "Judgment Night" (1959). Born in Jerusalem,
   he played Little Bonaparte in Some Like It Hot and later became a painter.
 relevance: core
+ids:
+  wikidata: Q918369
+  imdb: nm0675490
 sources:
 - title: Nehemiah Persoff - Wikipedia
   url: https://en.wikipedia.org/wiki/Nehemiah_Persoff
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Nehemiah Persoff"
+  url: https://www.wikidata.org/wiki/Q918369
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

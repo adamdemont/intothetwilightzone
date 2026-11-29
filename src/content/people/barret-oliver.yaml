@@ -2,6 +2,7 @@ name: Barret Oliver
 roles:
 - actor
 born: '1973-08-24'
+born_place: "Los Angeles, California"
 bio: >-
   Barret Oliver played George, the boy left alone with his monstrous bedridden grandmother, in "Gramma" (1986),
   Harlan Ellison's adaptation of a Stephen King story for the 1980s Twilight Zone. He was one of the busiest child
@@ -9,11 +10,18 @@ bio: >-
   in Cocoon and Tim Burton's short Frankenweenie. He later left acting and became a photographer known for historical
   processes such as Woodburytype printing.
 relevance: core
+ids:
+  wikidata: Q638177
+  imdb: nm0646768
 sources:
 - title: Barret Oliver - Wikipedia
   url: https://en.wikipedia.org/wiki/Barret_Oliver
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Barret Oliver"
+  url: https://www.wikidata.org/wiki/Q638177
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

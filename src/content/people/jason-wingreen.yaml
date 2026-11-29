@@ -4,17 +4,26 @@ roles:
 - voice actor
 born: '1920-10-09'
 died: '2015-12-25'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Jason Wingreen played the train conductor who calls out the stop for "Willoughby" in "A Stop at Willoughby" (1960),
   one of Rod Serling's most personal scripts, and later appeared in the Night Gallery segment "The Nature of the
   Enemy" (1970). He played Harry the bartender on All in the Family and Archie Bunker's Place, and was the original
   voice of the bounty hunter Boba Fett in The Empire Strikes Back.
 relevance: core
+ids:
+  wikidata: Q2490894
+  imdb: nm0935067
 sources:
 - title: Jason Wingreen - Wikipedia
   url: https://en.wikipedia.org/wiki/Jason_Wingreen
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Jason Wingreen"
+  url: https://www.wikidata.org/wiki/Q2490894
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

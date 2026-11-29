@@ -1,6 +1,8 @@
 name: Sonny Tufts
 born: '1911-07-16'
 died: '1970-06-04'
+born_place: "Boston, Massachusetts"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   last roles. A Paramount leading man of the 1940s (So Proudly We Hail!), his career faded amid personal scandals,
   and his name became a running gag for 1950s comedians.
 relevance: related
+ids:
+  wikidata: Q3490670
+  imdb: nm0876211
 sources:
 - title: Sonny Tufts - Wikipedia
   url: https://en.wikipedia.org/wiki/Sonny_Tufts
+- title: "Wikidata: Sonny Tufts"
+  url: https://www.wikidata.org/wiki/Q3490670
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

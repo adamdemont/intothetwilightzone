@@ -1,5 +1,6 @@
 name: Atom Egoyan
 born: '1960-07-19'
+born_place: "Cairo, Egypt"
 roles:
 - director
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   The Sweet Hereafter (1997), which earned him Academy Award nominations for directing and adapted screenplay. His
   other films include Ararat and Chloe, and he has directed opera.
 relevance: core
+ids:
+  wikidata: Q212167
+  imdb: nm0000382
 sources:
 - title: Atom Egoyan - Wikipedia
   url: https://en.wikipedia.org/wiki/Atom_Egoyan
+- title: "Wikidata: Atom Egoyan"
+  url: https://www.wikidata.org/wiki/Q212167
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

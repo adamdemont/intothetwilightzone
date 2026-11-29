@@ -4,17 +4,26 @@ roles:
 - producer
 born: '1927-11-16'
 died: '2023'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Robert Butler directed two fifth-season episodes, "Caesar and Me" and "The Encounter" (1964), the George Takei
   and Neville Brand two-hander later withheld from syndication. He went on to direct pilots for many landmark series,
   including Star Trek's original pilot "The Cage," Batman, Hill Street Blues (for which he won an Emmy), Moonlighting
   and Lois & Clark, and co-created Remington Steele.
 relevance: core
+ids:
+  wikidata: Q2156687
+  imdb: nm0125111
 sources:
 - title: Robert Butler (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Butler_(director)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Robert Butler (director)"
+  url: https://www.wikidata.org/wiki/Q2156687
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

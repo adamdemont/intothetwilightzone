@@ -1,5 +1,8 @@
 name: Antoinette Bower
 born: '1932'
+died: '2026-04-30'
+born_place: "Baden-Baden, Germany"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +10,16 @@ bio: >-
   in "Probe 7, Over and Out," one of the series' Adam-and-Eve stories. A German-born, English- raised actress, she
   was a busy 1960s television guest star, including the alien Sylvia in Star Trek's "Catspaw."
 relevance: core
+ids:
+  wikidata: Q4775576
+  imdb: nm0100949
 sources:
 - title: Antoinette Bower - Wikipedia
   url: https://en.wikipedia.org/wiki/Antoinette_Bower
+- title: "Wikidata: Antoinette Bower"
+  url: https://www.wikidata.org/wiki/Q4775576
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

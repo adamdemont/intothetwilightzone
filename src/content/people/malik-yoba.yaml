@@ -2,15 +2,23 @@ name: Malik Yoba
 roles:
 - actor
 born: '1967-09-17'
+born_place: "The Bronx, New York"
 bio: >-
   Malik Yoba guest-starred in "Developing" (2003), an episode of the UPN revival. He is known for Cool Runnings
   (1993), as Detective J.C. Williams on New York Undercover, and for later roles on Empire and Alphas.
 relevance: core
+ids:
+  wikidata: Q2233091
+  imdb: nm0948272
 sources:
 - title: Malik Yoba - Wikipedia
   url: https://en.wikipedia.org/wiki/Malik_Yoba
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
+- title: "Wikidata: Malik Yoba"
+  url: https://www.wikidata.org/wiki/Q2233091
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

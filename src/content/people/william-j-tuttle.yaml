@@ -12,6 +12,7 @@ tz_credits:
   ref: 1959/the-masks
 born: '1912-04-13'
 died: '2007-07-27'
+died_place: "Los Angeles, California"
 bio: >-
   As head of MGM's makeup department, William Tuttle supplied the original Twilight Zone, which filmed on the MGM
   lot, with many of its most memorable faces, including the pig-snouted doctors and nurses of Eye of the Beholder
@@ -19,6 +20,9 @@ bio: >-
   Award, an honorary Oscar for 7 Faces of Dr. Lao, and he later designed the makeup for Young Frankenstein.
 links:
   wikipedia: https://en.wikipedia.org/wiki/William_J._Tuttle
+ids:
+  wikidata: Q1148054
+  imdb: nm0878369
 sources:
 - title: William J. Tuttle - Wikipedia
   url: https://en.wikipedia.org/wiki/William_J._Tuttle
@@ -30,6 +34,10 @@ sources:
 - title: SYFY Wire - Eye of the Beholder makeup
   url: >-
     https://syfy.com/syfy-wire/the-twilight-zone-eye-of-the-beholder-makeup-was-inspired-by-the-time-machine
+- title: "Wikidata: William J. Tuttle"
+  url: https://www.wikidata.org/wiki/Q1148054
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: high

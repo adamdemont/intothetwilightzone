@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1925-11-30'
 died: '2015-12-07'
+born_place: "The Bronx, New York"
+died_place: "Studio City, California"
 bio: >-
   Martin Brooks (later billed as Martin E. Brooks) guest-starred in "Pick Me Another Time to Die" (1966), an episode
   of Rod Serling's western The Loner. A stage and television actor, he is best known as Dr. Rudy Wells in The Six
   Million Dollar Man and The Bionic Woman, and played Arthur Bradshaw on Dallas.
 relevance: related
+ids:
+  wikidata: Q3850056
+  imdb: nm0112138
 sources:
 - title: Martin E. Brooks - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_E._Brooks
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Martin E. Brooks"
+  url: https://www.wikidata.org/wiki/Q3850056
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Eugene Clark
-born: '1955'
+born: '1951-12-03'
+born_place: "Tampa, Florida"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   TekWar. Horror fans know him best as Big Daddy, the zombie who leads the dead against the city in George A. Romero's
   Land of the Dead (2005).
 relevance: core
+ids:
+  wikidata: Q5407123
+  imdb: nm0163925
 sources:
 - title: Eugene Clark (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Eugene_Clark_(actor)
+- title: "Wikidata: Eugene Clark (actor)"
+  url: https://www.wikidata.org/wiki/Q5407123
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1955 to 1951-12-03: Wikidata and the Wikipedia article (revision 1386752583) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

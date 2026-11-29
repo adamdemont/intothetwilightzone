@@ -1,6 +1,8 @@
 name: Martin Milner
 born: '1931-12-28'
 died: '2015-09-06'
+born_place: "Detroit, Michigan"
+died_place: "Carlsbad, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   and as Officer Pete Malloy on Jack Webb's police drama Adam-12 (1968-1975). His films include Sweet Smell of Success
   and Gunfight at the O.K. Corral.
 relevance: core
+ids:
+  wikidata: Q287549
+  imdb: nm0590398
 sources:
 - title: Martin Milner - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Milner
+- title: "Wikidata: Martin Milner"
+  url: https://www.wikidata.org/wiki/Q287549
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

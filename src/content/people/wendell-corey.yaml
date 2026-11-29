@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1914-03-20'
 died: '1968-11-08'
+born_place: "Dracut, Massachusetts"
+died_place: "Woodland Hills, California"
 bio: >-
   Wendell Corey played the prosecuting officer in The Rack (1956), the MGM film of Rod Serling's teleplay about
   a Korean War prisoner (Paul Newman) court-martialed for collaborating with the enemy. A stage-trained leading
   man and character actor, he appeared in Rear Window and The Rainmaker and served as president of the Academy of
   Motion Picture Arts and Sciences from 1961 to 1963.
 relevance: related
+ids:
+  wikidata: Q1340156
+  imdb: nm0179819
 sources:
 - title: Wendell Corey - Wikipedia
   url: https://en.wikipedia.org/wiki/Wendell_Corey
 - title: The Rack (1956 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Rack_(1956_film)
+- title: "Wikidata: Wendell Corey"
+  url: https://www.wikidata.org/wiki/Q1340156
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

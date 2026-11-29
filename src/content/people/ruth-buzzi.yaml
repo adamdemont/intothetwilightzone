@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1936-07-24'
 died: '2025-05-01'
+born_place: "Westerly, Rhode Island"
+died_place: "Stephenville, Texas"
 bio: >-
   Ruth Buzzi played one of the witches in "Witches' Feast" (1971), a comic Night Gallery vignette. She was a star
   of Rowan & Martin's Laugh-In, where her hairnetted spinster Gladys Ormphby earned her a Golden Globe, and was
   a long-time voice and Sesame Street performer.
 relevance: related
+ids:
+  wikidata: Q442250
+  imdb: nm0125651
 sources:
 - title: Ruth Buzzi - Wikipedia
   url: https://en.wikipedia.org/wiki/Ruth_Buzzi
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Ruth Buzzi"
+  url: https://www.wikidata.org/wiki/Q442250
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

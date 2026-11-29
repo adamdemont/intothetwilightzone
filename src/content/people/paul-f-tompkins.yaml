@@ -2,17 +2,25 @@ name: Paul F. Tompkins
 roles:
 - actor
 - comedian
-born: '1968-08-12'
+born: '1968-09-12'
+born_place: "Mount Airy, Pennsylvania"
 bio: >-
   Paul F. Tompkins appeared in "Ovation" (2020), a second-season episode of Jordan Peele's revival about a struggling
   singer whose fame is fed by a mysterious coin. A stand-up and podcast comedian known for Comedy Bang! Bang! and
   Spontaneanation, he voices Mr. Peanutbutter on BoJack Horseman.
 relevance: core
+ids:
+  wikidata: Q2059493
+  imdb: nm0006670
 sources:
 - title: Paul F. Tompkins - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_F._Tompkins
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Paul F. Tompkins"
+  url: https://www.wikidata.org/wiki/Q2059493
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1968-08-12 to 1968-09-12: Wikidata and the Wikipedia article (revision 1388368841) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

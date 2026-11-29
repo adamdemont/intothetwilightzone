@@ -34,13 +34,21 @@ tz_credits:
   role: director
   ref: 1985/crazy-as-a-soup-sandwich
 born: '1946'
+born_place: "Liverpool, United Kingdom"
 bio: >-
   English-born Canadian director Paul Lynch, best known for the slasher film Prom Night (1980), directed
   ten episodes of the 1985 revival, more than anyone else, across all three seasons, including Examination
   Day, A Message from Charity, Wong's Lost and Found Emporium and Crazy as a Soup Sandwich.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Paul_Lynch_(director)
+ids:
+  wikidata: Q2061052
+  imdb: nm0528420
 sources:
 - title: Paul Lynch (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Lynch_(director)
+- title: "Wikidata: Paul Lynch (director)"
+  url: https://www.wikidata.org/wiki/Q2061052
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

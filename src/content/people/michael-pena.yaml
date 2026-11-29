@@ -7,13 +7,21 @@ tz_credits:
   role: guest star
   ref: 2002/sunrise
 born: '1976-01-13'
+born_place: "Chicago, Illinois"
 bio: 'Michael Peña built a film career in Crash, World Trade Center, End of Watch and Ant-Man, and played Kiki Camarena
   on Narcos: Mexico. Early in that career he played one of a group of college students in "Sunrise."'
+ids:
+  wikidata: Q359488
+  imdb: nm0671567
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: Michael Peña - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Peña
+- title: "Wikidata: Michael Peña"
+  url: https://www.wikidata.org/wiki/Q359488
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 relevance: core
 research_confidence: medium

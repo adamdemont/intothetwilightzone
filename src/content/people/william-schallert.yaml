@@ -1,6 +1,8 @@
 name: William Schallert
 born: '1922-07-06'
 died: '2016-05-08'
+born_place: "Los Angeles, California"
+died_place: "Pacific Palisades, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Trouble with Tribbles." He served as president of the Screen Actors Guild from 1979 to 1981 and worked into his
   nineties.
 relevance: core
+ids:
+  wikidata: Q1332676
+  imdb: nm0769974
 sources:
 - title: William Schallert - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Schallert
+- title: "Wikidata: William Schallert"
+  url: https://www.wikidata.org/wiki/Q1332676
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,16 +3,25 @@ roles:
 - director
 born: '1917'
 died: '1979'
+born_place: "New York City, New York"
+died_place: "Hollywood, California"
 bio: >-
   Jus Addiss directed two second-season episodes: "The Odyssey of Flight 33" (1961), about an airliner thrown back
   in time to the age of dinosaurs, and "The Rip Van Winkle Caper" (1961). Born Justus Addiss, he directed episodic
   television and later the 1965 film The Cat.
 relevance: core
+ids:
+  wikidata: Q3190224
+  imdb: nm0011727
 sources:
 - title: Jus Addiss - Wikipedia
   url: https://en.wikipedia.org/wiki/Jus_Addiss
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Jus Addiss"
+  url: https://www.wikidata.org/wiki/Q3190224
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/long-distance-call
 born: '1902-04-10'
 died: '1974-07-22'
+born_place: "Budapest, Hungary"
+died_place: "New York City, New York"
 bio: >-
   Lili Darvas played Grandma Bayles, the possessive grandmother who calls her grandson from beyond the grave through
   a toy telephone, in "Long Distance Call" (1961), another of the videotaped second-season episodes. Born in Budapest,
@@ -15,6 +17,9 @@ bio: >-
   to the playwright Ferenc Molnár. After emigrating to the United States she worked on Broadway and in television,
   and late in life she won international praise for the Hungarian film Szerelem (Love, 1971).
 relevance: core
+ids:
+  wikidata: Q762952
+  imdb: nm0201782
 sources:
 - title: Lili Darvas - Wikipedia
   url: https://en.wikipedia.org/wiki/Lili_Darvas
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Long_Distance_Call
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Lili Darvas"
+  url: https://www.wikidata.org/wiki/Q762952
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

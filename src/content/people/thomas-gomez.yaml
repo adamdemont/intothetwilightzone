@@ -1,6 +1,8 @@
 name: Thomas Gomez
 born: '1905-07-10'
 died: '1971-06-18'
+born_place: "New York City, New York"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   first Hispanic American actor nominated for an Academy Award (Ride the Pink Horse, 1947), and also appeared in
   Key Largo and Force of Evil.
 relevance: core
+ids:
+  wikidata: Q363864
+  imdb: nm0327089
 sources:
 - title: Thomas Gomez - Wikipedia
   url: https://en.wikipedia.org/wiki/Thomas_Gomez
 - title: Escape Clause - Wikipedia
   url: https://en.wikipedia.org/wiki/Escape_Clause
+- title: "Wikidata: Thomas Gomez"
+  url: https://www.wikidata.org/wiki/Q363864
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

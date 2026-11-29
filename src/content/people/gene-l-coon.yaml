@@ -4,15 +4,24 @@ roles:
 - producer
 born: '1924-01-07'
 died: '1973-07-08'
+born_place: "Beatrice, Nebraska"
+died_place: "Los Angeles, California"
 bio: >-
   Gene L. Coon wrote "Can a Dead Man Strike from the Grave?" for The Sixth Sense (1972), one of his last scripts;
   the series was later syndicated in cut-down form as part of the Night Gallery package. As producer of Star Trek
   during its first two seasons he created or developed the Klingons, the Prime Directive and the United Federation
   of Planets, and wrote or co-wrote "Arena," "Space Seed" and "Errand of Mercy."
 relevance: related
+ids:
+  wikidata: Q721288
+  imdb: nm0177731
 sources:
 - title: Gene L. Coon - Wikipedia
   url: https://en.wikipedia.org/wiki/Gene_L._Coon
+- title: "Wikidata: Gene L. Coon"
+  url: https://www.wikidata.org/wiki/Q721288
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

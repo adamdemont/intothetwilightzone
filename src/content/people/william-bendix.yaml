@@ -1,6 +1,8 @@
 name: William Bendix
 born: '1906-01-14'
 died: '1964-12-14'
+born_place: "New York City, New York"
+died_place: "Encino, California"
 roles:
 - actor
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   Twilight Zone. He was nominated for an Academy Award for Wake Island and starred in The Life of Riley on radio
   and television.
 relevance: related
+ids:
+  wikidata: Q2005629
+  imdb: nm0000904
 sources:
 - title: William Bendix - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Bendix
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
+- title: "Wikidata: William Bendix"
+  url: https://www.wikidata.org/wiki/Q2005629
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

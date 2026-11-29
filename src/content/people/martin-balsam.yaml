@@ -20,13 +20,22 @@ tz_credits:
   ref: 1985/voices-in-the-earth
 born: '1919-11-04'
 died: '1996-02-13'
+born_place: "The Bronx, New York"
+died_place: "Rome, Italy"
 bio: >-
   Martin Balsam was an Oscar- and Tony-winning character actor known for 12 Angry Men, Psycho and A Thousand
   Clowns. He is one of the few actors to appear in both the original Twilight Zone and its 1980s revival,
   playing a loyal agent and a wax-museum guard in the 1960s and returning in two revival segments in 1986.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martin_Balsam
+ids:
+  wikidata: Q312107
+  imdb: nm0000842
 sources:
 - title: Martin Balsam - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Balsam
+- title: "Wikidata: Martin Balsam"
+  url: https://www.wikidata.org/wiki/Q312107
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

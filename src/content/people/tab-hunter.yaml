@@ -4,17 +4,26 @@ roles:
 - singer
 born: '1931-07-11'
 died: '2018-07-08'
+born_place: "Manhattan, New York"
+died_place: "Santa Barbara, California"
 bio: >-
   Tab Hunter starred in "Forbidden Area" (1956), the premiere of CBS's Playhouse 90, which Rod Serling adapted from
   Pat Frank's novel about a Soviet saboteur at an American air base. A Warner Bros. heartthrob of the 1950s in Battle
   Cry and Damn Yankees, he also had a number-one hit with "Young Love" (1957), and late in life wrote a memoir about
   being a closeted gay star.
 relevance: related
+ids:
+  wikidata: Q725395
+  imdb: nm0002147
 sources:
 - title: Tab Hunter - Wikipedia
   url: https://en.wikipedia.org/wiki/Tab_Hunter
 - title: Playhouse 90 - Wikipedia
   url: https://en.wikipedia.org/wiki/Playhouse_90
+- title: "Wikidata: Tab Hunter"
+  url: https://www.wikidata.org/wiki/Q725395
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

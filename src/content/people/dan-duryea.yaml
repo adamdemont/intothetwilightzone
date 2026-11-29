@@ -3,11 +3,16 @@ roles:
 - actor
 born: '1907-01-23'
 died: '1968-06-07'
+born_place: "White Plains, New York"
+died_place: "Hollywood, California"
 bio: >-
   Dan Duryea played Al Denton, the drunken former gunfighter given a second chance by a mysterious peddler, in "Mr.
   Denton on Doomsday" (1959), the series' third episode, and later guest-starred on Rod Serling's The Loner. He
   was a celebrated film-noir heel in Scarlet Street and The Woman in the Window and appeared in Winchester '73.
 relevance: core
+ids:
+  wikidata: Q1159055
+  imdb: nm0002053
 sources:
 - title: Dan Duryea - Wikipedia
   url: https://en.wikipedia.org/wiki/Dan_Duryea
@@ -15,6 +20,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Dan Duryea"
+  url: https://www.wikidata.org/wiki/Q1159055
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

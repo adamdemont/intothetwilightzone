@@ -1,4 +1,6 @@
 name: Marco Beltrami
+born: '1966-10-07'
+born_place: "Long Island, New York"
 roles:
 - composer
 tz_credits:
@@ -11,6 +13,9 @@ bio: >-
   Film composer Marco Beltrami scored the 2019 revival with his frequent collaborator Brandon Roberts, while the
   main title continued to draw on Marius Constant's famous motif. Beltrami is best known for horror and action scores
   including the Scream films, The Hurt Locker and A Quiet Place.
+ids:
+  wikidata: Q465754
+  imdb: nm0001937
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
@@ -22,6 +27,10 @@ sources:
   url: https://comicbook.com/movies/news/twilight-zone-reboot-composers-quiet-place-logan
 - title: LBB Online – Methodmade modernises iconic Twilight Zone opening titles
   url: https://lbbonline.com/news/methodmade-modernises-iconic-twilight-zone-opening-titles
+- title: "Wikidata: Marco Beltrami"
+  url: https://www.wikidata.org/wiki/Q465754
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: medium

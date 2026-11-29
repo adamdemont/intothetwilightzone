@@ -2,17 +2,25 @@ name: David Naughton
 roles:
 - actor
 born: '1951-02-13'
+born_place: "West Hartford, Connecticut"
 bio: >-
   David Naughton starred in "Special Service" (1989), a third-season revival episode in which a man discovers that
   his entire life is being broadcast as a live television show, a premise that anticipates The Truman Show by nearly
   a decade. He is best known as David Kessler in John Landis's An American Werewolf in London (1981) and for singing
   in the "Be a Pepper" Dr Pepper commercials of the late 1970s.
 relevance: core
+ids:
+  wikidata: Q718200
+  imdb: nm0622544
 sources:
 - title: David Naughton - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Naughton
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: David Naughton"
+  url: https://www.wikidata.org/wiki/Q718200
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

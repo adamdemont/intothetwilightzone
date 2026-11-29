@@ -1,6 +1,8 @@
 name: Leslie Nielsen
 born: '1926-02-11'
 died: '2010-11-28'
+born_place: "Regina, Canada"
+died_place: "Fort Lauderdale, Florida"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   western The Loner. A Canadian-born dramatic lead of the 1950s and 60s (Forbidden Planet, The Poseidon Adventure),
   he reinvented himself as a deadpan comic in Airplane! and the Police Squad! and Naked Gun films.
 relevance: related
+ids:
+  wikidata: Q82786
+  imdb: nm0000558
 sources:
 - title: Leslie Nielsen - Wikipedia
   url: https://en.wikipedia.org/wiki/Leslie_Nielsen
+- title: "Wikidata: Leslie Nielsen"
+  url: https://www.wikidata.org/wiki/Q82786
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

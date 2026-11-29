@@ -1,14 +1,22 @@
 name: Marisa Coughlan
 born: '1974'
+born_place: "Minneapolis, Minnesota"
 roles:
 - actor
 bio: >-
   Marisa Coughlan appeared in "Rewind" (2003), the 2002 revival episode about a gambler with a tape recorder that
   turns back time. She is known for Teaching Mrs. Tingle, Freddy Got Fingered and Boston Legal.
 relevance: core
+ids:
+  wikidata: Q135903
+  imdb: nm0004846
 sources:
 - title: Marisa Coughlan - Wikipedia
   url: https://en.wikipedia.org/wiki/Marisa_Coughlan
+- title: "Wikidata: Marisa Coughlan"
+  url: https://www.wikidata.org/wiki/Q135903
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

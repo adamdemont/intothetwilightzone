@@ -1,6 +1,8 @@
 name: Bob Hastings
 born: '1925-04-18'
 died: '2014-06-30'
+born_place: "Brooklyn, New York"
+died_place: "Burbank, California"
 roles:
 - actor
 - voice actor
@@ -9,9 +11,16 @@ bio: >-
   finds a lamp. He played Lt. Carpenter on McHale's Navy and Kelsey on All in the Family, starred as Archie Andrews
   on radio, and voiced Commissioner Gordon in Batman: The Animated Series.
 relevance: core
+ids:
+  wikidata: Q2617640
+  imdb: nm0368561
 sources:
 - title: Bob Hastings - Wikipedia
   url: https://en.wikipedia.org/wiki/Bob_Hastings
+- title: "Wikidata: Bob Hastings"
+  url: https://www.wikidata.org/wiki/Q2617640
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

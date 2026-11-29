@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/mr-denton-on-doomsday
 born: '1935-05-11'
 died: '1995-02-05'
+born_place: "Glendale, California"
+died_place: "Sherman Oaks, California"
 bio: >-
   Doug McClure played Pete Grant, the young gunslinger who rides into town to challenge Dan Duryea's washed-up Al
   Denton, in "Mr. Denton on Doomsday," the third episode of the original series. He became a fixture of 1960s television
@@ -15,6 +17,9 @@ bio: >-
   and Checkmate. In the 1970s he led a run of British-made fantasy adventures, among them The Land That Time Forgot
   and At the Earth's Core.
 relevance: core
+ids:
+  wikidata: Q1251819
+  imdb: nm0565982
 sources:
 - title: Doug McClure - Wikipedia
   url: https://en.wikipedia.org/wiki/Doug_McClure
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Mr._Denton_on_Doomsday
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Doug McClure"
+  url: https://www.wikidata.org/wiki/Q1251819
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

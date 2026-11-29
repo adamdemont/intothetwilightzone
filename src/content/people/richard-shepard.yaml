@@ -1,5 +1,6 @@
 name: Richard Shepard
 born: '1965'
+born_place: "New York City, New York"
 roles:
 - director
 - writer
@@ -8,9 +9,16 @@ bio: >-
   a child YouTuber win the presidency. He wrote and directed The Matador and The Hunting Party, and won an Emmy
   for directing the pilot of Ugly Betty.
 relevance: core
+ids:
+  wikidata: Q1446528
+  imdb: nm0791672
 sources:
 - title: Richard Shepard - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Shepard
+- title: "Wikidata: Richard Shepard"
+  url: https://www.wikidata.org/wiki/Q1446528
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

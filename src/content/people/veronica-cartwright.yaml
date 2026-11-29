@@ -1,5 +1,6 @@
 name: Veronica Cartwright
 born: '1949-04-20'
+born_place: "Bristol, United Kingdom"
 roles:
 - actor
 bio: >-
@@ -7,11 +8,18 @@ bio: >-
   the Body Electric" (1962). A child actress who appeared in Hitchcock's The Birds, she went on to Invasion of the
   Body Snatchers (1978), Alien and The Witches of Eastwick; her sister is actress Angela Cartwright.
 relevance: core
+ids:
+  wikidata: Q283872
+  imdb: nm0001021
 sources:
 - title: Veronica Cartwright - Wikipedia
   url: https://en.wikipedia.org/wiki/Veronica_Cartwright
 - title: I Sing the Body Electric (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/I_Sing_the_Body_Electric_(The_Twilight_Zone)
+- title: "Wikidata: Veronica Cartwright"
+  url: https://www.wikidata.org/wiki/Q283872
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

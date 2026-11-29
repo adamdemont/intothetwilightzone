@@ -2,17 +2,25 @@ name: R.H. Thomson
 roles:
 - actor
 born: '1947'
+born_place: "Richmond Hill, Canada"
 bio: >-
   R. H. Thomson appeared in "Our Selena Is Dying" (1988), the third-season revival episode adapted from Rod Serling's
   unproduced script, in which a dying old woman steals the youth of her granddaughter. One of Canada's most honored
   stage and screen actors, he won Genie and Gemini awards for work including If You Could See What I Hear and Glory
   Enough for All, and appeared in Road to Avonlea and The Englishman's Boy.
 relevance: core
+ids:
+  wikidata: Q3414936
+  imdb: nm0861075
 sources:
 - title: R. H. Thomson - Wikipedia
   url: https://en.wikipedia.org/wiki/R._H._Thomson
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: R. H. Thomson"
+  url: https://www.wikidata.org/wiki/Q3414936
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

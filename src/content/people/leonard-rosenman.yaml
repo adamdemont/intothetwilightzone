@@ -11,6 +11,8 @@ tz_credits:
   ref: 1959/and-when-the-sky-was-opened
 born: '1924-09-07'
 died: '2008-03-04'
+born_place: "Brooklyn, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Modernist composer Leonard Rosenman wrote the score for a single Twilight Zone episode, And When the Sky Was Opened
   (1959), the first-season story of astronauts who vanish one by one after returning to Earth. He had broken into
@@ -18,6 +20,9 @@ bio: >-
   work on Barry Lyndon and Bound for Glory.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Leonard_Rosenman
+ids:
+  wikidata: Q1346580
+  imdb: nm0006260
 sources:
 - title: Leonard Rosenman - Wikipedia
   url: https://en.wikipedia.org/wiki/Leonard_Rosenman
@@ -27,6 +32,10 @@ sources:
   url: https://americanmusicpreservation.com/TheTwilightZoneAnniversaryCollection.htm
 - title: Filmtracks – The Twilight Zone (40th Anniversary Collection)
   url: https://www.filmtracks.com/titles/twilight_zone.html
+- title: "Wikidata: Leonard Rosenman"
+  url: https://www.wikidata.org/wiki/Q1346580
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: high

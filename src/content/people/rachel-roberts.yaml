@@ -1,6 +1,8 @@
 name: Rachel Roberts
 born: '1927-09-20'
 died: '1980-11-26'
+born_place: "Llanelli, United Kingdom"
+died_place: "Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   and This Sporting Life, the second also earning her an Academy Award nomination. Her later work included Picnic
   at Hanging Rock, Murder on the Orient Express and Yanks. She was married to Rex Harrison.
 relevance: related
+ids:
+  wikidata: Q254828
+  imdb: nm0731499
 sources:
 - title: Rachel Roberts (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Rachel_Roberts_(actress)
+- title: "Wikidata: Rachel Roberts (actress)"
+  url: https://www.wikidata.org/wiki/Q254828
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

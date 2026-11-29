@@ -1,5 +1,6 @@
 name: Paula Newsome
 born: '1961-01-15'
+born_place: "United States"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   can change his town by changing a scale model of it. She is known as Captain Maxine Roby on CSI: Vegas and for
   Chicago Hope and Little Miss Sunshine.
 relevance: core
+ids:
+  wikidata: Q11836448
+  imdb: nm0628420
 sources:
 - title: Paula Newsome - Wikipedia
   url: https://en.wikipedia.org/wiki/Paula_Newsome
+- title: "Wikidata: Paula Newsome"
+  url: https://www.wikidata.org/wiki/Q11836448
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -4,16 +4,25 @@ roles:
 - novelist
 born: '1953-04-16'
 died: '2019-08-10'
+born_place: "Forest Hills, New York"
+died_place: "Colorado Springs, Colorado"
 bio: >-
   J. Neil Schulman wrote "Profile in Silver" (1986), the 1980s-revival segment in which a time-traveling historian
   descended from John F. Kennedy saves the president in Dallas and must face the consequences. A libertarian novelist,
   he won the Prometheus Award for Alongside Night and The Rainbow Cadenza.
 relevance: core
+ids:
+  wikidata: Q29621
+  imdb: nm0776090
 sources:
 - title: J. Neil Schulman - Wikipedia
   url: https://en.wikipedia.org/wiki/J._Neil_Schulman
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: J. Neil Schulman"
+  url: https://www.wikidata.org/wiki/Q29621
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

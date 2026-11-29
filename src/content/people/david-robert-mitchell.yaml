@@ -1,5 +1,6 @@
 name: David Robert Mitchell
 born: '1974-10-19'
+born_place: "Clawson, Michigan"
 roles:
 - director
 - writer
@@ -8,9 +9,16 @@ bio: >-
   prehistoric wilderness, a film whose coverage cites The Twilight Zone as an inspiration. He also made The Myth
   of the American Sleepover, It Follows and Under the Silver Lake.
 relevance: tangential
+ids:
+  wikidata: Q19815594
+  imdb: nm1379002
 sources:
 - title: David Robert Mitchell - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Robert_Mitchell
+- title: "Wikidata: David Robert Mitchell"
+  url: https://www.wikidata.org/wiki/Q19815594
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -1,4 +1,5 @@
 name: Tayarisha Poe
+born_place: "Philadelphia, Pennsylvania"
 roles:
 - director
 - writer
@@ -6,9 +7,16 @@ bio: >-
   Tayarisha Poe directed "Among the Untrodden" (2020), a second-season episode of the 2019 revival about two boarding-school
   girls and a psychic bond. She wrote and directed the feature Selah and the Spades (2019).
 relevance: core
+ids:
+  wikidata: Q106585262
+  imdb: nm5107883
 sources:
 - title: Tayarisha Poe - Wikipedia
   url: https://en.wikipedia.org/wiki/Tayarisha_Poe
+- title: "Wikidata: Tayarisha Poe"
+  url: https://www.wikidata.org/wiki/Q106585262
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,6 +1,8 @@
 name: Walter Massey
 born: '1928'
 died: '2014'
+born_place: "Toronto, Canada"
+died_place: "Montreal, Canada"
 roles:
 - actor
 - voice actor
@@ -9,11 +11,18 @@ bio: >-
   Montreal-based stage and screen actor, he was widely heard as the voice of Principal Haney in the animated series
   Arthur.
 relevance: core
+ids:
+  wikidata: Q938973
+  imdb: nm0557355
 sources:
 - title: Walter Massey (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Massey_(actor)
 - title: Canadian actor Walter Massey dies at 85 - Global News
   url: https://globalnews.ca/news/1491864/canadian-actor-walter-massey-dies-at-85
+- title: "Wikidata: Walter Massey (actor)"
+  url: https://www.wikidata.org/wiki/Q938973
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

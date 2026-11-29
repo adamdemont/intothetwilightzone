@@ -1,6 +1,8 @@
 name: Jack Cassidy
 born: '1927-03-05'
 died: '1976-12-12'
+born_place: "Queens, New York"
+died_place: "Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   He & She, a role often cited as a model for Ted Baxter, and was a Columbo murderer three times; he was the father
   of David and Shaun Cassidy.
 relevance: related
+ids:
+  wikidata: Q1350489
+  imdb: nm0144197
 sources:
 - title: Jack Cassidy - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Cassidy
+- title: "Wikidata: Jack Cassidy"
+  url: https://www.wikidata.org/wiki/Q1350489
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

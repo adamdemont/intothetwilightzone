@@ -21,6 +21,24 @@ Known not to work yet:
 - The picture credits page is long and slow to load on a phone.
 - No theme music plays yet: every upload of the Twilight Zone themes found so far is a fan's, so they stay links.
 
+## 2026-11-29 — Where people were born and died, and links to IMDb and Wikidata
+
+Visitors can now:
+- See where 1,261 people were born and 771 died (city, then state for the United States or country elsewhere) in
+  the "At a glance" panel of their page, beside the date.
+- Follow links from 1,284 person pages to the person's IMDb page and Wikidata item.
+- Read 99 birth dates and 70 death dates that were missing before.
+- See the right date for 85 people whose date was wrong before: each disagreed with the Wikipedia article the record already cited, and
+  Wikidata agreed with Wikipedia. The record's sources now include the Wikidata item, with a note saying what changed.
+
+Every new fact comes from the Wikidata item of the Wikipedia article named for that person that the record already
+cited, never from a search by name, so a namesake cannot slip in.
+
+**Known not to work yet:** 16 people whose record and Wikidata disagree with no date in Wikipedia to settle it, and
+7 whose record seems to cite a namesake's article, got nothing new; neither did 70 people whose Wikipedia source is a
+disambiguation page, a film or a missing article, nor about 450 with no Wikipedia article cited. They are listed in
+the plan's "Found, for later".
+
 ## 2026-11-29 — Design pass: home page, tables and record pages
 
 Visitors can now:

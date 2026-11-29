@@ -4,16 +4,25 @@ roles:
 - actor
 born: '1930-04-28'
 died: '2013-09-18'
+born_place: "New York City, New York"
+died_place: "Santa Monica, California"
 bio: >-
   Richard C. Sarafian directed "Living Doll" (1963), in which Telly Savalas battles his stepdaughter's doll Talky
   Tina, one of the series' most famous episodes. He later directed the cult road movie Vanishing Point (1971) and
   Man in the Wilderness, and acted in Bugsy and The Crossing Guard.
 relevance: core
+ids:
+  wikidata: Q743907
+  imdb: nm0764781
 sources:
 - title: Richard C. Sarafian - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_C._Sarafian
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Richard C. Sarafian"
+  url: https://www.wikidata.org/wiki/Q743907
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

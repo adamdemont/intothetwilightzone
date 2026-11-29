@@ -16,13 +16,22 @@ tz_credits:
   role: narrator
 born: '1925'
 died: '1993'
+born_place: "Frankfort, Indiana"
+died_place: "Beverly Hills, California"
 bio: >-
   Character actor Charles Aidman, who had appeared in the original series' And When the Sky Was Opened
   and Little Girl Lost, became the unseen narrator of the 1985 revival for its first two CBS seasons,
   providing the opening and closing narrations in place of Rod Serling.
+ids:
+  wikidata: Q357441
+  imdb: nm0014493
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
 - title: Charles Aidman - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Aidman
+- title: "Wikidata: Charles Aidman"
+  url: https://www.wikidata.org/wiki/Q357441
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

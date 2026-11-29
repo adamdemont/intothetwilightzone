@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1942-03-30'
 died: '2022-05-05'
+born_place: "Edmonton, Canada"
+died_place: "Toronto, Canada"
 bio: >-
   Kenneth Welsh appeared in "Acts of Terror" (1988), a Toronto-filmed third-season episode of the 1985 revival about
   an abused wife who finds an unexpected avenger. The Canadian actor played the chess-playing villain Windom Earle
   on Twin Peaks and appeared in The Day After Tomorrow and The Aviator.
 relevance: core
+ids:
+  wikidata: Q918404
+  imdb: nm0920564
 sources:
 - title: Kenneth Welsh - Wikipedia
   url: https://en.wikipedia.org/wiki/Kenneth_Welsh
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Kenneth Welsh"
+  url: https://www.wikidata.org/wiki/Q918404
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

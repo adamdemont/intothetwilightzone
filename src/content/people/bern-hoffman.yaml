@@ -1,6 +1,8 @@
 name: Bern Hoffman
 born: '1913'
 died: '1979'
+born_place: "Baltimore, Maryland"
+died_place: "Sherman Oaks, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   character actor, he created the brawler Earthquake McGoon in the Broadway musical Li'l Abner and repeated the
   role in the 1959 film, and played Sam the bartender in many episodes of Bonanza.
 relevance: related
+ids:
+  wikidata: Q21283229
+  imdb: nm0388822
 sources:
 - title: Bern Hoffman - Wikipedia
   url: https://en.wikipedia.org/wiki/Bern_Hoffman
+- title: "Wikidata: Bern Hoffman"
+  url: https://www.wikidata.org/wiki/Q21283229
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

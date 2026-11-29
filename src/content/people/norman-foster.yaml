@@ -1,6 +1,8 @@
 name: Norman Foster
 born: '1903-12-13'
 died: '1976-07-07'
+born_place: "Richmond, Indiana"
+died_place: "Santa Monica, California"
 roles:
 - director
 - actor
@@ -9,9 +11,16 @@ bio: >-
   (1965-66). An actor turned director, he made several Mr. Moto and Charlie Chan films, completed Journey into Fear
   for Orson Welles, and directed Disney's Davy Crockett and Zorro.
 relevance: related
+ids:
+  wikidata: Q2409726
+  imdb: nm0287988
 sources:
 - title: Norman Foster (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Norman_Foster_(director)
+- title: "Wikidata: Norman Foster (director)"
+  url: https://www.wikidata.org/wiki/Q2409726
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

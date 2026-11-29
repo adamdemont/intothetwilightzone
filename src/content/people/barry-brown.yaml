@@ -1,6 +1,8 @@
 name: Barry Brown
 born: '1951-04-19'
 died: '1978-06-25'
+born_place: "San Jose, California"
+died_place: "Silver Lake, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Bridges in Bad Company (1972) and opposite Cybill Shepherd in Peter Bogdanovich's Daisy Miller (1974). He died
   at 27.
 relevance: related
+ids:
+  wikidata: Q3635219
+  imdb: nm0113077
 sources:
 - title: Barry Brown (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Brown_(actor)
+- title: "Wikidata: Barry Brown (actor)"
+  url: https://www.wikidata.org/wiki/Q3635219
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

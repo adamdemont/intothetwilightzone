@@ -4,6 +4,8 @@ roles:
 - author
 born: '1928-03-06'
 died: '2021-07-15'
+born_place: "Kansas City, Missouri"
+died_place: "Vancouver, Washington"
 bio: >-
   William F. Nolan wrote two of the three segments of Trilogy of Terror (1975), the Dan Curtis TV anthology starring
   Karen Black, adapting Richard Matheson's stories, while Matheson himself scripted the famous Zuni fetish doll
@@ -12,11 +14,18 @@ bio: >-
   Burnt Offerings. He received lifetime achievement awards from the Horror Writers Association and the World Horror
   Convention.
 relevance: related
+ids:
+  wikidata: Q2578761
+  imdb: nm0634368
 sources:
 - title: William F. Nolan - Wikipedia
   url: https://en.wikipedia.org/wiki/William_F._Nolan
 - title: Trilogy of Terror - Wikipedia
   url: https://en.wikipedia.org/wiki/Trilogy_of_Terror
+- title: "Wikidata: William F. Nolan"
+  url: https://www.wikidata.org/wiki/Q2578761
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

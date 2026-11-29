@@ -4,17 +4,26 @@ roles:
 - narrator
 born: '1933-12-05'
 died: '1986-03-06'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Adolph Caesar played the supervisor of the blue-suited workers who assemble each minute of reality in "A Matter
   of Minutes" (1986), the revival's adaptation of Theodore Sturgeon's story; it aired weeks before his death. A
   celebrated stage actor with the Negro Ensemble Company and a sought-after narrator, he was nominated for an Academy
   Award for repeating his stage role as Sergeant Waters in A Soldier's Story (1984) and appeared in The Color Purple.
 relevance: core
+ids:
+  wikidata: Q365292
+  imdb: nm0128360
 sources:
 - title: Adolph Caesar - Wikipedia
   url: https://en.wikipedia.org/wiki/Adolph_Caesar
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Adolph Caesar"
+  url: https://www.wikidata.org/wiki/Q365292
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

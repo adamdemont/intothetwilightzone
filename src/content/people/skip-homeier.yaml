@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1930-10-05'
 died: '2017-06-25'
+born_place: "Chicago, Illinois"
+died_place: "Indian Wells, California"
 bio: >-
   Skip Homeier guest-starred in "The Mourners for Johnny Sharp," the two-part episode of Rod Serling's western The
   Loner (1966). A child star in Tomorrow, the World! (1944), he grew into a specialist in young gunmen and heavies
   in westerns such as The Gunfighter, and appeared in two episodes of the original Star Trek.
 relevance: related
+ids:
+  wikidata: Q3486306
+  imdb: nm0392945
 sources:
 - title: Skip Homeier - Wikipedia
   url: https://en.wikipedia.org/wiki/Skip_Homeier
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Skip Homeier"
+  url: https://www.wikidata.org/wiki/Q3486306
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

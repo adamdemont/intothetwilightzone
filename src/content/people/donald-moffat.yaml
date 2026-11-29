@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1930-12-26'
 died: '2018-12-20'
+born_place: "Plymouth, United Kingdom"
+died_place: "Sleepy Hollow, New York"
 bio: >-
   Donald Moffat appeared in "Pickman's Model" (1971), Night Gallery's Lovecraft adaptation, and in "The Star" (1985),
   the 1985 revival's adaptation of Arthur C. Clarke's story about a Jesuit astronomer aboard a starship. The English-born
   actor played Lyndon Johnson in The Right Stuff and Garry in John Carpenter's The Thing, and earned Tony nominations
   for his work in the APA-Phoenix repertory company.
 relevance: core
+ids:
+  wikidata: Q1240192
+  imdb: nm0595567
 sources:
 - title: Donald Moffat - Wikipedia
   url: https://en.wikipedia.org/wiki/Donald_Moffat
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Donald Moffat"
+  url: https://www.wikidata.org/wiki/Q1240192
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,6 +1,8 @@
 name: Max Showalter
 born: '1917-06-02'
 died: '2000-07-30'
+born_place: "Caldwell, Kansas"
+died_place: "Middletown, Connecticut"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Bus Stop and, decades later, Sixteen Candles, as Molly Ringwald's grandfather. He was also a composer and Broadway
   performer.
 relevance: core
+ids:
+  wikidata: Q6795239
+  imdb: nm0795289
 sources:
 - title: Max Showalter - Wikipedia
   url: https://en.wikipedia.org/wiki/Max_Showalter
+- title: "Wikidata: Max Showalter"
+  url: https://www.wikidata.org/wiki/Q6795239
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

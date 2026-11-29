@@ -1,6 +1,8 @@
 name: Jon Lormer
-born: '1906-05-03'
+born: '1906-05-07'
 died: '1986-03-19'
+born_place: "Canton, Ohio"
+died_place: "Burbank, California"
 roles:
 - actor
 bio: >-
@@ -10,9 +12,16 @@ bio: >-
   surgeon and appeared in the Star Trek pilot "The Cage." He also played the elderly man in Creepshow's "Father's
   Day" segment.
 relevance: core
+ids:
+  wikidata: Q6271158
+  imdb: nm0521070
 sources:
 - title: Jon Lormer - Wikipedia
   url: https://en.wikipedia.org/wiki/Jon_Lormer
+- title: "Wikidata: Jon Lormer"
+  url: https://www.wikidata.org/wiki/Q6271158
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1906-05-03 to 1906-05-07: Wikidata and the Wikipedia article (revision 1382961648) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

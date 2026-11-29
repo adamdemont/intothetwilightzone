@@ -2,17 +2,25 @@ name: Diane Baker
 roles:
 - actor
 born: '1938-02-25'
+born_place: "Hollywood, California"
 bio: >-
   Diane Baker played the devoted daughter of William Windom's aging widower in Rod Serling's Night Gallery segment
   "They're Tearing Down Tim Riley's Bar" (1971), one of the most acclaimed segments of the series. She appeared
   in The Diary of Anne Frank (1959) and Alfred Hitchcock's Marnie, and later played the senator whose daughter is
   kidnapped in The Silence of the Lambs (1991).
 relevance: related
+ids:
+  wikidata: Q266313
+  imdb: nm0000832
 sources:
 - title: Diane Baker - Wikipedia
   url: https://en.wikipedia.org/wiki/Diane_Baker
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Diane Baker"
+  url: https://www.wikidata.org/wiki/Q266313
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

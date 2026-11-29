@@ -1,6 +1,8 @@
 name: Peter Ustinov
 born: '1921-04-16'
 died: '2004-03-28'
+born_place: "London Borough of Camden, United Kingdom"
+died_place: "Genolier, Switzerland"
 roles:
 - actor
 - writer
@@ -11,11 +13,18 @@ bio: >-
   on the Nile and other films. A playwright, novelist, director and celebrated raconteur, he served for decades
   as a UNICEF goodwill ambassador.
 relevance: related
+ids:
+  wikidata: Q55796
+  imdb: nm0001811
 sources:
 - title: Peter Ustinov - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Ustinov
 - title: A Storm in Summer - Wikipedia
   url: https://en.wikipedia.org/wiki/A_Storm_in_Summer
+- title: "Wikidata: Peter Ustinov"
+  url: https://www.wikidata.org/wiki/Q55796
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

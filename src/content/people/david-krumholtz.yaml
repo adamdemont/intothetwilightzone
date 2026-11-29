@@ -2,16 +2,24 @@ name: David Krumholtz
 roles:
 - actor
 born: '1978-05-15'
+born_place: "New York City, New York"
 bio: >-
   David Krumholtz appeared in "A Small Town" (2020), a second-season episode of Jordan Peele's revival in which
   a grieving handyman discovers that repairs made to a model of his town come true in the real one. He is known
   for Numb3rs, the Santa Clause films, 10 Things I Hate About You and Oppenheimer.
 relevance: core
+ids:
+  wikidata: Q356086
+  imdb: nm0472710
 sources:
 - title: David Krumholtz - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Krumholtz
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: David Krumholtz"
+  url: https://www.wikidata.org/wiki/Q356086
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

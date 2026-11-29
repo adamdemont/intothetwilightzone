@@ -35,6 +35,8 @@ tz_credits:
   ref: 1959/the-invaders
 born: '1919'
 died: '1993'
+born_place: "Bel Air, California"
+died_place: "Beverly Hills, California"
 bio: >-
   Writer-director Douglas Heyes helmed nine episodes of the original series and was prized for visual
   ingenuity, most famously in Eye of the Beholder, where he staged the action so that no human face is
@@ -43,7 +45,14 @@ bio: >-
   miniseries Captains and the Kings.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Douglas_Heyes
+ids:
+  wikidata: Q3038007
+  imdb: nm0382227
 sources:
 - title: Douglas Heyes - Wikipedia
   url: https://en.wikipedia.org/wiki/Douglas_Heyes
+- title: "Wikidata: Douglas Heyes"
+  url: https://www.wikidata.org/wiki/Q3038007
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

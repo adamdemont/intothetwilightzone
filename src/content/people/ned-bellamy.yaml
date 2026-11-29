@@ -1,5 +1,6 @@
 name: Ned Bellamy
 born: '1957'
+born_place: "Dayton, Ohio"
 roles:
 - actor
 - voice actor
@@ -8,11 +9,18 @@ bio: >-
   revival, and voiced a role in the radio drama "Ten Days." He is a prolific character actor whose films include
   Ed Wood, in which he played Dr. Tom Mason, and whose television work spans dozens of series from the 1980s on.
 relevance: core
+ids:
+  wikidata: Q1139190
+  imdb: nm0068709
 sources:
 - title: Ned Bellamy - Wikipedia
   url: https://en.wikipedia.org/wiki/Ned_Bellamy
 - title: Ned Bellamy - TCM
   url: https://tcm.com/tcmdb/person/13187%7C0/Ned-Bellamy
+- title: "Wikidata: Ned Bellamy"
+  url: https://www.wikidata.org/wiki/Q1139190
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

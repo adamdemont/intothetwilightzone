@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1916-07-23'
 died: '1999-07-20'
+born_place: "Brooklyn, New York"
+died_place: "Burbank, California"
 bio: >-
   Sandra Gould appeared in two original series comedies, "Cavender Is Coming" (1962), with Carol Burnett and Jesse
   White, and "What's in the Box" (1964), the story of a cab driver (William Demarest) whose TV shows him his own
   future. A radio performer of the 1940s, she is best known as the second Gladys Kravitz, the nosy neighbor on Bewitched.
 relevance: core
+ids:
+  wikidata: Q2668776
+  imdb: nm0332490
 sources:
 - title: Sandra Gould - Wikipedia
   url: https://en.wikipedia.org/wiki/Sandra_Gould
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Sandra Gould"
+  url: https://www.wikidata.org/wiki/Q2668776
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

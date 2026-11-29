@@ -1,6 +1,8 @@
 name: Jacqueline Scott
-born: '1931-11-25'
+born: '1931-06-25'
 died: '2020-07-23'
+born_place: "Sikeston, Missouri"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   television and is best remembered as Donna Kimble Taft, Richard Kimble's sister, on The Fugitive. Her films include
   Charley Varrick and Duel.
 relevance: core
+ids:
+  wikidata: Q6120204
+  imdb: nm0779261
 sources:
 - title: Jacqueline Scott - Wikipedia
   url: https://en.wikipedia.org/wiki/Jacqueline_Scott
+- title: "Wikidata: Jacqueline Scott"
+  url: https://www.wikidata.org/wiki/Q6120204
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1931-11-25 to 1931-06-25: Wikidata and the Wikipedia article (revision 1381809653) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

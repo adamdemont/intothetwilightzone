@@ -1,6 +1,8 @@
 name: Jill Ireland
 born: '1936-04-24'
 died: '1990-05-18'
+born_place: "Hounslow, United Kingdom"
+died_place: "Malibu, California"
 roles:
 - actor
 - author
@@ -10,9 +12,16 @@ bio: >-
   to Charles Bronson, appearing with Bronson in many films including Breakheart Pass, Hard Times and Death Wish
   II. After a breast-cancer diagnosis she wrote the memoir Life Wish and became a cancer- awareness advocate.
 relevance: related
+ids:
+  wikidata: Q175571
+  imdb: nm0409866
 sources:
 - title: Jill Ireland - Wikipedia
   url: https://en.wikipedia.org/wiki/Jill_Ireland
+- title: "Wikidata: Jill Ireland"
+  url: https://www.wikidata.org/wiki/Q175571
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

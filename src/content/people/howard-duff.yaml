@@ -1,6 +1,8 @@
 name: Howard Duff
 born: '1913-11-24'
 died: '1990-07-08'
+born_place: "Bremerton, Washington"
+died_place: "Santa Barbara, California"
 roles:
 - actor
 bio: >-
@@ -10,9 +12,16 @@ bio: >-
   and The Naked City. He co-starred with his wife Ida Lupino in Mr. Adams and Eve and later played on Knots Landing
   and Flamingo Road.
 relevance: core
+ids:
+  wikidata: Q1631794
+  imdb: nm0003318
 sources:
 - title: Howard Duff - Wikipedia
   url: https://en.wikipedia.org/wiki/Howard_Duff
+- title: "Wikidata: Howard Duff"
+  url: https://www.wikidata.org/wiki/Q1631794
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

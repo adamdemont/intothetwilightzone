@@ -3,16 +3,24 @@ roles:
 - actor
 - director
 born: '1950-02-13'
+born_place: "Steubenville, Ohio"
 bio: >-
   Scott Paulin played Price, the shell-shocked Vietnam veteran whose memories take deadly physical form in a roadside
   diner, in William Friedkin's "Nightcrawlers" (1985), from Robert R. McCammon's story. He played astronaut Deke
   Slayton in The Right Stuff and later directed television.
 relevance: core
+ids:
+  wikidata: Q1974435
+  imdb: nm0667182
 sources:
 - title: Scott Paulin - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Paulin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Scott Paulin"
+  url: https://www.wikidata.org/wiki/Q1974435
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Kenneth Haigh
 born: '1931-03-25'
 died: '2018-02-04'
+born_place: "Mexborough, United Kingdom"
+died_place: "London, United Kingdom"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   Terry Decker, a World War I pilot who lands at a modern air base after deserting a comrade. On stage he created
   the role of Jimmy Porter in John Osborne's Look Back in Anger.
 relevance: core
+ids:
+  wikidata: Q15463577
+  imdb: nm0354078
 sources:
 - title: Kenneth Haigh - Wikipedia
   url: https://en.wikipedia.org/wiki/Kenneth_Haigh
 - title: The Last Flight (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Last_Flight_(The_Twilight_Zone)
+- title: "Wikidata: Kenneth Haigh"
+  url: https://www.wikidata.org/wiki/Q15463577
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

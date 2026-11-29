@@ -1,6 +1,8 @@
 name: Ted Knight
 born: '1923-12-07'
 died: '1986-08-26'
+born_place: "Terryville, Connecticut"
+died_place: "Glendale, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   convict exiled to an asteroid. He became famous as anchorman Ted Baxter on The Mary Tyler Moore Show, winning
   two Emmys, then starred in Too Close for Comfort and Caddyshack.
 relevance: core
+ids:
+  wikidata: Q1277943
+  imdb: nm0461095
 sources:
 - title: Ted Knight - Wikipedia
   url: https://en.wikipedia.org/wiki/Ted_Knight
 - title: The Lonely (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Lonely_(The_Twilight_Zone)
+- title: "Wikidata: Ted Knight"
+  url: https://www.wikidata.org/wiki/Q1277943
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

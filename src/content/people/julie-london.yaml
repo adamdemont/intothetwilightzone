@@ -1,6 +1,8 @@
 name: Julie London
 born: '1926-09-26'
 died: '2000-10-18'
+born_place: "Santa Rosa, California"
+died_place: "Encino, California"
 roles:
 - actor
 - singer
@@ -10,11 +12,18 @@ bio: >-
   of "Cry Me a River" became a standard. Her other films include The Girl Can't Help It and Man of the West, and
   she later played nurse Dixie McCall on Emergency!, produced by her husband Jack Webb.
 relevance: related
+ids:
+  wikidata: Q231255
+  imdb: nm0518728
 sources:
 - title: Julie London - Wikipedia
   url: https://en.wikipedia.org/wiki/Julie_London
 - title: Saddle the Wind - Wikipedia
   url: https://en.wikipedia.org/wiki/Saddle_the_Wind
+- title: "Wikidata: Julie London"
+  url: https://www.wikidata.org/wiki/Q231255
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

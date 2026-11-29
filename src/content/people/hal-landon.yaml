@@ -1,5 +1,6 @@
 name: Hal Landon
 born: '1941'
+born_place: "Long Beach, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   Captain Logan, Ted's father, in the Bill & Ted films and for playing Scrooge in South Coast Repertory's A Christmas
   Carol for decades.
 relevance: core
+ids:
+  wikidata: Q26430607
+  imdb: nm0484900
 sources:
 - title: Hal Landon Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Hal_Landon_Jr.
+- title: "Wikidata: Hal Landon Jr."
+  url: https://www.wikidata.org/wiki/Q26430607
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

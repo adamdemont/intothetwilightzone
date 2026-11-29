@@ -2,17 +2,25 @@ name: Mary Badham
 roles:
 - actor
 born: '1952-10-07'
+born_place: "Birmingham, Alabama"
 bio: >-
   Mary Badham played Sport Sharewood, one of two children who escape their quarrelling parents through a swimming
   pool into a rural refuge kept by Aunt T, in "The Bewitchin' Pool" (1964), the last original series episode to
   air; some of her lines were redubbed by June Foray. She received an Academy Award nomination at age ten for playing
   Scout in To Kill a Mockingbird (1962).
 relevance: core
+ids:
+  wikidata: Q267757
+  imdb: nm0000825
 sources:
 - title: Mary Badham - Wikipedia
   url: https://en.wikipedia.org/wiki/Mary_Badham
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Mary Badham"
+  url: https://www.wikidata.org/wiki/Q267757
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

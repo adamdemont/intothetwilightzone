@@ -1,6 +1,8 @@
 name: Louis Hayward
 born: '1909-03-19'
 died: '1985-02-21'
+born_place: "Johannesburg, South Africa"
+died_place: "Palm Springs, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   and 1940s adventure films, playing the twin roles in The Man in the Iron Mask (1939) and Simon Templar in The
   Saint in New York.
 relevance: related
+ids:
+  wikidata: Q1279767
+  imdb: nm0371775
 sources:
 - title: Louis Hayward - Wikipedia
   url: https://en.wikipedia.org/wiki/Louis_Hayward
+- title: "Wikidata: Louis Hayward"
+  url: https://www.wikidata.org/wiki/Q1279767
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

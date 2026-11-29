@@ -1,5 +1,6 @@
 name: William Allen Young
-born: '1953'
+born: '1954-01-24'
+born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   a 1912 miner trapped in a cave-in meets a modern-day miner. He is best known as Frank Mitchell, the father on
   the sitcom Moesha, and appeared in A Soldier's Story.
 relevance: core
+ids:
+  wikidata: Q1754845
+  imdb: nm0950165
 sources:
 - title: William Allen Young - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Allen_Young
+- title: "Wikidata: William Allen Young"
+  url: https://www.wikidata.org/wiki/Q1754845
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1953 to 1954-01-24: Wikidata and the Wikipedia article (revision 1369406092) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

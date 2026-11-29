@@ -7,6 +7,9 @@ tz_credits:
   role: actor (as Lt. Fitzgerald)
   ref: 1959/the-purple-testament
 born: '1931-12-09'
+died: '2022-08-24'
+born_place: "Los Angeles, California"
+died_place: "Wildomar, California"
 bio: >-
   William Reynolds starred as Lt. Fitzgerald, the infantry officer in the 1945 Philippines who sees a strange light
   on the faces of men about to die, in "The Purple Testament" (1960). A Universal contract player in the 1950s,
@@ -14,6 +17,9 @@ bio: >-
   The Gallant Men and played Special Agent Tom Colby in the later seasons of The F.B.I. alongside Efrem Zimbalist
   Jr.
 relevance: core
+ids:
+  wikidata: Q3568907
+  imdb: nm0721999
 sources:
 - title: William Reynolds (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Reynolds_(actor)
@@ -21,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Purple_Testament
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: William Reynolds (actor)"
+  url: https://www.wikidata.org/wiki/Q3568907
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

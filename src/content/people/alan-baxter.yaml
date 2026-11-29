@@ -2,7 +2,9 @@ name: Alan Baxter
 roles:
 - actor
 born: '1908-11-19'
-died: '1976-05-08'
+died: '1976-05-07'
+born_place: "East Cleveland, Ohio"
+died_place: "Los Angeles, California"
 bio: >-
   Alan Baxter was in the cast of "The Time Element" (1958), Rod Serling's time-travel play for Westinghouse Desilu
   Playhouse that served as the forerunner of The Twilight Zone, and later guested in "Widow on the Evening Stage,"
@@ -10,11 +12,18 @@ bio: >-
   and 1940s films, most memorably the saboteur Freeman in Alfred Hitchcock's Saboteur (1942), and worked widely
   in television drama into the 1970s.
 relevance: related
+ids:
+  wikidata: Q1346084
+  imdb: nm0062667
 sources:
 - title: Alan Baxter (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Alan_Baxter_(actor)
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
+- title: "Wikidata: Alan Baxter (actor)"
+  url: https://www.wikidata.org/wiki/Q1346084
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1976-05-08 to 1976-05-07: Wikidata and the Wikipedia article (revision 1358056520) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

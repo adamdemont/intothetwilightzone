@@ -1,5 +1,6 @@
 name: Pam Dawber
 born: '1951-10-18'
+born_place: "Detroit, Michigan"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   into a world where secretaries are treated like celebrities. She is best known as Mindy on Mork & Mindy and as
   the star of My Sister Sam.
 relevance: core
+ids:
+  wikidata: Q373216
+  imdb: nm0001118
 sources:
 - title: Pam Dawber - Wikipedia
   url: https://en.wikipedia.org/wiki/Pam_Dawber
+- title: "Wikidata: Pam Dawber"
+  url: https://www.wikidata.org/wiki/Q373216
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

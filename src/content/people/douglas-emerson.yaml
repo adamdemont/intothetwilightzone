@@ -1,5 +1,6 @@
 name: Douglas Emerson
 born: '1974'
+born_place: "Glendale, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   a 1986 revival segment based on a Ray Bradbury story. As a teenager he played Scott Scanlon, Brandon Walsh's ill-fated
   friend, in the first season of Beverly Hills, 90210, and appeared in films including The Blob (1988).
 relevance: core
+ids:
+  wikidata: Q1252255
+  imdb: nm0256197
 sources:
 - title: Douglas Emerson - Wikipedia
   url: https://en.wikipedia.org/wiki/Douglas_Emerson
+- title: "Wikidata: Douglas Emerson"
+  url: https://www.wikidata.org/wiki/Q1252255
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

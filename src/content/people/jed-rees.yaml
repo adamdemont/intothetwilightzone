@@ -1,15 +1,24 @@
 name: Jed Rees
+born: '1970-03-08'
+born_place: "Vancouver, Canada"
 roles:
 - actor
 bio: >-
   Jed Rees appeared in "Gabe's Story" (2002), an episode of the UPN revival filmed in Vancouver. The Canadian actor
   played Teb in Galaxy Quest and Mr. Greg in Deadpool.
 relevance: core
+ids:
+  wikidata: Q6172620
+  imdb: nm0715915
 sources:
 - title: Jed Rees - Wikipedia
   url: https://en.wikipedia.org/wiki/Jed_Rees
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Jed Rees"
+  url: https://www.wikidata.org/wiki/Q6172620
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

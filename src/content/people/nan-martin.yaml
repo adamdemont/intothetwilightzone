@@ -1,6 +1,8 @@
 name: Nan Martin
-born: '1927-08-15'
+born: '1927-07-15'
 died: '2010-03-04'
+born_place: "Decatur, Illinois"
+died_place: "Malibu, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   Ford," and returned 23 years later for Theodore Sturgeon's "A Saucer of Loneliness" in the 1985 revival. She played
   Ali MacGraw's mother in Goodbye, Columbus and was a familiar television guest star for half a century.
 relevance: core
+ids:
+  wikidata: Q441207
+  imdb: nm0552832
 sources:
 - title: Nan Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/Nan_Martin
+- title: "Wikidata: Nan Martin"
+  url: https://www.wikidata.org/wiki/Q441207
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1927-08-15 to 1927-07-15: Wikidata and the Wikipedia article (revision 1356874570) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

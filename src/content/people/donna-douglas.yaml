@@ -12,13 +12,22 @@ tz_credits:
   ref: 1959/cavender-is-coming
 born: '1932-09-26'
 died: '2015-01-01'
+born_place: "East Baton Rouge Parish, Louisiana"
+died_place: "Zachary, Louisiana"
 bio: >-
   Donna Douglas is best known as Elly May Clampett on The Beverly Hillbillies, and later became a gospel
   singer and author. Her face is the famous reveal of "Eye of the Beholder", where she played the 'disfigured'
   Janet Tyler under bandages, and she also appeared in "Cavender Is Coming".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Donna_Douglas
+ids:
+  wikidata: Q3036761
+  imdb: nm0235031
 sources:
 - title: Donna Douglas - Wikipedia
   url: https://en.wikipedia.org/wiki/Donna_Douglas
+- title: "Wikidata: Donna Douglas"
+  url: https://www.wikidata.org/wiki/Q3036761
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

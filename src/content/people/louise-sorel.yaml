@@ -1,5 +1,6 @@
 name: Louise Sorel
 born: '1940-08-06'
+born_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   induce disease and death by suggestion, and in "Pickman's Model" (1971), from H.P. Lovecraft's story. She is best
   known as Vivian Alamain on Days of Our Lives.
 relevance: related
+ids:
+  wikidata: Q2802996
+  imdb: nm0814798
 sources:
 - title: Louise Sorel - Wikipedia
   url: https://en.wikipedia.org/wiki/Louise_Sorel
+- title: "Wikidata: Louise Sorel"
+  url: https://www.wikidata.org/wiki/Q2802996
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

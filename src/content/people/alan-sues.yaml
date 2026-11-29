@@ -8,12 +8,17 @@ tz_credits:
   ref: 1959/the-masks
 born: '1926-03-07'
 died: '2011-12-01'
+born_place: "Ross, California"
+died_place: "West Hollywood, California"
 bio: >-
   Alan Sues played Wilfred Harper Jr., the brutish grandson whose mask shows a leering idiot, in "The Masks" (1964),
   a rare straight dramatic role for him. He became famous as a member of the cast of Rowan & Martin's Laugh-In (1968-72),
   where his characters included the sportscaster Big Al and the hungover children's host Uncle Al. Before television
   he worked on Broadway, including Tea and Sympathy.
 relevance: core
+ids:
+  wikidata: Q2830600
+  imdb: nm0837297
 sources:
 - title: Alan Sues - Wikipedia
   url: https://en.wikipedia.org/wiki/Alan_Sues
@@ -21,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Masks
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Alan Sues"
+  url: https://www.wikidata.org/wiki/Q2830600
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

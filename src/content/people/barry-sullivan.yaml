@@ -1,6 +1,8 @@
 name: Barry Sullivan
 born: '1912-08-29'
 died: '1994-06-06'
+born_place: "New York City, New York"
+died_place: "Sherman Oaks, California"
 roles:
 - actor
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   leading man, he worked in films such as The Bad and the Beautiful, Tension and Planet of the Vampires. On television
   he starred as Pat Garrett in The Tall Man and appeared in Rich Man, Poor Man.
 relevance: related
+ids:
+  wikidata: Q809105
+  imdb: nm0837959
 sources:
 - title: Barry Sullivan (American actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Sullivan_(American_actor)
 - title: Night Gallery (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery_(film)
+- title: "Wikidata: Barry Sullivan (American actor)"
+  url: https://www.wikidata.org/wiki/Q809105
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

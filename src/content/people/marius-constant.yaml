@@ -11,6 +11,8 @@ tz_credits:
   work: Theme source for the Grateful Dead/Merl Saunders 1985 arrangement
 born: '1925-02-07'
 died: '2004-05-15'
+born_place: "Bucharest, Romania"
+died_place: "Ivry-sur-Seine, France"
 bio: >-
   The famous four-note Twilight Zone theme heard from season two onward came from Romanian-born French composer
   Marius Constant, though not by design: CBS music director Lud Gluskin assembled it from two short library pieces
@@ -19,6 +21,9 @@ bio: >-
   a pupil of Messiaen, founder of Ensemble Ars Nova and a music director at the Paris Opera.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Marius_Constant
+ids:
+  wikidata: Q1342033
+  imdb: nm0176014
 sources:
 - title: Marius Constant - Wikipedia
   url: https://en.wikipedia.org/wiki/Marius_Constant
@@ -35,6 +40,10 @@ sources:
   url: https://americanmusicpreservation.com/TheTwilightZoneAnniversaryCollection.htm
 - title: Long Island Weekly – Twilight Zone Composers Strike A Spooky Note
   url: https://longislandweekly.com/twilight-zone-composers-a-spooky-note/
+- title: "Wikidata: Marius Constant"
+  url: https://www.wikidata.org/wiki/Q1342033
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: high

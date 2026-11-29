@@ -1,6 +1,8 @@
 name: Phyllis Diller
 born: '1917-07-17'
 died: '2012-08-20'
+born_place: "Lima, Ohio"
+died_place: "Brentwood, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   nagging her husband from beyond the grave. A stand-up pioneer of the 1950s and 60s with a trademark cackle and
   wild hair, she made films with Bob Hope and starred in The Phyllis Diller Show.
 relevance: related
+ids:
+  wikidata: Q230512
+  imdb: nm0226887
 sources:
 - title: Phyllis Diller - Wikipedia
   url: https://en.wikipedia.org/wiki/Phyllis_Diller
+- title: "Wikidata: Phyllis Diller"
+  url: https://www.wikidata.org/wiki/Q230512
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

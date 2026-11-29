@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1946-04-29'
 died: '2011-04-04'
+born_place: "Vancouver, Canada"
+died_place: "Toronto, Canada"
 bio: >-
   Wayne Robson appeared in "Crazy as a Soup Sandwich" (1989), Harlan Ellison's late episode for the 1985 revival,
   about a small-time crook who makes a deal with a demon. The Canadian character actor played the escape artist
   Rennes in Cube and Mike Hamar on The Red Green Show.
 relevance: core
+ids:
+  wikidata: Q2094939
+  imdb: nm0733500
 sources:
 - title: Wayne Robson - Wikipedia
   url: https://en.wikipedia.org/wiki/Wayne_Robson
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Wayne Robson"
+  url: https://www.wikidata.org/wiki/Q2094939
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

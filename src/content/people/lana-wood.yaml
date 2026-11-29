@@ -2,16 +2,24 @@ name: Lana Wood
 roles:
 - actor
 born: '1946-03-01'
+born_place: "Santa Monica, California"
 bio: >-
   Lana Wood appeared in "You Can't Get Help Like That Anymore" (1972), the Night Gallery segment about a cruel couple
   and their android servants. She played Plenty O'Toole in Diamonds Are Forever, appeared as a child in The Searchers,
   and is the younger sister of Natalie Wood.
 relevance: related
+ids:
+  wikidata: Q242749
+  imdb: nm0939836
 sources:
 - title: Lana Wood - Wikipedia
   url: https://en.wikipedia.org/wiki/Lana_Wood
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Lana Wood"
+  url: https://www.wikidata.org/wiki/Q242749
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

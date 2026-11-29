@@ -1,6 +1,8 @@
 name: Kim Hunter
 born: '1922-11-12'
 died: '2002-09-11'
+born_place: "Detroit, Michigan"
+died_place: "Greenwich Village, New York"
 roles:
 - actor
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   (1972). She won the Academy Award as Stella in A Streetcar Named Desire and was blacklisted for a time in the
   1950s.
 relevance: related
+ids:
+  wikidata: Q59824
+  imdb: nm0001375
 sources:
 - title: Kim Hunter - Wikipedia
   url: https://en.wikipedia.org/wiki/Kim_Hunter
 - title: Requiem for a Heavyweight - Wikipedia
   url: https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight
+- title: "Wikidata: Kim Hunter"
+  url: https://www.wikidata.org/wiki/Q59824
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

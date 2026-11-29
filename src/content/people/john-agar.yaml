@@ -1,6 +1,8 @@
 name: John Agar
 born: '1921-01-31'
 died: '2002-04-07'
+born_place: "Chicago, Illinois"
+died_place: "Burbank, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Wore a Yellow Ribbon and became a genre fixture in Revenge of the Creature, Tarantula and The Mole People; he
   was Shirley Temple's first husband.
 relevance: core
+ids:
+  wikidata: Q593286
+  imdb: nm0000730
 sources:
 - title: John Agar - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Agar
+- title: "Wikidata: John Agar"
+  url: https://www.wikidata.org/wiki/Q593286
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

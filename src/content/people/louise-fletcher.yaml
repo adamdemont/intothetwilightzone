@@ -1,6 +1,8 @@
 name: Louise Fletcher
 born: '1934-07-22'
 died: '2022-09-23'
+born_place: "Birmingham, Alabama"
+died_place: "Montdurausse, France"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   in One Flew Over the Cuckoo's Nest (1975). She later played the scheming religious leader Kai Winn on Star Trek:
   Deep Space Nine and earned Emmy nominations for Picket Fences and Joan of Arcadia.
 relevance: core
+ids:
+  wikidata: Q182372
+  imdb: nm0001221
 sources:
 - title: Louise Fletcher - Wikipedia
   url: https://en.wikipedia.org/wiki/Louise_Fletcher
+- title: "Wikidata: Louise Fletcher"
+  url: https://www.wikidata.org/wiki/Q182372
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

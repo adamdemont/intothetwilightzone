@@ -9,11 +9,16 @@ tz_credits:
   work: Music by (series composer)
 born: '1946-08-26'
 died: '2025-07-04'
+born_place: "Brooklyn, New York"
+died_place: "Washington, Connecticut"
 bio: >-
   Mark Snow, the composer behind The X-Files' famous whistling theme, was the series composer for the 2002 UPN revival
   of The Twilight Zone.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Mark_Snow
+ids:
+  wikidata: Q534413
+  imdb: nm0006296
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
@@ -23,6 +28,10 @@ sources:
   url: https://s.media-imdb.com/title/tt0734776/fullcredits/
 - title: TVmaze – Mark Snow
   url: https://www.tvmaze.com/people/84683/mark-snow
+- title: "Wikidata: Mark Snow"
+  url: https://www.wikidata.org/wiki/Q534413
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: high

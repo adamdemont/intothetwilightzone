@@ -1,4 +1,8 @@
 name: Susan Cummings
+born: '1930-07-10'
+died: '2016-12-03'
+born_place: "Bavaria, Germany"
+died_place: "Sun Lakes, Arizona"
 roles:
 - actor
 bio: >-
@@ -6,11 +10,18 @@ bio: >-
   in "To Serve Man" (1962). She co-starred in the western series Union Pacific and appeared in 1950s westerns before
   retiring from acting.
 relevance: core
+ids:
+  wikidata: Q100220
+  imdb: nm0191966
 sources:
 - title: Susan Cummings (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Cummings_(actress)
 - title: To Serve Man (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/To_Serve_Man_(The_Twilight_Zone)
+- title: "Wikidata: Susan Cummings (actress)"
+  url: https://www.wikidata.org/wiki/Q100220
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Bernard Fox
 born: '1927-05-11'
 died: '2016-12-14'
+born_place: "Port Talbot, United Kingdom"
+died_place: "Van Nuys, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   house to scare off his wife. The Welsh-born actor is best remembered as the warlock Dr. Bombay on Bewitched and
   as Colonel Crittendon on Hogan's Heroes, and appeared in Titanic (1997).
 relevance: related
+ids:
+  wikidata: Q707734
+  imdb: nm0288882
 sources:
 - title: Bernard Fox (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_Fox_(actor)
+- title: "Wikidata: Bernard Fox (actor)"
+  url: https://www.wikidata.org/wiki/Q707734
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,4 +1,6 @@
 name: Kim Hawthorne
+born: '1968-04-19'
+born_place: "Jersey City, New Jersey"
 roles:
 - actor
 bio: >-
@@ -8,12 +10,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Kim_Hawthorne
 relevance: core
+ids:
+  wikidata: Q6408708
+  imdb: nm0370422
 sources:
 - title: "Kim Hawthorne - Wikipedia"
   url: https://en.wikipedia.org/wiki/Kim_Hawthorne
   note: "Filmography lists The Twilight Zone (2002), Muriel, episode \"Chosen\"."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Kim Hawthorne"
+  url: https://www.wikidata.org/wiki/Q6408708
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

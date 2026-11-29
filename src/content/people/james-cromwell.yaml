@@ -2,16 +2,24 @@ name: James Cromwell
 roles:
 - actor
 born: '1940-01-27'
+born_place: "Los Angeles, California"
 bio: >-
   James Cromwell appeared in "A Message from Charity" (1985), a 1980s-revival segment about a modern boy who makes
   telepathic contact with a girl in colonial Massachusetts. Known for his towering height, he earned an Academy
   Award nomination for Babe and appeared in L.A. Confidential, The Green Mile and Succession.
 relevance: core
+ids:
+  wikidata: Q299483
+  imdb: nm0000342
 sources:
 - title: James Cromwell - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Cromwell
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: James Cromwell"
+  url: https://www.wikidata.org/wiki/Q299483
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

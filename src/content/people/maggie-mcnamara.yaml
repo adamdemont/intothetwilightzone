@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1928-06-18'
 died: '1978-02-18'
+born_place: "New York City, New York"
+died_place: "New York City, New York"
 bio: >-
   Maggie McNamara played Bunny Blake, the film star who receives a ring that shows her a premonition of disaster
   in her hometown, in "Ring-a-Ding Girl" (1963), one of her last screen roles. She received an Academy Award nomination
   for Otto Preminger's The Moon Is Blue (1953) and starred in Three Coins in the Fountain.
 relevance: core
+ids:
+  wikidata: Q470139
+  imdb: nm0573704
 sources:
 - title: Maggie McNamara - Wikipedia
   url: https://en.wikipedia.org/wiki/Maggie_McNamara
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Maggie McNamara"
+  url: https://www.wikidata.org/wiki/Q470139
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

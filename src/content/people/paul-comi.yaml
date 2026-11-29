@@ -1,19 +1,28 @@
 name: Paul Comi
 roles:
 - actor
-born: '1932-02-23'
-died: '2016-11-26'
+born: '1932-02-11'
+died: '2016-08-26'
+born_place: "Boston, Massachusetts"
+died_place: "Pasadena, California"
 bio: >-
   Paul Comi played a member of the flight crew whose airliner slips back to the age of dinosaurs in "The Odyssey
   of Flight 33" (1961), and he also appeared in "People Are Alike All Over" (1960). A frequent television guest
   actor, he played Lieutenant Stiles in Star Trek's "Balance of Terror" and co-starred in the western Two Faces
   West.
 relevance: core
+ids:
+  wikidata: Q2059180
+  imdb: nm0173815
 sources:
 - title: Paul Comi - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Comi
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Paul Comi"
+  url: https://www.wikidata.org/wiki/Q2059180
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1932-02-23 to 1932-02-11: Wikidata and the Wikipedia article (revision 1387230108) agree. Corrects died from 2016-11-26 to 2016-08-26: Wikidata and the Wikipedia article (revision 1387230108) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

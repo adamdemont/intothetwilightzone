@@ -1,4 +1,5 @@
 name: Aron Eli Coleite
+born: '1974'
 roles:
 - writer
 - producer
@@ -8,11 +9,18 @@ bio: >-
   going into production. A television writer-producer, he worked on Heroes and later co-developed Netflix's Locke
   & Key.
 relevance: core
+ids:
+  wikidata: Q4795532
+  imdb: nm1847815
 sources:
 - title: Twilight Zone movie gets Heroes writer - SciFiNow
   url: https://www.scifinow.co.uk/news/twilight-zone-movie-gets-heroes-writer/
 - title: Aron Eli Coleite - Wikipedia
   url: https://en.wikipedia.org/wiki/Aron_Eli_Coleite
+- title: "Wikidata: Aron Eli Coleite"
+  url: https://www.wikidata.org/wiki/Q4795532
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

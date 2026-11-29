@@ -1,5 +1,6 @@
 name: Arliss Howard
 born: '1954-10-18'
+born_place: "Independence, Missouri"
 roles:
 - actor
 - director
@@ -8,9 +9,16 @@ bio: >-
   can never leave. He played Cowboy in Full Metal Jacket and appeared in The Lost World: Jurassic Park and Moneyball;
   he is married to actress Debra Winger.
 relevance: core
+ids:
+  wikidata: Q675776
+  imdb: nm0397124
 sources:
 - title: Arliss Howard - Wikipedia
   url: https://en.wikipedia.org/wiki/Arliss_Howard
+- title: "Wikidata: Arliss Howard"
+  url: https://www.wikidata.org/wiki/Q675776
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

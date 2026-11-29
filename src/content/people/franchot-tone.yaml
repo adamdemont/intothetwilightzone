@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1905-02-27'
 died: '1968-09-18'
+born_place: "Niagara Falls, New York"
+died_place: "New York City, New York"
 bio: >-
   Franchot Tone played Colonel Archie Taylor, the club member who bets a compulsive talker $500,000 that he cannot
   stay silent for a year, in Rod Serling's "The Silence" (1961). A Group Theatre stage actor who became an MGM leading
   man, he was nominated for the Academy Award for Mutiny on the Bounty (1935) and was married to Joan Crawford.
 relevance: core
+ids:
+  wikidata: Q457229
+  imdb: nm0867144
 sources:
 - title: Franchot Tone - Wikipedia
   url: https://en.wikipedia.org/wiki/Franchot_Tone
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Franchot Tone"
+  url: https://www.wikidata.org/wiki/Q457229
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

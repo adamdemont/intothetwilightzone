@@ -3,16 +3,24 @@ roles:
 - actor
 - voice actor
 born: '1955-02-09'
+born_place: "London, United Kingdom"
 bio: >-
   Charles Shaughnessy voiced roles in The Twilight Zone Radio Dramas adaptations of "The Last Flight," "A World
   of His Own" and "Number 12 Looks Just like You." The English actor played Maxwell Sheffield on The Nanny and Shane
   Donovan on Days of Our Lives.
 relevance: related
+ids:
+  wikidata: Q122473
+  imdb: nm0789478
 sources:
 - title: Charles Shaughnessy - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Shaughnessy
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Charles Shaughnessy"
+  url: https://www.wikidata.org/wiki/Q122473
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

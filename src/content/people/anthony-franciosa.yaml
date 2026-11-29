@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1928-10-25'
 died: '2006-01-19'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Anthony Franciosa starred in "Crazy as a Soup Sandwich" (1989), Harlan Ellison's comic deal-with-a-demon script
   for the final season of the revival, playing a small-time crook. He was nominated for an Academy Award for A Hatful
   of Rain (1957), co-starred in A Face in the Crowd and The Long, Hot Summer, and starred on television in The Name
   of the Game and Matt Helm.
 relevance: core
+ids:
+  wikidata: Q358360
+  imdb: nm0290047
 sources:
 - title: Anthony Franciosa - Wikipedia
   url: https://en.wikipedia.org/wiki/Anthony_Franciosa
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Anthony Franciosa"
+  url: https://www.wikidata.org/wiki/Q358360
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

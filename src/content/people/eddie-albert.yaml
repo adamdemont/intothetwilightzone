@@ -1,6 +1,8 @@
 name: Eddie Albert
 born: '1906-04-22'
 died: '2005-05-26'
+born_place: "Rock Island, Illinois"
+died_place: "Pacific Palisades, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   The Heartbreak Kid and starred as lawyer-turned-farmer Oliver Douglas on Green Acres. A decorated World War II
   veteran of the Battle of Tarawa, he was also an early environmental activist.
 relevance: core
+ids:
+  wikidata: Q313046
+  imdb: nm0000734
 sources:
 - title: Eddie Albert - Wikipedia
   url: https://en.wikipedia.org/wiki/Eddie_Albert
+- title: "Wikidata: Eddie Albert"
+  url: https://www.wikidata.org/wiki/Q313046
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

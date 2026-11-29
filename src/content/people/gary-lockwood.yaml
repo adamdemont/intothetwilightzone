@@ -1,5 +1,6 @@
 name: Gary Lockwood
 born: '1937-02-21'
+born_place: "Van Nuys, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   who wakes up in a mysterious mansion and is forced to fight. He played astronaut Frank Poole in 2001: A Space
   Odyssey and appeared in Star Trek's second pilot, "Where No Man Has Gone Before."
 relevance: related
+ids:
+  wikidata: Q640929
+  imdb: nm0516972
 sources:
 - title: Gary Lockwood - Wikipedia
   url: https://en.wikipedia.org/wiki/Gary_Lockwood
+- title: "Wikidata: Gary Lockwood"
+  url: https://www.wikidata.org/wiki/Q640929
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,6 +1,8 @@
 name: Helmut Dantine
 born: '1918-10-07'
 died: '1982-05-02'
+born_place: "Vienna, Austria"
+died_place: "Beverly Hills, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   fled the Anschluss and became a Warner Bros. contract player, appearing in Casablanca, Mrs. Miniver and Passage
   to Marseille.
 relevance: related
+ids:
+  wikidata: Q743056
+  imdb: nm0200626
 sources:
 - title: Helmut Dantine - Wikipedia
   url: https://en.wikipedia.org/wiki/Helmut_Dantine
+- title: "Wikidata: Helmut Dantine"
+  url: https://www.wikidata.org/wiki/Q743056
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

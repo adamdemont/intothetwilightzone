@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1926-05-25'
 died: '1994-01-27'
+born_place: "Nelson, Georgia"
+died_place: "Altadena, California"
 bio: >-
   Claude Akins played Steve Brand, the neighbor who tries to keep his street from turning into a mob, in "The Monsters
   Are Due on Maple Street" (1960), and returned as the bullying spaceman William Fletcher in "The Little People"
@@ -10,11 +12,18 @@ bio: >-
   Bravo, then starred on television in Movin' On and as Sheriff Lobo in B.J. and the Bear and its spinoff The Misadventures
   of Sheriff Lobo.
 relevance: core
+ids:
+  wikidata: Q739542
+  imdb: nm0015391
 sources:
 - title: Claude Akins - Wikipedia
   url: https://en.wikipedia.org/wiki/Claude_Akins
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Claude Akins"
+  url: https://www.wikidata.org/wiki/Q739542
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

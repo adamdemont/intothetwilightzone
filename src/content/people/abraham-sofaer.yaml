@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/the-mighty-casey
 born: '1896-10-01'
 died: '1988-01-21'
+born_place: "Yangon, Myanmar"
+died_place: "Los Angeles, California"
 bio: >-
   Abraham Sofaer played Dr. Stillman, the inventor who builds the robot pitcher Casey and later gives him a mechanical
   heart, in "The Mighty Casey" (1960). Born in Rangoon, Burma, he made his name on the London stage and in British
@@ -15,6 +17,9 @@ bio: >-
   he was a frequent guest, notably as the Thasian who comes to reclaim the boy in the Star Trek episode "Charlie
   X."
 relevance: core
+ids:
+  wikidata: Q330621
+  imdb: nm0812125
 sources:
 - title: Abraham Sofaer - Wikipedia
   url: https://en.wikipedia.org/wiki/Abraham_Sofaer
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Mighty_Casey
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Abraham Sofaer"
+  url: https://www.wikidata.org/wiki/Q330621
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

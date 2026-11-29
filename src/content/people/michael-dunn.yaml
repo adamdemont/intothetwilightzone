@@ -2,18 +2,27 @@ name: Michael Dunn
 roles:
 - actor
 born: '1934-10-20'
-died: '1973-08-29'
+died: '1973-08-30'
+born_place: "Shattuck, Oklahoma"
+died_place: "London, United Kingdom"
 bio: >-
   Michael Dunn appeared in "The Sins of the Fathers" (1972), Halsted Welles's Night Gallery adaptation of Christianna
   Brand's story of a Welsh sin-eater, one of the series' most admired segments. A performer with dwarfism, he was
   nominated for an Academy Award for Ship of Fools (1965) and a Tony for The Ballad of the Sad Cafe, and played
   the recurring villain Dr. Miguelito Loveless on The Wild Wild West.
 relevance: related
+ids:
+  wikidata: Q1373859
+  imdb: nm0242692
 sources:
 - title: Michael Dunn (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Dunn_(actor)
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Michael Dunn (actor)"
+  url: https://www.wikidata.org/wiki/Q1373859
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1973-08-29 to 1973-08-30: Wikidata and the Wikipedia article (revision 1381239713) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

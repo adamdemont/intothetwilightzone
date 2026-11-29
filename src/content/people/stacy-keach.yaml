@@ -10,14 +10,24 @@ tz_credits:
   work: The Bard; The Encounter; The Fever; The Jeopardy Room
   role: voice cast
 born: '1941-06-02'
+died: '2026-11-10'
+born_place: "Savannah, Georgia"
+died_place: "Magdalenka, Masovian Voivodeship, Poland"
 bio: >-
   Actor Stacy Keach serves as the narrator of The Twilight Zone Radio Dramas, taking the part Rod Serling
   played on television, delivering the openings and closings for the audio adaptations produced from 2002.
   Keach is best known on screen as private eye Mike Hammer and for films such as Fat City and The Long
   Riders, and he has a long career as a stage Shakespearean.
+ids:
+  wikidata: Q315090
+  imdb: nm0005078
 sources:
 - title: The Twilight Zone - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone
 - title: Stacy Keach - Wikipedia
   url: https://en.wikipedia.org/wiki/Stacy_Keach
+- title: "Wikidata: Stacy Keach"
+  url: https://www.wikidata.org/wiki/Q315090
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

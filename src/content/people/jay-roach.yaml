@@ -1,5 +1,6 @@
 name: Jay Roach
 born: '1957-06-14'
+born_place: "Albuquerque, New Mexico"
 roles:
 - director
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   Austin Powers series and the Meet the Parents films. He then turned to political drama, winning Emmys for directing
   the HBO films Recount and Game Change, and made Trumbo and Bombshell.
 relevance: tangential
+ids:
+  wikidata: Q524278
+  imdb: nm0005366
 sources:
 - title: Jay Roach - Wikipedia
   url: https://en.wikipedia.org/wiki/Jay_Roach
+- title: "Wikidata: Jay Roach"
+  url: https://www.wikidata.org/wiki/Q524278
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

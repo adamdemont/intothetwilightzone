@@ -5,16 +5,25 @@ roles:
 - producer
 born: '1920'
 died: '1999'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Gene Levitt directed "Lone Survivor" (1971), the Night Gallery segment about a woman pulled from a Titanic lifeboat
   who may be doomed to drift from disaster to disaster. A writer-producer of radio and television, he produced and
   wrote for the war series Combat! and later directed TV movies.
 relevance: related
+ids:
+  wikidata: Q3100458
+  imdb: nm0506215
 sources:
 - title: Gene Levitt - Wikipedia
   url: https://en.wikipedia.org/wiki/Gene_Levitt
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Gene Levitt"
+  url: https://www.wikidata.org/wiki/Q3100458
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

@@ -1,4 +1,6 @@
 name: Jack Grinnage
+born: '1931-01-20'
+born_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   clerk uses a book on mind power to wish everyone else out of existence. He played Moose in Rebel Without a Cause
   and the reporter Ron Updyke on Kolchak: The Night Stalker.
 relevance: core
+ids:
+  wikidata: Q28147564
+  imdb: nm0342466
 sources:
 - title: Jack Grinnage - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Grinnage
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Jack Grinnage"
+  url: https://www.wikidata.org/wiki/Q28147564
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

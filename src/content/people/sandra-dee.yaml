@@ -1,6 +1,8 @@
 name: Sandra Dee
 born: '1942-04-23'
 died: '2005-02-20'
+born_place: "Bayonne, New Jersey"
+died_place: "Thousand Oaks, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   top teen star of the late 1950s and early 60s, she played the title role in Gidget and starred in Imitation of
   Life, A Summer Place and Tammy Tell Me True; she was married to Bobby Darin.
 relevance: related
+ids:
+  wikidata: Q234875
+  imdb: nm0000364
 sources:
 - title: Sandra Dee - Wikipedia
   url: https://en.wikipedia.org/wiki/Sandra_Dee
+- title: "Wikidata: Sandra Dee"
+  url: https://www.wikidata.org/wiki/Q234875
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

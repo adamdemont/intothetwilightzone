@@ -2,16 +2,24 @@ name: Geoffrey Horne
 roles:
 - actor
 born: '1933-08-22'
+born_place: "Buenos Aires, Argentina"
 bio: >-
   Geoffrey Horne played Williams, the injured visitor from another world whom the people of a Mexican village fear
   and destroy, in "The Gift" (1962). He is best known as Lieutenant Joyce in The Bridge on the River Kwai (1957)
   and later became an acting teacher in New York.
 relevance: core
+ids:
+  wikidata: Q3101081
+  imdb: nm0395012
 sources:
 - title: Geoffrey Horne - Wikipedia
   url: https://en.wikipedia.org/wiki/Geoffrey_Horne
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Geoffrey Horne"
+  url: https://www.wikidata.org/wiki/Q3101081
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

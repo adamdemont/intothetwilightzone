@@ -1,6 +1,8 @@
 name: Dub Taylor
 born: '1907-02-26'
 died: '1994-10-03'
+born_place: "Richmond, Virginia"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   former vaudeville performer, he was a comic sidekick in dozens of B westerns and later played C.W. Moss's father
   in Bonnie and Clyde and appeared in The Wild Bunch.
 relevance: related
+ids:
+  wikidata: Q611266
+  imdb: nm0852305
 sources:
 - title: Dub Taylor - Wikipedia
   url: https://en.wikipedia.org/wiki/Dub_Taylor
+- title: "Wikidata: Dub Taylor"
+  url: https://www.wikidata.org/wiki/Q611266
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

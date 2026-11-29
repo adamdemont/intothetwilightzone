@@ -4,16 +4,25 @@ roles:
 - voice actor
 born: '1941'
 died: '2020'
+born_place: "London, United Kingdom"
+died_place: "Toronto, Canada"
 bio: >-
   David Hemblen appeared in "20/20 Vision" (1988), a Toronto-filmed third-season episode of the 1985 revival about
   a man whose new glasses let him see the near future. A British-born Canadian actor, he played Jonathan Doors on
   Earth: Final Conflict, appeared in several Atom Egoyan films, and voiced Magneto in X-Men: The Animated Series.
 relevance: core
+ids:
+  wikidata: Q719012
+  imdb: nm0375959
 sources:
 - title: David Hemblen - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Hemblen
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: David Hemblen"
+  url: https://www.wikidata.org/wiki/Q719012
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

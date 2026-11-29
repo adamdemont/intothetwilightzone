@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1889-02-23'
 died: '1975-12-13'
+born_place: "London, United Kingdom"
+died_place: "Hollywood, California"
 bio: >-
   Cyril Delevanti appeared in two original-series episodes, "The Silence" (1961) and "A Piano in the House" (1962),
   as well as Night Gallery's "The Sins of the Fathers" (1972), a Welsh folk-horror tale of sin-eating. The English-born
   character actor worked in Hollywood from the 1930s to the 1970s, with roles in The Night of the Iguana and Mary
   Poppins.
 relevance: core
+ids:
+  wikidata: Q5158665
+  imdb: nm0216819
 sources:
 - title: Cyril Delevanti - Wikipedia
   url: https://en.wikipedia.org/wiki/Cyril_Delevanti
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Cyril Delevanti"
+  url: https://www.wikidata.org/wiki/Q5158665
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

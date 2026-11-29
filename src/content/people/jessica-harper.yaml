@@ -3,17 +3,25 @@ roles:
 - actor
 - singer
 born: '1949-10-03'
+born_place: "Chicago, Illinois"
 bio: >-
   Jessica Harper starred as the singer Phoenix in Brian De Palma's rock-horror musical Phantom of the Paradise (1974),
   whose opening narration is spoken, uncredited, by Rod Serling. She went on to star in Dario Argento's Suspiria
   (1977), Woody Allen's Stardust Memories and Pennies from Heaven, and later wrote children's books and recorded
   children's music.
 relevance: related
+ids:
+  wikidata: Q469866
+  imdb: nm0363888
 sources:
 - title: Jessica Harper - Wikipedia
   url: https://en.wikipedia.org/wiki/Jessica_Harper
 - title: Phantom of the Paradise - Wikipedia
   url: https://en.wikipedia.org/wiki/Phantom_of_the_Paradise
+- title: "Wikidata: Jessica Harper"
+  url: https://www.wikidata.org/wiki/Q469866
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

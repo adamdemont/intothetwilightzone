@@ -1,5 +1,6 @@
 name: David Pasquesi
 born: '1960'
+born_place: "Chicago, Illinois"
 roles:
 - actor
 - voice actor
@@ -8,9 +9,16 @@ bio: >-
   A veteran Chicago improviser and Second City alumnus, he performs the long-running improv show TJ & Dave and played
   Andrew Meyer, Selina's ex-husband, on Veep.
 relevance: core
+ids:
+  wikidata: Q5238419
+  imdb: nm0664727
 sources:
 - title: David Pasquesi - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Pasquesi
+- title: "Wikidata: David Pasquesi"
+  url: https://www.wikidata.org/wiki/Q5238419
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

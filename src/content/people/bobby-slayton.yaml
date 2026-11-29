@@ -4,15 +4,23 @@ roles:
 - comedian
 - voice actor
 born: '1955'
+born_place: "New York City, New York"
 bio: >-
   Bobby Slayton voiced roles in The Twilight Zone Radio Dramas' versions of "Printer's Devil" and "The Time Element."
   A stand-up comedian nicknamed "the Pit Bull of Comedy," he has appeared in films including Bandits and Get Shorty.
 relevance: core
+ids:
+  wikidata: Q4935582
+  imdb: nm0805653
 sources:
 - title: Bobby Slayton - Wikipedia
   url: https://en.wikipedia.org/wiki/Bobby_Slayton
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Bobby Slayton"
+  url: https://www.wikidata.org/wiki/Q4935582
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1920-08-13'
 died: '1992-04-16'
+born_place: "Griswold, Iowa"
+died_place: "Sacramento, California"
 bio: >-
   Neville Brand starred opposite George Takei in "The Encounter" (1964), a two-hander in which a bitter World War
   II veteran and a young Japanese American gardener confront each other in an attic; its handling of Pearl Harbor
   led CBS to keep it out of syndication for decades. Brand was one of the most decorated American soldiers of the
   war, and played heavies in Stalag 17, Birdman of Alcatraz and Tobe Hooper's Eaten Alive.
 relevance: core
+ids:
+  wikidata: Q1982288
+  imdb: nm0104507
 sources:
 - title: Neville Brand - Wikipedia
   url: https://en.wikipedia.org/wiki/Neville_Brand
 - title: The Encounter (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Encounter_(The_Twilight_Zone)
+- title: "Wikidata: Neville Brand"
+  url: https://www.wikidata.org/wiki/Q1982288
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

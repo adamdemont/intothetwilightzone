@@ -4,14 +4,22 @@ roles:
 - producer
 - director
 born: '1940-08-23'
+born_place: "San Diego, California"
 bio: >-
   Tony Bill appeared in "An Echo of Bugles," the first episode of Rod Serling's western The Loner (1965), opposite
   Lloyd Bridges. After acting in Come Blow Your Horn and other 1960s films, he co-produced The Sting, which won
   the Academy Award for Best Picture, and directed My Bodyguard (1980) and Five Corners.
 relevance: related
+ids:
+  wikidata: Q588745
+  imdb: nm0082300
 sources:
 - title: Tony Bill - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Bill
+- title: "Wikidata: Tony Bill"
+  url: https://www.wikidata.org/wiki/Q588745
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

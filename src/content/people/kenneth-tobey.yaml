@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1917-03-23'
 died: '2002-12-22'
+born_place: "Oakland, California"
+died_place: "Rancho Mirage, California"
 bio: >-
   Kenneth Tobey appeared in "Finnegan's Flight" (1972), a Night Gallery segment about a convict and a hypnotist
   experimenting with the power of suggestion. He starred as Captain Hendry in The Thing from Another World (1951)
   and in other 1950s science-fiction films, led the series Whirlybirds, and later became a favourite of Joe Dante,
   appearing in The Howling, Gremlins and Innerspace.
 relevance: related
+ids:
+  wikidata: Q925911
+  imdb: nm0864851
 sources:
 - title: Kenneth Tobey - Wikipedia
   url: https://en.wikipedia.org/wiki/Kenneth_Tobey
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Kenneth Tobey"
+  url: https://www.wikidata.org/wiki/Q925911
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

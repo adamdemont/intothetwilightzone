@@ -3,17 +3,25 @@ roles:
 - actor
 - director
 born: '1956-08-19'
+born_place: "Brooklyn, New York"
 bio: >-
   Adam Arkin starred in "A Matter of Minutes" (1986), the revival's adaptation of Theodore Sturgeon's story about
   a couple who slip out of time and watch blue-clad workers build each next minute of the world. The son of Alan
   Arkin, he played Dr. Aaron Shutt on Chicago Hope and the philosopher Adam on Northern Exposure, and has directed
   episodes of many television series.
 relevance: core
+ids:
+  wikidata: Q340213
+  imdb: nm0035060
 sources:
 - title: Adam Arkin - Wikipedia
   url: https://en.wikipedia.org/wiki/Adam_Arkin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Adam Arkin"
+  url: https://www.wikidata.org/wiki/Q340213
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

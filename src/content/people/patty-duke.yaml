@@ -1,6 +1,8 @@
 name: Patty Duke
 born: '1946-12-14'
 died: '2016-03-29'
+born_place: "Queens, New York"
+died_place: "Coeur d'Alene, Idaho"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   that records the future. She won an Academy Award at sixteen as Helen Keller in The Miracle Worker, starred in
   The Patty Duke Show and Valley of the Dolls, and won three Emmys.
 relevance: related
+ids:
+  wikidata: Q232538
+  imdb: nm0001157
 sources:
 - title: Patty Duke - Wikipedia
   url: https://en.wikipedia.org/wiki/Patty_Duke
+- title: "Wikidata: Patty Duke"
+  url: https://www.wikidata.org/wiki/Q232538
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

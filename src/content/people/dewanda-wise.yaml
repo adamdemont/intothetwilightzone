@@ -2,16 +2,24 @@ name: DeWanda Wise
 roles:
 - actor
 born: '1984-05-30'
+born_place: "Jessup, Maryland"
 bio: >-
   DeWanda Wise starred in "Six Degrees of Freedom" (2019), a first-season episode of the Jordan Peele revival about
   a crew launching for Mars as nuclear war breaks out. She starred in Spike Lee's series She's Gotta Have It and
   played Kayla Watts in Jurassic World Dominion.
 relevance: core
+ids:
+  wikidata: Q33026764
+  imdb: nm1986622
 sources:
 - title: DeWanda Wise - Wikipedia
   url: https://en.wikipedia.org/wiki/DeWanda_Wise
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
+- title: "Wikidata: DeWanda Wise"
+  url: https://www.wikidata.org/wiki/Q33026764
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

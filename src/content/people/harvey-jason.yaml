@@ -1,5 +1,6 @@
 name: Harvey Jason
 born: '1940'
+born_place: "London, United Kingdom"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   including The Lost World: Jurassic Park. With his wife, actress Pamela Franklin, he ran the Mystery Bookstore
   in Los Angeles.
 relevance: related
+ids:
+  wikidata: Q1240407
+  imdb: nm0419256
 sources:
 - title: Harvey Jason - Wikipedia
   url: https://en.wikipedia.org/wiki/Harvey_Jason
+- title: "Wikidata: Harvey Jason"
+  url: https://www.wikidata.org/wiki/Q1240407
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

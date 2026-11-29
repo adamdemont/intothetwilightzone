@@ -2,15 +2,23 @@ name: Elizabeth Berkley
 roles:
 - actor
 born: '1972-07-28'
+born_place: "Farmington Hills, Michigan"
 bio: >-
   Elizabeth Berkley appeared in "Sanctuary" (2002), an episode of the UPN Twilight Zone revival. She played Jessie
   Spano on Saved by the Bell and starred in Paul Verhoeven's Showgirls (1995), and later appeared on CSI: Miami.
 relevance: core
+ids:
+  wikidata: Q129831
+  imdb: nm0000924
 sources:
 - title: Elizabeth Berkley - Wikipedia
   url: https://en.wikipedia.org/wiki/Elizabeth_Berkley
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Elizabeth Berkley"
+  url: https://www.wikidata.org/wiki/Q129831
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

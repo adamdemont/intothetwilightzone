@@ -11,6 +11,7 @@ tz_credits:
   role: Bob Wilson
   ref: 1959/nightmare-at-20-000-feet
 born: '1931-03-22'
+born_place: "Notre-Dame-de-Grâce, Canada"
 bio: >-
   William Shatner is the Canadian actor forever linked to Captain James T. Kirk of Star Trek, who later
   won an Emmy as Denny Crane on Boston Legal and in 2021 became the oldest person to fly to space. His
@@ -19,9 +20,16 @@ bio: >-
   20,000 Feet".
 links:
   wikipedia: https://en.wikipedia.org/wiki/William_Shatner
+ids:
+  wikidata: Q16297
+  imdb: nm0000638
 sources:
 - title: William Shatner - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Shatner
+- title: "Wikidata: William Shatner"
+  url: https://www.wikidata.org/wiki/Q16297
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'William Shatner interview, The Interviews: An Oral History of Television'

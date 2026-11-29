@@ -1,5 +1,6 @@
 name: Shani Wallis
-born: '1933-04-05'
+born: '1933-04-14'
+born_place: "Tottenham, United Kingdom"
 roles:
 - actor
 - singer
@@ -7,9 +8,16 @@ bio: >-
   Shani Wallis appeared in "The Doll" (1971), the Night Gallery segment in which a colonel's niece receives a hideous
   doll sent in revenge. The English singer-actress played Nancy in the Oscar-winning film Oliver! (1968).
 relevance: related
+ids:
+  wikidata: Q3481413
+  imdb: nm0908861
 sources:
 - title: Shani Wallis - Wikipedia
   url: https://en.wikipedia.org/wiki/Shani_Wallis
+- title: "Wikidata: Shani Wallis"
+  url: https://www.wikidata.org/wiki/Q3481413
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1933-04-05 to 1933-04-14: Wikidata and the Wikipedia article (revision 1383278605) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

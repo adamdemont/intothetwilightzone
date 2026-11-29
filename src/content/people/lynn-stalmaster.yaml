@@ -7,16 +7,25 @@ tz_credits:
   role: casting
 born: '1927'
 died: '2021'
+born_place: "Omaha, Nebraska"
+died_place: "Los Angeles, California"
 bio: >-
   Lynn Stalmaster is credited as a casting director on the original Twilight Zone, early in a career that made him
   one of the most influential casting directors in Hollywood. He went on to cast films such as West Side Story,
   In the Heat of the Night, The Graduate, Fiddler on the Roof and Superman, and he was known for championing new
   actors. In 2016 he became the first casting director to receive an honorary Academy Award. He died in 2021.
+ids:
+  wikidata: Q3269565
+  imdb: nm0002679
 sources:
 - title: 'Wikipedia: Lynn Stalmaster'
   url: https://en.wikipedia.org/wiki/Lynn_Stalmaster
 - title: 'TVMaze: The Twilight Zone (1959) crew'
   url: https://www.tvmaze.com/shows/787/the-twilight-zone/crew
+- title: "Wikidata: Lynn Stalmaster"
+  url: https://www.wikidata.org/wiki/Q3269565
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 media:
 - title: 'Lynn Stalmaster interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/lynn-stalmaster

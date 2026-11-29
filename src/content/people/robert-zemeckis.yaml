@@ -2,16 +2,24 @@ name: Robert Zemeckis
 roles:
 - director
 born: '1951-05-14'
+born_place: "Chicago, Illinois"
 bio: >-
   Robert Zemeckis directed Contact (1997), whose opening pull-back from Earth through layers of old radio and television
   broadcasts includes a snippet of the Twilight Zone theme as the camera passes Jupiter. He directed the Back to
   the Future trilogy and Who Framed Roger Rabbit, and won the Academy Award for Best Director for Forrest Gump (1994).
 relevance: tangential
+ids:
+  wikidata: Q187364
+  imdb: nm0000709
 sources:
 - title: Robert Zemeckis - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Zemeckis
 - title: Contact (1997 American film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Contact_(1997_American_film)
+- title: "Wikidata: Robert Zemeckis"
+  url: https://www.wikidata.org/wiki/Q187364
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

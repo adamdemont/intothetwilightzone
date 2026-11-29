@@ -1,14 +1,22 @@
 name: Glynnis O'Connor
 born: '1955-11-19'
+born_place: "New York City, New York"
 roles:
 - actor
 bio: >-
   Glynnis O'Connor starred as the schoolteacher in "The Storyteller" (1986), the 1985-revival segment about a schoolboy
   who keeps his great-great-grandfather alive with nightly stories. She starred in Ode to Billy Joe and Jeremy.
 relevance: core
+ids:
+  wikidata: Q459678
+  imdb: nm0640344
 sources:
 - title: Glynnis O'Connor - Wikipedia
   url: https://en.wikipedia.org/wiki/Glynnis_O%27Connor
+- title: "Wikidata: Glynnis O'Connor"
+  url: https://www.wikidata.org/wiki/Q459678
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

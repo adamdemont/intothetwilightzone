@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1978-05-26'
 died: '2024-06-13'
+born_place: "Encino, California"
+died_place: "Peoria, Arizona"
 bio: >-
   Benji Gregory appeared as a child in "Night of the Meek" (1985), the revival's remake of Rod Serling's Christmas
   episode with Richard Mulligan as the department-store Santa. He became famous as Brian Tanner, the youngest child
   of the family that adopts the alien on ALF (1986-90), and later served in the U.S. Navy.
 relevance: core
+ids:
+  wikidata: Q302324
+  imdb: nm0339745
 sources:
 - title: Benji Gregory - Wikipedia
   url: https://en.wikipedia.org/wiki/Benji_Gregory
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Benji Gregory"
+  url: https://www.wikidata.org/wiki/Q302324
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

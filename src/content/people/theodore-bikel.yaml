@@ -1,6 +1,8 @@
 name: Theodore Bikel
 born: '1924-05-02'
 died: '2015-07-21'
+born_place: "Vienna, Austria"
+died_place: "Westwood, California"
 roles:
 - actor
 - singer
@@ -10,9 +12,16 @@ bio: >-
   The Defiant Ones and created Captain von Trapp in the original Broadway The Sound of Music. He played Tevye in
   Fiddler on the Roof more than 2,000 times and was a well-known folk singer and president of Actors' Equity.
 relevance: core
+ids:
+  wikidata: Q215721
+  imdb: nm0000942
 sources:
 - title: Theodore Bikel - Wikipedia
   url: https://en.wikipedia.org/wiki/Theodore_Bikel
+- title: "Wikidata: Theodore Bikel"
+  url: https://www.wikidata.org/wiki/Q215721
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Barry Levinson
 born: '1942-04-06'
+born_place: "Baltimore, Maryland"
 roles:
 - director
 bio: >-
@@ -7,11 +8,18 @@ bio: >-
   Zone theme and spoofs Serling's opening narration on the air. Levinson won the Academy Award for directing Rain
   Man and also made Diner, The Natural and Wag the Dog, and produced Homicide: Life on the Street.
 relevance: tangential
+ids:
+  wikidata: Q269692
+  imdb: nm0001469
 sources:
 - title: Barry Levinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Levinson
 - title: Good Morning, Vietnam - Wikipedia
   url: https://en.wikipedia.org/wiki/Good_Morning,_Vietnam
+- title: "Wikidata: Barry Levinson"
+  url: https://www.wikidata.org/wiki/Q269692
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,6 +2,7 @@ name: Joyce Van Patten
 roles:
 - actor
 born: '1934-03-09'
+born_place: "New York City, New York"
 bio: >-
   Joyce Van Patten played Eileen Ransome, one half of a troubled married couple who book passage on an elderly ocean
   liner, in the hour-long "Passage on the Lady Anne" (1963). She also appeared in "The Mourners for Johnny Sharp,"
@@ -9,11 +10,18 @@ bio: >-
   on stage and screen, in films such as The Bad News Bears and Mikey and Nicky and on Broadway in Brighton Beach
   Memoirs.
 relevance: core
+ids:
+  wikidata: Q458441
+  imdb: nm0887696
 sources:
 - title: Joyce Van Patten - Wikipedia
   url: https://en.wikipedia.org/wiki/Joyce_Van_Patten
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Joyce Van Patten"
+  url: https://www.wikidata.org/wiki/Q458441
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

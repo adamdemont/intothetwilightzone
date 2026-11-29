@@ -1,5 +1,6 @@
 name: Michael Learned
 born: '1939-04-09'
+born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
 bio: >-
@@ -8,11 +9,18 @@ bio: >-
   for the medical drama Nurse. A stage-trained actress, she later appeared on General Hospital and in Walton reunion
   films.
 relevance: related
+ids:
+  wikidata: Q447248
+  imdb: nm0495229
 sources:
 - title: Michael Learned - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Learned
 - title: The Waltons - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Waltons
+- title: "Wikidata: Michael Learned"
+  url: https://www.wikidata.org/wiki/Q447248
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

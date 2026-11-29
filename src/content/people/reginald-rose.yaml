@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/the-incredible-world-of-horace-ford
 born: '1920-12-10'
 died: '2002-04-19'
+born_place: "New York City, New York"
+died_place: "Norwalk, Connecticut"
 bio: >-
   Reginald Rose, best known for the jury-room drama Twelve Angry Men, is credited with one Twilight Zone
   episode: The Incredible World of Horace Ford (1963), a reworking of a teleplay he had first done for
@@ -15,7 +17,14 @@ bio: >-
   the golden age of live television, he went on to create and write the courtroom series The Defenders.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Reginald_Rose
+ids:
+  wikidata: Q1934890
+  imdb: nm0741627
 sources:
 - title: Reginald Rose - Wikipedia
   url: https://en.wikipedia.org/wiki/Reginald_Rose
+- title: "Wikidata: Reginald Rose"
+  url: https://www.wikidata.org/wiki/Q1934890
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

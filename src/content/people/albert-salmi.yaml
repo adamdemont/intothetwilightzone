@@ -16,6 +16,8 @@ tz_credits:
   ref: 1959/of-late-i-think-of-cliffordville
 born: '1927-03-11'
 died: '1990-04-22'
+born_place: "Brooklyn, New York"
+died_place: "Spokane, Washington"
 bio: >-
   Albert Salmi was an Actors Studio-trained performer who made his name on Broadway in Bus Stop and became
   a familiar face in TV Westerns. He appeared in three Twilight Zone episodes, as a time-displaced outlaw
@@ -23,7 +25,14 @@ bio: >-
   in "Of Late I Think of Cliffordville".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Albert_Salmi
+ids:
+  wikidata: Q1382927
+  imdb: nm0758692
 sources:
 - title: Albert Salmi - Wikipedia
   url: https://en.wikipedia.org/wiki/Albert_Salmi
+- title: "Wikidata: Albert Salmi"
+  url: https://www.wikidata.org/wiki/Q1382927
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

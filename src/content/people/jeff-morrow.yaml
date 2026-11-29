@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1907-01-13'
 died: '1993-12-26'
+born_place: "New York City, New York"
+died_place: "San Fernando Valley, California"
 bio: >-
   Jeff Morrow played Kurt Meyers, one of three stranded astronauts who land in a frozen replica of an Earth town,
   in Charles Beaumont's "Elegy" (1960). A radio and stage actor, he became a 1950s science- fiction lead as the
   alien Exeter in This Island Earth and starred in The Creature Walks Among Us and Kronos.
 relevance: core
+ids:
+  wikidata: Q1686347
+  imdb: nm0607504
 sources:
 - title: Jeff Morrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Morrow
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Jeff Morrow"
+  url: https://www.wikidata.org/wiki/Q1686347
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

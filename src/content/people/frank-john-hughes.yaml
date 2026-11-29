@@ -1,5 +1,6 @@
 name: Frank John Hughes
 born: '1967'
+born_place: "The Bronx, New York"
 roles:
 - actor
 - voice actor
@@ -8,11 +9,18 @@ bio: >-
   Are Due on Maple Street." On screen he is known as Sgt. William "Wild Bill" Guarnere in Band of Brothers and as
   Tom Baker on 24.
 relevance: related
+ids:
+  wikidata: Q933662
+  imdb: nm0400606
 sources:
 - title: Frank John Hughes - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_John_Hughes
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Frank John Hughes"
+  url: https://www.wikidata.org/wiki/Q933662
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

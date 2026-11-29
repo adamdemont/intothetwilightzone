@@ -1,4 +1,8 @@
 name: Paul Newlan
+born: '1903-06-29'
+died: '1973-11-23'
+born_place: "Plattsburgh, New York"
+died_place: "Studio City, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   from the 1930s to the 1970s. His best-known role was Captain Grey, Lee Marvin's superior on the police series
   M Squad (1957-60).
 relevance: core
+ids:
+  wikidata: Q7152710
+  imdb: nm0627945
 sources:
 - title: Paul Newlan - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Newlan
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Brain_Center_at_Whipple%27s
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Paul Newlan"
+  url: https://www.wikidata.org/wiki/Q7152710
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

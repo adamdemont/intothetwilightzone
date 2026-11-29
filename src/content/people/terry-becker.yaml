@@ -1,4 +1,8 @@
 name: Terry Becker
+born: '1930-08-05'
+died: '2014-12-30'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   known as Chief Francis Sharkey on Voyage to the Bottom of the Sea (1965-68). He later worked behind the camera
   as a director and producer.
 relevance: core
+ids:
+  wikidata: Q3518884
+  imdb: nm0065596
 sources:
 - title: Terry Becker - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_Becker
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/I_Am_the_Night%E2%80%94Color_Me_Black
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Terry Becker"
+  url: https://www.wikidata.org/wiki/Q3518884
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

@@ -1,14 +1,22 @@
 name: Rosemary Forsyth
 born: '1943-07-06'
+born_place: "Montreal, Canada"
 roles:
 - actor
 bio: >-
   Rosemary Forsyth appeared in "Deliveries in the Rear" (1972), the Night Gallery segment about a surgeon and body
   snatchers. She co-starred with James Stewart in Shenandoah and with Charlton Heston in The War Lord.
 relevance: related
+ids:
+  wikidata: Q462343
+  imdb: nm0287071
 sources:
 - title: Rosemary Forsyth - Wikipedia
   url: https://en.wikipedia.org/wiki/Rosemary_Forsyth
+- title: "Wikidata: Rosemary Forsyth"
+  url: https://www.wikidata.org/wiki/Q462343
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

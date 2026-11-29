@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1914-08-31'
 died: '1984-09-17'
+born_place: "Zanesville, Ohio"
+died_place: "Los Angeles, California"
 bio: >-
   Richard Basehart starred as Colonel Adam Cook, the astronaut stranded on an alien world who meets its sole survivor,
   Eve, in "Probe 7, Over and Out" (1963). He starred in Fellini's La Strada (1954) and Il Bidone, played Admiral
   Nelson on Voyage to the Bottom of the Sea, and was a sought-after narrator, including for the opening of Knight
   Rider.
 relevance: core
+ids:
+  wikidata: Q963593
+  imdb: nm0000865
 sources:
 - title: Richard Basehart - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Basehart
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Richard Basehart"
+  url: https://www.wikidata.org/wiki/Q963593
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

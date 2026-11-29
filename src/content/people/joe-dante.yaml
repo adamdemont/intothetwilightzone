@@ -11,14 +11,22 @@ tz_credits:
   role: director
   ref: 1985/the-shadow-man
 born: '1946-11-28'
+born_place: "Morristown, New Jersey"
 bio: >-
   Joe Dante directed It's a Good Life, the third segment of Twilight Zone: The Movie, reimagining Jerome
   Bixby's tale of an all-powerful boy as a cartoon-colored nightmare with Kathleen Quinlan as the stranger
   drawn into his house. He returned to the franchise to direct The Shadow Man for the 1985 revival. A
   lifelong genre enthusiast, he is best known for Piranha, The Howling, Gremlins and Matinee.
+ids:
+  wikidata: Q455279
+  imdb: nm0001102
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: Joe Dante - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Dante
+- title: "Wikidata: Joe Dante"
+  url: https://www.wikidata.org/wiki/Q455279
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

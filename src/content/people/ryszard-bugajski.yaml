@@ -2,19 +2,28 @@ name: Ryszard Bugajski
 roles:
 - director
 - writer
-born: '1943-04-07'
-died: '2019-04-07'
+born: '1943-04-27'
+died: '2019-06-07'
+born_place: "Warsaw, Poland"
+died_place: "Warsaw, Poland"
 bio: >-
   Ryszard Bugajski directed several segments of the 1980s revival's Toronto-produced third season (1988-89), including
   "Street of Shadows," "Room 2426," "Memories" and "Many, Many Monkeys." The Polish director's film Interrogation
   (1982), about a woman imprisoned by Stalinist secret police, was banned by the communist authorities, leading
   him to emigrate to Canada; when finally released in 1989 it won Krystyna Janda the best-actress prize at Cannes.
 relevance: core
+ids:
+  wikidata: Q432961
+  imdb: nm0003794
 sources:
 - title: Ryszard Bugajski - Wikipedia
   url: https://en.wikipedia.org/wiki/Ryszard_Bugajski
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Ryszard Bugajski"
+  url: https://www.wikidata.org/wiki/Q432961
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1943-04-07 to 1943-04-27: Wikidata and the Wikipedia article (revision 1370869923) agree. Corrects died from 2019-04-07 to 2019-06-07: Wikidata and the Wikipedia article (revision 1370869923) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

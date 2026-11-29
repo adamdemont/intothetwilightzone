@@ -4,16 +4,24 @@ roles:
 - director
 - author
 born: '1956-03-11'
+born_place: "Greenwich, Connecticut"
 bio: >-
   D. J. MacHale wrote and directed Tower of Terror (1997), the Disney television film built on the Twilight Zone
   Tower of Terror theme-park ride, starring Steve Guttenberg and Kirsten Dunst. He co- created Nickelodeon's anthology
   Are You Afraid of the Dark? and wrote the Pendragon fantasy novels.
 relevance: core
+ids:
+  wikidata: Q2367724
+  imdb: nm0532530
 sources:
 - title: D. J. MacHale - Wikipedia
   url: https://en.wikipedia.org/wiki/D._J._MacHale
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
+- title: "Wikidata: D. J. MacHale"
+  url: https://www.wikidata.org/wiki/Q2367724
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

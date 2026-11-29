@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1930-04-14'
 died: '2018-01-16'
+born_place: "San Francisco, California"
+died_place: "Santa Barbara, California"
 bio: >-
   Bradford Dillman played the reclusive painter Richard Pickman in Night Gallery's adaptation of H. P. Lovecraft's
   "Pickman's Model" (1971). He shared the Cannes best-actor award for Compulsion (1959) and worked prolifically
   in film and television, from Escape from the Planet of the Apes to Piranha.
 relevance: related
+ids:
+  wikidata: Q896953
+  imdb: nm0226947
 sources:
 - title: Bradford Dillman - Wikipedia
   url: https://en.wikipedia.org/wiki/Bradford_Dillman
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Bradford Dillman"
+  url: https://www.wikidata.org/wiki/Q896953
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1936-11-08'
 died: '2014-12-18'
+born_place: "Ancona, Italy"
+died_place: "Rome, Italy"
 bio: >-
   Virna Lisi co-starred with Frank Sinatra in Assault on a Queen (1966), the caper film Rod Serling adapted from
   Jack Finney's novel about a gang that raises a sunken U-boat to rob the Queen Mary. The Italian actress had been
   groomed by Hollywood as a new star after How to Murder Your Wife (1965), and much later won the Best Actress prize
   at Cannes for La Reine Margot (1994).
 relevance: related
+ids:
+  wikidata: Q106627
+  imdb: nm0514059
 sources:
 - title: Virna Lisi - Wikipedia
   url: https://en.wikipedia.org/wiki/Virna_Lisi
 - title: Assault on a Queen - Wikipedia
   url: https://en.wikipedia.org/wiki/Assault_on_a_Queen
+- title: "Wikidata: Virna Lisi"
+  url: https://www.wikidata.org/wiki/Q106627
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

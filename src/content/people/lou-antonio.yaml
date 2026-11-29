@@ -3,16 +3,24 @@ roles:
 - actor
 - director
 born: '1934-01-23'
+born_place: "Oklahoma City, Oklahoma"
 bio: >-
   Lou Antonio appeared in the third-season Night Gallery segment "Death on a Barge" (1973), Leonard Nimoy's directorial
   episode about a young vampire played by Lesley Ann Warren. An actor remembered as Koko in Cool Hand Luke, he became
   a prolific Emmy-winning television director.
 relevance: related
+ids:
+  wikidata: Q3260112
+  imdb: nm0031398
 sources:
 - title: Lou Antonio - Wikipedia
   url: https://en.wikipedia.org/wiki/Lou_Antonio
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Lou Antonio"
+  url: https://www.wikidata.org/wiki/Q3260112
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

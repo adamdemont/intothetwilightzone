@@ -3,16 +3,25 @@ roles:
 - director
 born: '1921-02-22'
 died: '2003-04-07'
+born_place: "Manchester, United Kingdom"
+died_place: "Ojai, California"
 bio: >-
   David Greene directed "A Piano in the House" (1962), Earl Hamner Jr.'s story of a cruel theatre critic who buys
   a player piano that reveals people's true natures. The English-born director later won Emmys for episodes of Rich
   Man, Poor Man and Roots and directed the film of Godspell (1973).
 relevance: core
+ids:
+  wikidata: Q556343
+  imdb: nm0338719
 sources:
 - title: David Greene (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Greene_(director)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: David Greene (director)"
+  url: https://www.wikidata.org/wiki/Q556343
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

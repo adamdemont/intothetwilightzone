@@ -16,13 +16,21 @@ tz_credits:
   role: writer/director
   ref: 1985/the-leprechaun-artist
 born: '1949'
+born_place: "Somerset, Kentucky"
 bio: >-
   Tommy Lee Wallace, a longtime collaborator of John Carpenter and director of Halloween III: Season of
   the Witch, directed three segments of the 1985 revival, Dreams for Sale, Little Boy Lost and The Leprechaun-Artist,
   the last of which he also co-wrote. He later directed the 1990 miniseries of Stephen King's It.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Tommy_Lee_Wallace
+ids:
+  wikidata: Q574983
+  imdb: nm0908890
 sources:
 - title: Tommy Lee Wallace - Wikipedia
   url: https://en.wikipedia.org/wiki/Tommy_Lee_Wallace
+- title: "Wikidata: Tommy Lee Wallace"
+  url: https://www.wikidata.org/wiki/Q574983
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

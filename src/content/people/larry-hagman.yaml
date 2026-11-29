@@ -1,6 +1,8 @@
 name: Larry Hagman
 born: '1931-09-21'
 died: '2012-11-23'
+born_place: "Fort Worth, Texas"
+died_place: "Dallas, Texas"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   as Major Tony Nelson on I Dream of Jeannie and later became world-famous as the oil baron J.R. Ewing on Dallas.
   He was the son of Broadway star Mary Martin.
 relevance: related
+ids:
+  wikidata: Q100440
+  imdb: nm0001306
 sources:
 - title: Larry Hagman - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Hagman
+- title: "Wikidata: Larry Hagman"
+  url: https://www.wikidata.org/wiki/Q100440
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,16 +3,24 @@ roles:
 - actor
 - author
 born: '1966-05-17'
+born_place: "Iowa City, Iowa"
 bio: >-
   Hill Harper appeared in "Shades of Guilt" (2002), an episode of the UPN Twilight Zone revival about a bigoted
   man who wakes to find himself Black. He played the medical examiner Sheldon Hawkes on CSI: NY and Dr. Marcus Andrews
   on The Good Doctor, and has written several advice books for young people.
 relevance: core
+ids:
+  wikidata: Q463536
+  imdb: nm0004991
 sources:
 - title: Hill Harper - Wikipedia
   url: https://en.wikipedia.org/wiki/Hill_Harper
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Hill Harper"
+  url: https://www.wikidata.org/wiki/Q463536
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -2,15 +2,23 @@ name: Sean Patrick Flanery
 roles:
 - actor
 born: '1965-10-11'
+born_place: "Lake Charles, Louisiana"
 bio: >-
   Sean Patrick Flanery appeared in "Cold Fusion" (2003), an episode of the UPN Twilight Zone revival. He played
   the title role in The Young Indiana Jones Chronicles (1992-93) and Connor MacManus in The Boondock Saints.
 relevance: core
+ids:
+  wikidata: Q447967
+  imdb: nm0001218
 sources:
 - title: Sean Patrick Flanery - Wikipedia
   url: https://en.wikipedia.org/wiki/Sean_Patrick_Flanery
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Sean Patrick Flanery"
+  url: https://www.wikidata.org/wiki/Q447967
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

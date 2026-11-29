@@ -1,6 +1,8 @@
 name: Barry Atwater
 born: '1918-05-16'
 died: '1978-05-24'
+born_place: "Denver, Colorado"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   segment "The Doll of Death." He is best remembered as Janos Skorzeny, the silent vampire hunted by Darren McGavin
   in The Night Stalker (1972), and as the Vulcan philosopher Surak in Star Trek's "The Savage Curtain."
 relevance: core
+ids:
+  wikidata: Q4863977
+  imdb: nm0041136
 sources:
 - title: Barry Atwater - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Atwater
+- title: "Wikidata: Barry Atwater"
+  url: https://www.wikidata.org/wiki/Q4863977
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

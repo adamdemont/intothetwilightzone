@@ -2,16 +2,24 @@ name: Donna Dixon
 roles:
 - actor
 born: '1957-07-20'
+born_place: "Alexandria, Virginia"
 bio: >-
   Donna Dixon played the junior stewardess in George Miller's "Nightmare at 20,000 Feet" segment of Twilight Zone:
   The Movie (1983), opposite John Lithgow's terrified passenger. She co-starred in the sitcom Bosom Buddies and
   in Spies Like Us (1985) with Dan Aykroyd, whom she married.
 relevance: core
+ids:
+  wikidata: Q452169
+  imdb: nm0001146
 sources:
 - title: Donna Dixon - Wikipedia
   url: https://en.wikipedia.org/wiki/Donna_Dixon
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
+- title: "Wikidata: Donna Dixon"
+  url: https://www.wikidata.org/wiki/Q452169
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

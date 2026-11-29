@@ -1,5 +1,6 @@
 name: Rosemary Dunsmore
 born: '1952'
+born_place: "Edmonton, Canada"
 roles:
 - actor
 - director
@@ -7,9 +8,16 @@ bio: >-
   Rosemary Dunsmore appeared in "Appointment on Route 17" (1988), a third-season episode of the 1985 revival. She
   is a Canadian actress and director with a long career in Toronto-made film, television and theatre.
 relevance: core
+ids:
+  wikidata: Q1614266
+  imdb: nm0243024
 sources:
 - title: Rosemary Dunsmore - Wikipedia
   url: https://en.wikipedia.org/wiki/Rosemary_Dunsmore
+- title: "Wikidata: Rosemary Dunsmore"
+  url: https://www.wikidata.org/wiki/Q1614266
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

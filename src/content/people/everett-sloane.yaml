@@ -1,6 +1,8 @@
 name: Everett Sloane
 born: '1909-10-01'
 died: '1965-08-06'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   Bernstein in Citizen Kane and the crippled lawyer Bannister in The Lady from Shanghai. He was also a busy radio
   and voice actor, voicing the title character of the cartoon Dick Tracy.
 relevance: core
+ids:
+  wikidata: Q600233
+  imdb: nm0806041
 sources:
 - title: Everett Sloane - Wikipedia
   url: https://en.wikipedia.org/wiki/Everett_Sloane
 - title: Patterns (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patterns_(film)
+- title: "Wikidata: Everett Sloane"
+  url: https://www.wikidata.org/wiki/Q600233
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,4 +1,6 @@
 name: Gerard Johnstone
+born: '1976-03-04'
+born_place: "Invercargill, New Zealand"
 roles:
 - director
 - writer
@@ -7,9 +9,16 @@ bio: >-
   Tina of "Living Doll." The New Zealand filmmaker had earlier made the horror comedy Housebound (2014), and he
   also directed the sequel M3GAN 2.0.
 relevance: tangential
+ids:
+  wikidata: Q22987973
+  imdb: nm2067421
 sources:
 - title: Gerard Johnstone - Wikipedia
   url: https://en.wikipedia.org/wiki/Gerard_Johnstone
+- title: "Wikidata: Gerard Johnstone"
+  url: https://www.wikidata.org/wiki/Q22987973
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

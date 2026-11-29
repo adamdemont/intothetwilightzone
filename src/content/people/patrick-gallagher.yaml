@@ -1,5 +1,6 @@
 name: Patrick Gallagher
 born: '1968'
+born_place: "Chilliwack, Canada"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   station on Christmas Eve. The Canadian actor is known as Attila the Hun in the Night at the Museum films and as
   football coach Ken Tanaka on Glee.
 relevance: core
+ids:
+  wikidata: Q119966
+  imdb: nm0302466
 sources:
 - title: Patrick Gallagher (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patrick_Gallagher_(actor)
+- title: "Wikidata: Patrick Gallagher (actor)"
+  url: https://www.wikidata.org/wiki/Q119966
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

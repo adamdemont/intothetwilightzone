@@ -1,6 +1,8 @@
 name: George R. Robertson
 born: '1933'
 died: '2023'
+born_place: "Brampton, Canada"
+died_place: "Toronto, Canada"
 roles:
 - actor
 bio: >-
@@ -8,12 +10,19 @@ bio: >-
   third season of the 1985 Twilight Zone revival. He is best known as Commissioner Henry Hurst in six Police Academy
   films, and also appeared in Airport and many Canadian productions.
 relevance: core
+ids:
+  wikidata: Q5543663
+  imdb: nm0731849
 sources:
 - title: George R. Robertson - Wikipedia
   url: https://en.wikipedia.org/wiki/George_R._Robertson
 - title: George R. Robertson (1933-2023), Police Academy's Chief Hurst - Legacy.com
   url: >-
     https://www.legacy.com/news/celebrity-deaths/george-r-robertson-1933-2023-police-academys-chief-hurst
+- title: "Wikidata: George R. Robertson"
+  url: https://www.wikidata.org/wiki/Q5543663
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

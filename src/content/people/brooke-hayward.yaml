@@ -7,12 +7,16 @@ tz_credits:
   role: actor (as Paula Harper)
   ref: 1959/the-masks
 born: '1937-07-05'
+born_place: "Los Angeles, California"
 bio: >-
   Brooke Hayward played Paula Harper, the vain granddaughter who spends her time admiring herself in mirrors, in
   "The Masks" (1964). The daughter of the agent and producer Leland Hayward and the actress Margaret Sullavan, she
   acted briefly in the early 1960s. She wrote the bestselling family memoir Haywire (1977), later made into a television
   film, and was married to Dennis Hopper during the 1960s.
 relevance: core
+ids:
+  wikidata: Q4974445
+  imdb: nm0371713
 sources:
 - title: Brooke Hayward - Wikipedia
   url: https://en.wikipedia.org/wiki/Brooke_Hayward
@@ -20,6 +24,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Masks
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Brooke Hayward"
+  url: https://www.wikidata.org/wiki/Q4974445
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

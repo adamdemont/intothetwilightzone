@@ -1,16 +1,24 @@
 name: Don Stark
 roles:
 - actor
-born: '1954-12-15'
+born: '1954-07-05'
+born_place: "New York City, New York"
 bio: >-
   Don Stark appeared in "The Last Defender of Camelot" (1986), the 1980s revival's adaptation of Roger Zelazny's
   story about Lancelot living on into modern times. He is best known as Bob Pinciotti on That '70s Show.
 relevance: core
+ids:
+  wikidata: Q1239533
+  imdb: nm0823155
 sources:
 - title: Don Stark - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Stark
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Don Stark"
+  url: https://www.wikidata.org/wiki/Q1239533
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1954-12-15 to 1954-07-05: Wikidata and the Wikipedia article (revision 1388686567) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

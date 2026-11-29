@@ -11,6 +11,8 @@ tz_credits:
   role: adapter
 born: '1943-03-30'
 died: '2019-05-29'
+born_place: "Stockton, California"
+died_place: "California, United States"
 bio: >-
   Horror writer Dennis Etchison was the principal adapter of The Twilight Zone Radio Dramas, turning dozens
   of the original television scripts into full-cast audio plays for the series launched in 2002 with Stacy
@@ -20,7 +22,14 @@ bio: >-
   Achievement.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Dennis_Etchison
+ids:
+  wikidata: Q5258392
+  imdb: nm0262023
 sources:
 - title: Dennis Etchison - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Etchison
+- title: "Wikidata: Dennis Etchison"
+  url: https://www.wikidata.org/wiki/Q5258392
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

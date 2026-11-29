@@ -10,6 +10,8 @@ tz_credits:
   role: producer
 born: '1910-07-10'
 died: '2002-11-15'
+born_place: "New York City, New York"
+died_place: "Santa Monica, California"
 bio: >-
   Bert Granet's connection to The Twilight Zone predates the series itself: he produced Serling's time-travel
   drama The Time Element for Westinghouse Desilu Playhouse in 1958, whose success helped persuade CBS
@@ -17,7 +19,14 @@ bio: >-
   career included RKO features such as The Locket (1946) and producing The Untouchables for Desilu.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Bert_Granet
+ids:
+  wikidata: Q966656
+  imdb: nm0334986
 sources:
 - title: Bert Granet - Wikipedia
   url: https://en.wikipedia.org/wiki/Bert_Granet
+- title: "Wikidata: Bert Granet"
+  url: https://www.wikidata.org/wiki/Q966656
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

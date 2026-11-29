@@ -1,6 +1,8 @@
 name: Dennis Weaver
 born: '1924-06-04'
 died: '2006-02-24'
+born_place: "Joplin, Missouri"
+died_place: "Ridgway, Colorado"
 roles:
 - actor
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   motorist in Duel, Steven Spielberg's TV film of Richard Matheson's script. He won an Emmy as Chester on Gunsmoke
   and later starred as McCloud.
 relevance: core
+ids:
+  wikidata: Q365550
+  imdb: nm0915840
 sources:
 - title: Dennis Weaver - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Weaver
 - title: Shadow Play (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Shadow_Play_(The_Twilight_Zone)
+- title: "Wikidata: Dennis Weaver"
+  url: https://www.wikidata.org/wiki/Q365550
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

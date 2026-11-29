@@ -1,4 +1,6 @@
 name: Mari Morrow
+born: '1974-02-18'
+born_place: "Miami, Florida"
 roles:
 - actor
 bio: >-
@@ -6,9 +8,16 @@ bio: >-
   up Black and discovers the racism he once dismissed. Her film work includes Def Jam's How to Be a Player, Dead
   Man on Campus and Children of the Corn III, and she has made many television guest appearances.
 relevance: core
+ids:
+  wikidata: Q1719161
+  imdb: nm0005248
 sources:
 - title: Mari Morrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Mari_Morrow
+- title: "Wikidata: Mari Morrow"
+  url: https://www.wikidata.org/wiki/Q1719161
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

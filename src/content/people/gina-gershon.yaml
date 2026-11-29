@@ -2,16 +2,24 @@ name: Gina Gershon
 roles:
 - actor
 born: '1962-06-10'
+born_place: "Los Angeles, California"
 bio: >-
   Gina Gershon appeared early in her career in "Time and Teresa Golowitz" (1987), a revival episode in which a dying
   songwriter bargains with the Devil to relive a night from his youth. She went on to star in Bound (1996), Face/Off
   (1997) and Showgirls, and on Broadway played Sally Bowles in Cabaret.
 relevance: core
+ids:
+  wikidata: Q229325
+  imdb: nm0000153
 sources:
 - title: Gina Gershon - Wikipedia
   url: https://en.wikipedia.org/wiki/Gina_Gershon
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Gina Gershon"
+  url: https://www.wikidata.org/wiki/Q229325
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1931-01-09'
 died: '1981-04-24'
+born_place: "Los Angeles, California"
+died_place: "Santa Barbara County, California"
 bio: >-
   Pat Conway guest-starred in "Mantrap" (1966), an episode of Rod Serling's western The Loner. He starred as Sheriff
   Clay Hollister in the late-1950s western series Tombstone Territory and was the grandson of silent-film director
   Jack Conway.
 relevance: related
+ids:
+  wikidata: Q2886350
+  imdb: nm0176754
 sources:
 - title: Pat Conway - Wikipedia
   url: https://en.wikipedia.org/wiki/Pat_Conway
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Pat Conway"
+  url: https://www.wikidata.org/wiki/Q2886350
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

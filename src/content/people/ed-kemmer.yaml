@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1921-10-29'
 died: '2004-11-09'
+born_place: "Reading, Pennsylvania"
+died_place: "New York City, New York"
 bio: >-
   Ed Kemmer played the flight engineer who dismisses William Shatner's frantic passenger in "Nightmare at 20,000
   Feet" (1963), Richard Matheson's gremlin-on-the-wing episode. A World War II fighter pilot who spent time as a
   prisoner of war, he starred as Commander Buzz Corry in the early live television series Space Patrol (1950-55)
   and later worked on soap operas.
 relevance: core
+ids:
+  wikidata: Q3047181
+  imdb: nm0447220
 sources:
 - title: Ed Kemmer - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Kemmer
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Ed Kemmer"
+  url: https://www.wikidata.org/wiki/Q3047181
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

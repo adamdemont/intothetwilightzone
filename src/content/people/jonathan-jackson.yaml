@@ -3,16 +3,24 @@ roles:
 - actor
 - musician
 born: '1982-05-11'
+born_place: "Orlando, Florida"
 bio: >-
   Jonathan Jackson starred in "Sunrise" (2003), an episode of the UPN Twilight Zone revival. He won five Daytime
   Emmy Awards as Lucky Spencer on General Hospital, played the musician Avery Barkley on Nashville, and fronts the
   rock band Enation.
 relevance: core
+ids:
+  wikidata: Q525716
+  imdb: nm0005044
 sources:
 - title: Jonathan Jackson (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jonathan_Jackson_(actor)
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Jonathan Jackson (actor)"
+  url: https://www.wikidata.org/wiki/Q525716
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

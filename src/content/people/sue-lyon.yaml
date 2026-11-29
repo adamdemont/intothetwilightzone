@@ -1,6 +1,8 @@
 name: Sue Lyon
 born: '1946-07-10'
 died: '2019-12-26'
+born_place: "Davenport, Iowa"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Lolita (1962), winning a Golden Globe as most promising newcomer, and she followed it with John Huston's The Night
   of the Iguana.
 relevance: related
+ids:
+  wikidata: Q436722
+  imdb: nm0528987
 sources:
 - title: Sue Lyon - Wikipedia
   url: https://en.wikipedia.org/wiki/Sue_Lyon
+- title: "Wikidata: Sue Lyon"
+  url: https://www.wikidata.org/wiki/Q436722
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

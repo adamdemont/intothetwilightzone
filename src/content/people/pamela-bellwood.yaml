@@ -2,16 +2,24 @@ name: Pamela Bellwood
 roles:
 - actor
 born: '1951-06-26'
+born_place: "New York City, New York"
 bio: >-
   Pamela Bellwood appeared in "Cat and Mouse" (1989), a third-season episode of the 1985 revival about a woman who
   falls in love with a man who turns out to be a cat transformed into human form. She is best known as Claudia Blaisdel
   on Dynasty.
 relevance: core
+ids:
+  wikidata: Q435230
+  imdb: nm0000900
 sources:
 - title: Pamela Bellwood - Wikipedia
   url: https://en.wikipedia.org/wiki/Pamela_Bellwood
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Pamela Bellwood"
+  url: https://www.wikidata.org/wiki/Q435230
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

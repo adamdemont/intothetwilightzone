@@ -1,5 +1,6 @@
 name: Al Leong
 born: '1952'
+born_place: "St. Louis, Missouri"
 roles:
 - actor
 - stuntman
@@ -8,9 +9,16 @@ bio: >-
   cookies come true. A martial artist and stuntman with a trademark long hair and Fu Manchu moustache, he is a familiar
   henchman in Lethal Weapon, Big Trouble in Little China and Die Hard.
 relevance: core
+ids:
+  wikidata: Q1517888
+  imdb: nm0502959
 sources:
 - title: Al Leong - Wikipedia
   url: https://en.wikipedia.org/wiki/Al_Leong
+- title: "Wikidata: Al Leong"
+  url: https://www.wikidata.org/wiki/Q1517888
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,5 +1,8 @@
 name: Mike Nussbaum
 born: '1923-12-29'
+died: '2023-12-23'
+born_place: "Chicago, Illinois"
+died_place: "Chicago, Illinois"
 roles:
 - actor
 - voice actor
@@ -9,11 +12,18 @@ bio: >-
   in David Mamet's Glengarry Glen Ross and worked often with Mamet on stage and screen, including House of Games.
   His film work also includes Men in Black, and he kept performing on stage past his 95th birthday.
 relevance: related
+ids:
+  wikidata: Q15457900
+  imdb: nm0638276
 sources:
 - title: Mike Nussbaum - Wikipedia
   url: https://en.wikipedia.org/wiki/Mike_Nussbaum
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Mike Nussbaum"
+  url: https://www.wikidata.org/wiki/Q15457900
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

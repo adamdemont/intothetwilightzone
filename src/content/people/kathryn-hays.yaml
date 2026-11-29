@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1933-07-26'
 died: '2022-03-25'
+born_place: "Princeton, Illinois"
+died_place: "Fairfield, Connecticut"
 bio: >-
   Kathryn Hays appeared in "She'll Be Company for You" (1972), a third-season Night Gallery episode about a widower
   haunted after his invalid wife's death. She is best known as Kim Hughes on As the World Turns, which she played
   for nearly four decades, and as the mute empath Gem in the Star Trek episode "The Empath."
 relevance: related
+ids:
+  wikidata: Q6377050
+  imdb: nm0371624
 sources:
 - title: Kathryn Hays - Wikipedia
   url: https://en.wikipedia.org/wiki/Kathryn_Hays
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Kathryn Hays"
+  url: https://www.wikidata.org/wiki/Q6377050
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

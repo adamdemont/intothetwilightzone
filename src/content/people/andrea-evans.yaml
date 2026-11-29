@@ -2,18 +2,27 @@ name: Andrea Evans
 roles:
 - actor
 - voice actor
-born: '1957-03-18'
+born: '1957-06-18'
 died: '2023-07-09'
+born_place: "Aurora, Illinois"
+died_place: "Pasadena, California"
 bio: >-
   Andrea Evans voiced roles in The Twilight Zone Radio Dramas adaptations of "Twenty-Two" and "Cavender Is Coming."
   She was best known as the schemer Tina Lord on the soap opera One Life to Live, and also appeared on The Bold
   and the Beautiful and Passions.
 relevance: related
+ids:
+  wikidata: Q2686976
+  imdb: nm0262529
 sources:
 - title: Andrea Evans - Wikipedia
   url: https://en.wikipedia.org/wiki/Andrea_Evans
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Andrea Evans"
+  url: https://www.wikidata.org/wiki/Q2686976
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1957-03-18 to 1957-06-18: Wikidata and the Wikipedia article (revision 1363960861) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

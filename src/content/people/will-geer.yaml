@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1902-03-09'
 died: '1978-04-22'
+born_place: "Frankfort, Indiana"
+died_place: "Los Angeles, California"
 bio: >-
   Will Geer appeared in "Die Now, Pay Later," one of the short Night Gallery sketches first seen when the series
   went into syndication, as a small-town undertaker running a sale on funerals. He is best known as Grandpa Zebulon
@@ -10,11 +12,18 @@ bio: >-
   that won him an Emmy in 1975. Blacklisted in the 1950s, he founded the Will Geer Theatricum Botanicum in Topanga
   Canyon.
 relevance: related
+ids:
+  wikidata: Q1279389
+  imdb: nm0002095
 sources:
 - title: Will Geer - Wikipedia
   url: https://en.wikipedia.org/wiki/Will_Geer
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Will Geer"
+  url: https://www.wikidata.org/wiki/Q1279389
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

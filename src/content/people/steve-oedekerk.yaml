@@ -3,16 +3,24 @@ roles:
 - director
 - writer
 born: '1961-11-27'
+born_place: "Los Angeles, California"
 bio: >-
   Steve Oedekerk wrote and directed Ace Ventura: When Nature Calls (1995), one of the many comedies that nod to
   "Nightmare at 20,000 Feet." He co-wrote The Nutty Professor and Patch Adams, created the animated Jimmy Neutron,
   and made the comedy Kung Pow! Enter the Fist.
 relevance: tangential
+ids:
+  wikidata: Q562063
+  imdb: nm0644203
 sources:
 - title: Steve Oedekerk - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Oedekerk
 - title: Nightmare at 20,000 Feet - Wikipedia
   url: https://en.wikipedia.org/wiki/Nightmare_at_20,000_Feet
+- title: "Wikidata: Steve Oedekerk"
+  url: https://www.wikidata.org/wiki/Q562063
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

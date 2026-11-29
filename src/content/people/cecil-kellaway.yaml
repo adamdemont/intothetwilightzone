@@ -1,6 +1,8 @@
 name: Cecil Kellaway
 born: '1890-08-22'
 died: '1973-02-28'
+born_place: "Cape Town, South Africa"
+died_place: "Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -10,9 +12,16 @@ bio: >-
   Postman Always Rings Twice. He was twice nominated for the Academy Award for best supporting actor, for The Luck
   of the Irish (1948) and Guess Who's Coming to Dinner (1967).
 relevance: core
+ids:
+  wikidata: Q891104
+  imdb: nm0445523
 sources:
 - title: Cecil Kellaway - Wikipedia
   url: https://en.wikipedia.org/wiki/Cecil_Kellaway
+- title: "Wikidata: Cecil Kellaway"
+  url: https://www.wikidata.org/wiki/Q891104
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

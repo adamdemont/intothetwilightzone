@@ -35,14 +35,23 @@ tz_credits:
   ref: 1985/the-road-less-traveled
 born: '1939-08-02'
 died: '2015-08-30'
+born_place: "Cleveland, Ohio"
+died_place: "Los Angeles, California"
 bio: >-
   Wes Craven, already known for The Last House on the Left and A Nightmare on Elm Street, directed seven
   segments for the 1985 revival's first two seasons, including the premiere's Shatterday with Bruce Willis,
   the apocalyptic A Little Peace and Quiet and the romantic ghost story Her Pilgrim Soul. He later created
   the Scream franchise.
+ids:
+  wikidata: Q223992
+  imdb: nm0000127
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
 - title: Wes Craven - Wikipedia
   url: https://en.wikipedia.org/wiki/Wes_Craven
+- title: "Wikidata: Wes Craven"
+  url: https://www.wikidata.org/wiki/Q223992
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/the-brain-center-at-whipples
 born: '1903-09-29'
 died: '1973-04-11'
+born_place: "Brooklyn, New York"
+died_place: "Encino, California"
 bio: >-
   Ted de Corsia played Dickerson, the long-serving foreman who is laid off and tries to destroy the machine with
   a gun, in "The Brain Center at Whipple's" (1964). A radio actor in New York, he moved to films as a tough-guy
@@ -15,6 +17,9 @@ bio: >-
   (1947) and Stanley Kubrick's The Killing (1956). He also played Captain Farragut in Disney's 20,000 Leagues Under
   the Sea (1954).
 relevance: core
+ids:
+  wikidata: Q472418
+  imdb: nm0208125
 sources:
 - title: Ted de Corsia - Wikipedia
   url: https://en.wikipedia.org/wiki/Ted_de_Corsia
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Brain_Center_at_Whipple%27s
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Ted de Corsia"
+  url: https://www.wikidata.org/wiki/Q472418
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

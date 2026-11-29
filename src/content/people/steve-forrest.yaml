@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1925-09-29'
 died: '2013-05-18'
+born_place: "Huntsville, Texas"
+died_place: "Thousand Oaks, California"
 bio: >-
   Steve Forrest starred as astronaut Major Robert Gaines, who returns from orbit to a subtly different Earth, in
   "The Parallel" (1963), and starred in Jeopardy Run, the unsold adventure pilot Rod Serling made in Hong Kong late
@@ -10,11 +12,18 @@ bio: >-
   and "Hatred unto Death" (1973). The younger brother of Dana Andrews, he won a Golden Globe as a newcomer for So
   Big (1953) and is best known as Lt. Hondo Harrelson on S.W.A.T.
 relevance: core
+ids:
+  wikidata: Q1442301
+  imdb: nm0002079
 sources:
 - title: Steve Forrest (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Forrest_(actor)
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Steve Forrest (actor)"
+  url: https://www.wikidata.org/wiki/Q1442301
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

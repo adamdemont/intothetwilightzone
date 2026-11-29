@@ -1,6 +1,8 @@
 name: Estelle Winwood
 born: '1883-01-24'
 died: '1984-06-20'
+born_place: "Lee, United Kingdom"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   and in films such as The Glass Slipper and The Producers she specialized in eccentric old women. She worked into
   her nineties and lived to 101.
 relevance: core
+ids:
+  wikidata: Q454028
+  imdb: nm0936115
 sources:
 - title: Estelle Winwood - Wikipedia
   url: https://en.wikipedia.org/wiki/Estelle_Winwood
+- title: "Wikidata: Estelle Winwood"
+  url: https://www.wikidata.org/wiki/Q454028
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

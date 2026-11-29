@@ -1,6 +1,8 @@
 name: Roberts Blossom
 born: '1924-03-25'
 died: '2011-07-08'
+born_place: "New Haven, Connecticut"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -10,9 +12,16 @@ bio: >-
   Kind, Christine and Deranged, in which he played an Ed Gein-like killer. He was also an Obie- winning stage actor
   and a published poet.
 relevance: core
+ids:
+  wikidata: Q443592
+  imdb: nm0089348
 sources:
 - title: Roberts Blossom - Wikipedia
   url: https://en.wikipedia.org/wiki/Roberts_Blossom
+- title: "Wikidata: Roberts Blossom"
+  url: https://www.wikidata.org/wiki/Q443592
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

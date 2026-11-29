@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1942-03-29'
 died: '2018-10-06'
+born_place: "Atlanta, Georgia"
+died_place: "Los Angeles, California"
 bio: >-
   Scott Wilson starred in "Quarantine" (1986), the revival episode written by Steven Bochco and Alan Brennert about
   a weapons scientist awakened from cryogenic sleep into a pacifist future society. He played the killer Richard
   Hickock in In Cold Blood (1967), the test pilot Scott Crossfield in The Right Stuff, and the farmer Hershel Greene
   on The Walking Dead.
 relevance: core
+ids:
+  wikidata: Q718135
+  imdb: nm0934113
 sources:
 - title: Scott Wilson (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Wilson_(actor)
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Scott Wilson (actor)"
+  url: https://www.wikidata.org/wiki/Q718135
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

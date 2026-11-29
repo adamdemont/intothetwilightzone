@@ -4,16 +4,25 @@ roles:
 - singer
 born: '1907-04-21'
 died: '1986-11-08'
+born_place: "New York City, New York"
+died_place: "North Hollywood, California"
 bio: >-
   Beatrice Kay appeared in "Cool Air" (1971), Night Gallery's adaptation of H. P. Lovecraft's story about a doctor
   who keeps his apartment refrigerated to stay alive. A vaudeville and radio singer famous for her renditions of
   Gay Nineties songs, she also acted in films such as Underworld U.S.A.
 relevance: related
+ids:
+  wikidata: Q4877166
+  imdb: nm0443000
 sources:
 - title: Beatrice Kay - Wikipedia
   url: https://en.wikipedia.org/wiki/Beatrice_Kay
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Beatrice Kay"
+  url: https://www.wikidata.org/wiki/Q4877166
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

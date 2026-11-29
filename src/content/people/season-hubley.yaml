@@ -1,17 +1,25 @@
 name: Season Hubley
 roles:
 - actor
-born: '1951-05-14'
+born: '1951-03-14'
+born_place: "New York City, New York"
 bio: >-
   Season Hubley starred in "Little Boy Lost" (1985), a first-season revival episode about a photographer torn between
   her career and the child who keeps appearing to her. She played Priscilla Presley opposite Kurt Russell in John
   Carpenter's Elvis (1979) and appeared in Hardcore and Escape from New York.
 relevance: core
+ids:
+  wikidata: Q2721207
+  imdb: nm0399530
 sources:
 - title: Season Hubley - Wikipedia
   url: https://en.wikipedia.org/wiki/Season_Hubley
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Season Hubley"
+  url: https://www.wikidata.org/wiki/Q2721207
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1951-05-14 to 1951-03-14: Wikidata and the Wikipedia article (revision 1383540557) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

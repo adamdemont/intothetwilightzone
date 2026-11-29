@@ -1,4 +1,6 @@
 name: Julie Khaner
+born: '1957-12-05'
+born_place: "Montreal, Canada"
 roles:
 - actor
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   (1988) and "The Call" (1988). A Canadian actress, she is best known as a regular on the CBC legal drama Street
   Legal.
 relevance: core
+ids:
+  wikidata: Q6308308
+  imdb: nm0451364
 sources:
 - title: Julie Khaner - Wikipedia
   url: https://en.wikipedia.org/wiki/Julie_Khaner
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Julie Khaner"
+  url: https://www.wikidata.org/wiki/Q6308308
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

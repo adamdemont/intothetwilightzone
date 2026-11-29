@@ -4,17 +4,25 @@ roles:
 - voice actor
 - author
 born: '1951-05-30'
+born_place: "Dallas, Texas"
 bio: >-
   Stephen Tobolowsky voiced leads in two Twilight Zone Radio Dramas, "The Chaser" and "Little Girl Lost," the audio
   remakes of original-series episodes. One of the most recognizable character actors of his generation, he played
   the insurance salesman Ned Ryerson in Groundhog Day and Sammy Jankis in Memento, and his storytelling podcast
   The Tobolowsky Files grew into books and a stage show.
 relevance: related
+ids:
+  wikidata: Q376131
+  imdb: nm0864997
 sources:
 - title: Stephen Tobolowsky - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_Tobolowsky
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Stephen Tobolowsky"
+  url: https://www.wikidata.org/wiki/Q376131
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

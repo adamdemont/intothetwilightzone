@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1926-01-20'
 died: '2010-08-08'
+born_place: "Packard, Kentucky"
+died_place: "Edgartown, Massachusetts"
 bio: >-
   Patricia Neal starred as Olivia Walton in The Homecoming: A Christmas Story (1971), the television film by Twilight
   Zone writer Earl Hamner Jr. that launched The Waltons, earning a Golden Globe for the role. She won the Academy
@@ -10,11 +12,18 @@ bio: >-
   Breakfast at Tiffany's. Her recovery from a series of strokes in 1965 and return to acting became a widely told
   story.
 relevance: related
+ids:
+  wikidata: Q191027
+  imdb: nm0623658
 sources:
 - title: Patricia Neal - Wikipedia
   url: https://en.wikipedia.org/wiki/Patricia_Neal
 - title: 'The Homecoming: A Christmas Story - Wikipedia'
   url: https://en.wikipedia.org/wiki/The_Homecoming:_A_Christmas_Story
+- title: "Wikidata: Patricia Neal"
+  url: https://www.wikidata.org/wiki/Q191027
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

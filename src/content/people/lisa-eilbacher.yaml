@@ -1,5 +1,6 @@
 name: Lisa Eilbacher
 born: '1956-05-05'
+born_place: "Dhahran, Saudi Arabia"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   She played Debra Winger's friend Casey Seeger in An Officer and a Gentleman and the art dealer Jenny Summers in
   Beverly Hills Cop.
 relevance: core
+ids:
+  wikidata: Q261797
+  imdb: nm0002060
 sources:
 - title: Lisa Eilbacher - Wikipedia
   url: https://en.wikipedia.org/wiki/Lisa_Eilbacher
+- title: "Wikidata: Lisa Eilbacher"
+  url: https://www.wikidata.org/wiki/Q261797
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

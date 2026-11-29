@@ -1,5 +1,6 @@
 name: Susan Blakely
 born: '1948-09-07'
+born_place: "Frankfurt, Francia"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   Rich Man, Poor Man (1976), and appeared in The Towering Inferno and The Lords of Flatbush. She also played Frances
   Farmer in the TV film Will There Really Be a Morning?
 relevance: core
+ids:
+  wikidata: Q260545
+  imdb: nm0086806
 sources:
 - title: Susan Blakely - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Blakely
+- title: "Wikidata: Susan Blakely"
+  url: https://www.wikidata.org/wiki/Q260545
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

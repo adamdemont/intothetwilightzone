@@ -1,5 +1,6 @@
 name: Jonathan Ward
 born: '1970'
+born_place: "Elkridge, Maryland"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   his bed will never harm him and abuses that knowledge. He played Douglas Powell on the sitcom Charles in Charge
   and starred in the film Mac and Me.
 relevance: core
+ids:
+  wikidata: Q3183493
+  imdb: nm0911644
 sources:
 - title: Jonathan Ward (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jonathan_Ward_(actor)
+- title: "Wikidata: Jonathan Ward (actor)"
+  url: https://www.wikidata.org/wiki/Q3183493
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

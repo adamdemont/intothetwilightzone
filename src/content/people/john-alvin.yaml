@@ -9,6 +9,9 @@ bio: >-
   John Alvin painted poster art for Twilight Zone: The Movie (1983). He was one of the best-known movie poster artists
   of his time, creating the posters for E.T. the Extra-Terrestrial, Blazing Saddles and many Disney films. He died
   in 2008.
+ids:
+  wikidata: Q4355965
+  imdb: nm0023570
 sources:
 - title: Wikipedia - John Alvin
   url: https://wikipedia.com/wiki/John_Alvin
@@ -21,7 +24,14 @@ sources:
   url: https://en.wikipedia.org/wiki/John_Alvin
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: John Alvin"
+  url: https://www.wikidata.org/wiki/Q4355965
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 died: '2008'
+born: '1948-11-24'
+born_place: "Hyannis, Massachusetts"
+died_place: "Rhinebeck, New York"
 tz_credits:
 - series: 'Twilight Zone: The Movie (1983)'
   work: 'Twilight Zone: The Movie'

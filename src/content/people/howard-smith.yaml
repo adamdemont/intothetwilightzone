@@ -1,4 +1,8 @@
 name: Howard Smith
+born: '1893-08-12'
+died: '1968-01-10'
+born_place: "Attleboro, Massachusetts"
+died_place: "Hollywood, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   Willy Loman's neighbour, in the original 1949 Broadway production of Death of a Salesman. On television he was
   a regular on Hazel as Harvey Griffin, and he played many blustering executives and officials in film and TV.
 relevance: core
+ids:
+  wikidata: Q3162845
+  imdb: nm0808473
 sources:
 - title: Howard Smith (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Howard_Smith_(actor)
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/A_Stop_at_Willoughby
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Howard Smith (actor)"
+  url: https://www.wikidata.org/wiki/Q3162845
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

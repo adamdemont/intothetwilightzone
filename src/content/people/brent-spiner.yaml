@@ -1,5 +1,6 @@
 name: Brent Spiner
 born: '1949-02-02'
+born_place: "Houston, Texas"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   films, and later Dr. Brakish Okun in Independence Day. He has also worked on Broadway in Sunday in the Park with
   George and 1776.
 relevance: core
+ids:
+  wikidata: Q311453
+  imdb: nm0000653
 sources:
 - title: Brent Spiner - Wikipedia
   url: https://en.wikipedia.org/wiki/Brent_Spiner
+- title: "Wikidata: Brent Spiner"
+  url: https://www.wikidata.org/wiki/Q311453
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,17 +3,25 @@ roles:
 - actor
 - director
 born: '1953-10-30'
+born_place: "Van Nuys, California"
 bio: >-
   Charles Martin Smith starred in "The Beacon" (1985) as Dr. Dennis Barrows, a doctor stranded in a coastal town
   whose people make offerings to their lighthouse. He played Terry "the Toad" in American Graffiti, the biologist
   in Never Cry Wolf and the accountant-agent Oscar Wallace in The Untouchables, and later directed films including
   Dolphin Tale (2011).
 relevance: core
+ids:
+  wikidata: Q730100
+  imdb: nm0001747
 sources:
 - title: Charles Martin Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Martin_Smith
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Charles Martin Smith"
+  url: https://www.wikidata.org/wiki/Q730100
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

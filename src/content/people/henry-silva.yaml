@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1926'
 died: '2022-09-14'
+born_place: "Brooklyn, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Henry Silva appeared in "The Doll" (1971), the first-season Night Gallery segment in which a British colonel's
   niece receives a sinister doll from India. A lean, intense character actor usually cast as villains, he played
   Chunjin in The Manchurian Candidate and appeared in the original Ocean's 11 and Sharky's Machine.
 relevance: related
+ids:
+  wikidata: Q1384373
+  imdb: nm0798328
 sources:
 - title: Henry Silva - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Silva
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Henry Silva"
+  url: https://www.wikidata.org/wiki/Q1384373
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

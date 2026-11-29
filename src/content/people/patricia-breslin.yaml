@@ -1,19 +1,28 @@
 name: Patricia Breslin
 roles:
 - actor
-born: '1931-03-25'
+born: '1926-03-17'
 died: '2011-10-12'
+born_place: "New York City, New York"
+died_place: "Baltimore, Maryland"
 bio: >-
   Patricia Breslin appeared in two original-series episodes: as Pat Carter, the young wife who pulls William Shatner
   away from a fortune-telling machine, in "Nick of Time" (1960), and as schoolteacher Abigail Sloan in "No Time
   Like the Past" (1963). She was a regular on Peyton Place and The People's Choice and later married Baltimore Ravens
   owner Art Modell.
 relevance: core
+ids:
+  wikidata: Q439022
+  imdb: nm0107746
 sources:
 - title: Patricia Breslin - Wikipedia
   url: https://en.wikipedia.org/wiki/Patricia_Breslin
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Patricia Breslin"
+  url: https://www.wikidata.org/wiki/Q439022
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1931-03-25 to 1926-03-17: Wikidata and the Wikipedia article (revision 1379698081) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

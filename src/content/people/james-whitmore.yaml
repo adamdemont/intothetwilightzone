@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1921-10-01'
 died: '2009-02-06'
+born_place: "White Plains, New York"
+died_place: "Malibu, California"
 bio: >-
   James Whitmore played Captain William Benteen, the leader of a stranded colony who cannot give up his power, in
   Rod Serling's "On Thursday We Leave for Home" (1963), and guest-starred in the two-part "The Mourners for Johnny
   Sharp" on Serling's The Loner. Oscar-nominated for Battleground and Give 'em Hell, Harry!, he is also remembered
   as Brooks Hatlen in The Shawshank Redemption.
 relevance: core
+ids:
+  wikidata: Q313040
+  imdb: nm0926235
 sources:
 - title: James Whitmore - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Whitmore
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: James Whitmore"
+  url: https://www.wikidata.org/wiki/Q313040
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

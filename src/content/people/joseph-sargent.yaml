@@ -1,6 +1,8 @@
 name: Joseph Sargent
 born: '1925-07-22'
 died: '2014-12-22'
+born_place: "Jersey City, New Jersey"
+died_place: "Malibu, California"
 roles:
 - director
 - actor
@@ -11,11 +13,18 @@ bio: >-
   Three. He won several Emmy Awards for directing television films, among them Love Is Never Silent and Miss Evers'
   Boys.
 relevance: core
+ids:
+  wikidata: Q1707954
+  imdb: nm0765121
 sources:
 - title: Joseph Sargent - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Sargent
 - title: The Man (1972 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Man_(1972_film)
+- title: "Wikidata: Joseph Sargent"
+  url: https://www.wikidata.org/wiki/Q1707954
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

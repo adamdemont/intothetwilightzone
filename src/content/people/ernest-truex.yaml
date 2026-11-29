@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1889-09-19'
 died: '1973-06-26'
+born_place: "Kansas City, Missouri"
+died_place: "Fallbrook, California"
 bio: >-
   Ernest Truex starred as Charles Whitley, the rest-home resident who believes a game of kick the can can make the
   old young again, in George Clayton Johnson's "Kick the Can" (1962); the story was remade by Steven Spielberg for
@@ -10,11 +12,18 @@ bio: >-
   in "What You Need" (1959). A stage veteran who began as a child actor, he also had film roles in His Girl Friday
   and Christmas in July.
 relevance: core
+ids:
+  wikidata: Q776601
+  imdb: nm0874139
 sources:
 - title: Ernest Truex - Wikipedia
   url: https://en.wikipedia.org/wiki/Ernest_Truex
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Ernest Truex"
+  url: https://www.wikidata.org/wiki/Q776601
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

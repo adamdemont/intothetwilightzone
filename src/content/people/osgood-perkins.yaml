@@ -1,4 +1,6 @@
 name: Osgood Perkins
+born: '1974-02-02'
+born_place: "New York City, New York"
 roles:
 - writer
 - director
@@ -11,9 +13,16 @@ bio: >-
   Osgood Perkins, son of Psycho star Anthony Perkins and a horror filmmaker in his own right, wrote and
   directed the 2019 revival's series finale, You Might Also Like. His films include The Blackcoat's Daughter
   and Longlegs.
+ids:
+  wikidata: Q1379066
+  imdb: nm0674020
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: Osgood Perkins - Wikipedia
   url: https://en.wikipedia.org/wiki/Osgood_Perkins
+- title: "Wikidata: Osgood Perkins"
+  url: https://www.wikidata.org/wiki/Q1379066
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

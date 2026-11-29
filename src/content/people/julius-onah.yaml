@@ -1,4 +1,6 @@
 name: Julius Onah
+born: '1983-02-10'
+born_place: "Makurdi, Nigeria"
 roles:
 - director
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   producer J.J. Abrams has described as conceived in the spirit of The Twilight Zone. He also directed Luce and
   Captain America: Brave New World.
 relevance: tangential
+ids:
+  wikidata: Q6309998
+  imdb: nm1564809
 sources:
 - title: Julius Onah - Wikipedia
   url: https://en.wikipedia.org/wiki/Julius_Onah
 - title: The Cloverfield Paradox - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Cloverfield_Paradox
+- title: "Wikidata: Julius Onah"
+  url: https://www.wikidata.org/wiki/Q6309998
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -16,13 +16,22 @@ tz_credits:
   ref: 1959/mute
 born: '1927'
 died: '2007'
+born_place: "Brooklyn, New York"
+died_place: "Beverly Hills, California"
 bio: >-
   Stuart Rosenberg directed three original-series episodes: the first-season astronaut story I Shot an
   Arrow into the Air and, in the hour-long fourth season, He's Alive and Richard Matheson's Mute. He became
   a successful feature director with Cool Hand Luke (1967), Pocket Money and The Amityville Horror.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Stuart_Rosenberg
+ids:
+  wikidata: Q966078
+  imdb: nm0742341
 sources:
 - title: Stuart Rosenberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Stuart_Rosenberg
+- title: "Wikidata: Stuart Rosenberg"
+  url: https://www.wikidata.org/wiki/Q966078
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

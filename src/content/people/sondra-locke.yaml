@@ -1,6 +1,8 @@
 name: Sondra Locke
 born: '1944-05-28'
 died: '2018-11-03'
+born_place: "Shelbyville, Tennessee"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - director
@@ -10,9 +12,16 @@ bio: >-
   Heart Is a Lonely Hunter (1968). She co-starred with Clint Eastwood in six films, including The Outlaw Josey Wales
   and Every Which Way but Loose, and directed Ratboy and Impulse.
 relevance: related
+ids:
+  wikidata: Q284166
+  imdb: nm0516800
 sources:
 - title: Sondra Locke - Wikipedia
   url: https://en.wikipedia.org/wiki/Sondra_Locke
+- title: "Wikidata: Sondra Locke"
+  url: https://www.wikidata.org/wiki/Q284166
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

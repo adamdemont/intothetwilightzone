@@ -1,6 +1,8 @@
 name: Mel Tormé
 born: '1925-09-13'
 died: '1999-06-05'
+born_place: "Chicago, Illinois"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - singer
@@ -9,11 +11,18 @@ bio: >-
   Emmy-winning Playhouse 90 adaptation. The jazz singer known as "the Velvet Fog" co-wrote "The Christmas Song"
   and won two Grammys.
 relevance: related
+ids:
+  wikidata: Q470848
+  imdb: nm0868123
 sources:
 - title: Mel Tormé - Wikipedia
   url: https://en.wikipedia.org/wiki/Mel_Torm%C3%A9
 - title: The Comedian (Playhouse 90) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Comedian_(Playhouse_90)
+- title: "Wikidata: Mel Tormé"
+  url: https://www.wikidata.org/wiki/Q470848
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:
