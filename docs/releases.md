@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — Television strictly A to Z, and what each pinball nod refers to
+
+Visitors can now:
+- Find the four Twilight Zone series under T in the Television table, like every other row (Adam: A to Z everywhere).
+  The 27 titles the series aired under abroad are no longer rows of their own; they stay on each series page.
+- Read what each of six pinball nods in Play refers to: the episode ("The Invaders", "Time Enough at Last"), the
+  original series' black-and-white look, or the 1993 Twilight Zone table, each from TV Tropes. Jack*Bot is marked
+  "Tie unconfirmed", because its source names no episode.
+
+**Known not to work yet:** nothing new.
+
 ## 2026-11-29 — GitHub links follow the new account name
 
 Visitors can now:
