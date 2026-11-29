@@ -2,16 +2,24 @@ name: Scott Bairstow
 roles:
 - actor
 born: '1970-04-23'
+born_place: "Steinbach, Canada"
 bio: >-
   Scott Bairstow appeared in "Hunted" (2002), an episode of the UPN revival of The Twilight Zone. He played Ned
   Grayson on Party of Five, starred in the television series Lonesome Dove: The Series, and appeared in the films
   White Fang 2 and Wild America.
 relevance: core
+ids:
+  wikidata: Q653935
+  imdb: nm0000282
 sources:
 - title: Scott Bairstow - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Bairstow
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Scott Bairstow"
+  url: https://www.wikidata.org/wiki/Q653935
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

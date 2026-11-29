@@ -19,6 +19,8 @@ tz_credits:
   ref: 1959/the-sixteen-millimeter-shrine
 born: '1906-12-24'
 died: '1967-02-24'
+born_place: "Chorzów, Poland"
+died_place: "Los Angeles, California"
 bio: >-
   German-born Hollywood composer Franz Waxman contributed music to three Twilight Zone episodes: The Sixteen-Millimeter
   Shrine in the first season, and He's Alive and The Self-Improvement of Salvadore Ross later in the run. By then
@@ -26,6 +28,9 @@ bio: >-
   and Rebecca behind him.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Franz_Waxman
+ids:
+  wikidata: Q213611
+  imdb: nm0000077
 sources:
 - title: Franz Waxman - Wikipedia
   url: https://en.wikipedia.org/wiki/Franz_Waxman
@@ -35,6 +40,10 @@ sources:
   url: https://americanmusicpreservation.com/TheTwilightZoneAnniversaryCollection.htm
 - title: Filmtracks – The Twilight Zone (40th Anniversary Collection)
   url: https://www.filmtracks.com/titles/twilight_zone.html
+- title: "Wikidata: Franz Waxman"
+  url: https://www.wikidata.org/wiki/Q213611
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: medium

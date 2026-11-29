@@ -2,6 +2,7 @@ name: Zak Santiago
 roles:
 - actor
 born: '1981-01-03'
+born_place: "Kamloops, Canada"
 bio: >-
   Zak Santiago is a Canadian actor and DJ from Vancouver who played Cheto in the 2002 revival episode "The Pool
   Guy". His credits include The Five People You Meet in Heaven, The Eye and Smallville, and he was ordained a
@@ -9,12 +10,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Zak_Santiago
 relevance: core
+ids:
+  wikidata: Q8064979
+  imdb: nm0015865
 sources:
 - title: "Zak Santiago - Wikipedia"
   url: https://en.wikipedia.org/wiki/Zak_Santiago
   note: "Filmography lists The Twilight Zone (2002), Cheto, episode \"The Pool Guy\"."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Zak Santiago"
+  url: https://www.wikidata.org/wiki/Q8064979
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

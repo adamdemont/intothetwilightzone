@@ -11,15 +11,23 @@ tz_credits:
   role: director
   ref: films/the-twilight-zone-rod-serlings-lost-classics
 born: '1935-02-07'
+born_place: "Irvington, New Jersey"
 bio: >-
   Television film director Robert Markowitz directed Twilight Zone: Rod Serling's Lost Classics, the 1994
   CBS movie that brought two unproduced Serling stories to the screen: The Theatre, expanded by Richard
   Matheson from a Serling outline, and Where the Dead Are, a complete script Serling had written in 1968.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Robert_Markowitz
+ids:
+  wikidata: Q7347357
+  imdb: nm0548740
 sources:
 - title: 'Twilight Zone: Rod Serling''s Lost Classics - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_Rod_Serling%27s_Lost_Classics
 - title: Robert Markowitz - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Markowitz
+- title: "Wikidata: Robert Markowitz"
+  url: https://www.wikidata.org/wiki/Q7347357
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

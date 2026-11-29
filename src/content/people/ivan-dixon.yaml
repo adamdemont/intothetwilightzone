@@ -13,6 +13,8 @@ tz_credits:
   ref: 1959/i-am-the-nightcolor-me-black
 born: '1931-04-06'
 died: '2008-03-16'
+born_place: "New York City, New York"
+died_place: "Charlotte, North Carolina"
 bio: >-
   Ivan Dixon was an actor and director best known as Sgt. Kinchloe on Hogan's Heroes and for the landmark
   independent drama Nothing But a Man. He starred as a washed-up boxer in "The Big Tall Wish", one of
@@ -20,7 +22,14 @@ bio: >-
   Me Black".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ivan_Dixon
+ids:
+  wikidata: Q713366
+  imdb: nm0228853
 sources:
 - title: Ivan Dixon - Wikipedia
   url: https://en.wikipedia.org/wiki/Ivan_Dixon
+- title: "Wikidata: Ivan Dixon"
+  url: https://www.wikidata.org/wiki/Q713366
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

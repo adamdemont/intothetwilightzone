@@ -12,15 +12,24 @@ tz_credits:
   ref: 1959/the-dummy
 born: '1923-09-09'
 died: '2011-09-10'
+born_place: "La Jolla, California"
+died_place: "Stony Brook, New York"
 bio: >-
   Cliff Robertson won the Best Actor Oscar for Charly and was hand-picked to play John F. Kennedy in PT
   109. On The Twilight Zone he played a pioneer who walks into the future in "A Hundred Yards Over the
   Rim" and a ventriloquist losing control of his dummy in "The Dummy".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Cliff_Robertson
+ids:
+  wikidata: Q181899
+  imdb: nm0731772
 sources:
 - title: Cliff Robertson - Wikipedia
   url: https://en.wikipedia.org/wiki/Cliff_Robertson
+- title: "Wikidata: Cliff Robertson"
+  url: https://www.wikidata.org/wiki/Q181899
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Cliff Robertson interview, The Interviews: An Oral History of Television'

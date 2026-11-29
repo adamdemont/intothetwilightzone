@@ -2,16 +2,24 @@ name: Peter Atencio
 roles:
 - director
 born: '1983'
+born_place: "Denver, Colorado"
 bio: >-
   Peter Atencio directed "The Who of You" (2020), a second-season episode of the Jordan Peele revival about a struggling
   actor who can swap bodies to commit a robbery. He directed every episode of Key & Peele, the films Keanu and The
   Machine, and episodes of Peele's other television projects.
 relevance: core
+ids:
+  wikidata: Q23761732
+  imdb: nm1534595
 sources:
 - title: Peter Atencio - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Atencio
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
+- title: "Wikidata: Peter Atencio"
+  url: https://www.wikidata.org/wiki/Q23761732
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

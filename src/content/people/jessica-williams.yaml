@@ -1,5 +1,6 @@
 name: Jessica Williams
 born: '1989-07-31'
+born_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   Jon Stewart, co-hosted the podcast and HBO series 2 Dope Queens, and starred in Shrinking and the Fantastic Beasts
   films.
 relevance: core
+ids:
+  wikidata: Q2175951
+  imdb: nm1790970
 sources:
 - title: Jessica Williams (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jessica_Williams_(actress)
+- title: "Wikidata: Jessica Williams (actress)"
+  url: https://www.wikidata.org/wiki/Q2175951
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

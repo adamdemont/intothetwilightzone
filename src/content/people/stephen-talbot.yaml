@@ -3,16 +3,24 @@ roles:
 - actor
 - producer
 born: '1949-02-28'
+born_place: "Los Angeles, California"
 bio: >-
   Stephen Talbot appeared as a boy in two original Twilight Zone episodes, "Static" (1961) and "The Fugitive" (1962).
   He was best known as a child actor for playing Gilbert Bates, Beaver's friend, on Leave It to Beaver. As an adult
   he became a journalist and documentary producer, making many films for PBS series including Frontline.
 relevance: core
+ids:
+  wikidata: Q7610649
+  imdb: nm0847972
 sources:
 - title: Stephen Talbot - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_Talbot
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Stephen Talbot"
+  url: https://www.wikidata.org/wiki/Q7610649
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

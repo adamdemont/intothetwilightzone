@@ -1,6 +1,8 @@
 name: Elsa Lanchester
 born: '1902-10-28'
 died: '1986-12-26'
+born_place: "Metropolitan Borough of Lewisham, United Kingdom"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   no matter what is done to her. She played the title role in Bride of Frankenstein, earned Oscar nominations for
   Come to the Stable and Witness for the Prosecution, and was married to Charles Laughton.
 relevance: related
+ids:
+  wikidata: Q233009
+  imdb: nm0006471
 sources:
 - title: Elsa Lanchester - Wikipedia
   url: https://en.wikipedia.org/wiki/Elsa_Lanchester
+- title: "Wikidata: Elsa Lanchester"
+  url: https://www.wikidata.org/wiki/Q233009
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

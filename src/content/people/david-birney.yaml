@@ -2,17 +2,26 @@ name: David Birney
 roles:
 - actor
 born: '1939-04-23'
-died: '2022-04-29'
+died: '2022-04-27'
+born_place: "Washington, D.C., District of Columbia"
+died_place: "Santa Monica, California"
 bio: >-
   David Birney appeared in "Tooth and Consequences" (1986), a revival comedy about a miserable dentist and the Tooth
   Fairy. He starred in the sitcom Bridget Loves Bernie (1972-73), as the title character of the short-lived Serpico
   series, and as Dr. Ben Samuels on St. Elsewhere.
 relevance: core
+ids:
+  wikidata: Q1173755
+  imdb: nm0083709
 sources:
 - title: David Birney - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Birney
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: David Birney"
+  url: https://www.wikidata.org/wiki/Q1173755
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2022-04-29 to 2022-04-27: Wikidata and the Wikipedia article (revision 1387458301) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

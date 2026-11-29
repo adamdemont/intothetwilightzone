@@ -4,16 +4,25 @@ roles:
 - director
 born: '1931-09-19'
 died: '1992-02-11'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Ray Danton appeared in "The Miracle at Camafeo" (1972), a Night Gallery segment about a fraudulent insurance claim
   at a healing shrine. He starred as gangster Legs Diamond in The Rise and Fall of Legs Diamond and later directed
   horror films and television episodes.
 relevance: related
+ids:
+  wikidata: Q932660
+  imdb: nm0200645
 sources:
 - title: Ray Danton - Wikipedia
   url: https://en.wikipedia.org/wiki/Ray_Danton
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Ray Danton"
+  url: https://www.wikidata.org/wiki/Q932660
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,16 +2,24 @@ name: Stephen Geoffreys
 roles:
 - actor
 born: '1964-11-22'
+born_place: "Cincinnati, Ohio"
 bio: >-
   Stephen Geoffreys played one of two brothers who discover the grotesque results of their father's growth experiments
   in "The Elevator" (1986), from a Ray Bradbury story. He is best known as Evil Ed in Fright Night (1985) and for
   976-EVIL.
 relevance: core
+ids:
+  wikidata: Q956761
+  imdb: nm0313267
 sources:
 - title: Stephen Geoffreys - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_Geoffreys
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Stephen Geoffreys"
+  url: https://www.wikidata.org/wiki/Q956761
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

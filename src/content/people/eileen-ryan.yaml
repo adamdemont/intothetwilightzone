@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1927-10-16'
 died: '2022-10-09'
+born_place: "New York City, New York"
+died_place: "Malibu, California"
 bio: >-
   Eileen Ryan played Nora, the wife of Arthur Curtis (Howard Duff) in the life he believes is real, in Richard Matheson's
   "A World of Difference" (1960). A stage and screen actress married to director Leo Penn, she was the mother of
   Sean, Chris and Michael Penn and appeared in films including At Close Range and The Crossing Guard.
 relevance: core
+ids:
+  wikidata: Q438537
+  imdb: nm0752527
 sources:
 - title: Eileen Ryan - Wikipedia
   url: https://en.wikipedia.org/wiki/Eileen_Ryan
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Eileen Ryan"
+  url: https://www.wikidata.org/wiki/Q438537
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

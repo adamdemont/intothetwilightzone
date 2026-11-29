@@ -3,6 +3,8 @@ roles:
 - director
 born: '1930-02-19'
 died: '2002-07-06'
+born_place: "Queens, New York"
+died_place: "Los Angeles, California"
 bio: >-
   John Frankenheimer was Rod Serling's most important director in live television: he directed Serling's "Forbidden
   Area" (1956), the first broadcast of Playhouse 90, as well as "The Comedian" (1957) and "A Town Has Turned to
@@ -10,11 +12,18 @@ bio: >-
   directors of the live "golden age," he moved to features with The Manchurian Candidate (1962), Birdman of Alcatraz,
   Seconds and The French Connection II, and won four Emmys late in his career for cable films such as George Wallace.
 relevance: related
+ids:
+  wikidata: Q262820
+  imdb: nm0001239
 sources:
 - title: John Frankenheimer - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Frankenheimer
 - title: Seven Days in May - Wikipedia
   url: https://en.wikipedia.org/wiki/Seven_Days_in_May
+- title: "Wikidata: John Frankenheimer"
+  url: https://www.wikidata.org/wiki/Q262820
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

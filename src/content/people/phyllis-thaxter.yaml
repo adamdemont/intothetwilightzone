@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1919-11-20'
 died: '2012-08-14'
+born_place: "Portland, Maine"
+died_place: "Longwood, Florida"
 bio: >-
   Phyllis Thaxter played Virginia, the new bride who must compete with her husband's attachment to his dead mother
   and his childhood home, in Richard Matheson's "Young Man's Fancy" (1962). She appeared in Thirty Seconds Over
   Tokyo and The Sea of Grass and later played Martha Kent in Superman (1978).
 relevance: core
+ids:
+  wikidata: Q270753
+  imdb: nm0857187
 sources:
 - title: Phyllis Thaxter - Wikipedia
   url: https://en.wikipedia.org/wiki/Phyllis_Thaxter
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Phyllis Thaxter"
+  url: https://www.wikidata.org/wiki/Q270753
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

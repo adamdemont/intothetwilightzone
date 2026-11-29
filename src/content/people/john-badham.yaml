@@ -1,5 +1,6 @@
 name: John Badham
 born: '1939-08-25'
+born_place: "Luton, United Kingdom"
 roles:
 - director
 bio: >-
@@ -10,11 +11,18 @@ bio: >-
   Blue Thunder, Short Circuit and Stakeout. His sister Mary Badham, the Scout of To Kill a Mockingbird, appeared
   in the original Twilight Zone's "The Bewitchin' Pool."
 relevance: related
+ids:
+  wikidata: Q547485
+  imdb: nm0000824
 sources:
 - title: John Badham - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Badham
 - title: Mary Badham - Wikipedia
   url: https://en.wikipedia.org/wiki/Mary_Badham
+- title: "Wikidata: John Badham"
+  url: https://www.wikidata.org/wiki/Q547485
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -3,6 +3,7 @@ roles:
 - actor
 - director
 born: '1930-03-30'
+born_place: "Baltimore, Maryland"
 bio: >-
   John Astin played Charlie, one of the hungry settlers on Joe Caswell's wagon train, in the original series episode
   "A Hundred Yards Over the Rim" (1961). He became one of Night Gallery's most frequent contributors on both sides
@@ -11,6 +12,9 @@ bio: >-
   Addams Family (1964-66) and later played Buddy Ryan on Night Court. His short film Prelude (1968) earned an Academy
   Award nomination, and he later taught theatre at Johns Hopkins University, his alma mater.
 relevance: core
+ids:
+  wikidata: Q458464
+  imdb: nm0040014
 sources:
 - title: John Astin - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Astin
@@ -18,6 +22,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: John Astin"
+  url: https://www.wikidata.org/wiki/Q458464
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

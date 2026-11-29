@@ -3,17 +3,26 @@ roles:
 - author
 born: '1903-05-21'
 died: '1986-04-05'
+born_place: "Portuguese Angola, Portuguese Empire"
+died_place: "Chapel Hill, North Carolina"
 bio: >-
   Manly Wade Wellman wrote "The Valley Was Still," the story Rod Serling adapted as "Still Valley" (1961), in which
   a Confederate scout finds a Union army frozen by witchcraft and is offered a spellbook that could win the war.
   A prolific pulp and fantasy writer, Wellman is best known for his tales of John the Balladeer, the guitar-playing
   wanderer of Appalachian folklore horror, and won a World Fantasy Award for life achievement.
 relevance: core
+ids:
+  wikidata: Q1981210
+  imdb: nm0920063
 sources:
 - title: Manly Wade Wellman - Wikipedia
   url: https://en.wikipedia.org/wiki/Manly_Wade_Wellman
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Manly Wade Wellman"
+  url: https://www.wikidata.org/wiki/Q1981210
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

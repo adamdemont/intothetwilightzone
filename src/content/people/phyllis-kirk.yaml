@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1927-09-18'
 died: '2006-10-19'
+born_place: "Syracuse, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Phyllis Kirk played Mary, the wife whom Keenan Wynn's playwright created by dictating her into existence, in "A
   World of His Own" (1960), the first-season finale in which Rod Serling himself is written out of the story. She
   co-starred with Vincent Price in House of Wax (1953) and played Nora Charles on the television series The Thin
   Man.
 relevance: core
+ids:
+  wikidata: Q509385
+  imdb: nm0456533
 sources:
 - title: Phyllis Kirk - Wikipedia
   url: https://en.wikipedia.org/wiki/Phyllis_Kirk
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/A_World_of_His_Own
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Phyllis Kirk"
+  url: https://www.wikidata.org/wiki/Q509385
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

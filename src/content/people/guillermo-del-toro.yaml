@@ -15,6 +15,9 @@ roles:
 - host
 - fan
 - inspired creator
+ids:
+  wikidata: Q219124
+  imdb: nm0868219
 sources:
 - title: 'SYFY Wire - ''Night Gallery: The Art of Darkness'' offers a private showing'
   url: https://www.syfy.com/syfy-wire/night-gallery-the-art-of-darkness-rod-serling-exclusive
@@ -22,7 +25,12 @@ sources:
   url: https://www.thewrap.com/cabinet-of-curiosities-guillermo-del-toro-rod-serling-night-gallery/
 - title: Guillermo del Toro - Wikipedia
   url: https://en.wikipedia.org/wiki/Guillermo_del_Toro
+- title: "Wikidata: Guillermo del Toro"
+  url: https://www.wikidata.org/wiki/Q219124
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 born: '1964-10-09'
+born_place: "Guadalajara, Mexico"
 categories:
 - people/directors
 - people/producers

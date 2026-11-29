@@ -3,11 +3,16 @@ roles:
 - actor
 born: '1922-02-06'
 died: '2015-06-25'
+born_place: "Paddington, United Kingdom"
+died_place: "Rancho Mirage, California"
 bio: >-
   Patrick Macnee played the first officer of the doomed freighter Queen of Glasgow in the first-season episode "Judgment
   Night" (1959), and later appeared in the Night Gallery segment "Logoda's Heads" (1971) as a colonial officer in
   Africa. He is best known as the urbane John Steed in the British series The Avengers.
 relevance: core
+ids:
+  wikidata: Q436719
+  imdb: nm0001495
 sources:
 - title: Patrick Macnee - Wikipedia
   url: https://en.wikipedia.org/wiki/Patrick_Macnee
@@ -15,6 +20,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Patrick Macnee"
+  url: https://www.wikidata.org/wiki/Q436719
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

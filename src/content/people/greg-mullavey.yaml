@@ -2,16 +2,24 @@ name: Greg Mullavey
 roles:
 - actor
 born: '1939-09-10'
+born_place: "Buffalo, New York"
 bio: >-
   Greg Mullavey played the husband of Melinda Dillon's character in "A Little Peace and Quiet" (1985), the revival's
   first-night episode about a woman whose pendant can stop time. He is best known as Tom Hartman, the title character's
   husband, on Mary Hartman, Mary Hartman (1976-77).
 relevance: core
+ids:
+  wikidata: Q3211798
+  imdb: nm0611976
 sources:
 - title: Greg Mullavey - Wikipedia
   url: https://en.wikipedia.org/wiki/Greg_Mullavey
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Greg Mullavey"
+  url: https://www.wikidata.org/wiki/Q3211798
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

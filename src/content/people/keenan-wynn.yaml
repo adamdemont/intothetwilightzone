@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/a-world-of-his-own
 born: '1916-07-27'
 died: '1986-10-14'
+born_place: "New York City, New York"
+died_place: "Brentwood, California"
 bio: >-
   Keenan Wynn, son of Ed Wynn, was an MGM contract player who became one of Hollywood's busiest character
   actors, with roles in Dr. Strangelove and Disney comedies. He starred in "A World of His Own", the playwright
@@ -15,7 +17,14 @@ bio: >-
   himself being written out of existence.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Keenan_Wynn
+ids:
+  wikidata: Q946859
+  imdb: nm0943978
 sources:
 - title: Keenan Wynn - Wikipedia
   url: https://en.wikipedia.org/wiki/Keenan_Wynn
+- title: "Wikidata: Keenan Wynn"
+  url: https://www.wikidata.org/wiki/Q946859
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

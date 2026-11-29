@@ -1,5 +1,6 @@
 name: Barbara Babcock
 born: '1937-02-27'
+born_place: "Fort Riley, Kansas"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   befriends. She won an Emmy as Grace Gardner on Hill Street Blues and played Dorothy Jennings on Dr. Quinn, Medicine
   Woman, along with several Star Trek roles.
 relevance: related
+ids:
+  wikidata: Q453984
+  imdb: nm0044823
 sources:
 - title: Barbara Babcock - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Babcock
+- title: "Wikidata: Barbara Babcock"
+  url: https://www.wikidata.org/wiki/Q453984
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

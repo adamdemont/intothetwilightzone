@@ -1,6 +1,8 @@
 name: Hazel Court
 born: '1926-02-10'
 died: '2008-04-15'
+born_place: "Sutton Coldfield, United Kingdom"
+died_place: "Alpine Meadows, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Gothic horror in Hammer's The Curse of Frankenstein and in Roger Corman's Poe films The Premature Burial, The
   Raven and The Masque of the Red Death. In later life she worked as a sculptor.
 relevance: core
+ids:
+  wikidata: Q272335
+  imdb: nm0183764
 sources:
 - title: Hazel Court - Wikipedia
   url: https://en.wikipedia.org/wiki/Hazel_Court
+- title: "Wikidata: Hazel Court"
+  url: https://www.wikidata.org/wiki/Q272335
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

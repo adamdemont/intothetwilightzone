@@ -3,17 +3,25 @@ roles:
 - director
 - actor
 born: '1957-03-12'
+born_place: "New Brunswick, New Jersey"
 bio: >-
   Jerry Levine directed three episodes of the 2002 UPN revival: "Dead Man's Eyes," "The Path" and "The Placebo Effect."
   As an actor he is best known as Stiles, Michael J. Fox's friend in Teen Wolf (1985), and he appeared in Born on
   the Fourth of July. He later became a prolific sitcom and drama director, including Everybody Hates Chris and
   Monk.
 relevance: core
+ids:
+  wikidata: Q6183971
+  imdb: nm0505842
 sources:
 - title: Jerry Levine - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerry_Levine
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
+- title: "Wikidata: Jerry Levine"
+  url: https://www.wikidata.org/wiki/Q6183971
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

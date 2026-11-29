@@ -1,6 +1,8 @@
 name: Burt Metcalfe
 born: '1935-03-19'
-died: '2022-08-19'
+died: '2022-07-27'
+born_place: "Saskatoon, Canada"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - producer
@@ -9,11 +11,18 @@ bio: >-
   from acting to casting and producing, and became a producer of M*A*S*H, running the series after its co-creators
   left.
 relevance: core
+ids:
+  wikidata: Q2928625
+  imdb: nm0582401
 sources:
 - title: Burt Metcalfe - Wikipedia
   url: https://en.wikipedia.org/wiki/Burt_Metcalfe
 - title: The Monsters Are Due on Maple Street - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Monsters_Are_Due_on_Maple_Street
+- title: "Wikidata: Burt Metcalfe"
+  url: https://www.wikidata.org/wiki/Q2928625
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2022-08-19 to 2022-07-27: Wikidata and the Wikipedia article (revision 1360476877) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

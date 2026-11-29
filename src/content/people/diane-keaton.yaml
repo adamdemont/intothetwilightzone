@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1946-01-05'
 died: '2025-10-11'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Diane Keaton made one of her first screen appearances as Nurse Frances Nevins in "Room with a View," a segment
   of Night Gallery's first season (1970), playing a nurse drawn into a bedridden man's murder plot. Within two years
   she was Kay Adams in The Godfather (1972), and she won the Academy Award for Best Actress for Woody Allen's Annie
   Hall (1977). Her later films included Reds, Baby Boom, Father of the Bride and Something's Gotta Give.
 relevance: related
+ids:
+  wikidata: Q102642
+  imdb: nm0000473
 sources:
 - title: Diane Keaton - Wikipedia
   url: https://en.wikipedia.org/wiki/Diane_Keaton
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Diane Keaton"
+  url: https://www.wikidata.org/wiki/Q102642
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

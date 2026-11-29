@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1920-10-13'
 died: '2007-11-10'
+born_place: "Roosevelt, Utah"
+died_place: "Ivins, Utah"
 bio: >-
   Laraine Day guest-starred in "The Heart That Wouldn't Stay Buried" (1972), an episode of ABC's The Sixth Sense,
   a series later folded into the syndicated Night Gallery package. She played nurse Mary Lamont in MGM's Dr. Kildare
   films and starred in Hitchcock's Foreign Correspondent; she was married to baseball manager Leo Durocher.
 relevance: related
+ids:
+  wikidata: Q466063
+  imdb: nm0206478
 sources:
 - title: Laraine Day - Wikipedia
   url: https://en.wikipedia.org/wiki/Laraine_Day
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
+- title: "Wikidata: Laraine Day"
+  url: https://www.wikidata.org/wiki/Q466063
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

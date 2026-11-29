@@ -1,4 +1,6 @@
 name: Adrian Holmes
+born: '1974-03-31'
+born_place: "Wrexham, United Kingdom"
 roles:
 - actor
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   actors cast in the series. Born in Wales and raised in Canada, he later starred as Detective Nick Barron in the
   police drama 19-2 and played Frank Pike on Arrow, and has had recurring roles across North American television.
 relevance: core
+ids:
+  wikidata: Q4685114
+  imdb: nm0391738
 sources:
 - title: Adrian Holmes - Wikipedia
   url: https://en.wikipedia.org/wiki/Adrian_Holmes
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Adrian Holmes"
+  url: https://www.wikidata.org/wiki/Q4685114
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

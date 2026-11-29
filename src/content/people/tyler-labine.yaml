@@ -1,14 +1,22 @@
 name: Tyler Labine
 born: '1978-04-29'
+born_place: "Brampton, Canada"
 roles:
 - actor
 bio: >-
   Tyler Labine appeared in "Sunrise," an episode of the 2002 UPN Twilight Zone. The Canadian actor co-starred in
   the horror comedy Tucker & Dale vs. Evil and the series Reaper, and played Dr. Iggy Frome on New Amsterdam.
 relevance: core
+ids:
+  wikidata: Q934467
+  imdb: nm0479527
 sources:
 - title: Tyler Labine - Wikipedia
   url: https://en.wikipedia.org/wiki/Tyler_Labine
+- title: "Wikidata: Tyler Labine"
+  url: https://www.wikidata.org/wiki/Q934467
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

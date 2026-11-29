@@ -25,6 +25,7 @@ tz_credits:
   ref: 1959/the-last-rites-of-jeff-myrtlebank
 born: '1917-03-01'
 died: '1962-06-26'
+born_place: "Louisiana, United States"
 bio: >-
   A former carnival pitchman and bit-part actor turned television writer, Montgomery Pittman wrote and
   directed three Twilight Zone episodes in its third season, Two, The Grave and The Last Rites of Jeff
@@ -33,7 +34,14 @@ bio: >-
   shortly after his Twilight Zone work aired.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Montgomery_Pittman
+ids:
+  wikidata: Q6905766
+  imdb: nm0685957
 sources:
 - title: Montgomery Pittman - Wikipedia
   url: https://en.wikipedia.org/wiki/Montgomery_Pittman
+- title: "Wikidata: Montgomery Pittman"
+  url: https://www.wikidata.org/wiki/Q6905766
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

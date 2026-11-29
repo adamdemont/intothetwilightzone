@@ -1,4 +1,8 @@
 name: Robert F. Simon
+born: '1908-12-02'
+died: '1992-11-29'
+born_place: "Mansfield, Ohio"
+died_place: "Tarzana, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   for some four decades. His recurring roles included Darrin's father Frank Stephens on Bewitched, General Mitchell
   on M*A*S*H, and newspaper publisher J. Jonah Jameson in the 1970s live- action The Amazing Spider-Man.
 relevance: core
+ids:
+  wikidata: Q3435069
+  imdb: nm0800359
 sources:
 - title: Robert F. Simon - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_F._Simon
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/No_Time_Like_the_Past
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Robert F. Simon"
+  url: https://www.wikidata.org/wiki/Q3435069
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

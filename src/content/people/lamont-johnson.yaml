@@ -35,6 +35,8 @@ tz_credits:
   ref: 1959/passage-on-the-lady-anne
 born: '1922'
 died: '2010'
+born_place: "Stockton, California"
+died_place: "Monterey, California"
 bio: >-
   Former actor Lamont Johnson directed eight episodes in the original series' third and fourth seasons,
   including Nothing in the Dark with a young Robert Redford, the nostalgic Kick the Can, the claustrophobic
@@ -43,11 +45,18 @@ bio: >-
   Private Slovik.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Lamont_Johnson
+ids:
+  wikidata: Q489540
+  imdb: nm0425593
 sources:
 - title: Lamont Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/Lamont_Johnson
 - title: Emmy-Winning Director Lamont Johnson Dies at 88 - Television Academy
   url: https://www.emmys.com/node/32966
+- title: "Wikidata: Lamont Johnson"
+  url: https://www.wikidata.org/wiki/Q489540
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Lamont Johnson interview, The Interviews: An Oral History of Television'

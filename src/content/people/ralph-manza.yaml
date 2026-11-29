@@ -1,6 +1,8 @@
 name: Ralph Manza
 born: '1921-12-01'
 died: '2000-01-31'
+born_place: "San Francisco, California"
+died_place: "Encinitas, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   pitted in a fight to the death. A familiar character actor for four decades, he played chauffeur Jay Drury on
   Banacek and appeared on AfterMASH and many other series.
 relevance: related
+ids:
+  wikidata: Q16014926
+  imdb: nm0544382
 sources:
 - title: Ralph Manza - Wikipedia
   url: https://en.wikipedia.org/wiki/Ralph_Manza
+- title: "Wikidata: Ralph Manza"
+  url: https://www.wikidata.org/wiki/Q16014926
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

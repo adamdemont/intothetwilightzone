@@ -16,6 +16,9 @@ tz_credits:
   work: Night Gallery
   role: composer
   ref: films/night-gallery
+ids:
+  wikidata: Q720687
+  imdb: nm0625648
 sources:
 - title: NightGallery.net – Music
   url: https://nightgallery.net/music
@@ -25,7 +28,13 @@ sources:
   url: https://en.wikipedia.org/wiki/Oliver_Nelson
 - title: 'Sci-Fi-Movies: Night Gallery (1970-73) series credits'
   url: https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/
+- title: "Wikidata: Oliver Nelson"
+  url: https://www.wikidata.org/wiki/Q720687
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 born: '1932'
 died: '1975'
+born_place: "St. Louis, Missouri"
+died_place: "Los Angeles, California"
 categories:
 - people/composers

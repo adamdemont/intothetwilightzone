@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1913-11-05'
 died: '1975-09-09'
+born_place: "New York City, New York"
+died_place: "New York City, New York"
 bio: >-
   John McGiver starred as Roswell G. Flemington, the bellowing navy enthusiast who is cursed with unbearable hearing,
   in "Sounds and Silences" (1964), and played the television executive in "The Bard" (1963). A former schoolteacher
   with a distinctive owlish manner, he played the Tiffany's clerk in Breakfast at Tiffany's and appeared in The
   Manchurian Candidate.
 relevance: core
+ids:
+  wikidata: Q327542
+  imdb: nm0569410
 sources:
 - title: John McGiver - Wikipedia
   url: https://en.wikipedia.org/wiki/John_McGiver
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: John McGiver"
+  url: https://www.wikidata.org/wiki/Q327542
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

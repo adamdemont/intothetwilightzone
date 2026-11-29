@@ -1,6 +1,8 @@
 name: John Larch
 born: '1914-10-04'
 died: '2005-10-16'
+born_place: "Salem, Massachusetts"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Life." A stalwart of film and television westerns and crime dramas, he played the San Francisco police chief in
   Dirty Harry and appeared in Play Misty for Me. He was a regular on the western Arrest and Trial.
 relevance: core
+ids:
+  wikidata: Q1644990
+  imdb: nm0488024
 sources:
 - title: John Larch - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Larch
+- title: "Wikidata: John Larch"
+  url: https://www.wikidata.org/wiki/Q1644990
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

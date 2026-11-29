@@ -1,6 +1,8 @@
 name: Paul Stewart
 born: '1908-03-13'
 died: '1986-02-17'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - director
 - actor
@@ -10,9 +12,16 @@ bio: >-
   1938 War of the Worlds broadcast and played Kane's butler Raymond in Citizen Kane. He was a sharp-edged character
   actor in films such as Champion, The Bad and the Beautiful and Kiss Me Deadly.
 relevance: core
+ids:
+  wikidata: Q1385381
+  imdb: nm0829717
 sources:
 - title: Paul Stewart (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Stewart_(actor)
+- title: "Wikidata: Paul Stewart (actor)"
+  url: https://www.wikidata.org/wiki/Q1385381
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

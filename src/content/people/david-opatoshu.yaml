@@ -1,6 +1,8 @@
 name: David Opatoshu
 born: '1918-01-30'
 died: '1996-04-30'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -10,9 +12,16 @@ bio: >-
   television he appeared in Star Trek's "A Taste of Armageddon." He won an Emmy in 1991 for a guest role on Gabriel's
   Fire.
 relevance: core
+ids:
+  wikidata: Q632263
+  imdb: nm0649055
 sources:
 - title: David Opatoshu - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Opatoshu
+- title: "Wikidata: David Opatoshu"
+  url: https://www.wikidata.org/wiki/Q632263
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

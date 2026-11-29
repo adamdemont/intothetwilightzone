@@ -12,6 +12,8 @@ tz_credits:
   ref: 1959/the-encounter
 born: '1913-11-06'
 died: '1994-05-24'
+born_place: "New York City, New York"
+died_place: "Sherman Oaks, California"
 bio: >-
   Novelist and screenwriter Martin M. Goldsmith wrote two fifth-season Twilight Zone episodes in 1964,
   What's in the Box and The Encounter; the latter, about a Japanese-American gardener and a WWII veteran,
@@ -19,7 +21,14 @@ bio: >-
   (1945), adapted from his own novel, and for an Oscar nomination for The Narrow Margin.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martin_Goldsmith_(screenwriter)
+ids:
+  wikidata: Q6775545
+  imdb: nm0326107
 sources:
 - title: Martin Goldsmith (screenwriter) - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Goldsmith_(screenwriter)
+- title: "Wikidata: Martin Goldsmith (screenwriter)"
+  url: https://www.wikidata.org/wiki/Q6775545
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

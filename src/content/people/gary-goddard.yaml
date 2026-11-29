@@ -1,5 +1,6 @@
 name: Gary Goddard
 born: '1954'
+born_place: "Blythe, California"
 roles:
 - director
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   a theme-park and attraction designer, founder of Landmark Entertainment, whose work includes The Amazing Adventures
   of Spider-Man and T2 3-D. Masters of the Universe was his only feature as director.
 relevance: tangential
+ids:
+  wikidata: Q5525138
+  imdb: nm0323787
 sources:
 - title: Gary Goddard - Wikipedia
   url: https://en.wikipedia.org/wiki/Gary_Goddard
+- title: "Wikidata: Gary Goddard"
+  url: https://www.wikidata.org/wiki/Q5525138
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

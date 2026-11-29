@@ -1,15 +1,24 @@
 name: Emily McLaughlin
 born: '1928-12-01'
 died: '1991-04-26'
+born_place: "White Plains, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
   Emily McLaughlin played Doris Richards, the wife who brings home African charms, in Charles Beaumont's "The Jungle"
   (1961). She spent nearly three decades as nurse Jessie Brewer on General Hospital, from its first episode in 1963.
 relevance: core
+ids:
+  wikidata: Q1337607
+  imdb: nm0572316
 sources:
 - title: Emily McLaughlin - Wikipedia
   url: https://en.wikipedia.org/wiki/Emily_McLaughlin
+- title: "Wikidata: Emily McLaughlin"
+  url: https://www.wikidata.org/wiki/Q1337607
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

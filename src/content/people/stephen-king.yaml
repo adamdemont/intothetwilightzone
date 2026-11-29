@@ -1,5 +1,6 @@
 name: Stephen King
 born: '1947-09-21'
+born_place: "Portland, Maine"
 roles:
 - writer
 - author
@@ -10,11 +11,18 @@ bio: >-
   study of horror, Danse Macabre (1981). King also wrote for The Twilight Zone Magazine in the early 1980s. He is
   one of the best-selling authors in history, known for Carrie, The Shining, It and The Stand.
 relevance: core
+ids:
+  wikidata: Q39829
+  imdb: nm0000175
 sources:
 - title: Gramma (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Gramma_(The_Twilight_Zone)
 - title: Stephen King - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_King
+- title: "Wikidata: Stephen King"
+  url: https://www.wikidata.org/wiki/Q39829
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

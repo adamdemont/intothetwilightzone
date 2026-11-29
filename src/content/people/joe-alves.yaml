@@ -8,15 +8,23 @@ tz_credits:
   role: art director
   ref: films/night-gallery
 born: '1936'
+born_place: "San Leandro, California"
 bio: >-
   Joe Alves was one of the art directors on Night Gallery at Universal. He went on to design Jaws, building the
   mechanical shark with the effects crew, and Close Encounters of the Third Kind, which earned him an Academy Award
   nomination. He directed Jaws 3-D.
+ids:
+  wikidata: Q1691324
+  imdb: nm0023469
 sources:
 - title: 'Wikipedia: Joe Alves'
   url: https://en.wikipedia.org/wiki/Joe_Alves
 - title: 'Sci-Fi-Movies: Night Gallery (1970-73) series credits'
   url: https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/
+- title: "Wikidata: Joe Alves"
+  url: https://www.wikidata.org/wiki/Q1691324
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: related
 last_verified: '2026-11-20'

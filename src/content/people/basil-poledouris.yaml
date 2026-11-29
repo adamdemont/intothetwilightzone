@@ -21,6 +21,9 @@ bio: >-
   Basil Poledouris wrote music for the 1985 Twilight Zone during its CBS run. He was best known for his scores for
   Conan the Barbarian, RoboCop and The Hunt for Red October, and he won an Emmy for the miniseries Lonesome Dove.
   He died in 2006.
+ids:
+  wikidata: Q83906
+  imdb: nm0006231
 sources:
 - title: Intrada – The Twilight Zone (3CD) ISC 348
   url: https://store.intrada.com/s.nl/it.A/id.10063/.f
@@ -30,7 +33,13 @@ sources:
   url: https://en.wikipedia.org/wiki/Basil_Poledouris
 - title: 'Sci-Fi-Movies: The Twilight Zone (1985) credits'
   url: https://www.scifi-movies.com/en/credits/0000456/the-twilight-zone-1985/
+- title: "Wikidata: Basil Poledouris"
+  url: https://www.wikidata.org/wiki/Q83906
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 born: '1945'
 died: '2006'
+born_place: "Kansas City, Missouri"
+died_place: "Los Angeles, California"
 categories:
 - people/composers

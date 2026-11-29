@@ -3,6 +3,8 @@ roles:
 - director
 born: '1923-05-01'
 died: '2025'
+born_place: "Mason City, Iowa"
+died_place: "Carmel-by-the-Sea, California"
 bio: >-
   Ralph Senensky directed "Printer's Devil," the fourth-season hour in which Burgess Meredith plays a devilish linotype
   operator, and on Night Gallery directed both segments of the 1972 episode "The Miracle at Camafeo" and "The Ghost
@@ -10,11 +12,18 @@ bio: >-
   in Truth No Beauty?"), The Waltons, The Partridge Family and the pilot of Dynasty. In retirement he wrote a long-running
   online memoir about his episodes, and he died in 2025 at the age of 102.
 relevance: core
+ids:
+  wikidata: Q2129784
+  imdb: nm0784198
 sources:
 - title: Ralph Senensky - Wikipedia
   url: https://en.wikipedia.org/wiki/Ralph_Senensky
 - title: Ralph Senensky (1923-2025) - TV Obscurities
   url: https://www.tvobscurities.com/?p=36298
+- title: "Wikidata: Ralph Senensky"
+  url: https://www.wikidata.org/wiki/Q2129784
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 media:
 - title: Remembering Ralph Senensky
   url: https://interviews.televisionacademy.com/news/remembering-ralph-senensky

@@ -1,4 +1,6 @@
 name: Deborah Nadoolman
+born: '1952-05-26'
+born_place: "New York City, New York"
 roles:
 - costume designer
 tz_credits:
@@ -11,11 +13,18 @@ bio: >-
   Indiana Jones's costume for Raiders of the Lost Ark and Michael Jackson's red jacket for Thriller, and was later
   nominated for an Academy Award for Coming to America. Married to Landis, she now works as Deborah Nadoolman Landis
   and is a costume historian.
+ids:
+  wikidata: Q5248338
+  imdb: nm0618966
 sources:
 - title: 'Wikipedia: Deborah Nadoolman Landis'
   url: https://en.wikipedia.org/wiki/Deborah_Nadoolman_Landis
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: Deborah Nadoolman Landis"
+  url: https://www.wikidata.org/wiki/Q5248338
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 relevance: core
 last_verified: '2026-11-20'

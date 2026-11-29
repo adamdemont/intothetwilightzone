@@ -1,6 +1,8 @@
 name: Arch Johnson
 born: '1922-03-14'
 died: '1997-10-09'
+born_place: "Minneapolis, Minnesota"
+died_place: "Snow Hill, Maryland"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   original Broadway production of West Side Story. On screen he appeared in Somebody Up There Likes Me and G.I.
   Blues, and he was a regular on the sitcom Camp Runamuck.
 relevance: core
+ids:
+  wikidata: Q4785309
+  imdb: nm0424516
 sources:
 - title: Arch Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/Arch_Johnson
+- title: "Wikidata: Arch Johnson"
+  url: https://www.wikidata.org/wiki/Q4785309
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

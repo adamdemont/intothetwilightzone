@@ -1,13 +1,22 @@
 name: Rekha Sharma
+born: '1970'
+born_place: "Vancouver, Canada"
 roles:
 - actor
 bio: >-
   Rekha Sharma appeared in "Found and Lost" (2002), an episode of the 2002 Twilight Zone revival. The Canadian actress
   is best known as Tory Foster on Battlestar Galactica and appeared in Star Trek: Discovery.
 relevance: core
+ids:
+  wikidata: Q651681
+  imdb: nm0788907
 sources:
 - title: Rekha Sharma - Wikipedia
   url: https://en.wikipedia.org/wiki/Rekha_Sharma
+- title: "Wikidata: Rekha Sharma"
+  url: https://www.wikidata.org/wiki/Q651681
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

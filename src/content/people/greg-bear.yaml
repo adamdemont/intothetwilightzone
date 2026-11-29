@@ -3,16 +3,24 @@ roles:
 - author
 born: '1951-08-20'
 died: '2022-11-19'
+born_place: "San Diego, California"
 bio: >-
   Greg Bear wrote the story "Dead Run," about a trucker hired to haul souls to Hell, which became a 1986 segment
   of the 1980s revival adapted by Alan Brennert. A multiple Hugo and Nebula winner, he wrote Blood Music, Eon, The
   Forge of God and Darwin's Radio.
 relevance: core
+ids:
+  wikidata: Q317491
+  imdb: nm1095177
 sources:
 - title: Greg Bear - Wikipedia
   url: https://en.wikipedia.org/wiki/Greg_Bear
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Greg Bear"
+  url: https://www.wikidata.org/wiki/Q317491
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

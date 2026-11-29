@@ -4,17 +4,26 @@ roles:
 - voice actor
 born: '1925-02-03'
 died: '2005-06-25'
+born_place: "Platteville, Wisconsin"
+died_place: "Lillian Booth Actors Home, New Jersey"
 bio: >-
   John Fiedler played the department-store manager Mr. Dundee, who fires Art Carney's drunken Santa, in "The Night
   of the Meek" (1960), and appeared in "Cavender Is Coming" (1962). He was Juror No. 2 in 12 Angry Men, the meek
   patient Mr. Peterson on The Bob Newhart Show, and the voice of Piglet in Disney's Winnie the Pooh films for nearly
   four decades.
 relevance: core
+ids:
+  wikidata: Q944638
+  imdb: nm0275835
 sources:
 - title: John Fiedler - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Fiedler
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: John Fiedler"
+  url: https://www.wikidata.org/wiki/Q944638
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

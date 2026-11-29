@@ -1,5 +1,6 @@
 name: Steve Guttenberg
 born: '1958-08-24'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
@@ -7,11 +8,18 @@ bio: >-
   Tower of Terror (1997), Disney's TV film based on The Twilight Zone Tower of Terror ride. He is best known for
   Police Academy, Cocoon, Three Men and a Baby and Short Circuit.
 relevance: core
+ids:
+  wikidata: Q318685
+  imdb: nm0000430
 sources:
 - title: Steve Guttenberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Guttenberg
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
+- title: "Wikidata: Steve Guttenberg"
+  url: https://www.wikidata.org/wiki/Q318685
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

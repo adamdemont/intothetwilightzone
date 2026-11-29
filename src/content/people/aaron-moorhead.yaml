@@ -3,16 +3,24 @@ roles:
 - director
 - cinematographer
 born: '1987'
+born_place: "Tampa, Florida"
 bio: >-
   Aaron Moorhead co-directed "8" (2020), a second-season episode of the Jordan Peele revival about Arctic researchers
   and a highly intelligent octopus, with his filmmaking partner Justin Benson. The duo made the independent genre
   films Resolution, Spring, The Endless and Synchronic, then directed episodes of Moon Knight and Loki.
 relevance: core
+ids:
+  wikidata: Q17285309
+  imdb: nm1823264
 sources:
 - title: Aaron Moorhead - Wikipedia
   url: https://en.wikipedia.org/wiki/Aaron_Moorhead
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
+- title: "Wikidata: Aaron Moorhead"
+  url: https://www.wikidata.org/wiki/Q17285309
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

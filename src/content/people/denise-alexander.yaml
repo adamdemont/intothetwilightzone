@@ -1,5 +1,8 @@
 name: Denise Alexander
 born: '1939-11-11'
+died: '2025-03-05'
+born_place: "New York City, New York"
+died_place: "Boulder, Colorado"
 roles:
 - actor
 bio: >-
@@ -7,9 +10,16 @@ bio: >-
   with his family, in "Third from the Sun." She became a daytime-drama star, first as Susan Hunter Martin on Days
   of Our Lives and then for nearly two decades as Dr. Lesley Webber on General Hospital.
 relevance: core
+ids:
+  wikidata: Q1187733
+  imdb: nm0018368
 sources:
 - title: Denise Alexander - Wikipedia
   url: https://en.wikipedia.org/wiki/Denise_Alexander
+- title: "Wikidata: Denise Alexander"
+  url: https://www.wikidata.org/wiki/Q1187733
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

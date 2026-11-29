@@ -1,4 +1,6 @@
 name: Jenny Sullivan
+born: '1946-12-14'
+born_place: "Los Angeles, California"
 roles:
 - actor
 - writer
@@ -7,11 +9,18 @@ bio: >-
   and the man her son will become. The daughter of actor Barry Sullivan, she acted in film and television in the
   1970s and later became a stage director and playwright, writing J for J about her family.
 relevance: related
+ids:
+  wikidata: Q5401739
+  imdb: nm0838135
 sources:
 - title: Jenny Sullivan - Wikipedia
   url: https://en.wikipedia.org/wiki/Jenny_Sullivan
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Jenny Sullivan"
+  url: https://www.wikidata.org/wiki/Q5401739
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

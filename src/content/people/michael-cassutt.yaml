@@ -1,4 +1,6 @@
 name: Michael Cassutt
+born: '1954-04-13'
+born_place: "Owatonna, Minnesota"
 roles:
 - writer
 tz_credits:
@@ -20,7 +22,14 @@ bio: >-
   on the history of human spaceflight.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Michael_Cassutt
+ids:
+  wikidata: Q3448670
+  imdb: nm0144372
 sources:
 - title: Michael Cassutt - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Cassutt
+- title: "Wikidata: Michael Cassutt"
+  url: https://www.wikidata.org/wiki/Q3448670
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

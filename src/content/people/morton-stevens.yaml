@@ -10,6 +10,9 @@ tz_credits:
 relevance: core
 research_confidence: low
 last_verified: '2026-11-20'
+ids:
+  wikidata: Q1305284
+  imdb: nm0004022
 sources:
 - title: SoundtrackCollector – Twilight Zone (1985) composers
   url: https://www.soundtrackcollector.com/title/28972/Twilight+Zone
@@ -17,7 +20,13 @@ sources:
   url: https://en.wikipedia.org/wiki/Morton_Stevens
 - title: 'Sci-Fi-Movies: The Twilight Zone (1985) credits'
   url: https://www.scifi-movies.com/en/credits/0000456/the-twilight-zone-1985/
+- title: "Wikidata: Morton Stevens"
+  url: https://www.wikidata.org/wiki/Q1305284
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 born: '1929'
 died: '1991'
+born_place: "Newark, New Jersey"
+died_place: "Encino, California"
 categories:
 - people/composers

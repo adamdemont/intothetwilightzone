@@ -1,6 +1,8 @@
 name: Bernard Fein
 born: '1926'
 died: '1980'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - writer
@@ -11,9 +13,16 @@ bio: >-
   playing Private Gomez. His lasting mark on television came as co-creator, with Albert S. Ruddy, of Hogan's Heroes
   (1965-1971).
 relevance: core
+ids:
+  wikidata: Q2897895
+  imdb: nm0270640
 sources:
 - title: Bernard Fein - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_Fein
+- title: "Wikidata: Bernard Fein"
+  url: https://www.wikidata.org/wiki/Q2897895
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

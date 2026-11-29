@@ -1,5 +1,6 @@
 name: Jenna Elfman
 born: '1971-09-30'
+born_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   Dharma on Dharma & Greg (1997-2002). Her later work includes Fear the Walking Dead and films such as EDtv and
   Keeping the Faith.
 relevance: core
+ids:
+  wikidata: Q229249
+  imdb: nm0001184
 sources:
 - title: Jenna Elfman - Wikipedia
   url: https://en.wikipedia.org/wiki/Jenna_Elfman
+- title: "Wikidata: Jenna Elfman"
+  url: https://www.wikidata.org/wiki/Q229249
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Giovanni Ribisi
 born: '1974-12-17'
+born_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   Friends and Private Wade in Saving Private Ryan, with later roles in Boiler Room, Lost in Translation, Avatar
   and Sneaky Pete.
 relevance: core
+ids:
+  wikidata: Q224081
+  imdb: nm0000610
 sources:
 - title: Giovanni Ribisi - Wikipedia
   url: https://en.wikipedia.org/wiki/Giovanni_Ribisi
+- title: "Wikidata: Giovanni Ribisi"
+  url: https://www.wikidata.org/wiki/Q224081
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Paul Sand
 born: '1932-03-05'
+born_place: "Santa Monica, California"
 roles:
 - actor
 tz_credits:
@@ -13,11 +14,18 @@ bio: >-
   (1971). He starred in his own sitcom, Paul Sand in Friends and Lovers (1974–75), and had many film and guest television
   roles.
 relevance: core
+ids:
+  wikidata: Q7153429
+  imdb: nm0761190
 sources:
 - title: Time and Teresa Golowitz - Wikipedia
   url: https://en.wikipedia.org/wiki/Time_and_Teresa_Golowitz
 - title: Paul Sand - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Sand
+- title: "Wikidata: Paul Sand"
+  url: https://www.wikidata.org/wiki/Q7153429
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1924'
 died: '2014'
+born_place: "Dublin, Ireland"
+died_place: "Toronto, Canada"
 bio: >-
   Gerard Parkes appeared in "The Crossing" (1988), a third-season segment of the 1980s revival about a priest haunted
   by a long-ago death. The Irish-born Canadian actor was a stage veteran and is remembered as Doc on Jim Henson's
   Fraggle Rock (North American version).
 relevance: core
+ids:
+  wikidata: Q5550123
+  imdb: nm0662730
 sources:
 - title: Gerard Parkes - Wikipedia
   url: https://en.wikipedia.org/wiki/Gerard_Parkes
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Gerard Parkes"
+  url: https://www.wikidata.org/wiki/Q5550123
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

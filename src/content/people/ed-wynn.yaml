@@ -12,6 +12,8 @@ tz_credits:
   ref: 1959/ninety-years-without-slumbering
 born: '1886-11-09'
 died: '1966-06-19'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Beverly Hills, California"
 bio: >-
   Ed Wynn was a vaudeville and Ziegfeld Follies comic who hosted an early Emmy-winning TV variety show
   before reinventing himself as a dramatic actor late in life. He starred in "One for the Angels", the
@@ -19,7 +21,14 @@ bio: >-
   in "Ninety Years Without Slumbering".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ed_Wynn
+ids:
+  wikidata: Q259537
+  imdb: nm0943956
 sources:
 - title: Ed Wynn - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Wynn
+- title: "Wikidata: Ed Wynn"
+  url: https://www.wikidata.org/wiki/Q259537
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

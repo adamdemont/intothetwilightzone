@@ -1,6 +1,8 @@
 name: Constance Ford
 born: '1923-07-01'
 died: '1993-02-26'
+born_place: "The Bronx, New York"
+died_place: "Manhattan, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   his robot, in "Uncle Simon," opposite Cedric Hardwicke. She played Sandra Dee's domineering mother in A Summer
   Place (1959). On television she spent more than two decades as Ada Hobson on the NBC soap Another World.
 relevance: core
+ids:
+  wikidata: Q5163531
+  imdb: nm0285576
 sources:
 - title: Constance Ford - Wikipedia
   url: https://en.wikipedia.org/wiki/Constance_Ford
+- title: "Wikidata: Constance Ford"
+  url: https://www.wikidata.org/wiki/Q5163531
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

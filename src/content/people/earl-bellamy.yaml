@@ -3,16 +3,25 @@ roles:
 - director
 born: '1917-03-11'
 died: '2003-11-30'
+born_place: "Minneapolis, Minnesota"
+died_place: "Albuquerque, New Mexico"
 bio: >-
   Earl Bellamy directed "Echo of a Distant Scream" (1972), an episode of ABC's The Sixth Sense, a series later cut
   down for the syndicated Night Gallery package. A prolific television director, he worked on westerns such as Wagon
   Train and sitcoms including The Munsters and Leave It to Beaver.
 relevance: related
+ids:
+  wikidata: Q524386
+  imdb: nm0068691
 sources:
 - title: Earl Bellamy - Wikipedia
   url: https://en.wikipedia.org/wiki/Earl_Bellamy
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
+- title: "Wikidata: Earl Bellamy"
+  url: https://www.wikidata.org/wiki/Q524386
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

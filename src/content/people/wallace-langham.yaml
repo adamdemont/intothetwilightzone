@@ -1,5 +1,6 @@
 name: Wallace Langham
 born: '1965-03-11'
+born_place: "Fort Worth, Texas"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   "Mr. Motivation" (2002) in the 2002 series. He is best known as lab tech David Hodges on CSI: Crime Scene Investigation
   and for The Larry Sanders Show.
 relevance: core
+ids:
+  wikidata: Q562069
+  imdb: nm0005120
 sources:
 - title: Wallace Langham - Wikipedia
   url: https://en.wikipedia.org/wiki/Wallace_Langham
+- title: "Wikidata: Wallace Langham"
+  url: https://www.wikidata.org/wiki/Q562069
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

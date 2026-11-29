@@ -2,17 +2,25 @@ name: Timothy Bottoms
 roles:
 - actor
 born: '1951-08-30'
+born_place: "Santa Barbara, California"
 bio: >-
   Timothy Bottoms starred in "The Hellgramite Method" (1988), a third-season episode of the 1985 revival about an
   alcoholic who takes a radical cure in which a worm consumes his craving. He played Sonny Crawford in The Last
   Picture Show (1971) and the law student Hart in The Paper Chase, and later played George W. Bush in the sitcom
   That's My Bush!
 relevance: core
+ids:
+  wikidata: Q1305044
+  imdb: nm0000961
 sources:
 - title: Timothy Bottoms - Wikipedia
   url: https://en.wikipedia.org/wiki/Timothy_Bottoms
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Timothy Bottoms"
+  url: https://www.wikidata.org/wiki/Q1305044
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

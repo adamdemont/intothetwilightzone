@@ -1,6 +1,8 @@
 name: Tay Garnett
 born: '1894-06-13'
 died: '1977-10-03'
+born_place: "Los Angeles, California"
+died_place: "California, United States"
 roles:
 - director
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   director, he made One Way Passage, China Seas, The Postman Always Rings Twice (1946) and Bataan, and in his later
   years worked widely in television westerns.
 relevance: related
+ids:
+  wikidata: Q1348110
+  imdb: nm0307819
 sources:
 - title: Tay Garnett - Wikipedia
   url: https://en.wikipedia.org/wiki/Tay_Garnett
+- title: "Wikidata: Tay Garnett"
+  url: https://www.wikidata.org/wiki/Q1348110
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

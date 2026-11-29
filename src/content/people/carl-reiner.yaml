@@ -5,16 +5,25 @@ roles:
 - director
 born: '1922-03-20'
 died: '2020-06-29'
+born_place: "The Bronx, New York"
+died_place: "Beverly Hills, California"
 bio: >-
   Carl Reiner played the skeptical lecturer in "Professor Peabody's Last Lecture" (1971), Night Gallery's comic
   send-up of H. P. Lovecraft's Cthulhu mythos. He created The Dick Van Dyke Show, partnered with Mel Brooks on The
   2000 Year Old Man, directed The Jerk and All of Me, and won numerous Emmys; he was the father of Rob Reiner.
 relevance: related
+ids:
+  wikidata: Q287793
+  imdb: nm0005348
 sources:
 - title: Carl Reiner - Wikipedia
   url: https://en.wikipedia.org/wiki/Carl_Reiner
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Carl Reiner"
+  url: https://www.wikidata.org/wiki/Q287793
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

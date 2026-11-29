@@ -12,6 +12,7 @@ tz_credits:
   work: Seasons 1–2
   role: developer/executive producer
 born: '1979-02-21'
+born_place: "New York City, New York"
 bio: >-
   Jordan Peele co-developed the 2019 revival for CBS All Access with Simon Kinberg and Marco Ramirez,
   produced it through his company Monkeypaw Productions, and stepped into Rod Serling's shoes as on-screen
@@ -19,11 +20,18 @@ bio: >-
   genre filmmakers of his generation: half of the sketch duo Key & Peele, he won the Academy Award for
   Best Original Screenplay for Get Out (2017) and followed it with Us and Nope, films that openly acknowledge
   their debt to The Twilight Zone.
+ids:
+  wikidata: Q3371986
+  imdb: nm1443502
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: Jordan Peele - Wikipedia
   url: https://en.wikipedia.org/wiki/Jordan_Peele
+- title: "Wikidata: Jordan Peele"
+  url: https://www.wikidata.org/wiki/Q3371986
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: Roaming in the gloaming of The Twilight Zone

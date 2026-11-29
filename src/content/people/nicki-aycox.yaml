@@ -3,6 +3,8 @@ roles:
 - actor
 - musician
 born: '1975-05-26'
+died: '2022-11-16'
+born_place: "Hennessey, Oklahoma"
 bio: >-
   Nicki Aycox is an American actress and musician from Hennessey, Oklahoma. In the 2002 revival episode
   "Sanctuary" she played the injured biker whose working phone threatens the couple's paradise. Her other roles
@@ -10,12 +12,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Nicki_Aycox
 relevance: core
+ids:
+  wikidata: Q262241
+  imdb: nm0043704
 sources:
 - title: "Nicki Aycox - Wikipedia"
   url: https://en.wikipedia.org/wiki/Nicki_Aycox
   note: "Filmography lists The Twilight Zone (2002), episode \"Sanctuary\"; it spells the character \"Ricki\", where scifi-movies has \"Rikki\"."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Nicki Aycox"
+  url: https://www.wikidata.org/wiki/Q262241
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

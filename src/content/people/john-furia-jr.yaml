@@ -5,6 +5,8 @@ roles:
 - teacher
 born: '1929'
 died: '2009-05-07'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   John Furia Jr. was an American television writer credited on the original series episode "I Dream of Genie".
   He wrote for Playhouse 90, Bonanza, Kung Fu (as story editor) and The Waltons, co-developed Hotel, and wrote
@@ -13,10 +15,17 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Furia_Jr.
 relevance: core
+ids:
+  wikidata: Q440415
+  imdb: nm0298891
 sources:
 - title: "John Furia Jr. - Wikipedia"
   url: https://en.wikipedia.org/wiki/John_Furia_Jr.
   note: "Lists The Twilight Zone among his credits; the episode comes from the site's I Dream of Genie record."
+- title: "Wikidata: John Furia Jr."
+  url: https://www.wikidata.org/wiki/Q440415
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

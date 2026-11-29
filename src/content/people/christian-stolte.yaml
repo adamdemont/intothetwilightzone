@@ -1,4 +1,6 @@
 name: Christian Stolte
+born: '1962-10-16'
+born_place: "St. Louis, Missouri"
 roles:
 - actor
 - voice actor
@@ -7,11 +9,18 @@ bio: >-
   Owl Creek Bridge" and "Two Thousand-Twelve." He is known as Randall McHolland on Chicago Fire and for Public Enemies
   and Prison Break.
 relevance: related
+ids:
+  wikidata: Q2965651
+  imdb: nm0831601
 sources:
 - title: Christian Stolte - Wikipedia
   url: https://en.wikipedia.org/wiki/Christian_Stolte
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Christian Stolte"
+  url: https://www.wikidata.org/wiki/Q2965651
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

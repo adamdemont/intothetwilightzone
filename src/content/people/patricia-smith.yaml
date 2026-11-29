@@ -1,4 +1,8 @@
 name: Patricia Smith
+born: '1930-02-20'
+died: '2011-01-02'
+born_place: "New Haven, Connecticut"
+died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   both 1957. On television she was a frequent guest actress and played Debbie Reynolds's sister on The Debbie Reynolds
   Show (1969-70).
 relevance: core
+ids:
+  wikidata: Q7145844
+  imdb: nm0809507
 sources:
 - title: Patricia Smith (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patricia_Smith_(actress)
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Long_Distance_Call
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Patricia Smith (actress)"
+  url: https://www.wikidata.org/wiki/Q7145844
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

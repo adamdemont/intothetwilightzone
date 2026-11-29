@@ -1,4 +1,6 @@
 name: Eric Darnell
+born: '1961-08-21'
+born_place: "Prairie Village, Kansas"
 roles:
 - director
 - writer
@@ -7,11 +9,18 @@ bio: >-
   Lemur" and cries that it is a cookbook, a direct riff on "To Serve Man." He also co-directed Antz (1998) and the
   Madagascar sequels.
 relevance: tangential
+ids:
+  wikidata: Q2630467
+  imdb: nm0201509
 sources:
 - title: Eric Darnell - Wikipedia
   url: https://en.wikipedia.org/wiki/Eric_Darnell
 - title: Madagascar (2005 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Madagascar_(2005_film)
+- title: "Wikidata: Eric Darnell"
+  url: https://www.wikidata.org/wiki/Q2630467
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

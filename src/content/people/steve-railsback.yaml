@@ -2,16 +2,24 @@ name: Steve Railsback
 roles:
 - actor
 born: '1945-11-16'
+born_place: "Dallas, Texas"
 bio: >-
   Steve Railsback played Johnny, a trucker who hauls the damned to Hell and begins to question who is being sent
   there, in "Dead Run" (1986), from Greg Bear's story. He played Charles Manson in Helter Skelter and starred in
   The Stunt Man and Lifeforce.
 relevance: core
+ids:
+  wikidata: Q549961
+  imdb: nm0706883
 sources:
 - title: Steve Railsback - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Railsback
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Steve Railsback"
+  url: https://www.wikidata.org/wiki/Q549961
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

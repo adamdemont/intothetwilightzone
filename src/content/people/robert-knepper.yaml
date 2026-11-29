@@ -1,5 +1,6 @@
 name: Robert Knepper
 born: '1959-07-08'
+born_place: "Fremont, Ohio"
 roles:
 - actor
 - voice actor
@@ -10,9 +11,16 @@ bio: >-
   Heroes, Cult, iZombie and the 2017 return of Twin Peaks, and his films include Hitman and Sin City: A Dame to
   Kill For.
 relevance: core
+ids:
+  wikidata: Q223193
+  imdb: nm0460694
 sources:
 - title: Robert Knepper - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Knepper
+- title: "Wikidata: Robert Knepper"
+  url: https://www.wikidata.org/wiki/Q223193
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

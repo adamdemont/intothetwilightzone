@@ -1,4 +1,6 @@
 name: Andrew Francis
+born: '1985-05-27'
+born_place: "Vancouver, Canada"
 roles:
 - actor
 - voice actor
@@ -10,12 +12,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Andrew_Francis
 relevance: core
+ids:
+  wikidata: Q3183170
+  imdb: nm0290075
 sources:
 - title: "Andrew Francis - Wikipedia"
   url: https://en.wikipedia.org/wiki/Andrew_Francis
   note: "Lists \"Twilight Zone\" among his television credits, with no episode named."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Andrew Francis"
+  url: https://www.wikidata.org/wiki/Q3183170
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-21'
 categories:

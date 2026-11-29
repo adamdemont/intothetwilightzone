@@ -2,17 +2,25 @@ name: Scott Coffey
 roles:
 - actor
 - director
-born: '1967-05-01'
+born: '1964-05-01'
+born_place: "Honolulu, Hawaii"
 bio: >-
   Scott Coffey appeared in "Private Channel" (1987), a 1980s-revival segment about a teenager whose headphones pick
   up other people's thoughts during a flight. He acted in Satisfaction, Shag and David Lynch's Mulholland Drive
   and Inland Empire, and directed Ellie Parker.
 relevance: core
+ids:
+  wikidata: Q3952829
+  imdb: nm0168892
 sources:
 - title: Scott Coffey - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Coffey
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Scott Coffey"
+  url: https://www.wikidata.org/wiki/Q3952829
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1967-05-01 to 1964-05-01: Wikidata and the Wikipedia article (revision 1375715496) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

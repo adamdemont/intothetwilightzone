@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/time-enough-at-last
 born: '1912-09-26'
 died: '1998-01-07'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Jacqueline deWit played Helen Bemis, the cruel wife who mocks Burgess Meredith's book-loving Henry Bemis and scrawls
   over the pages of his poetry book, in "Time Enough at Last" (1959). A Los Angeles-born character actress, she
@@ -15,6 +17,9 @@ bio: >-
   radio she played Ruth Thompson on Meet Mr. McNulty, and on television she appeared as Mike Nesmith's aunt in The
   Monkees.
 relevance: core
+ids:
+  wikidata: Q6120245
+  imdb: nm0223190
 sources:
 - title: Jacqueline deWit - Wikipedia
   url: https://en.wikipedia.org/wiki/Jacqueline_deWit
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Time_Enough_at_Last
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Jacqueline deWit"
+  url: https://www.wikidata.org/wiki/Q6120245
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

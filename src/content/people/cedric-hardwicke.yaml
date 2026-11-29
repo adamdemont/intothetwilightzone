@@ -1,6 +1,8 @@
 name: Cedric Hardwicke
 born: '1893-02-19'
 died: '1964-08-06'
+born_place: "Worcestershire, United Kingdom"
+died_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   a robot, in "Uncle Simon" (1963), one of his last roles. A knighted English stage actor, he appeared in The Hunchback
   of Notre Dame (1939), Suspicion and The Ten Commandments.
 relevance: core
+ids:
+  wikidata: Q527735
+  imdb: nm0362567
 sources:
 - title: Cedric Hardwicke - Wikipedia
   url: https://en.wikipedia.org/wiki/Cedric_Hardwicke
+- title: "Wikidata: Cedric Hardwicke"
+  url: https://www.wikidata.org/wiki/Q527735
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Richard Grieco
 born: '1965-03-23'
+born_place: "Watertown, New York"
 roles:
 - actor
 - voice actor
@@ -8,11 +9,18 @@ bio: >-
   National Guardsmen on maneuvers who slip back to the Battle of the Little Bighorn. He became a teen idol as Detective
   Dennis Booker on 21 Jump Street and its spinoff Booker, and starred in the film If Looks Could Kill.
 relevance: core
+ids:
+  wikidata: Q960809
+  imdb: nm0001298
 sources:
 - title: Richard Grieco - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Grieco
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Richard Grieco"
+  url: https://www.wikidata.org/wiki/Q960809
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

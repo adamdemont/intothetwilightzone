@@ -1,5 +1,6 @@
 name: Liliana Mumy
 born: '1994-04-16'
+born_place: "San Marcos, California"
 roles:
 - actor
 - voice actor
@@ -14,11 +15,18 @@ bio: >-
   Clause sequels and Cheaper by the Dozen. She became a busy voice actress, voicing Mertle in Lilo & Stitch and
   Leni Loud in The Loud House.
 relevance: core
+ids:
+  wikidata: Q446188
+  imdb: nm1137414
 sources:
 - title: It's Still a Good Life - Wikipedia
   url: https://en.wikipedia.org/wiki/It%27s_Still_a_Good_Life
 - title: Liliana Mumy - Wikipedia
   url: https://en.wikipedia.org/wiki/Liliana_Mumy
+- title: "Wikidata: Liliana Mumy"
+  url: https://www.wikidata.org/wiki/Q446188
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

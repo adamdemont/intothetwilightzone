@@ -3,8 +3,10 @@ roles:
 - director
 - writer
 - producer
-born: '1919-04-19'
-died: '2002-02-19'
+born: '1919-05-01'
+died: '2002-10-19'
+born_place: "Los Angeles, California"
+died_place: "Newport Beach, California"
 bio: >-
   John Meredyth Lucas directed four Night Gallery segments: "The Housekeeper" in the first season, and "The Hand
   of Borgus Weems," "The Different Ones" (a Rod Serling script) and "The Funeral" in the second. The son of screenwriter
@@ -12,11 +14,18 @@ bio: >-
   best known for Star Trek, where he produced much of the second season and wrote and directed episodes including
   "The Changeling" and "Patterns of Force," and he later produced and wrote for Logan's Run.
 relevance: related
+ids:
+  wikidata: Q1282874
+  imdb: nm0524188
 sources:
 - title: John Meredyth Lucas - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Meredyth_Lucas
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: John Meredyth Lucas"
+  url: https://www.wikidata.org/wiki/Q1282874
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1919-04-19 to 1919-05-01: Wikidata and the Wikipedia article (revision 1372355118) agree. Corrects died from 2002-02-19 to 2002-10-19: Wikidata and the Wikipedia article (revision 1372355118) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

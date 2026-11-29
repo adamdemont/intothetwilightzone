@@ -1,6 +1,8 @@
 name: John Archer
 born: '1915-05-08'
 died: '1999-12-03'
+born_place: "Osceola, Nebraska"
+died_place: "Redmond, Washington"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   Stand Up?" (1961). He starred in Destination Moon and played opposite James Cagney in White Heat. His daughter
   Anne Archer appeared in Serling-produced work as well, in an episode of The Sixth Sense.
 relevance: core
+ids:
+  wikidata: Q3180926
+  imdb: nm0001893
 sources:
 - title: John Archer (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Archer_(actor)
+- title: "Wikidata: John Archer (actor)"
+  url: https://www.wikidata.org/wiki/Q3180926
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

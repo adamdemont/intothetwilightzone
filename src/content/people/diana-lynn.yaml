@@ -1,19 +1,28 @@
 name: Diana Lynn
 roles:
 - actor
-born: '1926-10-07'
+born: '1926-07-05'
 died: '1971-12-18'
+born_place: "Los Angeles, California"
+died_place: "New York City, New York"
 bio: >-
   Diana Lynn starred in "Forbidden Area" (1956), the first broadcast of CBS's Playhouse 90, adapted by Rod Serling
   from Pat Frank's Cold War novel and directed by John Frankenheimer. A child prodigy pianist, she became a Paramount
   star in The Major and the Minor (1942) and Preston Sturges's The Miracle of Morgan's Creek, and later worked mainly
   in television and on stage.
 relevance: related
+ids:
+  wikidata: Q1383560
+  imdb: nm0528658
 sources:
 - title: Diana Lynn - Wikipedia
   url: https://en.wikipedia.org/wiki/Diana_Lynn
 - title: Playhouse 90 - Wikipedia
   url: https://en.wikipedia.org/wiki/Playhouse_90
+- title: "Wikidata: Diana Lynn"
+  url: https://www.wikidata.org/wiki/Q1383560
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1926-10-07 to 1926-07-05: Wikidata and the Wikipedia article (revision 1378038595) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

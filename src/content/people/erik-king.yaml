@@ -1,15 +1,24 @@
 name: Erik King
+born: '1957-08-18'
+born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
 bio: >-
   Erik King appeared in "The Pool Guy" (2002), an episode of the UPN Twilight Zone revival. He is best known as
   Sergeant James Doakes on Dexter and as the inmate Moses Deyell on HBO's Oz.
 relevance: core
+ids:
+  wikidata: Q512896
+  imdb: nm0454701
 sources:
 - title: Erik King - Wikipedia
   url: https://en.wikipedia.org/wiki/Erik_King
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Erik King"
+  url: https://www.wikidata.org/wiki/Q512896
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -12,6 +12,8 @@ tz_credits:
   ref: 1959/steel
 born: '1924-02-19'
 died: '1987-08-29'
+born_place: "New York City, New York"
+died_place: "Tucson, Arizona"
 bio: >-
   Lee Marvin was a WWII Marine veteran who became Hollywood's definitive tough guy, winning the Best Actor
   Oscar for Cat Ballou and starring in M Squad on TV. He made two memorable Twilight Zone appearances:
@@ -19,9 +21,16 @@ bio: >-
   ring against a robot in "Steel".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Lee_Marvin
+ids:
+  wikidata: Q76895
+  imdb: nm0001511
 sources:
 - title: Lee Marvin - Wikipedia
   url: https://en.wikipedia.org/wiki/Lee_Marvin
 - title: The Grave (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Grave_(The_Twilight_Zone)
+- title: "Wikidata: Lee Marvin"
+  url: https://www.wikidata.org/wiki/Q76895
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

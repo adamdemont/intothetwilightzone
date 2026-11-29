@@ -1,5 +1,6 @@
 name: Murphy Dunne
 born: '1942'
+born_place: "Chicago, Illinois"
 roles:
 - actor
 - musician
@@ -8,9 +9,16 @@ bio: >-
   belong to the Devil. A comic actor and keyboardist, he played Murph, the keyboard player of The Blues Brothers
   band, in the 1980 film and its sequel, and appeared in Mel Brooks's High Anxiety.
 relevance: core
+ids:
+  wikidata: Q965203
+  imdb: nm0242886
 sources:
 - title: Murphy Dunne - Wikipedia
   url: https://en.wikipedia.org/wiki/Murphy_Dunne
+- title: "Wikidata: Murphy Dunne"
+  url: https://www.wikidata.org/wiki/Q965203
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

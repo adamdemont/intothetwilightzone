@@ -16,6 +16,8 @@ tz_credits:
   ref: 1959/mr-garrity-and-the-graves
 born: '1915-11-23'
 died: '1992-02-04'
+born_place: "Staten Island, New York"
+died_place: "Santa Barbara, California"
 bio: >-
   John Dehner was a versatile radio, film and television actor, best remembered as the radio voice of
   Paladin on Have Gun – Will Travel and for scores of Western roles. He appeared in three original Twilight
@@ -23,7 +25,14 @@ bio: >-
   "Mr. Garrity and the Graves".
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Dehner
+ids:
+  wikidata: Q2017853
+  imdb: nm0215000
 sources:
 - title: John Dehner - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Dehner
+- title: "Wikidata: John Dehner"
+  url: https://www.wikidata.org/wiki/Q2017853
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -8,12 +8,17 @@ tz_credits:
   ref: 1959/the-fugitive
 born: '1921-08-28'
 died: '1991-02-03'
+born_place: "Harrisburg, Pennsylvania"
+died_place: "Palm Desert, California"
 bio: >-
   Nancy Kulp played Mrs. Gann, the harsh aunt from whom young Jenny longs to escape, in "The Fugitive" (1962). She
   worked as a journalist, served in the WAVES during World War II and was a publicist at MGM before she began acting.
   She is best known as the prim banker's secretary Jane Hathaway on The Beverly Hillbillies (1962-71), which earned
   her an Emmy nomination, and in 1984 she ran for Congress in Pennsylvania as a Democrat.
 relevance: core
+ids:
+  wikidata: Q2077445
+  imdb: nm0474685
 sources:
 - title: Nancy Kulp - Wikipedia
   url: https://en.wikipedia.org/wiki/Nancy_Kulp
@@ -21,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Fugitive_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Nancy Kulp"
+  url: https://www.wikidata.org/wiki/Q2077445
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

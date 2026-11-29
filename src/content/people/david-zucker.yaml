@@ -3,15 +3,23 @@ roles:
 - director
 - writer
 born: '1947-10-16'
+born_place: "Milwaukee, Wisconsin"
 bio: >-
   David Zucker directed The Naked Gun 2½: The Smell of Fear (1991), which includes a gag spoofing the famous "To
   Serve Man" cookbook reveal. With his brother Jerry Zucker and Jim Abrahams he created Kentucky Fried Movie, Airplane!
   and the Police Squad! series behind the Naked Gun films, a style of deadpan parody that often borrowed from classic
   television.
 relevance: tangential
+ids:
+  wikidata: Q452794
+  imdb: nm0001878
 sources:
 - title: David Zucker - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Zucker
+- title: "Wikidata: David Zucker"
+  url: https://www.wikidata.org/wiki/Q452794
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

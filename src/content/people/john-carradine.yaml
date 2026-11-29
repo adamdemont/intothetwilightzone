@@ -12,13 +12,22 @@ tz_credits:
   ref: 1985/still-life
 born: '1906-02-05'
 died: '1988-11-27'
+born_place: "Greenwich Village, New York"
+died_place: "Milan, Italy"
 bio: >-
   John Carradine was a fixture of John Ford and Cecil B. DeMille films and a horror icon who played Dracula
   for Universal. He was the stern monk guarding a captive Devil in "The Howling Man", and returned to
   the franchise a quarter-century later in the revival segment "Still Life".
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Carradine
+ids:
+  wikidata: Q312878
+  imdb: nm0001017
 sources:
 - title: John Carradine - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Carradine
+- title: "Wikidata: John Carradine"
+  url: https://www.wikidata.org/wiki/Q312878
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

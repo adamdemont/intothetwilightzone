@@ -2,6 +2,7 @@ name: Eric Keenleyside
 roles:
 - actor
 born: '1957-10-11'
+born_place: "St. Stephen, Canada"
 bio: >-
   Eric Keenleyside is a Canadian actor from St. Stephen, New Brunswick, who played a bartender in the 1989
   episode "Love Is Blind" of the 1980s revival. He is known for Moe French on Once Upon a Time, Father Michael
@@ -9,10 +10,17 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Eric_Keenleyside
 relevance: core
+ids:
+  wikidata: Q3731491
+  imdb: nm0444776
 sources:
 - title: "Eric Keenleyside - Wikipedia"
   url: https://en.wikipedia.org/wiki/Eric_Keenleyside
   note: "Filmography lists The Twilight Zone (1989), Bartender, episode \"Love is Blind\"."
+- title: "Wikidata: Eric Keenleyside"
+  url: https://www.wikidata.org/wiki/Q3731491
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

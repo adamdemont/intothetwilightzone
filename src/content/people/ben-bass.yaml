@@ -2,18 +2,26 @@ name: Ben Bass
 roles:
 - actor
 born: '1968-08-14'
+born_place: "Baltimore, Maryland"
 bio: >-
   Ben Bass is an American-Canadian actor who played Trevor Black, the casino owner, in the 2002 revival episode
   "Rewind". He is best known as Sam Swarek on Rookie Blue, and earlier played Javier Vachon on Forever Knight.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ben_Bass_(actor)
 relevance: core
+ids:
+  wikidata: Q2087969
+  imdb: nm0060029
 sources:
 - title: "Ben Bass (actor) - Wikipedia"
   url: https://en.wikipedia.org/wiki/Ben_Bass_(actor)
   note: "Filmography lists The Twilight Zone (2003), Trevor Black, 1 episode; the episode title comes from the site's Rewind record and the scifi-movies cast list."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Ben Bass (actor)"
+  url: https://www.wikidata.org/wiki/Q2087969
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

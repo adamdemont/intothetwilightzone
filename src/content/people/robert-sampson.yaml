@@ -1,4 +1,8 @@
 name: Robert Sampson
+born: '1933-05-10'
+died: '2020-01-18'
+born_place: "Los Angeles, California"
+died_place: "Santa Barbara, California"
 roles:
 - actor
 bio: >-
@@ -6,11 +10,18 @@ bio: >-
   in Richard Matheson's "Little Girl Lost" (1962). He later played Dean Halsey in Re-Animator and was a regular
   on Bridget Loves Bernie and Falcon Crest.
 relevance: core
+ids:
+  wikidata: Q3436228
+  imdb: nm0760203
 sources:
 - title: Robert Sampson (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Sampson_(actor)
 - title: Little Girl Lost (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Little_Girl_Lost_(The_Twilight_Zone)
+- title: "Wikidata: Robert Sampson (actor)"
+  url: https://www.wikidata.org/wiki/Q3436228
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

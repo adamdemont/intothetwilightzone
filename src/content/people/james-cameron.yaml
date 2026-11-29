@@ -3,15 +3,23 @@ roles:
 - director
 - writer
 born: '1954-08-16'
+born_place: "Kapuskasing, Canada"
 bio: >-
   James Cameron directed Terminator 2: Judgment Day (1991), whose shape-shifting T-1000, cycling through stolen
   faces in its death throes, has been read as a nod to the Twilight Zone tradition of borrowed and changing faces.
   He wrote and directed The Terminator, Aliens, The Abyss, Titanic and the Avatar films, and won three Academy Awards
   for Titanic.
 relevance: tangential
+ids:
+  wikidata: Q42574
+  imdb: nm0000116
 sources:
 - title: James Cameron - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Cameron
+- title: "Wikidata: James Cameron"
+  url: https://www.wikidata.org/wiki/Q42574
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

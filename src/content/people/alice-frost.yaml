@@ -1,4 +1,8 @@
 name: Alice Frost
+born: '1910-08-01'
+died: '1998-01-06'
+born_place: "Minneapolis, Minnesota"
+died_place: "Naples, Florida"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   on the Air and the star of Mr. and Mrs. North as the sleuthing Pam North. On television she was a regular on the
   family drama Mama.
 relevance: core
+ids:
+  wikidata: Q21996959
+  imdb: nm0296470
 sources:
 - title: Alice Frost - Wikipedia
   url: https://en.wikipedia.org/wiki/Alice_Frost
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/It%27s_a_Good_Life_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Alice Frost"
+  url: https://www.wikidata.org/wiki/Q21996959
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

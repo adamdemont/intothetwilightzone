@@ -9,6 +9,8 @@ tz_credits:
   role: associate producer and story consultant
 born: '1924'
 died: 2011-01
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Del Reisman worked under producer Buck Houghton on the original Twilight Zone, credited as associate producer
   and acting as the show's story consultant, reading submissions and working with writers on scripts. He came to
@@ -16,6 +18,9 @@ bio: >-
   on to a long career as a television writer and story editor and served as president of the Writers Guild of America,
   West. He gave a full-length oral history to the Television Academy Foundation before his death in January 2011
   at 86.
+ids:
+  wikidata: Q5252973
+  imdb: nm0718452
 sources:
 - title: 'Wikipedia: Del Reisman'
   url: https://en.wikipedia.org/wiki/Del_Reisman
@@ -26,6 +31,10 @@ sources:
     https://www.televisionacademy.com/features/news/news/writer-and-former-wga-west-president-del-reisman-dies-86
 - title: 'WGA: Past presidents, Del Reisman'
   url: https://origin.www.wga.org/the-guild/about-us/history/past-presidents/del-reisman
+- title: "Wikidata: Del Reisman"
+  url: https://www.wikidata.org/wiki/Q5252973
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 media:
 - title: 'Del Reisman interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/del-reisman

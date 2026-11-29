@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1963'
 died: '2015'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Tampa, Florida"
 bio: >-
   Brooke McCarter appeared in "Joy Ride" (1987), a second-season segment of the 1985 revival in which teenagers
   who take a joyride in a stolen car are pulled into a decades-old crime. He is best known as Paul, one of Kiefer
   Sutherland's vampire gang in The Lost Boys (1987), and later worked as a musician and band manager.
 relevance: core
+ids:
+  wikidata: Q4974458
+  imdb: nm0565029
 sources:
 - title: Brooke McCarter - Wikipedia
   url: https://en.wikipedia.org/wiki/Brooke_McCarter
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Brooke McCarter"
+  url: https://www.wikidata.org/wiki/Q4974458
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

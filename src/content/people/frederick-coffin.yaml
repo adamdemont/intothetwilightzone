@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1943-01-16'
 died: '2003-07-31'
+born_place: "Detroit, Michigan"
+died_place: "Los Angeles, California"
 bio: >-
   Frederick Coffin appeared in "The Misfortune Cookie" (1986), Harlan Ellison's adaptation of Charles E. Fritch's
   story about a food critic undone by his fortune cookies. A stage-trained character actor, he appeared in films
   including Mother's Boys and V. I. Warshawski and many television dramas.
 relevance: core
+ids:
+  wikidata: Q4354022
+  imdb: nm0168918
 sources:
 - title: Frederick Coffin - Wikipedia
   url: https://en.wikipedia.org/wiki/Frederick_Coffin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Frederick Coffin"
+  url: https://www.wikidata.org/wiki/Q4354022
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

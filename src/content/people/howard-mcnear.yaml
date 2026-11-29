@@ -1,6 +1,8 @@
 name: Howard McNear
 born: '1905-01-27'
 died: '1969-01-03'
+born_place: "Los Angeles, California"
+died_place: "San Fernando, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   of Mayberry on The Andy Griffith Show. Before that he was Doc Adams on the radio version of Gunsmoke for its whole
   run. He kept playing Floyd after a stroke in 1963, with the show staging his scenes so he could stay seated.
 relevance: core
+ids:
+  wikidata: Q11327044
+  imdb: nm0573830
 sources:
 - title: Howard McNear - Wikipedia
   url: https://en.wikipedia.org/wiki/Howard_McNear
+- title: "Wikidata: Howard McNear"
+  url: https://www.wikidata.org/wiki/Q11327044
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

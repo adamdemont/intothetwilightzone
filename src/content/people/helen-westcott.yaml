@@ -1,15 +1,24 @@
 name: Helen Westcott
 born: '1928-01-01'
 died: '1998-03-17'
+born_place: "Los Angeles, California"
+died_place: "Edmonds, Washington"
 roles:
 - actor
 bio: >-
   Helen Westcott played the wife of hit-and-run driver Oliver Pope in "You Drive" (1964). She appeared in The Gunfighter
   opposite Gregory Peck and in many 1950s films and television dramas.
 relevance: core
+ids:
+  wikidata: Q1601877
+  imdb: nm0922505
 sources:
 - title: Helen Westcott - Wikipedia
   url: https://en.wikipedia.org/wiki/Helen_Westcott
+- title: "Wikidata: Helen Westcott"
+  url: https://www.wikidata.org/wiki/Q1601877
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

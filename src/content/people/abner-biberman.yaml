@@ -20,6 +20,8 @@ tz_credits:
   ref: 1959/i-am-the-nightcolor-me-black
 born: '1909'
 died: '1977'
+born_place: "Milwaukee, Wisconsin"
+died_place: "San Diego, California"
 bio: >-
   Character actor turned director Abner Biberman directed four original-series episodes: The Dummy, The
   Incredible World of Horace Ford, Number 12 Looks Just Like You and I Am the Night—Color Me Black. He
@@ -27,7 +29,14 @@ bio: >-
   in television.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Abner_Biberman
+ids:
+  wikidata: Q129386
+  imdb: nm0080867
 sources:
 - title: Abner Biberman - Wikipedia
   url: https://en.wikipedia.org/wiki/Abner_Biberman
+- title: "Wikidata: Abner Biberman"
+  url: https://www.wikidata.org/wiki/Q129386
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

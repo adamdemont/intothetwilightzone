@@ -5,17 +5,26 @@ roles:
 - producer
 born: '1935-03-19'
 died: '2014-05-08'
+born_place: "Queens Village, New York"
+died_place: "Duarte, California"
 bio: >-
   Nancy Malone played Millie Frazier, half of a hungover couple who wake in a deserted town where everything is
   a prop, in "Stopover in a Quiet Town" (1964). She was a regular on Naked City and The Long, Hot Summer, then became
   one of the first women to work as a television executive and director, producing and directing television films
   and series.
 relevance: core
+ids:
+  wikidata: Q6962834
+  imdb: nm0540487
 sources:
 - title: Nancy Malone - Wikipedia
   url: https://en.wikipedia.org/wiki/Nancy_Malone
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Nancy Malone"
+  url: https://www.wikidata.org/wiki/Q6962834
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

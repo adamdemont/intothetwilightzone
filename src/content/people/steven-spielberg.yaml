@@ -18,6 +18,7 @@ tz_credits:
   role: director
   ref: films/twilight-zone-the-movie
 born: '1946-12-18'
+born_place: "Cincinnati, Ohio"
 bio: >-
   Steven Spielberg's franchise ties begin with Rod Serling: his directorial debut was the Joan Crawford
   segment Eyes in the 1969 pilot film for Serling's Night Gallery, and he later directed the episode Make
@@ -25,6 +26,9 @@ bio: >-
   its second segment, Kick the Can, a remake of George Clayton Johnson's original-series episode about
   residents of a retirement home who briefly regain their youth. He is one of the most commercially successful
   directors in film history, from Jaws and E.T. to Schindler's List.
+ids:
+  wikidata: Q8877
+  imdb: nm0000229
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
@@ -32,6 +36,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Steven_Spielberg
 - title: Night Gallery - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery
+- title: "Wikidata: Steven Spielberg"
+  url: https://www.wikidata.org/wiki/Q8877
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Night Gallery: show page, The Interviews'

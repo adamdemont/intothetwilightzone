@@ -4,16 +4,25 @@ roles:
 - actor
 born: '1920'
 died: '1984'
+born_place: "Palermo, Italy"
+died_place: "Studio City, California"
 bio: >-
   Richard Benedict directed "Pamela's Voice" (1971), the Night Gallery two-hander in which John Astin's murderer
   finds that his wife's nagging continues from the grave. As an actor he appeared in Billy Wilder's Ace in the Hole
   and as one of the crew in Ocean's 11 (1960), then became a busy television director in the 1960s and 1970s.
 relevance: related
+ids:
+  wikidata: Q3430523
+  imdb: nm0070807
 sources:
 - title: Richard Benedict - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Benedict
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Richard Benedict"
+  url: https://www.wikidata.org/wiki/Q3430523
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

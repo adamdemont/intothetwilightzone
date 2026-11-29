@@ -1,15 +1,24 @@
 name: Josef Rusnak
+born: '1958-11-25'
+born_place: "Germany"
 roles:
 - director
 bio: >-
   German director Josef Rusnak made The Thirteenth Floor (1999), a simulated-reality thriller produced by Roland
   Emmerich that critics group among films carrying The Twilight Zone's reality-questioning spirit.
 relevance: tangential
+ids:
+  wikidata: Q89331
+  imdb: nm0750857
 sources:
 - title: Josef Rusnak - Wikipedia
   url: https://en.wikipedia.org/wiki/Josef_Rusnak
 - title: The Thirteenth Floor - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Thirteenth_Floor
+- title: "Wikidata: Josef Rusnak"
+  url: https://www.wikidata.org/wiki/Q89331
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

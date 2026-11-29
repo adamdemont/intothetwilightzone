@@ -3,16 +3,26 @@ roles:
 - actor
 - producer
 born: '1934-11-10'
+died: '2025-05-22'
+born_place: "New York City, New York"
+died_place: "Santa Monica, California"
 bio: >-
   Pippa Scott played Laura Templeton, the late wife whose ghostly 1927 party shocks an aging actor (Brian Aherne),
   in "The Trouble with Templeton" (1960). She played Lucy Edwards in John Ford's The Searchers and co-starred in
   the series Mr. Lucky, and later produced documentaries.
 relevance: core
+ids:
+  wikidata: Q3905521
+  imdb: nm0779673
 sources:
 - title: Pippa Scott - Wikipedia
   url: https://en.wikipedia.org/wiki/Pippa_Scott
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Pippa Scott"
+  url: https://www.wikidata.org/wiki/Q3905521
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

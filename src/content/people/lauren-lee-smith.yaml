@@ -1,14 +1,22 @@
 name: Lauren Lee Smith
 born: '1980-06-19'
+born_place: "Vancouver, Canada"
 roles:
 - actor
 bio: >-
   Lauren Lee Smith appeared in "Sunrise" (2003), an episode of the 2002 Twilight Zone revival. The Canadian actress
   is known for The L Word, CSI: Crime Scene Investigation, The Listener and Frontier.
 relevance: core
+ids:
+  wikidata: Q262182
+  imdb: nm0809049
 sources:
 - title: Lauren Lee Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Lauren_Lee_Smith
+- title: "Wikidata: Lauren Lee Smith"
+  url: https://www.wikidata.org/wiki/Q262182
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

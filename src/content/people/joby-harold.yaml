@@ -1,4 +1,5 @@
 name: Joby Harold
+born_place: "London, United Kingdom"
 roles:
 - writer
 - producer
@@ -7,9 +8,16 @@ bio: >-
   film. He wrote and produced films including King Arthur: Legend of the Sword, Army of the Dead and Transformers:
   Rise of the Beasts, and co-created the series Obi-Wan Kenobi.
 relevance: core
+ids:
+  wikidata: Q6206888
+  imdb: nm1703612
 sources:
 - title: Joby Harold - Wikipedia
   url: https://en.wikipedia.org/wiki/Joby_Harold
+- title: "Wikidata: Joby Harold"
+  url: https://www.wikidata.org/wiki/Q6206888
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -2,7 +2,8 @@ name: Martin Kosleck
 roles:
 - actor
 born: '1904-03-24'
-died: '1994-01-16'
+died: '1994-01-15'
+died_place: "Santa Monica, California"
 bio: >-
   Martin Kosleck appeared in "The Devil Is Not Mocked" (1971), Night Gallery's wartime tale in which a Nazi unit
   occupying a Balkan castle discovers that its host, played by Francis Lederer, is Count Dracula. The German-born
@@ -10,11 +11,18 @@ bio: >-
   beginning with Confessions of a Nazi Spy (1939), and also played sinister roles in Universal horror films such
   as The Mummy's Curse and House of Horrors.
 relevance: related
+ids:
+  wikidata: Q114683
+  imdb: nm0467170
 sources:
 - title: Martin Kosleck - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Kosleck
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Martin Kosleck"
+  url: https://www.wikidata.org/wiki/Q114683
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died place, identifiers (Wikidata, IMDb). Corrects died from 1994-01-16 to 1994-01-15: Wikidata and the Wikipedia article (revision 1384385114) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

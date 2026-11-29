@@ -1,4 +1,8 @@
 name: Terry Burnham
+born: '1949-08-08'
+died: '2013-10-07'
+born_place: "Los Angeles, California"
+died_place: "Long Beach, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   young Sarah Jane in Douglas Sirk's Imitation of Life (1959). She worked as a child performer in films and television
   guest roles around the turn of the 1960s.
 relevance: core
+ids:
+  wikidata: Q18613228
+  imdb: nm0122519
 sources:
 - title: Terry Burnham - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_Burnham
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Nightmare_as_a_Child
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Terry Burnham"
+  url: https://www.wikidata.org/wiki/Q18613228
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -4,15 +4,23 @@ roles:
 - narrator
 - director
 born: '1925-10-31'
+born_place: "Manhattan, New York"
 bio: >-
   Lee Grant narrated Rod Serling: Submitted for Your Approval (1995), the PBS American Masters documentary portrait
   of Serling directed by Susan Lacy. Blacklisted in the 1950s, she returned to win an Emmy for Peyton Place and
   the Academy Award for Best Supporting Actress for Shampoo (1975), and as a director won an Oscar for the documentary
   Down and Out in America (1986).
 relevance: related
+ids:
+  wikidata: Q230184
+  imdb: nm0335519
 sources:
 - title: Lee Grant - Wikipedia
   url: https://en.wikipedia.org/wiki/Lee_Grant
+- title: "Wikidata: Lee Grant"
+  url: https://www.wikidata.org/wiki/Q230184
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

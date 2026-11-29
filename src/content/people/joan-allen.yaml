@@ -2,16 +2,24 @@ name: Joan Allen
 roles:
 - actor
 born: '1956-08-20'
+born_place: "Rochelle, Illinois"
 bio: >-
   Joan Allen appeared opposite Joe Mantegna in "Shelter Skelter" (1987), a 1980s-revival segment about a survivalist
   who emerges from his fallout shelter after a nuclear scare. A Steppenwolf Theatre ensemble member who won a Tony
   for Burn This, she earned Academy Award nominations for Nixon, The Crucible and The Contender.
 relevance: core
+ids:
+  wikidata: Q229305
+  imdb: nm0000260
 sources:
 - title: Joan Allen - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Allen
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Joan Allen"
+  url: https://www.wikidata.org/wiki/Q229305
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

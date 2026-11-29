@@ -2,17 +2,25 @@ name: Tess Harper
 roles:
 - actor
 born: '1950-08-15'
+born_place: "Mammoth Spring, Arkansas"
 bio: >-
   Tess Harper co-starred in "Quarantine" (1986), the revival episode by Steven Bochco and Alan Brennert in which
   a scientist awakens in a peaceful, telepathic future society. She made her film debut opposite Robert Duvall in
   Tender Mercies (1983), was nominated for an Academy Award for Crimes of the Heart (1986), and played the sheriff's
   wife in No Country for Old Men.
 relevance: core
+ids:
+  wikidata: Q443044
+  imdb: nm0002128
 sources:
 - title: Tess Harper - Wikipedia
   url: https://en.wikipedia.org/wiki/Tess_Harper
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Tess Harper"
+  url: https://www.wikidata.org/wiki/Q443044
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

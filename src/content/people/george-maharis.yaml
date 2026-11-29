@@ -1,15 +1,24 @@
 name: George Maharis
 born: '1928-09-01'
 died: '2023-05-24'
+born_place: "Astoria, New York"
+died_place: "Beverly Hills, California"
 roles:
 - actor
 bio: >-
   George Maharis starred in "The Hand of Borgus Weems" (1971), the Night Gallery segment about a man whose hand
   seems compelled to kill. He became a star as Buz Murdock on Route 66 and later starred in The Most Deadly Game.
 relevance: related
+ids:
+  wikidata: Q1559525
+  imdb: nm0536781
 sources:
 - title: George Maharis - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Maharis
+- title: "Wikidata: George Maharis"
+  url: https://www.wikidata.org/wiki/Q1559525
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

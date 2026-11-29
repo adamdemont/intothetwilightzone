@@ -9,12 +9,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Patrick_Norris
 relevance: core
+ids:
+  wikidata: Q7147341
+  imdb: nm0606845
 sources:
 - title: "Patrick Norris - Wikipedia"
   url: https://en.wikipedia.org/wiki/Patrick_Norris
   note: "Lists The Twilight Zone among his directing credits without naming episodes. The credit spelling \"Patrick R. Norris\" comes from the episode records."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Patrick Norris"
+  url: https://www.wikidata.org/wiki/Q7147341
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-21'
 categories:

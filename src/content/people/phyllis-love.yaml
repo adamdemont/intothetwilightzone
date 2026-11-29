@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1925-12-21'
 died: '2011-10-30'
+born_place: "Des Moines, Iowa"
+died_place: "Menifee, California"
 bio: >-
   Phyllis Love appeared in "Four O'Clock" (1962), the episode in which Theodore Bikel's poison-pen fanatic Oliver
   Crangle plans to shrink every evil person on Earth to two feet tall. A Broadway actress, she played Mattie Birdwell
   in William Wyler's Friendly Persuasion (1956).
 relevance: core
+ids:
+  wikidata: Q2089215
+  imdb: nm0522401
 sources:
 - title: Phyllis Love - Wikipedia
   url: https://en.wikipedia.org/wiki/Phyllis_Love
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Phyllis Love"
+  url: https://www.wikidata.org/wiki/Q2089215
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -4,6 +4,8 @@ roles:
 - voice actor
 born: '1928-07-22'
 died: '2020-02-07'
+born_place: "Burlington, Vermont"
+died_place: "Venice, California"
 bio: >-
   Orson Bean starred as James B. W. Bevis, the cheerful eccentric whose guardian angel offers him a conventional
   life, in "Mr. Bevis" (1960), a Serling script originally intended as a pilot for its own series. Decades later
@@ -11,6 +13,9 @@ bio: >-
   on To Tell the Truth, he voiced Bilbo Baggins in the Rankin/Bass animated The Hobbit and acted in Dr. Quinn, Medicine
   Woman, Being John Malkovich and Desperate Housewives.
 relevance: core
+ids:
+  wikidata: Q1120700
+  imdb: nm0004730
 sources:
 - title: Orson Bean - Wikipedia
   url: https://en.wikipedia.org/wiki/Orson_Bean
@@ -18,6 +23,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Orson Bean"
+  url: https://www.wikidata.org/wiki/Q1120700
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

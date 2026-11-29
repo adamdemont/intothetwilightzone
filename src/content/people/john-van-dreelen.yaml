@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1922-05-05'
 died: '1992-09-04'
+born_place: "Amsterdam, Netherlands"
+died_place: "Cap d'Agde, France"
 bio: >-
   John van Dreelen played Commissar Vassiloff, the KGB officer who traps a defector in a booby-trapped hotel room,
   opposite Martin Landau in "The Jeopardy Room" (1964). The Dutch actor made a career of playing European officers
   and diplomats in American television of the 1960s .
 relevance: core
+ids:
+  wikidata: Q515064
+  imdb: nm0886657
 sources:
 - title: John van Dreelen - Wikipedia
   url: https://en.wikipedia.org/wiki/John_van_Dreelen
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: John van Dreelen"
+  url: https://www.wikidata.org/wiki/Q515064
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

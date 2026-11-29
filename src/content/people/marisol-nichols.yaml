@@ -1,14 +1,22 @@
 name: Marisol Nichols
 born: '1973-11-02'
+born_place: "Chicago, Illinois"
 roles:
 - actor
 bio: >-
   Marisol Nichols appeared in "Hunted" (2002), an episode of the 2002 Twilight Zone revival. She is known as Hermione
   Lodge on Riverdale and for 24 and Vegas Vacation.
 relevance: core
+ids:
+  wikidata: Q239050
+  imdb: nm0629653
 sources:
 - title: Marisol Nichols - Wikipedia
   url: https://en.wikipedia.org/wiki/Marisol_Nichols
+- title: "Wikidata: Marisol Nichols"
+  url: https://www.wikidata.org/wiki/Q239050
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

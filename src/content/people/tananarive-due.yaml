@@ -4,6 +4,7 @@ roles:
 - author
 - scholar
 born: '1966-01-05'
+born_place: "Tallahassee, Florida"
 bio: >-
   Tananarive Due has a writing credit on "A Small Town" (2020), a second-season episode of the 2019 Twilight Zone
   about a grieving handyman who discovers that a model of his town lets him repair the real one. An award-winning
@@ -11,6 +12,9 @@ bio: >-
   celebrated course on Black horror at UCLA and was an executive producer of the documentary Horror Noire. She frequently
   collaborates with her husband, writer Steven Barnes.
 relevance: core
+ids:
+  wikidata: Q7682284
+  imdb: nm4261524
 sources:
 - title: Tananarive Due - Wikipedia
   url: https://en.wikipedia.org/wiki/Tananarive_Due
@@ -18,6 +22,10 @@ sources:
   url: https://www.tvmaze.com/episodes/1860923/the-twilight-zone-2x08-a-small-town/crew
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Tananarive Due"
+  url: https://www.wikidata.org/wiki/Q7682284
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

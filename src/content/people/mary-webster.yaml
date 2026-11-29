@@ -1,4 +1,8 @@
 name: Mary Webster
+born: '1935-03-13'
+died: '2017-01-23'
+born_place: "Chicago, Illinois"
+died_place: "Dallas, Texas"
 roles:
 - actor
 tz_credits:
@@ -11,6 +15,9 @@ bio: >-
   he chooses to go on living, in "A Passage for Trumpet" (1960). She worked in films and television in the late
   1950s and early 1960s, including the Jules Verne adventure Master of the World (1961) with Vincent Price.
 relevance: core
+ids:
+  wikidata: Q28595126
+  imdb: nm3497822
 sources:
 - title: Mary Webster (American actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Mary_Webster_(American_actress)
@@ -18,6 +25,10 @@ sources:
   url: https://en.wikipedia.org/wiki/A_Passage_for_Trumpet
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Mary Webster (American actress)"
+  url: https://www.wikidata.org/wiki/Q28595126
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

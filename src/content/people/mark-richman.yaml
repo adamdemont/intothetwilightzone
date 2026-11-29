@@ -1,6 +1,8 @@
 name: Mark Richman
 born: '1927-04-16'
 died: '2021-01-14'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   in the Middle of Nowhere" (1965). A Method-trained stage actor, he starred in the series Cain's Hundred, played
   Andrew Laird on Dynasty and appeared in Friday the 13th Part VIII; he was also a painter and playwright.
 relevance: related
+ids:
+  wikidata: Q591205
+  imdb: nm0725052
 sources:
 - title: Peter Mark Richman - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Mark_Richman
+- title: "Wikidata: Peter Mark Richman"
+  url: https://www.wikidata.org/wiki/Q591205
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

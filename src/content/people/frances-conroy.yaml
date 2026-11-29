@@ -2,16 +2,24 @@ name: Frances Conroy
 roles:
 - actor
 born: '1953-11-13'
+born_place: "Monroe, Georgia"
 bio: >-
   Frances Conroy starred in "The Library" (1986), the 1980s-revival segment about a librarian who discovers books
   that contain the lives of everyone on Earth and can be rewritten. She won an Emmy and Golden Globe as Ruth Fisher
   on Six Feet Under and has appeared in many seasons of American Horror Story.
 relevance: core
+ids:
+  wikidata: Q233882
+  imdb: nm0175814
 sources:
 - title: Frances Conroy - Wikipedia
   url: https://en.wikipedia.org/wiki/Frances_Conroy
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Frances Conroy"
+  url: https://www.wikidata.org/wiki/Q233882
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

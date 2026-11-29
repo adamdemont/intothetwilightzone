@@ -1,5 +1,6 @@
 name: Brian Helgeland
 born: '1961-01-17'
+born_place: "Providence, Rhode Island"
 roles:
 - director
 - writer
@@ -8,11 +9,18 @@ bio: >-
   original series' Martin Landau spy episode "The Jeopardy Room." He won the Academy Award for co- writing L.A.
   Confidential and also wrote Mystic River and directed A Knight's Tale and 42.
 relevance: tangential
+ids:
+  wikidata: Q912327
+  imdb: nm0001338
 sources:
 - title: Brian Helgeland - Wikipedia
   url: https://en.wikipedia.org/wiki/Brian_Helgeland
 - title: Payback (1999 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Payback_(1999_film)
+- title: "Wikidata: Brian Helgeland"
+  url: https://www.wikidata.org/wiki/Q912327
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

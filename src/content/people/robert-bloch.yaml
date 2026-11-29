@@ -4,6 +4,8 @@ roles:
 - author
 born: '1917-04-05'
 died: '1994-09-23'
+born_place: "Chicago, Illinois"
+died_place: "Los Angeles, California"
 bio: >-
   Robert Bloch wrote the teleplay for "Logoda's Heads" (1971), Night Gallery's adaptation of August Derleth's story
   about shrunken heads in colonial Africa; Bloch had been Derleth's fellow member of H. P. Lovecraft's circle of
@@ -11,11 +13,18 @@ bio: >-
   Hitchcock Presents and Star Trek, including "What Are Little Girls Made Of?" He won a Hugo Award for "That Hell-Bound
   Train."
 relevance: related
+ids:
+  wikidata: Q355879
+  imdb: nm0088645
 sources:
 - title: Robert Bloch - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Bloch
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Robert Bloch"
+  url: https://www.wikidata.org/wiki/Q355879
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

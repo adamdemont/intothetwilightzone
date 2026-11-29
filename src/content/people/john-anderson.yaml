@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1922-10-20'
 died: '1992-08-07'
+born_place: "Clayton, Illinois"
+died_place: "Sherman Oaks, California"
 bio: >-
   John Anderson acted in four original Twilight Zone episodes: as Gabriel, the gentle trumpeter-angel, in "A Passage
   for Trumpet"; as Captain Farver, the pilot whose jet slips back through time, in "The Odyssey of Flight 33"; in
@@ -10,11 +12,18 @@ bio: >-
   Cave." A lanky, craggy-faced character actor, he played the used-car dealer in Psycho (1960), Abraham Lincoln
   several times, and MacGyver's grandfather Harry Jackson.
 relevance: core
+ids:
+  wikidata: Q1699151
+  imdb: nm0026930
 sources:
 - title: John Anderson (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Anderson_(actor)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: John Anderson (actor)"
+  url: https://www.wikidata.org/wiki/Q1699151
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

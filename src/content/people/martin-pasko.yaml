@@ -2,7 +2,9 @@ name: Martin Pasko
 roles:
 - writer
 born: '1954-08-04'
-died: '2020-06-10'
+died: '2020-05-10'
+born_place: "Montreal, Canada"
+died_place: "North Hills, California"
 bio: >-
   Martin Pasko co-wrote three first-season segments of the 1985 revival: "The Beacon," "But Can She Type?" (both
   with Rebecca Parr Cioffi) and "Cold Reading," a comedy about a live 1940s radio serial whose sound effects come
@@ -10,11 +12,18 @@ bio: >-
   Alan Moore would take over, and later won an Emmy for writing on Batman: The Animated Series and co-wrote Batman:
   Mask of the Phantasm.
 relevance: core
+ids:
+  wikidata: Q6776347
+  imdb: nm0664632
 sources:
 - title: Martin Pasko - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Pasko
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Martin Pasko"
+  url: https://www.wikidata.org/wiki/Q6776347
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2020-06-10 to 2020-05-10: Wikidata and the Wikipedia article (revision 1388061289) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

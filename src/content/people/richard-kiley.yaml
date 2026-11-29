@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1922-03-31'
 died: '1999-03-05'
+born_place: "Chicago, Illinois"
+died_place: "Warwick, New York"
 bio: >-
   Richard Kiley's work with Rod Serling began with Patterns (1955), the Kraft Television Theatre drama that made
   Serling's name, in which Kiley played Fred Staples, the young executive groomed to replace an older man. He played
@@ -11,6 +13,9 @@ bio: >-
   Camelot." He created Don Quixote in Man of La Mancha, winning his second Tony, and won Emmys for The Thorn Birds,
   A Year in the Life and Picket Fences.
 relevance: core
+ids:
+  wikidata: Q202600
+  imdb: nm0453006
 sources:
 - title: Richard Kiley - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Kiley
@@ -20,6 +25,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Richard Kiley"
+  url: https://www.wikidata.org/wiki/Q202600
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

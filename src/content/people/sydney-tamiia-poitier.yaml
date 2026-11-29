@@ -2,16 +2,24 @@ name: Sydney Tamiia Poitier
 roles:
 - actor
 born: '1973-11-15'
+born_place: "Los Angeles, California"
 bio: >-
   Sydney Tamiia Poitier guest-starred in "The Placebo Effect" (2003), an episode of the UPN revival. The daughter
   of Sidney Poitier and Joanna Shimkus, she starred in the sitcom Abby, appeared on Veronica Mars and played Jungle
   Julia in Quentin Tarantino's Death Proof (2007).
 relevance: core
+ids:
+  wikidata: Q261244
+  imdb: nm0688624
 sources:
 - title: Sydney Tamiia Poitier - Wikipedia
   url: https://en.wikipedia.org/wiki/Sydney_Tamiia_Poitier
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
+- title: "Wikidata: Sydney Tamiia Poitier"
+  url: https://www.wikidata.org/wiki/Q261244
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

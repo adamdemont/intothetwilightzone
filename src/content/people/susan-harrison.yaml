@@ -1,6 +1,8 @@
 name: Susan Harrison
 born: '1938-08-26'
 died: '2019'
+born_place: "Leesburg, Florida"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,6 +10,9 @@ bio: >-
   in Search of an Exit" (1961). She made her name as Susan Hunsecker, the sister J.J. Hunsecker tries to control,
   in Sweet Smell of Success (1957), and worked in television until the mid-1960s.
 relevance: core
+ids:
+  wikidata: Q7647930
+  imdb: nm0365893
 sources:
 - title: Susan Harrison - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Harrison
@@ -16,6 +21,10 @@ sources:
     https://www.hollywoodreporter.com/news/susan-harrison-dead-sweet-smell-success-actress-was-80-1202087
 - title: Five Characters in Search of an Exit - Wikipedia
   url: https://en.wikipedia.org/wiki/Five_Characters_in_Search_of_an_Exit
+- title: "Wikidata: Susan Harrison"
+  url: https://www.wikidata.org/wiki/Q7647930
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

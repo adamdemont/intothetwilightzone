@@ -1,6 +1,8 @@
 name: George Macready
 born: '1899-08-29'
 died: '1973-07-02'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   made him a classic screen villain in Gilda, The Big Clock and Kubrick's Paths of Glory. On television he played
   the patriarch Martin Peyton on Peyton Place.
 relevance: related
+ids:
+  wikidata: Q355781
+  imdb: nm0534317
 sources:
 - title: George Macready - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Macready
 - title: Night Gallery (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery_(film)
+- title: "Wikidata: George Macready"
+  url: https://www.wikidata.org/wiki/Q355781
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

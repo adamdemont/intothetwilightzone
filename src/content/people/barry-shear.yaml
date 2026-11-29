@@ -1,6 +1,8 @@
 name: Barry Shear
 born: '1923'
 died: '1979'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - director
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   veteran of live television, he moved into features with the youth-rebellion satire Wild in the Streets (1968)
   and the Harlem crime drama Across 110th Street (1972).
 relevance: related
+ids:
+  wikidata: Q2885797
+  imdb: nm0790395
 sources:
 - title: Barry Shear - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Shear
 - title: Night Gallery (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery_(film)
+- title: "Wikidata: Barry Shear"
+  url: https://www.wikidata.org/wiki/Q2885797
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

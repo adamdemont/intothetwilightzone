@@ -13,6 +13,8 @@ tz_credits:
   ref: 1959/the-masks
 born: '1918-02-04'
 died: '1995-08-03'
+born_place: "London, United Kingdom"
+died_place: "Los Angeles, California"
 bio: >-
   Ida Lupino holds two distinctions in Twilight Zone history: she starred in the first-season episode
   The Sixteen-Millimeter Shrine and later directed the fifth-season episode The Masks, making her the
@@ -21,6 +23,9 @@ bio: >-
   films such as The Hitch-Hiker (1953).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ida_Lupino
+ids:
+  wikidata: Q148669
+  imdb: nm0526946
 sources:
 - title: Ida Lupino - Wikipedia
   url: https://en.wikipedia.org/wiki/Ida_Lupino
@@ -28,4 +33,8 @@ sources:
     The Only Woman to Direct an Episode of the Twilight Zone Was Also the Only Actor to Do So - SYFY
   url: >-
     https://www.syfy.com/index%2Ephp/syfy-wire/ida-lupino-the-only-woman-to-direct-a-twilight-zone-episode
+- title: "Wikidata: Ida Lupino"
+  url: https://www.wikidata.org/wiki/Q148669
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

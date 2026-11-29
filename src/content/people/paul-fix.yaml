@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1901-03-13'
 died: '1983-10-14'
+born_place: "Dobbs Ferry, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Paul Fix appeared in Rod Serling's "I Am the Night—Color Me Black" (1964), set in a town where the sun fails to
   rise on the morning of an execution. A long-time member of John Wayne's stock company, he played Marshal Micah
   Torrance on The Rifleman and the judge in To Kill a Mockingbird.
 relevance: core
+ids:
+  wikidata: Q744357
+  imdb: nm0280707
 sources:
 - title: Paul Fix - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Fix
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Paul Fix"
+  url: https://www.wikidata.org/wiki/Q744357
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

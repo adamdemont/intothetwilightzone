@@ -3,16 +3,24 @@ roles:
 - actor
 - director
 born: '1971'
+born_place: "United States"
 bio: >-
   Oliver Robins played Toby, the monster-obsessed boy who discovers the new neighbor is a vampire, in "Monsters!"
   (1986). He is best known as Robbie Freeling, the boy attacked by the clown doll and the tree, in Poltergeist (1982)
   and Poltergeist II.
 relevance: core
+ids:
+  wikidata: Q2020510
+  imdb: nm0732319
 sources:
 - title: Oliver Robins - Wikipedia
   url: https://en.wikipedia.org/wiki/Oliver_Robins
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Oliver Robins"
+  url: https://www.wikidata.org/wiki/Q2020510
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

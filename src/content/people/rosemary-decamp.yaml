@@ -1,6 +1,8 @@
 name: Rosemary DeCamp
 born: '1910-11-14'
 died: '2001-02-20'
+born_place: "Prescott, Arizona"
+died_place: "Newport Beach, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   was younger than Cagney. On television she was Bob Cummings's sister on The Bob Cummings Show and Marlo Thomas's
   mother on That Girl, and she was a longtime commercial spokeswoman.
 relevance: related
+ids:
+  wikidata: Q2448035
+  imdb: nm0213619
 sources:
 - title: Rosemary DeCamp - Wikipedia
   url: https://en.wikipedia.org/wiki/Rosemary_DeCamp
+- title: "Wikidata: Rosemary DeCamp"
+  url: https://www.wikidata.org/wiki/Q2448035
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

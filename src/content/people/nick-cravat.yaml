@@ -1,4 +1,8 @@
 name: Nick Cravat
+born: '1912-01-11'
+died: '1994-01-29'
+born_place: "New York City, New York"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   act with Burt Lancaster before both went to Hollywood. He became a fixture of Lancaster's films, most memorably
   as his mute sidekick in The Flame and the Arrow (1950) and The Crimson Pirate (1952).
 relevance: core
+ids:
+  wikidata: Q331120
+  imdb: nm0186576
 sources:
 - title: Nick Cravat - Wikipedia
   url: https://en.wikipedia.org/wiki/Nick_Cravat
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Nightmare_at_20,000_Feet
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Nick Cravat"
+  url: https://www.wikidata.org/wiki/Q331120
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -35,6 +35,7 @@ tz_credits:
   role: writer
   ref: 1985/the-cold-equations
 born: '1954'
+born_place: "Englewood, New Jersey"
 bio: >-
   Alan Brennert was the 1985 revival's most prolific writer and one of its producers, and his adaptation
   of Harlan Ellison's Shatterday, starring Bruce Willis, opened the series. His scripts, including Her
@@ -42,9 +43,16 @@ bio: >-
   He later won an Emmy as a producer of L.A. Law and became a bestselling novelist with Moloka'i.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Alan_Brennert
+ids:
+  wikidata: Q3136498
+  imdb: nm0107524
 sources:
 - title: Alan Brennert - Wikipedia
   url: https://en.wikipedia.org/wiki/Alan_Brennert
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
+- title: "Wikidata: Alan Brennert"
+  url: https://www.wikidata.org/wiki/Q3136498
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

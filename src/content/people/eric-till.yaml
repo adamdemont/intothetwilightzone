@@ -1,17 +1,25 @@
 name: Eric Till
 roles:
 - director
-born: '1929-09-24'
+born: '1929-11-24'
+born_place: "London, United Kingdom"
 bio: >-
   Eric Till directed "Cat and Mouse" (1989), a segment of the 1980s revival's Canadian-produced final season. The
   English-born director became one of Canada's leading film and television directors, with features including Hot
   Millions (1968) and Luther (2003) and the miniseries Bethune.
 relevance: core
+ids:
+  wikidata: Q460719
+  imdb: nm0863254
 sources:
 - title: Eric Till - Wikipedia
   url: https://en.wikipedia.org/wiki/Eric_Till
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Eric Till"
+  url: https://www.wikidata.org/wiki/Q460719
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1929-09-24 to 1929-11-24: Wikidata and the Wikipedia article (revision 1388288671) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

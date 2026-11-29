@@ -1,6 +1,8 @@
 name: John A. Alonzo
 born: '1934-06-12'
 died: '2001-03-13'
+born_place: "Dallas, Texas"
+died_place: "Beverly Hills, California"
 roles:
 - actor
 - cinematographer
@@ -10,9 +12,16 @@ bio: >-
   photography, earning an Academy Award nomination for Chinatown (1974). His other films include Harold and Maude,
   Norma Rae, Scarface and Close Encounters of the Third Kind, on which he shot additional photography.
 relevance: core
+ids:
+  wikidata: Q1375311
+  imdb: nm0002166
 sources:
 - title: John A. Alonzo - Wikipedia
   url: https://en.wikipedia.org/wiki/John_A._Alonzo
+- title: "Wikidata: John A. Alonzo"
+  url: https://www.wikidata.org/wiki/Q1375311
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

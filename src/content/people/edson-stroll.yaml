@@ -1,6 +1,8 @@
 name: Edson Stroll
-born: '1929-03-06'
+born: '1929-01-06'
 died: '2011-07-18'
+born_place: "Chicago, Illinois"
+died_place: "Marina del Rey, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   "The Trade-Ins." A former bodybuilder, he was a regular as Virgil Edwards on McHale's Navy and played in Snow
   White and the Three Stooges.
 relevance: core
+ids:
+  wikidata: Q3048263
+  imdb: nm0834866
 sources:
 - title: Edson Stroll - Wikipedia
   url: https://en.wikipedia.org/wiki/Edson_Stroll
+- title: "Wikidata: Edson Stroll"
+  url: https://www.wikidata.org/wiki/Q3048263
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1929-03-06 to 1929-01-06: Wikidata and the Wikipedia article (revision 1366865636) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

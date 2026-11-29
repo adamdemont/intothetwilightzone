@@ -3,16 +3,24 @@ roles:
 - host
 - narrator
 born: '1961-07-15'
+born_place: "Longview, Texas"
 bio: >-
   Forest Whitaker took on Rod Serling's role as on-screen host and narrator for all 43 episodes of the
   2002 UPN revival, delivering the opening and closing monologues. An actor and director whose credits
   include Bird, The Crying Game and Ghost Dog, he won the Academy Award for Best Actor a few years later
   for playing Idi Amin in The Last King of Scotland (2006).
+ids:
+  wikidata: Q182763
+  imdb: nm0001845
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: Forest Whitaker - Wikipedia
   url: https://en.wikipedia.org/wiki/Forest_Whitaker
+- title: "Wikidata: Forest Whitaker"
+  url: https://www.wikidata.org/wiki/Q182763
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 tz_credits:
 - series: The Twilight Zone (2002)

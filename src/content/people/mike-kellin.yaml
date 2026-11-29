@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1922-04-26'
 died: '1983-08-26'
+born_place: "Hartford, Connecticut"
+died_place: "Nyack, New York"
 bio: >-
   Mike Kellin played Bell, the Navy chief petty officer haunted by guilt over a submarine lost in World War II,
   in "The Thirty-Fathom Grave" (1963), one of the hour-long fourth-season episodes. A busy stage and screen character
   actor, he appeared in The Wackiest Ship in the Army, Hell Is for Heroes and Midnight Express (1978), and was nominated
   for a Tony Award for Pipe Dream.
 relevance: core
+ids:
+  wikidata: Q3313392
+  imdb: nm0446037
 sources:
 - title: Mike Kellin - Wikipedia
   url: https://en.wikipedia.org/wiki/Mike_Kellin
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Mike Kellin"
+  url: https://www.wikidata.org/wiki/Q3313392
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

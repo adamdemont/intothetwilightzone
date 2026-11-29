@@ -3,17 +3,26 @@ roles:
 - director
 - writer
 born: '1946-01-20'
-died: '2025-01-15'
+died: '2025-01-16'
+born_place: "Missoula, Montana"
+died_place: "Los Angeles, California"
 bio: >-
   David Lynch directed Mulholland Drive (2001), which critics have ranked among the great Twilight Zone- style films
   for its dream logic and identity-swapping Hollywood mystery. His work includes Eraserhead, The Elephant Man, Blue
   Velvet and Twin Peaks, and he received an honorary Academy Award in 2019.
 relevance: tangential
+ids:
+  wikidata: Q2071
+  imdb: nm0000186
 sources:
 - title: David Lynch - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Lynch
 - title: 10 Great Twilight Zone Style Movies - Flickering Myth
   url: https://www.flickeringmyth.com/10-great-twilight-zone-style-movies/
+- title: "Wikidata: David Lynch"
+  url: https://www.wikidata.org/wiki/Q2071
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2025-01-15 to 2025-01-16: Wikidata and the Wikipedia article (revision 1388592706) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

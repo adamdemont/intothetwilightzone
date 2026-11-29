@@ -3,15 +3,24 @@ roles:
 - actor
 - writer
 born: '1929-08-03'
-died: '1999-12-28'
+died: '1999-11-28'
+born_place: "New York City, New York"
+died_place: "New York City, New York"
 bio: >-
   Bethel Leslie appeared in "Mantrap," an episode of Rod Serling's western The Loner (1965-66). A prolific television
   actress of the 1950s and 1960s and a regular on The Richard Boone Show, she later wrote for daytime television,
   earning an Emmy nomination for her work on The Doctors.
 relevance: related
+ids:
+  wikidata: Q831270
+  imdb: nm0504064
 sources:
 - title: Bethel Leslie - Wikipedia
   url: https://en.wikipedia.org/wiki/Bethel_Leslie
+- title: "Wikidata: Bethel Leslie"
+  url: https://www.wikidata.org/wiki/Q831270
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1999-12-28 to 1999-11-28: Wikidata and the Wikipedia article (revision 1381616937) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1936-10-19'
 died: '2024-06-11'
+born_place: "Brooklyn, New York"
+died_place: "Poolesville, Maryland"
 bio: >-
   Tony Lo Bianco starred in "If She Dies" (1985), a 1985 revival segment about a father keeping vigil over his comatose
   daughter who finds a child's spirit in an old bed. He is known for The Honeymoon Killers, The French Connection
   and The Seven-Ups, and for a Tony-nominated performance in the 1983 Broadway revival of A View from the Bridge.
 relevance: core
+ids:
+  wikidata: Q776052
+  imdb: nm0516215
 sources:
 - title: Tony Lo Bianco - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Lo_Bianco
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Tony Lo Bianco"
+  url: https://www.wikidata.org/wiki/Q776052
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

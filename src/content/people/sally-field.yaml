@@ -2,16 +2,24 @@ name: Sally Field
 roles:
 - actor
 born: '1946-11-06'
+born_place: "Pasadena, California"
 bio: >-
   Sally Field starred in "Whisper" (1973), a third-season Night Gallery episode in which a young wife acts as a
   medium for restless spirits. Then known for Gidget and The Flying Nun, she went on to win two Academy Awards for
   Best Actress, for Norma Rae (1979) and Places in the Heart (1984), and Emmys for Sybil and Brothers & Sisters.
 relevance: related
+ids:
+  wikidata: Q187033
+  imdb: nm0000398
 sources:
 - title: Sally Field - Wikipedia
   url: https://en.wikipedia.org/wiki/Sally_Field
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Sally Field"
+  url: https://www.wikidata.org/wiki/Q187033
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

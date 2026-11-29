@@ -7,6 +7,7 @@ tz_credits:
   role: actor (as Ilse Nielsen)
   ref: 1959/mute
 born: '1950-01-29'
+born_place: "Cambridge, Massachusetts"
 bio: >-
   Ann Jillian played Ilse Nielsen, the girl raised to communicate only by telepathy who must learn to speak after
   her parents die, in "Mute" (1963), one of the hour-long fourth-season episodes. A child actress, she had already
@@ -14,6 +15,9 @@ bio: >-
   an adult she starred in the sitcom It's a Living, earned an Emmy nomination playing Mae West, and played herself
   in The Ann Jillian Story (1988) after speaking publicly about her breast cancer.
 relevance: core
+ids:
+  wikidata: Q459278
+  imdb: nm0422713
 sources:
 - title: Ann Jillian - Wikipedia
   url: https://en.wikipedia.org/wiki/Ann_Jillian
@@ -21,6 +25,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Mute_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Ann Jillian"
+  url: https://www.wikidata.org/wiki/Q459278
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

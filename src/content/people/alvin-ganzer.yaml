@@ -3,6 +3,8 @@ roles:
 - director
 born: '1911-08-27'
 died: '2009'
+born_place: "Cold Spring, Minnesota"
+died_place: "Poipu, Hawaii"
 bio: >-
   Alvin Ganzer directed four first-season episodes of the original Twilight Zone: "What You Need," "The Hitch-Hiker,"
   "Nightmare as a Child" and "The Mighty Casey," the baseball comedy that had to be partly reshot after its original
@@ -10,11 +12,18 @@ bio: >-
   first season. Ganzer worked steadily as a television director through the 1950s and 1960s on westerns, dramas
   and comedies.
 relevance: core
+ids:
+  wikidata: Q2840592
+  imdb: nm0304681
 sources:
 - title: Alvin Ganzer - Wikipedia
   url: https://en.wikipedia.org/wiki/Alvin_Ganzer
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Alvin Ganzer"
+  url: https://www.wikidata.org/wiki/Q2840592
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

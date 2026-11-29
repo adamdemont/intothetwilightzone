@@ -1,6 +1,8 @@
 name: Wally Cox
 born: '1924-12-06'
 died: '1973-02-15'
+born_place: "Detroit, Michigan"
+died_place: "Hollywood, California"
 roles:
 - actor
 - voice actor
@@ -9,9 +11,16 @@ bio: >-
   in "From Agnes – With Love" (1964), and later appeared in the Night Gallery segment "Junior" (1971). He starred
   as Mister Peepers on early television, voiced Underdog and was a regular on Hollywood Squares.
 relevance: core
+ids:
+  wikidata: Q240998
+  imdb: nm0185281
 sources:
 - title: Wally Cox - Wikipedia
   url: https://en.wikipedia.org/wiki/Wally_Cox
+- title: "Wikidata: Wally Cox"
+  url: https://www.wikidata.org/wiki/Q240998
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

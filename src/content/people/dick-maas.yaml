@@ -1,5 +1,6 @@
 name: Dick Maas
 born: '1951-04-15'
+born_place: "Heemstede, Netherlands"
 roles:
 - director
 bio: >-
@@ -7,11 +8,18 @@ bio: >-
   the show's name, and the video became an early MTV staple. The Dutch filmmaker then made the horror film De Lift
   (The Lift, 1983), the thriller Amsterdamned and the comedy Flodder.
 relevance: tangential
+ids:
+  wikidata: Q1209738
+  imdb: nm0530975
 sources:
 - title: Dick Maas - Wikipedia
   url: https://en.wikipedia.org/wiki/Dick_Maas
 - title: Twilight Zone (Golden Earring song) - Wikipedia
   url: https://en.wikipedia.org/wiki/Twilight_Zone_(Golden_Earring_song)
+- title: "Wikidata: Dick Maas"
+  url: https://www.wikidata.org/wiki/Q1209738
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

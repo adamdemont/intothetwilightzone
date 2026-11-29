@@ -8,14 +8,23 @@ tz_credits:
   ref: films/the-twilight-zone-rod-serlings-lost-classics
 born: '1924-05-18'
 died: '2025-04-28'
+born_place: "New York City, New York"
+died_place: "Ridgefield, Connecticut"
 bio: >-
   Priscilla Pointer was a stage and screen actress whose credits include Carrie, Blue Velvet and a recurring
   role on Dallas; she was also the mother of Amy Irving. She appeared alongside her daughter in "The Theatre"
   segment of Lost Classics.
+ids:
+  wikidata: Q271109
+  imdb: nm0688467
 sources:
 - title: 'Twilight Zone: Rod Serling''s Lost Classics (1994) credits - Sci-Fi-Movies'
   url: >-
     https://scifi-movies.com/en/credits/0001933/twilight-zone-rod-serling-s-lost-classics-1994/
 - title: Priscilla Pointer - Wikipedia
   url: https://en.wikipedia.org/wiki/Priscilla_Pointer
+- title: "Wikidata: Priscilla Pointer"
+  url: https://www.wikidata.org/wiki/Q271109
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

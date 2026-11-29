@@ -1,5 +1,6 @@
 name: Steve Harris
 born: '1965-12-03'
+born_place: "Chicago, Illinois"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   rewind a fateful traffic stop with a racist police officer. He is best known as defense attorney Eugene Young
   on The Practice.
 relevance: core
+ids:
+  wikidata: Q975919
+  imdb: nm0004996
 sources:
 - title: Steve Harris (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Harris_(actor)
+- title: "Wikidata: Steve Harris (actor)"
+  url: https://www.wikidata.org/wiki/Q975919
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,4 +1,5 @@
 name: Jean de Segonzac
+born_place: "New York City, New York"
 roles:
 - director
 - cinematographer
@@ -8,11 +9,18 @@ bio: >-
   who gave Homicide: Life on the Street its restless hand-held look, then became a prolific television director
   on the Law & Order franchise, Battlestar Galactica and many other dramas.
 relevance: core
+ids:
+  wikidata: Q6171778
+  imdb: nm0211523
 sources:
 - title: Jean de Segonzac - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_de_Segonzac
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Jean de Segonzac"
+  url: https://www.wikidata.org/wiki/Q6171778
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 media:
 - title: Filming Homicide with Jean de Segonzac - Cinematographer & Director
   url: https://audioboom.com/posts/8469431

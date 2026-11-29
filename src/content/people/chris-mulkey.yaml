@@ -1,5 +1,6 @@
 name: Chris Mulkey
 born: '1948'
+born_place: "Viroqua, Wisconsin"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   together underground. He is known as Hank Jennings on Twin Peaks and for character work in 48 Hrs., Patti Rocks,
   Captain Phillips and Whiplash.
 relevance: core
+ids:
+  wikidata: Q1189389
+  imdb: nm0611889
 sources:
 - title: Chris Mulkey - Wikipedia
   url: https://en.wikipedia.org/wiki/Chris_Mulkey
+- title: "Wikidata: Chris Mulkey"
+  url: https://www.wikidata.org/wiki/Q1189389
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

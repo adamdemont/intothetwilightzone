@@ -1,5 +1,6 @@
 name: Armin Mueller-Stahl
 born: '1930-12-17'
+born_place: "Sovetsk, Russia"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   Playhouse 90 drama set in the Warsaw Ghetto, as the rabbi at its center. The German actor was nominated for an
   Academy Award for Shine and starred in Avalon, Night on Earth and Eastern Promises.
 relevance: related
+ids:
+  wikidata: Q164117
+  imdb: nm0000090
 sources:
 - title: Armin Mueller-Stahl - Wikipedia
   url: https://en.wikipedia.org/wiki/Armin_Mueller-Stahl
+- title: "Wikidata: Armin Mueller-Stahl"
+  url: https://www.wikidata.org/wiki/Q164117
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1913-03-03'
 died: '2005-11-18'
+born_place: "New York City, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Harold J. Stone starred in "The Arrival" (1961) as Grant Sheckly, the veteran FAA investigator who has never failed
   to solve a case until an airliner lands with nobody aboard. A prolific character actor, he appeared in Hitchcock's
   The Wrong Man, Spartacus and The Greatest Story Ever Told, and on television in Bridget Loves Bernie and My World
   and Welcome to It.
 relevance: core
+ids:
+  wikidata: Q1585876
+  imdb: nm0831905
 sources:
 - title: Harold J. Stone - Wikipedia
   url: https://en.wikipedia.org/wiki/Harold_J._Stone
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Harold J. Stone"
+  url: https://www.wikidata.org/wiki/Q1585876
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

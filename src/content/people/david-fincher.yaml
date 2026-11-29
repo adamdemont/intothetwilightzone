@@ -1,5 +1,6 @@
 name: David Fincher
 born: '1962-08-28'
+born_place: "Denver, Colorado"
 roles:
 - director
 bio: >-
@@ -7,11 +8,18 @@ bio: >-
   which critics often list among Twilight Zone-style films. His films include Se7en, Fight Club, Zodiac, The Social
   Network and Gone Girl.
 relevance: tangential
+ids:
+  wikidata: Q184903
+  imdb: nm0000399
 sources:
 - title: David Fincher - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Fincher
 - title: The Game (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Game_(1997_film)
+- title: "Wikidata: David Fincher"
+  url: https://www.wikidata.org/wiki/Q184903
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

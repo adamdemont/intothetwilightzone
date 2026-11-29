@@ -1,4 +1,6 @@
 name: Cotter Smith
+born: '1949-05-29'
+born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   him, in "To See the Invisible Man" (1986), the 1985 revival's adaptation of Robert Silverberg's story, scripted
   by Steven Barnes. He is an American stage and television actor.
 relevance: core
+ids:
+  wikidata: Q785863
+  imdb: nm0807767
 sources:
 - title: Cotter Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Cotter_Smith
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Cotter Smith"
+  url: https://www.wikidata.org/wiki/Q785863
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

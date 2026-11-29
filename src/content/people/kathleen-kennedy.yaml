@@ -8,15 +8,23 @@ tz_credits:
   role: associate producer (Spielberg segment)
   ref: films/twilight-zone-the-movie
 born: '1953'
+born_place: "Berkeley, California"
 bio: >-
   Kathleen Kennedy was associate producer of Steven Spielberg's segment of Twilight Zone: The Movie (1983), the
   remake of Kick the Can. She co-founded Amblin Entertainment with Spielberg and Frank Marshall and produced E.T.
   the Extra-Terrestrial, Jurassic Park and many other films. In 2012 she became president of Lucasfilm.
+ids:
+  wikidata: Q237207
+  imdb: nm0005086
 sources:
 - title: 'Wikipedia: Kathleen Kennedy (producer)'
   url: https://en.wikipedia.org/wiki/Kathleen_Kennedy_(producer)
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: Kathleen Kennedy (producer)"
+  url: https://www.wikidata.org/wiki/Q237207
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 relevance: core
 last_verified: '2026-11-20'

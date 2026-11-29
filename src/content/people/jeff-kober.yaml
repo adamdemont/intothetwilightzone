@@ -2,16 +2,24 @@ name: Jeff Kober
 roles:
 - actor
 born: '1953-12-18'
+born_place: "Billings, Montana"
 bio: >-
   Jeff Kober appeared in the 1985 remake of "Night of the Meek," starring Richard Mulligan as a down-and- out department-store
   Santa. He is known as Dodger on China Beach, Jacob Hale Sr. on Sons of Anarchy and the demon Rack on Buffy the
   Vampire Slayer.
 relevance: core
+ids:
+  wikidata: Q1469565
+  imdb: nm0462116
 sources:
 - title: Jeff Kober - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Kober
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Jeff Kober"
+  url: https://www.wikidata.org/wiki/Q1469565
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

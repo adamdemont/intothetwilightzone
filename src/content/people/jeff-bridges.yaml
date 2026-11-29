@@ -2,15 +2,23 @@ name: Jeff Bridges
 roles:
 - actor
 born: '1949-12-04'
+born_place: "Los Angeles, California"
 bio: >-
   Jeff Bridges appeared as a teenager in "The Ordeal of Bud Windom," an episode of Rod Serling's western The Loner
   (1965-66), which starred his father Lloyd Bridges. He won the Academy Award for Best Actor for Crazy Heart (2009)
   after earlier nominations for The Last Picture Show, Thunderbolt and Lightfoot and Starman, and is widely known
   as The Dude in The Big Lebowski.
 relevance: related
+ids:
+  wikidata: Q174843
+  imdb: nm0000313
 sources:
 - title: Jeff Bridges - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Bridges
+- title: "Wikidata: Jeff Bridges"
+  url: https://www.wikidata.org/wiki/Q174843
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

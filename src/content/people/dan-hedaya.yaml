@@ -1,5 +1,6 @@
 name: Dan Hedaya
 born: '1940-07-24'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   player is the Devil. He played the jealous husband in the Coen brothers' Blood Simple, Carla's ex- husband Nick
   Tortelli on Cheers and Alicia Silverstone's father in Clueless.
 relevance: core
+ids:
+  wikidata: Q724804
+  imdb: nm0000445
 sources:
 - title: Dan Hedaya - Wikipedia
   url: https://en.wikipedia.org/wiki/Dan_Hedaya
+- title: "Wikidata: Dan Hedaya"
+  url: https://www.wikidata.org/wiki/Q724804
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

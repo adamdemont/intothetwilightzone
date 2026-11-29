@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1905-09-19'
 died: '1989-12-25'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Los Angeles, California"
 bio: >-
   Betty Garde played Mrs. Bronson, the landlady who stays behind with artist Norma (Lois Nettleton) as the Earth
   falls toward the sun, in "The Midnight Sun" (1961). A radio and Broadway veteran, she created the role of Aunt
   Eller in the original production of Oklahoma! and appeared in Call Northside 777.
 relevance: core
+ids:
+  wikidata: Q772581
+  imdb: nm0306608
 sources:
 - title: Betty Garde - Wikipedia
   url: https://en.wikipedia.org/wiki/Betty_Garde
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Betty Garde"
+  url: https://www.wikidata.org/wiki/Q772581
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

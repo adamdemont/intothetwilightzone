@@ -3,12 +3,16 @@ roles:
 - actor
 - director
 born: '1947-12-31'
+born_place: "Glendale, California"
 bio: >-
   Tim Matheson acted in the Night Gallery segment "Logoda's Heads" (1971) and, three decades later, directed "Sunrise"
   (2003), an episode of the UPN revival of The Twilight Zone. He played Otter in National Lampoon's Animal House,
   Vice President John Hoynes on The West Wing and Dr. Brick Breeland on Hart of Dixie, and as a teenager voiced
   Jonny Quest.
 relevance: core
+ids:
+  wikidata: Q712457
+  imdb: nm0001513
 sources:
 - title: Tim Matheson - Wikipedia
   url: https://en.wikipedia.org/wiki/Tim_Matheson
@@ -16,6 +20,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Tim Matheson"
+  url: https://www.wikidata.org/wiki/Q712457
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

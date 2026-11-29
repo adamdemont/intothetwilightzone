@@ -28,6 +28,8 @@ tz_credits:
   ref: 1985/crazy-as-a-soup-sandwich
 born: '1934-05-27'
 died: '2018-06-28'
+born_place: "Cleveland, Ohio"
+died_place: "Los Angeles, California"
 bio: >-
   Combative and prolific speculative fiction writer Harlan Ellison joined the 1985 revival as creative
   consultant and wrote or supplied stories for segments including Shatterday, Paladin of the Lost Hour,
@@ -35,6 +37,9 @@ bio: >-
   CBS halted production of Nackles, his adaptation of a Donald Westlake story about an evil anti-Santa
   that was to have been his directing debut. He came back for the final syndicated season with Crazy as
   a Soup Sandwich.
+ids:
+  wikidata: Q311253
+  imdb: nm0255196
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -46,6 +51,10 @@ sources:
     https://www.rogerebert.com/features/one-life-furnished-in-early-geekery-harlan-ellison-and-the-twilight-zone
 - title: Harlan Ellison (1934-2018) - Locus
   url: https://locusmag.com/2018/06/harlan-ellison-1934-2018
+- title: "Wikidata: Harlan Ellison"
+  url: https://www.wikidata.org/wiki/Q311253
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Harlan Ellison interview, The Interviews: An Oral History of Television'

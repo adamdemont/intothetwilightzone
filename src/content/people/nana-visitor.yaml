@@ -1,5 +1,6 @@
 name: Nana Visitor
 born: '1957-07-26'
+born_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   on Star Trek: Deep Space Nine (1993-1999). On Broadway she was Roxie Hart in the revival of Chicago, and she later
   had a recurring role on Battlestar Galactica.
 relevance: core
+ids:
+  wikidata: Q231576
+  imdb: nm0000684
 sources:
 - title: Nana Visitor - Wikipedia
   url: https://en.wikipedia.org/wiki/Nana_Visitor
+- title: "Wikidata: Nana Visitor"
+  url: https://www.wikidata.org/wiki/Q231576
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Glynn Turman
 born: '1947-01-31'
+born_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -7,11 +8,18 @@ bio: >-
   a watch that holds back the end of the world, in "Paladin of the Lost Hour" (1985), adapted from Harlan Ellison's
   story. He is known for Cooley High, A Different World and The Wire, and won an Emmy for In Treatment.
 relevance: core
+ids:
+  wikidata: Q1532531
+  imdb: nm0877270
 sources:
 - title: Glynn Turman - Wikipedia
   url: https://en.wikipedia.org/wiki/Glynn_Turman
 - title: Paladin of the Lost Hour - Wikipedia
   url: https://en.wikipedia.org/wiki/Paladin_of_the_Lost_Hour
+- title: "Wikidata: Glynn Turman"
+  url: https://www.wikidata.org/wiki/Q1532531
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

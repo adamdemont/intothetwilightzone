@@ -48,6 +48,8 @@ tz_credits:
   work: Complete film score
 born: '1929-02-10'
 died: '2004-07-21'
+born_place: "Los Angeles, California"
+died_place: "Beverly Hills, California"
 bio: >-
   Jerry Goldsmith was a young CBS staff composer when he wrote original scores for several original-series episodes,
   including The Four of Us Are Dying, Back There, Dust and the nearly wordless The Invaders, and his cues were reused
@@ -56,6 +58,9 @@ bio: >-
   winning the Oscar for The Omen and scoring Planet of the Apes, Chinatown, Alien and five Star Trek films.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jerry_Goldsmith
+ids:
+  wikidata: Q235077
+  imdb: nm0000025
 sources:
 - title: Jerry Goldsmith - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerry_Goldsmith
@@ -77,6 +82,10 @@ sources:
 - title: AllMusic – 'Back There' episode score composition page
   url: >-
     https://www.allmusic.com/composition/twilight-zone-back-there-television-episode-score-also-use-in-to-serve-man-nightmare-at-20000-feet-mc0002505653
+- title: "Wikidata: Jerry Goldsmith"
+  url: https://www.wikidata.org/wiki/Q235077
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: medium

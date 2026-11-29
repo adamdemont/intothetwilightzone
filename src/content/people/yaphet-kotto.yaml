@@ -1,6 +1,8 @@
 name: Yaphet Kotto
 born: '1939-11-15'
 died: '2021-03-15'
+born_place: "New York City, New York"
+died_place: "Manila, Philippines"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   Street" (1971), opposite Edward G. Robinson. He is known for Live and Let Die, Alien and Midnight Run, and as
   Lt. Al Giardello on Homicide: Life on the Street.
 relevance: related
+ids:
+  wikidata: Q266270
+  imdb: nm0001433
 sources:
 - title: Yaphet Kotto - Wikipedia
   url: https://en.wikipedia.org/wiki/Yaphet_Kotto
+- title: "Wikidata: Yaphet Kotto"
+  url: https://www.wikidata.org/wiki/Q266270
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

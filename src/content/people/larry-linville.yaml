@@ -1,6 +1,8 @@
 name: Larry Linville
 born: '1939-09-29'
 died: '2000-04-10'
+born_place: "Ojai, California"
+died_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   and in an episode of The Sixth Sense, the supernatural series later folded into Night Gallery's syndication package.
   He is best known as the pompous surgeon Major Frank Burns on M*A*S*H (1972-1977).
 relevance: related
+ids:
+  wikidata: Q1347106
+  imdb: nm0513271
 sources:
 - title: Larry Linville - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Linville
+- title: "Wikidata: Larry Linville"
+  url: https://www.wikidata.org/wiki/Q1347106
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

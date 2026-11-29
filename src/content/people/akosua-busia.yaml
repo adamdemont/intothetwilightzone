@@ -1,5 +1,6 @@
 name: Akosua Busia
 born: '1966-12-30'
+born_place: "Ghana"
 roles:
 - actor
 - writer
@@ -9,9 +10,16 @@ bio: >-
   Spielberg's The Color Purple (1985). She co-wrote the screenplay for Jonathan Demme's Beloved (1998) and published
   the novel The Seasons of Beento Blackbird.
 relevance: core
+ids:
+  wikidata: Q175392
+  imdb: nm0124333
 sources:
 - title: Akosua Busia - Wikipedia
   url: https://en.wikipedia.org/wiki/Akosua_Busia
+- title: "Wikidata: Akosua Busia"
+  url: https://www.wikidata.org/wiki/Q175392
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

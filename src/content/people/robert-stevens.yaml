@@ -12,13 +12,22 @@ tz_credits:
   ref: 1959/walking-distance
 born: '1920'
 died: '1989'
+born_place: "New York City, New York"
+died_place: "Westport, Connecticut"
 bio: >-
   Robert Stevens directed the original Twilight Zone's pilot, Where Is Everybody?, and the early classic
   Walking Distance, helping set the series' visual tone. He was a leading director on Alfred Hitchcock
   Presents, for which he won an Emmy.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Robert_Stevens_(director)
+ids:
+  wikidata: Q546777
+  imdb: nm0828720
 sources:
 - title: Robert Stevens (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Stevens_(director)
+- title: "Wikidata: Robert Stevens (director)"
+  url: https://www.wikidata.org/wiki/Q546777
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

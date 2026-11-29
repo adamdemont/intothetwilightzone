@@ -2,18 +2,27 @@ name: Jared Martin
 roles:
 - actor
 born: '1941-12-21'
-died: '2017-05-27'
+died: '2017-05-24'
+born_place: "Queens, New York"
+died_place: "Philadelphia, Pennsylvania"
 bio: >-
   Jared Martin appeared in "Tell David..." (1971), a Night Gallery segment in which a jealous wife glimpses her
   own future through a young couple. He is best known as Dusty Farlow, Sue Ellen's cowboy love interest on Dallas,
   and as Dr. Harrison Blackwood in the syndicated War of the Worlds series (1988-90). He also starred in the short-lived
   science fiction series The Fantastic Journey (1977).
 relevance: related
+ids:
+  wikidata: Q1379961
+  imdb: nm0552474
 sources:
 - title: Jared Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/Jared_Martin
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Jared Martin"
+  url: https://www.wikidata.org/wiki/Q1379961
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2017-05-27 to 2017-05-24: Wikidata and the Wikipedia article (revision 1384553988) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

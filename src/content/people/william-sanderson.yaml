@@ -2,16 +2,24 @@ name: William Sanderson
 roles:
 - actor
 born: '1944-01-10'
+born_place: "Memphis, Tennessee"
 bio: >-
   William Sanderson appeared in "The Call" (1988), a third-season revival episode about a lonely man whose random
   phone call reaches a woman who wants to be with him. He played the genetic designer J. F. Sebastian in Blade Runner
   (1982), Larry of "Larry, Darryl and Darryl" on Newhart, and the hotel owner E. B. Farnum on Deadwood.
 relevance: core
+ids:
+  wikidata: Q1372770
+  imdb: nm0761836
 sources:
 - title: William Sanderson - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Sanderson
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: William Sanderson"
+  url: https://www.wikidata.org/wiki/Q1372770
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

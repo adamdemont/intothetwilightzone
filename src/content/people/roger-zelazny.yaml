@@ -3,17 +3,26 @@ roles:
 - author
 born: '1937-05-13'
 died: '1995-06-14'
+born_place: "Euclid, Ohio"
+died_place: "Santa Fe, New Mexico"
 bio: >-
   Roger Zelazny wrote "The Last Defender of Camelot" (1979), adapted by George R. R. Martin for the 1985 revival
   in 1986, with Richard Kiley as Lancelot, still alive in the modern world and facing Merlin's return. One of the
   leading science-fiction and fantasy writers of the New Wave, he won six Hugo Awards and three Nebulas for works
   including Lord of Light and "Home Is the Hangman," and wrote the Chronicles of Amber.
 relevance: core
+ids:
+  wikidata: Q295406
+  imdb: nm0954467
 sources:
 - title: Roger Zelazny - Wikipedia
   url: https://en.wikipedia.org/wiki/Roger_Zelazny
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Roger Zelazny"
+  url: https://www.wikidata.org/wiki/Q295406
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

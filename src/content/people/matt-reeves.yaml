@@ -3,16 +3,24 @@ roles:
 - director
 - writer
 born: '1966-04-27'
+born_place: "Rockville Centre, New York"
 bio: >-
   Matt Reeves was hired by Warner Bros. in 2011 to direct a new Twilight Zone feature film, one of several directors
   attached to the long-stalled project before he left it. He co-created Felicity and directed Cloverfield, Let Me
   In, Dawn and War for the Planet of the Apes and The Batman (2022).
 relevance: core
+ids:
+  wikidata: Q931613
+  imdb: nm0716257
 sources:
 - title: Matt Reeves - Wikipedia
   url: https://en.wikipedia.org/wiki/Matt_Reeves
 - title: Empire - Joseph Kosinski off to The Twilight Zone
   url: https://empireonline.com/movies/news/joseph-kosinski-twilight-zone
+- title: "Wikidata: Matt Reeves"
+  url: https://www.wikidata.org/wiki/Q931613
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

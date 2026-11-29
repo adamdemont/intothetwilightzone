@@ -1,6 +1,8 @@
 name: Edward G. Robinson
 born: '1893-12-12'
 died: '1973-01-26'
+born_place: "Bucharest, Romania"
+died_place: "Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   screen roles. A star since Little Caesar (1931), he made Double Indemnity, Scarlet Street and Key Largo, and received
   an honorary Oscar shortly after his death.
 relevance: related
+ids:
+  wikidata: Q83812
+  imdb: nm0000064
 sources:
 - title: Edward G. Robinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_G._Robinson
+- title: "Wikidata: Edward G. Robinson"
+  url: https://www.wikidata.org/wiki/Q83812
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

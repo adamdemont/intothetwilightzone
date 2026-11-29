@@ -8,11 +8,16 @@ tz_credits:
   ref: 1959/from-agnes-with-love
 born: '1935-10-08'
 died: '1984-10-26'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Philadelphia, Pennsylvania"
 bio: >-
   Sue Randall played Millie, the secretary whom Wally Cox's timid computer expert James Elwood adores, in "From
   Agnes - With Love" (1964). She is best remembered as Miss Landers, Beaver Cleaver's kindly schoolteacher on Leave
   It to Beaver. She was also a frequent guest actress in westerns and dramas through the 1960s.
 relevance: core
+ids:
+  wikidata: Q1153161
+  imdb: nm0003711
 sources:
 - title: Sue Randall - Wikipedia
   url: https://en.wikipedia.org/wiki/Sue_Randall
@@ -20,6 +25,10 @@ sources:
   url: https://en.wikipedia.org/wiki/From_Agnes_-_With_Love_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Sue Randall"
+  url: https://www.wikidata.org/wiki/Q1153161
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

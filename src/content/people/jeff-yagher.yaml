@@ -1,17 +1,25 @@
 name: Jeff Yagher
 roles:
 - actor
-born: '1962-01-18'
+born: '1961-01-18'
+born_place: "Lawrence, Kansas"
 bio: >-
   Jeff Yagher starred in "The Once and Future King" (1986), playing both an Elvis impersonator thrown back to 1954
   and the young Elvis Presley he accidentally kills and must replace. He is known for playing Kyle Bates on V: The
   Series (1984-85).
 relevance: core
+ids:
+  wikidata: Q684640
+  imdb: nm0944891
 sources:
 - title: Jeff Yagher - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Yagher
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Jeff Yagher"
+  url: https://www.wikidata.org/wiki/Q684640
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1962-01-18 to 1961-01-18: Wikidata and the Wikipedia article (revision 1341747811) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1921-05-14'
 died: '1984-08-08'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Los Angeles, California"
 bio: >-
   Richard Deacon played Wallace V. Whipple, the factory owner who automates away his workforce until he too is replaced,
   in "The Brain Center at Whipple's" (1964), and later appeared in the Night Gallery blackout "How to Cure the Common
   Vampire" (1973). He is best known as the bald producer Mel Cooley on The Dick Van Dyke Show and as Fred Rutherford
   on Leave It to Beaver.
 relevance: core
+ids:
+  wikidata: Q1289785
+  imdb: nm0212586
 sources:
 - title: Richard Deacon (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Deacon_(actor)
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Richard Deacon (actor)"
+  url: https://www.wikidata.org/wiki/Q1289785
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

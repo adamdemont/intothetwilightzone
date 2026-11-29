@@ -3,18 +3,26 @@ roles:
 - director
 - writer
 - inspired creator
-born: '1970'
+born: '1972-07-01'
+born_place: "Bristol, United Kingdom"
 bio: >-
   Christopher Smith wrote and directed Triangle (2009), a looping nightmare about yacht passengers who board a deserted
   ocean liner, which critics often describe as a Twilight Zone-style film. The English filmmaker also made the London
   Underground horror Creep (2004), the office-retreat horror comedy Severance (2006) and the plague-era drama Black
   Death (2010).
 relevance: tangential
+ids:
+  wikidata: Q966124
+  imdb: nm1247462
 sources:
 - title: Christopher Smith (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Smith_(director)
 - title: Christopher Smith - IMDb
   url: https://m.imdb.com/name/nm1247462
+- title: "Wikidata: Christopher Smith (director)"
+  url: https://www.wikidata.org/wiki/Q966124
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1970 to 1972-07-01: Wikidata and the Wikipedia article (revision 1382234556) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

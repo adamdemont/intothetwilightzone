@@ -1,6 +1,8 @@
 name: Rod Serling
 born: '1924-12-25'
 died: '1975-06-28'
+born_place: "Syracuse, New York"
+died_place: "Rochester, New York"
 roles:
 - writer
 - creator
@@ -83,6 +85,9 @@ timeline:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Rod_Serling
   britannica: https://www.britannica.com/biography/Rod-Serling
+ids:
+  wikidata: Q435920
+  imdb: nm0785245
 sources:
 - title: 'Hollywood Walk of Fame: Rod Serling'
   url: https://walkoffame.com/rod-serling/
@@ -92,6 +97,10 @@ sources:
   url: https://www.museum.tv/tv-encyclopedia-15/serling-rod
 - title: 'Encyclopaedia Britannica: Rod Serling'
   url: https://www.britannica.com/biography/Rod-Serling
+- title: "Wikidata: Rod Serling"
+  url: https://www.wikidata.org/wiki/Q435920
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 relevance: related
 last_verified: '2026-11-19'

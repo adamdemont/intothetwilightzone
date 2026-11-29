@@ -1,14 +1,22 @@
 name: Shawn Hatosy
 born: '1975-12-29'
+born_place: "Frederick, Maryland"
 roles:
 - actor
 bio: >-
   Shawn Hatosy appeared in "The Pharaoh's Curse" (2003), an episode of the 2002 Twilight Zone revival. He is known
   for The Faculty, Southland, Animal Kingdom and The Pitt.
 relevance: core
+ids:
+  wikidata: Q723027
+  imdb: nm0004999
 sources:
 - title: Shawn Hatosy - Wikipedia
   url: https://en.wikipedia.org/wiki/Shawn_Hatosy
+- title: "Wikidata: Shawn Hatosy"
+  url: https://www.wikidata.org/wiki/Q723027
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

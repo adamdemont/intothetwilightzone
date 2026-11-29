@@ -1,13 +1,22 @@
 name: Iona Morris
+born: '1957-05-23'
+born_place: "Columbus, Ohio"
 roles:
 - actor
 bio: >-
   Iona Morris appeared in "Chameleon" (1985), a 1985-revival episode about an alien that returns to Earth on a space
   shuttle. She is the daughter of Mission: Impossible star Greg Morris and the sister of actor Phil Morris.
 relevance: core
+ids:
+  wikidata: Q13560449
+  imdb: nm0606599
 sources:
 - title: Iona Morris - Wikipedia
   url: https://en.wikipedia.org/wiki/Iona_Morris
+- title: "Wikidata: Iona Morris"
+  url: https://www.wikidata.org/wiki/Q13560449
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

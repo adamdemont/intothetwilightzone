@@ -1,4 +1,5 @@
 name: Toby Haynes
+born: '1977-10'
 roles:
 - director
 bio: >-
@@ -6,11 +7,18 @@ bio: >-
   rules digital copies of his coworkers like a god, often compared to "It's a Good Life." The British director has
   worked on Doctor Who, Sherlock, Jonathan Strange & Mr Norrell and Andor.
 relevance: tangential
+ids:
+  wikidata: Q5321636
+  imdb: nm1595284
 sources:
 - title: Toby Haynes - Wikipedia
   url: https://en.wikipedia.org/wiki/Toby_Haynes
 - title: USS Callister - Wikipedia
   url: https://en.wikipedia.org/wiki/USS_Callister
+- title: "Wikidata: Toby Haynes"
+  url: https://www.wikidata.org/wiki/Q5321636
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

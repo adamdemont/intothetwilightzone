@@ -34,14 +34,22 @@ tz_credits:
   role: writer
   ref: 1985/the-storyteller
 born: '1955'
+born_place: "Los Angeles, California"
 bio: >-
   Rockne S. O'Bannon made his first professional sale to the 1985 revival with Wordplay, a story of a
   man whose language suddenly stops making sense, and went on to write segments including The Shadow Man,
   Personal Demons and remakes of Night of the Meek and The After Hours. He later created or co-created
   Alien Nation on TV, seaQuest DSV and Farscape.
+ids:
+  wikidata: Q712864
+  imdb: nm0639328
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
 - title: Rockne S. O'Bannon - Wikipedia
   url: https://en.wikipedia.org/wiki/Rockne_S._O%27Bannon
+- title: "Wikidata: Rockne S. O'Bannon"
+  url: https://www.wikidata.org/wiki/Q712864
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

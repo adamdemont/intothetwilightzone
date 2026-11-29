@@ -31,6 +31,8 @@ tz_credits:
   ref: 1959/come-wander-with-me
 born: '1930-04-24'
 died: '2021-07-05'
+born_place: "The Bronx, New York"
+died_place: "West Hollywood, California"
 bio: >-
   Richard Donner directed six episodes in the original series' fifth season, most famously Nightmare at
   20,000 Feet, with William Shatner as the airline passenger who sees a gremlin on the wing; others include
@@ -38,9 +40,16 @@ bio: >-
   with The Omen, Superman (1978), The Goonies and the Lethal Weapon films.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Richard_Donner
+ids:
+  wikidata: Q262130
+  imdb: nm0001149
 sources:
 - title: Richard Donner - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Donner
+- title: "Wikidata: Richard Donner"
+  url: https://www.wikidata.org/wiki/Q262130
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'Richard Donner interview, The Interviews: An Oral History of Television'

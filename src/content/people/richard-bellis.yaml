@@ -1,4 +1,6 @@
 name: Richard Bellis
+born: '1946-04-03'
+born_place: "Pasadena, California"
 bio: >-
   American composer and Emmy winner for Stephen King's It (1990). He has written a lot of Disney park music, including
   Star Tours and Indiana Jones Adventure. For The Twilight Zone Tower of Terror he scored the pre-show 'episode',
@@ -10,6 +12,9 @@ tz_credits:
   work: Pre-show episode score
 relevance: core
 research_confidence: high
+ids:
+  wikidata: Q288949
+  imdb: nm0006661
 sources:
 - title: Attractions Magazine – The music of The Twilight Zone Tower of Terror
   url: https://attractionsmagazine.com/music-twilight-zone-tower-of-terror-enter-new-dimension-sound/
@@ -17,6 +22,10 @@ sources:
   url: https://tomorrowsociety.com/richard-bellis-interview/
 - title: Wikipedia – Richard Bellis
   url: https://en.wikipedia.org/wiki/Richard_Bellis
+- title: "Wikidata: Richard Bellis"
+  url: https://www.wikidata.org/wiki/Q288949
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 media:
 - type: audio
   title: Tomorrow Society podcast – Richard Bellis on composing music for Disney's parks (2018)

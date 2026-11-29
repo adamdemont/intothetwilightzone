@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1952-09-25'
 died: '2004-10-10'
+born_place: "New York City, New York"
+died_place: "Mount Kisco, New York"
 bio: >-
   Christopher Reeve starred as Richard Collier, a playwright who wills himself back to 1912 to find an actress he
   has fallen for, in Somewhere in Time (1980), written by Twilight Zone writer Richard Matheson from his novel Bid
   Time Return and directed by Night Gallery veteran Jeannot Szwarc. Reeve was Superman in four films from 1978,
   and after a 1995 riding accident left him paralyzed he became a leading advocate for spinal cord research.
 relevance: related
+ids:
+  wikidata: Q174311
+  imdb: nm0001659
 sources:
 - title: Christopher Reeve - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Reeve
 - title: Somewhere in Time (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Somewhere_in_Time_(film)
+- title: "Wikidata: Christopher Reeve"
+  url: https://www.wikidata.org/wiki/Q174311
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

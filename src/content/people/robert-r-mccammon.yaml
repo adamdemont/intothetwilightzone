@@ -1,5 +1,6 @@
 name: Robert R. McCammon
 born: '1952-07-17'
+born_place: "Birmingham, Alabama"
 roles:
 - author
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   writer of the 1980s, he wrote the post-apocalyptic epic Swan Song and the coming-of-age novel Boy's Life, which
   won the World Fantasy Award. He later wrote the Matthew Corbett historical mystery series.
 relevance: core
+ids:
+  wikidata: Q2598859
+  imdb: nm1004678
 sources:
 - title: Robert R. McCammon - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_R._McCammon
+- title: "Wikidata: Robert R. McCammon"
+  url: https://www.wikidata.org/wiki/Q2598859
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

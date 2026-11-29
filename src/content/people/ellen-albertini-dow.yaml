@@ -1,6 +1,8 @@
 name: Ellen Albertini Dow
 born: '1913-11-16'
 died: '2015-05-04'
+born_place: "Mount Carmel, Pennsylvania"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   who performs "Rapper's Delight" in The Wedding Singer (1998). She later played the foul-mouthed grandmother in
   Wedding Crashers and made many television guest appearances. She died at 101.
 relevance: core
+ids:
+  wikidata: Q458512
+  imdb: nm0016687
 sources:
 - title: Ellen Albertini Dow - Wikipedia
   url: https://en.wikipedia.org/wiki/Ellen_Albertini_Dow
+- title: "Wikidata: Ellen Albertini Dow"
+  url: https://www.wikidata.org/wiki/Q458512
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

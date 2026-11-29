@@ -1,14 +1,24 @@
 name: Dennis Haskins
 born: '1950-11-18'
+died: '2026-09-27'
+born_place: "Chattanooga, Tennessee"
+died_place: "Burbank, California"
 roles:
 - actor
 bio: >-
   Dennis Haskins appeared in "Voices in the Earth" (1987), a 1985-revival episode about the last inhabitants of
   a dead Earth. He is best known as principal Richard Belding on Saved by the Bell and its spin-offs.
 relevance: core
+ids:
+  wikidata: Q741473
+  imdb: nm0368172
 sources:
 - title: Dennis Haskins - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Haskins
+- title: "Wikidata: Dennis Haskins"
+  url: https://www.wikidata.org/wiki/Q741473
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1878-10-09'
 died: '1964-06-06'
+born_place: "Sacramento, California"
+died_place: "West Los Angeles, California"
 bio: >-
   Robert Warwick played Air Vice Marshal Alexander Mackaye, the aged officer whose life was saved by a time-displaced
   World War I pilot, in Richard Matheson's first Twilight Zone script, "The Last Flight" (1960). A Broadway and
   silent-film star, he became a stalwart character actor in Preston Sturges's Sullivan's Travels and The Palm Beach
   Story.
 relevance: core
+ids:
+  wikidata: Q555672
+  imdb: nm0913094
 sources:
 - title: Robert Warwick - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Warwick
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Robert Warwick"
+  url: https://www.wikidata.org/wiki/Q555672
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

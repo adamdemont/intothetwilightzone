@@ -1,5 +1,6 @@
 name: Adrienne Barbeau
 born: '1945-06-11'
+born_place: "Sacramento, California"
 roles:
 - actor
 - voice actor
@@ -9,9 +10,16 @@ bio: >-
   on Maude, then became a horror and genre icon in John Carpenter's The Fog and Escape from New York, Creepshow
   and Swamp Thing. She later voiced Catwoman on Batman: The Animated Series.
 relevance: core
+ids:
+  wikidata: Q253561
+  imdb: nm0000105
 sources:
 - title: Adrienne Barbeau - Wikipedia
   url: https://en.wikipedia.org/wiki/Adrienne_Barbeau
+- title: "Wikidata: Adrienne Barbeau"
+  url: https://www.wikidata.org/wiki/Q253561
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

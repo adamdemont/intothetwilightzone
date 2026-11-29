@@ -4,16 +4,24 @@ roles:
 - voice actor
 - comedian
 born: '1969-09-25'
+born_place: "Cincinnati, Ohio"
 bio: >-
   Hal Sparks voiced roles in four Twilight Zone Radio Dramas adaptations: "I Dream of Genie," "The Mind and the
   Matter," "A Nice Place to Visit" and "Long Distance Call." A stand-up comedian, he hosted E!'s Talk Soup, played
   Michael Novotny on Showtime's Queer as Folk and appeared on VH1's I Love the... series.
 relevance: related
+ids:
+  wikidata: Q445367
+  imdb: nm0005452
 sources:
 - title: Hal Sparks - Wikipedia
   url: https://en.wikipedia.org/wiki/Hal_Sparks
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Hal Sparks"
+  url: https://www.wikidata.org/wiki/Q445367
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

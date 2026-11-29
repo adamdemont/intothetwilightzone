@@ -1,6 +1,8 @@
 name: Ozzie Nelson
 born: '1906-03-20'
 died: '1975-06-03'
+born_place: "Jersey City, New Jersey"
+died_place: "Los Angeles, California"
 roles:
 - actor
 - bandleader
@@ -9,9 +11,16 @@ bio: >-
   whose experiments keep resurrecting his wife (Harriet Nelson). A bandleader of the 1930s, he created and starred
   with his family in The Adventures of Ozzie and Harriet on radio and television.
 relevance: related
+ids:
+  wikidata: Q794871
+  imdb: nm0625651
 sources:
 - title: Ozzie Nelson - Wikipedia
   url: https://en.wikipedia.org/wiki/Ozzie_Nelson
+- title: "Wikidata: Ozzie Nelson"
+  url: https://www.wikidata.org/wiki/Q794871
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

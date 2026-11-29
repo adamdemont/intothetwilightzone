@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1914'
 died: '1994'
+born_place: "New York City, New York"
+died_place: "Oxnard, California"
 bio: >-
   George Barrows played the gorilla in Night Gallery's "Hatred unto Death" (1973), about a couple who bring an African
   gorilla home. He was Hollywood's best-known gorilla-suit performer, owning his own costume, and played Ro-Man
   in Robot Monster (1953).
 relevance: related
+ids:
+  wikidata: Q5536768
+  imdb: nm0057887
 sources:
 - title: George Barrows - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Barrows
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: George Barrows"
+  url: https://www.wikidata.org/wiki/Q5536768
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

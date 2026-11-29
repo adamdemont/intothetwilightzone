@@ -1,5 +1,6 @@
 name: John Franklin
 born: '1959'
+born_place: "Blue Island, Illinois"
 roles:
 - actor
 bio: >-
@@ -7,11 +8,18 @@ bio: >-
   Zone Tower of Terror theme-park ride. He is best known as the boy preacher Isaac in Children of the Corn and as
   Cousin Itt in the Addams Family films.
 relevance: core
+ids:
+  wikidata: Q1647693
+  imdb: nm0291463
 sources:
 - title: John Franklin (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Franklin_(actor)
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
+- title: "Wikidata: John Franklin (actor)"
+  url: https://www.wikidata.org/wiki/Q1647693
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

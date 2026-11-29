@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1909-07-12'
 died: '1993-07-03'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Woodland Hills, California"
 bio: >-
   Joe DeRita had a supporting part in "The Time Element" (1958), Rod Serling's Westinghouse Desilu Playhouse drama
   about a man who dreams he is in Honolulu on the eve of Pearl Harbor, widely regarded as the unofficial pilot for
   The Twilight Zone. A burlesque comic, he joined the Three Stooges in 1958 as "Curly Joe," the last man to fill
   the third slot, and appeared in their feature films of the 1960s.
 relevance: core
+ids:
+  wikidata: Q705408
+  imdb: nm0220388
 sources:
 - title: Joe DeRita - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_DeRita
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
+- title: "Wikidata: Joe DeRita"
+  url: https://www.wikidata.org/wiki/Q705408
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

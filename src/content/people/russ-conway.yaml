@@ -1,4 +1,8 @@
 name: Russ Conway
+born: '1913-04-25'
+died: '2009-01-12'
+born_place: "Brandon, Canada"
+died_place: "Laguna Hills, California"
 roles:
 - actor
 bio: >-
@@ -6,9 +10,16 @@ bio: >-
   whose story about a Black Union veteran killed by night riders was one of the series' sharpest statements on prejudice.
   A Canadian-born character actor, he worked in Hollywood film and television from the 1940s into the 1970s.
 relevance: related
+ids:
+  wikidata: Q7381118
+  imdb: nm0176773
 sources:
 - title: Russ Conway (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Russ_Conway_(actor)
+- title: "Wikidata: Russ Conway (actor)"
+  url: https://www.wikidata.org/wiki/Q7381118
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

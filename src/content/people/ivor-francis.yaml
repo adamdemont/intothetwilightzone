@@ -1,6 +1,8 @@
 name: Ivor Francis
 born: '1918'
 died: '1986'
+born_place: "Toronto, Canada"
+died_place: "Sherman Oaks, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   A character actor often cast as academics and officials, he appeared in many 1960s and 70s TV series; his daughter
   is General Hospital star Genie Francis.
 relevance: related
+ids:
+  wikidata: Q15455578
+  imdb: nm0290179
 sources:
 - title: Ivor Francis - Wikipedia
   url: https://en.wikipedia.org/wiki/Ivor_Francis
+- title: "Wikidata: Ivor Francis"
+  url: https://www.wikidata.org/wiki/Q15455578
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

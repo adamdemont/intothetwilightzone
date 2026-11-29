@@ -3,17 +3,25 @@ roles:
 - actor
 born: '1927-07-02'
 died: '2005-08-23'
+died_place: "Los Angeles, California"
 bio: >-
   Brock Peters had the title role in "The Homecoming of Lemuel Stove" (1965), the episode of Rod Serling's western
   The Loner in which a Black Union veteran returns to a hostile town, and appeared in the Night Gallery segment
   "Logoda's Heads" (1971). He is remembered above all as Tom Robinson, the falsely accused man in To Kill a Mockingbird
   (1962), and later played Admiral Cartwright in two Star Trek films and Joseph Sisko on Star Trek: Deep Space Nine.
 relevance: related
+ids:
+  wikidata: Q580587
+  imdb: nm0676349
 sources:
 - title: Brock Peters - Wikipedia
   url: https://en.wikipedia.org/wiki/Brock_Peters
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Brock Peters"
+  url: https://www.wikidata.org/wiki/Q580587
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

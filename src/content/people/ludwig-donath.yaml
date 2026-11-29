@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/hes-alive
 born: '1900-03-06'
 died: '1967-09-29'
+born_place: "Vienna, Austria"
+died_place: "New York City, New York"
 bio: >-
   Ludwig Donath played Ernst Ganz, the gentle concentration-camp survivor whom Dennis Hopper's young neo- Nazi Peter
   Vollmer has killed on Hitler's advice, in "He's Alive" (1963). Born in Vienna, he acted on the Austrian and German
@@ -15,6 +17,9 @@ bio: >-
   Story (1946) and Jolson Sings Again (1949), and he played the East German scientist Professor Lindt in Hitchcock's
   Torn Curtain (1966).
 relevance: core
+ids:
+  wikidata: Q85442
+  imdb: nm0232213
 sources:
 - title: Ludwig Donath - Wikipedia
   url: https://en.wikipedia.org/wiki/Ludwig_Donath
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/He%27s_Alive
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Ludwig Donath"
+  url: https://www.wikidata.org/wiki/Q85442
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

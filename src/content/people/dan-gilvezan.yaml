@@ -1,5 +1,6 @@
 name: Dan Gilvezan
 born: '1950'
+born_place: "St. Louis, Missouri"
 roles:
 - actor
 - voice actor
@@ -8,9 +9,16 @@ bio: >-
   as a man who calls his own apartment and reaches himself. He is best known as a voice actor, providing the voice
   of Peter Parker in Spider-Man and His Amazing Friends and of Bumblebee in the original Transformers cartoon.
 relevance: core
+ids:
+  wikidata: Q3013086
+  imdb: nm0319737
 sources:
 - title: Dan Gilvezan - Wikipedia
   url: https://en.wikipedia.org/wiki/Dan_Gilvezan
+- title: "Wikidata: Dan Gilvezan"
+  url: https://www.wikidata.org/wiki/Q3013086
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -1,15 +1,24 @@
 name: Nancy Gates
 born: '1926-02-01'
 died: '2019-03-24'
+born_place: "Dallas, Texas"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
   Nancy Gates guest-starred on Rod Serling's western The Loner in "The House Rules at Mrs. Wayne's" (1965). She
   starred in Suddenly opposite Frank Sinatra and in the westerns Comanche Station and The Brass Legend.
 relevance: related
+ids:
+  wikidata: Q2025814
+  imdb: nm0309607
 sources:
 - title: Nancy Gates - Wikipedia
   url: https://en.wikipedia.org/wiki/Nancy_Gates
+- title: "Wikidata: Nancy Gates"
+  url: https://www.wikidata.org/wiki/Q2025814
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

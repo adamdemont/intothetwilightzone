@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1919-10-05'
 died: '1995-02-02'
+born_place: "Worksop, United Kingdom"
+died_place: "Saint-Paul-de-Vence, France"
 bio: >-
   Donald Pleasence starred as Professor Ellis Fowler, an elderly boarding-school teacher forced into retirement
   who is visited on Christmas Eve by the ghosts of former students, in "The Changing of the Guard" (1962). The English
   actor played the forger Colin Blythe in The Great Escape, the Bond villain Blofeld in You Only Live Twice, and
   Dr. Sam Loomis in John Carpenter's Halloween and its sequels.
 relevance: core
+ids:
+  wikidata: Q314914
+  imdb: nm0000587
 sources:
 - title: Donald Pleasence - Wikipedia
   url: https://en.wikipedia.org/wiki/Donald_Pleasence
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Donald Pleasence"
+  url: https://www.wikidata.org/wiki/Q314914
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

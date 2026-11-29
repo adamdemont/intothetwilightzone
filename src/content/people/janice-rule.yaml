@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1931-08-15'
 died: '2003-10-17'
+born_place: "Norwood, Ohio"
+died_place: "New York City, New York"
 bio: >-
   Janice Rule starred as the schoolteacher Helen Foley, visited by a solemn little girl who is her own younger self,
   in "Nightmare as a Child" (1960); Rod Serling named the character after his own beloved high-school teacher. Rule
   appeared in The Chase, The Swimmer and Robert Altman's 3 Women, and in later life became a practicing psychoanalyst.
 relevance: core
+ids:
+  wikidata: Q943642
+  imdb: nm0750023
 sources:
 - title: Janice Rule - Wikipedia
   url: https://en.wikipedia.org/wiki/Janice_Rule
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Janice Rule"
+  url: https://www.wikidata.org/wiki/Q943642
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

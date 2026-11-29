@@ -1,5 +1,6 @@
 name: Bonnie Somerville
 born: '1974'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 - voice actor
@@ -8,11 +9,18 @@ bio: >-
   in the Twilight Zone Radio Dramas versions of "Nightmare as a Child" and "Number 12 Looks Just Like You." She
   is known for NYPD Blue, Cold Case and Friends, where she played Ross's girlfriend Mona.
 relevance: core
+ids:
+  wikidata: Q262332
+  imdb: nm0813887
 sources:
 - title: Bonnie Somerville - Wikipedia
   url: https://en.wikipedia.org/wiki/Bonnie_Somerville
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Bonnie Somerville"
+  url: https://www.wikidata.org/wiki/Q262332
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

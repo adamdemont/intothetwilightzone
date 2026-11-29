@@ -1,6 +1,8 @@
 name: David Carradine
 born: '1936-12-08'
 died: '2009-06-03'
+born_place: "Hollywood, California"
+died_place: "Bangkok, Thailand"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   famous as the Shaolin monk Kwai Chang Caine on Kung Fu (1972-1975). His films include Bound for Glory and Death
   Race 2000, and Quentin Tarantino revived his career as the title character of Kill Bill.
 relevance: related
+ids:
+  wikidata: Q187038
+  imdb: nm0001016
 sources:
 - title: David Carradine - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Carradine
+- title: "Wikidata: David Carradine"
+  url: https://www.wikidata.org/wiki/Q187038
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

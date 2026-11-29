@@ -1,4 +1,6 @@
 name: Ana Lily Amirpour
+born: '1980-11-26'
+born_place: "Margate, United Kingdom"
 roles:
 - director
 tz_credits:
@@ -14,9 +16,16 @@ bio: >-
   Ana Lily Amirpour, writer-director of the Persian-language vampire film A Girl Walks Home Alone at Night
   (2014), directed two episodes of the 2019 revival, the Christmas Eve story A Traveler in the first season
   and Ovation in the second.
+ids:
+  wikidata: Q18704858
+  imdb: nm3235877
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: Ana Lily Amirpour - Wikipedia
   url: https://en.wikipedia.org/wiki/Ana_Lily_Amirpour
+- title: "Wikidata: Ana Lily Amirpour"
+  url: https://www.wikidata.org/wiki/Q18704858
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

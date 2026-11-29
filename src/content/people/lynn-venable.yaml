@@ -1,4 +1,7 @@
 name: Lynn Venable
+born: '1927-06-03'
+died: '2025-03-31'
+born_place: "New Jersey, United States"
 roles:
 - author
 bio: >-
@@ -7,9 +10,16 @@ bio: >-
   credited as Lyn Venable in print, is one of the few she published; it is now in the public domain and available
   from Project Gutenberg.
 relevance: core
+ids:
+  wikidata: Q55594379
+  imdb: nm1044475
 sources:
 - title: Lynn Venable (writer) - Wikipedia
   url: https://en.wikipedia.org/wiki/Lynn_Venable_(writer)
+- title: "Wikidata: Lynn Venable (writer)"
+  url: https://www.wikidata.org/wiki/Q55594379
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 media:
 - title: Time Enough at Last by Lyn Venable (full text)
   url: https://www.gutenberg.org/ebooks/32633

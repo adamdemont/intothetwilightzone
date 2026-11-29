@@ -1,5 +1,6 @@
 name: Martin Kove
-born: '1946-03-06'
+born: '1947-03-06'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   season. He is best known as the ruthless karate sensei John Kreese in The Karate Kid films and Cobra Kai, and
   as Detective Victor Isbecki on Cagney & Lacey.
 relevance: core
+ids:
+  wikidata: Q508795
+  imdb: nm0184392
 sources:
 - title: Martin Kove - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Kove
+- title: "Wikidata: Martin Kove"
+  url: https://www.wikidata.org/wiki/Q508795
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1946-03-06 to 1947-03-06: Wikidata and the Wikipedia article (revision 1381812208) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

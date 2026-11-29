@@ -1,5 +1,6 @@
 name: Enuka Okuma
 born: '1976'
+born_place: "Vancouver, Canada"
 roles:
 - actor
 - voice actor
@@ -7,9 +8,16 @@ bio: >-
   Enuka Okuma appeared in "Tagged" (2003), an episode of the 2002 Twilight Zone revival. The Canadian actress starred
   as Traci Nash on Rookie Blue and has a long voice career in anime dubs and animation.
 relevance: core
+ids:
+  wikidata: Q3726403
+  imdb: nm0645781
 sources:
 - title: Enuka Okuma - Wikipedia
   url: https://en.wikipedia.org/wiki/Enuka_Okuma
+- title: "Wikidata: Enuka Okuma"
+  url: https://www.wikidata.org/wiki/Q3726403
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:
