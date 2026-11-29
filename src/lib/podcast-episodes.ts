@@ -21,6 +21,7 @@ export type PodcastRow = {
   x: boolean; // u is external
   m: number[]; // indexes into targets: the show's episodes the title names
   f?: boolean; // the row came from the record, not the feed
+  a?: string; // the episode's audio file, as the podcast's own feed offers it for playback (decision 0019)
 };
 export type PodcastIndex = {
   generated?: string;
@@ -65,7 +66,7 @@ async function build(): Promise<PodcastIndex> {
   for (const e of data.episodes ?? []) {
     const p = pIndex.get(e.p);
     if (p === undefined || !e.u) continue; // a podcast that is not published, or a row with nowhere to link
-    rows.push({ p, t: e.t, d: e.d, s: e.s, u: e.u, x: true, m: match(e.t, covers.get(e.p)).map((k) => tIndex.get(k)!) });
+    rows.push({ p, t: e.t, d: e.d, s: e.s, u: e.u, x: true, m: match(e.t, covers.get(e.p)).map((k) => tIndex.get(k)!), ...(e.a ? { a: e.a } : {}) });
     seen.add(`${e.p}|${norm(e.t)}`);
   }
   for (const r of recs) {

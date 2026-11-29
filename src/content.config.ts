@@ -56,6 +56,11 @@ const mediaItem = z.preprocess((raw) => {
   // Who owns the rights, when it is not the creator: "CBS Studios", "Rod Serling Trust", "Associated Press".
   rights_holder: z.string().optional(),
   note: z.string().max(400).optional(),
+  // Plays on the page in the host's own player (decision 0019). Only for items whose uploader was checked: the
+  // rights holder's or an institution's own channel, the artist's own release, or a public-domain archive item.
+  embed: z.boolean().optional(),
+  // Who posted it on the host, as the host names them ("Ithaca College", "Rod Serling Memorial Foundation").
+  uploader: z.string().optional(),
 }));
 const media = z.array(mediaItem).default([]);
 const links = z.record(z.string(), z.string()).optional();
@@ -413,6 +418,10 @@ const people = defineCollection({
     aka: names, // other names the person is credited under; their credits fold into this page
     born: z.string().optional(),
     died: z.string().optional(),
+    // Where they were born and died, as "City, State" in the US and "City, Country" elsewhere; the record's sources
+    // cover them (People plan 2026-11-29: Wikidata through the Wikipedia article the record cites).
+    born_place: z.string().optional(),
+    died_place: z.string().optional(),
     bio: z.string().optional(),
     roles: names,
     // Credits that no episode or film record carries (composers, producers, crew, hosts, historians).

@@ -61,3 +61,10 @@ export const recordHref = (k: string) => {
   const [c, ...rest] = k.split('/');
   return `/${c === 'locations' ? 'places' : c}/${rest.join('/')}/`;
 };
+
+/** What the picture viewer (public/media-players.js) needs for each picture of a gallery, credit included. */
+export const galleryItems = (list: SiteImage[]) => list.map((i) => ({
+  id: i.id, src: i.src, w: i.width, h: i.height, alt: i.alt,
+  title: i.title + (i.date && !i.title.includes(i.date) ? `, ${i.date}` : ''),
+  creator: i.creator, license: i.license, licenseHref: licenseHref(i), sourceUrl: i.source_url, sourceName: i.source_name,
+}));

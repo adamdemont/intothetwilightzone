@@ -5,14 +5,16 @@
 // illustration of its type (RecordArt, decision 0009).
 import RecordFigure from './RecordFigure.astro';
 import RecordArt from './RecordArt.astro';
-import { imagesFor } from '../lib/images';
+import { imagesFor, galleryItems } from '../lib/images';
 interface Props { type: string; context?: string; title: string; recKey?: string; contextMeta?: string }
 const { type, context, title, recKey, contextMeta } = Astro.props;
 const [img, ...more] = imagesFor(recKey);
 // A few more pictures under the title (after the main picture on phones); the rest are one click away on the credits page.
 const GALLERY = 3;
+const all = img ? [img, ...more] : [];
 ---
-<header class={`record-head${recKey ? ' has-figure' : ''}`}>
+<header class={`record-head${recKey ? ' has-figure' : ''}`} data-gallery={img ? '' : undefined}>
+  {img && <script type="application/json" data-gallery-items set:html={JSON.stringify(galleryItems(all)).replace(/</g, '\\u003c')} />}
   <div class="record-head-text">
   <p class="eyebrow"><span class="eyebrow-in"><span class="eyebrow-type">{type}</span>{context && <span class="eyebrow-ctx" data-pagefind-meta={contextMeta}>{context}</span>}</span></p>
   <h1>{title}</h1>
@@ -21,11 +23,13 @@ const GALLERY = 3;
       placeholder the width of those buttons holds their place until then, so nothing below jumps (CLS). */}
   {recKey && <div class="record-actions" data-record-key={recKey} data-pagefind-ignore><a class="action-link" href={`/community/discuss/?item=${encodeURIComponent(recKey)}`}>Discuss</a><a class="action-link" href={`/community/uploads/?item=${encodeURIComponent(recKey)}`}>Fan contributions</a></div>}
   </div>
-  {img ? <RecordFigure img={img} eager /> : recKey && <RecordArt col={recKey.split('/')[0]} type={type} title={title} />}
+  {img ? (
+    <RecordFigure img={img} eager view={0} />
+  ) : recKey && <RecordArt col={recKey.split('/')[0]} type={type} title={title} />}
   {more.length > 0 && (
     <section class="record-gallery" aria-label="More pictures">
-      {more.slice(0, GALLERY).map((m) => <RecordFigure img={m} size="thumb" />)}
-      {more.length > GALLERY && <p class="small record-gallery-more"><a href={`/credits/images/?for=${encodeURIComponent(recKey!)}`}>All {more.length + 1} pictures</a></p>}
+      {more.slice(0, GALLERY).map((m, i) => <RecordFigure img={m} size="thumb" view={i + 1} />)}
+      {more.length > GALLERY && <p class="small record-gallery-more"><button type="button" class="btn record-gallery-all" data-view="0" hidden>View all {all.length} pictures</button> <a href={`/credits/images/?for=${encodeURIComponent(recKey!)}`}>Credits for all {all.length}</a></p>}
     </section>
   )}
 </header>

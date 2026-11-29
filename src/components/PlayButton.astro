@@ -1,0 +1,8 @@
+---
+// Plays a podcast episode's audio in the page's audio bar (public/media-players.js). The file comes from the podcast's
+// own feed, which offers it for playback in any player (decision 0019); nothing is copied to this site.
+interface Props { audio: string; title: string; show?: string }
+const { audio, title, show } = Astro.props;
+let host = ''; try { host = new URL(audio).hostname.replace(/^www\./, ''); } catch {}
+---
+<button type="button" class="tz-play" data-audio={audio} data-title={title} data-show={show} data-note={`Plays from the podcast's own feed (${host}).`} aria-pressed="false" aria-label={`Play: ${title}${show ? `, ${show}` : ''}`}><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M7 5v14l12-7z" fill="currentColor" /></svg>Play</button>
