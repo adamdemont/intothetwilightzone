@@ -4,6 +4,7 @@
 // and age}} templates found and the dates they give, for a person to check. Input: scripts/research/wikipedia-dates.txt,
 // one "slug | Article title" per line. Runs on GitHub (.github/workflows/research.yml).
 import { readFile } from 'node:fs/promises';
+import { gzipSync } from 'node:zlib';
 
 const UA = 'IntoTheTwilightZone research (non-commercial fan site; batched read-only lookups)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -23,6 +24,7 @@ function dates(text) {
   const bd = text.match(/\|\s*birth_date\s*=([^\n]*)/), dd = text.match(/\|\s*death_date\s*=([^\n]*)/);
   return { ...out, birth_field: bd?.[1]?.trim().slice(0, 160), death_field: dd?.[1]?.trim().slice(0, 160) };
 }
+const all = [];
 for (let i = 0; i < list.length; i += 20) {
   const batch = list.slice(i, i + 20);
   await sleep(1500);
@@ -35,6 +37,11 @@ for (let i = 0; i < list.length; i += 20) {
     const page = (j.query?.pages ?? []).find((p) => p.title === t);
     const rev = page?.revisions?.[0];
     const text = rev?.slots?.main?.content ?? '';
-    console.log(JSON.stringify({ slug: b.slug, title: t, revid: rev?.revid, ...dates(text) }));
+    const o = { slug: b.slug, title: t, revid: rev?.revid, ...dates(text) };
+    all.push(o);
+    console.log(JSON.stringify(o));
   }
 }
+// The whole result once more as one gzipped, base64-encoded block (lines starting B64:), easy to copy out of the log.
+const blob = gzipSync(Buffer.from(JSON.stringify(all))).toString('base64');
+for (let i = 0; i < blob.length; i += 4000) console.log('B64:' + blob.slice(i, i + 4000));
