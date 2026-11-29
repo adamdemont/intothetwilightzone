@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — Design pass: home page, tables and record pages
+
+Visitors can now:
+- Jump straight to a section of a long episode, film or record page from the "On this page" bar under its facts
+  (Synopsis, How it ends, Legacy, Sources and the rest). It lists only the sections that page has.
+- See the seven groups on the home page as four over three, each with the same icon as the menu.
+- Read every column of a table at the same size: short columns such as Series or Official were set in the tiny grey
+  used for counts. On wide screens the title column has more room, so titles wrap less.
+- See all of a group's toggles on a phone (Organizations, People, Characters...): they wrap onto a second line instead
+  of running off the edge.
+- Read "Did you know" and other running lists at a comfortable line length on wide screens.
+
+**Known not to work yet:** the series pages keep their own section bar, which still scrolls sideways on phones.
+
 ## 2026-11-29 — Person pages rebuilt, and icons across the site
 
 Visitors can now:
