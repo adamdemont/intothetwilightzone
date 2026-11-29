@@ -20,6 +20,7 @@ Known not to work yet:
   frame from a film or episode, a cover, or showed someone else, and those were left out on purpose.
 - The picture credits page is long and slow to load on a phone.
 - No theme music plays yet: every upload of the Twilight Zone themes found so far is a fan's, so they stay links.
+
 ## 2026-11-29 — Design pass: home page, tables and record pages
 
 Visitors can now:
