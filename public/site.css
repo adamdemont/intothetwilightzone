@@ -399,6 +399,8 @@ table.gt th[aria-sort="ascending"] button::after { content: '↑'; opacity: 1; }
 table.gt th[aria-sort="descending"] button::after { content: '↓'; opacity: 1; }
 table.gt th button:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
 table.gt td:first-child { min-width: 14rem; }
+/* The title and its one-line reason carry the row: give them room, so they wrap less than the short columns beside them. */
+@media (min-width: 1100px) { table.gt td:first-child { min-width: 20rem; width: 30%; } }
 table.gt .cell-label { display: none; }
 /* Every cell after the title reads at one size and colour: narrow columns (.n) used the tiny muted count style. */
 table.gt td.n { font-size: inherit; color: var(--text-soft); }
