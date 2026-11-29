@@ -1,4 +1,6 @@
 ---
+import Icon from '../components/Icon.astro';
+import { VERB_ICON } from '../lib/verb-icons';
 import Base from '../layouts/Base.astro';
 import TodayPanel from '../components/fan/TodayPanel.astro';
 import { catalog, mediaLibrary } from '../lib/catalog';
@@ -113,7 +115,7 @@ const jsonld = {
   <div class="verb-grid">
     {verbs.map((v) => (
       <section class="verb-tile">
-        <h3><a href={v.href}>{v.title}</a> <span class="count-pill">{fmt(v.n)}</span></h3>
+        <h3><Icon name={VERB_ICON[v.slug] ?? 'compass'} class="verb-icon" /><a href={v.href}>{v.title}</a> <span class="count-pill">{fmt(v.n)}</span></h3>
         <p class="small muted">{v.blurb}</p>
         {v.cols.length > 0 && <ul>{(v.cols.length === 1 ? v.cols[0].subs : v.cols).slice(0, 8).map((c) => <li><a href={c.href}>{c.title}</a> {!("live" in c && c.live) && <span class="n">{fmt(c.n)}</span>}</li>)}</ul>}
       </section>
