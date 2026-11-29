@@ -3,6 +3,21 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — Person pages rebuilt, and icons across the site
+
+Visitors can now:
+- Read a person's page as one story: who they are, then their facts at a glance beside the text (born, died and age,
+  the years of their Twilight Zone work, how many works on each series, links to Wikipedia, IMDb and Wikidata where
+  known), then their credits grouped by where they happened: each Twilight Zone series, the 1983 film, Night
+  Gallery, other film and television, radio, print. Each work is one row with every role and character on it, so
+  nothing is listed twice.
+- See who a person worked with most often: the people who share at least two credits with them on this site.
+- Find their way by icon: the seven menu groups, Search and Menu, and the outside-link icons now use Font Awesome Free
+  icons, hosted on this site (decision 0020). Typefaces and icons are credited on About.
+
+**Known not to work yet:** pictures on person pages still repeat in "Media and content" (the media work is changing
+how pictures are shown); people with no record of their own show credits only.
+
 ## 2026-11-29 — Characters in Discover, and one row per site in Sources
 
 Visitors can now:
