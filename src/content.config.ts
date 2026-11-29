@@ -56,6 +56,11 @@ const mediaItem = z.preprocess((raw) => {
   // Who owns the rights, when it is not the creator: "CBS Studios", "Rod Serling Trust", "Associated Press".
   rights_holder: z.string().optional(),
   note: z.string().max(400).optional(),
+  // Plays on the page in the host's own player (decision 0019). Only for items whose uploader was checked: the
+  // rights holder's or an institution's own channel, the artist's own release, or a public-domain archive item.
+  embed: z.boolean().optional(),
+  // Who posted it on the host, as the host names them ("Ithaca College", "Rod Serling Memorial Foundation").
+  uploader: z.string().optional(),
 }));
 const media = z.array(mediaItem).default([]);
 const links = z.record(z.string(), z.string()).optional();

@@ -2,6 +2,7 @@
 import RecordPage from '../../components/RecordPage.astro';
 import { getCollection } from 'astro:content';
 import { podcastIndex } from '../../lib/podcast-episodes';
+import PlayButton from '../../components/PlayButton.astro';
 import { formatDate } from '../../lib/data';
 export async function getStaticPaths() {
   return (await getCollection('podcasts')).filter((r) => !r.data.duplicate_of).map((r) => ({ params: { id: r.id }, props: { entry: r } }));
@@ -27,7 +28,7 @@ const KIND: Record<string, string> = { podcast: 'A podcast about the show', segm
         {!feed && <span class="small muted"> No feed could be read; these are the episodes the record lists.</span>}
       </p>
       <ul class="plain">
-        {rows.slice(0, 5).map((r) => <li><a href={r.u}>{r.t}</a>{r.d && <span class="muted small"> · {formatDate(r.d)}</span>}{r.m.length > 0 && <span class="small"> · about {r.m.map((t, i) => <>{i > 0 && ', '}<a href={ix.targets[t].href}>{ix.targets[t].title}</a></>)}</span>}</li>)}
+        {rows.slice(0, 5).map((r) => <li><a href={r.u}>{r.t}</a>{r.a && <> <PlayButton audio={r.a} title={r.t} show={entry.data.title} /></>}{r.d && <span class="muted small"> · {formatDate(r.d)}</span>}{r.m.length > 0 && <span class="small"> · about {r.m.map((t, i) => <>{i > 0 && ', '}<a href={ix.targets[t].href}>{ix.targets[t].title}</a></>)}</span>}</li>)}
       </ul>
     </section>
   )}
