@@ -1,0 +1,32 @@
+name: Free media fetch
+
+# Runs only on the claude/media-fetch working branch (never merged): finds free pictures and checks embeddable
+# links where the network is open (scripts/media/fetch-free-media.mjs), and commits what it found to this branch
+# for a person to look at. A commit made by this job does not start the job again.
+on:
+  push:
+    branches: [claude/media-fetch]
+    paths: ['scripts/media/**', '.github/workflows/media-fetch.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/media/fetch-free-media.mjs media-incoming --embeds --images
+      - name: Commit what was found
+        run: |
+          git add media-incoming
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Free media fetch $(date -u +%FT%TZ)" || exit 0
+          git push origin HEAD:refs/heads/claude/media-fetch
