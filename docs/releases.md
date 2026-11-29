@@ -15,8 +15,8 @@ Visitors can now:
 - Play videos and audio that their rights holders offer for embedding, with a play button that loads the host's
   player only when pressed (decision 0019). The first ones are switched on in the next change.
 
-**Known not to work yet:** the Play buttons appear once the podcast feeds are next read (this change starts keeping
-each episode's audio address); podcasts whose feeds can't be read have no Play buttons.
+**Known not to work yet:** 169 of the 3,599 podcast episodes have no Play button, because their podcast's feed can't
+be read or lists no audio file; they still link to the episode's own page.
 ## 2026-11-29 — Characters in Discover, and one row per site in Sources
 
 Visitors can now:
