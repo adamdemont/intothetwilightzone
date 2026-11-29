@@ -139,7 +139,9 @@ if (args.includes('--embeds')) {
   for (const f of walk(content)) {
     const rec = parse(readFileSync(f, 'utf8')) ?? {};
     const key = f.slice(content.length + 1, -5);
-    for (const u of urlsIn(rec)) if (/youtube\.com\/watch|youtu\.be\/|vimeo\.com\/|open\.spotify\.com\/(track|album|episode|show|playlist)|soundcloud\.com\/|archive\.org\/details\//.test(u)) {
+    const ids = [];
+    const yt = rec.links?.youtube; if (typeof yt === 'string' && /^[\w-]{11}$/.test(yt)) ids.push(`https://www.youtube.com/watch?v=${yt}`);
+    for (const u of [...urlsIn(rec), ...ids]) if (/youtube\.com\/watch|youtu\.be\/|vimeo\.com\/|open\.spotify\.com\/(track|album|episode|show|playlist)|soundcloud\.com\/|archive\.org\/details\//.test(u)) {
       const e = found.get(u) ?? { url: u, records: [] }; e.records.push(key); found.set(u, e);
     }
   }

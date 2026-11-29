@@ -22,11 +22,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node scripts/media/fetch-free-media.mjs media-incoming --embeds --images
+      - run: node scripts/media/fetch-free-media.mjs media-incoming $(cat scripts/media/run-args.txt)
       - name: Commit what was found
         run: |
           git add media-incoming
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Free media fetch $(date -u +%FT%TZ)" || exit 0
+          git pull --rebase origin claude/media-fetch
           git push origin HEAD:refs/heads/claude/media-fetch
