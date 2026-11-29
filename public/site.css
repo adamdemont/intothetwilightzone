@@ -73,6 +73,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .wrap { max-width: var(--layout-page); margin: 0 auto; padding: 0 clamp(16px, 3vw, 32px); }
 main.wrap { padding-top: var(--space-5); padding-bottom: var(--space-8); min-height: 60vh; }
 main > p, main > ul, main > ol, main > dl, main > section > p, .prose p { max-width: var(--layout-measure); }
+/* Running lists in a section (Did you know, trivia) keep the reading measure too. */
+main > section > ul:not([class]), main > section > ol:not([class]) { max-width: var(--layout-measure); }
 section, [role="tabpanel"] { scroll-margin-top: 88px; }
 hr { border: 0; border-top: 1px solid var(--line); margin: var(--space-6) 0; }
 
@@ -399,7 +401,13 @@ table.gt th[aria-sort="ascending"] button::after { content: '↑'; opacity: 1; }
 table.gt th[aria-sort="descending"] button::after { content: '↓'; opacity: 1; }
 table.gt th button:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
 table.gt td:first-child { min-width: 14rem; }
+/* The title and its one-line reason carry the row: give them room, so they wrap less than the short columns beside them. */
+@media (min-width: 1100px) { table.gt td:first-child { min-width: 20rem; width: 30%; } }
 table.gt .cell-label { display: none; }
+/* Every cell after the title reads at one size and colour: narrow columns (.n) used the tiny muted count style. */
+table.gt td.n { font-size: inherit; color: var(--text-soft); }
+table.gt td:not(:first-child) { color: var(--text-soft); }
+table.gt td:first-child > a { font-weight: 500; }
 .gt-more { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 .gt-more [hidden] { display: none; } /* .btn sets display, which would otherwise show "Show all 30" on a 30-row table */
 .gt-filters .gt-reset { align-self: end; }
@@ -437,6 +445,13 @@ table.gt .cell-label { display: none; }
 .verb-tile { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-5); display: flex; flex-direction: column; }
 .verb-tile:hover { border-color: var(--line-strong); }
 .verb-tile h3 { margin: 0 0 var(--space-1); font-size: var(--step-2); display: flex; align-items: baseline; gap: var(--space-3); }
+.verb-tile h3 .verb-icon { width: .8em; height: .8em; color: var(--brass-soft); align-self: center; margin-right: calc(var(--space-1) * -1); }
+/* Seven groups balance as four over three on wide screens, not three, three and an orphan. */
+@media (min-width: 1100px) {
+  .verb-grid { grid-template-columns: repeat(12, 1fr); }
+  .verb-tile { grid-column: span 3; }
+  .verb-tile:nth-child(n+5) { grid-column: span 4; }
+}
 .verb-tile h3 a { color: var(--text); text-decoration: none; }
 .verb-tile h3 a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
 .verb-tile h3 a:hover { color: var(--brass); }
@@ -549,6 +564,7 @@ table.gt .cell-label { display: none; }
   table.lib td:first-child { font-size: var(--step-0); }
   table.gt td:first-child { min-width: 0; }
   table.gt .cell-label { display: inline; color: var(--muted); }
+  table.gt td:not(:first-child) { font-size: var(--step--1); }
   table.gt td.n { display: inline-block; margin-right: var(--space-4); }
   table.gt td.n:empty { display: none; }
   /* The filters fold behind one button on phones, so the table starts near the top. */
@@ -750,6 +766,10 @@ ol.rank li { padding: 4px 0; border-bottom: 1px solid var(--line); }
 .page-tabs ul { display: flex; gap: var(--space-4); list-style: none; margin: 0; padding: var(--space-2) 0; overflow-x: auto; white-space: nowrap; scrollbar-width: thin; }
 .page-tabs a { text-decoration: none; color: var(--text-soft); font-weight: 500; }
 .page-tabs a:hover { color: var(--text); text-decoration: underline; }
+/* The bar wraps rather than hiding sections past the edge. */
+.page-tabs ul { flex-wrap: wrap; white-space: normal; row-gap: 2px; overflow: visible; }
+.page-tabs li { margin: 0; padding: 0; }
+.page-tabs a { display: inline-block; padding: 4px 0; }
 .people-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-5); }
 .people-tally { margin: var(--space-2) 0; padding: 0; list-style: none; }
 .people-tally li { padding: 3px 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: var(--space-2); }
@@ -828,12 +848,17 @@ html[data-cat-tab="fans"] :is(#real-people, #characters) { display: none; }
 .sub-toggles a:hover { color: var(--text); }
 .sub-toggles a[aria-current="page"] { color: var(--brass); border-bottom-color: var(--brass); }
 .gt-export { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); align-items: center; margin: 0 0 var(--space-3); }
-@media (max-width: 900px) {
+/* Tablets scroll the group's toggles sideways; on phones they wrap instead, so none is hidden past the edge. */
+@media (max-width: 900px) and (min-width: 641px) {
   .toggles { margin-right: calc(-1 * var(--space-4)); }
   .toggles ul { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; padding-right: 40px; }
   .toggles ul::-webkit-scrollbar { display: none; }
   .toggles li { scroll-snap-align: start; }
   .toggles::after { content: ''; position: absolute; top: 0; right: 0; bottom: 0; width: 40px; pointer-events: none; background: linear-gradient(to right, transparent, var(--bg)); }
+}
+@media (max-width: 640px) {
+  .toggles ul { gap: 6px; }
+  .toggles a { min-height: 40px; padding: 6px 12px; gap: 6px; }
 }
 @media (prefers-reduced-motion: reduce) { #toggle-panel[aria-busy="true"] { transition: none; } }
 /* Table chips (Play, Collect, Legacy), Surprise me, and the My Zone buttons on rows. */

@@ -14,6 +14,21 @@ Visitors can now:
 
 **Known not to work yet:** nothing new.
 
+## 2026-11-29 — Design pass: home page, tables and record pages
+
+Visitors can now:
+- Jump straight to a section of a long episode, film or record page from the "On this page" bar under its facts
+  (Synopsis, How it ends, Legacy, Sources and the rest). It lists only the sections that page has. The series
+  pages' section bar now wraps the same way instead of scrolling sideways.
+- See the seven groups on the home page as four over three, each with the same icon as the menu.
+- Read every column of a table at the same size: short columns such as Series or Official were set in the tiny grey
+  used for counts. On wide screens the title column has more room, so titles wrap less.
+- See all of a group's toggles on a phone (Organizations, People, Characters...): they wrap onto a second line instead
+  of running off the edge.
+- Read "Did you know" and other running lists at a comfortable line length on wide screens.
+
+**Known not to work yet:** person pages use their own "On this page" list in the facts panel, not the bar.
+
 ## 2026-11-29 — Picture viewer, play buttons and podcast audio
 
 Visitors can now:
@@ -28,6 +43,7 @@ Visitors can now:
 
 **Known not to work yet:** 169 of the 3,599 podcast episodes have no Play button, because their podcast's feed can't
 be read or lists no audio file; they still link to the episode's own page.
+
 ## 2026-11-29 — Person pages rebuilt, and icons across the site
 
 Visitors can now:

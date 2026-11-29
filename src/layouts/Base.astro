@@ -26,8 +26,7 @@ const OLD_THEMES: Record<string, string> = { original: '1959', neon: '1985', ste
 import { UTILITY_LINKS, FOOTER_COLUMNS, FOOTER_LINKS } from '../lib/site-links';
 import AccountSlot from '../components/AccountSlot.astro';
 import Icon from '../components/Icon.astro';
-// Each menu group's icon (decision 0020): what the group holds, drawn from Font Awesome Free.
-const VERB_ICON: Record<string, string> = { discover: 'compass', view: 'tv', listen: 'headphones', read: 'book-open', play: 'gamepad', collect: 'box-open', legacy: 'hourglass-half' };
+import { VERB_ICON } from '../lib/verb-icons';
 const nav = UTILITY_LINKS;
 // Record pages belong to a verb too, so its tab is marked while you read one.
 const RECORD_VERB: Record<string, string> = { series: 'view', episodes: 'view', films: 'view', '1959series': 'view', '1985series': 'view', '2002series': 'view', '2019series': 'view', songs: 'listen', books: 'read', comics: 'read', magazines: 'read', essays: 'read', characters: 'discover', merchandise: 'collect' };
