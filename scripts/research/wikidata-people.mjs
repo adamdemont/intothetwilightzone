@@ -31,9 +31,17 @@ const people = [];
 for (const f of (await readdir(dir)).filter((f) => f.endsWith('.yaml'))) {
   const d = yaml.parse(await readFile(`${dir}/${f}`, 'utf8'));
   const urls = [d.links?.wikipedia, ...(d.sources ?? []).map((s) => s.url)].filter(Boolean);
-  const wp = urls.find((u) => /^https?:\/\/en\.wikipedia\.org\/wiki\//.test(u));
-  if (!wp) continue;
-  const title = decodeURIComponent(wp.replace(/^https?:\/\/en\.wikipedia\.org\/wiki\//, '').replace(/[#?].*$/, '')).replace(/_/g, ' ');
+  // A record may cite several articles (the person's, an episode's, a film's): take the one named for the person, by
+  // their name or their surname, and skip the record when none is.
+  const fold = (x) => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const titles = urls.filter((u) => /^https?:\/\/en\.wikipedia\.org\/wiki\//.test(u))
+    .map((u) => { try { return decodeURIComponent(u.replace(/^https?:\/\/en\.wikipedia\.org\/wiki\//, '').replace(/[#?].*$/, '')).replace(/_/g, ' '); } catch { return ''; } })
+    .filter(Boolean);
+  const bare = (t) => fold(t.replace(/\s*\([^)]*\)\s*$/, ''));
+  const names = [d.name, ...(d.aka ?? [])].map(fold);
+  const surname = fold(d.name).split(' ').filter((w) => !/^(jr|sr|ii|iii)$/.test(w)).pop();
+  const title = titles.find((t) => names.includes(bare(t))) ?? titles.find((t) => surname && bare(t).split(' ').includes(surname) && !/ (film|episode|series|tv series|novel|album|song)\)?$/.test(fold(t)));
+  if (!title) continue;
   people.push({ slug: f.replace(/\.yaml$/, ''), name: d.name, title });
 }
 console.error(`${people.length} people cite an English Wikipedia article`);
