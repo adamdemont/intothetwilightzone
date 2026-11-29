@@ -90,17 +90,26 @@ for (let i = 0; i < ids.length; i += 50) {
     if (admin) adminIds.add(admin);
   }
 }
-const extra = [...new Set([...countryIds, ...adminIds])];
-const labels = {};
-for (let i = 0; i < extra.length; i += 50) {
-  const j = await api({ action: 'wbgetentities', ids: extra.slice(i, i + 50).join('|'), props: 'labels|claims', languages: 'en' });
-  for (const [id, e] of Object.entries(j.entities ?? {})) labels[id] = { label: e.labels?.en?.value, isState: (e.claims?.P31 ?? []).some((x) => ['Q35657', 'Q107390'].includes(item(x))) };
+// For "City, State": climb "located in" (P131) up to four levels until a US state or other first-level division.
+const STATE = ['Q35657', 'Q107390', 'Q10864048', 'Q11828004', 'Q1221156'];
+const ents = {};
+const fetchIds = async (list) => {
+  const need = [...new Set(list)].filter((id) => id && !ents[id]);
+  for (let i = 0; i < need.length; i += 50) {
+    const j = await api({ action: 'wbgetentities', ids: need.slice(i, i + 50).join('|'), props: 'labels|claims', languages: 'en' });
+    for (const [id, e] of Object.entries(j.entities ?? {})) ents[id] = { label: e.labels?.en?.value, p131: item(best(e.claims, 'P131')), isState: (e.claims?.P31 ?? []).some((x) => STATE.includes(item(x))) };
+  }
+};
+await fetchIds([...countryIds, ...adminIds]);
+const cursor = new Map(Object.entries(places).map(([id, p]) => [id, p.admin]));
+for (let level = 0; level < 4; level++) {
+  await fetchIds([...cursor.values()]);
+  for (const [id, a] of cursor) {
+    if (!a || places[id].state) { cursor.delete(id); continue; }
+    if (ents[a]?.isState) { places[id].state = ents[a].label; cursor.delete(id); } else cursor.set(id, ents[a]?.p131);
+  }
 }
-for (const p of Object.values(places)) {
-  p.countryLabel = labels[p.country]?.label;
-  p.adminLabel = labels[p.admin]?.label;
-  p.adminIsState = labels[p.admin]?.isState;
-}
+for (const p of Object.values(places)) { p.countryLabel = ents[p.country]?.label; p.adminLabel = ents[p.admin]?.label; }
 console.error(`${out.filter((o) => o.qid).length} matched, ${out.filter((o) => o.missing).length} not found`);
 const blob = gzipSync(Buffer.from(JSON.stringify({ people: out, places }))).toString('base64');
 for (let i = 0; i < blob.length; i += 4000) console.log('B64:' + blob.slice(i, i + 4000));
