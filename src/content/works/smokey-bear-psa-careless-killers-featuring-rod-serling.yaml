@@ -23,6 +23,8 @@ media:
 - type: video
   title: YouTube copy linked by Open Culture
   url: https://youtu.be/QykWmqrLcPI
+  embed: true
+  uploader: "Smokey Bear"
   host: YouTube
   rights: link-only
 sources:

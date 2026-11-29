@@ -765,6 +765,8 @@ media:
 - type: "video"
   title: "Tone Travelers – Twilight Zone"
   url: "https://youtu.be/WrmMlV_dbSM"
+  embed: true
+  uploader: "TONE TRAVELERS - Topic"
   host: "YouTube"
   date: "2023-10-22"
   rights: "link-only"
@@ -779,6 +781,8 @@ media:
 - type: "video"
   title: "Stephen Colbert's Twilight Zone Tribute Volume 2"
   url: "https://youtu.be/7w797Aj4uZM"
+  embed: true
+  uploader: "The Late Show with Stephen Colbert"
   host: "YouTube"
   date: "2024-02-04"
   rights: "link-only"
