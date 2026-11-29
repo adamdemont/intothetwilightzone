@@ -3,6 +3,14 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — GitHub links follow the new account name
+
+Visitors can now:
+- Use the "open an issue on GitHub" link on About and the contribute links, which point straight to
+  github.com/adamdemont/intothetwilightzone after the GitHub account was renamed from fortechsupport.
+
+**Known not to work yet:** nothing new; the old addresses still redirect while nobody else claims the old name.
+
 ## 2026-11-28 — Wikipedia citations and show names in titles
 
 Visitors can now:
