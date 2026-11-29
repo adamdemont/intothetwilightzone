@@ -55,12 +55,12 @@ song or clip plays only in the player its rights holder or a public archive offe
   Franken, Sturla Gunnarsson, Terry Becker, Wood Harris), doubtful identity (Buck Houghton), a broken file, a doubtful
   license (Virna Lisi, "1960s?") and one suggestive set photo. Two-person press photos are kept with the alt text
   naming who is where.
-- Step 2 result (2026-11-29): of 59 player-ready links checked on GitHub, 14 play on the page: Comedy Central's Key &
+- Step 2 result (2026-11-29): of 79 player-ready links checked on GitHub, 20 play on the page: Comedy Central's Key &
   Peele sketch, the Late Show's "Just the Twists", the Smokey Bear channel's 1968 Serling PSA, the UCLA Drasnin
   Communication Archive's two Serling talks (1966, 1971), Cal State Fullerton's 1969 lecture recording, the University
   of Mary Washington's Great Lives 2025 talk, Jonathan Napolitano's own film The Carousel, Tone Travelers' official
-  release, three songs from the artists' own Spotify releases and the Planet 8 podcast's own upload. Left as links: fan
-  re-uploads of commercials, interviews and clips (uploader not the rights holder), the "Hitchhiker" mash-up (made from
+  release, three songs from the artists' own Spotify releases, six official videos from the artists' or labels' own channels (2 Unlimited, 311, Ministry, Rage, Rockwell, Rush) and the Planet 8 podcast's own upload. These items' rights now read "licensed" (posted by the rights holder or keeper). Left as links: fan
+  re-uploads of commercials, interviews and clips, and every fan upload of a Twilight Zone theme (no official theme upload was found) (uploader not the rights holder), the "Hitchhiker" mash-up (made from
   other footage, maker not stated), magazine scans and an emulated video game on the Internet Archive, and the Library
   of Congress lecture copy on the Internet Archive (uploaded by a member, not the Library).
 - Public-domain reasons are written in plain words from the Commons license tags (for example "Published in the US
