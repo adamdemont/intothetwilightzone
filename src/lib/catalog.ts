@@ -1,6 +1,7 @@
 // Builds the site catalogue: every record (and a few derived entries such as home-media releases
 // and production-history events) placed into the taxonomy in src/lib/taxonomy.mjs, as list items
 // ready for the category and subcategory landing pages.
+import { embedFor, type Embed } from './embeds';
 import { allImages } from './images';
 import { getCollection } from 'astro:content';
 import { allEpisodes, allPeople, episodeNumber, splitCredit, CONNECTION_LABELS, CONFIDENCE_LABELS } from './data';
@@ -48,6 +49,7 @@ export interface LibItem {
   on: { key: string; title: string; href?: string }[]; // record pages it appears on
   cats: { slug: string; title: string; href: string }[]; // category and subcategory pages it appears on
   recordKey?: string; // for content records, the record itself
+  embed?: Embed; uploader?: string; // a player the rights holder offers (src/lib/embeds.ts)
 }
 export interface Org { slug: string; name: string; aka: string[]; kind: string; official: boolean; record?: any; links: OrgLink[]; href: string }
 export interface SubInfo { slug: string; title: string; blurb: string; intro?: string; connection?: string; isNew?: boolean; keepEmpty?: boolean; order?: 'az' | 'chrono'; side?: 'official' | 'unofficial' | 'neither'; groups?: string[]; orderNote?: string; splitLabels?: [string, string]; entries: Entry[] }
@@ -260,7 +262,7 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
     let it = library.get(id);
     if (!it) {
       const local = m.file && (m.rights === 'public-domain' || m.rights === 'cc') ? `/${String(m.file).replace(/^\/?(public\/)?/, '')}` : undefined;
-      it = { id, type: libraryType(m), typeLabel: TYPE_LABEL[libraryType(m)], subtype: m.subtype, title: m.title, href: local ?? m.url, external: !local, host: m.host, date: m.date, creator: m.creator, rights_holder: m.rights_holder, rights: m.rights ?? 'link-only', note: m.note, on: [], cats: [] };
+      it = { id, type: libraryType(m), typeLabel: TYPE_LABEL[libraryType(m)], subtype: m.subtype, title: m.title, href: local ?? m.url, external: !local, host: m.host, date: m.date, creator: m.creator, rights_holder: m.rights_holder, rights: m.rights ?? 'link-only', note: m.note, on: [], cats: [], ...(m.embed ? { embed: embedFor(m.url, libraryType(m)), uploader: m.uploader } : {}) };
       library.set(id, it);
     }
     if (!it.on.some((x) => x.key === on.key)) it.on.push(on);

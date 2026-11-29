@@ -6,6 +6,7 @@ import Base from '../../layouts/Base.astro';
 import { podcastIndex, SERIES_NAMES } from '../../lib/podcast-episodes';
 import { formatDate } from '../../lib/data';
 import { sortKey } from '../../lib/taxonomy.mjs';
+import PlayButton from '../../components/PlayButton.astro';
 
 const ix = await podcastIndex();
 const PAGE = 50;
@@ -53,7 +54,7 @@ const n = (x: number) => x.toLocaleString('en-US');
           const p = ix.podcasts[r.p];
           return (
             <tr>
-              <td><a href={r.u}>{r.t}</a></td>
+              <td><a href={r.u}>{r.t}</a>{r.a && <> <PlayButton audio={r.a} title={r.t} show={p.title} /></>}</td>
               <td class="small"><a href={p.href}>{p.title}</a></td>
               <td class="small nowrap">{r.d && formatDate(r.d)}</td>
               <td class="small nowrap">{len(r.s)}</td>
@@ -81,7 +82,7 @@ const n = (x: number) => x.toLocaleString('en-US');
         const P = data.podcasts, S = data.shows;
         const pid = P.map((p) => p[1].split('/').filter(Boolean).pop());
         const showKey = S.map((s) => s[3]);
-        const rows = data.rows.map(([p, t, d, s, u, x, m]) => ({ p, t, d, s, u, x, m, text: `${t} ${m.map((i) => S[i][0]).join(' ')}`.toLowerCase(), pk: key(P[p][0]), tk: key(t), sk: m.length ? key(S[m[0]][0]) : '~' }));
+        const rows = data.rows.map(([p, t, d, s, u, x, m, a]) => ({ p, t, d, s, u, x, m, a, text: `${t} ${m.map((i) => S[i][0]).join(' ')}`.toLowerCase(), pk: key(P[p][0]), tk: key(t), sk: m.length ? key(S[m[0]][0]) : '~' }));
         const ctl = { q: $('pe-q'), podcast: $('pe-p'), series: $('pe-s'), ep: $('pe-e'), year: $('pe-y'), sort: $('pe-o') };
         const qs = new URLSearchParams(location.search);
         for (const [k, el] of Object.entries(ctl)) if (qs.get(k)) el.value = qs.get(k);
@@ -100,7 +101,7 @@ const n = (x: number) => x.toLocaleString('en-US');
           list.sort(SORTS[ctl.sort.value] || SORTS.new);
           const pages = Math.max(1, Math.ceil(list.length / PAGE));
           page = Math.min(page, pages);
-          tbody.innerHTML = list.slice((page - 1) * PAGE, page * PAGE).map((r) => `<tr><td><a href="${esc(r.u)}"${r.x ? ' target="_blank" rel="noopener"' : ''}>${esc(r.t)}</a></td><td class="small"><a href="${esc(P[r.p][1])}">${esc(P[r.p][0])}</a>${P[r.p][3] === 'unavailable' ? ' <span class="muted">(feed no longer available)</span>' : ''}</td><td class="small nowrap">${date(r.d)}</td><td class="small nowrap">${len(r.s)}</td><td class="small">${r.m.map((i) => `<a href="${esc(S[i][2])}">${esc(S[i][0])}</a>`).join(' · ')}</td></tr>`).join('')
+          tbody.innerHTML = list.slice((page - 1) * PAGE, page * PAGE).map((r) => `<tr><td><a href="${esc(r.u)}"${r.x ? ' target="_blank" rel="noopener"' : ''}>${esc(r.t)}</a>${r.a ? ` <button type="button" class="tz-play" data-audio="${esc(r.a)}" data-title="${esc(r.t)}" data-show="${esc(P[r.p][0])}" aria-pressed="false" aria-label="Play: ${esc(r.t)}, ${esc(P[r.p][0])}"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M7 5v14l12-7z" fill="currentColor"/></svg>Play</button>` : ''}</td><td class="small"><a href="${esc(P[r.p][1])}">${esc(P[r.p][0])}</a>${P[r.p][3] === 'unavailable' ? ' <span class="muted">(feed no longer available)</span>' : ''}</td><td class="small nowrap">${date(r.d)}</td><td class="small nowrap">${len(r.s)}</td><td class="small">${r.m.map((i) => `<a href="${esc(S[i][2])}">${esc(S[i][0])}</a>`).join(' · ')}</td></tr>`).join('')
             || '<tr><td colspan="5" class="muted">No episodes match. Try fewer words or another filter.</td></tr>';
           $('pe-count').textContent = `${list.length.toLocaleString('en-US')} of ${rows.length.toLocaleString('en-US')} episodes${pages > 1 ? `, page ${page} of ${pages}` : ''}`;
           pager.innerHTML = pages > 1 ? `<button type="button" data-go="${page - 1}"${page === 1 ? ' disabled' : ''}>Previous page</button><span class="small muted">Page ${page} of ${pages}</span><button type="button" data-go="${page + 1}"${page === pages ? ' disabled' : ''}>Next page</button>` : '';

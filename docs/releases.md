@@ -3,6 +3,21 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — Picture viewer, play buttons and podcast audio
+
+Visitors can now:
+- Press any picture on a record page to open it large, move through all of that page's pictures with the arrows (or
+  the arrow keys, or a swipe on a phone), zoom in and out with the buttons (or + and -, 0 to fit), and read each
+  picture's full credit underneath. Pages with more than four pictures get a "View all" button.
+- Play a podcast episode right on the page: Play buttons on each podcast's page, in the podcast episode table and on
+  each Twilight Zone episode's "Podcasts" line open a player bar at the bottom of the screen. The audio streams from
+  the podcast's own feed.
+- Play videos and audio that their rights holders offer for embedding, with a play button that loads the host's
+  player only when pressed (decision 0019). The first ones are switched on in the next change.
+
+**Known not to work yet:** the Play buttons appear once the podcast feeds are next read (this change starts keeping
+each episode's audio address); podcasts whose feeds can't be read have no Play buttons.
+
 ## 2026-11-29 — GitHub links follow the new account name
 
 Visitors can now:
