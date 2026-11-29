@@ -105,6 +105,7 @@ const watch = WATCHABLE.has(d.kind) && !(d.tags ?? []).includes('radio-only') &&
     {d.composer.length > 0 && <><dt>Music by</dt><dd>{d.composer.map((n, i) => <>{i > 0 && ', '}<a href={personUrl(n)}>{n}</a></>)}</dd></>}
     {songs.length > 0 && <><dt>Song</dt><dd>{songs.map((s, i) => <>{i > 0 && ', '}<a href={`/songs/${s.id}/`}>{s.data.title}</a>{s.data.artist && ` by ${s.data.artist}`}</>)}</dd></>}
   </dl>
+  <nav class="page-tabs" aria-label="On this page" data-pagefind-ignore data-auto-contents><ul></ul></nav>
   {d.segments.length > 0 && (
     <section>
       <h2>{d.kind === 'stage' ? 'Stories it adapts' : 'Segments'}</h2>
