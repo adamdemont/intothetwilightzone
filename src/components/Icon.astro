@@ -1,0 +1,15 @@
+---
+// One Font Awesome Free icon, drawn inline in the current text colour (decision 0019). Decorative by default
+// (aria-hidden), because every icon on this site sits beside words that say the same thing; pass `label` only for
+// an icon that stands alone, and it becomes the icon's accessible name.
+//   <Icon name="tv" />   <Icon name="regular/heart" class="big" />   <Icon name="xmark" label="Close" />
+// The set lives in scripts/build-icons.mjs; `npm run icons` regenerates src/lib/icons.generated.ts.
+import { ICONS } from '../lib/icons.generated';
+interface Props { name: string; label?: string; class?: string }
+const { name, label, class: cls } = Astro.props;
+const icon = ICONS[name];
+if (!icon) throw new Error(`Unknown icon "${name}": add it to scripts/build-icons.mjs and run npm run icons`);
+const [w, h, d] = icon;
+---
+<svg class:list={['icon', cls]} viewBox={`0 0 ${w} ${h}`} width="1em" height="1em" fill="currentColor" focusable="false"
+  {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': 'true' })}><path d={d} /></svg>
