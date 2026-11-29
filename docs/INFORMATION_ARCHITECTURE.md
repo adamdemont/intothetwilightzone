@@ -23,7 +23,7 @@ each listing its items in his numbered order. Subcategories inside a category ar
 
 | Group | What the visitor does | Items, in Adam's order | Records* |
 |---|---|---|---:|
-| **Discover** | Looks up who and what everything links to | Toggles: Organizations, People (real people, characters and fans in one table), Places (real places and settings), Events, Sources (Feeds and Posts) | 4,179 |
+| **Discover** | Looks up who and what everything links to | Toggles: Organizations, People (real people and fans), Characters (Adam, 2026-11-29), Places (real places and settings), Events, Sources (Feeds and Posts; one row per site, 2026-11-29) | 4,179 |
 | **View** | Watches or looks at it | Toggles: Television, Movies, Stage, Artwork | 1,145 |
 | **Listen** | Listens to it | Toggles: Music, Radio, Podcasts, Lectures | 564 |
 | **Read** | Reads it | Toggles: Articles, Books, Comics, Essays, Magazines, Scripts, Short stories | 756 |
