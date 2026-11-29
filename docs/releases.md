@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — 784 more credited pictures
+
+Visitors can now:
+- See a picture on 784 more pages: 778 people (actors, writers, directors and crew) and 6 organizations
+  that had none. Each opens in the picture viewer and names its photographer or publisher, its license and its
+  Wikimedia Commons page; all are listed on the picture credits page.
+
+Known not to work yet:
+- Many people still have no picture: their Wikipedia article has no freely licensed lead photo, or the only one was a
+  frame from a film or episode, a cover, or showed someone else, and those were left out on purpose.
+- The picture credits page is long and slow to load on a phone.
+
 ## 2026-11-29 — Picture viewer, play buttons and podcast audio
 
 Visitors can now:
