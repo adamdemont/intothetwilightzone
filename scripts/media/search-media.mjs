@@ -156,3 +156,28 @@ if (args.includes('--commons')) {
   writeFileSync(join(out, 'commons-candidates.json'), JSON.stringify(cands, null, 1));
   console.error(`${cands.length} candidates for ${new Set(cands.map((c) => c.key)).size} records`);
 }
+
+if (args.includes('--describe')) {
+  // For each YouTube id in scripts/media/youtube-ids.txt: the watch page's own details (uploader, channel, publish
+  // date, description, whether the uploader allows embedding), for crediting the uploader and the label.
+  const ids = readFileSync(join(repo, 'scripts/media/youtube-ids.txt'), 'utf8').split(/\s+/).filter((s) => /^[\w-]{11}$/.test(s));
+  const res = [];
+  for (const id of ids) {
+    const r = await get(`https://www.youtube.com/watch?v=${id}&hl=en&gl=US`, { type: 'text', headers: { 'Accept-Language': 'en-US,en;q=0.9', Cookie: 'CONSENT=YES+1' } });
+    const m = r.body?.match(/var ytInitialPlayerResponse = (\{.*?\});(?:var|<\/script>)/s);
+    let o = { id, status: r.status };
+    if (m) {
+      try {
+        const p = JSON.parse(m[1]);
+        const v = p.videoDetails ?? {}, mf = p.microformat?.playerMicroformatRenderer ?? {};
+        o = { ...o, title: v.title, author: v.author, channelId: v.channelId, seconds: Number(v.lengthSeconds), description: (v.shortDescription ?? '').slice(0, 1200),
+          publishDate: mf.publishDate, uploadDate: mf.uploadDate, ownerProfileUrl: mf.ownerProfileUrl, category: mf.category,
+          embeddable: p.playabilityStatus?.playableInEmbed, playable: p.playabilityStatus?.status };
+      } catch (e) { o.error = String(e).slice(0, 200); }
+    }
+    res.push(o);
+    await sleep(1200);
+  }
+  writeFileSync(join(out, 'youtube-details.json'), JSON.stringify(res, null, 1));
+  console.error(`described ${res.length}`);
+}
