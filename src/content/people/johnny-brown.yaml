@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1937-06-11'
 died: '2022-03-02'
+born_place: "St. Petersburg, Florida"
+died_place: "Los Angeles, California"
 bio: >-
   Johnny Brown appeared with Richard Deacon in "How to Cure the Common Vampire" (1973), one of the last Night Gallery
   blackout sketches. He was a regular on Rowan & Martin's Laugh-In and played the building superintendent Nathan
   Bookman on Good Times.
 relevance: related
+ids:
+  wikidata: Q3182864
+  imdb: nm0113900
 sources:
 - title: Johnny Brown (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Johnny_Brown_(actor)
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Johnny Brown (actor)"
+  url: https://www.wikidata.org/wiki/Q3182864
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

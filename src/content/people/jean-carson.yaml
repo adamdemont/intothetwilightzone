@@ -1,6 +1,8 @@
 name: Jean Carson
-born: '1923-12-28'
+born: '1923-02-28'
 died: '2005-11-02'
+born_place: "Charleston, West Virginia"
+died_place: "Palm Springs, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   of the future, in "A Most Unusual Camera" (1960). She was one of the "fun girls" from Mount Pilot on The Andy
   Griffith Show and co-starred on Broadway and in early TV comedy.
 relevance: core
+ids:
+  wikidata: Q6170380
+  imdb: nm0141255
 sources:
 - title: Jean Carson - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_Carson
+- title: "Wikidata: Jean Carson"
+  url: https://www.wikidata.org/wiki/Q6170380
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1923-12-28 to 1923-02-28: Wikidata and the Wikipedia article (revision 1354441284) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

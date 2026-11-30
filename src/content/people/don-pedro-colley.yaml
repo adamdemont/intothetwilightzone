@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1938-08-30'
 died: '2017-10-11'
+born_place: "Klamath Falls, Oregon"
+died_place: "Klamath Falls, Oregon"
 bio: >-
   Don Pedro Colley appeared with Forrest Tucker in "Dr. Stringfellow's Rejuvenator" (1971), Rod Serling's Night
   Gallery segment about a frontier patent-medicine man. He played Ongaro in Beneath the Planet of the Apes, appeared
   in George Lucas's THX 1138, and was Sheriff Little on The Dukes of Hazzard.
 relevance: related
+ids:
+  wikidata: Q1239413
+  imdb: nm0171824
 sources:
 - title: Don Pedro Colley - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Pedro_Colley
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Don Pedro Colley"
+  url: https://www.wikidata.org/wiki/Q1239413
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

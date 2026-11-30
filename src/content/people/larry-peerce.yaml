@@ -1,5 +1,6 @@
 name: Larry Peerce
 born: '1930-04-19'
+born_place: "The Bronx, New York"
 roles:
 - director
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   on to direct One Potato, Two Potato, The Incident, Goodbye, Columbus and The Other Side of the Mountain; he is
   the son of opera tenor Jan Peerce.
 relevance: related
+ids:
+  wikidata: Q2309487
+  imdb: nm0670282
 sources:
 - title: Larry Peerce - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Peerce
+- title: "Wikidata: Larry Peerce"
+  url: https://www.wikidata.org/wiki/Q2309487
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

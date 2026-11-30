@@ -1,15 +1,24 @@
 name: Dina Merrill
 born: '1923-12-29'
 died: '2017-05-22'
+born_place: "New York City, New York"
+died_place: "East Hampton, New York"
 roles:
 - actor
 bio: >-
   Dina Merrill starred in "Hatred unto Death" (1973), a late Night Gallery segment about a couple hunted by a gorilla
   in Africa. An heiress to the Post cereal fortune, she appeared in Butterfield 8, Operation Petticoat and The Player.
 relevance: related
+ids:
+  wikidata: Q51703
+  imdb: nm0581277
 sources:
 - title: Dina Merrill - Wikipedia
   url: https://en.wikipedia.org/wiki/Dina_Merrill
+- title: "Wikidata: Dina Merrill"
+  url: https://www.wikidata.org/wiki/Q51703
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

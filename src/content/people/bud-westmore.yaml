@@ -12,10 +12,15 @@ tz_credits:
   ref: films/night-gallery-pilot
 born: '1918'
 died: '1973'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Bud Westmore headed makeup on Night Gallery and its 1969 pilot as chief of Universal's makeup department, which
   created the series' many ghouls and monsters. A member of the Westmore makeup dynasty, he ran Universal's department
   from 1946 to 1970, overseeing the Creature from the Black Lagoon and the makeup for Spartacus. He died in 1973.
+ids:
+  wikidata: Q4983974
+  imdb: nm0922863
 sources:
 - title: 'Wikipedia: Bud Westmore'
   url: https://en.wikipedia.org/wiki/Bud_Westmore
@@ -23,6 +28,10 @@ sources:
   url: https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/
 - title: 'Sci-Fi-Movies: Night Gallery (1969 pilot) credits'
   url: https://www.scifi-movies.com/en/credits/0000775/night-gallery-1969/
+- title: "Wikidata: Bud Westmore"
+  url: https://www.wikidata.org/wiki/Q4983974
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: related
 last_verified: '2026-11-20'

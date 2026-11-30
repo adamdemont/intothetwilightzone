@@ -1,6 +1,8 @@
 name: Ellen Corby
 born: '1911-06-03'
 died: '1999-04-14'
+born_place: "Racine, Wisconsin"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   and the trunk its late owner wants left alone. She won three Emmy Awards as Grandma Esther Walton on The Waltons,
   Earl Hamner Jr.'s series, and was nominated for an Academy Award for I Remember Mama (1948).
 relevance: related
+ids:
+  wikidata: Q368794
+  imdb: nm0179289
 sources:
 - title: Ellen Corby - Wikipedia
   url: https://en.wikipedia.org/wiki/Ellen_Corby
+- title: "Wikidata: Ellen Corby"
+  url: https://www.wikidata.org/wiki/Q368794
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

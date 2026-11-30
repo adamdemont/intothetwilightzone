@@ -8,6 +8,8 @@ tz_credits:
   ref: 1959/the-sixteen-millimeter-shrine
 born: '1897-10-06'
 died: '1972-01-24'
+born_place: "New York City, New York"
+died_place: "Encino, California"
 bio: >-
   Jerome Cowan played Jerry Hearndan, the old leading man whom Ida Lupino's faded star Barbara Jean Trenton invites
   over in "The Sixteen-Millimeter Shrine," only to find a balding businessman instead of her screen partner. A Broadway
@@ -15,6 +17,9 @@ bio: >-
   as Sam Spade's doomed partner Miles Archer in The Maltese Falcon (1941) and as the prosecutor Thomas Mara in Miracle
   on 34th Street (1947).
 relevance: core
+ids:
+  wikidata: Q3177416
+  imdb: nm0184578
 sources:
 - title: Jerome Cowan - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerome_Cowan
@@ -22,6 +27,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Sixteen-Millimeter_Shrine
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Jerome Cowan"
+  url: https://www.wikidata.org/wiki/Q3177416
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

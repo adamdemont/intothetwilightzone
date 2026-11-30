@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1934-03-01'
 died: '1983-10-08'
+born_place: "East Harlem, New York"
+died_place: "Encino, California"
 bio: >-
   Joan Hackett played Esther, the much-mocked young wife of the cruel critic Fitzgerald Fortune (Barry Morse), in
   "A Piano in the House" (1962), in which a player piano draws out people's hidden selves. She starred in Sidney
   Lumet's The Group (1966) and Support Your Local Sheriff!, and received an Academy Award nomination and a Golden
   Globe for Only When I Laugh (1981).
 relevance: core
+ids:
+  wikidata: Q273541
+  imdb: nm0352466
 sources:
 - title: Joan Hackett - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Hackett
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Joan Hackett"
+  url: https://www.wikidata.org/wiki/Q273541
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

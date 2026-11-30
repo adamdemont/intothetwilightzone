@@ -8,15 +8,23 @@ tz_credits:
   ref: films/night-gallery
 born: '1930'
 died: '2019'
+born_place: "Los Angeles, California"
 bio: >-
   Wayne Fitzgerald designed the main titles of Night Gallery, the eerie opening sequence that leads viewers into
   the gallery. A prolific title designer at Universal and elsewhere, he created titles for hundreds of films and
   series, including Bonnie and Clyde and The Godfather Part II. He died in 2019.
+ids:
+  wikidata: Q7976230
+  imdb: nm0280408
 sources:
 - title: 'Wikipedia: Wayne Fitzgerald'
   url: https://en.wikipedia.org/wiki/Wayne_Fitzgerald
 - title: 'Sci-Fi-Movies: Night Gallery (1970-73) series credits'
   url: https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/
+- title: "Wikidata: Wayne Fitzgerald"
+  url: https://www.wikidata.org/wiki/Q7976230
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: related
 last_verified: '2026-11-20'

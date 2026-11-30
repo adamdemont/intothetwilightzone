@@ -2,17 +2,25 @@ name: Vincent Van Patten
 roles:
 - actor
 born: '1957-10-17'
+born_place: "Bellerose, New York"
 bio: >-
   Vincent Van Patten appeared as a boy in "Big Surprise" (1971), the Night Gallery segment written by Richard Matheson
   in which an old man (John Carradine) tells three children to dig for a surprise in a field. The son of Dick Van
   Patten, he acted in Rock 'n' Roll High School, became a professional tennis player and later co- hosted the World
   Poker Tour on television.
 relevance: related
+ids:
+  wikidata: Q3559869
+  imdb: nm0887701
 sources:
 - title: Vincent Van Patten - Wikipedia
   url: https://en.wikipedia.org/wiki/Vincent_Van_Patten
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Vincent Van Patten"
+  url: https://www.wikidata.org/wiki/Q3559869
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

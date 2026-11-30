@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1939-10-22'
 died: '2025-02-07'
+born_place: "Manhattan, New York"
+died_place: "Manhattan, New York"
 bio: >-
   Tony Roberts appeared in Rod Serling's Night Gallery segment "The Messiah on Mott Street" (1971), about a dying
   old man (Edward G. Robinson) awaiting the Messiah on Christmas Eve. A Tony-nominated Broadway actor, he was a
   frequent Woody Allen collaborator in Annie Hall, Play It Again, Sam and Hannah and Her Sisters. He died in February
   2025.
 relevance: related
+ids:
+  wikidata: Q1235479
+  imdb: nm0731634
 sources:
 - title: Tony Roberts (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Roberts_(actor)
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: Tony Roberts dead - Deadline
   url: https://deadline.com/2025/02/tony-roberts-dead-annie-hall-1236282338
+- title: "Wikidata: Tony Roberts (actor)"
+  url: https://www.wikidata.org/wiki/Q1235479
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

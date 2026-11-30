@@ -1,5 +1,8 @@
 name: Bud Cort
 born: '1948-03-29'
+died: '2026-02-11'
+born_place: "Rye, New York"
+died_place: "Norwalk, Connecticut"
 roles:
 - actor
 tz_credits:
@@ -13,11 +16,18 @@ bio: >-
   Harold and Maude (1971) and as the title character of Robert Altman's Brewster McCloud (1970). Later he had roles
   in films such as Dogma and The Life Aquatic with Steve Zissou.
 relevance: core
+ids:
+  wikidata: Q39982
+  imdb: nm0001069
 sources:
 - title: The Trunk (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Trunk_(The_Twilight_Zone)
 - title: Bud Cort - Wikipedia
   url: https://en.wikipedia.org/wiki/Bud_Cort
+- title: "Wikidata: Bud Cort"
+  url: https://www.wikidata.org/wiki/Q39982
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,16 +2,24 @@ name: Topher Grace
 roles:
 - actor
 born: '1978-07-12'
+born_place: "New York City, New York"
 bio: >-
   Topher Grace starred in "Try, Try" (2020), a second-season episode of the Jordan Peele revival about a man who
   has lived the same day repeatedly and uses it to charm a woman (Kylie Bunbury). He became known as Eric Forman
   on That '70s Show and later appeared in Spider-Man 3, Interstellar and BlacKkKlansman.
 relevance: core
+ids:
+  wikidata: Q277978
+  imdb: nm0333410
 sources:
 - title: Topher Grace - Wikipedia
   url: https://en.wikipedia.org/wiki/Topher_Grace
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
+- title: "Wikidata: Topher Grace"
+  url: https://www.wikidata.org/wiki/Q277978
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

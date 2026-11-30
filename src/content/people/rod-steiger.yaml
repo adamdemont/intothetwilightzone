@@ -1,6 +1,8 @@
 name: Rod Steiger
 born: '1925-04-14'
 died: '2002-07-09'
+born_place: "Westhampton, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   drama about a lynching, a story CBS forced him to move from the Emmett Till case to the 1870s Southwest. He won
   the Academy Award for In the Heat of the Night and was nominated for On the Waterfront and The Pawnbroker.
 relevance: related
+ids:
+  wikidata: Q273215
+  imdb: nm0001768
 sources:
 - title: Rod Steiger - Wikipedia
   url: https://en.wikipedia.org/wiki/Rod_Steiger
 - title: Playhouse 90 - Wikipedia
   url: https://en.wikipedia.org/wiki/Playhouse_90
+- title: "Wikidata: Rod Steiger"
+  url: https://www.wikidata.org/wiki/Q273215
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,16 +2,24 @@ name: Chris O'Dowd
 roles:
 - actor
 born: '1979-10-09'
+born_place: "Boyle, Ireland"
 bio: >-
   Chris O'Dowd starred in "The Blue Scorpion" (2019), a first-season episode of Jordan Peele's revival, as Jeff
   Storck, a professor who inherits his late father's revolver and becomes convinced it has a will of its own. The
   Irish actor is known for The IT Crowd, Bridesmaids, The Sapphires and Moone Boy, which he created.
 relevance: core
+ids:
+  wikidata: Q933129
+  imdb: nm1483369
 sources:
 - title: Chris O'Dowd - Wikipedia
   url: https://en.wikipedia.org/wiki/Chris_O'Dowd
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Chris O'Dowd"
+  url: https://www.wikidata.org/wiki/Q933129
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

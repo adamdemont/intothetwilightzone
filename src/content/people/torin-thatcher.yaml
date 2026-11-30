@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1905-01-15'
 died: '1981-03-04'
+born_place: "Mumbai, India"
+died_place: "Thousand Oaks, California"
 bio: >-
   Torin Thatcher appeared in "Lone Survivor" (1971), the Night Gallery segment in which an ocean liner picks up
   a lifeboat survivor of the Titanic, years after the sinking. The Indian-born British actor is best remembered
   as the sorcerer Sokurah in The 7th Voyage of Sinbad (1958), and also appeared in Great Expectations (1946) and
   The Robe.
 relevance: related
+ids:
+  wikidata: Q439588
+  imdb: nm0857147
 sources:
 - title: Torin Thatcher - Wikipedia
   url: https://en.wikipedia.org/wiki/Torin_Thatcher
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Torin Thatcher"
+  url: https://www.wikidata.org/wiki/Q439588
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

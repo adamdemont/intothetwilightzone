@@ -1,4 +1,7 @@
 name: Robert Garland
+born: '1937-05-01'
+died: '2020-11-21'
+died_place: "Baltimore, Maryland"
 roles:
 - writer
 bio: >-
@@ -6,11 +9,18 @@ bio: >-
   to the anthology film is not documented in its on-screen segment credits and needs confirmation. A screenwriter
   and director, he wrote The Electric Horseman (1979) and No Way Out (1987).
 relevance: core
+ids:
+  wikidata: Q98966440
+  imdb: nm0307561
 sources:
 - title: Robert Garland (screenwriter) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Garland_(screenwriter)
 - title: Robert Garland, 'No Way Out' and 'The Electric Horseman' Writer, Dies at 83 - Yahoo
   url: https://www.yahoo.com/now/robert-garland-no-way-electric-163927255.html
+- title: "Wikidata: Robert Garland (screenwriter)"
+  url: https://www.wikidata.org/wiki/Q98966440
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

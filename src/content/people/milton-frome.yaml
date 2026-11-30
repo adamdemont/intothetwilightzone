@@ -1,6 +1,8 @@
 name: Milton Frome
 born: '1909'
 died: '1989'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   change his face. A character actor of the 1950s and 60s, he was a frequent foil in Jerry Lewis films and sitcoms
   such as The Beverly Hillbillies.
 relevance: core
+ids:
+  wikidata: Q6861088
+  imdb: nm0296330
 sources:
 - title: Milton Frome - Wikipedia
   url: https://en.wikipedia.org/wiki/Milton_Frome
+- title: "Wikidata: Milton Frome"
+  url: https://www.wikidata.org/wiki/Q6861088
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

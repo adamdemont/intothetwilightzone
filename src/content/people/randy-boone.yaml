@@ -7,12 +7,17 @@ tz_credits:
   role: actor (as Pvt. Michael McClusky)
   ref: 1959/the-7th-is-made-up-of-phantoms
 born: '1942-01-17'
+died: '2025-08-28'
+born_place: "Fayetteville, North Carolina"
 bio: >-
   Randy Boone played Pvt. Michael McClusky, the youngest and most frightened member of a modern tank crew that rides
   into Custer's last battle, in "The 7th Is Made Up of Phantoms" (1963). A singer and guitarist from North Carolina,
   he got his start on the series It's a Man's World (1962). He then played the ranch hand Randy Benton on The Virginian
   and was a regular on Cimarron Strip.
 relevance: core
+ids:
+  wikidata: Q7292097
+  imdb: nm0095522
 sources:
 - title: Randy Boone - Wikipedia
   url: https://en.wikipedia.org/wiki/Randy_Boone
@@ -20,6 +25,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_7th_Is_Made_Up_of_Phantoms
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Randy Boone"
+  url: https://www.wikidata.org/wiki/Q7292097
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

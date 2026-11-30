@@ -1,4 +1,8 @@
 name: Will Kuluva
+born: '1917-05-02'
+died: '1990-11-06'
+born_place: "Kansas City, Missouri"
+died_place: "Bequia, Saint Vincent and the Grenadines"
 roles:
 - actor
 tz_credits:
@@ -16,6 +20,9 @@ bio: >-
   Ferguson, the wax museum owner who becomes one of the victims in "The New Exhibit" (1963). A stage-trained character
   actor, he worked steadily in television drama through the 1950s and 1960s.
 relevance: core
+ids:
+  wikidata: Q21283258
+  imdb: nm0474699
 sources:
 - title: Will Kuluva - Wikipedia
   url: https://en.wikipedia.org/wiki/Will_Kuluva
@@ -25,6 +32,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_New_Exhibit
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Will Kuluva"
+  url: https://www.wikidata.org/wiki/Q21283258
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

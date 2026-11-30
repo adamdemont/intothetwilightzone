@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1917-04-07'
 died: '2012-07-27'
+born_place: "Birmingham, Alabama"
+died_place: "Studio City, California"
 bio: >-
   R. G. Armstrong played the building contractor who comes to demolish the tenement of an old woman (Gladys Cooper)
   hiding from Death, in George Clayton Johnson's "Nothing in the Dark" (1962), the episode co-starring a young Robert
   Redford. A burly southern character actor and Sam Peckinpah regular in Ride the High Country and Pat Garrett and
   Billy the Kid, he also played General Phillips in Predator.
 relevance: core
+ids:
+  wikidata: Q1399617
+  imdb: nm0035866
 sources:
 - title: R. G. Armstrong - Wikipedia
   url: https://en.wikipedia.org/wiki/R._G._Armstrong
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: R. G. Armstrong"
+  url: https://www.wikidata.org/wiki/Q1399617
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

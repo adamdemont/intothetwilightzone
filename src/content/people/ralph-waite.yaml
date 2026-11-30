@@ -1,6 +1,8 @@
 name: Ralph Waite
 born: '1928-06-22'
 died: '2014-02-13'
+born_place: "White Plains, New York"
+died_place: "Palm Desert, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   Jr., who had written eight episodes of the original Twilight Zone. A former minister and publishing editor who
   came to acting in his thirties, Waite later played Jackson Gibbs on NCIS.
 relevance: related
+ids:
+  wikidata: Q712450
+  imdb: nm0906627
 sources:
 - title: Ralph Waite - Wikipedia
   url: https://en.wikipedia.org/wiki/Ralph_Waite
 - title: The Waltons - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Waltons
+- title: "Wikidata: Ralph Waite"
+  url: https://www.wikidata.org/wiki/Q712450
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

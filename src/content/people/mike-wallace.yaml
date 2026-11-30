@@ -1,6 +1,8 @@
 name: Mike Wallace
 born: '1918-05-09'
 died: '2012-04-07'
+born_place: "Brookline, Massachusetts"
+died_place: "New Haven, Connecticut"
 roles:
 - journalist
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   talked about sponsor interference and his move into a weekly fantasy series. A longtime 60 Minutes correspondent,
   Wallace won numerous Emmys and Peabodys.
 relevance: related
+ids:
+  wikidata: Q325487
+  imdb: nm0908794
 sources:
 - title: Mike Wallace - Wikipedia
   url: https://en.wikipedia.org/wiki/Mike_Wallace
+- title: "Wikidata: Mike Wallace"
+  url: https://www.wikidata.org/wiki/Q325487
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

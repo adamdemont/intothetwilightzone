@@ -1,15 +1,24 @@
 name: Ralph Taeger
 born: '1936'
 died: '2015'
+born_place: "Richmond Hill, New York"
+died_place: "Placerville, California"
 roles:
 - actor
 bio: >-
   Ralph Taeger played Walter, the confident co-worker who wins the woman the computer is meant to help James Elwood
   court, in "From Agnes – With Love" (1964). He starred in the series Klondike, Acapulco and Hondo.
 relevance: core
+ids:
+  wikidata: Q4098577
+  imdb: nm0846356
 sources:
 - title: Ralph Taeger - Wikipedia
   url: https://en.wikipedia.org/wiki/Ralph_Taeger
+- title: "Wikidata: Ralph Taeger"
+  url: https://www.wikidata.org/wiki/Q4098577
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

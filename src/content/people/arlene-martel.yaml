@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1936-04-14'
 died: '2014-08-12'
+born_place: "The Bronx, New York"
+died_place: "Santa Monica, California"
 bio: >-
   Arlene Martel (credited early as Arline Sax) appeared in "What You Need" (1959) and gave Twilight Zone one of
   its most quoted lines as the smiling morgue nurse and stewardess in "Twenty-Two" (1961): "Room for one more, honey."
   She is best known to Star Trek fans as T'Pring, Spock's bride, in "Amok Time," and worked widely in 1960s television.
 relevance: core
+ids:
+  wikidata: Q597917
+  imdb: nm0551458
 sources:
 - title: Arlene Martel - Wikipedia
   url: https://en.wikipedia.org/wiki/Arlene_Martel
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Arlene Martel"
+  url: https://www.wikidata.org/wiki/Q597917
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

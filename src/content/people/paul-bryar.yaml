@@ -1,6 +1,8 @@
 name: Paul Bryar
 born: '1910'
 died: '1985'
+born_place: "Manhattan, New York"
+died_place: "Van Nuys, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   to The Twilight Zone. A familiar face as policemen, bartenders and other small parts in hundreds of films and
   TV episodes from the 1940s on, he was married to actress Claudia Bryar.
 relevance: related
+ids:
+  wikidata: Q15122971
+  imdb: nm0117269
 sources:
 - title: Paul Bryar - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Bryar
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
+- title: "Wikidata: Paul Bryar"
+  url: https://www.wikidata.org/wiki/Q15122971
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

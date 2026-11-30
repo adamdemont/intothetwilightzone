@@ -1,6 +1,8 @@
 name: Robert Ellis Miller
 born: '1927-07-18'
 died: '2017-01-27'
+born_place: "New York City, New York"
+died_place: "Woodland Hills, California"
 roles:
 - director
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   teacher (Donald Pleasence) who believes his life has meant nothing. He went on to direct feature films including
   The Heart Is a Lonely Hunter, Sweet November (1968) and Reuben, Reuben.
 relevance: core
+ids:
+  wikidata: Q2157005
+  imdb: nm0589228
 sources:
 - title: Robert Ellis Miller - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Ellis_Miller
+- title: "Wikidata: Robert Ellis Miller"
+  url: https://www.wikidata.org/wiki/Q2157005
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

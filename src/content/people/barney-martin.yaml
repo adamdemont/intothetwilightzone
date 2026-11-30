@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1923-03-03'
 died: '2005-03-21'
+born_place: "Queens, New York"
+died_place: "Studio City, California"
 bio: >-
   Barney Martin was one of the card players in "Dealer's Choice" (1985), the revival episode in which a friendly
   poker game includes the Devil. A former New York police detective, he originated the role of Amos Hart in the
   Broadway musical Chicago (1975) and played Jerry's father Morty Seinfeld on Seinfeld.
 relevance: core
+ids:
+  wikidata: Q386297
+  imdb: nm0551949
 sources:
 - title: Barney Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/Barney_Martin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Barney Martin"
+  url: https://www.wikidata.org/wiki/Q386297
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

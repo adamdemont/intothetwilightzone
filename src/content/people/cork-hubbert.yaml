@@ -1,15 +1,24 @@
 name: Cork Hubbert
 born: '1952'
 died: '2003'
+born_place: "Pendleton, Oregon"
+died_place: "Venice, California"
 roles:
 - actor
 bio: >-
   Cork Hubbert played the leprechaun captured by three boys in "The Leprechaun-Artist" (1986), a comic segment of
   the 1985 revival. The actor of short stature also appeared in Legend, Under the Rainbow and Caveman.
 relevance: core
+ids:
+  wikidata: Q5170792
+  imdb: nm0399155
 sources:
 - title: Cork Hubbert - Wikipedia
   url: https://en.wikipedia.org/wiki/Cork_Hubbert
+- title: "Wikidata: Cork Hubbert"
+  url: https://www.wikidata.org/wiki/Q5170792
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

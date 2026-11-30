@@ -2,16 +2,24 @@ name: Karen Valentine
 roles:
 - actor
 born: '1947-05-25'
+born_place: "Sebastopol, California"
 bio: >-
   Karen Valentine starred as a nurse facing an epidemic of people who simply stop functioning in "Many, Many Monkeys"
   (1989), a third-season segment of the 1980s revival. She won an Emmy as the young teacher Alice Johnson on Room
   222 and starred in many 1970s television films.
 relevance: core
+ids:
+  wikidata: Q1256398
+  imdb: nm0884259
 sources:
 - title: Karen Valentine - Wikipedia
   url: https://en.wikipedia.org/wiki/Karen_Valentine
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Karen Valentine"
+  url: https://www.wikidata.org/wiki/Q1256398
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

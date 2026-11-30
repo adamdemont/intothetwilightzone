@@ -1,6 +1,8 @@
 name: Luther Adler
 born: '1903-05-04'
 died: '1984-12-08'
+born_place: "New York City, New York"
+died_place: "Kutztown, Pennsylvania"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   in "The Man in the Bottle" (1960). A star of the Group Theatre who originated Joe Bonaparte in Golden Boy, he
   played villains in films such as D.O.A. and The Desert Fox.
 relevance: core
+ids:
+  wikidata: Q1425739
+  imdb: nm0012204
 sources:
 - title: Luther Adler - Wikipedia
   url: https://en.wikipedia.org/wiki/Luther_Adler
+- title: "Wikidata: Luther Adler"
+  url: https://www.wikidata.org/wiki/Q1425739
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -4,17 +4,26 @@ roles:
 - voice actor
 born: '1929-01-20'
 died: '2019-07-03'
+born_place: "Benton Harbor, Michigan"
+died_place: "Cedars-Sinai Medical Center, California"
 bio: >-
   Arte Johnson appeared in "The Whole Truth" (1961), Rod Serling's comedy about a used-car dealer stuck with a car
   that forces its owner to tell the truth, and starred in "The Flip-Side of Satan" (1971), a Night Gallery segment
   about a cynical disc jockey trapped in a radio station. He became famous on Rowan & Martin's Laugh-In as the German
   soldier Wolfgang ("Verrry interesting") and the lecherous old man Tyrone, winning an Emmy in 1969.
 relevance: core
+ids:
+  wikidata: Q2864827
+  imdb: nm0424527
 sources:
 - title: Arte Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/Arte_Johnson
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Arte Johnson"
+  url: https://www.wikidata.org/wiki/Q2864827
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

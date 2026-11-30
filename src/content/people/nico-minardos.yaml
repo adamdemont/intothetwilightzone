@@ -1,6 +1,8 @@
 name: Nico Minardos
 born: '1930'
 died: '2011'
+born_place: "Athens"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   "The Gift." The Greek-born actor was a frequent Hollywood guest star of the 1950s and 1960s and appeared in the
   film Cannon for Cordoba.
 relevance: core
+ids:
+  wikidata: Q530808
+  imdb: nm0590956
 sources:
 - title: Nico Minardos - Wikipedia
   url: https://en.wikipedia.org/wiki/Nico_Minardos
+- title: "Wikidata: Nico Minardos"
+  url: https://www.wikidata.org/wiki/Q530808
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

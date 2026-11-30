@@ -2,15 +2,23 @@ name: Dylan Walsh
 roles:
 - actor
 born: '1963-11-17'
+born_place: "Los Angeles, California"
 bio: >-
   Dylan Walsh appeared in "Night Route" (2002), an episode of the UPN revival. He starred as the plastic surgeon
   Sean McNamara on Nip/Tuck and appeared in Congo, Blood Work and The Stepfather (2009).
 relevance: core
+ids:
+  wikidata: Q316977
+  imdb: nm0909620
 sources:
 - title: Dylan Walsh - Wikipedia
   url: https://en.wikipedia.org/wiki/Dylan_Walsh
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Dylan Walsh"
+  url: https://www.wikidata.org/wiki/Q316977
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

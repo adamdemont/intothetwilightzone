@@ -1,6 +1,8 @@
 name: Joseph Wiseman
 born: '1918-05-15'
 died: '2009-10-19'
+born_place: "Montreal, Canada"
+died_place: "Manhattan, New York"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   a View" (1970). He was the first James Bond villain, playing the title role in Dr. No, and was a distinguished
   stage actor.
 relevance: core
+ids:
+  wikidata: Q448271
+  imdb: nm0936476
 sources:
 - title: Joseph Wiseman - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Wiseman
+- title: "Wikidata: Joseph Wiseman"
+  url: https://www.wikidata.org/wiki/Q448271
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

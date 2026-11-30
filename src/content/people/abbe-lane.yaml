@@ -8,15 +8,24 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1931-12-14'
 died: '2026-04-25'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Abbe Lane was a singer and actress who rose to fame performing with bandleader Xavier Cugat and became
   a star of Italian films and Broadway's Oh Captain!. She played the senior flight attendant trying to
   calm John Lithgow's panicked passenger in the 'Nightmare at 20,000 Feet' segment.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Abbe_Lane
+ids:
+  wikidata: Q3603296
+  imdb: nm0485219
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: Abbe Lane - Wikipedia
   url: https://en.wikipedia.org/wiki/Abbe_Lane
+- title: "Wikidata: Abbe Lane"
+  url: https://www.wikidata.org/wiki/Q3603296
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

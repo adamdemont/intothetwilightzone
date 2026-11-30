@@ -3,16 +3,25 @@ roles:
 - director
 born: '1925-02-26'
 died: '2019-04-29'
+born_place: "Argentina"
+died_place: "University Place, Washington"
 bio: >-
   John Llewellyn Moxey directed The Night Stalker (1972), the record-setting ABC television film written by Richard
   Matheson that introduced reporter Carl Kolchak. Born in Argentina and trained in British film, he directed the
   horror film City of the Dead (1960) and then dozens of American television films and series episodes.
 relevance: related
+ids:
+  wikidata: Q267455
+  imdb: nm0610303
 sources:
 - title: John Llewellyn Moxey - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Llewellyn_Moxey
 - title: The Night Stalker (1972 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Night_Stalker_(1972_film)
+- title: "Wikidata: John Llewellyn Moxey"
+  url: https://www.wikidata.org/wiki/Q267455
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

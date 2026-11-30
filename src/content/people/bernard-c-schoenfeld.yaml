@@ -1,6 +1,8 @@
 name: Bernard C. Schoenfeld
 born: '1907'
 died: '1990'
+born_place: "Brooklyn, New York"
+died_place: "Guadalajara, Mexico"
 roles:
 - writer
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   he wrote the film noir Phantom Lady (1944) and Caged (1950), which earned an Academy Award nomination, and much
   episodic television.
 relevance: core
+ids:
+  wikidata: Q4068635
+  imdb: nm0774441
 sources:
 - title: Bernard C. Schoenfeld - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_C._Schoenfeld
+- title: "Wikidata: Bernard C. Schoenfeld"
+  url: https://www.wikidata.org/wiki/Q4068635
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

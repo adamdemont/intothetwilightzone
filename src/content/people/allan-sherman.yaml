@@ -5,17 +5,26 @@ roles:
 - producer
 born: '1924-11-30'
 died: '1973-11-20'
+born_place: "Chicago, Illinois"
+died_place: "Los Angeles, California"
 bio: >-
   Allan Sherman guest-starred as a reluctant small-town lawman in "The Sheriff of Fetterman's Crossing," a comic
   episode of Rod Serling's western The Loner (1965-66). He was a television producer, creator of the panel show
   I've Got a Secret, before a surprise run of hit song-parody albums beginning with My Son, the Folk Singer (1962).
   His summer-camp letter song "Hello Muddah, Hello Fadduh" won a Grammy and remains his best-known work.
 relevance: related
+ids:
+  wikidata: Q708963
+  imdb: nm0792369
 sources:
 - title: Allan Sherman - Wikipedia
   url: https://en.wikipedia.org/wiki/Allan_Sherman
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Allan Sherman"
+  url: https://www.wikidata.org/wiki/Q708963
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

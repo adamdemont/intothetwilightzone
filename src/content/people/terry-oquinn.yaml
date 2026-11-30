@@ -2,16 +2,24 @@ name: Terry O'Quinn
 roles:
 - actor
 born: '1952-07-15'
+born_place: "Sault Ste. Marie, Michigan"
 bio: >-
   Terry O'Quinn played one of the scientists confronting an alien that can take any form in "Chameleon" (1985),
   an early segment of the 1980s revival. He went on to The Stepfather (1987), recurring work on The X-Files and
   Millennium, and an Emmy-winning turn as John Locke on Lost.
 relevance: core
+ids:
+  wikidata: Q271637
+  imdb: nm0642368
 sources:
 - title: Terry O%27Quinn - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_O%27Quinn
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Terry O'Quinn"
+  url: https://www.wikidata.org/wiki/Q271637
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

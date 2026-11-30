@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1926-03-01'
 died: '1992-03-19'
+born_place: "Bergamo, Italy"
+died_place: "Los Angeles, California"
 bio: >-
   Cesare Danova appeared in "Smile, Please" (1972), a short Night Gallery segment about a photographer trying to
   capture a vampire on film. The Italian-born actor played in Cleopatra (1963), Scorsese's Mean Streets and National
   Lampoon's Animal House, as the corrupt mayor of Faber.
 relevance: related
+ids:
+  wikidata: Q345781
+  imdb: nm0200488
 sources:
 - title: Cesare Danova - Wikipedia
   url: https://en.wikipedia.org/wiki/Cesare_Danova
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Cesare Danova"
+  url: https://www.wikidata.org/wiki/Q345781
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

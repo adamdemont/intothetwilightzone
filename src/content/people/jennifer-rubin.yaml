@@ -1,17 +1,25 @@
 name: Jennifer Rubin
 roles:
 - actor
-born: '1962-05-03'
+born: '1962-04-03'
+born_place: "Phoenix, Arizona"
 bio: >-
   Jennifer Rubin appeared in "Song of the Younger World" (1987), a late 1985 revival segment set in a 1940s reform
   school, about two young lovers who escape into the bodies of wolves. She is known as Taryn in A Nightmare on Elm
   Street 3: Dream Warriors and appeared in Bad Dreams and The Doors.
 relevance: core
+ids:
+  wikidata: Q434795
+  imdb: nm0748075
 sources:
 - title: Jennifer Rubin (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jennifer_Rubin_(actress)
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Jennifer Rubin (actress)"
+  url: https://www.wikidata.org/wiki/Q434795
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1962-05-03 to 1962-04-03: Wikidata and the Wikipedia article (revision 1385678471) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

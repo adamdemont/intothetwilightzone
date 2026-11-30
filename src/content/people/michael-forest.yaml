@@ -3,16 +3,26 @@ roles:
 - actor
 - voice actor
 born: '1929-04-17'
+died: '2026-10-14'
+born_place: "Harvey, North Dakota"
+died_place: "Sparks, Nevada"
 bio: >-
   Michael Forest played one of the motorcycle-riding aliens preparing to poison a town's water supply in "Black
   Leather Jackets" (1964). He played the god Apollo in the Star Trek episode "Who Mourns for Adonais?" and later
   became a prolific English-language dubbing voice for anime and video games.
 relevance: core
+ids:
+  wikidata: Q438492
+  imdb: nm0148061
 sources:
 - title: Michael Forest - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Forest
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Michael Forest"
+  url: https://www.wikidata.org/wiki/Q438492
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

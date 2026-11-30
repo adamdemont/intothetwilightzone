@@ -2,16 +2,26 @@ name: Jon Korkes
 roles:
 - actor
 born: '1945-12-04'
+died: '2025-12-31'
+born_place: "Manhattan, New York"
+died_place: "New York City, New York"
 bio: >-
   Jon Korkes played Victor, the disfigured teenage son whose father arranges to send him to another planet, in Rod
   Serling's Night Gallery segment "The Different Ones" (1971). His film work includes Catch-22, The Day of the Dolphin
   and Little Murders.
 relevance: related
+ids:
+  wikidata: Q1101426
+  imdb: nm0466300
 sources:
 - title: Jon Korkes - Wikipedia
   url: https://en.wikipedia.org/wiki/Jon_Korkes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Jon Korkes"
+  url: https://www.wikidata.org/wiki/Q1101426
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

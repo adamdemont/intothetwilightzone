@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1941-09-08'
 died: '1988-12-07'
+born_place: "Wichita, Kansas"
+died_place: "Burbank, California"
 bio: >-
   Christopher Connelly appeared in "Spectre in Tap-Shoes" (1972), a third-season Night Gallery hour about a woman
   haunted by her dead twin. He played Norman Harrington on Peyton Place and the con man Moses in the television
   version of Paper Moon.
 relevance: related
+ids:
+  wikidata: Q1086603
+  imdb: nm0175060
 sources:
 - title: Christopher Connelly - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Connelly
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Christopher Connelly"
+  url: https://www.wikidata.org/wiki/Q1086603
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

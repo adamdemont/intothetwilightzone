@@ -1,5 +1,6 @@
 name: Radames Pera
 born: '1960-09-14'
+born_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   known as the young Kwai Chang Caine, "Grasshopper," in the flashbacks of Kung Fu, and also appeared on Little
   House on the Prairie.
 relevance: related
+ids:
+  wikidata: Q2125381
+  imdb: nm0672673
 sources:
 - title: Radames Pera - Wikipedia
   url: https://en.wikipedia.org/wiki/Radames_Pera
+- title: "Wikidata: Radames Pera"
+  url: https://www.wikidata.org/wiki/Q2125381
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

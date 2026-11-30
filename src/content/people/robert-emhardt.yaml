@@ -1,6 +1,8 @@
 name: Robert Emhardt
 born: '1914-07-24'
 died: '1994-12-26'
+born_place: "Indianapolis, Indiana"
+died_place: "Ojai, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   A heavyset stage-trained character actor, he appeared in 3:10 to Yuma, The Intruder and Hostile Witness and in
   many television dramas.
 relevance: related
+ids:
+  wikidata: Q933312
+  imdb: nm0256364
 sources:
 - title: Robert Emhardt - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Emhardt
+- title: "Wikidata: Robert Emhardt"
+  url: https://www.wikidata.org/wiki/Q933312
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

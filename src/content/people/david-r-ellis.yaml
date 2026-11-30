@@ -1,6 +1,8 @@
 name: David R. Ellis
 born: '1952-09-08'
 died: '2013-01-07'
+born_place: "Santa Monica, California"
+died_place: "Johannesburg, South Africa"
 roles:
 - director
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   into directing with Homeward Bound II. He then made Final Destination 2, Cellular, Snakes on a Plane and The Final
   Destination. He died in South Africa while preparing a film.
 relevance: core
+ids:
+  wikidata: Q529803
+  imdb: nm0254786
 sources:
 - title: David R. Ellis - Wikipedia
   url: https://en.wikipedia.org/wiki/David_R._Ellis
+- title: "Wikidata: David R. Ellis"
+  url: https://www.wikidata.org/wiki/Q529803
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

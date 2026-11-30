@@ -1,5 +1,6 @@
 name: William deVry
 born: '1968'
+born_place: "Montreal, Canada"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   for soap-opera roles including Julian Jerome on General Hospital and Michael Bourne on Days of Our Lives. He has
   worked extensively in Canadian-shot film and television.
 relevance: core
+ids:
+  wikidata: Q364510
+  imdb: nm0222989
 sources:
 - title: William deVry - Wikipedia
   url: https://en.wikipedia.org/wiki/William_deVry
+- title: "Wikidata: William deVry"
+  url: https://www.wikidata.org/wiki/Q364510
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

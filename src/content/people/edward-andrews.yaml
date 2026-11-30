@@ -1,6 +1,8 @@
 name: Edward Andrews
 born: '1914-10-09'
 died: '1985-03-08'
+born_place: "Griffin, Georgia"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   character actor, he played bankers and officials in films such as Elmer Gantry, The Thrill of It All and Sixteen
   Candles.
 relevance: core
+ids:
+  wikidata: Q3048431
+  imdb: nm0028647
 sources:
 - title: Edward Andrews - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_Andrews
+- title: "Wikidata: Edward Andrews"
+  url: https://www.wikidata.org/wiki/Q3048431
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

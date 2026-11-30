@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1899-02-02'
 died: '1980-06-28'
+born_place: "New York City, New York"
+died_place: "Las Vegas, Nevada"
 bio: >-
   Herbie Faye appeared in "A Kind of a Stopwatch" (1963), the comic fifth-season story of a bore who acquires a
   watch that stops time. A vaudeville and burlesque comic, he was a regular on The Phil Silvers Show as Private
   Fender and later appeared on Car 54, Where Are You? and The Dick Van Dyke Show.
 relevance: core
+ids:
+  wikidata: Q3133885
+  imdb: nm0269667
 sources:
 - title: Herbie Faye - Wikipedia
   url: https://en.wikipedia.org/wiki/Herbie_Faye
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Herbie Faye"
+  url: https://www.wikidata.org/wiki/Q3133885
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

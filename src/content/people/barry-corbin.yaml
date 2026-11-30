@@ -1,5 +1,6 @@
 name: Barry Corbin
 born: '1940-10-16'
+born_place: "Lamesa, Texas"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   to Hell. A Texas-born character actor, he played Maurice Minnifield on Northern Exposure and appeared in Urban
   Cowboy, WarGames, Lonesome Dove and No Country for Old Men.
 relevance: core
+ids:
+  wikidata: Q607678
+  imdb: nm0179224
 sources:
 - title: Barry Corbin - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Corbin
+- title: "Wikidata: Barry Corbin"
+  url: https://www.wikidata.org/wiki/Q607678
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,15 +2,23 @@ name: Kandyse McClure
 roles:
 - actor
 born: '1980-03-22'
+born_place: "Durban, South Africa"
 bio: >-
   Kandyse McClure appeared in "Fair Warning" (2003), an episode of the UPN revival filmed in Vancouver. She is best
   known as Anastasia Dualla on the reimagined Battlestar Galactica and also appeared in Hemlock Grove.
 relevance: core
+ids:
+  wikidata: Q269104
+  imdb: nm0565973
 sources:
 - title: Kandyse McClure - Wikipedia
   url: https://en.wikipedia.org/wiki/Kandyse_McClure
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Kandyse McClure"
+  url: https://www.wikidata.org/wiki/Q269104
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

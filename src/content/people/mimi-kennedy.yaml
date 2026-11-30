@@ -2,16 +2,24 @@ name: Mimi Kennedy
 roles:
 - actor
 born: '1948-09-25'
+born_place: "Rochester, New York"
 bio: >-
   Mimi Kennedy starred in "Aqua Vita" (1986), a 1985 revival segment about a woman who becomes dependent on a water
   that keeps her looking young. She played Abby O'Neil on Dharma & Greg and Marjorie on Mom, and is also a writer
   and activist.
 relevance: core
+ids:
+  wikidata: Q434661
+  imdb: nm0448252
 sources:
 - title: Mimi Kennedy - Wikipedia
   url: https://en.wikipedia.org/wiki/Mimi_Kennedy
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Mimi Kennedy"
+  url: https://www.wikidata.org/wiki/Q434661
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

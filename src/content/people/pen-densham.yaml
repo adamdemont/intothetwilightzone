@@ -11,14 +11,22 @@ tz_credits:
   role: writer
   ref: 2002/the-lineman
 born: '1947'
+born_place: "Ruislip, United Kingdom"
 bio: >-
   English-born filmmaker Pen Densham co-founded Trilogy Entertainment Group, one of the production companies
   behind the 2002 revival, and served as an executive producer alongside John Watson, Mark Stern and Ira
   Steven Behr; he also wrote The Lineman. Densham and Watson had earlier revived another classic anthology,
   The Outer Limits, in 1995, and Densham co-wrote and produced Robin Hood: Prince of Thieves.
+ids:
+  wikidata: Q7162089
+  imdb: nm0219720
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: Pen Densham - Wikipedia
   url: https://en.wikipedia.org/wiki/Pen_Densham
+- title: "Wikidata: Pen Densham"
+  url: https://www.wikidata.org/wiki/Q7162089
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

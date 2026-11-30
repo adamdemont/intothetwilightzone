@@ -4,6 +4,8 @@ roles:
 - voice actor
 born: '1925-02-03'
 died: '2017-09-01'
+born_place: "Chicago, Illinois"
+died_place: "Bell Canyon, California"
 bio: >-
   Shelley Berman played Archibald Beechcroft, the misanthropic clerk who wills everyone else out of existence, in
   the original series' "The Mind and the Matter" (1961), and decades later voiced roles in The Twilight Zone Radio
@@ -11,6 +13,9 @@ bio: >-
   he won the first Grammy for a spoken comedy album with Inside Shelley Berman (1959), and late in life played Larry
   David's father on Curb Your Enthusiasm.
 relevance: core
+ids:
+  wikidata: Q2620610
+  imdb: nm0066098
 sources:
 - title: Shelley Berman - Wikipedia
   url: https://en.wikipedia.org/wiki/Shelley_Berman
@@ -18,6 +23,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Shelley Berman"
+  url: https://www.wikidata.org/wiki/Q2620610
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

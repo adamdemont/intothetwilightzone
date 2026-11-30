@@ -1,6 +1,8 @@
 name: Mike Mazurki
 born: '1907-12-25'
 died: '1990-12-09'
+born_place: "Kupchyntsi, Ukraine"
+died_place: "Glendale, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   former professional wrestler with a famously battered face, he played the hulking Moose Malloy in Murder, My Sweet
   (1944) and gangsters and heavies in films such as Night and the City and Some Like It Hot.
 relevance: related
+ids:
+  wikidata: Q1859510
+  imdb: nm0563417
 sources:
 - title: Mike Mazurki - Wikipedia
   url: https://en.wikipedia.org/wiki/Mike_Mazurki
+- title: "Wikidata: Mike Mazurki"
+  url: https://www.wikidata.org/wiki/Q1859510
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

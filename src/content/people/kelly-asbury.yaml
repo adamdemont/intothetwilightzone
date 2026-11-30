@@ -1,6 +1,8 @@
 name: Kelly Asbury
 born: '1960-01-15'
 died: '2020-06-26'
+born_place: "Beaumont, Texas"
+died_place: "Encino, California"
 roles:
 - director
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Award as co-director of Shrek 2 and also co-directed Spirit: Stallion of the Cimarron and directed Gnomeo & Juliet
   and Smurfs: The Lost Village.
 relevance: tangential
+ids:
+  wikidata: Q269497
+  imdb: nm0038432
 sources:
 - title: Kelly Asbury - Wikipedia
   url: https://en.wikipedia.org/wiki/Kelly_Asbury
+- title: "Wikidata: Kelly Asbury"
+  url: https://www.wikidata.org/wiki/Q269497
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

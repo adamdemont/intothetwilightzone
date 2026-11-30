@@ -1,18 +1,27 @@
 name: Kim Hamilton
 roles:
 - actor
-born: '1932-05-18'
-died: '2013-06-16'
+born: '1932-09-12'
+died: '2013-09-16'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Kim Hamilton played Frances Temple, the girlfriend of washed-up boxer Bolie Jackson, in Rod Serling's "The Big
   Tall Wish" (1960), one of the first network dramas with a predominantly Black cast. She also played Helen Robinson,
   the wife of the accused Tom Robinson, in To Kill a Mockingbird (1962).
 relevance: core
+ids:
+  wikidata: Q15220541
+  imdb: nm0358001
 sources:
 - title: Kim Hamilton - Wikipedia
   url: https://en.wikipedia.org/wiki/Kim_Hamilton
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Kim Hamilton"
+  url: https://www.wikidata.org/wiki/Q15220541
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1932-05-18 to 1932-09-12: Wikidata and the Wikipedia article (revision 1368405320) agree. Corrects died from 2013-06-16 to 2013-09-16: Wikidata and the Wikipedia article (revision 1368405320) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

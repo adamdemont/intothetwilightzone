@@ -25,6 +25,8 @@ const THEMES: [string, string][] = [['1959', '1959 series'], ['1983', '1983 movi
 const OLD_THEMES: Record<string, string> = { original: '1959', neon: '1985', steel: '2002', crimson: '2019' };
 import { UTILITY_LINKS, FOOTER_COLUMNS, FOOTER_LINKS } from '../lib/site-links';
 import AccountSlot from '../components/AccountSlot.astro';
+import Icon from '../components/Icon.astro';
+import { VERB_ICON } from '../lib/verb-icons';
 const nav = UTILITY_LINKS;
 // Record pages belong to a verb too, so its tab is marked while you read one.
 const RECORD_VERB: Record<string, string> = { series: 'view', episodes: 'view', films: 'view', '1959series': 'view', '1985series': 'view', '2002series': 'view', '2019series': 'view', songs: 'listen', books: 'read', comics: 'read', magazines: 'read', essays: 'read', characters: 'discover', merchandise: 'collect' };
@@ -76,8 +78,10 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
     <link rel="stylesheet" href="/site.css" />
     <link rel="stylesheet" href="/fan.css" />
     <link rel="stylesheet" href="/account.css" />
+    <link rel="stylesheet" href="/media-players.css" />
     <script is:inline src="/fan.js" defer></script>
     <script is:inline src="/account.js" defer></script>
+    <script is:inline src="/media-players.js" defer></script>
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
   </head>
   <body>
@@ -108,13 +112,13 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
           <ul>
             {verbs.map((v) => (
               <li class="group">
-                {!(v.menu ?? v.cols).length ? <a class="verb-link" href={v.href} aria-current={hereVerb === v.slug ? 'page' : undefined}>{v.title}</a> : (
+                {!(v.menu ?? v.cols).length ? <a class="verb-link" href={v.href} aria-current={hereVerb === v.slug ? 'page' : undefined}><Icon name={VERB_ICON[v.slug] ?? 'compass'} />{v.title}</a> : (
                 <details>
-                  <summary aria-current={hereVerb === v.slug ? 'page' : undefined}>{v.title}</summary>
+                  <summary aria-current={hereVerb === v.slug ? 'page' : undefined}><Icon name={VERB_ICON[v.slug] ?? 'compass'} />{v.title}</summary>
                   <div class={`mega${(v.menu ?? v.cols).every((c) => !c.subs.length) ? ' flat' : ''}`}>
                     <div class="mega-inner">
                       <div class="mega-head">
-                        <a href={v.href}>All of {v.title} →</a>
+                        <a href={v.href}>All of {v.title} <Icon name="arrow-right" class="trail" /></a>
                         <span class="muted">{v.blurb}</span>
                       </div>
                       <div class="mega-cols">
@@ -139,10 +143,10 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
           </ul>
         </nav>
         <a class="icon-btn header-search" href="/search/" aria-label="Search the site">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+          <Icon name="magnifying-glass" />
           <span class="label">Search</span>
         </a>
-        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="verbs-bar">Menu</button>
+        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="verbs-bar"><Icon name="bars" /><span class="menu-word">Menu</span></button>
       </div>
     </header>
     <script is:inline>
@@ -152,7 +156,7 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
         ds.forEach((d) => d.addEventListener('toggle', () => { if (d.open) ds.forEach((o) => o !== d && (o.open = false)); }));
         document.addEventListener('click', (e) => { if (!e.target.closest('.verbs')) ds.forEach((d) => (d.open = false)); });
         const t = document.querySelector('.menu-toggle'), bar = document.getElementById('verbs-bar');
-        const setOpen = (open) => { bar.classList.toggle('open', open); t.setAttribute('aria-expanded', String(open)); t.textContent = open ? 'Close' : 'Menu'; };
+        const setOpen = (open) => { bar.classList.toggle('open', open); t.setAttribute('aria-expanded', String(open)); t.querySelector('.menu-word').textContent = open ? 'Close' : 'Menu'; };
         t?.addEventListener('click', (e) => { e.stopPropagation(); setOpen(!bar.classList.contains('open')); });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { ds.forEach((d) => (d.open = false)); if (bar.classList.contains('open')) { setOpen(false); t.focus(); } } });
         // Theme menu: remembers the choice in this browser.

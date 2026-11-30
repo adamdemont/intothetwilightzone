@@ -1,6 +1,8 @@
 name: James Broderick
 born: '1927-03-07'
 died: '1982-11-01'
+born_place: "Sullivan County, New Hampshire"
+died_place: "New Haven, Connecticut"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   episode about a leader who will not give up power. He starred as Doug Lawrence on the drama Family, appeared in
   Dog Day Afternoon, and was the father of Matthew Broderick.
 relevance: core
+ids:
+  wikidata: Q718691
+  imdb: nm0110814
 sources:
 - title: James Broderick - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Broderick
+- title: "Wikidata: James Broderick"
+  url: https://www.wikidata.org/wiki/Q718691
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

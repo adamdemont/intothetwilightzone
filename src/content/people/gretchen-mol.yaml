@@ -2,17 +2,25 @@ name: Gretchen Mol
 roles:
 - actor
 born: '1972-11-08'
+born_place: "Deep River, Connecticut"
 bio: >-
   Gretchen Mol starred in "You Might Also Like" (2020), the second-season finale of the 2019 Twilight Zone, a satire
   of consumer culture in which a suburban woman is promised a mysterious product called "the Egg" and the Kanamits
   of "To Serve Man" return. She played Gillian Darmody on Boardwalk Empire and the title role in The Notorious Bettie
   Page (2005).
 relevance: core
+ids:
+  wikidata: Q255268
+  imdb: nm0001543
 sources:
 - title: Gretchen Mol - Wikipedia
   url: https://en.wikipedia.org/wiki/Gretchen_Mol
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Gretchen Mol"
+  url: https://www.wikidata.org/wiki/Q255268
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

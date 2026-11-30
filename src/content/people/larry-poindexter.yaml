@@ -1,13 +1,24 @@
 name: Larry Poindexter
+born: '1959-12-16'
+died: '2026-11-18'
+born_place: "Dallas, Texas"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
   Larry Poindexter appeared in "Cold Reading" (1986), the 1985-revival segment about a 1940s radio drama whose sound
   effects come to life. He starred in American Ninja 2 and had many television roles.
 relevance: core
+ids:
+  wikidata: Q1806102
+  imdb: nm0223315
 sources:
 - title: Larry Poindexter - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Poindexter
+- title: "Wikidata: Larry Poindexter"
+  url: https://www.wikidata.org/wiki/Q1806102
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

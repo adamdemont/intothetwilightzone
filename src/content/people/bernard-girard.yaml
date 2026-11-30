@@ -1,6 +1,8 @@
 name: Bernard Girard
 born: '1918'
 died: '1997'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 roles:
 - director
 - writer
@@ -9,9 +11,16 @@ bio: >-
   old man takes a youth serum and regresses past his young wife's reach, and an episode of The Sixth Sense. A writer-director
   in films and television, he made the feature The Mad Room (1969).
 relevance: core
+ids:
+  wikidata: Q2897974
+  imdb: nm0320637
 sources:
 - title: Bernard Girard - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_Girard
+- title: "Wikidata: Bernard Girard"
+  url: https://www.wikidata.org/wiki/Q2897974
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

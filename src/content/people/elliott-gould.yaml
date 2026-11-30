@@ -1,5 +1,6 @@
 name: Elliott Gould
 born: '1938-08-29'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
@@ -8,9 +9,16 @@ bio: >-
   & Ted & Alice and became a counterculture star as Trapper John in Robert Altman's M*A*S*H and Philip Marlowe in
   The Long Goodbye. Later audiences know him as Jack Geller on Friends and Reuben Tishkoff in the Ocean's films.
 relevance: core
+ids:
+  wikidata: Q314805
+  imdb: nm0001285
 sources:
 - title: Elliott Gould - Wikipedia
   url: https://en.wikipedia.org/wiki/Elliott_Gould
+- title: "Wikidata: Elliott Gould"
+  url: https://www.wikidata.org/wiki/Q314805
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

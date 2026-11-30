@@ -1,5 +1,6 @@
 name: Kathy Garver
 born: '1945-12-13'
+born_place: "Long Beach, California"
 roles:
 - actor
 - voice actor
@@ -10,11 +11,18 @@ bio: >-
   and audiobooks, including many audio dramas. She has also written books on the Family Affair years and on classic
   television.
 relevance: related
+ids:
+  wikidata: Q6377230
+  imdb: nm0308744
 sources:
 - title: Kathy Garver - Wikipedia
   url: https://en.wikipedia.org/wiki/Kathy_Garver
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Kathy Garver"
+  url: https://www.wikidata.org/wiki/Q6377230
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Jeff Corey
 born: '1914-08-10'
 died: '2002-08-16'
+born_place: "Brooklyn, New York"
+died_place: "Santa Monica, California"
 roles:
 - director
 - actor
@@ -12,9 +14,16 @@ bio: >-
   Nicholson, James Dean and Robin Williams. He returned to film in the 1960s in The Cincinnati Kid, Butch Cassidy
   and the Sundance Kid and Little Big Man.
 relevance: related
+ids:
+  wikidata: Q448430
+  imdb: nm0179786
 sources:
 - title: Jeff Corey - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Corey
+- title: "Wikidata: Jeff Corey"
+  url: https://www.wikidata.org/wiki/Q448430
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

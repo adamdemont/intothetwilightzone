@@ -1,6 +1,8 @@
 name: George Lindsey
 born: '1928-12-17'
 died: '2012-05-06'
+born_place: "Fairfield, Alabama"
+died_place: "Nashville, Tennessee"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   sun fails to rise on a town after an execution born of hatred. He became famous as the good-natured mechanic Goober
   Pyle on The Andy Griffith Show and Mayberry R.F.D., and played the role for two decades on Hee Haw.
 relevance: core
+ids:
+  wikidata: Q1345198
+  imdb: nm0512357
 sources:
 - title: George Lindsey - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Lindsey
+- title: "Wikidata: George Lindsey"
+  url: https://www.wikidata.org/wiki/Q1345198
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

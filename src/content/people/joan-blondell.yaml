@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1906-08-30'
 died: '1979-12-25'
+born_place: "Manhattan, New York"
+died_place: "Santa Monica, California"
 bio: >-
   Joan Blondell played Phyllis Britt, the nagging wife whose husband's television shows him murdering her, in "What's
   in the Box" (1964). A wisecracking Warner Bros. star of the 1930s in Footlight Parade and Gold Diggers of 1933,
   she was nominated for an Academy Award for The Blue Veil (1951) and later appeared in The Cincinnati Kid and Grease.
 relevance: core
+ids:
+  wikidata: Q242729
+  imdb: nm0000951
 sources:
 - title: Joan Blondell - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Blondell
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Joan Blondell"
+  url: https://www.wikidata.org/wiki/Q242729
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

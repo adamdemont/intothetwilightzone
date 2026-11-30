@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1936-04-29'
 died: '2005-06-13'
+born_place: "Memphis, Tennessee"
+died_place: "Northridge, California"
 bio: >-
   Lane Smith appeared in "Profile in Silver" (1986), J. Neil Schulman's Kennedy time-travel story for the 1980s
   revival. A Southern character actor, he played Richard Nixon in The Final Days, the prosecutor in My Cousin Vinny
   and editor Perry White on Lois & Clark.
 relevance: core
+ids:
+  wikidata: Q740939
+  imdb: nm0809031
 sources:
 - title: Lane Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Lane_Smith
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Lane Smith"
+  url: https://www.wikidata.org/wiki/Q740939
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

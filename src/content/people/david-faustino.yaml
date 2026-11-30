@@ -1,5 +1,6 @@
 name: David Faustino
 born: '1974-03-03'
+born_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   student's great-grandfather survives on her stories. He became famous as Bud Bundy on Married... with Children
   and voiced Mako in The Legend of Korra.
 relevance: core
+ids:
+  wikidata: Q365474
+  imdb: nm0004910
 sources:
 - title: David Faustino - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Faustino
+- title: "Wikidata: David Faustino"
+  url: https://www.wikidata.org/wiki/Q365474
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -8,13 +8,22 @@ tz_credits:
   ref: 1985/nightcrawlers
 born: '1935-08-29'
 died: '2023-08-07'
+born_place: "Chicago, Illinois"
+died_place: "Bel Air, California"
 bio: >-
   Oscar-winning director William Friedkin directed one segment of the 1985 revival, Nightcrawlers, a tense
   story of a Vietnam veteran in a roadside diner whose memories take physical shape. It was a rare television
   assignment for the director of The French Connection and The Exorcist.
+ids:
+  wikidata: Q51582
+  imdb: nm0001243
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
 - title: William Friedkin - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Friedkin
+- title: "Wikidata: William Friedkin"
+  url: https://www.wikidata.org/wiki/Q51582
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

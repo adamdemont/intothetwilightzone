@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1917-02-06'
 died: '2016-12-18'
+born_place: "Budapest, Hungary"
+died_place: "Los Angeles, California"
 bio: >-
   Zsa Zsa Gabor starred in "The Painted Mirror" (1971), a second-season Night Gallery segment in which an antique
   dealer's mirror opens onto a prehistoric world. The Hungarian-born actress and socialite starred in Moulin Rouge
   (1952) and Orson Welles's Touch of Evil, but became famous above all as a television personality, celebrity of
   her nine marriages, and talk-show regular.
 relevance: related
+ids:
+  wikidata: Q207405
+  imdb: nm0001248
 sources:
 - title: Zsa Zsa Gabor - Wikipedia
   url: https://en.wikipedia.org/wiki/Zsa_Zsa_Gabor
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Zsa Zsa Gabor"
+  url: https://www.wikidata.org/wiki/Q207405
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

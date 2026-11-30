@@ -2,19 +2,28 @@ name: Sterling Holloway
 roles:
 - actor
 - voice actor
-born: '1905-01-04'
+born: '1905-01-14'
 died: '1992-11-22'
+born_place: "Cedartown, Georgia"
+died_place: "Los Angeles, California"
 bio: >-
   Sterling Holloway played the television repairman whose set begins showing a bickering couple their own past and
   future in "What's in the Box" (1964). His reedy, unmistakable voice made him one of Disney's most important voice
   actors: the adult Flower in Bambi, the Cheshire Cat in Alice in Wonderland, Kaa in The Jungle Book, and the original
   Winnie the Pooh.
 relevance: core
+ids:
+  wikidata: Q725507
+  imdb: nm0001359
 sources:
 - title: Sterling Holloway - Wikipedia
   url: https://en.wikipedia.org/wiki/Sterling_Holloway
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Sterling Holloway"
+  url: https://www.wikidata.org/wiki/Q725507
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1905-01-04 to 1905-01-14: Wikidata and the Wikipedia article (revision 1385346521) agree. Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

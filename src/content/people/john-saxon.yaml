@@ -1,6 +1,8 @@
 name: John Saxon
 born: '1936-08-05'
 died: '2020-07-25'
+born_place: "Brooklyn, New York"
+died_place: "Murfreesboro, Tennessee"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   witchcraft to be free of her dying husband. He starred in Enter the Dragon and played Lt. Thompson in A Nightmare
   on Elm Street, with a long career in Italian genre films and TV.
 relevance: related
+ids:
+  wikidata: Q470591
+  imdb: nm0768334
 sources:
 - title: John Saxon - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Saxon
+- title: "Wikidata: John Saxon"
+  url: https://www.wikidata.org/wiki/Q470591
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

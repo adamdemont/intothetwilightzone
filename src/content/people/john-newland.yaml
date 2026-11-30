@@ -1,6 +1,8 @@
 name: John Newland
 born: '1917-11-23'
 died: '2000-01-10'
+born_place: "Cincinnati, Ohio"
+died_place: "Los Angeles, California"
 roles:
 - director
 - host
@@ -12,11 +14,18 @@ bio: >-
   premiered months before The Twilight Zone and was often compared with it. He also directed the cult TV film Don't
   Be Afraid of the Dark (1973) and episodes of Thriller and Star Trek.
 relevance: related
+ids:
+  wikidata: Q324382
+  imdb: nm0627950
 sources:
 - title: John Newland - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Newland
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
+- title: "Wikidata: John Newland"
+  url: https://www.wikidata.org/wiki/Q324382
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -2,17 +2,27 @@ name: Darryl Hickman
 roles:
 - actor
 born: '1931-07-28'
+died: '2024-05-22'
+born_place: "Hollywood, California"
+died_place: "Montecito, California"
 bio: >-
   Darryl Hickman appeared in "The Time Element" (1958), Rod Serling's Desilu Playhouse drama about a man who dreams
   he is in Honolulu on the eve of Pearl Harbor, which served as the unofficial pilot for The Twilight Zone. A child
   actor in The Grapes of Wrath and Leave Her to Heaven, he later became a CBS daytime programming executive and
   acting teacher; his brother Dwayne Hickman starred as Dobie Gillis.
 relevance: core
+ids:
+  wikidata: Q3016561
+  imdb: nm0382718
 sources:
 - title: Darryl Hickman - Wikipedia
   url: https://en.wikipedia.org/wiki/Darryl_Hickman
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
+- title: "Wikidata: Darryl Hickman"
+  url: https://www.wikidata.org/wiki/Q3016561
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

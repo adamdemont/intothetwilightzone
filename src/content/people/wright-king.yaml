@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1923-01-11'
 died: '2018-11-25'
+born_place: "Okmulgee, Oklahoma"
+died_place: "Canoga Park, California"
 bio: >-
   Wright King played the reporter Paul Carson in "Shadow Play" (1961), the story of a condemned man who insists
   the world around him is his recurring dream, and returned as the janitor Hecate in "Of Late I Think of Cliffordville"
   (1963). He was a regular as Jason Nichols on Wanted Dead or Alive with Steve McQueen and appeared in A Streetcar
   Named Desire (1951) and as Dr. Galen in Planet of the Apes (1968).
 relevance: core
+ids:
+  wikidata: Q15402259
+  imdb: nm0455389
 sources:
 - title: Wright King - Wikipedia
   url: https://en.wikipedia.org/wiki/Wright_King
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Wright King"
+  url: https://www.wikidata.org/wiki/Q15402259
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

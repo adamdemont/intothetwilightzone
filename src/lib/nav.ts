@@ -1,7 +1,7 @@
 // The site's navigation model: Adam's menu sheet (2026-11-27, decision 0015), seven groups each with columns of
 // categories and their subcategories, with counts. Base.astro renders it as the main menu; the group pages, home
 // page and All categories use it too, so every view of the structure agrees. Read lists its formats in Adam's
-// order and its topic collections; Discover's People column holds real people, characters and fans with the forums;
+// order and its topic collections; Discover's People column holds real people and fans with the forums, then Characters;
 // Places lists the real places' kinds, then Settings; Play lists each kind of game and the games on this site;
 // Collect and Legacy span every category.
 import { catalog, countOf, type CatInfo } from './catalog';
@@ -52,13 +52,21 @@ export async function navModel(): Promise<NavVerb[]> {
       cols = ordered.map((s) => ({ title: READ_LABEL[s.slug] ?? s.title, href: `/reading/${s.slug}/`, n: s.entries.length, isNew: s.isNew, blurb: s.blurb, subs: [] }));
       collections = subLinks(r, (s) => READ_COLLECTIONS.includes(s));
     } else if (v.slug === 'discover') {
-      // Discover (Adam, 2026-11-28; Meet on the 2026-11-27 sheet): Organizations; People, which holds real people, characters and fans, with the forums
+      // Discover (Adam, 2026-11-28; Meet on the 2026-11-27 sheet): Organizations; People, which holds real people and fans, with the forums; Characters after it
       // (their contents live in the accounts database, so they carry no build-time count); Places; Events, which
       // holds History's shelves and links the Timeline.
       cols = v.categories.map((c) => get(c.slug)).filter(Boolean).map((c) => c!.slug === 'places' ? placesCol(c!) : col(c!));
-      const people = cols.find((c) => c.href === '/people/');
+      // Characters are a table of their own after People (Adam, 2026-11-29), so People counts real people only.
+      const pi = cols.findIndex((c) => c.title === 'People');
+      const pc = get('people');
+      if (pi >= 0 && pc) {
+        const ch = pc.subs.find((s) => s.slug === 'characters');
+        cols[pi] = col(pc, (s) => s !== 'characters');
+        cols.splice(pi + 1, 0, { title: 'Characters', href: catHref('characters'), n: new Set(ch?.entries.map((e) => e.key)).size, blurb: ch?.blurb, subs: [] });
+      }
+      const people = cols[pi];
       if (people) people.subs.push({ title: 'Community forums', href: '/community/forum/', n: 0, live: true }, { title: 'Fan contributions', href: '/community/uploads/', n: 0, live: true });
-      cols.find((c) => c.href === '/events/')?.subs.push({ title: 'Timeline', href: '/timeline/', n: 0, live: true });
+      cols.find((c) => c.title === 'Events')?.subs.push({ title: 'Timeline', href: '/timeline/', n: 0, live: true });
     } else if (v.slug === 'collect') {
       // Collect (Adam's sheet: all categories): one column per category with things a fan can own, its shelves below,
       // then the visitor's own collection. Merchandise lists its shelves A to Z.

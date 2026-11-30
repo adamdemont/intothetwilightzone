@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1907-02-15'
 died: '1994-01-01'
+born_place: "New York City, New York"
+died_place: "Santa Monica, California"
 bio: >-
   Cesar Romero played Count Dracula in "A Matter of Semantics" (1971), a Night Gallery blackout sketch in which
   the vampire tries to make a withdrawal at a blood bank. A Hollywood leading man and dancer from the 1930s, he
   appeared in The Thin Man and Ocean's 11 (1960) and became a pop-culture icon as the Joker on the 1960s Batman
   series.
 relevance: related
+ids:
+  wikidata: Q443585
+  imdb: nm0003110
 sources:
 - title: Cesar Romero - Wikipedia
   url: https://en.wikipedia.org/wiki/Cesar_Romero
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Cesar Romero"
+  url: https://www.wikidata.org/wiki/Q443585
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

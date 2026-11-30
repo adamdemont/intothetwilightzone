@@ -1,6 +1,8 @@
 name: Susan Gordon
 born: '1949-07-27'
 died: '2011-12-11'
+born_place: "Saint Paul, Minnesota"
+died_place: "Teaneck, New Jersey"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   "The Fugitive" (1962). The daughter of director Bert I. Gordon, she was a child actress in The Five Pennies and
   her father's Tormented and Attack of the Puppet People.
 relevance: core
+ids:
+  wikidata: Q2368876
+  imdb: nm0330629
 sources:
 - title: Susan Gordon - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Gordon
+- title: "Wikidata: Susan Gordon"
+  url: https://www.wikidata.org/wiki/Q2368876
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,0 +1,18 @@
+---
+// A click-to-play stand-in for a player the rights holder offers (src/lib/embeds.ts, decision 0019). Nothing loads
+// from the host until the visitor presses Play; then public/media-players.js swaps in the host's own player.
+import type { Embed } from '../lib/embeds';
+interface Props { embed: Embed; title: string; uploader?: string; duration?: string }
+const { embed, title, uploader, duration } = Astro.props;
+const audio = /audio|spotify|soundcloud/.test(embed.kind);
+---
+<div class={`tz-embed ${audio ? 'tz-embed-audio' : 'tz-embed-video'}`}>
+  <button type="button" class="tz-embed-poster" data-embed={embed.src} data-kind={embed.kind} data-title={`${title} (${embed.host} player)`}>
+    <span class="tz-embed-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg></span>
+    <span class="tz-embed-label">
+      <strong>{audio ? 'Listen' : 'Play'}: {title}</strong>
+      <span>{[duration, `on ${embed.host}`, uploader && `posted by ${uploader}`].filter(Boolean).join(' · ')}</span>
+    </span>
+  </button>
+  <p class="tz-embed-note">The player comes from {embed.host} and loads only when you press play. {embed.host} may set cookies once it does.</p>
+</div>

@@ -1,18 +1,27 @@
 name: Jean Hale
 born: '1938'
 died: '2021'
+born_place: "Salt Lake City, Utah"
+died_place: "Santa Monica, California"
 roles:
 - actor
 bio: >-
   Jean Hale guest-starred on Rod Serling's western The Loner in "A Question of Guilt" (1966). She is remembered
   for In Like Flint (1967), The St. Valentine's Day Massacre and a guest role on the 1960s Batman series.
 relevance: related
+ids:
+  wikidata: Q3172474
+  imdb: nm0354933
 sources:
 - title: Jean Hale - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_Hale
 - title: Jean Hale (1938-2021), actress known for In Like Flint, Batman - Legacy.com
   url: >-
     https://www.legacy.com/news/celebrity-deaths/jean-hale-1938-2021-actress-known-for-in-like-flint-batman
+- title: "Wikidata: Jean Hale"
+  url: https://www.wikidata.org/wiki/Q3172474
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

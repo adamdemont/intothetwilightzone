@@ -3,17 +3,25 @@ roles:
 - actor
 - voice actor
 born: '1962-02-27'
+born_place: "Winnetka, Illinois"
 bio: >-
   Adam Baldwin starred in four Twilight Zone Radio Dramas, the audio remakes of original episodes: "Nervous Man
   in a Four-Dollar Room," "The Old Man in the Cave," "Mr. Denton on Doomsday" and "King Nine Will Not Return." He
   is known for playing Animal Mother in Full Metal Jacket (1987), the mercenary Jayne Cobb in Firefly and Serenity,
   and NSA agent John Casey on Chuck.
 relevance: related
+ids:
+  wikidata: Q312161
+  imdb: nm0000284
 sources:
 - title: Adam Baldwin - Wikipedia
   url: https://en.wikipedia.org/wiki/Adam_Baldwin
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Adam Baldwin"
+  url: https://www.wikidata.org/wiki/Q312161
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

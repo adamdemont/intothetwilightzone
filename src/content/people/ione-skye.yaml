@@ -2,16 +2,24 @@ name: Ione Skye
 roles:
 - actor
 born: '1970-09-04'
+born_place: "Hertfordshire, United Kingdom"
 bio: >-
   Ione Skye appeared in "Night Route" (2002), an episode of the UPN revival of The Twilight Zone. She is known for
   River's Edge and for playing Diane Court opposite John Cusack in Say Anything... (1989). She is the daughter of
   the singer Donovan.
 relevance: core
+ids:
+  wikidata: Q271590
+  imdb: nm0001746
 sources:
 - title: Ione Skye - Wikipedia
   url: https://en.wikipedia.org/wiki/Ione_Skye
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Ione Skye"
+  url: https://www.wikidata.org/wiki/Q271590
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

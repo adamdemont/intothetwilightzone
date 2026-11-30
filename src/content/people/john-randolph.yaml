@@ -1,6 +1,8 @@
 name: John Randolph
 born: '1915-06-01'
 died: '2004-02-24'
+born_place: "New York City, New York"
+died_place: "Hollywood, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   in the 1950s, he returned to films in Seconds (1966) and later appeared in Serpico and Prizzi's Honor, won a Tony
   for Broadway Bound, and played Roseanne's father on Roseanne.
 relevance: related
+ids:
+  wikidata: Q532715
+  imdb: nm0709907
 sources:
 - title: John Randolph (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Randolph_(actor)
+- title: "Wikidata: John Randolph (actor)"
+  url: https://www.wikidata.org/wiki/Q532715
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

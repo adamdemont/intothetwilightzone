@@ -16,6 +16,8 @@ tz_credits:
   ref: 2002/its-still-a-good-life
 born: '1923-01-11'
 died: '1998-04-28'
+born_place: "Los Angeles, California"
+died_place: "San Bernardino, California"
 bio: >-
   Jerome Bixby wrote It's a Good Life (1953), the short story about a small boy with godlike powers that
   Rod Serling adapted into one of the original series' most famous episodes. The story was remade as a
@@ -24,7 +26,14 @@ bio: >-
   for Fantastic Voyage, and finished The Man from Earth on his deathbed.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jerome_Bixby
+ids:
+  wikidata: Q590532
+  imdb: nm0003198
 sources:
 - title: Jerome Bixby - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerome_Bixby
+- title: "Wikidata: Jerome Bixby"
+  url: https://www.wikidata.org/wiki/Q590532
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

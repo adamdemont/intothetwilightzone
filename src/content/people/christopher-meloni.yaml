@@ -2,16 +2,24 @@ name: Christopher Meloni
 roles:
 - actor
 born: '1961-04-02'
+born_place: "Washington, D.C., District of Columbia"
 bio: >-
   Christopher Meloni starred with Jenna Elfman in "A Human Face" (2020), the second-season episode of the Jordan
   Peele revival about grieving parents visited by an alien that takes their dead daughter's form. He is best known
   as Detective Elliot Stabler on Law & Order: Special Victims Unit and Organized Crime, and as Chris Keller on Oz.
 relevance: core
+ids:
+  wikidata: Q380095
+  imdb: nm0005221
 sources:
 - title: Christopher Meloni - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Meloni
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
+- title: "Wikidata: Christopher Meloni"
+  url: https://www.wikidata.org/wiki/Q380095
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

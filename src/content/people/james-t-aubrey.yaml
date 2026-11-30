@@ -7,17 +7,26 @@ tz_credits:
   role: CBS president during the run
 born: '1918'
 died: '1994'
+born_place: "LaSalle, Illinois"
+died_place: "Los Angeles, California"
 bio: >-
   James T. Aubrey was president of CBS Television for most of the original Twilight Zone's run, and his decisions
   shaped its later years: the network dropped the show from its fall 1962 schedule, brought it back in January 1963
   as an hour-long series, and returned it to half an hour for a final season before ending it in 1964. Aubrey ran
   CBS from 1959 to 1965, a period of record ratings built on rural comedies such as The Beverly Hillbillies, and
   he was nicknamed the Smiling Cobra for his hard dealing. He later headed MGM.
+ids:
+  wikidata: Q6144143
+  imdb: nm0041407
 sources:
 - title: 'Wikipedia: James T. Aubrey'
   url: https://en.wikipedia.org/wiki/James_T._Aubrey
 - title: 'SlashFilm: Why The Twilight Zone season 4 had hour-long episodes'
   url: https://slashfilm.com/1726338/the-twilight-zone-season-4-hour-long-episodes-explained
+- title: "Wikidata: James T. Aubrey"
+  url: https://www.wikidata.org/wiki/Q6144143
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: core
 last_verified: '2026-11-20'

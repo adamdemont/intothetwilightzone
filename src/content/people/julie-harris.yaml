@@ -1,6 +1,8 @@
 name: Julie Harris
 born: '1925-12-02'
 died: '2013-08-24'
+born_place: "Grosse Pointe, Michigan"
+died_place: "West Chatham, Massachusetts"
 roles:
 - actor
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   for The Member of the Wedding. She also starred in East of Eden and The Haunting and played Lilimae Clements on
   Knots Landing.
 relevance: related
+ids:
+  wikidata: Q236708
+  imdb: nm0364915
 sources:
 - title: Julie Harris - Wikipedia
   url: https://en.wikipedia.org/wiki/Julie_Harris
 - title: Requiem for a Heavyweight (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight_(film)
+- title: "Wikidata: Julie Harris"
+  url: https://www.wikidata.org/wiki/Q236708
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

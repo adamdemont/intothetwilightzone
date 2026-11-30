@@ -36,6 +36,8 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1929-07-10'
 died: '2015-12-25'
+born_place: "Cheyenne, Wyoming"
+died_place: "North Hills, California"
 bio: >-
   George Clayton Johnson was part of the Beaumont–Matheson circle and contributed some of The Twilight
   Zone's gentlest and most humane stories, including A Game of Pool, Nothing in the Dark and Kick the
@@ -44,6 +46,9 @@ bio: >-
   wrote the story behind Ocean's 11, and scripted The Man Trap, the first Star Trek episode ever broadcast.
 links:
   wikipedia: https://en.wikipedia.org/wiki/George_Clayton_Johnson
+ids:
+  wikidata: Q325422
+  imdb: nm0425138
 sources:
 - title: George Clayton Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Clayton_Johnson
@@ -51,6 +56,10 @@ sources:
   url: https://locusmag.com/2015/12/george-clayton-johnson-1929-2015
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
+- title: "Wikidata: George Clayton Johnson"
+  url: https://www.wikidata.org/wiki/Q325422
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'
 media:
 - title: 'George Clayton Johnson interview, The Interviews: An Oral History of Television'

@@ -7,16 +7,24 @@ tz_credits:
   role: special makeup effects designer (Dante segment)
   ref: films/twilight-zone-the-movie
 born: '1959'
+born_place: "El Monte, California"
 bio: >-
   Rob Bottin designed the special makeup and creature effects for Joe Dante's It's a Good Life segment of Twilight
   Zone: The Movie (1983), including the cartoon monsters that Anthony conjures. He had worked with Dante on The
   Howling and created the creature effects of John Carpenter's The Thing. He later did RoboCop and Total Recall,
   which earned him a special achievement Academy Award.
+ids:
+  wikidata: Q1341669
+  imdb: nm0001964
 sources:
 - title: 'Wikipedia: Rob Bottin'
   url: https://en.wikipedia.org/wiki/Rob_Bottin
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: Rob Bottin"
+  url: https://www.wikidata.org/wiki/Q1341669
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 relevance: core
 last_verified: '2026-11-20'

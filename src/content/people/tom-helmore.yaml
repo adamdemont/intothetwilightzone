@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1904-01-04'
 died: '1995-09-12'
+born_place: "London, United Kingdom"
+died_place: "Longboat Key, Florida"
 bio: >-
   Tom Helmore appeared in "The Caterpillar" (1972), the Night Gallery segment in which a planter in Borneo plots
   to have an earwig crawl into his rival's ear, with Laurence Harvey. The English actor is best remembered as Gavin
   Elster, the old friend who sets up James Stewart in Alfred Hitchcock's Vertigo (1958).
 relevance: related
+ids:
+  wikidata: Q919651
+  imdb: nm0375738
 sources:
 - title: Tom Helmore - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Helmore
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Tom Helmore"
+  url: https://www.wikidata.org/wiki/Q919651
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

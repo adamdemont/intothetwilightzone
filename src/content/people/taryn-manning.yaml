@@ -1,5 +1,6 @@
 name: Taryn Manning
 born: '1978-11-06'
+born_place: "Falls Church, Virginia"
 roles:
 - actor
 - singer
@@ -8,9 +9,16 @@ bio: >-
   8 Mile, and is best known as the inmate Tiffany "Pennsatucky" Doggett on Orange Is the New Black. She is also
   a singer in the electronic duo Boomkat.
 relevance: core
+ids:
+  wikidata: Q237669
+  imdb: nm0543383
 sources:
 - title: Taryn Manning - Wikipedia
   url: https://en.wikipedia.org/wiki/Taryn_Manning
+- title: "Wikidata: Taryn Manning"
+  url: https://www.wikidata.org/wiki/Q237669
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

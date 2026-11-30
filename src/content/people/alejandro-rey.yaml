@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1930-02-08'
 died: '1987-05-21'
+born_place: "Buenos Aires, Argentina"
+died_place: "Los Angeles, California"
 bio: >-
   Alejandro Rey starred in "The Doll of Death" (1973), a late Night Gallery hour about a jilted lover's voodoo revenge.
   The Argentine actor played the playboy Carlos Ramirez on The Flying Nun and also appeared in Fun in Acapulco and
   Moscow on the Hudson.
 relevance: related
+ids:
+  wikidata: Q2832466
+  imdb: nm0721031
 sources:
 - title: Alejandro Rey - Wikipedia
   url: https://en.wikipedia.org/wiki/Alejandro_Rey
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Alejandro Rey"
+  url: https://www.wikidata.org/wiki/Q2832466
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

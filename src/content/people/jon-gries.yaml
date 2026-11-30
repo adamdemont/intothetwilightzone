@@ -2,15 +2,23 @@ name: Jon Gries
 roles:
 - actor
 born: '1957-06-17'
+born_place: "Glendale, California"
 bio: >-
   Jon Gries appeared in "Shelter Skelter" (1987), a 1980s-revival segment starring Joe Mantegna as a survivalist
   in a fallout shelter. He is known as Uncle Rico in Napoleon Dynamite and as Roger Linus on Lost.
 relevance: core
+ids:
+  wikidata: Q1319770
+  imdb: nm0340973
 sources:
 - title: Jon Gries - Wikipedia
   url: https://en.wikipedia.org/wiki/Jon_Gries
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Jon Gries"
+  url: https://www.wikidata.org/wiki/Q1319770
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

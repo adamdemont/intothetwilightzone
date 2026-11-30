@@ -1,15 +1,24 @@
 name: Chris McKay
+born: '1973-11-11'
+born_place: "Winter Park, Florida"
 roles:
 - director
 bio: >-
   Chris McKay directed The Lego Batman Movie (2017), which includes a spoof of "Nightmare at 20,000 Feet" with a
   gremlin on an airplane wing. He also directed Robot Chicken episodes and The Tomorrow War.
 relevance: tangential
+ids:
+  wikidata: Q20676250
+  imdb: nm0003021
 sources:
 - title: Chris McKay - Wikipedia
   url: https://en.wikipedia.org/wiki/Chris_McKay
 - title: The Lego Batman Movie - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Lego_Batman_Movie
+- title: "Wikidata: Chris McKay"
+  url: https://www.wikidata.org/wiki/Q20676250
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

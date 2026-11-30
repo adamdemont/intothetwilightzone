@@ -9,15 +9,24 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1919'
 died: '2008'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Pacific Palisades, California"
 bio: >-
   Alexander Courage orchestrated music for Twilight Zone: The Movie (1983), working on Jerry Goldsmith's score and
   its treatment of the series theme. He wrote the theme for Star Trek and spent decades as one of Hollywood's leading
   orchestrators, often for Goldsmith.
+ids:
+  wikidata: Q1394107
+  imdb: nm0006021
 sources:
 - title: 'Wikipedia: Alexander Courage'
   url: https://en.wikipedia.org/wiki/Alexander_Courage
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: Alexander Courage"
+  url: https://www.wikidata.org/wiki/Q1394107
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: core
 last_verified: '2026-11-20'

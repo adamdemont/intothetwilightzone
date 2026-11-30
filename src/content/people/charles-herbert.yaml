@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1948-12-23'
 died: '2015-10-31'
+born_place: "Culver City, California"
+died_place: "Las Vegas, Nevada"
 bio: >-
   Charles Herbert played Tom, one of the motherless children whose family buys a robot grandmother, in Ray Bradbury's
   "I Sing the Body Electric" (1962). He was one of the busiest child actors of the late 1950s, best known for The
   Fly (1958) as the son of the doomed scientist, The Colossus of New York and William Castle's 13 Ghosts (1960).
 relevance: core
+ids:
+  wikidata: Q5078990
+  imdb: nm0378517
 sources:
 - title: Charles Herbert - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Herbert
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Charles Herbert"
+  url: https://www.wikidata.org/wiki/Q5078990
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

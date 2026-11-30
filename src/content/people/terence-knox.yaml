@@ -1,4 +1,6 @@
 name: Terence Knox
+born: '1946-12-16'
+born_place: "Richland, Washington"
 roles:
 - actor
 bio: >-
@@ -6,11 +8,18 @@ bio: >-
   Cold Equations" (1989), the 1985 revival's adaptation of Tom Godwin's story. He played Dr. Peter White on St.
   Elsewhere and Sergeant Zeke Anderson on Tour of Duty.
 relevance: core
+ids:
+  wikidata: Q432454
+  imdb: nm0461679
 sources:
 - title: Terence Knox - Wikipedia
   url: https://en.wikipedia.org/wiki/Terence_Knox
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Terence Knox"
+  url: https://www.wikidata.org/wiki/Q432454
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

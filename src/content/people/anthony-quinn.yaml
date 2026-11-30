@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1915-04-21'
 died: '2001-06-03'
+born_place: "Chihuahua City, Mexico"
+died_place: "Boston, Massachusetts"
 bio: >-
   Anthony Quinn played the punch-drunk boxer Mountain Rivera in the 1962 film of Rod Serling's Requiem for a Heavyweight,
   and starred in The Salamander (1981), made after Serling's death from his screenplay of Morris West's novel. Quinn
   won two Academy Awards, for Viva Zapata! and Lust for Life, and is famed for Zorba the Greek and Lawrence of Arabia.
 relevance: related
+ids:
+  wikidata: Q83484
+  imdb: nm0000063
 sources:
 - title: Anthony Quinn - Wikipedia
   url: https://en.wikipedia.org/wiki/Anthony_Quinn
 - title: Requiem for a Heavyweight (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight_(film)
+- title: "Wikidata: Anthony Quinn"
+  url: https://www.wikidata.org/wiki/Q83484
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,4 +1,8 @@
 name: Leon Belasco
+born: '1901-10-11'
+died: '1988-06-01'
+born_place: "Odesa, Ukraine"
+died_place: "Orange, California"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   becoming a Hollywood character actor. Over several decades he played a long line of excitable waiters, musicians
   and continental types in films and on television.
 relevance: core
+ids:
+  wikidata: Q6524510
+  imdb: nm0067589
 sources:
 - title: Leon Belasco - Wikipedia
   url: https://en.wikipedia.org/wiki/Leon_Belasco
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/A_Kind_of_a_Stopwatch
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Leon Belasco"
+  url: https://www.wikidata.org/wiki/Q6524510
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

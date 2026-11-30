@@ -1,4 +1,8 @@
 name: Carmen Mathews
+born: '1911-05-08'
+died: '1995-08-31'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Redding, Connecticut"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   stage actress with a long Broadway career, and she made frequent television appearances from the 1950s on, including
   many episodes of Alfred Hitchcock Presents.
 relevance: core
+ids:
+  wikidata: Q2939613
+  imdb: nm0558618
 sources:
 - title: Carmen Mathews - Wikipedia
   url: https://en.wikipedia.org/wiki/Carmen_Mathews
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Static_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Carmen Mathews"
+  url: https://www.wikidata.org/wiki/Q2939613
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

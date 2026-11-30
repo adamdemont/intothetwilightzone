@@ -2,14 +2,22 @@ name: Jenny Agutter
 roles:
 - actor
 born: '1952-12-20'
+born_place: "Taunton, United Kingdom"
 bio: >-
   Jenny Agutter played Jessica 6 in Logan's Run (1976), MGM's film of the novel by William F. Nolan and Twilight
   Zone writer George Clayton Johnson. She starred in Walkabout, The Railway Children and An American Werewolf in
   London, won a BAFTA for Equus, and plays Sister Julienne on Call the Midwife.
 relevance: tangential
+ids:
+  wikidata: Q234883
+  imdb: nm0000256
 sources:
 - title: Jenny Agutter - Wikipedia
   url: https://en.wikipedia.org/wiki/Jenny_Agutter
+- title: "Wikidata: Jenny Agutter"
+  url: https://www.wikidata.org/wiki/Q234883
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

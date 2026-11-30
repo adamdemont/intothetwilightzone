@@ -1,6 +1,8 @@
 name: Bill Bixby
 born: '1934-01-22'
 died: '1993-11-21'
+born_place: "San Francisco, California"
+died_place: "Century City, California"
 roles:
 - actor
 - director
@@ -10,9 +12,16 @@ bio: >-
   of the Sorcerer" (both 1972). He starred in My Favorite Martian, The Courtship of Eddie's Father and, as David
   Banner, The Incredible Hulk, and directed episodes of Blossom.
 relevance: core
+ids:
+  wikidata: Q498503
+  imdb: nm0084642
 sources:
 - title: Bill Bixby - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Bixby
+- title: "Wikidata: Bill Bixby"
+  url: https://www.wikidata.org/wiki/Q498503
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

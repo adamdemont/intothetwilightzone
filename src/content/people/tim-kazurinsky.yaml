@@ -1,5 +1,6 @@
 name: Tim Kazurinsky
 born: '1950-03-03'
+born_place: "Johnstown, Pennsylvania"
 roles:
 - actor
 - voice actor
@@ -10,11 +11,18 @@ bio: >-
   Me" and "There Goes the Neighborhood." A Second City alumnus, he was a Saturday Night Live cast member from 1981
   to 1984 and played Sweetchuck in the Police Academy films.
 relevance: related
+ids:
+  wikidata: Q523958
+  imdb: nm0443730
 sources:
 - title: Tim Kazurinsky - Wikipedia
   url: https://en.wikipedia.org/wiki/Tim_Kazurinsky
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Tim Kazurinsky"
+  url: https://www.wikidata.org/wiki/Q523958
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1933-03-22'
 died: '2013-05-15'
+born_place: "St. Louis, Missouri"
+died_place: "Topanga, California"
 bio: >-
   Linden Chiles was a character actor from St. Louis who worked steadily in American television from 1960
   until 2013. He appeared in the original series episode "Four O'Clock" and had recurring roles on East
@@ -11,10 +13,17 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Linden_Chiles
 relevance: core
+ids:
+  wikidata: Q2656125
+  imdb: nm0157607
 sources:
 - title: Linden Chiles - Wikipedia
   url: https://en.wikipedia.org/wiki/Linden_Chiles
   note: Lists The Twilight Zone among his guest roles; the episode title comes from the site's Four O'Clock record.
+- title: "Wikidata: Linden Chiles"
+  url: https://www.wikidata.org/wiki/Q2656125
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

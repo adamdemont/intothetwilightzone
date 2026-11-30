@@ -3,16 +3,24 @@ roles:
 - actor
 - narrator
 born: '1941-10-10'
+born_place: "Manhattan, New York"
 bio: >-
   Peter Coyote starred as Adam Grant, the man who insists he is reliving the same nightmare of execution, in the
   1986 remake of Serling's "Shadow Play." He played Keys in E.T. the Extra-Terrestrial and became a leading documentary
   narrator, winning an Emmy for narrating Ken Burns's The Roosevelts.
 relevance: core
+ids:
+  wikidata: Q354873
+  imdb: nm0001075
 sources:
 - title: Peter Coyote - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Coyote
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Peter Coyote"
+  url: https://www.wikidata.org/wiki/Q354873
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

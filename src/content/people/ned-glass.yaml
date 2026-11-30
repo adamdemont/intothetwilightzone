@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1906-04-01'
 died: '1984-06-15'
+born_place: "Radom, Poland"
+died_place: "Encino, California"
 bio: >-
   Ned Glass appeared in "Last Rites for a Dead Druid" (1972), a Night Gallery segment written by Alvin Sapinsley
   about a garden statue that comes alive. A Polish-born character actor, he played Doc the drugstore owner in West
   Side Story and appeared in North by Northwest and Charade.
 relevance: related
+ids:
+  wikidata: Q453549
+  imdb: nm0321982
 sources:
 - title: Ned Glass - Wikipedia
   url: https://en.wikipedia.org/wiki/Ned_Glass
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Ned Glass"
+  url: https://www.wikidata.org/wiki/Q453549
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

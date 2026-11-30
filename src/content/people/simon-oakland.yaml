@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1915-08-28'
 died: '1983-08-29'
+born_place: "Brooklyn, New York"
+died_place: "Cathedral City, California"
 bio: >-
   Simon Oakland played DeCruz, one of the gold thieves who sleep a century in "The Rip Van Winkle Caper" (1961),
   and Captain Beecham, commander of a destroyer that hears tapping from a sunken submarine, in "The Thirty-Fathom
   Grave" (1963). He is remembered as the psychiatrist who explains Norman Bates in Psycho and as editor Tony Vincenzo
   on Kolchak: The Night Stalker.
 relevance: core
+ids:
+  wikidata: Q2287751
+  imdb: nm0643000
 sources:
 - title: Simon Oakland - Wikipedia
   url: https://en.wikipedia.org/wiki/Simon_Oakland
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Simon Oakland"
+  url: https://www.wikidata.org/wiki/Q2287751
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

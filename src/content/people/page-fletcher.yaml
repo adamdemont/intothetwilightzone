@@ -1,13 +1,22 @@
 name: Page Fletcher
+born: '1950-02-25'
+born_place: "Bass River, Canada"
 roles:
 - actor
 bio: >-
   Page Fletcher appeared in "Cat and Mouse" (1989), one of the last episodes of the Toronto-made 1985 revival. The
   Canadian actor is best known as the Hitchhiker, the host of HBO's anthology The Hitchhiker.
 relevance: core
+ids:
+  wikidata: Q4355121
+  imdb: nm0282088
 sources:
 - title: Page Fletcher - Wikipedia
   url: https://en.wikipedia.org/wiki/Page_Fletcher
+- title: "Wikidata: Page Fletcher"
+  url: https://www.wikidata.org/wiki/Q4355121
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

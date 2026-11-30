@@ -8,12 +8,17 @@ tz_credits:
   ref: 1959/the-lateness-of-the-hour
 born: '1907-08-03'
 died: '1995-03-10'
+born_place: "Denver, Colorado"
+died_place: "Hollywood, California"
 bio: >-
   Irene Tedrow played Mrs. Loren, the wife who has grown dependent on her husband's robot servants, in "The Lateness
   of the Hour" (1960), one of the season-two episodes shot on videotape. She came up through radio, where she played
   the mother in Meet Corliss Archer, and became one of television's most familiar character actresses. Her best-known
   recurring role was Mrs. Lucy Elkins on Dennis the Menace.
 relevance: core
+ids:
+  wikidata: Q367905
+  imdb: nm0853792
 sources:
 - title: Irene Tedrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Irene_Tedrow
@@ -21,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Lateness_of_the_Hour_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Irene Tedrow"
+  url: https://www.wikidata.org/wiki/Q367905
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

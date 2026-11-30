@@ -1,6 +1,8 @@
 name: Lee Philips
 born: '1927-01-10'
 died: '1999-03-03'
+born_place: "New York City, New York"
+died_place: "Brentwood, California"
 roles:
 - actor
 - director
@@ -11,9 +13,16 @@ bio: >-
   he became a television director whose credits include The Dick Van Dyke Show, The Andy Griffith Show and many
   TV films.
 relevance: core
+ids:
+  wikidata: Q2676755
+  imdb: nm0680097
 sources:
 - title: Lee Philips - Wikipedia
   url: https://en.wikipedia.org/wiki/Lee_Philips
+- title: "Wikidata: Lee Philips"
+  url: https://www.wikidata.org/wiki/Q2676755
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

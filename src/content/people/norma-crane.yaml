@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1928-11-10'
 died: '1973-09-28'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Norma Crane played Gretchen, the former lover who can expose a hidden Nazi war criminal (Richard Kiley), in "Escape
   Route," the Rod Serling segment of the 1969 Night Gallery pilot film. She is best remembered as Golde, Tevye's
   wife, in the film of Fiddler on the Roof (1971).
 relevance: related
+ids:
+  wikidata: Q7051657
+  imdb: nm0186408
 sources:
 - title: Norma Crane - Wikipedia
   url: https://en.wikipedia.org/wiki/Norma_Crane
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Norma Crane"
+  url: https://www.wikidata.org/wiki/Q7051657
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

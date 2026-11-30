@@ -2,16 +2,24 @@ name: George Dzundza
 roles:
 - actor
 born: '1945-07-19'
+born_place: "Rosenheim, Germany"
 bio: >-
   George Dzundza starred in "Red Snow" (1986), a revival episode in which a KGB colonel sent to a remote Siberian
   gulag town finds its residents are vampires. Born in Germany to a Ukrainian family, he appeared in The Deer Hunter
   (1978) and Basic Instinct, and was Sergeant Max Greevey in the first season of Law & Order.
 relevance: core
+ids:
+  wikidata: Q164624
+  imdb: nm0001169
 sources:
 - title: George Dzundza - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Dzundza
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: George Dzundza"
+  url: https://www.wikidata.org/wiki/Q164624
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

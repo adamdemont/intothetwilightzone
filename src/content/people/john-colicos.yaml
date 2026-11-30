@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1928-12-10'
 died: '2000-03-06'
+born_place: "Toronto, Canada"
+died_place: "Toronto, Canada"
 bio: >-
   John Colicos appeared in "Lone Survivor" (1971), a first-season Night Gallery segment about a lifeboat survivor
   picked up by a passing ocean liner. The Canadian actor is best known as the traitor Count Baltar on the original
   Battlestar Galactica and as the Klingon commander Kor on Star Trek.
 relevance: related
+ids:
+  wikidata: Q322399
+  imdb: nm0171475
 sources:
 - title: John Colicos - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Colicos
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: John Colicos"
+  url: https://www.wikidata.org/wiki/Q322399
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

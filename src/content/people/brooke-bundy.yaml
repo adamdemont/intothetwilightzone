@@ -2,16 +2,24 @@ name: Brooke Bundy
 roles:
 - actor
 born: '1944-08-08'
+born_place: "New York City, New York"
 bio: >-
   Brooke Bundy appeared in "Death on a Barge" (1973), the Night Gallery segment directed by Leonard Nimoy about
   a young man who falls for a vampire living on a canal barge. She played Elaine Parker in A Nightmare on Elm Street
   3 and 4 and appeared on General Hospital.
 relevance: related
+ids:
+  wikidata: Q529961
+  imdb: nm0120401
 sources:
 - title: Brooke Bundy - Wikipedia
   url: https://en.wikipedia.org/wiki/Brooke_Bundy
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Brooke Bundy"
+  url: https://www.wikidata.org/wiki/Q529961
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

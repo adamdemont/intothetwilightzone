@@ -1,6 +1,8 @@
 name: David Rayfiel
 born: '1923-09-09'
 died: '2011-06-22'
+born_place: "New York City, New York"
+died_place: "New York City, New York"
 roles:
 - writer
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   story, and "Whisper" (1973). He is best known as Sydney Pollack's longtime screenwriting collaborator on Three
   Days of the Condor, Out of Africa, The Firm and other films.
 relevance: related
+ids:
+  wikidata: Q526181
+  imdb: nm0713128
 sources:
 - title: David Rayfiel - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Rayfiel
+- title: "Wikidata: David Rayfiel"
+  url: https://www.wikidata.org/wiki/Q526181
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

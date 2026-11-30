@@ -1,5 +1,6 @@
 name: Byron Mann
 born: '1967-08-13'
+born_place: "Hong Kong, People's Republic of China"
 roles:
 - actor
 - voice actor
@@ -8,11 +9,18 @@ bio: >-
   about a Japanese American man and a WWII veteran. He is known for Street Fighter (1994), The Man with the Iron
   Fists, The Big Short and Skyscraper.
 relevance: related
+ids:
+  wikidata: Q771329
+  imdb: nm0542677
 sources:
 - title: Byron Mann - Wikipedia
   url: https://en.wikipedia.org/wiki/Byron_Mann
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Byron Mann"
+  url: https://www.wikidata.org/wiki/Q771329
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

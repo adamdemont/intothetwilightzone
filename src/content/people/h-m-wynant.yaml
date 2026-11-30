@@ -3,12 +3,16 @@ roles:
 - actor
 - voice actor
 born: '1927'
+born_place: "Detroit, Michigan"
 bio: >-
   H. M. Wynant voiced roles in three Twilight Zone Radio Dramas adaptations: "Of Late I Think of Cliffordville,"
   "The Trade-Ins" and "Death's Head Revisited." A character actor with more than five decades of television credits,
   he was a frequent face in 1950s and 1960s westerns and crime shows and later appeared in Dallas and Star Trek:
   The Next Generation.
 relevance: related
+ids:
+  wikidata: Q5627977
+  imdb: nm0943894
 sources:
 - title: H. M. Wynant - Wikipedia
   url: https://en.wikipedia.org/wiki/H._M._Wynant
@@ -16,6 +20,10 @@ sources:
   url: https://www.boomermagazine.com/h-m-wynant-character-actor/
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: H. M. Wynant"
+  url: https://www.wikidata.org/wiki/Q5627977
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

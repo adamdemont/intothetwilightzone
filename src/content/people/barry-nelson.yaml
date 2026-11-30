@@ -1,6 +1,8 @@
 name: Barry Nelson
 born: '1917-04-16'
 died: '2007-04-07'
+born_place: "San Francisco, California"
+died_place: "Bucks County, Pennsylvania"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   empty town after a party. He was the first actor to play James Bond, in a 1954 live TV version of Casino Royale,
   and appeared in The Shining as hotel manager Stuart Ullman.
 relevance: core
+ids:
+  wikidata: Q443790
+  imdb: nm0625167
 sources:
 - title: Barry Nelson - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Nelson
+- title: "Wikidata: Barry Nelson"
+  url: https://www.wikidata.org/wiki/Q443790
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

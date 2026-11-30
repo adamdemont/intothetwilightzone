@@ -2,16 +2,24 @@ name: Joe Mantegna
 roles:
 - actor
 born: '1947-11-13'
+born_place: "Chicago, Illinois"
 bio: >-
   Joe Mantegna starred in "Shelter Skelter" (1987) as Harry Dobbs, a survivalist who rides out what he believes
   is a nuclear war in his shelter and emerges to an unexpected world. A Tony winner for Glengarry Glen Ross, he
   is known for House of Games, The Godfather Part III, Criminal Minds and as the voice of Fat Tony on The Simpsons.
 relevance: core
+ids:
+  wikidata: Q276269
+  imdb: nm0001505
 sources:
 - title: Joe Mantegna - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Mantegna
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Joe Mantegna"
+  url: https://www.wikidata.org/wiki/Q276269
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,5 +1,6 @@
 name: Jeffrey Tambor
 born: '1944-07-08'
+born_place: "San Francisco, California"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   is known as Hank Kingsley on The Larry Sanders Show and George Bluth Sr. on Arrested Development, and won two
   Emmys for Transparent.
 relevance: core
+ids:
+  wikidata: Q320204
+  imdb: nm0001787
 sources:
 - title: Jeffrey Tambor - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeffrey_Tambor
+- title: "Wikidata: Jeffrey Tambor"
+  url: https://www.wikidata.org/wiki/Q320204
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

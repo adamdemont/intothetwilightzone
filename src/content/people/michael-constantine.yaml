@@ -3,11 +3,16 @@ roles:
 - actor
 born: '1927-05-22'
 died: '2021-08-31'
+born_place: "Reading, Pennsylvania"
+died_place: "Reading, Pennsylvania"
 bio: >-
   Michael Constantine played the sheriff who must preside over an execution in a town where the sun will not rise,
   in "I Am the Night—Color Me Black" (1964), and later appeared in Night Gallery's "The Boy Who Predicted Earthquakes"
   (1971). He won an Emmy as the principal on Room 222 and played the Windex-loving father in My Big Fat Greek Wedding.
 relevance: core
+ids:
+  wikidata: Q1291127
+  imdb: nm0176073
 sources:
 - title: Michael Constantine - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Constantine
@@ -15,6 +20,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Michael Constantine"
+  url: https://www.wikidata.org/wiki/Q1291127
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

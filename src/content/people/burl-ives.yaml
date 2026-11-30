@@ -1,6 +1,8 @@
 name: Burl Ives
 born: '1909-06-14'
 died: '1995-04-14'
+born_place: "Hunt City, Illinois"
+died_place: "Anacortes, Washington"
 roles:
 - actor
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   on stage and film. Generations know his voice as Sam the Snowman, the narrator of the Rankin/Bass special Rudolph
   the Red-Nosed Reindeer.
 relevance: related
+ids:
+  wikidata: Q315723
+  imdb: nm0412322
 sources:
 - title: Burl Ives - Wikipedia
   url: https://en.wikipedia.org/wiki/Burl_Ives
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Burl Ives"
+  url: https://www.wikidata.org/wiki/Q315723
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

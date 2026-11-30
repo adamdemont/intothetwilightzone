@@ -4,17 +4,26 @@ roles:
 - producer
 born: '1927-08-12'
 died: '2006-03-27'
+born_place: "Bridgeport, Connecticut"
+died_place: "Brentwood, California"
 bio: >-
   Dan Curtis directed Trilogy of Terror (1975), the ABC anthology film of three Richard Matheson stories, remembered
   above all for Karen Black's battle with a Zuni fetish doll. Curtis and Matheson made several television films
   together, including The Night Stalker (1972), which Curtis produced. He created the gothic soap Dark Shadows and
   later directed the miniseries The Winds of War and War and Remembrance.
 relevance: related
+ids:
+  wikidata: Q692808
+  imdb: nm0193303
 sources:
 - title: Dan Curtis - Wikipedia
   url: https://en.wikipedia.org/wiki/Dan_Curtis
 - title: Trilogy of Terror - Wikipedia
   url: https://en.wikipedia.org/wiki/Trilogy_of_Terror
+- title: "Wikidata: Dan Curtis"
+  url: https://www.wikidata.org/wiki/Q692808
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

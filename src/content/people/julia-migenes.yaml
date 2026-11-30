@@ -3,17 +3,25 @@ roles:
 - actor
 - singer
 born: '1949-03-13'
+born_place: "New York City, New York"
 bio: >-
   The soprano Julia Migenes starred in "Grace Note" (1986), the revival episode in which a woman with a remarkable
   voice, held back by family duty, is given a glimpse of the opera career she could have had. Migenes began on Broadway
   as a child and was the original Hodel in Fiddler on the Roof (1964), then sang in European opera houses and starred
   as Carmen in Francesco Rosi's 1984 film of Bizet's opera.
 relevance: core
+ids:
+  wikidata: Q443747
+  imdb: nm0585895
 sources:
 - title: Julia Migenes - Wikipedia
   url: https://en.wikipedia.org/wiki/Julia_Migenes
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Julia Migenes"
+  url: https://www.wikidata.org/wiki/Q443747
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

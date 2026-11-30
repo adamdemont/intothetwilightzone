@@ -1,14 +1,24 @@
 name: Joby Baker
 born: '1934-03-26'
+died: '2026-06-22'
+born_place: "Montreal, Canada"
+died_place: "Yonkers, New York"
 roles:
 - actor
 bio: >-
   Canadian-born actor Joby Baker guest-starred on Rod Serling's western The Loner in "The Oath" (1965). He appeared
   in Gidget and much 1960s film and television, and later became a painter.
 relevance: related
+ids:
+  wikidata: Q4454611
+  imdb: nm0048587
 sources:
 - title: Joby Baker - Wikipedia
   url: https://en.wikipedia.org/wiki/Joby_Baker
+- title: "Wikidata: Joby Baker"
+  url: https://www.wikidata.org/wiki/Q4454611
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

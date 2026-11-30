@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1920-10-23'
 died: '2000-11-11'
+born_place: "Whitesboro, Texas"
+died_place: "Santa Monica, California"
 bio: >-
   Rayford Barnes was a Dallas-born character actor, best known for Westerns, who appeared with Albert Salmi
   in the original series episode "A Quality of Mercy". He played Ike Clanton on The Life and Legend of Wyatt
@@ -11,10 +13,17 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Rayford_Barnes
 relevance: core
+ids:
+  wikidata: Q2134019
+  imdb: nm0055736
 sources:
 - title: Rayford Barnes - Wikipedia
   url: https://en.wikipedia.org/wiki/Rayford_Barnes
   note: Names his appearance in "A Quality of Mercy" but not his character.
+- title: "Wikidata: Rayford Barnes"
+  url: https://www.wikidata.org/wiki/Q2134019
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

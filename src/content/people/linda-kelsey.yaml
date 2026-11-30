@@ -2,15 +2,23 @@ name: Linda Kelsey
 roles:
 - actor
 born: '1946-07-28'
+born_place: "Minneapolis, Minnesota"
 bio: >-
   Linda Kelsey appeared in "The Girl I Married" (1987), a 1980s-revival segment about a man who meets the idealistic
   young woman his wife used to be. She received five Emmy nominations as reporter Billie Newman on Lou Grant.
 relevance: core
+ids:
+  wikidata: Q512763
+  imdb: nm0447057
 sources:
 - title: Linda Kelsey - Wikipedia
   url: https://en.wikipedia.org/wiki/Linda_Kelsey
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Linda Kelsey"
+  url: https://www.wikidata.org/wiki/Q512763
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

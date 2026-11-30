@@ -1,6 +1,8 @@
 name: Uta Hagen
 born: '1919-06-12'
 died: '2004-01-14'
+born_place: "Göttingen, Germany"
+died_place: "New York City, New York"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   as the first Martha in Who's Afraid of Virginia Woolf? She taught acting for decades at the HB Studio in New York,
   and her book Respect for Acting remains a standard text.
 relevance: core
+ids:
+  wikidata: Q64260
+  imdb: nm0353467
 sources:
 - title: Uta Hagen - Wikipedia
   url: https://en.wikipedia.org/wiki/Uta_Hagen
+- title: "Wikidata: Uta Hagen"
+  url: https://www.wikidata.org/wiki/Q64260
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

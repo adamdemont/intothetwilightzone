@@ -17,6 +17,7 @@ import { getCollection } from 'astro:content';
 import { allEpisodes, formatDate, episodeNumber, personUrl, resolveRef, mediumOf, CONNECTION_VERBS, MEDIUM_ORDER, CONNECTION_LABELS, CONFIDENCE_LABELS, type Episode } from '../../lib/data';
 import { sortKey } from '../../lib/categories';
 import { podcastsAbout } from '../../lib/podcast-episodes';
+import PlayButton from '../../components/PlayButton.astro';
 import { SOURCE_KINDS } from '../../lib/taxonomy.mjs';
 
 export async function getStaticPaths() {
@@ -109,12 +110,14 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
     {pods.length > 0 && (
       <><dt>Podcasts</dt><dd>
         <a href={`/podcasts/episodes/?ep=${encodeURIComponent(e.id)}`}>{pods.length} podcast {pods.length === 1 ? 'episode' : 'episodes'}</a>{podNames.length > 1 && <> from {podNames.length} podcasts</>}: {podNames.slice(0, 6).map((p, i) => <>{sep(i, Math.min(podNames.length, 6) + (podNames.length > 6 ? 1 : 0))}<a href={p.href}>{p.title}</a></>)}{podNames.length > 6 && <> and {podNames.length - 6} more</>}.
+        {pods.some((r) => r.a) && <ul class="plain small pod-listen">{pods.filter((r) => r.a).sort((a, b) => (b.d ?? '').localeCompare(a.d ?? '')).slice(0, 3).map((r) => <li><PlayButton audio={r.a!} title={r.t} show={r.podcast.title} /> <a href={r.u}>{r.t}</a> <span class="muted">· {r.podcast.title}</span></li>)}</ul>}
         <div class="small muted">Matched by the podcast episode's title.</div>
       </dd></>
     )}
     <ThemeList slugs={themes} />
     <WhereToWatch info={watchFor({ series: d.series, justwatch: d.links?.justwatch })} note={`Season ${d.season} of the ${d.series} series.`} />
   </dl>
+  <nav class="page-tabs" aria-label="On this page" data-pagefind-ignore data-auto-contents><ul></ul></nav>
 
   {d.synopsis ? (
     <section><h2>Synopsis</h2><p>{d.synopsis}</p></section>

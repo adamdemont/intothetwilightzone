@@ -1,4 +1,8 @@
 name: Phillip Pine
+born: '1920-07-16'
+died: '2006-12-22'
+born_place: "Hanford, California"
+died_place: "Las Vegas, Nevada"
 roles:
 - actor
 tz_credits:
@@ -12,6 +16,9 @@ bio: >-
   from the 1950s through the 1970s, he often played hoods and hard men. Science- fiction fans also know him as Colonel
   Green, the warlord summoned to fight alongside history's villains in the Star Trek episode "The Savage Curtain."
 relevance: core
+ids:
+  wikidata: Q7185780
+  imdb: nm0683984
 sources:
 - title: Phillip Pine - Wikipedia
   url: https://en.wikipedia.org/wiki/Phillip_Pine
@@ -19,6 +26,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Four_of_Us_Are_Dying
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
+- title: "Wikidata: Phillip Pine"
+  url: https://www.wikidata.org/wiki/Q7185780
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

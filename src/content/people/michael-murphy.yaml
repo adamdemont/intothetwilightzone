@@ -2,14 +2,22 @@ name: Michael Murphy
 roles:
 - actor
 born: '1938-05-05'
+born_place: "Los Angeles, California"
 bio: >-
   Michael Murphy appeared in "The Heart That Wouldn't Stay Buried," an episode of The Sixth Sense (1972), the ABC
   parapsychology series whose episodes were later syndicated in the Night Gallery package. A Robert Altman regular
   in M*A*S*H, McCabe & Mrs. Miller, Nashville and Tanner '88, he also played Yale in Woody Allen's Manhattan.
 relevance: related
+ids:
+  wikidata: Q492789
+  imdb: nm0614526
 sources:
 - title: Michael Murphy (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Murphy_(actor)
+- title: "Wikidata: Michael Murphy (actor)"
+  url: https://www.wikidata.org/wiki/Q492789
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

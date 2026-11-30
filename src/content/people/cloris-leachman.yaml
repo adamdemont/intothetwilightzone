@@ -12,6 +12,8 @@ tz_credits:
   ref: 2002/its-still-a-good-life
 born: '1926-04-30'
 died: '2021-01-27'
+born_place: "Des Moines, Iowa"
+died_place: "Encinitas, California"
 bio: >-
   Cloris Leachman won an Academy Award for The Last Picture Show and a record eight Primetime Emmys, many
   for playing Phyllis Lindstrom. She played the terrified mother of omnipotent child Anthony Fremont in
@@ -19,7 +21,14 @@ bio: >-
   Still a Good Life".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Cloris_Leachman
+ids:
+  wikidata: Q230131
+  imdb: nm0001458
 sources:
 - title: Cloris Leachman - Wikipedia
   url: https://en.wikipedia.org/wiki/Cloris_Leachman
+- title: "Wikidata: Cloris Leachman"
+  url: https://www.wikidata.org/wiki/Q230131
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

@@ -6,12 +6,16 @@ tz_credits:
   work: Season 3 and syndication edits
   role: narrator
 born: '1944-04-01'
+born_place: "Canada"
 bio: >-
   Canadian actor and broadcaster Robin Ward replaced Charles Aidman as narrator for the 1985 revival's
   Canadian-produced third season (1988–89), and also re-recorded Aidman's narrations when the earlier
   episodes were re-edited into half-hour form for syndication.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Robin_Ward_(television_personality)
+ids:
+  wikidata: Q3437138
+  imdb: nm0911816
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -20,4 +24,8 @@ sources:
     https://professors-horror-host-tome.com/Hosts/USA/USA-Hosts-The_Twilight_Zone-Robin_Ward+Charles_Aidman.htm
 - title: Robin Ward (television personality) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robin_Ward_(television_personality)
+- title: "Wikidata: Robin Ward (television personality)"
+  url: https://www.wikidata.org/wiki/Q3437138
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

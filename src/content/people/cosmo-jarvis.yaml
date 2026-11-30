@@ -2,14 +2,22 @@ name: Cosmo Jarvis
 roles:
 - actor
 born: '1989-09-01'
+born_place: "Ridgewood, New Jersey"
 bio: >-
   Cosmo Jarvis was a member of the original ensemble of Anne Washburn's The Twilight Zone at London's Almeida Theatre
   (2017-18), a stage adaptation that interweaves several original series stories. He later starred in Lady Macbeth,
   Calm with Horses and Shogun (2024), as the English navigator John Blackthorne.
 relevance: core
+ids:
+  wikidata: Q1136149
+  imdb: nm4008605
 sources:
 - title: Cosmo Jarvis - Wikipedia
   url: https://en.wikipedia.org/wiki/Cosmo_Jarvis
+- title: "Wikidata: Cosmo Jarvis"
+  url: https://www.wikidata.org/wiki/Q1136149
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

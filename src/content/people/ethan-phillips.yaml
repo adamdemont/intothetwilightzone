@@ -1,5 +1,6 @@
 name: Ethan Phillips
 born: '1955-02-08'
+born_place: "Garden City, New York"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   members swear an oath that binds them past death. He played Pete Downey on Benson and the Talaxian cook Neelix
   on Star Trek: Voyager.
 relevance: core
+ids:
+  wikidata: Q435475
+  imdb: nm0680392
 sources:
 - title: Ethan Phillips - Wikipedia
   url: https://en.wikipedia.org/wiki/Ethan_Phillips
+- title: "Wikidata: Ethan Phillips"
+  url: https://www.wikidata.org/wiki/Q435475
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

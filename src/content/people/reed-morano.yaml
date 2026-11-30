@@ -1,5 +1,6 @@
 name: Reed Morano
 born: '1977-04-15'
+born_place: "Omaha, Nebraska"
 roles:
 - director
 - cinematographer
@@ -9,9 +10,16 @@ bio: >-
   and Beyoncé's Lemonade. She won the Emmy for directing the pilot of The Handmaid's Tale and later directed I Think
   We're Alone Now and The Rhythm Section.
 relevance: tangential
+ids:
+  wikidata: Q20651410
+  imdb: nm1543747
 sources:
 - title: Reed Morano - Wikipedia
   url: https://en.wikipedia.org/wiki/Reed_Morano
+- title: "Wikidata: Reed Morano"
+  url: https://www.wikidata.org/wiki/Q20651410
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

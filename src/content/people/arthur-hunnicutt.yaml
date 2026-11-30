@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1910-02-17'
 died: '1979-09-26'
+born_place: "Gravelly, Arkansas"
+died_place: "Woodland Hills, California"
 bio: >-
   Arthur Hunnicutt starred as Hyder Simpson, the old mountain hunter who learns he has died when his coon dog is
   barred from Heaven, in Earl Hamner Jr.'s "The Hunt" (1962). Specializing in folksy frontier roles, he was Oscar-nominated
   for The Big Sky (1952) and appeared in El Dorado and Cat Ballou.
 relevance: core
+ids:
+  wikidata: Q709942
+  imdb: nm0402277
 sources:
 - title: Arthur Hunnicutt - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_Hunnicutt
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Arthur Hunnicutt"
+  url: https://www.wikidata.org/wiki/Q709942
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

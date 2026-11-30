@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1932-11-13'
 died: '2000-09-26'
+born_place: "The Bronx, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Richard Mulligan starred as Henry Corwin, the department-store Santa who finds a bag of endless gifts, in the
   1985 remake of Serling's "Night of the Meek," and as George, the father of a boy who can absorb anything he touches,
   in Rod Serling's posthumously adapted "The Toys of Caliban" (1986). He won Emmys for Soap and Empty Nest.
 relevance: core
+ids:
+  wikidata: Q719273
+  imdb: nm0612321
 sources:
 - title: Richard Mulligan - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Mulligan
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Richard Mulligan"
+  url: https://www.wikidata.org/wiki/Q719273
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

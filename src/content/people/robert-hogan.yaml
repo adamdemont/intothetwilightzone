@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1933-09-28'
 died: '2021-05-27'
+born_place: "Queens, New York"
+died_place: "Belfast, Maine"
 bio: >-
   Robert Hogan appeared in "Brenda" (1971), the second-season Night Gallery segment about a lonely girl who befriends
   a shambling creature on an island. A busy television character actor, he had recurring roles on Peyton Place and
   Days of Our Lives.
 relevance: related
+ids:
+  wikidata: Q1928335
+  imdb: nm0389611
 sources:
 - title: Robert Hogan (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Hogan_(actor)
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Robert Hogan (actor)"
+  url: https://www.wikidata.org/wiki/Q1928335
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

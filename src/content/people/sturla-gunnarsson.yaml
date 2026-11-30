@@ -1,5 +1,6 @@
 name: Sturla Gunnarsson
 born: '1951'
+born_place: "Reykjavík, Iceland"
 roles:
 - director
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   season. Born in Iceland and raised in Canada, he is an award-winning documentary and drama director whose films
   include the Oscar-nominated documentary After the Axe and the Norse epic Beowulf & Grendel (2005).
 relevance: core
+ids:
+  wikidata: Q1766199
+  imdb: nm0348274
 sources:
 - title: Sturla Gunnarsson - Wikipedia
   url: https://en.wikipedia.org/wiki/Sturla_Gunnarsson
+- title: "Wikidata: Sturla Gunnarsson"
+  url: https://www.wikidata.org/wiki/Q1766199
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

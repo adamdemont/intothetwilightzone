@@ -64,6 +64,8 @@ tz_credits:
   ref: 1959/mr-denton-on-doomsday
 born: '1911-06-29'
 died: '1975-12-24'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Bernard Herrmann wrote the eerie, little-remembered theme used during The Twilight Zone's first season and composed
   original scores for episodes including Where Is Everybody?, Walking Distance, The Lonely, Eye of the Beholder,
@@ -72,6 +74,9 @@ bio: >-
   last score was Taxi Driver.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Bernard_Herrmann
+ids:
+  wikidata: Q296804
+  imdb: nm0002136
 sources:
 - title: Bernard Herrmann - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_Herrmann
@@ -90,6 +95,10 @@ sources:
   url: https://brightlightsfilm.com/bernard-herrmanns-twilight-zone-cd/
 - title: OAC – Guide to the Bernard Herrmann papers
   url: https://oac.cdlib.org/findaid/ark:/13030/tf438nb3jd/entire_text/
+- title: "Wikidata: Bernard Herrmann"
+  url: https://www.wikidata.org/wiki/Q296804
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-20'
 relevance: core
 research_confidence: medium

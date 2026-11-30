@@ -3,16 +3,24 @@ roles:
 - actor
 born: '1924'
 died: '2018'
+born_place: "Akron, Ohio"
 bio: >-
   Fredd Wayne appeared in "The Arrival" (1961), the third-season opener in which an empty airliner lands with no
   passengers or crew and an investigator's certainty begins to crack. A character actor on television from the 1950s
   to the 1980s, he was known for playing Benjamin Franklin in one-man shows and television portrayals.
 relevance: core
+ids:
+  wikidata: Q16089999
+  imdb: nm0915557
 sources:
 - title: Fredd Wayne - Wikipedia
   url: https://en.wikipedia.org/wiki/Fredd_Wayne
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Fredd Wayne"
+  url: https://www.wikidata.org/wiki/Q16089999
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

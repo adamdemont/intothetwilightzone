@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1899-11-06'
 died: '2000-05-25'
+born_place: "Karlín, Czech Republic"
+died_place: "Palm Springs, California"
 bio: >-
   Francis Lederer played the courtly Balkan nobleman who turns out to be Count Dracula in "The Devil Is Not Mocked"
   (1971), Night Gallery's tale of a Nazi unit that occupies the wrong castle; he had already played the vampire
   in The Return of Dracula (1958). Born in Prague, he was a European stage and film star, opposite Louise Brooks
   in Pandora's Box (1929), before working in Hollywood. He lived to the age of 100.
 relevance: related
+ids:
+  wikidata: Q78825
+  imdb: nm0496473
 sources:
 - title: Francis Lederer - Wikipedia
   url: https://en.wikipedia.org/wiki/Francis_Lederer
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Francis Lederer"
+  url: https://www.wikidata.org/wiki/Q78825
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

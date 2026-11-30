@@ -1,4 +1,6 @@
 name: Ken Lerner
+born: '1948-05-27'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
@@ -6,9 +8,16 @@ bio: >-
   supernatural collection powers. He is known as Principal Bob Flutie in the first season of Buffy the Vampire Slayer,
   and has played many supporting roles in film and television.
 relevance: core
+ids:
+  wikidata: Q2944669
+  imdb: nm0503624
 sources:
 - title: Ken Lerner - Wikipedia
   url: https://en.wikipedia.org/wiki/Ken_Lerner
+- title: "Wikidata: Ken Lerner"
+  url: https://www.wikidata.org/wiki/Q2944669
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

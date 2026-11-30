@@ -1,16 +1,24 @@
 name: Terry Chen
 roles:
 - actor
-born: '1975-07-03'
+born: '1975-02-03'
+born_place: "Edmonton, Canada"
 bio: >-
   Terry Chen appeared in "The Executions of Grady Finch" (2003), a late episode of the UPN revival. A Canadian actor,
   he has appeared in Almost Famous, Snakes on a Plane, Jessica Jones, House of Cards and Continuum.
 relevance: core
+ids:
+  wikidata: Q2405582
+  imdb: nm0155389
 sources:
 - title: Terry Chen - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_Chen
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
+- title: "Wikidata: Terry Chen"
+  url: https://www.wikidata.org/wiki/Q2405582
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1975-07-03 to 1975-02-03: Wikidata and the Wikipedia article (revision 1388198778) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

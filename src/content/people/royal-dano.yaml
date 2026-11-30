@@ -1,6 +1,8 @@
 name: Royal Dano
 born: '1922-11-16'
 died: '1994-05-15'
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   where a wife seeks a witch's help against her husband. A lanky, gravel-voiced character actor, he worked in Johnny
   Guitar, The Red Badge of Courage and The Outlaw Josey Wales, and voiced the Audio- Animatronic Lincoln at Disneyland.
 relevance: related
+ids:
+  wikidata: Q1344213
+  imdb: nm0200455
 sources:
 - title: Royal Dano - Wikipedia
   url: https://en.wikipedia.org/wiki/Royal_Dano
+- title: "Wikidata: Royal Dano"
+  url: https://www.wikidata.org/wiki/Q1344213
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

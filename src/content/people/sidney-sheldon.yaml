@@ -5,17 +5,26 @@ roles:
 - producer
 born: '1917-02-11'
 died: '2007-01-30'
+born_place: "Chicago, Illinois"
+died_place: "Rancho Mirage, California"
 bio: >-
   Sidney Sheldon wrote "Need to Know" (1986), a revival episode about an outbreak of madness in a North Carolina
   town that spreads with a secret. He won an Academy Award for The Bachelor and the Bobby-Soxer (1947), created
   The Patty Duke Show, I Dream of Jeannie and Hart to Hart for television, and then became one of the best-selling
   novelists in the world with books such as The Other Side of Midnight.
 relevance: core
+ids:
+  wikidata: Q105118
+  imdb: nm0791084
 sources:
 - title: Sidney Sheldon - Wikipedia
   url: https://en.wikipedia.org/wiki/Sidney_Sheldon
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Sidney Sheldon"
+  url: https://www.wikidata.org/wiki/Q105118
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Brian Aherne
 born: '1902-05-02'
 died: '1986-02-10'
+born_place: "Worcestershire, United Kingdom"
+died_place: "Venice, Florida"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   the 1930s and 1940s in films such as Sylvia Scarlett, The Great Garrick and Hitchcock's I Confess. He was nominated
   for the Academy Award for best supporting actor as Emperor Maximilian in Juarez (1939).
 relevance: core
+ids:
+  wikidata: Q911766
+  imdb: nm0000731
 sources:
 - title: Brian Aherne - Wikipedia
   url: https://en.wikipedia.org/wiki/Brian_Aherne
+- title: "Wikidata: Brian Aherne"
+  url: https://www.wikidata.org/wiki/Q911766
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

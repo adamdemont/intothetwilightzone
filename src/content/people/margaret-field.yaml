@@ -1,6 +1,8 @@
 name: Margaret Field
 born: '1922-05-10'
 died: '2011-11-06'
+born_place: "Houston, Texas"
+died_place: "Malibu, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   in "The New Exhibit." Her film work includes The Man from Planet X (1951), and she was a frequent television guest
   actress. She was the mother of actress Sally Field.
 relevance: core
+ids:
+  wikidata: Q511926
+  imdb: nm0275992
 sources:
 - title: Margaret Field - Wikipedia
   url: https://en.wikipedia.org/wiki/Margaret_Field
+- title: "Wikidata: Margaret Field"
+  url: https://www.wikidata.org/wiki/Q511926
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

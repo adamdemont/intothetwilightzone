@@ -1,6 +1,8 @@
 name: Barney Phillips
 born: '1913-10-20'
 died: '1982-08-17'
+born_place: "St. Louis, Missouri"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   "A Thing About Machines" and "Miniature." On television he played Sgt. Ed Jacobs opposite Jack Webb on Dragnet
   and Doc Kaiser on Twelve O'Clock High.
 relevance: core
+ids:
+  wikidata: Q4861767
+  imdb: nm0680237
 sources:
 - title: Barney Phillips - Wikipedia
   url: https://en.wikipedia.org/wiki/Barney_Phillips
+- title: "Wikidata: Barney Phillips"
+  url: https://www.wikidata.org/wiki/Q4861767
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

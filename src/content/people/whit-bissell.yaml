@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1909-10-25'
 died: '1996-03-05'
+born_place: "New York City, New York"
+died_place: "Woodland Hills, California"
 bio: >-
   Whit Bissell guest-starred in "An Echo of Bugles" (1965), the premiere episode of Rod Serling's western The Loner.
   A ubiquitous character actor, he appeared in Creature from the Black Lagoon, Invasion of the Body Snatchers and
   The Magnificent Seven and played General Kirk on The Time Tunnel.
 relevance: related
+ids:
+  wikidata: Q329156
+  imdb: nm0000946
 sources:
 - title: Whit Bissell - Wikipedia
   url: https://en.wikipedia.org/wiki/Whit_Bissell
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Whit Bissell"
+  url: https://www.wikidata.org/wiki/Q329156
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

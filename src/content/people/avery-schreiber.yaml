@@ -1,6 +1,8 @@
 name: Avery Schreiber
 born: '1935-04-09'
 died: '2002-01-07'
+born_place: "Chicago, Illinois"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   for success and is sent back in time to Shakespeare's era. A Second City alumnus, he formed a comedy team with
   Jack Burns and became known for Doritos commercials and the sitcom My Mother the Car.
 relevance: core
+ids:
+  wikidata: Q2874245
+  imdb: nm0775213
 sources:
 - title: Avery Schreiber - Wikipedia
   url: https://en.wikipedia.org/wiki/Avery_Schreiber
+- title: "Wikidata: Avery Schreiber"
+  url: https://www.wikidata.org/wiki/Q2874245
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

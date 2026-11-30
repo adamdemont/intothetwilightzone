@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1918-03-14'
 died: '2002-10-13'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Hollywood, California"
 bio: >-
   Dennis Patrick appeared in "The Girl I Married" (1987), a late 1985 revival segment about a couple who each long
   for the person the other used to be. He played Jason McGuire and Paul Stoddard on Dark Shadows, Vaughn Leland
   on Dallas, and the father in the film Joe (1970).
 relevance: core
+ids:
+  wikidata: Q1189412
+  imdb: nm0665838
 sources:
 - title: Dennis Patrick - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Patrick
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Dennis Patrick"
+  url: https://www.wikidata.org/wiki/Q1189412
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

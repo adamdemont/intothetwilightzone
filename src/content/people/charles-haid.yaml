@@ -3,16 +3,24 @@ roles:
 - actor
 - director
 born: '1943-06-02'
+born_place: "San Francisco, California"
 bio: >-
   Charles Haid appeared in "Street of Shadows" (1989), a third-season segment of the 1980s revival in which a homeless
   man wakes in a rich man's life. He played Officer Andy Renko on Hill Street Blues and became a prolific television
   director.
 relevance: core
+ids:
+  wikidata: Q1279422
+  imdb: nm0354024
 sources:
 - title: Charles Haid - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Haid
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Charles Haid"
+  url: https://www.wikidata.org/wiki/Q1279422
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

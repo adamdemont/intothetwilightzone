@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1933-09-15'
 died: '2021-03-14'
+born_place: "New York City, New York"
+died_place: "Wilmington, North Carolina"
 bio: >-
   Henry Darrow appeared in "Cool Air" (1971), Night Gallery's adaptation of H. P. Lovecraft's story about a scientist
   who keeps his apartment ice-cold to cheat death. He played Manolito Montoya on The High Chaparral and Zorro's
   father in Zorro (1990), and was a pioneering Latino actor in American television.
 relevance: related
+ids:
+  wikidata: Q948234
+  imdb: nm0201688
 sources:
 - title: Henry Darrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Darrow
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Henry Darrow"
+  url: https://www.wikidata.org/wiki/Q948234
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

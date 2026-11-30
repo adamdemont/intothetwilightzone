@@ -1,6 +1,8 @@
 name: Lucille Fletcher
 born: '1912-03-28'
 died: '2000-08-31'
+born_place: "Brooklyn, New York"
+died_place: "Langhorne, Pennsylvania"
 roles:
 - writer
 - author
@@ -11,11 +13,18 @@ bio: >-
   1948 film with Barbara Stanwyck. She later wrote suspense novels and was married for a time to composer Bernard
   Herrmann, for whose opera Wuthering Heights she wrote the libretto.
 relevance: core
+ids:
+  wikidata: Q2249482
+  imdb: nm0282061
 sources:
 - title: Lucille Fletcher - Wikipedia
   url: https://en.wikipedia.org/wiki/Lucille_Fletcher
 - title: The Hitch-Hiker (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Hitch-Hiker_(The_Twilight_Zone)
+- title: "Wikidata: Lucille Fletcher"
+  url: https://www.wikidata.org/wiki/Q2249482
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

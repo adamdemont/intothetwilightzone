@@ -2,16 +2,24 @@ name: William F. Wu
 roles:
 - author
 born: '1951'
+born_place: "Kansas City, Missouri"
 bio: >-
   William F. Wu wrote "Wong's Lost and Found Emporium" (1983), the story of a Chinese American man searching a timeless
   shop for the compassion he has lost, adapted as a 1985 revival segment in 1985. A science-fiction author, he received
   Hugo and Nebula nominations for the story and wrote books in the Isaac Asimov's Robots in Time series.
 relevance: core
+ids:
+  wikidata: Q8008898
+  imdb: nm0943188
 sources:
 - title: William F. Wu - Wikipedia
   url: https://en.wikipedia.org/wiki/William_F._Wu
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: William F. Wu"
+  url: https://www.wikidata.org/wiki/Q8008898
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

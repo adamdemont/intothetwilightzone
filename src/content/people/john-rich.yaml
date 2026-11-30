@@ -3,16 +3,25 @@ roles:
 - director
 born: '1925-07-06'
 died: '2012-01-29'
+born_place: "Rockaway Beach, New York"
+died_place: "Los Angeles, California"
 bio: >-
   John Rich directed two comic original-series episodes, "A Most Unusual Camera" (1960) and "A Kind of a Stopwatch"
   (1963). He became one of television comedy's leading directors, with episodes of The Dick Van Dyke Show and Gilligan's
   Island and, most notably, All in the Family, for which he won Emmy Awards.
 relevance: core
+ids:
+  wikidata: Q3182358
+  imdb: nm0723664
 sources:
 - title: John Rich (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Rich_(director)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: John Rich (director)"
+  url: https://www.wikidata.org/wiki/Q3182358
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

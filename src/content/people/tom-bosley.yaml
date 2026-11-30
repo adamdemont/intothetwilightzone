@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1927-10-01'
 died: '2010-10-19'
+born_place: "Chicago, Illinois"
+died_place: "Rancho Mirage, California"
 bio: >-
   Tom Bosley appeared in "Eyes," the Steven Spielberg-directed segment of the 1969 Night Gallery pilot film, as
   the debt-ridden Sidney Resnick, who sells his eyesight to Joan Crawford's character, and returned in the series
   segment "Make Me Laugh" (1971). He won a Tony Award playing Fiorello La Guardia in the musical Fiorello! and became
   a television fixture as Howard Cunningham on Happy Days, later starring in Father Dowling Mysteries.
 relevance: related
+ids:
+  wikidata: Q333755
+  imdb: nm0098014
 sources:
 - title: Tom Bosley - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Bosley
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Night_Gallery
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Tom Bosley"
+  url: https://www.wikidata.org/wiki/Q333755
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

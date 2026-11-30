@@ -2,16 +2,26 @@ name: Naomi Stevens
 roles:
 - actor
 born: '1925-11-29'
+died: '2018-01-13'
+born_place: "Trenton, New Jersey"
+died_place: "Reseda, California"
 bio: >-
   Naomi Stevens played the washroom attendant at the bus station in "Mirror Image" (1960), the episode in which
   Vera Miles's character keeps meeting her own double. A character actress, she appeared in Billy Wilder's The Apartment
   and played Sergeant Bella Archer on Vega$.
 relevance: core
+ids:
+  wikidata: Q529160
+  imdb: nm0828653
 sources:
 - title: Naomi Stevens - Wikipedia
   url: https://en.wikipedia.org/wiki/Naomi_Stevens
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Naomi Stevens"
+  url: https://www.wikidata.org/wiki/Q529160
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -1,6 +1,8 @@
 name: Fielder Cook
 born: '1923-03-09'
 died: '2003-06-20'
+born_place: "Atlanta, Georgia"
+died_place: "Charlotte, North Carolina"
 roles:
 - director
 bio: >-
@@ -10,11 +12,18 @@ bio: >-
   a leading director of live television drama. His later work includes the film A Big Hand for the Little Lady and
   the TV movie The Homecoming: A Christmas Story, the pilot for The Waltons.
 relevance: related
+ids:
+  wikidata: Q555433
+  imdb: nm0177034
 sources:
 - title: Fielder Cook - Wikipedia
   url: https://en.wikipedia.org/wiki/Fielder_Cook
 - title: Patterns (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patterns_(film)
+- title: "Wikidata: Fielder Cook"
+  url: https://www.wikidata.org/wiki/Q555433
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

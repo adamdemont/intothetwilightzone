@@ -4,16 +4,24 @@ roles:
 - director
 - producer
 born: '1947-12-07'
+born_place: "Savannah, Georgia"
 bio: >-
   James Keach voiced roles in The Twilight Zone Radio Dramas, including "The Fear" and "The Lateness of the Hour."
   The younger brother of Stacy Keach, he acted in The Long Riders, which he co-wrote, directed episodes of Dr. Quinn,
   Medicine Woman, and produced Walk the Line (2005).
 relevance: core
+ids:
+  wikidata: Q1680660
+  imdb: nm0005077
 sources:
 - title: James Keach - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Keach
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: James Keach"
+  url: https://www.wikidata.org/wiki/Q1680660
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

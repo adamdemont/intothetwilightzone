@@ -1,4 +1,8 @@
 name: Charles Davis
+born: '1925-08-31'
+died: '2009-12-12'
+born_place: "Dublin, Ireland"
+died_place: "Thousand Oaks, California"
 roles:
 - actor
 bio: >-
@@ -6,11 +10,18 @@ bio: >-
   a Titanic lifeboat turns out to be doomed to drift from one maritime disaster to the next. An Irish-born character
   actor, he worked steadily in American film and television from the 1950s on.
 relevance: related
+ids:
+  wikidata: Q5076760
+  imdb: nm0204332
 sources:
 - title: Charles Davis (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Davis_(actor)
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Charles Davis (actor)"
+  url: https://www.wikidata.org/wiki/Q5076760
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
 last_verified: '2026-11-20'
 tags:

@@ -5,6 +5,7 @@ roles:
 - actor
 born: '1934-12-18'
 died: '2016-01-26'
+born_place: "Montreal, Canada"
 bio: >-
   Martin Lavut was a Montreal-born Canadian filmmaker who directed "The Cold Equations" in the Toronto-made
   third season of the 1980s revival. He wrote and directed television dramas such as War Brides and Charlie
@@ -13,6 +14,9 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martin_Lavut
 relevance: core
+ids:
+  wikidata: Q6775972
+  imdb: nm0492275
 sources:
 - title: Martin Lavut - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Lavut
@@ -20,6 +24,10 @@ sources:
 - title: The Best Episodes Directed By Martin Lavut - episodehive.com
   url: https://episodehive.com/director/martin-lavut
   note: Credits him with The Twilight Zone "The Cold Equations" and Friday the 13th The Series, both 1989.
+- title: "Wikidata: Martin Lavut"
+  url: https://www.wikidata.org/wiki/Q6775972
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-21'
 categories:

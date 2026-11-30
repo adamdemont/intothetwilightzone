@@ -1,6 +1,8 @@
 name: George Pal
 born: '1908-02-01'
 died: '1980-05-02'
+born_place: "Cegléd, Hungary"
+died_place: "Beverly Hills, California"
 roles:
 - director
 - producer
@@ -10,11 +12,18 @@ bio: >-
   the Puppetoons produced Destination Moon, When Worlds Collide and The War of the Worlds, and directed The Time
   Machine (1960).
 relevance: related
+ids:
+  wikidata: Q731331
+  imdb: nm0657162
 sources:
 - title: George Pal - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Pal
 - title: 7 Faces of Dr. Lao - Wikipedia
   url: https://en.wikipedia.org/wiki/7_Faces_of_Dr._Lao
+- title: "Wikidata: George Pal"
+  url: https://www.wikidata.org/wiki/Q731331
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

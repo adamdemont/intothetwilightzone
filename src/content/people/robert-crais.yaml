@@ -1,5 +1,6 @@
 name: Robert Crais
 born: '1953-06-20'
+born_place: "Baton Rouge, Louisiana"
 roles:
 - writer
 - author
@@ -9,9 +10,16 @@ bio: >-
   and Miami Vice. He is best known for his bestselling Elvis Cole and Joe Pike crime novels, beginning with The
   Monkey's Raincoat (1987).
 relevance: core
+ids:
+  wikidata: Q922053
+  imdb: nm0186101
 sources:
 - title: Robert Crais - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Crais
+- title: "Wikidata: Robert Crais"
+  url: https://www.wikidata.org/wiki/Q922053
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

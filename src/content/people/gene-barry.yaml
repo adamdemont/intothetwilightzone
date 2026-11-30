@@ -1,6 +1,8 @@
 name: Gene Barry
 born: '1919-06-14'
 died: '2009-12-09'
+born_place: "New York City, New York"
+died_place: "Woodland Hills, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   with the Devil for one more chance at life. He starred in The War of the Worlds (1953) and the series Bat Masterson,
   Burke's Law and The Name of the Game.
 relevance: core
+ids:
+  wikidata: Q558368
+  imdb: nm0058001
 sources:
 - title: Gene Barry - Wikipedia
   url: https://en.wikipedia.org/wiki/Gene_Barry
+- title: "Wikidata: Gene Barry"
+  url: https://www.wikidata.org/wiki/Q558368
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

@@ -1,5 +1,6 @@
 name: Ike Barinholtz
 born: '1977-02-18'
+born_place: "Chicago, Illinois"
 roles:
 - actor
 - writer
@@ -8,9 +9,16 @@ bio: >-
   appears to turn the men of a town violent. He was a cast member of MADtv and played the nurse Morgan Tookers on
   The Mindy Project. His films include Neighbors, Blockers and The Oath, which he also wrote and directed.
 relevance: core
+ids:
+  wikidata: Q739062
+  imdb: nm0054697
 sources:
 - title: Ike Barinholtz - Wikipedia
   url: https://en.wikipedia.org/wiki/Ike_Barinholtz
+- title: "Wikidata: Ike Barinholtz"
+  url: https://www.wikidata.org/wiki/Q739062
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

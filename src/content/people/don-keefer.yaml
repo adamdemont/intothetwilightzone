@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1916-08-18'
 died: '2014-09-07'
+born_place: "Highspire, Pennsylvania"
+died_place: "Sherman Oaks, California"
 bio: >-
   Don Keefer is best remembered by Twilight Zone viewers as Dan Hollis, the birthday-party guest whom the child
   Anthony turns into a jack-in-the-box in "It's a Good Life" (1961). He also had a part in Serling's unofficial
@@ -10,9 +12,16 @@ bio: >-
   The Loner. A charter member of the Actors Studio, he worked as a character actor for six decades, with film roles
   in Death of a Salesman (1951), Butch Cassidy and the Sundance Kid and Sleeper.
 relevance: core
+ids:
+  wikidata: Q5292891
+  imdb: nm0444411
 sources:
 - title: Don Keefer - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Keefer
+- title: "Wikidata: Don Keefer"
+  url: https://www.wikidata.org/wiki/Q5292891
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

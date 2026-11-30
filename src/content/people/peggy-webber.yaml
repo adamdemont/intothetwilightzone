@@ -1,6 +1,8 @@
 name: Peggy Webber
 born: '1925-09-15'
-died: '2023'
+died: '2026-08-15'
+born_place: "Laredo, Texas"
+died_place: "Napa, California"
 roles:
 - actor
 - voice actor
@@ -9,9 +11,16 @@ bio: >-
   a role in the Twilight Zone Radio Dramas adaptation of "The Trade-Ins." A radio actress from her teens, she worked
   extensively with Jack Webb on Dragnet and later founded the California Artists Radio Theatre.
 relevance: related
+ids:
+  wikidata: Q5479872
+  imdb: nm0916423
 sources:
 - title: Peggy Webber - Wikipedia
   url: https://en.wikipedia.org/wiki/Peggy_Webber
+- title: "Wikidata: Peggy Webber"
+  url: https://www.wikidata.org/wiki/Q5479872
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2023 to 2026-08-15: Wikidata and the Wikipedia article (revision 1377251575) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

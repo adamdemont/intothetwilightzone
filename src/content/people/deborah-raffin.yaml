@@ -4,17 +4,26 @@ roles:
 - producer
 born: '1953-03-13'
 died: '2012-11-21'
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
 bio: >-
   Deborah Raffin starred in "Something in the Walls" (1989), a third-season revival episode about a psychiatric
   patient terrified of the faces she sees in patterned wallpaper. A model turned actress, she starred in Forty Carats
   and Once Is Not Enough and in television films such as Nightmare in Badham County. With her husband Michael Viner
   she founded Dove Audio, an early major audiobook publisher.
 relevance: core
+ids:
+  wikidata: Q127870
+  imdb: nm0706298
 sources:
 - title: Deborah Raffin - Wikipedia
   url: https://en.wikipedia.org/wiki/Deborah_Raffin
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Deborah Raffin"
+  url: https://www.wikidata.org/wiki/Q127870
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

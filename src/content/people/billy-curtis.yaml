@@ -1,6 +1,8 @@
 name: Billy Curtis
 born: '1909-06-27'
 died: '1988-11-09'
+born_place: "Springfield, Massachusetts"
+died_place: "Dayton, Nevada"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   demons only he can see. A little-person actor in Hollywood from the 1930s, he was one of the Munchkins in The
   Wizard of Oz and played the dwarf barber-turned-sheriff Mordecai in Clint Eastwood's High Plains Drifter.
 relevance: core
+ids:
+  wikidata: Q863063
+  imdb: nm0193260
 sources:
 - title: Billy Curtis - Wikipedia
   url: https://en.wikipedia.org/wiki/Billy_Curtis
+- title: "Wikidata: Billy Curtis"
+  url: https://www.wikidata.org/wiki/Q863063
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

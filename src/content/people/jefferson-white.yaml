@@ -1,4 +1,6 @@
 name: Jefferson White
+born: '1989-11-03'
+born_place: "Mount Vernon, Iowa"
 roles:
 - actor
 tz_credits:
@@ -10,11 +12,18 @@ bio: >-
   Jefferson White played Jerry Pierson, the crew member who comes to believe the Mars mission is a test, in "Six
   Degrees of Freedom" (2019). He is best known as ranch hand Jimmy Hurdstrom on the Paramount Network series Yellowstone.
 relevance: core
+ids:
+  wikidata: Q67983845
+  imdb: nm6366417
 sources:
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
 - title: Jefferson White - Wikipedia
   url: https://en.wikipedia.org/wiki/Jefferson_White
+- title: "Wikidata: Jefferson White"
+  url: https://www.wikidata.org/wiki/Q67983845
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

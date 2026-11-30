@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1926-05-05'
 died: '2003-04-08'
+born_place: "Brattleboro, Vermont"
+died_place: "Thousand Oaks, California"
 bio: >-
   Bing Russell appeared in "The Arrival" (1961), the mystery of an airliner that lands with no one aboard, and in
   "Ring-a-Ding Girl" (1963), the story of a film star who returns to her hometown on the day of its annual picnic.
   He played Deputy Clem Foster on Bonanza for more than a decade, owned the independent minor-league Portland Mavericks
   baseball team, and was the father of actor Kurt Russell.
 relevance: core
+ids:
+  wikidata: Q863742
+  imdb: nm0751032
 sources:
 - title: Bing Russell - Wikipedia
   url: https://en.wikipedia.org/wiki/Bing_Russell
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Bing Russell"
+  url: https://www.wikidata.org/wiki/Q863742
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

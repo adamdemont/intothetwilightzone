@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1913-01-15'
 died: '1998-03-10'
+born_place: "San Leandro, California"
+died_place: "Los Angeles, California"
 bio: >-
   Lloyd Bridges starred as William Colton, a Union officer drifting west after the Civil War, in The Loner (CBS,
   1965-66), the half-hour western Rod Serling created and wrote much of. He appears in all 26 episodes; the show
@@ -10,11 +12,18 @@ bio: >-
   television star from Sea Hunt (1958-61), and later found a second career in comedy with Airplane! and the Hot
   Shots! films. He was the father of actors Beau and Jeff Bridges.
 relevance: related
+ids:
+  wikidata: Q317817
+  imdb: nm0000978
 sources:
 - title: Lloyd Bridges - Wikipedia
   url: https://en.wikipedia.org/wiki/Lloyd_Bridges
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Lloyd Bridges"
+  url: https://www.wikidata.org/wiki/Q317817
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

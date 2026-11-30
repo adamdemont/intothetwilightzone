@@ -1,4 +1,5 @@
 name: Brad Turner
+born_place: "Bayfield, Canada"
 roles:
 - director
 tz_credits:
@@ -28,6 +29,9 @@ bio: >-
   Lap. He later became a principal director of the thriller series 24.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Brad_Turner_(director)
+ids:
+  wikidata: Q747905
+  imdb: nm0877427
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
@@ -35,4 +39,8 @@ sources:
   url: https://en.wikipedia.org/wiki/Brad_Turner
 - title: Brad Turner (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Brad_Turner_(director)
+- title: "Wikidata: Brad Turner (director)"
+  url: https://www.wikidata.org/wiki/Q747905
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

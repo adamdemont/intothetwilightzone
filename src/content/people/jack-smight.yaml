@@ -20,6 +20,8 @@ tz_credits:
   ref: 1959/twenty-two
 born: '1925'
 died: '2003'
+born_place: "Minneapolis, Minnesota"
+died_place: "Los Angeles, California"
 bio: >-
   Jack Smight directed four episodes of the original series' first two seasons, including the desert-asteroid
   love story The Lonely, the Christmas fable The Night of the Meek and the hospital nightmare Twenty-Two.
@@ -27,7 +29,14 @@ bio: >-
   a Lady, Airport 1975 and Midway.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jack_Smight
+ids:
+  wikidata: Q606380
+  imdb: nm0806915
 sources:
 - title: Jack Smight - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Smight
+- title: "Wikidata: Jack Smight"
+  url: https://www.wikidata.org/wiki/Q606380
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

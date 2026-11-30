@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1927-04-25'
 died: '2004-07-11'
+born_place: "Saskatchewan, Canada"
+died_place: "Toronto, Canada"
 bio: >-
   Frances Hyland appeared in "Dream Me a Life" (1988), a segment of the 1980s revival's Toronto-made third season,
   opposite Eddie Albert. One of Canada's most admired stage actresses, she was a mainstay of the Stratford Festival
   from its early years and was named an Officer of the Order of Canada.
 relevance: core
+ids:
+  wikidata: Q1440804
+  imdb: nm0405082
 sources:
 - title: Frances Hyland - Wikipedia
   url: https://en.wikipedia.org/wiki/Frances_Hyland
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Frances Hyland"
+  url: https://www.wikidata.org/wiki/Q1440804
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

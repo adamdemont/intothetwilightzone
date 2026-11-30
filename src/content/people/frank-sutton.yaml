@@ -1,15 +1,24 @@
 name: Frank Sutton
 born: '1923-10-23'
 died: '1974-06-28'
+born_place: "Clarksville, Tennessee"
+died_place: "Shreveport, Louisiana"
 roles:
 - actor
 bio: >-
   Frank Sutton appeared in "The Dummy" (1962), the episode about a ventriloquist (Cliff Robertson) who fears his
   dummy is alive. He became famous as the bellowing Sgt. Vince Carter on Gomer Pyle, U.S.M.C.
 relevance: core
+ids:
+  wikidata: Q2388158
+  imdb: nm0840308
 sources:
 - title: Frank Sutton - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_Sutton
+- title: "Wikidata: Frank Sutton"
+  url: https://www.wikidata.org/wiki/Q2388158
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

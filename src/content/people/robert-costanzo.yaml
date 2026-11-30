@@ -1,5 +1,6 @@
 name: Robert Costanzo
 born: '1942-10-20'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 - voice actor
@@ -8,9 +9,16 @@ bio: >-
   healing powers. A character actor in Saturday Night Fever, Die Hard 2 and City Slickers II, he is best known as
   the voice of Detective Harvey Bullock in Batman: The Animated Series and its successors.
 relevance: core
+ids:
+  wikidata: Q1889355
+  imdb: nm0182456
 sources:
 - title: Robert Costanzo - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Costanzo
+- title: "Wikidata: Robert Costanzo"
+  url: https://www.wikidata.org/wiki/Q1889355
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

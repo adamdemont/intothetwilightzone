@@ -1,6 +1,8 @@
 name: Theresa Saldana
 born: '1954-08-20'
 died: '2016-06-06'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   a near-fatal stabbing by an obsessed stalker in 1982, she founded the advocacy group Victims for Victims and campaigned
   for anti-stalking laws.
 relevance: core
+ids:
+  wikidata: Q448606
+  imdb: nm0757854
 sources:
 - title: Theresa Saldana - Wikipedia
   url: https://en.wikipedia.org/wiki/Theresa_Saldana
+- title: "Wikidata: Theresa Saldana"
+  url: https://www.wikidata.org/wiki/Q448606
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Bert Convy
 born: '1933-07-23'
 died: '1991-07-15'
+born_place: "St. Louis, Missouri"
+died_place: "Brentwood, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   actor (the original Cabaret) and singer, Convy became best known as a game-show host of Tattletales, Super Password
   and Win, Lose or Draw.
 relevance: related
+ids:
+  wikidata: Q4895019
+  imdb: nm0176622
 sources:
 - title: Bert Convy - Wikipedia
   url: https://en.wikipedia.org/wiki/Bert_Convy
+- title: "Wikidata: Bert Convy"
+  url: https://www.wikidata.org/wiki/Q4895019
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

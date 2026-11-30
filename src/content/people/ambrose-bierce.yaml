@@ -1,6 +1,8 @@
 name: Ambrose Bierce
 born: '1842-06-24'
 died: '1914'
+born_place: "Meigs County, Ohio"
+died_place: "Chihuahua City, Mexico"
 roles:
 - author
 bio: >-
@@ -9,11 +11,18 @@ bio: >-
   and satirist known for The Devil's Dictionary and his war stories, Bierce vanished in Mexico around 1914. His
   stories are in the public domain.
 relevance: core
+ids:
+  wikidata: Q191050
+  imdb: nm0081549
 sources:
 - title: Ambrose Bierce - Wikipedia
   url: https://en.wikipedia.org/wiki/Ambrose_Bierce
 - title: An Occurrence at Owl Creek Bridge - Wikipedia
   url: https://en.wikipedia.org/wiki/An_Occurrence_at_Owl_Creek_Bridge
+- title: "Wikidata: Ambrose Bierce"
+  url: https://www.wikidata.org/wiki/Q191050
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

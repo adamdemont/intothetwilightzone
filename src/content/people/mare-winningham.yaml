@@ -1,5 +1,6 @@
 name: Mare Winningham
 born: '1959-05-16'
+born_place: "Phoenix, Arizona"
 roles:
 - actor
 - singer
@@ -9,9 +10,16 @@ bio: >-
   Wallace and was nominated for an Academy Award for Georgia. Her films include St. Elmo's Fire, and she later earned
   a Tony nomination for Girl from the North Country.
 relevance: core
+ids:
+  wikidata: Q235189
+  imdb: nm0001858
 sources:
 - title: Mare Winningham - Wikipedia
   url: https://en.wikipedia.org/wiki/Mare_Winningham
+- title: "Wikidata: Mare Winningham"
+  url: https://www.wikidata.org/wiki/Q235189
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -3,17 +3,25 @@ roles:
 - actor
 - singer
 born: '1961-12-10'
+born_place: "Hollywood, California"
 bio: >-
   Nia Peeples appeared in Disney's Tower of Terror (1997), the television film based on the Twilight Zone Tower
   of Terror theme-park ride, about five guests who vanished from a Hollywood hotel elevator in 1939. She played
   Nicole Chapman on the series Fame, had a dance hit with "Trouble" (1988), and starred in Walker, Texas Ranger
   and Pretty Little Liars.
 relevance: related
+ids:
+  wikidata: Q17566665
+  imdb: nm0001604
 sources:
 - title: Nia Peeples - Wikipedia
   url: https://en.wikipedia.org/wiki/Nia_Peeples
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
+- title: "Wikidata: Nia Peeples"
+  url: https://www.wikidata.org/wiki/Q17566665
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

@@ -2,16 +2,24 @@ name: Edy Williams
 roles:
 - actor
 born: '1942-07-09'
+born_place: "Salt Lake City, Utah"
 bio: >-
   Edy Williams made an early, small appearance in "The Dummy" (1962), the episode in which Cliff Robertson's ventriloquist
   is gradually overtaken by his dummy Willy. She later became a cult figure through Russ Meyer's Beyond the Valley
   of the Dolls (1970) and The Seven Minutes, and was married to Meyer for several years.
 relevance: core
+ids:
+  wikidata: Q3720103
+  imdb: nm0005557
 sources:
 - title: Edy Williams - Wikipedia
   url: https://en.wikipedia.org/wiki/Edy_Williams
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Edy Williams"
+  url: https://www.wikidata.org/wiki/Q3720103
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

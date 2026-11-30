@@ -6,6 +6,7 @@ tz_credits:
   work: Rod Serling's The Twilight Zone Magazine (1981–85)
   role: editor
 born: '1947-07-15'
+born_place: "New York City, New York"
 bio: >-
   Horror author T. E. D. Klein was the founding editor of Rod Serling's The Twilight Zone Magazine, guiding
   the digest of new fiction, episode guides and interviews from its launch in 1981 until 1985. During
@@ -13,7 +14,14 @@ bio: >-
   and he later co-wrote Dario Argento's Trauma.
 links:
   wikipedia: https://en.wikipedia.org/wiki/T._E._D._Klein
+ids:
+  wikidata: Q7668220
+  imdb: nm0458992
 sources:
 - title: T. E. D. Klein - Wikipedia
   url: https://en.wikipedia.org/wiki/T._E._D._Klein
+- title: "Wikidata: T. E. D. Klein"
+  url: https://www.wikidata.org/wiki/Q7668220
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

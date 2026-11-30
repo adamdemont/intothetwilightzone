@@ -1,6 +1,8 @@
 name: Walter Grauman
 born: '1922-03-17'
 died: '2015-03-20'
+born_place: "Milwaukee, Wisconsin"
+died_place: "Los Angeles, California"
 roles:
 - director
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   and later Murder, She Wrote, which he also produced. His features include Lady in a Cage with Olivia de Havilland
   and the RAF drama 633 Squadron.
 relevance: core
+ids:
+  wikidata: Q3565774
+  imdb: nm0336139
 sources:
 - title: Walter Grauman - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Grauman
+- title: "Wikidata: Walter Grauman"
+  url: https://www.wikidata.org/wiki/Q3565774
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

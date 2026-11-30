@@ -1,6 +1,8 @@
 name: Cameron Mitchell
 born: '1918-11-04'
 died: '1994-07-06'
+born_place: "Dallastown, Pennsylvania"
+died_place: "Pacific Palisades, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   created the role of Happy Loman in the original Broadway Death of a Salesman and repeated it in the 1951 film.
   He later played Buck Cannon on The High Chaparral and became a fixture of European and low- budget genre films.
 relevance: related
+ids:
+  wikidata: Q493340
+  imdb: nm0593192
 sources:
 - title: Cameron Mitchell (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Cameron_Mitchell_(actor)
+- title: "Wikidata: Cameron Mitchell (actor)"
+  url: https://www.wikidata.org/wiki/Q493340
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

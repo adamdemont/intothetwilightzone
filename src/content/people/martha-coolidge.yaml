@@ -15,13 +15,21 @@ tz_credits:
   role: director
   ref: 1985/shelter-skelter
 born: '1946-08-17'
+born_place: "New Haven, Connecticut"
 bio: >-
   Martha Coolidge directed three segments of the 1985 revival, Night of the Meek, Quarantine and Shelter
   Skelter, soon after her breakthrough with Valley Girl (1983). She went on to direct Real Genius and
   Rambling Rose and served as the first woman president of the Directors Guild of America.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martha_Coolidge
+ids:
+  wikidata: Q270092
+  imdb: nm0004838
 sources:
 - title: Martha Coolidge - Wikipedia
   url: https://en.wikipedia.org/wiki/Martha_Coolidge
+- title: "Wikidata: Martha Coolidge"
+  url: https://www.wikidata.org/wiki/Q270092
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

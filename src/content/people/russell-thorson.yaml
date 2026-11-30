@@ -1,18 +1,27 @@
 name: Russell Thorson
 roles:
 - actor
-born: '1906-10-10'
+born: '1906-10-14'
 died: '1982-07-06'
+born_place: "Eau Claire, Wisconsin"
+died_place: "California, United States"
 bio: >-
   Russell Thorson appeared in "Spectre in Tap-Shoes" (1972), a third-season Night Gallery hour about a woman haunted
   by her dead twin sister. A radio veteran of One Man's Family and I Love a Mystery, he later worked steadily as
   a character actor in film and television.
 relevance: related
+ids:
+  wikidata: Q7381823
+  imdb: nm0861776
 sources:
 - title: Russell Thorson - Wikipedia
   url: https://en.wikipedia.org/wiki/Russell_Thorson
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Russell Thorson"
+  url: https://www.wikidata.org/wiki/Q7381823
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1906-10-10 to 1906-10-14: Wikidata and the Wikipedia article (revision 1379137183) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

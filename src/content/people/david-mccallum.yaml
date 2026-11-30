@@ -3,6 +3,8 @@ roles:
 - actor
 born: '1933-09-19'
 died: '2023-09-25'
+born_place: "Maryhill, United Kingdom"
+died_place: "NewYork–Presbyterian Hospital, New York"
 bio: >-
   David McCallum starred in "The Phantom Farmhouse" (1971), the Night Gallery adaptation of Seabury Quinn's werewolf
   story, as a psychiatrist who falls for a mysterious woman from an isolated farmhouse. The Scottish actor became
@@ -10,11 +12,18 @@ bio: >-
   Steel, and played the medical examiner Ducky Mallard on NCIS for twenty years. He also starred in The Outer Limits
   episode "The Sixth Finger."
 relevance: related
+ids:
+  wikidata: Q313023
+  imdb: nm0564724
 sources:
 - title: David McCallum - Wikipedia
   url: https://en.wikipedia.org/wiki/David_McCallum
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: David McCallum"
+  url: https://www.wikidata.org/wiki/Q313023
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

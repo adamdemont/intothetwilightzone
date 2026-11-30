@@ -1,14 +1,22 @@
 name: Sofia Milos
 born: '1969-09-27'
+born_place: "Zurich, Switzerland"
 roles:
 - actor
 bio: >-
   Sofia Milos appeared in "Future Trade," an episode of the 2002 UPN Twilight Zone. She played Detective Yelina
   Salas on CSI: Miami and the Neapolitan crime boss Annalisa Zucca on The Sopranos.
 relevance: core
+ids:
+  wikidata: Q235472
+  imdb: nm0590499
 sources:
 - title: Sofia Milos - Wikipedia
   url: https://en.wikipedia.org/wiki/Sofia_Milos
+- title: "Wikidata: Sofia Milos"
+  url: https://www.wikidata.org/wiki/Q235472
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

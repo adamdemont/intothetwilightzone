@@ -3,12 +3,17 @@ roles:
 - actor
 born: '1924-07-19'
 died: '2009-01-03'
+born_place: "Miami, Florida"
+died_place: "Carolina Beach, North Carolina"
 bio: >-
   Pat Hingle starred as the toy designer obsessed with returning to his childhood street in "The Incredible World
   of Horace Ford" (1963), and guest-starred in the two-part "The Mourners for Johnny Sharp" on Rod Serling's The
   Loner. A Tony-nominated stage actor, he appeared in On the Waterfront and Splendor in the Grass and played Commissioner
   Gordon in four Batman films.
 relevance: core
+ids:
+  wikidata: Q165283
+  imdb: nm0385757
 sources:
 - title: Pat Hingle - Wikipedia
   url: https://en.wikipedia.org/wiki/Pat_Hingle
@@ -16,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
+- title: "Wikidata: Pat Hingle"
+  url: https://www.wikidata.org/wiki/Q165283
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

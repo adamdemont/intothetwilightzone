@@ -1,6 +1,8 @@
 name: Gary Merrill
 born: '1915-08-02'
 died: '1990-03-05'
+born_place: "Hartford, Connecticut"
+died_place: "Falmouth, Maine"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   war, in Serling's "Still Valley" (1961). He played Bill Sampson in All About Eve and was married to Bette Davis
   from 1950 to 1960.
 relevance: core
+ids:
+  wikidata: Q562339
+  imdb: nm0581282
 sources:
 - title: Gary Merrill - Wikipedia
   url: https://en.wikipedia.org/wiki/Gary_Merrill
+- title: "Wikidata: Gary Merrill"
+  url: https://www.wikidata.org/wiki/Q562339
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

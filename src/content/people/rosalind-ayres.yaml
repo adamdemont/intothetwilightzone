@@ -1,5 +1,6 @@
 name: Rosalind Ayres
 born: '1946-12-07'
+born_place: "Birmingham, United Kingdom"
 roles:
 - actor
 - voice actor
@@ -9,11 +10,18 @@ bio: >-
   Be the Day and much British television. With her husband Martin Jarvis she has produced and directed many radio
   and audiobook dramas.
 relevance: core
+ids:
+  wikidata: Q276165
+  imdb: nm0044011
 sources:
 - title: Rosalind Ayres - Wikipedia
   url: https://en.wikipedia.org/wiki/Rosalind_Ayres
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Rosalind Ayres"
+  url: https://www.wikidata.org/wiki/Q276165
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

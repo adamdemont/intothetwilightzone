@@ -1,4 +1,6 @@
 name: Susan Roman
+born: '1957-04-17'
+born_place: "Edmonton, Canada"
 roles:
 - actor
 - voice actor
@@ -7,11 +9,18 @@ bio: >-
   his life is being broadcast as a television show, a decade before The Truman Show. The Canadian actress is best
   known as a voice actor, including Sailor Jupiter in the English dub of Sailor Moon and Angel in Rock & Rule.
 relevance: core
+ids:
+  wikidata: Q3505597
+  imdb: nm0738751
 sources:
 - title: Susan Roman - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Roman
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Susan Roman"
+  url: https://www.wikidata.org/wiki/Q3505597
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

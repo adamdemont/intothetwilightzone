@@ -1,6 +1,8 @@
 name: Harvey Lembeck
 born: '1923-04-15'
 died: '1982-01-05'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Zipper in American International's Beach Party films, and appeared in Stalag 17 on stage and screen. He also ran
   a well-known comedy improvisation workshop in Los Angeles.
 relevance: related
+ids:
+  wikidata: Q1587920
+  imdb: nm0501183
 sources:
 - title: Harvey Lembeck - Wikipedia
   url: https://en.wikipedia.org/wiki/Harvey_Lembeck
+- title: "Wikidata: Harvey Lembeck"
+  url: https://www.wikidata.org/wiki/Q1587920
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

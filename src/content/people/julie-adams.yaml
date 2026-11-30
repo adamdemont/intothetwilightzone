@@ -1,6 +1,8 @@
 name: Julie Adams
 born: '1926-10-17'
 died: '2019-02-03'
+born_place: "Waterloo, Iowa"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   whom the Gill-man pursues. She also starred in Bend of the River and The Man from the Alamo, and later had recurring
   roles on Murder, She Wrote.
 relevance: related
+ids:
+  wikidata: Q41034
+  imdb: nm0011105
 sources:
 - title: Julie Adams - Wikipedia
   url: https://en.wikipedia.org/wiki/Julie_Adams
+- title: "Wikidata: Julie Adams"
+  url: https://www.wikidata.org/wiki/Q41034
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

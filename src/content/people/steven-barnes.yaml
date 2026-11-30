@@ -3,6 +3,7 @@ roles:
 - writer
 - author
 born: '1952-03-01'
+born_place: "Los Angeles, California"
 bio: >-
   Steven Barnes wrote for The Twilight Zone in two different revivals: the 1985 segments "To See the Invisible Man,"
   adapted from Robert Silverberg's story about a man sentenced to be ignored by society, and "Teacher's Aide," and,
@@ -10,6 +11,9 @@ bio: >-
   Dream Park and other books with Larry Niven, wrote the alternate-history Lion's Blood, and has written much of
   his recent work with his wife, Tananarive Due.
 relevance: core
+ids:
+  wikidata: Q2594458
+  imdb: nm1005417
 sources:
 - title: Steven Barnes - Wikipedia
   url: https://en.wikipedia.org/wiki/Steven_Barnes
@@ -17,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Steven Barnes"
+  url: https://www.wikidata.org/wiki/Q2594458
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

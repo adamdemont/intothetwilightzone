@@ -1,6 +1,8 @@
 name: Joanne Linville
 born: '1928-01-15'
 died: '2021-06-20'
+born_place: "Bakersfield, California"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   ruined home, in Serling's "The Passersby" (1961). She is remembered by Star Trek fans as the Romulan commander
   in "The Enterprise Incident" and taught acting for decades after studying with Stella Adler.
 relevance: core
+ids:
+  wikidata: Q433514
+  imdb: nm0513269
 sources:
 - title: Joanne Linville - Wikipedia
   url: https://en.wikipedia.org/wiki/Joanne_Linville
 - title: The Passersby - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Passersby
+- title: "Wikidata: Joanne Linville"
+  url: https://www.wikidata.org/wiki/Q433514
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

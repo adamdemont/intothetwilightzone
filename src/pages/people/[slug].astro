@@ -1,13 +1,17 @@
 ---
+// A person's page (People plan, docs/plans/design-pass-and-people-2026-11-29.md): who they are, the facts at a glance,
+// their work grouped by where it happened (one row per work, every role and character on it), who they worked with
+// most, then quotes, media and sources.
 import Base from '../../layouts/Base.astro';
 import RecordHeader from '../../components/RecordHeader.astro';
 import InCategories from '../../components/InCategories.astro';
 import Media from '../../components/Media.astro';
 import Sources from '../../components/Sources.astro';
 import { getCollection } from 'astro:content';
-import { allPeople, formatDate, resolveRef, uniqueRoles, type Person } from '../../lib/data';
+import { allPeople, formatDate, resolveRef, type Person } from '../../lib/data';
 import { slugify } from '../../lib/slug';
 import { filmographyOnly } from '../../lib/filmography';
+import { groupCredits, yearSpan, ageAt, workedWith, roleLabel } from '../../lib/people';
 
 export async function getStaticPaths() {
   const people = await allPeople();
@@ -20,81 +24,144 @@ const quotes = (await getCollection('quotes')).filter((q) => slugify(q.data.pers
 const played = await Promise.all((await getCollection('characters'))
   .filter((c) => c.data.played_by.some((n) => slugify(n) === p.slug))
   .sort((a, b) => a.data.name.localeCompare(b.data.name))
-  .map(async (c) => ({ c, where: (await Promise.all(c.data.appears_in.map((r) => resolveRef(r)))).filter(Boolean) as { title: string; url: string }[] })));
+  .map(async (c) => ({ name: c.data.name, url: `/characters/${c.id}/`, where: (await Promise.all(c.data.appears_in.map((r) => resolveRef(r)))).filter(Boolean).map((w) => w!.url) })));
 const outside = filmographyOnly().get(p.slug) ?? [];
-const filmographyUrl = rec?.links?.wikipedia;
-const roles = uniqueRoles([...p.credits.map((c) => c.role), ...(rec?.roles ?? [])]);
-const byRole = [...new Set(p.credits.map((c) => c.role))].map((role) => ({
-  role,
-  credits: p.credits.filter((c) => c.role === role).sort((a, b) => (a.date ?? '9999').localeCompare(b.date ?? '9999')),
-}));
+const groups = groupCredits(p.credits, played);
+const works = groups.reduce((n, g) => n + g.rows.length, 0);
+// Roles, most-credited first, one spelling each ("Cast" and "actor" are both Actor).
+const roleCounts = new Map<string, number>();
+for (const g of groups) for (const r of g.rows) for (const role of r.roles) roleCounts.set(role, (roleCounts.get(role) ?? 0) + 1);
+for (const r of rec?.roles ?? []) if (!roleCounts.has(roleLabel(r))) roleCounts.set(roleLabel(r), 0);
+const roles = [...roleCounts.entries()].sort((a, b) => b[1] - a[1]).map(([r]) => r);
+const roleLine = roles.map((r, i) => (i ? r.toLowerCase() : r)).join(', ');
+const span = yearSpan(p.credits);
+const age = ageAt(rec?.born, rec?.died);
+const colleagues = await workedWith(p.slug);
+const wikipedia = rec?.links?.wikipedia ?? rec?.sources.find((s) => /en\.wikipedia\.org\/wiki\//.test(s.url ?? ''))?.url;
+const imdb = rec?.ids?.imdb && /^nm\d+$/.test(rec.ids.imdb) ? `https://www.imdb.com/name/${rec.ids.imdb}/` : undefined;
+const wikidata = rec?.ids?.wikidata ? `https://www.wikidata.org/wiki/${rec.ids.wikidata}` : undefined;
+const elsewhere = [['Wikipedia', wikipedia], ['IMDb', imdb], ['Wikidata', wikidata]].filter(([, u]) => u) as [string, string][];
+const toc = [
+  groups.length > 0 && ['credits', 'Credits'],
+  colleagues.length > 0 && ['worked-with', 'Worked with'],
+  quotes.length > 0 && ['in-their-words', 'In their own words'],
+  outside.length > 0 && ['other-films', 'Other films'],
+].filter(Boolean) as [string, string][];
+// Under a group's heading the show's name need not repeat: "1959 series, S1E08" reads "S1E08" there.
+const shortTitle = (key: string, t: string) => (key === 'night-gallery' ? t.replace(/^(Rod Serling's )?Night Gallery: /, '') : t);
+const shortDetail = (g: { key: string; title: string }, d?: string) => {
+  if (!d) return undefined;
+  if (g.key.startsWith('series-')) return d.replace(/^\d{4} series, /, '').replace(/^The Twilight Zone \(\d{4}\)$/, '') || undefined;
+  return g.title.startsWith(d) ? undefined : d;
+};
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: p.name,
   birthDate: rec?.born,
   deathDate: rec?.died,
-  sameAs: rec?.links?.wikipedia ? [rec.links.wikipedia] : undefined,
+  birthPlace: rec?.born_place,
+  deathPlace: rec?.died_place,
+  sameAs: elsewhere.length ? elsewhere.map(([, u]) => u) : undefined,
 };
+const description = rec?.bio
+  ? rec.bio.replace(/\s+/g, ' ').slice(0, 155).replace(/\s\S*$/, '') + '…'
+  : `${p.name}: ${roleLine.toLowerCase() || 'credits'} connected to The Twilight Zone.`;
 ---
-<Base title={p.name} description={`${p.name}: ${roles.join(', ').toLowerCase()} credits connected to The Twilight Zone.`} jsonld={jsonld}>
+<Base title={p.name} description={description} jsonld={jsonld}>
   <InCategories recKey={`people/${p.slug}`} />
   <RecordHeader type="Person" title={p.name} recKey={`people/${p.slug}`}>
-    {roles.length > 0 && <p class="record-roles">{roles.join(' · ')}</p>}
+    {roleLine && <p class="record-roles">{roleLine}</p>}
   </RecordHeader>
-  {rec && (
-    <dl class="facts">
-      {rec.born && <><dt>Born</dt><dd>{formatDate(rec.born)}</dd></>}
-      {rec.died && <><dt>Died</dt><dd>{formatDate(rec.died)}</dd></>}
-    </dl>
-  )}
-  {rec?.bio && <p class="lead">{rec.bio}</p>}
-  {p.slug === 'rod-serling' && <p><a href="/rod-serling/">Rod Serling's life and work beyond The Twilight Zone</a></p>}
-  {rec && rec.timeline.length > 0 && (
-    <section>
-      <h2>Timeline</h2>
-      <dl class="facts">
-        {rec.timeline.map((t) => <><dt>{formatDate(t.date)}</dt><dd>{t.text}</dd></>)}
+  <div class="person-layout">
+    <div class="person-intro">
+      {rec?.bio && <p class="lead">{rec.bio}</p>}
+      {!rec?.bio && works > 0 && <p class="lead">{p.name} is credited on {works === 1 ? 'one work' : `${works} works`} connected to The Twilight Zone{span && <>, from {span}</>}. Each is listed below with a link to its page and its sources.</p>}
+      {p.slug === 'rod-serling' && <p><a href="/rod-serling/">Rod Serling's life and work beyond The Twilight Zone</a></p>}
+    </div>
+    <aside class="person-glance" aria-labelledby="glance-h">
+      <h2 id="glance-h" class="glance-h">At a glance</h2>
+      <dl>
+        {rec?.born && <><dt>Born</dt><dd>{formatDate(rec.born)}{rec.born_place && <span class="glance-sub">{rec.born_place}</span>}</dd></>}
+        {rec?.died && <><dt>Died</dt><dd>{formatDate(rec.died)}{age !== undefined && <>, aged {age}</>}{rec.died_place && <span class="glance-sub">{rec.died_place}</span>}</dd></>}
+        {span && <><dt>Work here</dt><dd>{span}</dd></>}
+        {works > 0 && <><dt>Credits</dt><dd>{works} {works === 1 ? 'work' : 'works'}{groups.length > 1 && <ul class="glance-list">{groups.map((g) => <li><a href={`#${g.key}`}>{g.title}</a> <span class="n">{g.rows.length}</span></li>)}</ul>}</dd></>}
+        {played.length > 0 && <><dt>Characters</dt><dd>{played.length}</dd></>}
       </dl>
-    </section>
-  )}
-  {quotes.map((q) => (
-    <figure class="quote">
-      <blockquote>{q.data.text}</blockquote>
-      <figcaption class="small muted">{formatDate(q.data.date)}{q.data.sources[0]?.url && <> · <a href={q.data.sources[0].url} rel="noopener">{q.data.sources[0].title}</a></>}</figcaption>
-    </figure>
-  ))}
-  {played.length > 0 && (
-    <section>
-      <h2>Characters played <span class="muted small">({played.length})</span></h2>
-      <ul class="plain">
-        {played.map(({ c, where }) => (
-          <li><a href={`/characters/${c.id}/`}>{c.data.name}</a>{where.length > 0 && <span class="muted small"> in {where.map((w, i) => <>{i > 0 && ', '}<a href={w.url}>{w.title}</a></>)}</span>}</li>
-        ))}
-      </ul>
-    </section>
-  )}
-  {byRole.map(({ role, credits }) => (
-    <section>
-      <h2>{role} <span class="muted small">({credits.length})</span></h2>
-      <ul class="plain">
-        {credits.map((c) => (
-          <li>{c.url ? <a href={c.url}>{c.title}</a> : c.title} <span class="muted small">{[c.detail, formatDate(c.date)].filter(Boolean).join(' · ')}</span></li>
-        ))}
-      </ul>
-    </section>
-  ))}
-  {outside.length > 0 && (
-    <section>
-      <h2>Other films <span class="muted small">({outside.length})</span></h2>
-      <p class="small">{p.name} also wrote or supplied the story for these films. No source ties them to The Twilight Zone or to Rod Serling, so they have no page here; each links to its own source{filmographyUrl && <>, and <a href={filmographyUrl} rel="noopener">Wikipedia's article on {p.name}</a> lists the rest of their work</>}.</p>
-      <ul class="plain">
-        {outside.map((o) => (
-          <li>{o.url ? <a href={o.url} rel="noopener" title={o.source}>{o.title}</a> : o.title} <span class="muted small">{[o.role === 'Source story' ? 'From their story' : undefined, o.year].filter(Boolean).join(' · ')}</span></li>
-        ))}
-      </ul>
-    </section>
-  )}
+      {elsewhere.length > 0 && (
+        <p class="glance-links link-icons">{elsewhere.map(([label, url]) => <a href={url} rel="noopener">{label}</a>)}</p>
+      )}
+      {toc.length > 1 && (
+        <nav class="glance-toc" aria-label="On this page">
+          <p class="glance-h">On this page</p>
+          <ul>{toc.map(([id, label]) => <li><a href={`#${id}`}>{label}</a></li>)}</ul>
+        </nav>
+      )}
+    </aside>
+    <div class="person-main">
+      {rec && rec.timeline.length > 0 && (
+        <section>
+          <h2>Timeline</h2>
+          <dl class="facts">
+            {rec.timeline.map((t) => <><dt>{formatDate(t.date)}</dt><dd>{t.text}</dd></>)}
+          </dl>
+        </section>
+      )}
+      {groups.length > 0 && (
+        <section id="credits" class="person-credits">
+          <h2>Credits <span class="muted small">({works})</span></h2>
+          {groups.map((g) => (
+            <section id={g.key} class="credit-group" aria-labelledby={`${g.key}-h`}>
+              <h3 id={`${g.key}-h`}>{g.title} <span class="muted small">({g.rows.length})</span></h3>
+              <ul class="credit-rows">
+                {g.rows.map((r) => (
+                  <li>
+                    <span class="credit-work">{r.url ? <a href={r.url}>{shortTitle(g.key, r.title)}</a> : shortTitle(g.key, r.title)}</span>
+                    <span class="credit-meta">{[shortDetail(g, r.detail), r.date?.slice(0, 4)].filter(Boolean).join(' · ')}</span>
+                    <span class="credit-roles">{r.roles.join(', ')}{r.characters.length > 0 && <> as {r.characters.map((c, i) => <>{i > 0 && ', '}{c.url ? <a href={c.url}>{c.name}</a> : c.name}</>)}</>}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+          {played.some((c) => !groups.some((g) => g.rows.some((r) => r.characters.some((x) => x.url === c.url)))) && (
+            <p class="small">Also played: {played.filter((c) => !groups.some((g) => g.rows.some((r) => r.characters.some((x) => x.url === c.url)))).map((c, i) => <>{i > 0 && ', '}<a href={c.url}>{c.name}</a></>)}.</p>
+          )}
+        </section>
+      )}
+      {colleagues.length > 0 && (
+        <section id="worked-with">
+          <h2>Worked with most often</h2>
+          <p class="small muted">The people who share the most credits with {p.name} on this site.</p>
+          <ul class="colleagues">
+            {colleagues.map((c) => <li><a href={`/people/${c.slug}/`}>{c.name}</a> <span class="n">{c.shared} together</span></li>)}
+          </ul>
+        </section>
+      )}
+      {quotes.length > 0 && (
+        <section id="in-their-words">
+          <h2>In their own words</h2>
+          {quotes.map((q) => (
+            <figure class="quote">
+              <blockquote>{q.data.text}</blockquote>
+              <figcaption class="small muted">{formatDate(q.data.date)}{q.data.sources[0]?.url && <> · <a href={q.data.sources[0].url} rel="noopener">{q.data.sources[0].title}</a></>}</figcaption>
+            </figure>
+          ))}
+        </section>
+      )}
+      {outside.length > 0 && (
+        <section id="other-films">
+          <h2>Other films <span class="muted small">({outside.length})</span></h2>
+          <p class="small">{p.name} also wrote or supplied the story for these films. No source ties them to The Twilight Zone or to Rod Serling, so they have no page here; each links to its own source{wikipedia && <>, and <a href={wikipedia} rel="noopener">Wikipedia's article on {p.name}</a> lists the rest of their work</>}.</p>
+          <ul class="plain">
+            {outside.map((o) => (
+              <li>{o.url ? <a href={o.url} rel="noopener" title={o.source}>{o.title}</a> : o.title} <span class="muted small">{[o.role === 'Source story' ? 'From their story' : undefined, o.year].filter(Boolean).join(' · ')}</span></li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+  </div>
   <Media recKey={`people/${p.slug}`} skip={["quote"]} />
   {rec && <Sources sources={rec.sources} verified={rec.last_verified} />}
 </Base>

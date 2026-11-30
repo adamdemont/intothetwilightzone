@@ -1,6 +1,8 @@
 name: Milton Parsons
 born: '1904-05-19'
 died: '1980-05-15'
+born_place: "Gloucester, Massachusetts"
+died_place: "Los Angeles County, California"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   segment adapted from Basil Copper's story about a moneylender drawn into a ghostly version of his town. He played
   hundreds of small roles from the 1930s on, often as butlers, morticians and eccentrics.
 relevance: related
+ids:
+  wikidata: Q16749855
+  imdb: nm0663875
 sources:
 - title: Milton Parsons - Wikipedia
   url: https://en.wikipedia.org/wiki/Milton_Parsons
+- title: "Wikidata: Milton Parsons"
+  url: https://www.wikidata.org/wiki/Q16749855
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

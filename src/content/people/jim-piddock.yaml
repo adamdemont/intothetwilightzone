@@ -3,16 +3,24 @@ roles:
 - actor
 - writer
 born: '1956-04-08'
+born_place: "Rochester, United Kingdom"
 bio: >-
   Jim Piddock appeared in "Devil's Alphabet" (1986), the 1985 revival's Victorian ghost story about Cambridge friends
   who swear an oath to meet every year, alive or dead. The English actor and writer is a regular in Christopher
   Guest's ensemble comedies, including Best in Show and A Mighty Wind, and has done extensive voice work.
 relevance: core
+ids:
+  wikidata: Q10306924
+  imdb: nm0682063
 sources:
 - title: Jim Piddock - Wikipedia
   url: https://en.wikipedia.org/wiki/Jim_Piddock
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Jim Piddock"
+  url: https://www.wikidata.org/wiki/Q10306924
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

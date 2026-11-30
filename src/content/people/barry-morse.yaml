@@ -1,6 +1,8 @@
 name: Barry Morse
 born: '1918-06-10'
 died: '2008-02-02'
+born_place: "Shoreditch, United Kingdom"
+died_place: "London, United Kingdom"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   in the 1985 revival's final season. He is best known as Lieutenant Philip Gerard, the relentless pursuer of Richard
   Kimble on The Fugitive, and as Professor Victor Bergman on Space: 1999.
 relevance: core
+ids:
+  wikidata: Q809082
+  imdb: nm0607579
 sources:
 - title: Barry Morse - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Morse
+- title: "Wikidata: Barry Morse"
+  url: https://www.wikidata.org/wiki/Q809082
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

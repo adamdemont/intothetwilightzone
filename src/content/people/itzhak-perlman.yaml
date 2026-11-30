@@ -7,15 +7,23 @@ tz_credits:
   role: violin solos
   ref: films/twilight-zone-the-movie
 born: '1945'
+born_place: "Tel Aviv, Israel"
 bio: >-
   Itzhak Perlman played the violin solos in Jerry Goldsmith's score for Twilight Zone: The Movie (1983). One of
   the most celebrated violinists of his time, he later played the solos in John Williams's score for Schindler's
   List.
+ids:
+  wikidata: Q215905
+  imdb: nm0674221
 sources:
 - title: 'Wikipedia: Itzhak Perlman'
   url: https://en.wikipedia.org/wiki/Itzhak_Perlman
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Wikidata: Itzhak Perlman"
+  url: https://www.wikidata.org/wiki/Q215905
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: core
 last_verified: '2026-11-20'

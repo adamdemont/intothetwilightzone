@@ -16,6 +16,8 @@ tz_credits:
   ref: 1985/the-beacon
 born: '1928-06-20'
 died: '2017-07-15'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 bio: >-
   Martin Landau starred as master of disguise Rollin Hand on Mission: Impossible and won the Oscar for
   playing Bela Lugosi in Ed Wood. He played the saloon bully in the third Twilight Zone episode ever aired,
@@ -23,9 +25,16 @@ bio: >-
   and returned in the 1985 revival segment "The Beacon".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martin_Landau
+ids:
+  wikidata: Q294641
+  imdb: nm0001445
 sources:
 - title: Martin Landau - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Landau
 - title: The Beacon - The Twilight Zone 1x26 (TVmaze)
   url: https://www.tvmaze.com/episodes/220652/the-twilight-zone-1x26-the-beacon
+- title: "Wikidata: Martin Landau"
+  url: https://www.wikidata.org/wiki/Q294641
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

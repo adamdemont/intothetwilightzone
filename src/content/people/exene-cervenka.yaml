@@ -1,5 +1,6 @@
 name: Exene Cervenka
 born: '1956-02-01'
+born_place: "Chicago, Illinois"
 roles:
 - actor
 - musician
@@ -7,9 +8,16 @@ bio: >-
   Exene Cervenka, singer of the Los Angeles punk band X, appeared in "Nightcrawlers" (1985), William Friedkin's
   1985-revival episode about a Vietnam veteran whose nightmares take physical form in a roadside diner.
 relevance: core
+ids:
+  wikidata: Q456922
+  imdb: nm0148923
 sources:
 - title: Exene Cervenka - Wikipedia
   url: https://en.wikipedia.org/wiki/Exene_Cervenka
+- title: "Wikidata: Exene Cervenka"
+  url: https://www.wikidata.org/wiki/Q456922
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

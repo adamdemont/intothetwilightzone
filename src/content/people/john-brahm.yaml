@@ -39,6 +39,8 @@ tz_credits:
   ref: 1959/the-new-exhibit
 born: '1893-08-17'
 died: '1982-10-12'
+born_place: "Hamburg, Germany"
+died_place: "Malibu, California"
 bio: >-
   German émigré John Brahm directed twelve episodes of the original Twilight Zone, more than any other
   director, bringing the moody atmosphere of his 1940s Fox thrillers The Lodger and Hangover Square to
@@ -46,7 +48,14 @@ bio: >-
   The Four of Us Are Dying. He also directed many episodes of Alfred Hitchcock Presents and Thriller.
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Brahm
+ids:
+  wikidata: Q76396
+  imdb: nm0103975
 sources:
 - title: John Brahm - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Brahm
+- title: "Wikidata: John Brahm"
+  url: https://www.wikidata.org/wiki/Q76396
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

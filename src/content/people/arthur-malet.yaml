@@ -2,17 +2,26 @@ name: Arthur Malet
 roles:
 - actor
 born: '1927-09-24'
-died: '2013-07-18'
+died: '2013-05-18'
+born_place: "Lee-on-the-Solent, United Kingdom"
+died_place: "Vigeois, France"
 bio: >-
   Arthur Malet appeared in "Camera Obscura" (1971), the Night Gallery adaptation of Basil Copper's story about a
   moneylender lured into a hellish version of his town. The English character actor played the younger Mr. Dawes
   in Mary Poppins, the cemetery keeper in John Carpenter's Halloween (1978) and Tootles in Hook (1991).
 relevance: related
+ids:
+  wikidata: Q2865227
+  imdb: nm0539395
 sources:
 - title: Arthur Malet - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_Malet
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Arthur Malet"
+  url: https://www.wikidata.org/wiki/Q2865227
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2013-07-18 to 2013-05-18: Wikidata and the Wikipedia article (revision 1383644768) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

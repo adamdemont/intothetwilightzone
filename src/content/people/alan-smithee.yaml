@@ -7,11 +7,18 @@ bio: >-
   the actual direction to Gilbert Cates. The name was used on films and TV from 1969 until the Guild retired it
   around 2000.
 relevance: core
+ids:
+  wikidata: Q734916
+  imdb: nm0000647
 sources:
 - title: Alan Smithee - Wikipedia
   url: https://en.wikipedia.org/wiki/Alan_Smithee
 - title: Paladin of the Lost Hour - Wikipedia
   url: https://en.wikipedia.org/wiki/Paladin_of_the_Lost_Hour
+- title: "Wikidata: Alan Smithee"
+  url: https://www.wikidata.org/wiki/Q734916
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

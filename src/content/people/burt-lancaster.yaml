@@ -1,6 +1,8 @@
 name: Burt Lancaster
 born: '1913-11-02'
 died: '1994-10-20'
+born_place: "New York City, New York"
+died_place: "Century City, California"
 roles:
 - actor
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   May (1964), John Frankenheimer's film of Rod Serling's screenplay. He won the Academy Award for Elmer Gantry and
   starred in From Here to Eternity, Sweet Smell of Success, The Leopard and Atlantic City.
 relevance: related
+ids:
+  wikidata: Q160528
+  imdb: nm0000044
 sources:
 - title: Burt Lancaster - Wikipedia
   url: https://en.wikipedia.org/wiki/Burt_Lancaster
 - title: Seven Days in May - Wikipedia
   url: https://en.wikipedia.org/wiki/Seven_Days_in_May
+- title: "Wikidata: Burt Lancaster"
+  url: https://www.wikidata.org/wiki/Q160528
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

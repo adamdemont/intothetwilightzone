@@ -1,14 +1,22 @@
 name: Brian Markinson
 born: '1961'
+born_place: "Brooklyn, New York"
 roles:
 - actor
 bio: >-
   Brian Markinson appeared in "Another Life" (2003), an episode of the 2002 Twilight Zone revival. He is known for
   Mad Men (Dr. Arnold Rosen), Continuum and Woody Allen's Sweet and Lowdown.
 relevance: core
+ids:
+  wikidata: Q188100
+  imdb: nm0548498
 sources:
 - title: Brian Markinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Brian_Markinson
+- title: "Wikidata: Brian Markinson"
+  url: https://www.wikidata.org/wiki/Q188100
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

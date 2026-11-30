@@ -1,6 +1,8 @@
 name: Andy Devine
 born: '1905-10-07'
 died: '1977-02-18'
+born_place: "Flagstaff, Arizona"
+died_place: "Orange, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   Stagecoach and Liberty Valance's foil in The Man Who Shot Liberty Valance. On television he was Jingles on Wild
   Bill Hickok and hosted Andy's Gang.
 relevance: core
+ids:
+  wikidata: Q386105
+  imdb: nm0222596
 sources:
 - title: Andy Devine - Wikipedia
   url: https://en.wikipedia.org/wiki/Andy_Devine
+- title: "Wikidata: Andy Devine"
+  url: https://www.wikidata.org/wiki/Q386105
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

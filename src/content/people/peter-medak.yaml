@@ -35,13 +35,22 @@ tz_credits:
   ref: 1985/private-channel
 born: '1937-12-23'
 died: '2026-10-27'
+born_place: "Budapest, Hungary"
+died_place: "Los Angeles, California"
 bio: >-
   Hungarian-born director Peter Medak, maker of the haunted-house film The Changeling (1980), directed
   seven segments of the 1985 revival, including Button, Button, Dead Woman's Shoes, Still Life and Grace
   Note. His later films include The Krays and Let Him Have It.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Peter_Medak
+ids:
+  wikidata: Q724100
+  imdb: nm0575389
 sources:
 - title: Peter Medak - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Medak
+- title: "Wikidata: Peter Medak"
+  url: https://www.wikidata.org/wiki/Q724100
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 last_verified: '2026-11-19'

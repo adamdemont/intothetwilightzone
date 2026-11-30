@@ -1,5 +1,6 @@
 name: Charlie Brooker
 born: '1971-03-03'
+born_place: "Reading, United Kingdom"
 roles:
 - writer
 - producer
@@ -9,11 +10,18 @@ bio: >-
   He co-wrote the Emmy-winning episode "USS Callister" with William Bridges. A British satirist and broadcaster,
   he also made Screenwipe and Dead Set.
 relevance: tangential
+ids:
+  wikidata: Q2960837
+  imdb: nm0111765
 sources:
 - title: Charlie Brooker - Wikipedia
   url: https://en.wikipedia.org/wiki/Charlie_Brooker
 - title: Black Mirror - Wikipedia
   url: https://en.wikipedia.org/wiki/Black_Mirror
+- title: "Wikidata: Charlie Brooker"
+  url: https://www.wikidata.org/wiki/Q2960837
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

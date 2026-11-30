@@ -6,11 +6,12 @@ import { mediaTypeHref } from '../lib/media-types';
 // and a link to its entry in the Media Library. Public-domain files kept on this site play inline.
 import { mediaFor } from '../lib/catalog';
 import { LIBRARY_TYPES } from '../lib/taxonomy.mjs';
+import MediaEmbed from './MediaEmbed.astro';
 interface Props { recKey: string; media?: unknown; skip?: string[] }
 const { recKey, skip = [] } = Astro.props;
 const items = (await mediaFor(recKey)).filter((i) => !skip.includes(i.type));
 const RIGHTS: Record<string, string> = { 'public-domain': 'Public domain', cc: 'Creative Commons', licensed: 'Hosted by the rights holder', 'link-only': 'Link only', unknown: 'Rights unknown' };
-const groups = LIBRARY_TYPES.map(([k, label]) => [label, items.filter((i) => i.type === k)] as const).filter(([, l]) => l.length);
+const groups = LIBRARY_TYPES.map(([k, label]) => [label, items.filter((i) => i.type === k).sort((a, b) => Number(!!b.embed) - Number(!!a.embed))] as const).filter(([, l]) => l.length);
 const human = (s?: string) => s?.replace(/-/g, ' ');
 ---
 {items.length > 0 && (
@@ -29,6 +30,7 @@ const human = (s?: string) => s?.replace(/-/g, ' ');
                 <span class="muted small"> · {[human(m.subtype), m.creator && `by ${m.creator}`, m.rights_holder && `© ${m.rights_holder}`, m.host, m.date].filter(Boolean).join(' · ')}</span>
                 {m.external && <span class={`tag rights-${m.rights ?? 'link-only'}`}>{RIGHTS[m.rights ?? 'link-only']}</span>}
                 {m.note && <p class="small">{m.note}</p>}
+                {m.embed && <MediaEmbed embed={m.embed} title={m.title} uploader={m.uploader} />}
                 {!m.external && m.type === 'audio' && <audio controls preload="none" src={m.href} />}
                 {!m.external && m.type === 'video' && <video controls preload="none" src={m.href} />}
                 {!m.external && m.type === 'image' && <img src={m.href} alt={m.title} loading="lazy" />}

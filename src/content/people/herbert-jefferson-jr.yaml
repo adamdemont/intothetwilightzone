@@ -2,16 +2,24 @@ name: Herbert Jefferson Jr.
 roles:
 - actor
 born: '1946-09-28'
+born_place: "Sandersville, Georgia"
 bio: >-
   Herbert Jefferson Jr. appeared in "Clean Kills and Other Trophies" (1971), the first-season Night Gallery segment
   about a wealthy hunter forcing his son to kill. He is best known as Lieutenant Boomer on the original Battlestar
   Galactica.
 relevance: related
+ids:
+  wikidata: Q1608534
+  imdb: nm0420170
 sources:
 - title: Herbert Jefferson Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Herbert_Jefferson_Jr.
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Herbert Jefferson Jr."
+  url: https://www.wikidata.org/wiki/Q1608534
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

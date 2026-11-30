@@ -1,6 +1,8 @@
 name: Imogene Coca
 born: '1908-11-18'
 died: '2001-06-02'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Westport, Connecticut"
 roles:
 - actor
 bio: >-
@@ -8,9 +10,16 @@ bio: >-
   about a wife who bricks her husband into the cellar. She won an Emmy as Sid Caesar's partner on Your Show of Shows,
   and later played Aunt Edna in National Lampoon's Vacation.
 relevance: related
+ids:
+  wikidata: Q1291067
+  imdb: nm0168042
 sources:
 - title: Imogene Coca - Wikipedia
   url: https://en.wikipedia.org/wiki/Imogene_Coca
+- title: "Wikidata: Imogene Coca"
+  url: https://www.wikidata.org/wiki/Q1291067
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

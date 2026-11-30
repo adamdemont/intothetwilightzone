@@ -1,5 +1,6 @@
 name: Robin Tunney
 born: '1972-06-19'
+born_place: "Chicago, Illinois"
 roles:
 - actor
 bio: >-
@@ -7,9 +8,16 @@ bio: >-
   in The Craft (1996), for End of Days and Vertical Limit, and for seven seasons as CBI agent Teresa Lisbon on The
   Mentalist.
 relevance: core
+ids:
+  wikidata: Q209094
+  imdb: nm0000677
 sources:
 - title: Robin Tunney - Wikipedia
   url: https://en.wikipedia.org/wiki/Robin_Tunney
+- title: "Wikidata: Robin Tunney"
+  url: https://www.wikidata.org/wiki/Q209094
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

@@ -1,6 +1,8 @@
 name: Penny Singleton
 born: '1908-09-15'
 died: '2003-11-12'
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Sherman Oaks, California"
 roles:
 - actor
 - voice actor
@@ -9,9 +11,16 @@ bio: >-
   a fifth-season comedy. She starred as Blondie Bumstead in more than two dozen Blondie films and later voiced Jane
   Jetson in The Jetsons; she was also a union leader in the American Guild of Variety Artists.
 relevance: core
+ids:
+  wikidata: Q522582
+  imdb: nm0802325
 sources:
 - title: Penny Singleton - Wikipedia
   url: https://en.wikipedia.org/wiki/Penny_Singleton
+- title: "Wikidata: Penny Singleton"
+  url: https://www.wikidata.org/wiki/Q522582
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

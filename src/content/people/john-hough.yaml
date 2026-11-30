@@ -2,16 +2,24 @@ name: John Hough
 roles:
 - director
 born: '1941-11-21'
+born_place: "London, United Kingdom"
 bio: >-
   John Hough directed The Legend of Hell House (1973), the haunted-house film scripted by Richard Matheson from
   his own novel Hell House. The English director also made Twins of Evil, Dirty Mary, Crazy Larry, Escape to Witch
   Mountain and The Watcher in the Woods.
 relevance: tangential
+ids:
+  wikidata: Q946315
+  imdb: nm0396421
 sources:
 - title: John Hough (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Hough_(director)
 - title: The Legend of Hell House - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Legend_of_Hell_House
+- title: "Wikidata: John Hough (director)"
+  url: https://www.wikidata.org/wiki/Q946315
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

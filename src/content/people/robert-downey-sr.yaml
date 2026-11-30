@@ -4,6 +4,8 @@ roles:
 - actor
 born: '1936-06-24'
 died: '2021-07-07'
+born_place: "Manhattan, New York"
+died_place: "Manhattan, New York"
 bio: >-
   Robert Downey Sr. directed three segments of the 1985 Twilight Zone revival, "Children's Zoo," "Teacher's Aide"
   and "Tooth and Consequences," and also turned up in front of the camera in "Wordplay," the show's premiere-night
@@ -12,11 +14,18 @@ bio: >-
   Palace. He was the father of actor Robert Downey Jr., who appeared in several of his films, and he was the subject
   of the 2022 documentary Sr.
 relevance: core
+ids:
+  wikidata: Q587102
+  imdb: nm0002049
 sources:
 - title: Robert Downey Sr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Downey_Sr.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Robert Downey Sr."
+  url: https://www.wikidata.org/wiki/Q587102
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

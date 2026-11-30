@@ -2,7 +2,10 @@ name: Daniel Haller
 roles:
 - director
 - art director
-born: '1926'
+born: '1929-09-14'
+died: '2024-12-18'
+born_place: "Glendale, California"
+died_place: "Hidden Hills, California"
 bio: >-
   Daniel Haller directed the Night Gallery segment "I'll Never Leave You - Ever" (1972) and an episode of The Sixth
   Sense, the Universal psychic-investigator series whose episodes Rod Serling introduced in syndicated Night Gallery
@@ -11,11 +14,18 @@ bio: >-
   and The Dunwich Horror (1970) before a long run as a television director on series such as Buck Rogers in the
   25th Century.
 relevance: related
+ids:
+  wikidata: Q2342548
+  imdb: nm0356396
 sources:
 - title: Daniel Haller - Wikipedia
   url: https://en.wikipedia.org/wiki/Daniel_Haller
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Daniel Haller"
+  url: https://www.wikidata.org/wiki/Q2342548
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1926 to 1929-09-14: Wikidata and the Wikipedia article (revision 1387213653) agree. Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

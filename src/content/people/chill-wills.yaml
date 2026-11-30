@@ -1,6 +1,8 @@
 name: Chill Wills
 born: '1902-07-18'
 died: '1978-12-15'
+born_place: "Seagoville, Texas"
+died_place: "Encino, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   of Francis the Talking Mule and was nominated for an Academy Award for John Wayne's The Alamo (1960). His other
   films include Giant and Western Union.
 relevance: related
+ids:
+  wikidata: Q1072969
+  imdb: nm0932629
 sources:
 - title: Chill Wills - Wikipedia
   url: https://en.wikipedia.org/wiki/Chill_Wills
+- title: "Wikidata: Chill Wills"
+  url: https://www.wikidata.org/wiki/Q1072969
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

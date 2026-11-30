@@ -1,6 +1,8 @@
 name: Lewis Milestone
 born: '1895-09-30'
 died: '1980-09-25'
+born_place: "Chișinău, Moldova"
+died_place: "Los Angeles, California"
 roles:
 - director
 bio: >-
@@ -8,11 +10,18 @@ bio: >-
   George Clayton Johnson and Jack Golden Russell. He won Academy Awards for directing Two Arabian Knights and All
   Quiet on the Western Front, and also made The Front Page and Of Mice and Men.
 relevance: tangential
+ids:
+  wikidata: Q285928
+  imdb: nm0587277
 sources:
 - title: Lewis Milestone - Wikipedia
   url: https://en.wikipedia.org/wiki/Lewis_Milestone
 - title: Ocean's 11 - Wikipedia
   url: https://en.wikipedia.org/wiki/Ocean%27s_11
+- title: "Wikidata: Lewis Milestone"
+  url: https://www.wikidata.org/wiki/Q285928
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

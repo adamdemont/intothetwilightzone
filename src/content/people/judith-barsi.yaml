@@ -4,16 +4,25 @@ roles:
 - voice actor
 born: '1978-06-06'
 died: '1988-07-25'
+born_place: "Los Angeles, California"
+died_place: "Canoga Park, California"
 bio: >-
   Judith Barsi played the daughter in "A Little Peace and Quiet" (1985), the revival's opening episode about a mother
   who can stop time. A busy child actress of the mid-1980s, she voiced Ducky in The Land Before Time and Anne-Marie
   in All Dogs Go to Heaven, both released after her death. She was killed by her father in 1988, at age ten.
 relevance: core
+ids:
+  wikidata: Q235922
+  imdb: nm0058279
 sources:
 - title: Judith Barsi - Wikipedia
   url: https://en.wikipedia.org/wiki/Judith_Barsi
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
+- title: "Wikidata: Judith Barsi"
+  url: https://www.wikidata.org/wiki/Q235922
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

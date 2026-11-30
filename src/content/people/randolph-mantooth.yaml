@@ -2,17 +2,27 @@ name: Randolph Mantooth
 roles:
 - actor
 born: '1945-09-19'
+died: '2026-07-09'
+born_place: "Sacramento, California"
+died_place: "Ventura, California"
 bio: >-
   Randolph Mantooth appeared as one of the students in "Class of '99" (1971), Rod Serling's Night Gallery segment
   in which Vincent Price's professor gives a final examination to a class that turns out to be robots. He starred
   as the paramedic John Gage on Emergency! and was a long-time advocate for emergency medical services and Native
   American causes.
 relevance: related
+ids:
+  wikidata: Q978784
+  imdb: nm0544168
 sources:
 - title: Randolph Mantooth - Wikipedia
   url: https://en.wikipedia.org/wiki/Randolph_Mantooth
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Randolph Mantooth"
+  url: https://www.wikidata.org/wiki/Q978784
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

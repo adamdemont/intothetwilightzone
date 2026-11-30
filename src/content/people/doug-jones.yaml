@@ -1,5 +1,6 @@
 name: Doug Jones
 born: '1960-05-24'
+born_place: "Indianapolis, Indiana"
 roles:
 - actor
 tz_credits:
@@ -13,11 +14,18 @@ bio: >-
   Hellboy, the Faun and the Pale Man in Pan's Labyrinth and the Amphibian Man in The Shape of Water. He also played
   Saru in Star Trek: Discovery.
 relevance: core
+ids:
+  wikidata: Q461309
+  imdb: nm0427964
 sources:
 - title: Doug Jones (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Doug_Jones_(actor)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
+- title: "Wikidata: Doug Jones (actor)"
+  url: https://www.wikidata.org/wiki/Q461309
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

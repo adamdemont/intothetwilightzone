@@ -3,6 +3,121 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-29 — 784 more credited pictures and 20 players
+
+Visitors can now:
+- See a picture on 784 more pages: 778 people (actors, writers, directors and crew) and 6 organizations
+  that had none. Each opens in the picture viewer and names its photographer or publisher, its license and its
+  Wikimedia Commons page; all are listed on the picture credits page.
+- Watch or listen right on the page to 20 videos and recordings posted by their own makers or keepers: Rod Serling's
+  UCLA talks (1966, 1971) and his 1969 Cal State Fullerton lecture, Anne Serling's 2025 Great Lives talk, the 1968
+  Smokey Bear PSA, Key & Peele's "Airplane Continental", the Late Show's "Just the Twists", The Carousel, official music
+  videos (2 Unlimited, 311, Ministry, Rage, Rockwell, Rush), and songs and a podcast episode from their own releases. Nothing loads from YouTube, Vimeo, Spotify or the Internet Archive until
+  Play is pressed.
+
+Known not to work yet:
+- Many people still have no picture: their Wikipedia article has no freely licensed lead photo, or the only one was a
+  frame from a film or episode, a cover, or showed someone else, and those were left out on purpose.
+- The picture credits page is long and slow to load on a phone.
+- No theme music plays yet: every upload of the Twilight Zone themes found so far is a fan's, so they stay links.
+
+## 2026-11-29 — Citations to a private copy of Wikipedia now go to Wikipedia; Discover counts fixed
+
+Visitors can now:
+- Follow 22 citations (awards, rankings and early reviews of the 1959 series) to the Wikipedia article itself. They
+  pointed to a copy of Wikipedia on a private server, some labelled with a magazine's name; each now says
+  "The Twilight Zone (1959 TV series) - Wikipedia". The copy no longer appears in Sources.
+- See the right counts for People (2,466) and Characters (922) on the home page and in the Discover menu. Characters
+  read 0 and People counted the characters too.
+
+**Known not to work yet:** nothing new.
+
+## 2026-11-29 — Where people were born and died, and links to IMDb and Wikidata
+
+Visitors can now:
+- See where 1,261 people were born and 771 died (city, then state for the United States or country elsewhere) in
+  the "At a glance" panel of their page, beside the date.
+- Follow links from 1,284 person pages to the person's IMDb page and Wikidata item.
+- Read 99 birth dates and 70 death dates that were missing before.
+- See the right date for 85 people whose date was wrong before: each disagreed with the Wikipedia article the record already cited, and
+  Wikidata agreed with Wikipedia. The record's sources now include the Wikidata item, with a note saying what changed.
+
+Every new fact comes from the Wikidata item of the Wikipedia article named for that person that the record already
+cited, never from a search by name, so a namesake cannot slip in.
+
+**Known not to work yet:** 16 people whose record and Wikidata disagree with no date in Wikipedia to settle it, and
+7 whose record seems to cite a namesake's article, got nothing new; neither did 70 people whose Wikipedia source is a
+disambiguation page, a film or a missing article, nor about 450 with no Wikipedia article cited. They are listed in
+the plan's "Found, for later".
+
+## 2026-11-29 — Design pass: home page, tables and record pages
+
+Visitors can now:
+- Jump straight to a section of a long episode, film or record page from the "On this page" bar under its facts
+  (Synopsis, How it ends, Legacy, Sources and the rest). It lists only the sections that page has. The series
+  pages' section bar now wraps the same way instead of scrolling sideways.
+- See the seven groups on the home page as four over three, each with the same icon as the menu.
+- Read every column of a table at the same size: short columns such as Series or Official were set in the tiny grey
+  used for counts. On wide screens the title column has more room, so titles wrap less.
+- See all of a group's toggles on a phone (Organizations, People, Characters...): they wrap onto a second line instead
+  of running off the edge.
+- Read "Did you know" and other running lists at a comfortable line length on wide screens.
+
+**Known not to work yet:** person pages use their own "On this page" list in the facts panel, not the bar.
+
+## 2026-11-29 — Picture viewer, play buttons and podcast audio
+
+Visitors can now:
+- Press any picture on a record page to open it large, move through all of that page's pictures with the arrows (or
+  the arrow keys, or a swipe on a phone), zoom in and out with the buttons (or + and -, 0 to fit), and read each
+  picture's full credit underneath. Pages with more than four pictures get a "View all" button.
+- Play a podcast episode right on the page: Play buttons on each podcast's page, in the podcast episode table and on
+  each Twilight Zone episode's "Podcasts" line open a player bar at the bottom of the screen. The audio streams from
+  the podcast's own feed.
+- Play videos and audio that their rights holders offer for embedding, with a play button that loads the host's
+  player only when pressed (decision 0019). The first ones are switched on in the next change.
+
+**Known not to work yet:** 169 of the 3,599 podcast episodes have no Play button, because their podcast's feed can't
+be read or lists no audio file; they still link to the episode's own page.
+
+## 2026-11-29 — Person pages rebuilt, and icons across the site
+
+Visitors can now:
+- Read a person's page as one story: who they are, then their facts at a glance beside the text (born, died and age,
+  the years of their Twilight Zone work, how many works on each series, links to Wikipedia, IMDb and Wikidata where
+  known), then their credits grouped by where they happened: each Twilight Zone series, the 1983 film, Night
+  Gallery, other film and television, radio, print. Each work is one row with every role and character on it, so
+  nothing is listed twice.
+- See who a person worked with most often: the people who share at least two credits with them on this site.
+- Find their way by icon: the seven menu groups, Search and Menu, and the outside-link icons now use Font Awesome Free
+  icons, hosted on this site (decision 0020). Typefaces and icons are credited on About.
+
+**Known not to work yet:** pictures on person pages still repeat in "Media and content" (the media work is changing
+how pictures are shown); people with no record of their own show credits only.
+
+## 2026-11-29 — Characters in Discover, and one row per site in Sources
+
+Visitors can now:
+- Open Characters in Discover, after People: all 922 characters in one table, with what kind of being each is, who
+  played them, the episodes or films they appear in, the series, and how many appearances. People now lists real
+  people and fans only.
+- See each site once in Sources: a site that answers at several addresses (Wikipedia, IMDb, YouTube, the Internet
+  Archive and about 35 more) is one row, its addresses listed under its name and its citations counted together.
+  1,100 rows become 1,051, and the feed download lists each site's feed once.
+
+**Known not to work yet:** nothing new.
+
+## 2026-11-29 — Television strictly A to Z, and what each pinball nod refers to
+
+Visitors can now:
+- Find the four Twilight Zone series under T in the Television table, like every other row (Adam: A to Z everywhere).
+  The 27 titles the series aired under abroad are no longer rows of their own; they stay on each series page.
+- Read what each of six pinball nods in Play refers to: the episode ("The Invaders", "Time Enough at Last"), the
+  original series' black-and-white look, or the 1993 Twilight Zone table, each from TV Tropes. Jack*Bot is marked
+  "Tie unconfirmed", because its source names no episode.
+
+**Known not to work yet:** nothing new.
+
 ## 2026-11-29 — GitHub links follow the new account name
 
 Visitors can now:
@@ -106,12 +221,9 @@ Visitors can now:
 
 **Known not to work yet:**
 - Without JavaScript a table shows its first 100 rows only; the shelf pages list everything.
-<<<<<<< HEAD
 - Physical or digital is "Not stated" for one item, the 2004 Tower of Terror promotional PC game: its only source
   names no disc or download.
-=======
 - Physical or digital is "Not stated" for 25 items whose records do not say.
->>>>>>> 336f4cd655029363425119b675e77778ca40a913
 
 ## 2026-11-28 — Post-launch check: dead links replaced, three accessibility fixes
 

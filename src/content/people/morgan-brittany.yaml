@@ -2,6 +2,7 @@ name: Morgan Brittany
 roles:
 - actor
 born: '1951-12-05'
+born_place: "Hollywood, California"
 bio: >-
   Morgan Brittany appeared as a child, credited under her birth name Suzanne Cupito, in three original series episodes:
   "Nightmare as a Child," "Valley of the Shadow" and "Caesar and Me," in which she played the sly little girl who
@@ -10,6 +11,9 @@ bio: >-
   Gypsy (1962) and Hitchcock's The Birds, and as an adult she became widely known as Katherine Wentworth on Dallas.
   She later worked as a conservative political commentator.
 relevance: core
+ids:
+  wikidata: Q445124
+  imdb: nm0110115
 sources:
 - title: Morgan Brittany - Wikipedia
   url: https://en.wikipedia.org/wiki/Morgan_Brittany
@@ -17,6 +21,10 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Morgan Brittany"
+  url: https://www.wikidata.org/wiki/Q445124
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

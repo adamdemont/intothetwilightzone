@@ -2,16 +2,24 @@ name: Gillian Jacobs
 roles:
 - actor
 born: '1982-10-19'
+born_place: "Pittsburgh, Pennsylvania"
 bio: >-
   Gillian Jacobs starred in "Meet in the Middle" (2020), a second-season episode of the 2019 Twilight Zone about
   a lonely man who hears the thoughts of a woman he has never met. She is best known as Britta Perry on Community
   and Mickey Dobbs on the Netflix series Love.
 relevance: core
+ids:
+  wikidata: Q439800
+  imdb: nm1843026
 sources:
 - title: Gillian Jacobs - Wikipedia
   url: https://en.wikipedia.org/wiki/Gillian_Jacobs
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
+- title: "Wikidata: Gillian Jacobs"
+  url: https://www.wikidata.org/wiki/Q439800
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 categories:

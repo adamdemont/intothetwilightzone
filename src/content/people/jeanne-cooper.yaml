@@ -1,6 +1,8 @@
 name: Jeanne Cooper
 born: '1928-10-25'
 died: '2013-05-08'
+born_place: "Taft, California"
+died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
@@ -9,9 +11,16 @@ bio: >-
   western The Loner. She became a daytime television legend as Katherine Chancellor on The Young and the Restless,
   a role she played from 1973 until her death and which won her a Daytime Emmy. Her son is actor Corbin Bernsen.
 relevance: core
+ids:
+  wikidata: Q446937
+  imdb: nm0178137
 sources:
 - title: Jeanne Cooper - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeanne_Cooper
+- title: "Wikidata: Jeanne Cooper"
+  url: https://www.wikidata.org/wiki/Q446937
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 categories:

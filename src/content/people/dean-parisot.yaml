@@ -2,17 +2,25 @@ name: Dean Parisot
 roles:
 - director
 born: '1952-07-06'
+born_place: "Wilton, Connecticut"
 bio: >-
   Dean Parisot directed Galaxy Quest (1999), the comedy in which aliens take a washed-up TV crew for real heroes,
   a setup that writers on Twilight Zone parallels compare to the episode where visitors believe a braggart's tall
   tales. The film won the Hugo Award for Best Dramatic Presentation. Parisot also directed the Oscar-nominated short
   The Appointments of Dennis Jennings and Bill & Ted Face the Music (2020).
 relevance: tangential
+ids:
+  wikidata: Q1181116
+  imdb: nm0661751
 sources:
 - title: Dean Parisot - Wikipedia
   url: https://en.wikipedia.org/wiki/Dean_Parisot
 - title: Galaxy Quest - Wikipedia
   url: https://en.wikipedia.org/wiki/Galaxy_Quest
+- title: "Wikidata: Dean Parisot"
+  url: https://www.wikidata.org/wiki/Q1181116
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

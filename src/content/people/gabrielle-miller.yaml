@@ -2,6 +2,7 @@ name: Gabrielle Miller
 roles:
 - actor
 born: '1973-11-09'
+born_place: "Vancouver, Canada"
 bio: >-
   Gabrielle Miller is a Canadian actress from Vancouver who played Angela Perry in the 2002 revival episode "To
   Protect and Serve". She is best known as Lacey Burrows on the sitcom Corner Gas and Bobbi Briggs on Robson
@@ -9,12 +10,19 @@ bio: >-
 links:
   wikipedia: https://en.wikipedia.org/wiki/Gabrielle_Miller
 relevance: core
+ids:
+  wikidata: Q441617
+  imdb: nm0588364
 sources:
 - title: "Gabrielle Miller - Wikipedia"
   url: https://en.wikipedia.org/wiki/Gabrielle_Miller
   note: "Filmography lists The Twilight Zone (2002), Angela Perry, episode \"To Protect and Serve\"."
 - title: "The Twilight Zone (2002) season 1 cast and characters - scifi-movies.com"
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+- title: "Wikidata: Gabrielle Miller"
+  url: https://www.wikidata.org/wiki/Q441617
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-21'
 categories:

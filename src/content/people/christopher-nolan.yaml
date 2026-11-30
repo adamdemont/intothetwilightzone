@@ -4,17 +4,25 @@ roles:
 - writer
 - inspired creator
 born: '1970-07-30'
+born_place: "City of Westminster, United Kingdom"
 bio: >-
   Christopher Nolan wrote and directed Memento (2000), the backwards-told thriller about a man without short-term
   memory that critics and fan lists regularly cite as a Twilight Zone-style puzzle film. His later work, including
   Inception, Interstellar and Tenet, keeps returning to the bending of time and identity. He won the Academy Awards
   for Best Director and Best Picture for Oppenheimer (2023).
 relevance: tangential
+ids:
+  wikidata: Q25191
+  imdb: nm0634240
 sources:
 - title: Christopher Nolan - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Nolan
 - title: Memento (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Memento_(film)
+- title: "Wikidata: Christopher Nolan"
+  url: https://www.wikidata.org/wiki/Q25191
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

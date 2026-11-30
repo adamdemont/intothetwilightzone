@@ -3,17 +3,26 @@ roles:
 - actor
 born: '1923-02-07'
 died: '2009-11-07'
+born_place: "Barnesboro, Pennsylvania"
+died_place: "Glendale, California"
 bio: >-
   Joe Maross played Jerry Riden, the test pilot who helps his friend's family escape their planet before nuclear
   war, in "Third from the Sun" (1960), and Peter Craig, the gentler of two astronauts who find a miniature civilization,
   in "The Little People" (1962). A busy television guest actor of the 1950s through the 1980s, he had a regular
   role on Peyton Place.
 relevance: core
+ids:
+  wikidata: Q2305099
+  imdb: nm0549557
 sources:
 - title: Joe Maross - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Maross
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
+- title: "Wikidata: Joe Maross"
+  url: https://www.wikidata.org/wiki/Q2305099
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

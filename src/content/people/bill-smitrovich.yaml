@@ -3,15 +3,23 @@ roles:
 - actor
 - voice actor
 born: '1947-05-16'
+born_place: "Bridgeport, Connecticut"
 bio: >-
   Bill Smitrovich voiced roles in The Twilight Zone Radio Dramas adaptations of "Dead Man's Shoes" and "Dust." He
   played Drew Thacher on Life Goes On and appeared in Crime Story, Independence Day, Air Force One and Iron Man.
 relevance: related
+ids:
+  wikidata: Q862481
+  imdb: nm0810488
 sources:
 - title: Bill Smitrovich - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Smitrovich
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
+- title: "Wikidata: Bill Smitrovich"
+  url: https://www.wikidata.org/wiki/Q862481
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 last_verified: '2026-11-20'
 tags:

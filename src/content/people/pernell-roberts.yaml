@@ -3,16 +3,25 @@ roles:
 - actor
 born: '1928-05-18'
 died: '2010-01-24'
+born_place: "Waycross, Georgia"
+died_place: "Malibu, California"
 bio: >-
   Pernell Roberts starred in "The Tune in Dan's Café" (1972), a Night Gallery segment about a couple whose roadside
   stop includes a jukebox that keeps playing the song associated with a past crime. He played Adam Cartwright on
   Bonanza before leaving the series in 1965 and later starred as Trapper John McIntyre in Trapper John, M.D.
 relevance: related
+ids:
+  wikidata: Q495306
+  imdb: nm0731490
 sources:
 - title: Pernell Roberts - Wikipedia
   url: https://en.wikipedia.org/wiki/Pernell_Roberts
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Pernell Roberts"
+  url: https://www.wikidata.org/wiki/Q495306
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:

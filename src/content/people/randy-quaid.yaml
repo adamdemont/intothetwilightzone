@@ -2,17 +2,25 @@ name: Randy Quaid
 roles:
 - actor
 born: '1950-10-01'
+born_place: "Houston, Texas"
 bio: >-
   Randy Quaid made one of his first screen appearances in the Night Gallery segment "The Late Mr. Peddington" (1972),
   about a woman who calmly arranges the funeral of a husband who is not yet dead. He earned an Academy Award nomination
   for The Last Detail and a Golden Globe for playing Lyndon Johnson in LBJ: The Early Years, and is known as Cousin
   Eddie in the National Lampoon's Vacation films.
 relevance: related
+ids:
+  wikidata: Q316647
+  imdb: nm0001642
 sources:
 - title: Randy Quaid - Wikipedia
   url: https://en.wikipedia.org/wiki/Randy_Quaid
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- title: "Wikidata: Randy Quaid"
+  url: https://www.wikidata.org/wiki/Q316647
+  publisher: Wikidata
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 last_verified: '2026-11-20'
 tags:
