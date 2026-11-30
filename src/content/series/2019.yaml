@@ -164,6 +164,38 @@ media:
   host: CBS News
   date: '2019-02-21'
   rights: licensed
+- type: video
+  subtype: trailer
+  title: "The Twilight Zone, season 1 official trailer (Paramount+)"
+  url: https://www.youtube.com/watch?v=29_gA_GDGvE
+  embed: true
+  uploader: "Paramount Plus"
+  host: "YouTube"
+  rights: licensed
+- type: video
+  subtype: trailer
+  title: "The Twilight Zone, season 2 official trailer (Paramount+)"
+  url: https://www.youtube.com/watch?v=Hs1W2kVnZNA
+  embed: true
+  uploader: "Paramount Plus"
+  host: "YouTube"
+  rights: licensed
+- type: video
+  subtype: panel
+  title: "\"The Twilight Zone: The Serling Wink\" (Paley Center panel clip)"
+  url: https://www.youtube.com/watch?v=_V5UEZGQKbE
+  embed: true
+  uploader: "The Paley Center for Media"
+  host: "YouTube"
+  rights: licensed
+- type: video
+  subtype: panel
+  title: "\"The Twilight Zone: Rebooting a Classic\" (Paley Center panel clip)"
+  url: https://www.youtube.com/watch?v=Fy5UnmS28VM
+  embed: true
+  uploader: "The Paley Center for Media"
+  host: "YouTube"
+  rights: licensed
 organizations:
 - CBS Television Studios
 - Monkeypaw Productions

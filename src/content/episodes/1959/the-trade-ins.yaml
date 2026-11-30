@@ -42,3 +42,11 @@ media:
   host: 'The Twilight Zone: The Complete Definitive Collection on Blu-ray, Image Entertainment (listing via TMDB)'
   date: '2011-02-15'
   rights: licensed
+- type: video
+  subtype: clip
+  title: "\"In Love and Old Age\" (official clip, Paramount+)"
+  url: https://www.youtube.com/watch?v=flQqRbEOS9U
+  embed: true
+  uploader: "Paramount Plus"
+  host: "YouTube"
+  rights: licensed

@@ -344,3 +344,11 @@ media:
   host: RogerEbert.com
   rights: link-only
   note: 'Ebert on the four segments: "Twilight Zone starts slow, almost grinds to a halt, and then has a fast comeback." The page shows no date.'
+- type: video
+  subtype: trailer
+  title: "Twilight Zone: The Movie, original theatrical trailer"
+  url: https://www.youtube.com/watch?v=jDrjfDRM5rE
+  embed: true
+  uploader: "Warner Bros. Rewind"
+  host: "YouTube"
+  rights: licensed

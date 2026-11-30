@@ -76,5 +76,29 @@ media:
   host: earlhamner.com
   type: website
   rights: link-only
+- type: interview
+  subtype: oral-history
+  title: "Earl Hamner on writing for \"The Twilight Zone\""
+  url: https://www.youtube.com/watch?v=gie8GJZhP_s
+  embed: true
+  uploader: "FoundationINTERVIEWS"
+  host: "YouTube (Television Academy Foundation, The Interviews)"
+  rights: licensed
+- type: interview
+  subtype: oral-history
+  title: "Earl Hamner on his episode \"Jess-Belle\""
+  url: https://www.youtube.com/watch?v=yZmMnjAU6s4
+  embed: true
+  uploader: "FoundationINTERVIEWS"
+  host: "YouTube (Television Academy Foundation, The Interviews)"
+  rights: licensed
+- type: interview
+  subtype: oral-history
+  title: "Earl Hamner on his episode \"Stopover in a Quiet Town\""
+  url: https://www.youtube.com/watch?v=I0y_XTmjd5U
+  embed: true
+  uploader: "FoundationINTERVIEWS"
+  host: "YouTube (Television Academy Foundation, The Interviews)"
+  rights: licensed
 categories:
 - people/writers

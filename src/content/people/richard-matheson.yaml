@@ -92,5 +92,21 @@ media:
   date: 2013-06
   type: article
   rights: link-only
+- type: interview
+  subtype: oral-history
+  title: "Richard Matheson on the legacy of \"The Twilight Zone\""
+  url: https://www.youtube.com/watch?v=IbnkGKO9rOs
+  embed: true
+  uploader: "FoundationINTERVIEWS"
+  host: "YouTube (Television Academy Foundation, The Interviews)"
+  rights: licensed
+- type: interview
+  subtype: oral-history
+  title: "Richard Matheson on the inspiration behind his \"Twilight Zone\" scripts"
+  url: https://www.youtube.com/watch?v=2tfDUaXOpZo
+  embed: true
+  uploader: "FoundationINTERVIEWS"
+  host: "YouTube (Television Academy Foundation, The Interviews)"
+  rights: licensed
 categories:
 - people/writers

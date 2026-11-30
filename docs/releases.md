@@ -3,6 +3,26 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-30 — Official theme music, clips and interviews play on the page
+
+Visitors can now:
+- Play 51 more videos and recordings on the pages they belong to, each posted by its rights holder and named on its
+  play button: Bernard Herrmann's Twilight Zone theme cues and his "Where Is Everybody?" and "Walking Distance" cues,
+  the Boston Pops' arrangement of the Constant theme, Jerry Goldsmith's movie overture, and the official releases of
+  the Manhattan Transfer, Golden Earring and Ventures songs.
+- Watch the official trailers for the 1983 movie and both seasons of the 2019 series, official clips on 9 classic
+  episode pages, Saturday Night Live's "Nightmare at 20,000 Feet" sketch, CBS Sunday Morning's look back, two Paley
+  Center panel clips, and the Disney parks' own Tower of Terror videos.
+- Hear Earl Hamner, Richard Matheson, Del Reisman, Burt Metcalfe, Shelley Berman, Robert Butler, Maxine Stuart, Lynn
+  Stalmaster, Jack Klugman and Kim Hunter talk about the show in the Television Academy Foundation's interviews, and
+  Rod Serling himself on the Library of Congress's and The Dick Cavett Show's channels.
+- Nothing loads from YouTube until the visitor presses Play (decision 0019).
+
+Known not to work yet:
+- No upload of the original Marius Constant recording by its rights holder was found, so the famous theme itself is
+  still a link, not a player.
+- The Herrmann cues name no album on YouTube; the pages give the track titles as YouTube lists them.
+
 ## 2026-11-30 — Places and events say when, where and what is nearby
 
 Visitors can now:

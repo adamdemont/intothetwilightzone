@@ -43,3 +43,11 @@ media:
   url: https://www.youtube.com/watch?v=Li0u15qkQhw
   host: YouTube
   rights: link-only
+- type: video
+  subtype: clip
+  title: "\"Waterfall\" (official clip)"
+  url: https://www.youtube.com/watch?v=8wrmIp8BCEk
+  embed: true
+  uploader: "The Twilight Zone"
+  host: "YouTube"
+  rights: licensed
