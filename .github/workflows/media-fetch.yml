@@ -22,7 +22,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node scripts/media/fetch-free-media.mjs media-incoming $(cat scripts/media/run-args.txt)
+      - run: node scripts/media/$(head -1 scripts/media/run-args.txt) media-incoming $(tail -n +2 scripts/media/run-args.txt)
       - name: Commit what was found
         run: |
           git add media-incoming
