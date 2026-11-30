@@ -33,7 +33,7 @@ const isEvent = EVENT_KINDS.has(d.kind);
 const when = isEvent ? eventWhen(d.details) : undefined;
 const where = isEvent ? eventWhere(d.details) : { refs: [], text: [] };
 const wherePlaces = (await Promise.all(where.refs.map((r) => resolveRef(r)))).filter(Boolean) as { title: string; url: string }[];
-const creatorLabel = !isEvent ? 'Creator' : d.kind === 'convention' || /convention|festival|anniversary|marathon|screening|exhibition|concert|pop-up/.test(d.subtype ?? '') ? 'Organiser' : /honor/.test(d.subtype ?? '') ? 'Given by' : 'Creator';
+const creatorLabel = !isEvent ? 'Creator' : d.kind === 'convention' || /convention|festival|anniversary|marathon|screening|exhibition|concert|pop-up/.test(d.subtype ?? '') ? 'Organiser' : /honor/.test(d.subtype ?? '') ? 'Given by' : d.kind === 'lecture' ? 'Speaker' : 'Creator';
 const upcoming = isEvent && d.kind !== 'legal' && when?.start ? isUpcoming(d) : false;
 const details = Object.entries(d.details ?? {}).filter(([k, v]) => detailText(v) !== '' && !(isEvent && SHOWN_KEYS.has(k)));
 // A detail that is a record reference ("works/serlingfest") shows as a link to that record.
@@ -52,7 +52,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'CreativeWork', name
   {d.description && <p class="lead">{d.description}</p>}
   <dl class="facts">
     {when && <><dt>When</dt><dd>{when.text}{when.note && <span class="muted"> ({when.note})</span>}{upcoming && <> <span class="tag">Coming up</span></>}</dd></>}
-    {(wherePlaces.length > 0 || where.text.length > 0) && <><dt>Where</dt><dd>{wherePlaces.map((pl, i) => <>{i > 0 && '; '}<a href={pl.url}>{pl.title}</a></>)}{wherePlaces.length > 0 && where.text.length > 0 && '; '}{where.text.join('; ')}</dd></>}
+    {(wherePlaces.length > 0 || where.text.length > 0) && <><dt>Where</dt><dd>{wherePlaces.map((pl, i) => <>{i > 0 ? '; ' : ''}<a href={pl.url}>{pl.title}</a></>)}{(wherePlaces.length > 0 && where.text.length > 0 ? '; ' : '') + where.text.join('; ')}</dd></>}
     {d.year && !when && <><dt>Year</dt><dd>{d.year}</dd></>}
     {d.creator && <><dt>{creatorLabel}</dt><dd>{d.creator}</dd></>}
     {d.publisher && <><dt>Publisher or maker</dt><dd>{d.publisher}</dd></>}

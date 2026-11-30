@@ -1,9 +1,11 @@
 name: Rod Serling Archive, Bundy Museum of History and Art
 kind: museum-exhibit
-address: Main Street, Binghamton, NY
+address: 129 Main Street, Binghamton, NY
 city: Binghamton
 region: New York
 country: US
+lat: 42.10167
+lng: -75.92806
 status: open
 opened: '2015'
 notes: >-
@@ -30,4 +32,6 @@ sources:
   url: https://bundymuseum.org/rodserlingarchive
 - title: gizmodo.com
   url: https://gizmodo.com/twilight-zone-exhibit-opens-in-rod-serlings-hometown-1698205501
+- title: "Wikipedia: Harlow E. Bundy House"
+  url: https://en.wikipedia.org/wiki/Harlow_E._Bundy_House
 last_verified: '2026-11-19'

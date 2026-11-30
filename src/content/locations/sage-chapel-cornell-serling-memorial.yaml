@@ -3,6 +3,8 @@ kind: memorial
 city: Ithaca
 region: New York
 country: US
+lat: 42.44721
+lng: -76.48445
 status: open
 closed: '1975-07-07'
 notes: >-
@@ -15,4 +17,6 @@ notes: >-
 sources:
 - title: Rod Serling - Wikipedia
   url: https://en.wikipedia.org/wiki/Rod_Serling
+- title: "Wikipedia: Sage Chapel"
+  url: https://en.wikipedia.org/wiki/Sage_Chapel
 last_verified: '2026-11-19'

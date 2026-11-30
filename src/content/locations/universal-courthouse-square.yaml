@@ -4,6 +4,8 @@ address: Universal Studios Hollywood backlot
 city: Universal City
 region: California
 country: US
+lat: 34.1414
+lng: -118.34978
 status: extant
 opened: '1948'
 filmed:
@@ -20,4 +22,6 @@ sources:
 - title: The Twilight Zone Episode Where Is Everybody Hit A Few Bumps Behind The Scenes - SlashFilm
   url: >-
     https://slashfilm.com/1389509/the-twilight-zone-where-is-everybody-behind-the-scenes-challenges
+- title: "Wikipedia: Courthouse Square"
+  url: https://en.wikipedia.org/wiki/Courthouse_Square
 last_verified: '2026-11-19'

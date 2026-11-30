@@ -4,6 +4,8 @@ address: Washington Street, Binghamton, NY
 city: Binghamton
 region: New York
 country: US
+lat: 42.10389
+lng: -75.91222
 status: open
 notes: >-
   Binghamton's historic downtown performing-arts theatre has a permanent lobby exhibit on Serling's life,
@@ -25,4 +27,6 @@ sources:
     https://www.bupipedream.com/ac/serling-fest-celebrates-60th-anniversary-of-the-twilight-zone/110317/
 - title: visitbinghamton.org
   url: https://visitbinghamton.org/things-to-do/rod-serling
+- title: "Wikipedia: Broome County Forum Theatre"
+  url: https://en.wikipedia.org/wiki/Broome_County_Forum_Theatre
 last_verified: '2026-11-19'

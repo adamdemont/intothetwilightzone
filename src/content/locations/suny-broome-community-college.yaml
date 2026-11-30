@@ -3,6 +3,8 @@ kind: event-venue
 city: Binghamton
 region: New York
 country: US
+lat: 42.135
+lng: -75.91012
 status: open
 notes: Binghamton's community college, then Broome Technical Community College. About 400 people heard Serling attack
   advertiser censorship of television here at the end of April 1964, with his old English teacher Lloyd Hartman
@@ -10,6 +12,8 @@ notes: Binghamton's community college, then Broome Technical Community College. 
 sources:
 - title: Rod Serling Rips TV Censorship (Binghamton Press, May 1, 1964, via RSMF)
   url: https://rodserling.com/rod-serling-rips-tv-censorship/
+- title: "Wikipedia: SUNY Broome Community College"
+  url: https://en.wikipedia.org/wiki/SUNY_Broome_Community_College
 categories:
 - places/lecture-event-venues
 research_confidence: high

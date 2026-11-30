@@ -45,10 +45,11 @@ export function eventWhere(details: Record<string, unknown> | undefined): { refs
       if (/^locations\/[\w-]+$/.test(s)) { if (!refs.includes(s)) refs.push(s); } else if (s && !text.includes(s)) text.push(s);
     }
   }
-  return { refs, text };
+  // A venue name already inside a fuller address ("Everson Museum of Art" in "Everson Museum of Art, 401 Harrison St") shows once.
+  return { refs, text: text.filter((t) => !text.some((o) => o !== t && o.includes(t))) };
 }
 
 /** Detail keys the When and Where facts already show. */
 export const SHOWN_KEYS = new Set(['date', 'dates', 'end', ...WHERE_KEYS]);
 
-export const EVENT_KINDS = new Set(['event', 'convention', 'memorial', 'legal']);
+export const EVENT_KINDS = new Set(['event', 'convention', 'memorial', 'legal', 'lecture']);
