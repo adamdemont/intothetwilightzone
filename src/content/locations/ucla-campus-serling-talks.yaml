@@ -3,6 +3,8 @@ kind: event-venue
 city: Los Angeles
 region: California
 country: US
+lat: 34.07088
+lng: -118.44685
 status: open
 notes: The University of California, Los Angeles, where Serling spoke to students in November 1966 and May 1971.
   Both talks were filmed by the UCLA Communication Studies department and are now on YouTube. UCLA Library also
@@ -12,6 +14,8 @@ sources:
   url: https://learnoutloud.com/Catalog/Arts-and-Entertainment/Film_-Music_-Radio_-TV_-and-Pop-Culture/Rod-Serling-at-UCLA-in-1966/116797
 - title: 'LearnOutLoud: Rod Serling at UCLA in 1971'
   url: https://learnoutloud.com/Free-Audio-Video/Arts-and-Entertainment/Film_-Music_-Radio_-TV_-and-Pop-Culture/Rod-Serling-at-UCLA-in-1971/116798
+- title: "OpenStreetMap: University of California, Los Angeles (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/relation/7493269
 categories:
 - places/lecture-event-venues
 research_confidence: high

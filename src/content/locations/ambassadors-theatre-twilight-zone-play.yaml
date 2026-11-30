@@ -4,6 +4,8 @@ address: West Street, London WC2
 city: London
 region: England
 country: GB
+lat: 51.51304
+lng: -0.12784
 status: open
 opened: '2019-03-04'
 notes: >-
@@ -23,4 +25,6 @@ sources:
     https://theartsdesk.com/theatre/twilight-zone-ambassadors-theatre-review-retro-wit-our-new-space-age-0
 - title: The Twilight Zone - Official London Theatre
   url: https://olt.positive.officiallondontheatre.com/show/twilight-zone-111414205
+- title: "OpenStreetMap: Ambassadors Theatre (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/way/149173451
 last_verified: '2026-11-19'

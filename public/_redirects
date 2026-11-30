@@ -22,3 +22,5 @@
 /songs/the-manhattan-transfer-twilight-zone-twilight-tone/ /works/manhattan-transfer-twilight-zone-twilight-tone/ 301
 # Browsers and crawlers that ask for the classic icon get the PNG one.
 /favicon.ico       /favicon-32.png 301
+/places/serlingfest-binghamton/  /works/serlingfest/  301
+/places/rod-serling-film-festival-binghamton/  /works/rod-serling-film-festival/  301

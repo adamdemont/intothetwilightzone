@@ -4,6 +4,8 @@ address: Almeida Street, Islington, London N1
 city: London
 region: England
 country: GB
+lat: 51.53944
+lng: -0.10308
 status: open
 opened: 2017-12
 notes: >-
@@ -22,4 +24,6 @@ sources:
 - title: Cast Announced for World Premiere of The Twilight Zone - Playbill
   url: >-
     https://playbill.com/article/cast-announced-for-world-premiere-of-the-twilight-zone-based-on-classic-tv-series
+- title: "OpenStreetMap: Almeida Theatre (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/node/299597608
 last_verified: '2026-11-19'

@@ -3,6 +3,8 @@ kind: serling-place
 city: Rochester
 region: New York
 country: US
+lat: 43.12293
+lng: -77.62538
 status: open
 closed: '1975-06-28'
 notes: >-
@@ -15,4 +17,6 @@ notes: >-
 sources:
 - title: Rod Serling - Wikipedia
   url: https://en.wikipedia.org/wiki/Rod_Serling
+- title: "OpenStreetMap: University of Rochester Medical Center (Strong Memorial Hospital) (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/way/558949198
 last_verified: '2026-11-19'

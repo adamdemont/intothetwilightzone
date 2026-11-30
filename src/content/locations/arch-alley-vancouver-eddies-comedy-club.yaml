@@ -3,6 +3,8 @@ kind: filming-location
 city: Vancouver
 region: British Columbia
 country: CA
+lat: 49.28198
+lng: -123.10973
 status: extant
 filmed:
 - ref: 2019/the-comedian
@@ -19,4 +21,6 @@ sources:
     SEASON 2: Jordan Peele's THE TWILIGHT ZONE Starts Filming New Season in Vancouver - Hollywood North
     Buzz
   url: https://hollywoodnorthbuzz.com/?p=94145
+- title: "OpenStreetMap: Arch Alley (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/way/620738804
 last_verified: '2026-11-19'

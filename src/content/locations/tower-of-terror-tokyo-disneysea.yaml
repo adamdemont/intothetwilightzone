@@ -4,6 +4,8 @@ address: American Waterfront, Tokyo DisneySea
 city: Urayasu
 region: Chiba
 country: JP
+lat: 35.6241
+lng: 139.88827
 status: open
 opened: '2006'
 notes: >-
@@ -17,4 +19,6 @@ notes: >-
 sources:
 - title: The Twilight Zone Tower of Terror - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_Tower_of_Terror
+- title: "OpenStreetMap: Tower of Terror, Tokyo DisneySea (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/node/12091087402
 last_verified: '2026-11-19'

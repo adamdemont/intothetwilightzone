@@ -20,7 +20,7 @@ const KIND: Record<string, [string, string]> = {
   'event-venue': ['Event venues', 'var(--map-8)'],
   '': ['Other places', 'var(--map-9)'],
 };
-const all = (await getCollection('locations')).sort((a, b) => sortKey(a.data.name).localeCompare(sortKey(b.data.name)));
+const all = (await getCollection('locations')).filter((l) => !l.data.duplicate_of).sort((a, b) => sortKey(a.data.name).localeCompare(sortKey(b.data.name)));
 const real = all.filter((l) => l.data.kind !== 'in-story');
 const inStory = all.filter((l) => l.data.kind === 'in-story');
 const points = real.map((l) => {

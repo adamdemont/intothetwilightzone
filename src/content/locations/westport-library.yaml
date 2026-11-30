@@ -1,8 +1,11 @@
 name: Westport Library
+address: "20 Jesup Road, Westport, CT"
 kind: event-venue
 city: Westport
 region: Connecticut
 country: US
+lat: 41.13969
+lng: -73.36129
 status: open
 notes: Public library in Westport, Connecticut, the town where the Serlings lived in the 1950s. It hosted the four-day
   symposium "Westport in The Twilight Zone" for Serling's centennial, September 26-29, 2024, curated by Arlen Schumer
@@ -10,6 +13,8 @@ notes: Public library in Westport, Connecticut, the town where the Serlings live
 sources:
 - title: 'Westport Library: Westport in the Twilight Zone with Arlen Schumer'
   url: https://westportlibrary.org/westport-in-the-twilight-zone-with-arlen-schumer-a-four-day-celebration-of-rod-serlings-centennial-at-the-westport-library/
+- title: "OpenStreetMap: The Westport Library (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/way/329571209
 categories:
 - places/lecture-event-venues
 research_confidence: high

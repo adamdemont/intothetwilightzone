@@ -15,6 +15,8 @@ import ExtLinks from '../../components/ExtLinks.astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { resolveRef, CONNECTION_LABELS, CONFIDENCE_LABELS } from '../../lib/data';
 import { KIND_LABEL, humanize, detailText } from '../../lib/works';
+import { eventWhen, eventWhere, SHOWN_KEYS, EVENT_KINDS } from '../../lib/events';
+import { isUpcoming } from '../../lib/taxonomy.mjs';
 
 export async function getStaticPaths() {
   return (await getCollection('works')).filter((w) => !w.data.duplicate_of).map((w) => ({ params: { slug: w.id }, props: { w } }));
@@ -26,7 +28,17 @@ const conns = (await getCollection('connections')).filter((c) => c.data.from ===
 const epRefs = conns.map((c) => c.data.to).filter((t) => /^\d{4}\//.test(t));
 const themes = await inheritedThemes(epRefs);
 const targets = await Promise.all(conns.map(async (c) => ({ c, t: await resolveRef(c.data.to) })));
-const details = Object.entries(d.details ?? {}).filter(([, v]) => detailText(v) !== '');
+// Events: When, Where (linked to place pages) and Organiser read the same way on every event (Places and Events plan).
+const isEvent = EVENT_KINDS.has(d.kind);
+const when = isEvent ? eventWhen(d.details) : undefined;
+const where = isEvent ? eventWhere(d.details) : { refs: [], text: [] };
+const wherePlaces = (await Promise.all(where.refs.map((r) => resolveRef(r)))).filter(Boolean) as { title: string; url: string }[];
+const creatorLabel = !isEvent ? 'Creator' : d.kind === 'convention' || /convention|festival|anniversary|marathon|screening|exhibition|concert|pop-up/.test(d.subtype ?? '') ? 'Organiser' : /honor/.test(d.subtype ?? '') ? 'Given by' : 'Creator';
+const upcoming = isEvent && d.kind !== 'legal' && when?.start ? isUpcoming(d) : false;
+const details = Object.entries(d.details ?? {}).filter(([k, v]) => detailText(v) !== '' && !(isEvent && SHOWN_KEYS.has(k)));
+// A detail that is a record reference ("works/serlingfest") shows as a link to that record.
+const REF = /^(works|locations|organizations|people|films|series|songs|books|radio)\/[\w-]+$/;
+const detailRefs = new Map((await Promise.all(details.filter(([, v]) => typeof v === 'string' && REF.test(v)).map(async ([k, v]) => [k, await resolveRef(v as string)] as const))).filter(([, t]) => t));
 const linkNames: Record<string, string> = { official: 'Official site', home: 'Website' };
 const extraLinks = Object.entries(d.links ?? {}).filter(([k]) => k in linkNames);
 const otherLinks = Object.fromEntries(Object.entries(d.links ?? {}).filter(([k]) => !(k in linkNames)));
@@ -39,10 +51,12 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'CreativeWork', name
   {d.subtype && <p class="muted">{humanize(d.subtype)}</p>}
   {d.description && <p class="lead">{d.description}</p>}
   <dl class="facts">
-    {d.year && <><dt>Year</dt><dd>{d.year}</dd></>}
-    {d.creator && <><dt>Creator</dt><dd>{d.creator}</dd></>}
+    {when && <><dt>When</dt><dd>{when.text}{when.note && <span class="muted"> ({when.note})</span>}{upcoming && <> <span class="tag">Coming up</span></>}</dd></>}
+    {(wherePlaces.length > 0 || where.text.length > 0) && <><dt>Where</dt><dd>{wherePlaces.map((pl, i) => <>{i > 0 && '; '}<a href={pl.url}>{pl.title}</a></>)}{wherePlaces.length > 0 && where.text.length > 0 && '; '}{where.text.join('; ')}</dd></>}
+    {d.year && !when && <><dt>Year</dt><dd>{d.year}</dd></>}
+    {d.creator && <><dt>{creatorLabel}</dt><dd>{d.creator}</dd></>}
     {d.publisher && <><dt>Publisher or maker</dt><dd>{d.publisher}</dd></>}
-    {details.map(([k, v]) => <><dt>{humanize(k)}</dt><dd>{k === 'tracks' && Array.isArray(v) ? <ul class="plain">{v.map((t) => <li>{detailText(t)}</li>)}</ul> : detailText(v)}</dd></>)}
+    {details.map(([k, v]) => <><dt>{humanize(k)}</dt><dd>{detailRefs.get(k) ? <a href={detailRefs.get(k)!.url}>{detailRefs.get(k)!.title}</a> : k === 'tracks' && Array.isArray(v) ? <ul class="plain">{v.map((t) => <li>{detailText(t)}</li>)}</ul> : detailText(v)}</dd></>)}
     <ThemeList slugs={themes} from={epRefs.length > 1 ? 'the Twilight Zone episodes it points to' : 'the Twilight Zone episode it points to'} />
   </dl>
   {targets.length > 0 && (

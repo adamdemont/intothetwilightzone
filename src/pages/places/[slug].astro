@@ -9,17 +9,40 @@ import Media from '../../components/Media.astro';
 import Sources from '../../components/Sources.astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { resolveRef, formatDate } from '../../lib/data';
-import { PLACE_LABEL, placeLine } from '../../lib/places';
+import { PLACE_LABEL, placeLine, statusText, distanceKm } from '../../lib/places';
+import { eventWhen, eventWhere } from '../../lib/events';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { parse } from 'yaml';
+import { sortKey } from '../../lib/taxonomy.mjs';
 
 export async function getStaticPaths() {
-  return (await getCollection('locations')).map((p) => ({ params: { slug: p.id }, props: { p } }));
+  return (await getCollection('locations')).filter((p) => !p.data.duplicate_of).map((p) => ({ params: { slug: p.id }, props: { p } }));
 }
 interface Props { p: CollectionEntry<'locations'> }
 const { p } = Astro.props;
 const d = p.data;
 const filmed = await Promise.all(d.filmed.map(async (f) => ({ f, t: await resolveRef(f.ref) })));
-const paragraphs = (d.notes ?? '').split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
+const allParas = (d.notes ?? '').split(/\n\s*\n/).map((x) => x.trim().replace(/\s+/g, ' ')).filter(Boolean);
+// The 2026-11-19 import ended many notes with "Twilight Zone connections: ..."; it shows as a fact instead.
+const TIE = /^Twilight Zone connections?:\s*/i;
+const tie = allParas.find((x) => TIE.test(x))?.replace(TIE, '');
+const paragraphs = allParas.filter((x) => !TIE.test(x));
 const hasGeo = typeof d.lat === 'number' && typeof d.lng === 'number';
+// Events held here: event records whose venue is this place (details.place / location / venue = locations/<id>).
+const ref = `locations/${p.id}`;
+const events = (await getCollection('works')).filter((w) => !w.data.duplicate_of && eventWhere(w.data.details).refs.includes(ref))
+  .map((w) => ({ w, when: eventWhen(w.data.details) }))
+  .sort((a, b) => (a.when?.start ?? String(a.w.data.year ?? '')).localeCompare(b.when?.start ?? String(b.w.data.year ?? '')));
+// Nearby: other real places within 25 km, using each record's own coordinates, else the venue's known position
+// (data/fan/geo.yaml, precision "site"). Town-centre positions are not used, so distances are never guessed.
+const geo = parse(readFileSync(resolve(process.cwd(), 'data/fan/geo.yaml'), 'utf8')) as Record<string, { lat: number; lng: number; precision: string }>;
+const pos = (l: CollectionEntry<'locations'>) => typeof l.data.lat === 'number' && typeof l.data.lng === 'number' ? { lat: l.data.lat, lng: l.data.lng } : geo[l.id]?.precision === 'site' ? geo[l.id] : undefined;
+const here = d.kind !== 'in-story' ? pos(p) : undefined;
+const nearby = here ? (await getCollection('locations')).filter((l) => l.id !== p.id && !l.data.duplicate_of && l.data.kind !== 'in-story')
+  .map((l) => ({ l, at: pos(l) })).filter((x) => x.at).map(({ l, at }) => ({ l, km: distanceKm(here, at!) }))
+  .filter((x) => x.km <= 25).sort((a, b) => a.km - b.km || sortKey(a.l.data.name).localeCompare(sortKey(b.l.data.name))).slice(0, 12) : [];
+const kmText = (km: number) => km < 1 ? `${Math.max(50, Math.round(km * 20) * 50)} m` : `${km < 10 ? km.toFixed(1) : Math.round(km)} km`;
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'Place',
@@ -34,7 +57,9 @@ const jsonld = {
   {(() => { const t = trackFor('locations', (d as any).kind); return (t.seen || t.own) && <TrackButtons recKey={`locations/${p.id}`} seen={t.seen} own={t.own} />; })()}
   <dl class="facts">
     {d.address && <><dt>Address</dt><dd>{d.address}</dd></>}
-    {d.status && <><dt>Status</dt><dd>{d.status}</dd></>}
+    {d.kind !== 'in-story' && <><dt>Where</dt><dd>{placeLine(d) || 'Not known'}</dd></>}
+    {tie && <><dt>Tie to the show</dt><dd>{tie}</dd></>}
+    {d.status && <><dt>Today</dt><dd>{statusText(d.status)}</dd></>}
     {d.opened && <><dt>Opened</dt><dd>{formatDate(d.opened)}</dd></>}
     {d.closed && <><dt>Closed</dt><dd>{formatDate(d.closed)}</dd></>}
     {hasGeo && <><dt>Map</dt><dd><a href={`https://www.openstreetmap.org/?mlat=${d.lat}&mlon=${d.lng}#map=16/${d.lat}/${d.lng}`} rel="noopener">OpenStreetMap</a></dd></>}
@@ -47,6 +72,23 @@ const jsonld = {
         {filmed.map(({ f, t }) => (
           <li>{t ? <a href={t.url}>{t.title}</a> : f.ref}{t && <span class="muted small"> ({t.kind})</span>}{f.note && <div class="small muted">{f.note}</div>}</li>
         ))}
+      </ul>
+    </section>
+  )}
+  {events.length > 0 && (
+    <section>
+      <h2>Events here</h2>
+      <ul class="plain">
+        {events.map(({ w, when }) => <li><a href={`/works/${w.id}/`}>{w.data.title}</a>{(when?.text ?? w.data.year) && <span class="muted small"> ({when?.text ?? w.data.year})</span>}</li>)}
+      </ul>
+    </section>
+  )}
+  {nearby.length > 0 && (
+    <section>
+      <h2>Nearby</h2>
+      <p class="muted small">Other places on this site within 25 km, measured in a straight line.</p>
+      <ul class="plain">
+        {nearby.map(({ l, km }) => <li><a href={`/places/${l.id}/`}>{l.data.name}</a> <span class="muted small">({kmText(km)}{l.data.kind && PLACE_LABEL[l.data.kind] ? `; ${PLACE_LABEL[l.data.kind]}` : ''})</span></li>)}
       </ul>
     </section>
   )}
