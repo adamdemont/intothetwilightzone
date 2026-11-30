@@ -97,6 +97,13 @@ appears in, and a source for the name. No pictures (they would be frames).
   Lectures read the same way and label their maker "Speaker"; honors say "Given by".
 - **New records** (H&I's New Year's marathon, the Everson Museum's 2025 Serling evening) are published under
   Adam's 2026-11-23 inclusion rule, noted in data/review/decisions.json.
+- **Embeds** (PR #152): only channels YouTube's oEmbed names as the rights holder or its official release ("Topic"
+  channels, Paramount Plus, The Twilight Zone, SNL, CBS Sunday Morning, the Paley Center, Disney Parks, the Library
+  of Congress, the Television Academy Foundation). Re-recordings (Geek Music), radio re-uploads and fan uploads stay
+  links. A second Dick Cavett upload with a reworded title was skipped as a likely duplicate.
+- **Pictures:** 36 accepted from 25 contact sheets; a building photo stands for an organization when it is the
+  organization's own headquarters or works. Rejected: files showing a different place (other Tower of Terror parks,
+  a carousel shown for the gazebo), the 1982 accident wreck (respect for the victims), logos, covers and booths.
 
 ## Waiting on Adam
 

@@ -3,6 +3,22 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-30 — 36 more pictures, and more festival and marathon history
+
+Visitors can now:
+- See a free-licensed picture on 12 more place pages (London's Ambassadors Theatre, Antioch Hall, the Vancouver,
+  Victoria, Toronto and Steveston filming cities, the California Tower of Terror, UCLA, the Vancouver Aquarium and
+  Leyte in 1944), 23 more organization pages (ABC, NBC, the Television Academy, the FCC, the sponsors' headquarters
+  and others) and two event pages. Each names its photographer, license and Wikimedia Commons page and opens in the
+  picture viewer.
+- Read about five more events: UCLA's 2024 "A Town Has Turned to Dust" and 2025 "The Big Tall Wish" screenings, the
+  Hancock Historical Museum's 2024 Serling lecture, Decades' 2022 and H&I's 2024 "Rod, White and Blue" marathons.
+- See second sources on the KTLA marathon records and the UCLA screening of The Loner.
+
+Known not to work yet:
+- Pictures of the Tower of Terror buildings in Florida, Paris and Tokyo, and of several filming locations, were left
+  out because the free files found showed a different place.
+
 ## 2026-11-30 — Official theme music, clips and interviews play on the page
 
 Visitors can now:
