@@ -4,6 +4,8 @@ address: 211 Henry Street, Binghamton, NY
 city: Binghamton
 region: New York
 country: US
+lat: 42.10309
+lng: -75.90479
 status: open
 notes: >-
   Binghamton's minor-league ballpark, home of the Double-A Binghamton Rumble Ponies, hosts the team's
@@ -20,4 +22,6 @@ sources:
   url: https://en.wikipedia.org/wiki/Rod_Serling
 - title: Mirabito Stadium - Wikipedia
   url: https://Www.wikipedia.org/wiki/Mirabito_Stadium
+- title: "OpenStreetMap: Mirabito Stadium (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/way/47217604
 last_verified: '2026-11-19'

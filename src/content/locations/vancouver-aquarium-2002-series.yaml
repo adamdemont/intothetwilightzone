@@ -4,6 +4,8 @@ address: Stanley Park
 city: Vancouver
 region: British Columbia
 country: CA
+lat: 49.30059
+lng: -123.13105
 status: extant
 notes: 'One listing site says a scene of the 2002 revival was shot at the Vancouver Aquarium in Stanley Park. It names no
   episode, and no second source was found, so the claim is unconfirmed.
@@ -14,6 +16,8 @@ sources:
 - title: 'WhereFilmed: The Twilight Zone (2002)'
   url: https://wherefilmed.org/en/The-Twilight-Zone2002
   note: Single listing; no episode named.
+- title: "Wikipedia: Vancouver Aquarium"
+  url: https://en.wikipedia.org/wiki/Vancouver_Aquarium
 research_confidence: low
 last_verified: '2026-11-24'
 tags:

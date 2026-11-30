@@ -3,6 +3,8 @@ kind: serling-place
 city: Toccoa
 region: Georgia
 country: US
+lat: 34.5504
+lng: -83.3973
 status: extant
 opened: '1943'
 notes: >-
@@ -22,4 +24,6 @@ sources:
   url: https://511pir.com/trooper-bios/non-commissioned-officers/t-5-rod-serling.html
 - title: 'Combat in Twilight: Rod Serling''s World War II - National WWII Museum'
   url: https://www.nationalww2museum.org/war/articles/rod-serling-twilight
+- title: "Wikipedia: Camp Toccoa"
+  url: https://en.wikipedia.org/wiki/Camp_Toccoa
 last_verified: '2026-11-19'

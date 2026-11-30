@@ -3,6 +3,8 @@ kind: event-venue
 city: Moorpark
 region: California
 country: US
+lat: 34.29962
+lng: -118.83667
 status: open
 notes: Community college in Moorpark, Ventura County, California. Serling spent a day on campus on December 3, 1968,
   refused to sign the state loyalty oath required of paid speakers and waived his fee, then spoke against the Vietnam
@@ -10,6 +12,8 @@ notes: Community college in Moorpark, Ventura County, California. Serling spent 
 sources:
 - title: Rod Serling Rips Loyalty Oaths, the Vietnam War, and Social Inequity (Rod Serling Memorial Foundation)
   url: https://rodserling.com/rod-serling-rips-loyalty-oaths-the-vietnam-war-and-social-inequity/
+- title: "OpenStreetMap: Moorpark College (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/relation/324055
 categories:
 - places/lecture-event-venues
 research_confidence: high

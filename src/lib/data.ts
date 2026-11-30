@@ -119,6 +119,14 @@ export async function resolveRef(ref: string): Promise<{ title: string; url: str
     const r = (await getCollection('radio')).find((x) => x.id === id);
     return r && { title: r.data.title, url: `/radio/${r.id}/`, kind: 'Radio' };
   }
+  if (collection === 'locations') {
+    const l = (await getCollection('locations')).find((x) => x.id === id);
+    return l && !l.data.duplicate_of ? { title: l.data.name, url: `/places/${l.id}/`, kind: 'Place' } : undefined;
+  }
+  if (collection === 'organizations') {
+    const o = (await getCollection('organizations')).find((x) => x.id === id);
+    return o && { title: o.data.name, url: `/organizations/${o.id}/`, kind: 'Organization' };
+  }
   const ep = (await allEpisodes()).find((x) => x.id === ref);
   if (ep) return { title: ep.data.title, url: `/episodes/${ep.id}/`, kind: `${ep.data.series} series` };
   return undefined;

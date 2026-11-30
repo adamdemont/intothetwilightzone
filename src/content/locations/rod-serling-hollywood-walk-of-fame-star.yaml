@@ -4,6 +4,8 @@ address: 6840 Hollywood Blvd, Hollywood, CA
 city: Los Angeles
 region: California
 country: US
+lat: 34.10116
+lng: -118.34016
 status: extant
 opened: '1988-10-06'
 notes: >-
@@ -18,4 +20,6 @@ sources:
   url: https://walkoffame.com/rod-serling/
 - title: Rod Serling - Wikipedia
   url: https://en.wikipedia.org/wiki/Rod_Serling
+- title: "OpenStreetMap: 6840 Hollywood Boulevard (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/way/424024147
 last_verified: '2026-11-19'

@@ -4,6 +4,8 @@ address: Hollywood Land, Disney California Adventure, Disneyland Resort
 city: Anaheim
 region: California
 country: US
+lat: 33.80702
+lng: -117.91731
 status: replaced
 opened: '2004-05-05'
 closed: '2017-01-02'
@@ -27,4 +29,6 @@ sources:
   url: https://www.yesterland.com/towerofterror.html
 - title: duchessofdisneyland.com
   url: https://duchessofdisneyland.com/park-history/the-twilight-zone-tower-of-terror/
+- title: "OpenStreetMap: the former Tower of Terror building, Disney California Adventure (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/way/109972874
 last_verified: '2026-11-19'

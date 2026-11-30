@@ -3,6 +3,8 @@ kind: event-venue
 city: Elmira
 region: New York
 country: US
+lat: 42.09442
+lng: -76.81554
 status: open
 notes: Private college in Elmira, New York, about 30 miles from Ithaca. On May 1, 1975, eight weeks before his death,
   Serling gave a lecture here on commercial broadcasting and American society, recorded and later distributed by
@@ -10,6 +12,8 @@ notes: Private college in Elmira, New York, about 30 miles from Ithaca. On May 1
 sources:
 - title: Pacifica Radio Archives SZ0066
   url: https://web.archive.org/web/20250125114025/https://pacificaradioarchives.org/node/8692
+- title: "OpenStreetMap: Elmira College (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/way/1013557229
 categories:
 - places/lecture-event-venues
 research_confidence: high

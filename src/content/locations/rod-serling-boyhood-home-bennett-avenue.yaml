@@ -4,6 +4,8 @@ address: 67 Bennett Avenue, Binghamton, NY
 city: Binghamton
 region: New York
 country: US
+lat: 42.09349
+lng: -75.93358
 status: extant
 notes: >-
   The house where Serling lived from about age two until he left for the Army at eighteen, a short walk
@@ -18,4 +20,6 @@ sources:
   url: https://www.theclio.com/entry/50490
 - title: Rod Serling Statue Erected in Binghamton Park - WNBF
   url: https://wnbf.com/rod-serling-statue-erected-binghamton-park/
+- title: "OpenStreetMap: 67 Bennett Avenue, Binghamton (map data © OpenStreetMap contributors)"
+  url: https://www.openstreetmap.org/node/8793496369
 last_verified: '2026-11-19'

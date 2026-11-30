@@ -3,6 +3,25 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-11-30 — Places and events say when, where and what is nearby
+
+Visitors can now:
+- See on every real place page where it is, what it is like today in plain words ("Open to visitors", "Still
+  standing", "Demolished"), its tie to the show as its own line, the events held there, and other places on the site
+  within 25 km (Rod Serling's statue lists the gazebo and carousel 200 m away).
+- Find 23 more places on the map: 13 positioned from OpenStreetMap (credited on each page) and 10 from the place's
+  own Wikipedia article, which is now cited too, as are 13 more second sources.
+- Read the same When, Where and Organiser lines on every event, festival, convention and lecture, with the venue
+  linked to its place page ("September 19–21, 2025" instead of "2025-09-19 to 2025-09-21").
+- Read about H&I's "A Toast to Twilight" New Year's marathon (its eighth run was 2025-26) and the Everson Museum's
+  2025 "Requiem for a Writer" evening in Syracuse; Syfy's New Year's marathon cites its 2025-26 schedule.
+
+Known not to work yet:
+- 20 real places still have only a town-level position: demolished backlot sets, private homes, whole cities and
+  archives inside larger buildings.
+- SerlingFest and the Rod Serling Film Festival were filed twice, as a place and as an event; the place pages now
+  forward to the event pages.
+
 ## 2026-11-29 — 784 more credited pictures and 20 players
 
 Visitors can now:
