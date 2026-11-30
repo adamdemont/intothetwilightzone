@@ -181,3 +181,24 @@ if (args.includes('--describe')) {
   writeFileSync(join(out, 'youtube-details.json'), JSON.stringify(res, null, 1));
   console.error(`described ${res.length}`);
 }
+
+// --fetch: downloads 1280 px copies of chosen Commons files (pick-ids.txt: candidate ids from commons-candidates.json)
+// into picked/<id>.jpg, so they can be imported at 640 px.
+if (args.includes('--fetch')) {
+  const cands = JSON.parse(readFileSync(join(out, 'commons-candidates.json'), 'utf8'));
+  const ids = readFileSync(join(repo, 'scripts/media/pick-ids.txt'), 'utf8').split(/\s+/).filter(Boolean);
+  mkdirSync(join(out, 'picked'), { recursive: true });
+  for (const id of ids) {
+    const c = cands.find((x) => x.id === id);
+    if (!c) { console.error('missing', id); continue; }
+    const q = new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', prop: 'imageinfo', iiprop: 'url', iiurlwidth: '1280', titles: 'File:' + c.commons_file });
+    const r = await get('https://commons.wikimedia.org/w/api.php?' + q);
+    const ii = r.body?.query?.pages?.[0]?.imageinfo?.[0];
+    const u = ii?.thumburl ?? ii?.url;
+    if (!u) { console.error('no url', id); continue; }
+    const img = await get(u, { type: 'buffer' });
+    if (img.body) writeFileSync(join(out, 'picked', id + '.jpg'), img.body);
+    console.error(id, img.status, img.body?.length);
+    await sleep(1500);
+  }
+}
