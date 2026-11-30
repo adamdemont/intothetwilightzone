@@ -82,7 +82,21 @@ appears in, and a source for the name. No pictures (they would be frames).
 
 ## Decided here (Adam reviews later)
 
-- (filled in as the night goes)
+- **Coordinates** come only from the place's own Wikipedia article or from OpenStreetMap's record for the named
+  building, park or street (cited on the page as "OpenStreetMap: ... (map data © OpenStreetMap contributors)").
+  A street-level match for a private home is not used (Anthony's house in Granada Hills keeps its town position).
+- **Nearby** uses only exact or venue positions, never a town's centre, so no distance is guessed; straight-line
+  distance, 25 km, at most 12 places.
+- **Status words:** open = "Open to visitors", extant = "Still standing", demolished, replaced, unknown = "Not known".
+  The page does not promise access to private property.
+- **"Twilight Zone connections:"** paragraphs from the 2026-11-19 import now show as a "Tie to the show" fact;
+  the record text is unchanged.
+- **SerlingFest and the Rod Serling Film Festival** were records in both Places and Events. The place records now
+  point to the event records (`duplicate_of`) and their addresses forward (301). Decisions keep both keys.
+- **Event dates** stay as written in each record; the page reads them into one form ("September 19–21, 2025").
+  Lectures read the same way and label their maker "Speaker"; honors say "Given by".
+- **New records** (H&I's New Year's marathon, the Everson Museum's 2025 Serling evening) are published under
+  Adam's 2026-11-23 inclusion rule, noted in data/review/decisions.json.
 
 ## Waiting on Adam
 
@@ -90,4 +104,9 @@ appears in, and a source for the name. No pictures (they would be frames).
 
 ## Found, for later
 
-- (filled in as the night goes)
+- The 2009 stamp record puts the Forum at "236 State St"; the Forum's own record says Washington Street and its
+  Wikipedia article gives no street number in the lead. Needs one source to settle.
+- 13 filming locations still rest on one fan source (Chris Bungo Studios, Phantom of the Backlots, Martin Grams,
+  Hollywood North Buzz, Set-Jetter, Lightpainter); no second published source was found in the Wikipedia search.
+- 20 real places have no exact position: demolished MGM sets, private homes, whole cities, archives inside larger
+  buildings, and Paris's Tower of Terror (OpenStreetMap had no match under that name).

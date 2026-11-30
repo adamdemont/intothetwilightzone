@@ -48,6 +48,30 @@ media:
   date: 2011-01
   type: article
   rights: link-only
+- type: interview
+  subtype: oral-history
+  title: "Del Reisman on Rod Serling"
+  url: https://www.youtube.com/watch?v=aaDb2ZUfDmI
+  embed: true
+  uploader: "FoundationINTERVIEWS"
+  host: "YouTube (Television Academy Foundation, The Interviews)"
+  rights: licensed
+- type: interview
+  subtype: oral-history
+  title: "Del Reisman on working with Serling on \"Twilight Zone\" scripts"
+  url: https://www.youtube.com/watch?v=9mLlzWy6oUQ
+  embed: true
+  uploader: "FoundationINTERVIEWS"
+  host: "YouTube (Television Academy Foundation, The Interviews)"
+  rights: licensed
+- type: interview
+  subtype: oral-history
+  title: "Del Reisman on what makes a perfect \"Twilight Zone\""
+  url: https://www.youtube.com/watch?v=bLMjE3-KyWc
+  embed: true
+  uploader: "FoundationINTERVIEWS"
+  host: "YouTube (Television Academy Foundation, The Interviews)"
+  rights: licensed
 research_confidence: medium
 relevance: core
 last_verified: '2026-11-20'

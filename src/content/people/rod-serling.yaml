@@ -224,6 +224,31 @@ media:
   host: Bundy Museum of History and Art, Binghamton
   type: website
   rights: link-only
+- type: interview
+  title: "\"Conversation With Rod Serling\" (Library of Congress)"
+  url: https://www.youtube.com/watch?v=LFVJYFI93Bk
+  embed: true
+  uploader: "Library of Congress"
+  host: "YouTube"
+  rights: licensed
+  note: "From the Library of Congress's own channel."
+- type: interview
+  subtype: talk-show
+  title: "Rod Serling on creative control of Night Gallery (The Dick Cavett Show)"
+  url: https://www.youtube.com/watch?v=CTHETbgixzs
+  embed: true
+  uploader: "The Dick Cavett Show"
+  host: "YouTube"
+  rights: licensed
+- type: video
+  subtype: archive
+  title: "\"Rod Serling Explains the Truth About Television\""
+  url: https://www.youtube.com/watch?v=XfYZ4nWZ7HE
+  embed: true
+  uploader: "Historic Films Stock Footage Archive"
+  host: "YouTube"
+  rights: licensed
+  note: "Posted by the archive that holds the footage."
 categories:
 - people/writers
 - people/narrators-hosts

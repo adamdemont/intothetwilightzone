@@ -81,3 +81,19 @@ media:
   url: https://interviews.televisionacademy.com/interviews/william-froug
   date: '2011-07-18'
   duration: '1:34'
+- type: video
+  subtype: clip
+  title: "\"There's a Man Out There\" (official clip)"
+  url: https://www.youtube.com/watch?v=fXHKDb0CNjA
+  embed: true
+  uploader: "The Twilight Zone"
+  host: "YouTube"
+  rights: licensed
+- type: video
+  subtype: parody
+  title: "\"Nightmare at 20,000 Feet\" sketch, Saturday Night Live"
+  url: https://www.youtube.com/watch?v=ma_LSr7CwlQ
+  embed: true
+  uploader: "Saturday Night Live"
+  host: "YouTube"
+  rights: licensed

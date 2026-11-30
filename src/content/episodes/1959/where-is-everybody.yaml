@@ -71,6 +71,22 @@ media:
   host: 'The Twilight Zone: The Complete Definitive Collection on Blu-ray, Image Entertainment (listing via TMDB)'
   date: '2010-09-14'
   rights: licensed
+- type: audio
+  title: "\"Where Is Everybody?: The Button\" (Bernard Herrmann)"
+  url: https://www.youtube.com/watch?v=MEwsl9IrPPY
+  embed: true
+  uploader: "Bernard Herrmann - Topic"
+  host: "YouTube"
+  rights: licensed
+  note: "A cue from Herrmann's score for the episode, as YouTube lists it."
+- type: audio
+  title: "\"Where Is Everybody?: The Sun\" (Bernard Herrmann)"
+  url: https://www.youtube.com/watch?v=SjIthsKWJWc
+  embed: true
+  uploader: "Bernard Herrmann - Topic"
+  host: "YouTube"
+  rights: licensed
+  note: "A cue from Herrmann's score for the episode, as YouTube lists it."
 music:
   score: original
   composers:
