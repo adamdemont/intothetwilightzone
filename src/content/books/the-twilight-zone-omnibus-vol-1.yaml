@@ -3,7 +3,7 @@ authors:
 - Rod Serling
 kind: anthology
 publisher: Amereon Ltd
-published: '1998-01-01'
+published: '1998'
 ids:
   goodreads: '948248'
   amazon_asin: '0891901140'
@@ -11,8 +11,13 @@ relevance: core
 tags:
 - unverified
 sources:
+- title: 'Google Books: Twilight Zone Omnibus, Vol. 1, Rod Serling, Amereon Limited, 1998'
+  url: https://books.google.com/books?vid=ISBN0891901140
+  note: Read 2026-12-01. Google Books gives 1998 for this Amereon reprint; Open Library's "June 1940" is plainly
+    wrong.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 locked: true
 description: A 1998 Amereon hardcover listed under Rod Serling's name. Its contents could not be verified; it is
   probably a reprint of one of Serling's story collections.
+isbn: '0891901140'

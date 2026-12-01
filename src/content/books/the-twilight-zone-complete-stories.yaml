@@ -2,13 +2,18 @@ title: The Twilight Zone Complete Stories
 authors:
 - Rod Serling
 kind: anthology
-publisher: TV Books
-published: '1963-01-01'
+publisher: 'TV Books'
+published: '1998'
 ids:
   goodreads: '1729108'
   amazon_asin: 157500111X
 relevance: core
 sources:
+- title: 'AuthorWars (ISFDb mirror): The Twilight Zone Complete Stories, TV Books, 1998, ISBN 157500111X, 413+[2]
+    pp, with notes f'
+  url: https://authorwars.com/publications/the-twilight-zone-complete-stories-585176.html
+  note: 'Read 2026-12-01. Settles the date: 1998. Other catalogues give 1962 (the stories'' copyright) or 1990 (a
+    copyright renewal printed in the book).'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 description: An omnibus of Rod Serling's prose adaptations of his own episodes (the stories first published in Stories
@@ -16,3 +21,5 @@ description: An omnibus of Rod Serling's prose adaptations of his own episodes (
   from 1998.
 categories:
 - reading/serling-own-writing
+isbn: '157500111X'
+pages: 413

@@ -1,7 +1,7 @@
 title: From the Twilight Zone
 authors:
 - Rod Serling
-publisher: Nelson Doubleday
+publisher: 'Nelson Doubleday'
 published: '1962'
 pages: 314
 kind: anthology
@@ -12,6 +12,10 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'WorldCat OCLC 16692185: From the Twilight Zone (Doubleday, Garden City, N.Y., 1962, Book Club edition)'
+  url: https://search.worldcat.org/oclc/16692185
+  note: 'Read 2026-12-01. Settles the publisher: the only edition found is Doubleday''s 1962 book-club hardcover;
+    no catalogue lists a Bantam edition.'
 - title: 'openlibrary.org: From the Twilight Zone'
   url: https://openlibrary.org/works/OL1674753W/editions.json
   note: Read 2026-12-01 for its publisher, date, ISBN or page count.

@@ -1,11 +1,15 @@
 title: The Martian Chronicles
 authors:
 - Ray Bradbury
-published: '1950'
+published: '1950-05'
 kind: novel
 description: Linked stories of the settling of Mars; a 1980 TV miniseries followed. Listed because Ray Bradbury
   wrote for The Twilight Zone; the novel itself has no direct tie to the show.
 sources:
+- title: 'University of Utah Marriott Library Special Collections, Book of the Week: The Martian Chronicles (''Garden
+    City, New Yor'
+  url: https://openbook.lib.utah.edu/book-of-the-week-the-martian-chroncicles/
+  note: 'Read 2026-12-01. Settles the first edition: Doubleday, May 1950. Bantam published the paperback.'
 - title: 'Open Library: The Martian Chronicles (all editions)'
   url: https://openlibrary.org/works/OL103134W
   note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
@@ -17,7 +21,7 @@ last_verified: '2026-11-19'
 locked: true
 tags:
 - no-direct-tie
-publisher: 'BANTAM BOOKS'
+publisher: 'Doubleday'
 pages: 222
 editions:
 - published: '1950-01-01'
