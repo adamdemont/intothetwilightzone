@@ -3,6 +3,19 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-01 — A new mark: the door of light
+
+Visitors can now:
+- See the site's new mark beside its name in the header and footer: a door standing ajar with light falling on the
+  floor. It takes the colours of whichever era theme is chosen (silver 1959, peach 1983, violet 1985, gold 2002, pale
+  blue 2019).
+- Read "A fan-made living history" under the name, so it's clear at a glance that the site is unofficial.
+- See the door in the browser tab, on a phone's home screen, and in the picture shown when a page is shared.
+
+Known not to work yet:
+- The browser-tab icon, home-screen icon and share picture stay in the 1959 colours whatever theme is chosen.
+- Phones and social sites keep old icons and previews cached for a while; they update on their own.
+
 ## 2026-12-01 — Books: what's inside each anthology, every edition, and where to borrow a copy
 
 Visitors can now:

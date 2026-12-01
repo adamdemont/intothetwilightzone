@@ -23,9 +23,10 @@ const ogImage = imagesFor(ogKey)[0];
 // the default. OLD_THEMES carries a choice saved under an earlier theme's name over to its era.
 const THEMES: [string, string][] = [['1959', '1959 series'], ['1983', '1983 movie'], ['1985', '1985 series'], ['2002', '2002 series'], ['2019', '2019 series']];
 const OLD_THEMES: Record<string, string> = { original: '1959', neon: '1985', steel: '2002', crimson: '2019' };
-import { UTILITY_LINKS, FOOTER_COLUMNS, FOOTER_LINKS } from '../lib/site-links';
+import { UTILITY_LINKS, FOOTER_COLUMNS, FOOTER_LINKS, BRAND_TAGLINE } from '../lib/site-links';
 import AccountSlot from '../components/AccountSlot.astro';
 import Icon from '../components/Icon.astro';
+import BrandDoor from '../components/BrandDoor.astro';
 import { VERB_ICON } from '../lib/verb-icons';
 const nav = UTILITY_LINKS;
 // Record pages belong to a verb too, so its tab is marked while you read one.
@@ -105,8 +106,11 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
       </div>
       <div class="wrap header-inner">
         <a class="brand" href="/" aria-label="IntoTheTwilightZone.com home">
-          <span class="brand-mark">Into <em>the</em> Twilight Zone</span>
-          <span class="brand-sub">A living history</span>
+          <BrandDoor />
+          <span class="brand-words">
+            <span class="brand-mark">Into <em>the</em> <span class="nw">Twilight Zone</span></span>
+            <span class="brand-sub">{BRAND_TAGLINE}</span>
+          </span>
         </a>
         <nav class="verbs" id="verbs-bar" aria-label="Watch, listen, read and more">
           <ul>
@@ -185,7 +189,7 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
       <div class="wrap">
         <div class="footer-grid">
           <div class="footer-brand">
-            <span class="brand-mark">Into <em>the</em> Twilight Zone</span>
+            <span class="footer-lockup"><BrandDoor size={34} /><span class="brand-mark">Into <em>the</em> <span class="nw">Twilight Zone</span></span></span>
             <p>An independent, non-commercial fan history of The Twilight Zone and everything it inspired. Every fact carries a source.</p>
             <p><a href={correctionUrl(canonical.href, path)} rel="noopener">Suggest a correction to this page</a></p>
           </div>

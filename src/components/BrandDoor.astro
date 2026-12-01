@@ -1,0 +1,8 @@
+---
+/* The site's mark (decision 0021): a plain door standing ajar, light falling on the floor in front of it. Drawn in the
+   theme's own colours (accent for the light, muted for the frame), so it changes with every era theme. Decorative: the
+   link around it carries the name. Kept apart from the official title designs: upright, on the ground, never floating. */
+interface Props { size?: number; class?: string }
+const { size = 40, class: cls = 'brand-door' } = Astro.props;
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x=".5" y=".5" width="63" height="63" rx="12" class="bd-tile"/><path d="M22 47 L42 47 L56 58 L8 58 Z" class="bd-spill"/><rect x="22" y="9" width="20" height="38" class="bd-light"/><path d="M22 9 L33 13 L33 44 L22 47 Z" class="bd-leaf"/><rect x="20.5" y="7.5" width="23" height="39.5" class="bd-frame"/><circle cx="30.5" cy="30" r="1.4" class="bd-knob"/></svg>

@@ -1,6 +1,9 @@
 // Links in the site header's utility bar and in the footer. One place, so pages and threads add links
 // here instead of editing the layout. Every link must point at a page that exists (CI checks links).
 
+/** The line under the site's name in the header (decision 0021). */
+export const BRAND_TAGLINE = 'A fan-made living history';
+
 /** The small bar above the main navigation. */
 export const UTILITY_LINKS: [string, string][] = [
   ['Start here', '/start/'],

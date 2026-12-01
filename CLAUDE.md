@@ -67,6 +67,8 @@ to every change, by every person or Claude thread. They come from how Adam's Sey
 
 - Colors, type, spacing and radii live in `design/tokens.json`; `npm run tokens` writes `public/tokens.css`.
   Never write a raw color in a stylesheet or template: add a token.
+- Brand: the door-of-light mark (`BrandDoor`, decision 0021) beside the name in Linden Hill, drawn in theme tokens so
+  it takes each era's colours. Tab icons and the default share picture come from `npm run brand`.
 - Themes: five only, one per era, all dark, in the header's Theme menu: 1959 series (the default for everyone),
   1983 movie, 1985 series, 2002 series and 2019 series, each drawn from its era's key art
   (decisions 0010 and 0014). They evoke an era by palette, type and texture only, never the shows' logos, title
