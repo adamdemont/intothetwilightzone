@@ -10,9 +10,38 @@ description: Second volume of Rod Serling's prose adaptations of his own Night G
 relevance: related
 research_confidence: medium
 sources:
+- title: 'Open Library: Rod Serling''s Night Gallery 2 (Bantam, 1972)'
+  url: https://openlibrary.org/books/OL5289166M
+  note: Read 2026-12-01 for the page count.
+- title: 'openlibrary.org: Rod Serling''s Night Gallery 2'
+  url: https://openlibrary.org/works/OL31337003W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: Rod Serling''s Night Gallery 2 (all editions)'
+  url: https://openlibrary.org/works/OL1674724W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
+- title: "FantLab: Rod Serling's Night Gallery 2"
+  url: https://fantlab.ru/work14709
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: 'Goodreads: Books by Rod Serling'
   url: https://www.goodreads.com/author/list/95125.Rod_Serling
 last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+pages: 152
+editions:
+- published: '1972'
+  publisher: '[Bantam Books'
+  pages: 152
+  source: https://openlibrary.org/books/OL5289166M
+contents:
+- title: Collector's Items
+- title: The Messiah on Mott Street
+  episode: films/night-gallery-s2e13
+- title: The Different Ones
+  episode: films/night-gallery-s2e14
+- title: Lindemann's Catch
+  episode: films/night-gallery-s2e16
+  note: first published 1960
+- title: Suggestion
+contents_source: https://fantlab.ru/work14709

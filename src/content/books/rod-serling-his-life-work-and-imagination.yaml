@@ -12,9 +12,17 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'Google Books: Rod Serling: His Life, Work, and Imagination'
+  url: https://books.google.com/books?vid=ISBN9781496817501
+  note: Read 2026-12-01 for its isbn, pages.
+- title: 'libcat.scu.edu: Rod Serling: His Life, Work, and Imagination'
+  url: https://libcat.scu.edu/Record/b3203769
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: University Press of Mississippi
   url: https://www.upress.state.ms.us/Books/R/Rod-Serling
 last_verified: '2026-11-19'
 locked: true
+isbn: '9781496817501'
+pages: 541

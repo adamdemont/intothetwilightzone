@@ -13,9 +13,20 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'Open Library: ISBN 0879727306'
+  url: https://openlibrary.org/books/OL1007620M
+  note: Read 2026-12-01 for the publisher, date, binding and page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Wikipedia: Twilight Zone literature'
   url: https://en.wikipedia.org/wiki/Twilight_Zone_literature
 last_verified: '2026-11-19'
 locked: true
+pages: 217
+editions:
+- published: '1997'
+  publisher: Bowling Green State University Popular Press
+  pages: 217
+  note: The catalogue gives two ISBNs for this printing, 0879727292 and 0879727306, without saying which binding
+    each is.
+  source: https://openlibrary.org/books/OL1007620M

@@ -12,6 +12,18 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'openlibrary.org: From the Twilight Zone'
+  url: https://openlibrary.org/works/OL1674753W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'openlibrary.org: From the Twilight Zone'
+  url: https://openlibrary.org/works/OL17985594W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: From the Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL1674750W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
+- title: "Rising Shadow: From the Twilight Zone"
+  url: https://www.risingshadow.net/book/79577-from-the-twilight-zone
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Martin Grams, 'Revisiting Twilight Zone Books' (2025)
@@ -24,3 +36,32 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+editions:
+- published: '1962'
+  publisher: N. Doubleday
+  pages: 314
+  source: https://openlibrary.org/books/OL293037M
+- published: '1962'
+  publisher: Doubleday
+  pages: 314
+  source: https://openlibrary.org/books/OL23335860M
+- published: '1962'
+  publisher: Nelson Doubleday
+  pages: 314
+  source: https://openlibrary.org/books/OL32994802M
+contents:
+- title: The Mighty Casey
+- title: Escape Clause
+- title: Where Is Everybody?
+- title: The Monsters Are Due on Maple Street
+- title: Walking Distance
+- title: The Whole Truth
+- title: The Lonely
+- title: Dust
+- title: The Midnight Sun
+- title: Mr. Dingle, the Strong
+- title: The Odyssey of Flight 33
+- title: The Big, Tall Wish
+- title: The Rip Van Winkle Caper
+- title: The Shelter
+contents_source: https://www.risingshadow.net/book/79577-from-the-twilight-zone

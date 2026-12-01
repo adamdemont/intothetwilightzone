@@ -14,6 +14,9 @@ ids:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'Open Library: ISBN 9780786404483'
+  url: https://openlibrary.org/books/OL28229715M
+  note: Read 2026-12-01 for the publisher, date, binding and page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: McFarland product page
@@ -22,3 +25,11 @@ sources:
   url: https://blackwells.co.uk/bookshop/product/A-Critical-History-of-Televisions-The-Twilight-Zone-1959-1964-by-Don-Presnell-Marty-McGee/9780786404483
 last_verified: '2026-11-19'
 locked: true
+pages: 282
+editions:
+- published: '1998-09-01'
+  publisher: McFarland
+  format: hardcover
+  isbn: '9780786404483'
+  pages: 282
+  source: https://openlibrary.org/books/OL28229715M

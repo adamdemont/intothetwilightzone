@@ -5,6 +5,12 @@ kind: scholarly
 relevance: related
 published: '1995'
 sources:
+- title: 'archive.org: Sci Fi TV: From The Twilight Zone to Deep Space Nine'
+  url: https://archive.org/details/scifitvfromtwili0000vanh
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: Sci Fi TV: From The Twilight Zone to Deep Space Nine (all editions)'
+  url: https://openlibrary.org/works/OL2699087W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'AuthorWars (ISFDb-based catalogue): publication record'
   url: https://authorwars.com/publications/sci-fi-tv-from-the-twilight-zone-to-deep-space-nine-359167.html
   note: 'Read 2026-11-24: HarperPrism, 1995, paperback, 258 pages, ISBN 0061054364.'
@@ -17,3 +23,16 @@ last_verified: '2026-11-24'
 locked: true
 description: James Van Hise's survey of American science-fiction television from the late 1950s to the early 1990s,
   which opens with The Twilight Zone.
+publisher: Pioneer Books
+pages: 160
+editions:
+- published: '1993'
+  publisher: Pioneer Books
+  isbn: '155698362X'
+  source: https://archive.org/details/scifitvfromtwili0000vanh
+- published: 1993-07
+  publisher: Movie Publisher Services
+  format: paperback
+  isbn: '9781556983627'
+  pages: 160
+  source: https://openlibrary.org/books/OL8597350M

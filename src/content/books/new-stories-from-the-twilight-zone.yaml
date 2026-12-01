@@ -17,6 +17,18 @@ episodes:
 relevance: core
 research_confidence: high
 sources:
+- title: 'openlibrary.org: New Stories From The Twilight Zone'
+  url: https://openlibrary.org/works/OL20125926W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'openlibrary.org: New Stories From The Twilight Zone'
+  url: https://openlibrary.org/works/OL35283709W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'openlibrary.org: New Stories From The Twilight Zone'
+  url: https://openlibrary.org/works/OL1674723W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: New Stories From The Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL16057619W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Martin Grams, 'Revisiting Twilight Zone Books' (2025)
@@ -29,3 +41,39 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+editions:
+- published: '1962'
+  publisher: Bantam
+  pages: 122
+  source: https://openlibrary.org/books/OL24956917M
+- published: '1965'
+  publisher: Bantam Books
+  pages: 122
+  source: https://openlibrary.org/books/OL5953243M
+- published: '1965'
+  publisher: Bantam
+  source: https://openlibrary.org/books/OL50995436M
+- published: '1965-01-01'
+  publisher: Bantam
+  pages: 132
+  source: https://openlibrary.org/books/OL47695314M
+- published: '2013-06-30'
+  publisher: CreateSpace Independent Publishing Platform
+  format: paperback
+  isbn: '9781490423890'
+  pages: 166
+  source: https://openlibrary.org/books/OL27305883M
+contents:
+- title: The Whole Truth
+  episode: 1959/the-whole-truth
+- title: The Shelter
+  episode: 1959/the-shelter
+- title: Showdown with Rance McGrew
+  episode: 1959/showdown-with-rance-mcgrew
+- title: The Night of the Meek
+  episode: 1959/the-night-of-the-meek
+- title: The Midnight Sun
+  episode: 1959/the-midnight-sun
+- title: The Rip Van Winkle Caper
+  episode: 1959/the-rip-van-winkle-caper
+contents_source: https://www.risingshadow.net/book/79571-new-stories-from-the-twilight-zone

@@ -21,6 +21,12 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'Open Library: More Stories From The Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL1674751W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
+- title: "Rising Shadow: More Stories From The Twilight Zone"
+  url: https://www.risingshadow.net/book/79570-more-stories-from-the-twilight-zone
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Martin Grams, 'Revisiting Twilight Zone Books' (2025)
@@ -31,3 +37,33 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+editions:
+- published: '1961'
+  publisher: Bantam Books
+  pages: 149
+  source: https://openlibrary.org/books/OL5817584M
+- published: '1966'
+  publisher: Bantam Books
+  pages: 149
+  source: https://openlibrary.org/books/OL16576629M
+- published: 1982-05
+  publisher: Bantam Books
+  format: paperback
+  isbn: '9780553227819'
+  source: https://openlibrary.org/books/OL7821008M
+contents:
+- title: The Lonely
+  episode: 1959/the-lonely
+- title: Mr. Dingle, the Strong
+  episode: 1959/mr-dingle-the-strong
+- title: A Thing About Machines
+  episode: 1959/a-thing-about-machines
+- title: The Big, Tall Wish
+  episode: 1959/the-big-tall-wish
+- title: A Stop at Willoughby
+  episode: 1959/a-stop-at-willoughby
+- title: The Odyssey of Flight 33
+  episode: 1959/the-odyssey-of-flight-33
+- title: Dust
+  episode: 1959/dust
+contents_source: https://www.risingshadow.net/book/79570-more-stories-from-the-twilight-zone

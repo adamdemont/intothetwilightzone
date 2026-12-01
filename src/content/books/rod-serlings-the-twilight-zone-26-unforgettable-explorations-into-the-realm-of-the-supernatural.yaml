@@ -9,6 +9,10 @@ description: A hardcover omnibus that reprints both of Walter B. Gibson's ghostw
 relevance: core
 research_confidence: medium
 sources:
+- title: 'Open Library: Rod Serling''s The Twilight Zone: 26 Unforgettable Explorations Into the Realm of the Supernatural
+    (all editions)'
+  url: https://openlibrary.org/works/OL8249869W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SF Encyclopedia: Twilight Zone, The'
@@ -17,3 +21,18 @@ sources:
   url: https://www.ebay.de/itm/400680355061
 last_verified: '2026-11-19'
 locked: true
+isbn: '9780517413180'
+pages: 364
+editions:
+- published: '1983'
+  publisher: Bonanza Books
+  format: hardcover
+  isbn: '9780517413180'
+  pages: 364
+  source: https://openlibrary.org/books/OL7686083M
+- published: '1983'
+  publisher: Wings Books
+  format: hardcover
+  isbn: '9780517413180'
+  pages: 364
+  source: https://openlibrary.org/books/OL3162029M

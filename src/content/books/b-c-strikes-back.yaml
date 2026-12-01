@@ -5,6 +5,9 @@ authors:
 relevance: related
 published: '1961'
 sources:
+- title: 'Open Library: B.C. Strikes Back (all editions)'
+  url: https://openlibrary.org/works/OL4660732W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'Open Library: B.C. strikes back (1961, Fawcett Gold Medal)'
   url: https://openlibrary.org/books/OL22411713M/B.C._strikes_back
   note: 'Read 2026-11-24: publisher Fawcett Gold Medal, 1961, 128 pages; Serling is not named on the record.'
@@ -23,3 +26,15 @@ description: 'A collection of Johnny Hart''s B.C. comic strips with a foreword b
   Foundation dates the book with Serling''s foreword to 1974 and quotes it: "I''ve never written a foreword before
   for anyone, least of all an elflike cartoonist...". Which edition first carried the foreword is not stated by
   either source. Not Twilight Zone material.'
+publisher: 'Fawcett Gold Medal'
+isbn: '0449137023'
+pages: 128
+editions:
+- published: '1961'
+  publisher: Fawcett Gold Medal
+  pages: 128
+  source: https://openlibrary.org/books/OL22411713M
+- published: '1962'
+  publisher: Putnam
+  pages: 95
+  source: https://openlibrary.org/books/OL5858071M

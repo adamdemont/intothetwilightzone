@@ -11,6 +11,9 @@ episodes:
 relevance: core
 research_confidence: high
 sources:
+- title: 'AuthorWars (ISFDb): The Twilight Zone: Upgrade / Sensuous Cindy'
+  url: https://authorwars.com/publications/upgrade--sensuous-cindy-272415.html
+  note: Read 2026-12-01 for its isbn, pages.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SF Encyclopedia: Twilight Zone, The'
@@ -19,3 +22,5 @@ sources:
   url: https://en.wikipedia.org/wiki/Twilight_Zone_literature
 last_verified: '2026-11-19'
 locked: true
+isbn: '9781844161317'
+pages: 415

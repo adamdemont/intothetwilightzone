@@ -410,10 +410,23 @@ export async function groupTables(): Promise<Map<string, Table>> {
       { key: 'kind', label: 'Kind', filter: true, narrow: true }, topic], { actions: READ });
   }
   {
-    const b = readRows('books', (e, d) => ({ v: { author: d.authors ?? d.creator, publisher: d.publisher, kind: human(d.kind) }, o: { author: by(d.authors ?? d.creator), year: yearIn(d.published ?? d.year ?? e.meta), pages: d.pages } }));
+    // "About" (Books plan, section 4): which show the book covers, from the episodes it names, else its title and group.
+    const about = (e: Entry, d: any): string[] => {
+      const out = new Set<string>();
+      for (const r of list(d.episodes)) { const p = r.split('/')[0]; if (SERIES_SHORT[p]) out.add(SERIES_SHORT[p]); else if (p === 'films' && /twilight-zone-the-movie/.test(r)) out.add('1983 film'); }
+      const t = `${e.title} ${e.group ?? ''}`;
+      if (/Night Gallery/i.test(t)) out.add('Night Gallery');
+      if (d.kind === 'accident' || /Twilight Zone: The Movie/i.test(e.title)) out.add('1983 film');
+      if (/\b(80s|1985)\b/.test(e.title)) out.add('1985 series');
+      if (/Rod Serling|Serling's/i.test(t) && !out.size) out.add('Rod Serling');
+      if (!out.size && /Twilight Zone/i.test(t)) out.add('The Twilight Zone');
+      return [...out];
+    };
+    const b = readRows('books', (e, d) => ({ v: { author: d.authors ?? d.creator, publisher: d.publisher, kind: human(d.kind), about: about(e, d), status: d.announced ? 'Announced' : undefined }, o: { author: by(d.authors ?? d.creator), year: yearIn(d.published ?? d.year ?? e.meta), pages: d.pages } }));
     finish('reading/books', READ_LABEL.books, 'books', b, [
-      { key: 'author', label: 'Author', filter: true, sort: 'text' }, { key: 'publisher', label: 'Publisher', filter: true }, { key: 'year', label: 'Year', sort: 'date', narrow: true },
-      { key: 'kind', label: 'Kind', filter: true, narrow: true }, { key: 'pages', label: 'Pages', sort: 'num', narrow: true }, topic, off], { actions: READ });
+      { key: 'author', label: 'Author', filter: true, sort: 'text' }, { key: 'year', label: 'Year', sort: 'date', narrow: true }, { key: 'kind', label: 'Kind', filter: true, narrow: true },
+      { key: 'about', label: 'About', filter: true, narrow: true }, { key: 'publisher', label: 'Publisher', filter: true },
+      { key: 'pages', label: 'Pages', sort: 'num', narrow: true, show: false }, { key: 'status', label: 'Status', filter: true, show: false }, topic, off], { actions: READ });
   }
   {
     const b = readRows('comics', (e, d) => ({ v: { issue: d.order != null ? `No. ${d.order}` : undefined, series: d.series_name ?? d.publisher, creators: list(d.creators).map((x) => x.replace(/\s*\(.*\)$/, '')), adapts: list(d.episodes).map((x) => SERIES[x.split('/')[0]] ? x.split('/')[1]?.replace(/-/g, ' ') : undefined).filter(Boolean) as string[] }, o: { issue: d.order != null ? `${sortKey(d.series_name ?? '')}-${String(d.order).padStart(4, '0')}` : undefined, date: iso(d.cover_date) } }));

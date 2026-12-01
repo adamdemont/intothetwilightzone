@@ -9,7 +9,15 @@ description: Work-by-work history of every film and TV adaptation of Matheson's 
 relevance: related
 research_confidence: medium
 sources:
+- title: 'Google Books: Richard Matheson on Screen: A History of the Filmed Works'
+  url: https://books.google.com/books?vid=ISBN9780786442164
+  note: Read 2026-12-01 for its isbn, pages.
+- title: 'mcfarlandbooks.com: Richard Matheson on Screen: A History of the Filmed Works'
+  url: https://mcfarlandbooks.com/?p=13978
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
 - title: Richard Matheson on Screen (McFarland)
   url: https://mcfarlandbooks.com/product/richard-matheson-on-screen/
 last_verified: '2026-11-20'
 locked: true
+isbn: '9780786442164'
+pages: 315

@@ -20,6 +20,9 @@ episodes:
 relevance: related
 research_confidence: high
 sources:
+- title: "library.usi.edu: Perchance to Dream: Selected Stories"
+  url: https://library.usi.edu/record/745109
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: Penguin Australia listing
   url: https://www.penguin.com.au/books/perchance-to-dream-9780143107651
 - title: Publishers Weekly review
@@ -28,3 +31,45 @@ sources:
   url: https://www.sffworld.com/?p=12143
 last_verified: '2026-11-19'
 locked: true
+contents:
+- title: Foreword
+  author: Ray Bradbury
+  note: foreword, named in the book's credits; its place in the book is assumed
+- title: Perchance to Dream
+  story: perchance-to-dream-beaumont-story
+  episode: 1959/perchance-to-dream
+- title: The Jungle
+  story: the-jungle-beaumont-story
+  episode: 1959/the-jungle
+- title: Sorcerer's Moon
+- title: You Can't Have Them All
+- title: Fritzchen
+- title: Father, Dear Father
+- title: The Howling Man
+  story: the-howling-man-beaumont-story
+  episode: 1959/the-howling-man
+- title: A Classic Affair
+- title: Place of Meeting
+- title: Song for a Lady
+  story: song-for-a-lady-beaumont-story
+  episode: 1959/passage-on-the-lady-anne
+- title: Blood Brother
+- title: In His Image
+  episode: 1959/in-his-image
+- title: The Monster Show
+- title: The Beautiful People
+  story: the-beautiful-people-beaumont-story
+  episode: 1959/number-12-looks-just-like-you
+- title: Free Dirt
+- title: The Magic Man
+- title: Last Rites
+- title: The Music of the Yellow Brass
+- title: The New People
+- title: A Death in the Country
+- title: Träumerei
+- title: Night Ride
+- title: The New Sound
+- title: Afterword
+  author: William Shatner
+  note: afterword, named in the book's credits; its place in the book is assumed
+contents_source: https://library.usi.edu/record/745109

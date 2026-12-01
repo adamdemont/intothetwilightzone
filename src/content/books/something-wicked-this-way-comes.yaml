@@ -3,11 +3,54 @@ authors:
 - Ray Bradbury
 published: '1962'
 kind: novel
-description: A sinister carnival comes to a small town; filmed in 1983.
+description: A sinister carnival comes to a small town; filmed in 1983. Listed because Ray Bradbury wrote for The
+  Twilight Zone; the novel itself has no direct tie to the show.
 sources:
+- title: 'Open Library: Something Wicked This Way Comes (all editions)'
+  url: https://openlibrary.org/works/OL103194W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'Wikipedia: Something Wicked This Way Comes (novel)'
   url: https://en.wikipedia.org/wiki/Something_Wicked_This_Way_Comes_(novel)
 research_confidence: high
 relevance: related
 last_verified: '2026-11-19'
 locked: true
+tags:
+- no-direct-tie
+publisher: 'Simon and Schuster'
+pages: 317
+editions:
+- published: '1962'
+  publisher: Simon and Schuster
+  pages: 317
+  source: https://openlibrary.org/books/OL5849813M
+- published: '1962-06-15'
+  publisher: Bantam
+  format: paperback
+  source: https://openlibrary.org/books/OL28255554M
+- published: '1962-06-22'
+  publisher: Simon & Schuster
+  format: hardcover
+  pages: 317
+  source: https://openlibrary.org/books/OL33872266M
+- published: '1963'
+  publisher: Bantam Books
+  pages: 215
+  source: https://openlibrary.org/books/OL49973129M
+- published: '1963-12-31'
+  publisher: Granada Publishing Ltd
+  format: hardcover
+  pages: 253
+  source: https://openlibrary.org/books/OL10227115M
+- published: '1965'
+  publisher: Corgi
+  pages: 215
+  source: https://openlibrary.org/books/OL15060713M
+- published: '1969-03-12'
+  publisher: Corgi Books
+  isbn: '9780552082730'
+  pages: 224
+  source: https://openlibrary.org/books/OL26778280M
+- published: '1970-01-01'
+  publisher: Bantam
+  source: https://openlibrary.org/books/OL46975853M

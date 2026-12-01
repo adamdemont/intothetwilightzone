@@ -9,6 +9,15 @@ description: A paperback of Serling's prose versions of stories he wrote for his
 relevance: related
 research_confidence: high
 sources:
+- title: 'archive.org: Rod Serling''s Night Gallery'
+  url: https://archive.org/details/nightgallery0000rods
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: Rod Serling''s Night Gallery (all editions)'
+  url: https://openlibrary.org/works/OL34875401W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
+- title: "FantLab: Rod Serling's Night Gallery"
+  url: https://fantlab.ru/work14707
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SF Encyclopedia: Serling, Rod'
@@ -17,3 +26,26 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+editions:
+- published: '1971'
+  publisher: Bantam Books, Inc.
+  pages: 166
+  source: https://archive.org/details/nightgallery0000rods
+- published: '2014-01-18'
+  publisher: Createspace Independent Publishing Platform
+  format: paperback
+  isbn: '9781493716975'
+  pages: 156
+  source: https://openlibrary.org/books/OL47230870M
+contents:
+- title: The Sole Survivor
+- title: Make Me Laugh
+  episode: films/night-gallery-s1e04
+- title: Pamela's Voice
+  episode: films/night-gallery-s1e05
+- title: Does the Name Grimsby Do Anything to You?
+- title: Clean Kills and Other Trophies
+  episode: films/night-gallery-s1e04
+- title: They're Tearing Down Tim Riley's Bar
+  episode: films/night-gallery-s1e06
+contents_source: https://fantlab.ru/work14707

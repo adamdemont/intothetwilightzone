@@ -12,9 +12,20 @@ ids:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'Google Books: Everything I Need to Know I Learned in the Twilight Zone'
+  url: https://books.google.com/books?vid=ISBN9781250082374
+  note: Read 2026-12-01 for its isbn, pages.
+- title: 'us.macmillan.com: Everything I Need to Know I Learned in the Twilight Zone'
+  url: https://us.macmillan.com/books/9781250082374
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'glenviewpl.bibliocommons.com: Everything I Need to Know I Learned in the Twilight Zone'
+  url: https://glenviewpl.bibliocommons.com/v2/record/S202C1080913
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Library Journal review
   url: https://libraryjournal.com/review/everything-i-need-to-know-i-learned-in-the-twilight-zone-a-fifth-dimension-guide-to-life
 last_verified: '2026-11-19'
 locked: true
+isbn: '9781250082374'
+pages: 352

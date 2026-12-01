@@ -3,6 +3,28 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-01 — Books: what's inside each anthology, every edition, and where to borrow a copy
+
+Visitors can now:
+- See the stories inside 30 Twilight Zone and Night Gallery anthologies, in the book's order, with each author.
+  121 of the 530 pieces link to the episode or Night Gallery segment they became, most also to the story's own page.
+- See every edition we could confirm on one book page (200 editions across 58 books): date, publisher, binding,
+  language, ISBN, page count and the catalogue page it came from. Later editions of the Twilight Zone Companion and
+  Night Gallery: An After-Hours Tour no longer show as separate books.
+- Find a copy at a library (Open Library and WorldCat) or from the publisher. Book pages no longer link to shops.
+- Read dates, publishers, ISBNs and page counts on far more books (only 9 of 150 published books still lack a date
+  and 19 a page count), each with the catalogue or publisher page it came from.
+- See which novels by the show's writers have no direct tie to the show (11, labelled on the page).
+- Find 20 more books: Serling's story collections in French, Dutch, Spanish, Italian and German, and books with a
+  chapter on the show, its makers or its producer.
+- Filter the Books table by what each book is about (the 1959, 1985 or 2002 series, the 1983 film, Night Gallery or
+  Rod Serling).
+
+Known not to work yet:
+- Six self-published or obscure books still have no page a reader can open; their sources are Adam's original
+  spreadsheets. Sources disagree on a few dates and publishers; those are listed in docs/plans/research-books.md.
+- First editions from before 1967 show no ISBN because none was issued.
+
 ## 2026-11-30 — 36 more pictures, and more festival and marathon history
 
 Visitors can now:

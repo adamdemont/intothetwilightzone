@@ -12,9 +12,20 @@ ids:
   amazon_asin: '0684189437'
 research_confidence: high
 sources:
+- title: 'Open Library: Special Effects: Disaster at Twilight Zone: The Tragedy and the Trial (all editions)'
+  url: https://openlibrary.org/works/OL4623122W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Kirkus Reviews
   url: https://www.kirkusreviews.com/book-reviews/a/ron-labrecque-2/special-effects-disaster-at-twilight-zone-the-t
 last_verified: '2026-11-19'
 locked: true
+isbn: '0684189437'
+pages: 304
+editions:
+- published: '1988'
+  publisher: Scribner
+  isbn: '0684189437'
+  pages: 304
+  source: https://openlibrary.org/books/OL2035245M

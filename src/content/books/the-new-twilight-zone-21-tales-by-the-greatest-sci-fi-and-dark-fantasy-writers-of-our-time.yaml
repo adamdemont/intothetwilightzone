@@ -4,7 +4,103 @@ authors:
 kind: anthology
 relevance: core
 sources:
+- title: 'books.google.com: The New Twilight Zone: 21 Tales By the Greatest Sci-Fi and Dark Fantasy Writers of Our
+    Time'
+  url: https://books.google.com/books?vid=ISBN9780380759262
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: "FantLab: The New Twilight Zone: 21 Tales By the Greatest Sci-Fi and Dark Fantasy Writers of Our Time"
+  url: https://fantlab.ru/edition337938
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 description: An anthology edited by Martin H. Greenberg of new stories in the Twilight Zone tradition, published
   under license from Carol Serling.
+publisher: 'MJF Books'
+published: '1997-07'
+isbn: '1567310834'
+pages: 303
+contents:
+- title: 'Introduction: Two Years in the Twilight Zone'
+  author: Alan Brennert
+  note: article
+- title: Shatterday
+  author: Harlan Ellison
+  story: shatterday-ellison-story
+  episode: 1985/shatterday
+- title: Healer
+  author: Alan Brennert
+- title: Nightcrawlers
+  author: Robert McCammon
+  story: nightcrawlers-mccammon-story
+  episode: 1985/nightcrawlers
+- title: Examination Day
+  author: Henry Slesar
+  story: examination-day-slesar-story
+  episode: 1985/examination-day
+- title: A Message from Charity
+  author: William M. Lee
+  story: a-message-from-charity-lee-story
+  episode: 1985/a-message-from-charity
+- title: Paladin of the Lost Hour
+  author: Harlan Ellison
+  story: paladin-of-the-lost-hour-ellison-story
+  episode: 1985/paladin-of-the-lost-hour
+- title: The Burning Man
+  author: Ray Bradbury
+  story: the-burning-man-bradbury-story
+  episode: 1985/the-burning-man
+- title: Wong's Lost and Found Emporium
+  author: William F. Wu
+  story: wongs-lost-and-found-emporium-wu-story
+  episode: 1985/wongs-lost-and-found-emporium
+- title: One Life, Furnished in Early Poverty
+  author: Harlan Ellison
+  story: one-life-furnished-in-early-poverty-ellison-story
+  episode: 1985/one-life-furnished-in-early-poverty
+- title: I of Newton
+  author: Joe Haldeman
+  story: i-of-newton-haldeman-story
+  episode: 1985/i-of-newton
+- title: The Star
+  author: Arthur C. Clarke
+  story: the-star-clarke-story
+  episode: 1985/the-star
+- title: The Misfortune Cookie
+  author: Charles E. Fritch
+  story: the-misfortune-cookie-fritch-story
+  episode: 1985/the-misfortune-cookie
+- title: Yesterday Was Monday
+  author: Theodore Sturgeon
+  story: yesterday-was-monday-sturgeon-story
+  episode: 1985/a-matter-of-minutes
+- title: To See the Invisible Man
+  author: Robert Silverberg
+  story: to-see-the-invisible-man-silverberg-story
+  episode: 1985/to-see-the-invisible-man
+- title: Dead Run
+  author: Greg Bear
+  story: dead-run-bear-story
+  episode: 1985/dead-run
+- title: Button, Button
+  author: Richard Matheson
+  story: button-button-matheson-story
+  episode: 1985/button-button
+- title: Everlasting Club
+  author: Arthur Gray
+- title: The Last Defender of Camelot
+  author: Roger Zelazny
+  story: the-last-defender-of-camelot-zelazny-story
+  episode: 1985/the-last-defender-of-camelot
+- title: Saucer of Loneliness
+  author: Theodore Sturgeon
+  story: a-saucer-of-loneliness-sturgeon-story
+  episode: 1985/a-saucer-of-loneliness
+- title: Lost and Found
+  author: Phyllis Eisenstein
+  story: lost-and-found-eisenstein-story
+  episode: 1985/lost-and-found
+- title: Influencing the Hell Out of Time and Teresa Golowitz
+  author: Parke Godwin
+  story: influencing-the-hell-out-of-time-and-teresa-golowitz-godwin-story
+  episode: 1985/time-and-teresa-golowitz
+contents_source: https://fantlab.ru/edition337938

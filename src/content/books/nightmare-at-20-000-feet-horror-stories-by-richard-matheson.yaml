@@ -14,7 +14,39 @@ episodes:
 relevance: related
 research_confidence: high
 sources:
+- title: "Iowa City Public Library catalogue: Nightmare at 20,000 Feet: Horror Stories by Richard Matheson"
+  url: https://search.icpl.org/Record/1203619
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: 'FictionDB: Nightmare At 20,000 Feet'
   url: https://fictiondb.com/title/nightmare-at-20000-feet~richard-matheson~188344.htm
 last_verified: '2026-11-19'
 locked: true
+contents:
+- title: Introduction
+  author: Stephen King
+  note: introduction
+- title: Nightmare at 20,000 Feet
+  story: nightmare-at-20-000-feet-matheson-story
+  episode: 1959/nightmare-at-20-000-feet
+- title: Dress of White Silk
+- title: Blood Son
+- title: Through Channels
+- title: Witch War
+- title: Mad House
+- title: Disappearing Act
+  story: disappearing-act-matheson-story
+  episode: 1959/and-when-the-sky-was-opened
+- title: Legion of Plotters
+- title: Long Distance Call
+- title: Slaughter House
+- title: Wet Straw
+- title: Dance of the Dead
+- title: The Children of Noah
+- title: The Holiday Man
+- title: Old Haunts
+- title: The Distributor
+- title: Crickets
+- title: First Anniversary
+- title: The Likeness of Julie
+- title: Prey
+contents_source: https://search.icpl.org/Record/1203619

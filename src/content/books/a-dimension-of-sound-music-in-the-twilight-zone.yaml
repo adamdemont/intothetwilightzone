@@ -13,6 +13,9 @@ ids:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'Open Library: ISBN 9781576472163'
+  url: https://openlibrary.org/books/OL27156794M
+  note: Read 2026-12-01 for the publisher, date, binding and page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: British Library catalogue record
@@ -21,3 +24,4 @@ sources:
   url: https://www.cambridge.org/core/books/dimension-of-sound/composing-and-recording-in-the-twilight-zone/FB1702A39C06B44D12717DB408D350A7
 last_verified: '2026-11-19'
 locked: true
+pages: 318

@@ -307,6 +307,31 @@ const books = defineCollection({
     // A story an episode adapts (Read plan, 2026-11-24): where and when it first appeared, only as a source states it.
     first_published_in: z.string().optional(),
     first_published: z.string().optional(),
+    // Books plan (2026-12-01, Q3): one record per book, every edition inside it, each from a page we read.
+    editions: z.array(z.object({
+      published: z.string().optional(),
+      publisher: z.string().optional(),
+      format: z.string().optional(), // hardcover, paperback, mass-market paperback, e-book, audiobook, library binding
+      language: z.string().optional(), // only for a translation
+      title: z.string().optional(), // only when the edition's title differs
+      isbn: z.string().optional(),
+      pages: z.number().optional(),
+      narrator: z.string().optional(),
+      note: z.string().optional(),
+      source: z.string().url().optional(),
+    })).default([]),
+    // Books plan (Q4): the stories in an anthology or collection, from a contents page we read. `story` is the id of a
+    // Short stories record (only stories that became an episode have one); `episode` is a ref like "1959/the-howling-man".
+    contents: z.array(z.object({
+      title: z.string(),
+      author: z.string().optional(),
+      story: z.string().optional(),
+      episode: z.string().optional(),
+      note: z.string().optional(),
+    })).default([]),
+    contents_source: z.string().url().optional(),
+    // Books plan (Q7): a book announced by its publisher but not yet out.
+    announced: z.boolean().optional(),
     episodes: names,
     ...common,
   }),

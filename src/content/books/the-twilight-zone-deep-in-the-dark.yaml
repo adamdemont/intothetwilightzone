@@ -9,6 +9,9 @@ description: Book 3 of the ibooks Twilight Zone novel trilogy, a far-future stor
 relevance: core
 research_confidence: medium
 sources:
+- title: 'AuthorWars (ISFDb): The Twilight Zone: Deep in the Dark'
+  url: https://authorwars.com/publications/deep-in-the-dark-9719.html
+  note: Read 2026-12-01 for its isbn, pages.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: FantasticFiction
@@ -17,3 +20,5 @@ sources:
   url: https://en.wikipedia.org/wiki/Twilight_Zone_literature
 last_verified: '2026-11-19'
 locked: true
+isbn: '9780743479783'
+pages: 314

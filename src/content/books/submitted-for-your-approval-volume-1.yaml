@@ -11,8 +11,16 @@ relevance: core
 tags:
 - unverified
 sources:
+- title: 'Google Books: Submitted For Your Approval, Volume 1'
+  url: https://books.google.com/books?vid=ISBN9781511574730
+  note: Read 2026-12-01 for its isbn, pages.
+- title: 'rodserlingbooks.com: Submitted For Your Approval, Volume 1'
+  url: http://www.rodserlingbooks.com/signed-books-posters/labxcpufoafwocs37q8lagticx08xb
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 locked: true
 description: A 2015 collection whose listed publisher, Rod Serling Books, and contents could not be verified; Barnes
   & Noble credits Anne Serling. Check before publishing.
+isbn: '9781511574730'
+pages: 316
