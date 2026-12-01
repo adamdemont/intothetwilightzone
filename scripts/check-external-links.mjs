@@ -14,7 +14,7 @@ import { join, relative } from 'node:path';
 
 const dist = process.argv[2] ?? 'dist';
 const reportPath = process.argv[3] ?? 'external-links-report.md';
-const SKIP = /^https?:\/\/((www\.)?intothetwilightzone\.com|[a-z0-9-]+\.intothetwilightzone-preview\.pages\.dev|github\.com\/fortechsupport\/intothetwilightzone)(\/|$)/i;
+const SKIP = /^https?:\/\/((www\.)?intothetwilightzone\.com|[a-z0-9-]+\.intothetwilightzone-preview\.pages\.dev|github\.com\/(adamdemont|fortechsupport)\/intothetwilightzone)(\/|$)/i;
 const UA = 'IntoTheTwilightZone link checker (non-commercial fan site; weekly check for dead links)';
 
 async function htmlFiles(dir) {
