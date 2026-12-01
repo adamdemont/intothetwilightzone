@@ -149,8 +149,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "A Heart at Fire's Center (University of California Press)",
-  "source_url": "https://www.ucpress.edu/books/a-heart-at-fires-center/paper",
+  "source_title": "Open Library: A Heart at Fire's Center: The Life and Music of Bernard Herrmann",
+  "source_url": "https://openlibrary.org/isbn/9780520229396.json",
   "title": "A Heart at Fire's Center: The Life and Music of Bernard Herrmann",
   "subcategory": "Biography and memoir",
   "sort": "heart at fires center the life and music of bernard herrmann"
@@ -353,8 +353,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Kirkus Reviews",
-  "source_url": "https://kirkusreviews.com/book-reviews/anne-serling/as-i-knew-him",
+  "source_title": "Open Library: As I Knew Him: My Dad, Rod Serling",
+  "source_url": "https://openlibrary.org/isbn/9780806536156.json",
   "title": "As I Knew Him: My Dad, Rod Serling",
   "subcategory": "Biography and memoir",
   "sort": "as i knew him my dad rod serling"
@@ -491,14 +491,26 @@
   "subcategory": "Other books",
   "sort": "bc strikes back"
  },
+ "books/becoming-superman-my-journey-from-poverty-to-hollywood": {
+  "connection": "Memoir by a writer for The Twilight Zone (the 1985 series); Tor.com's review says he 'writes for everything from The Twilight Zone to The Real Ghostbusters' and that 'Along the way he meets Rod Serling'.",
+  "tier": "tangential",
+  "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
+  "recommendation": "maybe",
+  "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
+  "source_title": "Tor.com review of Becoming Superman (2019-07-23)",
+  "source_url": "https://tor.com/2019/07/23/book-reviews-becoming-superman-j-michael-straczynski",
+  "title": "Becoming Superman: My Journey from Poverty to Hollywood",
+  "subcategory": "Biography and memoir",
+  "sort": "becoming superman my journey from poverty to hollywood"
+ },
  "books/best-in-hollywood-the-good-the-bad-and-the-beautiful": {
   "connection": "Autobiography of James Best, who appeared in three Twilight Zone episodes including \"The Grave\" and \"Jess-Belle\".",
   "tier": "tangential",
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "books.google.com: Best in Hollywood: The Good, the Bad, and the Beautiful",
-  "source_url": "https://books.google.com/books/about/Best_in_Hollywood.html?hl=en&id=4kk7QAAACAAJ",
+  "source_title": "Google Books: Best in Hollywood: The Good, the Bad, and the Beautiful",
+  "source_url": "https://books.google.com/books?vid=ISBN9781593934606",
   "title": "Best in Hollywood: The Good, the Bad, and the Beautiful",
   "subcategory": "Biography and memoir",
   "sort": "best in hollywood the good the bad and the beautiful"
@@ -509,8 +521,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Kendall Hunt product page",
-  "source_url": "https://he.kendallhunt.com/product/between-light-and-shadow-philosophical-analysis-twilight-zone",
+  "source_title": "Google Books: Between Light and Shadow: A Philosophical Analysis of The Twilight Zone",
+  "source_url": "https://books.google.com/books?vid=ISBN9798385160129",
   "title": "Between Light and Shadow: A Philosophical Analysis of The Twilight Zone",
   "subcategory": "Scholarship and criticism",
   "sort": "between light and shadow a philosophical analysis of the twilight zone"
@@ -521,8 +533,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "ZVAB: bookseller listing (ISBN 9781595712929)",
-  "source_url": "https://www.zvab.com/9781595712929/Beyond-Peyton-Place-Fifty-Years-1595712925/plp",
+  "source_title": "Google Books: Beyond Peyton Place: My Fifty Years on Stage, Screen, and Television",
+  "source_url": "https://books.google.com/books?vid=ISBN9781595712929",
   "title": "Beyond Peyton Place: My Fifty Years on Stage, Screen, and Television",
   "subcategory": "Biography and memoir",
   "sort": "beyond peyton place my fifty years on stage screen and television"
@@ -557,8 +569,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "books.google.com: Bill Idelson's Writing Class",
-  "source_url": "https://books.google.com/books/about/Bill_Idelson_s_Writing_Class.html?id=t0l2PQAACAAJ",
+  "source_title": "BearManor Media: Bill Idelson's Writing Class",
+  "source_url": "https://www.bearmanormedia.com/products/bill-idelsons-writing-class-a-scriptwriting-curriculum-by-bill-idelson",
   "title": "Bill Idelson's Writing Class",
   "subcategory": "Guides and reference",
   "sort": "bill idelsons writing class"
@@ -677,8 +689,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "vpl.bibliocommons.com: Cloris: My Autobiography",
-  "source_url": "https://vpl.bibliocommons.com/v2/record/S38C1968323",
+  "source_title": "Open Library: Cloris: My Autobiography",
+  "source_url": "https://openlibrary.org/books/OL24573419M",
   "title": "Cloris: My Autobiography",
   "subcategory": "Biography and memoir",
   "sort": "cloris my autobiography"
@@ -737,8 +749,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "books.google.com: Did You Grow Up With Me, Too? The Autobiography of June Foray",
-  "source_url": "https://books.google.com/books?id=k0qqCgAAQBAJ",
+  "source_title": "Google Books: Did You Grow Up With Me, Too? The Autobiography of June Foray",
+  "source_url": "https://books.google.com/books?vid=ISBN1593934610",
   "title": "Did You Grow Up With Me, Too? The Autobiography of June Foray",
   "subcategory": "Biography and memoir",
   "sort": "did you grow up with me too the autobiography of june foray"
@@ -749,8 +761,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "ECW Press product page",
-  "source_url": "https://ecwpress.com/products/dimensions-behind-the-twilight-zone",
+  "source_title": "Google Books: Dimensions Behind the Twilight Zone: A Backstage Tribute to Television's Groundbreaking Series",
+  "source_url": "https://books.google.com/books?vid=ISBN9781550227444",
   "title": "Dimensions Behind the Twilight Zone: A Backstage Tribute to Television's Groundbreaking Series",
   "subcategory": "Art and puzzle books",
   "sort": "dimensions behind the twilight zone a backstage tribute to televisions groundbreaking series"
@@ -761,8 +773,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "bearmanormedia.com: Directing Television",
-  "source_url": "https://www.bearmanormedia.com/products/before-i-forget-directing-television-1948-1988-audio-book-by-james-sheldon-read-by-the-author",
+  "source_title": "Google Books: Directing Television",
+  "source_url": "https://books.google.com/books?vid=ISBN1593936397",
   "title": "Directing Television",
   "subcategory": "Biography and memoir",
   "sort": "directing television"
@@ -785,8 +797,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Earl Hamner: From Walton's Mountain to Tomorrow (Past Forward)",
-  "source_url": "https://pastforward.org/products/earl-hamner-from-waltons-mountain-to-tomorrow-9781581824551",
+  "source_title": "Google Books: Earl Hamner: From Walton's Mountain to Tomorrow",
+  "source_url": "https://books.google.com/books?vid=ISBN9781581824551",
   "title": "Earl Hamner: From Walton's Mountain to Tomorrow",
   "subcategory": "Biography and memoir",
   "sort": "earl hamner from waltons mountain to tomorrow"
@@ -809,8 +821,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "us.macmillan.com: Everything I Need to Know I Learned in the Twilight Zone",
-  "source_url": "https://us.macmillan.com/books/9781250082374",
+  "source_title": "Google Books: Everything I Need to Know I Learned in the Twilight Zone",
+  "source_url": "https://books.google.com/books?vid=ISBN9781250082374",
   "title": "Everything I Need to Know I Learned in the Twilight Zone",
   "subcategory": "Other books",
   "sort": "everything i need to know i learned in the twilight zone"
@@ -845,8 +857,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "The Twilight Zone (1959 TV series, season 2) - Wikipedia",
-  "source_url": "https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_2)",
+  "source_title": "lib.ecu.edu: Famous Ghost Stories",
+  "source_url": "https://lib.ecu.edu/catalog-preview/catalog/325575",
   "title": "Famous Ghost Stories",
   "subcategory": "Other books",
   "sort": "famous ghost stories"
@@ -869,8 +881,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Barnes & Noble listing (Steven Chain)",
-  "source_url": "https://www.barnesandnoble.com/w/fly-by-night-steven-chain/1138867329",
+  "source_title": "Google Books: Fly By Night: The Secret Story of Steven Spielberg, Warner Bros, and the Twilight Zone Deaths",
+  "source_url": "https://books.google.com/books?vid=ISBN9781634243643",
   "title": "Fly By Night: The Secret Story of Steven Spielberg, Warner Bros, and the Twilight Zone Deaths",
   "subcategory": "Other books",
   "sort": "fly by night the secret story of steven spielberg warner bros and the twilight zone deaths"
@@ -946,6 +958,18 @@
   "title": "Georges Run: A Writers Journey through the Twilight Zone",
   "subcategory": "Graphic novels",
   "sort": "georges run a writers journey through the twilight zone"
+ },
+ "books/god-death-heaven-hell-in-the-twilight-zone": {
+  "connection": "A book wholly about The Twilight Zone (its treatment of God, death, heaven and hell), announced by the Rod Serling Memorial Foundation.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core book: a complete record of the franchise should have it.",
+  "source_title": "God, Death, Heaven & Hell in the Twilight Zone (Rod Serling Memorial Foundation, post dated 2021-08-08)",
+  "source_url": "https://rodserling.com/god-death-heaven-hell-in-the-twilight-zone/",
+  "title": "God, Death, Heaven & Hell in the Twilight Zone",
+  "subcategory": "Other books",
+  "sort": "god death heaven  hell in the twilight zone"
  },
  "books/god-in-the-twilight-zone-spiritual-lessons-from-the-fifth-dimension": {
   "connection": "Short Christian devotional reading of the original series that examines ten episodes with religious or biblical themes and draws ethical lessons from them.",
@@ -1097,8 +1121,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "maybe",
   "reason": "Print research flag: Author field split wrongly ('Jean-Marc' and 'Randy Lofficier'); should be Jean-Marc Lofficier and Randy Lofficier. The first edition is Virgin 1995; iUniverse is the 2003 reissue.",
-  "source_title": "Lofficier.com book page",
-  "source_url": "https://www.lofficier.com/twilight.htm",
+  "source_title": "Google Books: Into the Twilight Zone: The Rod Serling Programme Guide",
+  "source_url": "https://books.google.com/books?vid=ISBN0863698441",
   "title": "Into the Twilight Zone: The Rod Serling Programme Guide",
   "subcategory": "Guides and reference",
   "sort": "into the twilight zone the rod serling programme guide"
@@ -1133,8 +1157,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "books.google.com: I've Met All My Heroes from A to Z",
-  "source_url": "https://books.google.com/books?id=ILYqCgAAQBAJ",
+  "source_title": "Google Books: I've Met All My Heroes from A to Z",
+  "source_url": "https://books.google.com/books?vid=ISBN1593935102",
   "title": "I've Met All My Heroes from A to Z",
   "subcategory": "Biography and memoir",
   "sort": "ive met all my heroes from a to z"
@@ -1145,8 +1169,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Twilight Zone: The Movie - Wikipedia (references)",
-  "source_url": "https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie",
+  "source_title": "Google Books: John Landis",
+  "source_url": "https://books.google.com/books?vid=ISBN9781595820419",
   "title": "John Landis",
   "subcategory": "Biography and memoir",
   "sort": "john landis"
@@ -1325,8 +1349,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Publishers Weekly listing",
-  "source_url": "https://www.publishersweekly.com/9780813197845",
+  "source_title": "Google Books: Monsters on Maple Street: The Twilight Zone and the Postwar American Dream",
+  "source_url": "https://books.google.com/books?vid=ISBN9780813197845",
   "title": "Monsters on Maple Street: The Twilight Zone and the Postwar American Dream",
   "subcategory": "Scholarship and criticism",
   "sort": "monsters on maple street the twilight zone and the postwar american dream"
@@ -1433,8 +1457,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Bunshun book page",
-  "source_url": "https://books.bunshun.jp/ud/book/num/9784167309350",
+  "source_title": "Google Books: ミステリーゾーン (Mysterī Zōn) 4",
+  "source_url": "https://books.google.com/books?vid=ISBN9784167309350",
   "title": "ミステリーゾーン (Mysterī Zōn) 4",
   "subcategory": "Story anthologies",
   "sort": "myster zn 000004"
@@ -1469,8 +1493,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Night Gallery (Readings)",
-  "source_url": "https://readings.com.au/product/9781945604683/night-gallery--scott-v-palmer--2018--9781945604683",
+  "source_title": "Google Books: Night Gallery: The Series",
+  "source_url": "https://books.google.com/books?vid=ISBN9781945604683",
   "title": "Night Gallery: The Series",
   "subcategory": "Rod Serling and Night Gallery",
   "sort": "night gallery the series"
@@ -1517,8 +1541,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "bearmanormedia.com: No Retakes!",
-  "source_url": "https://www.bearmanormedia.com/products/no-retakes-actors-actresses-remember-the-era-of-live-television-by-sandra-grabman-and-wright-king",
+  "source_title": "Google Books: No Retakes!",
+  "source_url": "https://books.google.com/books?vid=ISBN1593931476",
   "title": "No Retakes!",
   "subcategory": "Biography and memoir",
   "sort": "no retakes"
@@ -1553,8 +1577,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "Open Library: Once Around the Bloch: An Unauthorized Autobiography (all editions)",
-  "source_url": "https://openlibrary.org/works/OL6395588W",
+  "source_title": "Google Books: Once Around the Bloch: An Unauthorized Autobiography",
+  "source_url": "https://books.google.com/books?vid=ISBN0312853734",
   "title": "Once Around the Bloch: An Unauthorized Autobiography",
   "subcategory": "Biography and memoir",
   "sort": "once around the bloch an unauthorized autobiography"
@@ -1685,8 +1709,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "books.google.de: Pulling Faces, Making Noises: A Life on Stage, Screen & Radio",
-  "source_url": "https://books.google.de/books?id=H0IHB3v9QD4C",
+  "source_title": "Google Books: Pulling Faces, Making Noises: A Life on Stage, Screen & Radio",
+  "source_url": "https://books.google.com/books?vid=ISBN0595321690",
   "title": "Pulling Faces, Making Noises: A Life on Stage, Screen & Radio",
   "subcategory": "Biography and memoir",
   "sort": "pulling faces making noises a life on stage screen  radio"
@@ -1697,8 +1721,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "maybe",
   "reason": "Print research flag: Probably self-published fan fiction; editor to decide.",
-  "source_title": "Rod Serling Memorial Foundation: Exploring a Child's Twilight Zone",
-  "source_url": "https://rodserling.com/exploring-a-childs-twilight-zone/",
+  "source_title": "Google Books: Reimagining The Twilight Zone: A Young Fan’s Stories",
+  "source_url": "https://books.google.com/books?vid=ISBN057896239X",
   "title": "Reimagining The Twilight Zone: A Young Fan’s Stories",
   "subcategory": "Story anthologies",
   "sort": "reimagining the twilight zone a young fans stories"
@@ -1733,8 +1757,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "mcfarlandbooks.com: Richard Matheson on Screen: A History of the Filmed Works",
-  "source_url": "https://mcfarlandbooks.com/?p=13978",
+  "source_title": "Google Books: Richard Matheson on Screen: A History of the Filmed Works",
+  "source_url": "https://books.google.com/books?vid=ISBN9780786442164",
   "title": "Richard Matheson on Screen: A History of the Filmed Works",
   "subcategory": "Guides and reference",
   "sort": "richard matheson on screen a history of the filmed works"
@@ -1805,8 +1829,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "libcat.scu.edu: Rod Serling: His Life, Work, and Imagination",
-  "source_url": "https://libcat.scu.edu/Record/b3203769",
+  "source_title": "Google Books: Rod Serling: His Life, Work, and Imagination",
+  "source_url": "https://books.google.com/books?vid=ISBN9781496817501",
   "title": "Rod Serling: His Life, Work, and Imagination",
   "subcategory": "Biography and memoir",
   "sort": "rod serling his life work and imagination"
@@ -1853,8 +1877,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "openlibrary.org: Rod Serling's Night Gallery 2",
-  "source_url": "https://openlibrary.org/works/OL31337003W/editions.json",
+  "source_title": "Open Library: Rod Serling's Night Gallery 2 (Bantam, 1972)",
+  "source_url": "https://openlibrary.org/books/OL5289166M",
   "title": "Rod Serling's Night Gallery 2",
   "subcategory": "Rod Serling and Night Gallery",
   "sort": "rod serlings night gallery 000002"
@@ -1865,8 +1889,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Night Gallery (the authors’ site): The Books",
-  "source_url": "https://www.nightgallery.net/books",
+  "source_title": "Google Books: Rod Serling's Night Gallery: An After-Hours Tour",
+  "source_url": "https://books.google.com/books?vid=ISBN0815605358",
   "title": "Rod Serling's Night Gallery: An After-Hours Tour",
   "subcategory": "Guides and reference",
   "sort": "rod serlings night gallery an afterhours tour"
@@ -1901,8 +1925,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Rod Serling's Night Gallery: The Art of Darkness (Kitley's Krypt)",
-  "source_url": "https://kitleyskrypt.com/2020/08/26/rod-serlings-night-gallery-the-art-of-darkness",
+  "source_title": "Google Books: Rod Serling's Night Gallery: The Art of Darkness",
+  "source_url": "https://books.google.com/books?vid=ISBN9780983917588",
   "title": "Rod Serling's Night Gallery: The Art of Darkness",
   "subcategory": "Art and puzzle books",
   "sort": "rod serlings night gallery the art of darkness"
@@ -1973,8 +1997,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "oldies.com: Rod Taylor: An Aussie in Hollywood",
-  "source_url": "https://www.oldies.com/product-view/BK3516.html",
+  "source_title": "Google Books: Rod Taylor: An Aussie in Hollywood",
+  "source_url": "https://books.google.com/books?vid=ISBN9781593935115",
   "title": "Rod Taylor: An Aussie in Hollywood",
   "subcategory": "Biography and memoir",
   "sort": "rod taylor an aussie in hollywood"
@@ -2069,8 +2093,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Kirkus Reviews",
-  "source_url": "https://www.kirkusreviews.com/book-reviews/gordon-f-sander-2/serling-the-rise-and-twilight-of-televisions-la/",
+  "source_title": "Google Books: Serling: The Rise and Twilight of Television's Last Angry Man",
+  "source_url": "https://books.google.com/books?vid=ISBN9780525935506",
   "title": "Serling: The Rise and Twilight of Television's Last Angry Man",
   "subcategory": "Biography and memoir",
   "sort": "serling the rise and twilight of televisions last angry man"
@@ -2177,8 +2201,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Texas A&M library record",
-  "source_url": "https://libcat.library.tamu.edu/Record/in00002641721/TOC",
+  "source_title": "Google Books: Spaceships and Politics: The Political Theory of Rod Serling",
+  "source_url": "https://books.google.com/books?vid=ISBN9780739120453",
   "title": "Spaceships and Politics: The Political Theory of Rod Serling",
   "subcategory": "Scholarship and criticism",
   "sort": "spaceships and politics the political theory of rod serling"
@@ -2255,14 +2279,26 @@
   "subcategory": "Story anthologies",
   "sort": "stories from the twilight zone"
  },
+ "books/strange-tv-innovative-television-series-from-the-twilight-zone-to-the-x-files": {
+  "connection": "Academic study of innovative TV that treats The Twilight Zone (1959) as one of its key examples alongside The Prisoner, Twin Peaks and The X-Files; Newswise's release describes its reading of the episode 'The Lonely'.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Strange TV (Perlego listing)",
+  "source_url": "https://www.perlego.com/book/4606944/strange-tv-innovative-television-series-from-the-twilight-zone-to-the-xfiles-pdf",
+  "title": "Strange TV: Innovative Television Series from The Twilight Zone to The X-Files",
+  "subcategory": "Scholarship and criticism",
+  "sort": "strange tv innovative television series from the twilight zone to the xfiles"
+ },
  "books/submitted-for-your-approval-volume-1": {
   "connection": "A 2015 collection whose listed publisher, Rod Serling Books, and contents could not be verified; Barnes & Noble credits Anne Serling.",
   "tier": "core",
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "maybe",
   "reason": "Print research flag: Publisher 'Rod Serling Books' and contents not verified; B&N credits Anne Serling. Check before publishing.",
-  "source_title": "rodserlingbooks.com: Submitted For Your Approval, Volume 1",
-  "source_url": "http://www.rodserlingbooks.com/signed-books-posters/labxcpufoafwocs37q8lagticx08xb",
+  "source_title": "Google Books: Submitted For Your Approval, Volume 1",
+  "source_url": "https://books.google.com/books?vid=ISBN9781511574730",
   "title": "Submitted For Your Approval, Volume 1",
   "subcategory": "Story anthologies",
   "sort": "submitted for your approval volume 000001"
@@ -2297,8 +2333,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Terror Television (McFarland)",
-  "source_url": "https://mcfarlandbooks.com/product/terror-television/",
+  "source_title": "McFarland: Terror Television: American Series, 1970-1999",
+  "source_url": "https://mcfarlandbooks.com/?p=18491",
   "title": "Terror Television: American Series, 1970-1999",
   "subcategory": "Guides and reference",
   "sort": "terror television american series 001970001999"
@@ -2381,8 +2417,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "netgalley.com: The Binge Watcher's Guide to The Twilight Zone: An Unofficial Journey",
-  "source_url": "https://www.netgalley.com/catalog/book/224539",
+  "source_title": "Google Books: The Binge Watcher's Guide to The Twilight Zone: An Unofficial Journey",
+  "source_url": "https://books.google.com/books?vid=ISBN9781626015838",
   "title": "The Binge Watcher's Guide to The Twilight Zone: An Unofficial Journey",
   "subcategory": "Guides and reference",
   "sort": "binge watchers guide to the twilight zone an unofficial journey"
@@ -2429,8 +2465,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "The Chai-Light Zone (Gettysburg College Cupola)",
-  "source_url": "https://cupola.gettysburg.edu/books/203",
+  "source_title": "Google Books: The Chai-Light Zone: Rod Serling, Secular Jew",
+  "source_url": "https://books.google.com/books?vid=ISBN9798385211937",
   "title": "The Chai-Light Zone: Rod Serling, Secular Jew",
   "subcategory": "Scholarship and criticism",
   "sort": "chailight zone rod serling secular jew"
@@ -2543,14 +2579,26 @@
   "subcategory": "Rod Serling and Night Gallery",
   "sort": "doll"
  },
+ "books/the-essential-science-fiction-television-reader": {
+  "connection": "Essay collection with a chapter 'Anthology Drama: Mapping The Twilight Zone's Cultural and Mythological Terrain' (pp. 111-126).",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "The Essential Science Fiction Television Reader (Project MUSE)",
+  "source_url": "https://muse.jhu.edu/book/3715",
+  "title": "The Essential Science Fiction Television Reader",
+  "subcategory": "Scholarship and criticism",
+  "sort": "essential science fiction television reader"
+ },
  "books/the-five-themes-of-the-twilight-zone": {
   "connection": "Arlen Schumer's book, developed from his multimedia lecture, sorting the original series into five recurring themes and illustrated with frame grabs.",
   "tier": "core",
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Den of Geek Link Tank",
-  "source_url": "https://www.denofgeek.com/culture/link-tank-the-five-themes-of-the-twilight-zone",
+  "source_title": "Google Books: The Five Themes of the Twilight Zone",
+  "source_url": "https://books.google.com/books?vid=ISBN9798887714530",
   "title": "The Five Themes of the Twilight Zone",
   "subcategory": "Guides and reference",
   "sort": "five themes of the twilight zone"
@@ -2609,8 +2657,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "maybe",
   "reason": "Print research flag: Only partly about The Twilight Zone. Publisher and date are from memory; no source opened.",
-  "source_title": "books.google.com: The Gospel According to Science Fiction: From The Twilight Zone to The Final Frontier",
-  "source_url": "https://books.google.com/books/about/The_Gospel_According_to_Science_Fiction.html?id=shHxWHqkG5IC",
+  "source_title": "Open Library: The Gospel According to Science Fiction: From The Twilight Zone to The Final Frontier",
+  "source_url": "https://openlibrary.org/isbn/9780664229016",
   "title": "The Gospel According to Science Fiction: From The Twilight Zone to The Final Frontier",
   "subcategory": "Scholarship and criticism",
   "sort": "gospel according to science fiction from the twilight zone to the final frontier"
@@ -2705,8 +2753,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "McFarland product page",
-  "source_url": "https://mcfarlandbooks.com/?p=212459",
+  "source_title": "Google Books: The Many Lives of The Twilight Zone: Essays on the Television and Film Franchise",
+  "source_url": "https://books.google.com/books?vid=ISBN9781476681016",
   "title": "The Many Lives of The Twilight Zone: Essays on the Television and Film Franchise",
   "subcategory": "Scholarship and criticism",
   "sort": "many lives of the twilight zone essays on the television and film franchise"
@@ -2813,8 +2861,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "The Richard Matheson Companion (Gauntlet Press)",
-  "source_url": "https://www.gauntletpress.com/?p=835",
+  "source_title": "Google Books: The Richard Matheson Companion",
+  "source_url": "https://books.google.com/books?vid=ISBN9781887368964",
   "title": "The Richard Matheson Companion",
   "subcategory": "Guides and reference",
   "sort": "richard matheson companion"
@@ -2945,8 +2993,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Books On Twilight Zone or By Twilight Zone-linked People (Twilight Zone Museum)",
-  "source_url": "https://web.archive.org/web/20240729225824/https://twilightzonemuseum.com/media/books/index.php",
+  "source_title": "Google Books: The Truth Is Out There: Christian Faith and the Classics of TV Science Fiction",
+  "source_url": "https://books.google.com/books?vid=ISBN9781587431265",
   "title": "The Truth Is Out There: Christian Faith and the Classics of TV Science Fiction",
   "subcategory": "Scholarship and criticism",
   "sort": "truth is out there christian faith and the classics of tv science fiction"
@@ -2981,8 +3029,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Tattered Cover listing",
-  "source_url": "https://www.tatteredcover.com/products/9798988609247",
+  "source_title": "Google Books: The Twilight Rounds: Rod Serling Explores the Dark Side of Boxing",
+  "source_url": "https://books.google.com/books?vid=ISBN9798988609247",
   "title": "The Twilight Rounds: Rod Serling Explores the Dark Side of Boxing",
   "subcategory": "Scholarship and criticism",
   "sort": "twilight rounds rod serling explores the dark side of boxing"
@@ -3017,8 +3065,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "FantasticFiction: A Gathering of Shadows",
-  "source_url": "https://www.fantasticfiction.com/d/russell-davis/gathering-of-shadows.htm",
+  "source_title": "Google Books: The Twilight Zone, Book 2: A Gathering of Shadows",
+  "source_url": "https://books.google.com/books?vid=ISBN0743474716",
   "title": "The Twilight Zone, Book 2: A Gathering of Shadows",
   "subcategory": "Novels",
   "sort": "twilight zone book 000002 a gathering of shadows"
@@ -3029,8 +3077,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "books.google.com: The Twilight Zone: Burned / One Night at Mercy",
-  "source_url": "https://books.google.com/books/about/Twilight_Zone.html?id=ab-DOQAACAAJ",
+  "source_title": "AuthorWars (ISFDb): The Twilight Zone: Burned / One Night at Mercy",
+  "source_url": "https://authorwars.com/publications/burned--one-night-at-mercy-71400.html",
   "title": "The Twilight Zone: Burned / One Night at Mercy",
   "subcategory": "Novelizations",
   "sort": "twilight zone burned  one night at mercy"
@@ -3041,8 +3089,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "books.google.com: The Twilight Zone: Chosen / The Placebo Effect",
-  "source_url": "https://books.google.com/books/about/Twilight_Zone.html?id=xmAEAAAACAAJ",
+  "source_title": "AuthorWars (ISFDb): The Twilight Zone: Chosen / The Placebo Effect",
+  "source_url": "https://authorwars.com/books/titles/157908/twilight-zone-4--chosen--the-placebo-effect",
   "title": "The Twilight Zone: Chosen / The Placebo Effect",
   "subcategory": "Novelizations",
   "sort": "twilight zone chosen  the placebo effect"
@@ -3101,8 +3149,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "FantasticFiction",
-  "source_url": "https://www.fantasticfiction.com/h/john-helfers/deep-in-dark.htm",
+  "source_title": "AuthorWars (ISFDb): The Twilight Zone: Deep in the Dark",
+  "source_url": "https://authorwars.com/publications/deep-in-the-dark-9719.html",
   "title": "The Twilight Zone: Deep in the Dark",
   "subcategory": "Novels",
   "sort": "twilight zone deep in the dark"
@@ -3161,8 +3209,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "maybe",
   "reason": "Print research flag: Small-press/self-published novelty; editor to decide.",
-  "source_title": "jobberhouse.com: The Twilight Zone Haiku",
-  "source_url": "https://www.jobberhouse.com/books/twilight-zone-haiku/",
+  "source_title": "Google Books: The Twilight Zone Haiku",
+  "source_url": "https://books.google.com/books?vid=ISBN9798988609209",
   "title": "The Twilight Zone Haiku",
   "subcategory": "Other books",
   "sort": "twilight zone haiku"
@@ -3185,8 +3233,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "books.google.com: The Twilight Zone: Memphis / The Pool Guy",
-  "source_url": "https://books.google.com/books/about/The_Twilight_Zone_1.html?id=KPSsqIgtzIAC",
+  "source_title": "AuthorWars (ISFDb): The Twilight Zone: Memphis / The Pool Guy",
+  "source_url": "https://authorwars.com/publications/the-pool-guy--memphis-62476.html",
   "title": "The Twilight Zone: Memphis / The Pool Guy",
   "subcategory": "Novelizations",
   "sort": "twilight zone memphis  the pool guy"
@@ -3197,8 +3245,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "maybe",
   "reason": "Print research flag: Author credit wrong: the playwright is Anne Washburn; Serling, Beaumont and Matheson are the writers of the source episodes.",
-  "source_title": "Texas A&M library record",
-  "source_url": "https://libcat.library.tamu.edu/Record/in00004005505/Description",
+  "source_title": "Google Books: The Twilight Zone (Oberon Modern Plays)",
+  "source_url": "https://books.google.com/books?vid=ISBN9781786824004",
   "title": "The Twilight Zone (Oberon Modern Plays)",
   "subcategory": "Scripts and teleplays",
   "sort": "twilight zone oberon modern plays"
@@ -3329,8 +3377,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "Wikipedia: Twilight Zone literature",
-  "source_url": "https://en.wikipedia.org/wiki/Twilight_Zone_literature",
+  "source_title": "AuthorWars (ISFDb): The Twilight Zone: Sunrise / Into the Light",
+  "source_url": "https://authorwars.com/publications/sunrise--into-the-light-63942.html",
   "title": "The Twilight Zone: Sunrise / Into the Light",
   "subcategory": "Novelizations",
   "sort": "twilight zone sunrise  into the light"
@@ -3341,8 +3389,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "maybe",
   "reason": "Print research flag: Self-published; editor to decide.",
-  "source_title": "books.google.com: The Twilight Zone - The Complete Episode Guide",
-  "source_url": "https://books.google.com/books/about/The_Twilight_Zone_The_Complete_Episode_G.html?id=vHlpEAAAQBAJ",
+  "source_title": "Google Books: The Twilight Zone - The Complete Episode Guide",
+  "source_url": "https://books.google.com/books?vid=ISBN9783754949887",
   "title": "The Twilight Zone - The Complete Episode Guide",
   "subcategory": "Guides and reference",
   "sort": "twilight zone  the complete episode guide"
@@ -3401,8 +3449,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "SFRA Review",
-  "source_url": "https://sfrareview.org/2021/02/06/review-of-the-twilight-zone/",
+  "source_title": "Google Books: The Twilight Zone (TV Milestones)",
+  "source_url": "https://books.google.com/books?vid=ISBN9780814345788",
   "title": "The Twilight Zone (TV Milestones)",
   "subcategory": "Scholarship and criticism",
   "sort": "twilight zone tv milestones"
@@ -3425,8 +3473,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "books.google.com: The Twilight Zone: Unlocking the Door to a Television Classic",
-  "source_url": "https://books.google.com/books?id=qTCeDwAAQBAJ",
+  "source_title": "Google Books: The Twilight Zone: Unlocking the Door to a Television Classic",
+  "source_url": "https://books.google.com/books?vid=ISBN9780970331090",
   "title": "The Twilight Zone: Unlocking the Door to a Television Classic",
   "subcategory": "Guides and reference",
   "sort": "twilight zone unlocking the door to a television classic"
@@ -3437,8 +3485,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "SF Encyclopedia: Twilight Zone, The",
-  "source_url": "https://sf-encyclopedia.com/entry/twilight_zone_the",
+  "source_title": "AuthorWars (ISFDb): The Twilight Zone: Upgrade / Sensuous Cindy",
+  "source_url": "https://authorwars.com/publications/upgrade--sensuous-cindy-272415.html",
   "title": "The Twilight Zone: Upgrade / Sensuous Cindy",
   "subcategory": "Novelizations",
   "sort": "twilight zone upgrade  sensuous cindy"
@@ -3497,8 +3545,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "bpl.bibliocommons.com: The Work of Charles Beaumont: An Annotated Bibliography & Guide",
-  "source_url": "https://bpl.bibliocommons.com/v2/record/S75C2487436",
+  "source_title": "AuthorWars (ISFDb): The Work of Charles Beaumont: An Annotated Bibliography & Guide",
+  "source_url": "https://authorwars.com/publications/the-work-of-charles-beaumont-an-annotated-bibliography-312556.html",
   "title": "The Work of Charles Beaumont: An Annotated Bibliography & Guide",
   "subcategory": "Guides and reference",
   "sort": "work of charles beaumont an annotated bibliography  guide"
@@ -3569,8 +3617,8 @@
   "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
   "recommendation": "include",
   "reason": "Core book: a complete record of the franchise should have it.",
-  "source_title": "BearManor Media softcover page",
-  "source_url": "https://www.bearmanormedia.com/products/trivia-from-the-twilight-zone-softcover-edition-by-bill-devoe",
+  "source_title": "Google Books: Trivia from the Twilight Zone",
+  "source_url": "https://books.google.com/books?vid=ISBN1593931360",
   "title": "Trivia from the Twilight Zone",
   "subcategory": "Art and puzzle books",
   "sort": "trivia from the twilight zone"
@@ -3701,8 +3749,8 @@
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "Open Library: Up Till Now: The Autobiography (all editions)",
-  "source_url": "https://openlibrary.org/works/OL116036W",
+  "source_title": "Open Library: Up Till Now: The Autobiography",
+  "source_url": "https://openlibrary.org/isbn/9780312372651",
   "title": "Up Till Now: The Autobiography",
   "subcategory": "Biography and memoir",
   "sort": "up till now the autobiography"
@@ -46476,7 +46524,7 @@
   "sort": "brad davis"
  },
  "people/brad-turner": {
-  "connection": "Brad Turner directed 1 episode of the 1985 series (“Acts of Terror”); directed 4 episodes of the 2002 series (including “The Pool Guy” and “Azoth the Avenger Is a Friend of Mine”).",
+  "connection": "Brad Turner directed 1 episode of the 1985 series (“Acts of Terror”); directed 4 episodes of the 2002 series (including “Azoth the Avenger Is a Friend of Mine” and “The Pool Guy”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -47196,7 +47244,7 @@
   "sort": "cesare danova"
  },
  "people/charles-aidman": {
-  "connection": "Charles Aidman acted in 2 episodes of the 1959 series (“And When the Sky Was Opened” and “Little Girl Lost”); narrated 80 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”).",
+  "connection": "Charles Aidman acted in 2 episodes of the 1959 series (“And When the Sky Was Opened” and “Little Girl Lost”); narrated 80 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -49920,7 +49968,7 @@
   "sort": "elsa lanchester"
  },
  "people/emily-c-chang": {
-  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
+  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -50256,7 +50304,7 @@
   "sort": "fielder cook"
  },
  "people/forest-whitaker": {
-  "connection": "Forest Whitaker narrated 43 episodes of the 2002 series (including “Evergreen” and “One Night at Mercy”).",
+  "connection": "Forest Whitaker narrated 43 episodes of the 2002 series (including “One Night at Mercy” and “Evergreen”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -53556,7 +53604,7 @@
   "sort": "jean carson"
  },
  "people/jean-de-segonzac": {
-  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Night Route” and “Cradle of Darkness”).",
+  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Cradle of Darkness” and “Night Route”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -60288,7 +60336,7 @@
   "sort": "paul le mat"
  },
  "people/paul-lynch": {
-  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “A Message from Charity” and “Examination Day”).",
+  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “Examination Day” and “A Message from Charity”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -62976,7 +63024,7 @@
   "sort": "sandy martin"
  },
  "people/sara-amini": {
-  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
+  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -65484,7 +65532,7 @@
   "sort": "werner klemperer"
  },
  "people/wes-craven": {
-  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
+  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",

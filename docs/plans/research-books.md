@@ -159,6 +159,11 @@ and Anne Serling's books are described with care and in our own words.
 - *Directing Television* appears on BearManor's page as *Before I Forget: Directing Television, 1948-1988*; *Everything
   I Need to Know...* now appears as *Lessons from the Twilight Zone*. Renaming changes record ids, so it waits for the
   next Books pass with the decision keys carried over.
-- Leads not yet read: Phillips and Garcia's *Science Fiction Television Series 1959-1989*, Booker's *Strange TV*, a
-  third Heyne volume, the O'Connor and Clevenger book the Foundation lists as "coming", Burgess Meredith's and J.
-  Michael Straczynski's memoirs. The shared reading budget ran out ten times during step 2.
+- Leads read 2026-12-01: added *Strange TV*, *The Essential Science Fiction Television Reader*, *Becoming Superman*
+  (tangential) and the announced *God, Death, Heaven & Hell in the Twilight Zone*, all hidden until Adam approves.
+  Not added because no page shows Twilight Zone content: Phillips and Garcia's *Science Fiction Television Series*
+  (1996), Burgess Meredith's *So Far, So Good*, and Heyne's *Magische Schatten* (credited to Greenberg, Matheson and
+  Waugh, very probably a German *Original Stories*, but no page says so).
+- Seven self-published titles still have no page naming them with their author (coloring books, guides, trivia,
+  *Twists in the Twilight*); searches on 2026-12-01 found no catalogue, platform or publisher page. Under Q6 they are
+  candidates for exclusion if no page turns up.
