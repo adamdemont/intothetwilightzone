@@ -833,6 +833,37 @@
   source_url: https://commons.wikimedia.org/wiki/File:Islington_Almeida_Theatre_2011.jpg
   source_name: Wikimedia Commons
   original_source: Self-photographed
+- id: locations-ambassadors-theatre
+  src: /media/images/locations/ambassadors-theatre.webp
+  small: /media/images/locations/ambassadors-theatre-320.webp
+  width: 640
+  height: 958
+  records:
+    - locations/ambassadors-theatre-twilight-zone-play
+  role: place
+  title: Ambassadors Theatre, West Street, London
+  alt: A narrow London street with the theatre's brick front on the left and its lit blue sign for the Twilight Zone play.
+  date: 2019-03-30
+  creator: N Chadwick
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  source_url: https://commons.wikimedia.org/wiki/File:Ambassadors_Theatre_-_geograph.org.uk_-_6471488.jpg
+  source_name: Wikimedia Commons
+- id: locations-antioch-hall
+  src: /media/images/locations/antioch-hall.webp
+  small: /media/images/locations/antioch-hall-320.webp
+  width: 640
+  height: 480
+  records:
+    - locations/antioch-college-rod-serling-markers
+  role: place
+  title: Antioch Hall, Antioch College, Yellow Springs, Ohio
+  alt: A red-brick hall with pointed towers at each corner, seen across a lawn in evening light.
+  creator: Nyttend
+  license: Public domain
+  license_reason: Public domain (PD-self)
+  source_url: https://commons.wikimedia.org/wiki/File:Antioch_Hall,_Antioch_College.jpg
+  source_name: Wikimedia Commons
 - id: locations-bastion-square-victoria-2019-series
   src: /media/images/locations/bastion-square-victoria-2019-series.webp
   small: /media/images/locations/bastion-square-victoria-2019-series-320.webp
@@ -1026,6 +1057,53 @@
   source_url: https://commons.wikimedia.org/wiki/File%3ADesolation_Canyon_in_Death_Valley_National_Park%2C_California%2C_US.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: locations-downtown-vancouver
+  src: /media/images/locations/downtown-vancouver.webp
+  small: /media/images/locations/downtown-vancouver-320.webp
+  width: 640
+  height: 314
+  records:
+    - locations/downtown-vancouver-ovation
+  role: place
+  title: Downtown Vancouver from the Harbour Centre lookout (2007)
+  alt: Office and apartment towers of downtown Vancouver seen from above, with mountains in the distance.
+  creator: Bobanny
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  source_url: https://commons.wikimedia.org/wiki/File:Vancouver_downtown.jpg
+  source_name: Wikimedia Commons
+- id: locations-downtown-victoria
+  src: /media/images/locations/downtown-victoria.webp
+  small: /media/images/locations/downtown-victoria-320.webp
+  width: 640
+  height: 480
+  records:
+    - locations/downtown-victoria-2019-series
+  role: place
+  title: Downtown Victoria, British Columbia, looking north up Douglas Street
+  alt: A view from high above a wide city street lined with low office buildings and a white tower block.
+  date: 2018-07-24
+  creator: Loneaxiom
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:Victoria_BC_Downtown_skyline.jpg
+  source_name: Wikimedia Commons
+- id: locations-english-bay
+  src: /media/images/locations/english-bay.webp
+  small: /media/images/locations/english-bay-320.webp
+  width: 640
+  height: 427
+  records:
+    - locations/vancouver-2002-series
+  role: place
+  title: English Bay, Vancouver
+  alt: A seaside promenade with benches and a cyclist, looking across English Bay to the mountains.
+  date: 2015-07-01
+  creator: Xicotencatl
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:English_Bay_Vancouver_06.jpg
+  source_name: Wikimedia Commons
 - id: locations-fairmont-empress-victoria-downtime
   src: /media/images/locations/fairmont-empress-victoria-downtime.webp
   small: /media/images/locations/fairmont-empress-victoria-downtime-320.webp
@@ -1043,6 +1121,21 @@
   source_url: https://commons.wikimedia.org/wiki/File%3A2012-07-13_Fairmont_Empress.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: locations-false-creek
+  src: /media/images/locations/false-creek.webp
+  small: /media/images/locations/false-creek-320.webp
+  width: 640
+  height: 315
+  records:
+    - locations/vancouver-2019-series
+  role: place
+  title: False Creek, Vancouver (2017)
+  alt: Apartment towers and the silver dome of Science World across the water of False Creek at sunset.
+  creator: Ulises Pena
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  source_url: https://commons.wikimedia.org/wiki/File:My_Vancouver_(231605411).jpeg
+  source_name: Wikimedia Commons
 - id: locations-fords-theatre-back-there
   src: /media/images/locations/fords-theatre-back-there.webp
   small: /media/images/locations/fords-theatre-back-there-320.webp
@@ -1109,6 +1202,22 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AGastown_Water_Street_201807.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: locations-leyte-landing-1944
+  src: /media/images/locations/leyte-landing-1944.webp
+  small: /media/images/locations/leyte-landing-1944-320.webp
+  width: 640
+  height: 480
+  records:
+    - locations/leyte-philippines-serling-wwii
+  role: place
+  title: General MacArthur wades ashore at Leyte at the start of the 1944 campaign (U.S. Army Signal Corps)
+  alt: Uniformed officers wading through knee-deep surf toward the camera, a landing craft behind them.
+  date: 1944-10-20
+  creator: Gaetano Faillace, U.S. Army Signal Corps
+  license: Public domain
+  license_reason: Public domain (PD US Army; Featured photographs in the public domain)
+  source_url: https://commons.wikimedia.org/wiki/File:Douglas_MacArthur_lands_Leyte1.jpg
+  source_name: Wikimedia Commons
 - id: locations-mgm-lot-1-culver-city-stages
   src: /media/images/locations/mgm-lot-1-culver-city-stages.webp
   small: /media/images/locations/mgm-lot-1-culver-city-stages-320.webp
@@ -1351,6 +1460,21 @@
   source_url: https://commons.wikimedia.org/wiki/File%3ACornell_-_Sage_Chapel_01.jpg
   source_name: Wikimedia Commons
   original_source: Digital scan of postcard
+- id: locations-steveston-fishermans-wharf
+  src: /media/images/locations/steveston-fishermans-wharf.webp
+  small: /media/images/locations/steveston-fishermans-wharf-320.webp
+  width: 640
+  height: 480
+  records:
+    - locations/steveston-richmond-not-all-men
+  role: place
+  title: Steveston Fisherman's Wharf, Richmond, British Columbia
+  alt: Fishing boats moored along a wooden dock with stalls and shoppers, masts against a cloudy sky.
+  creator: SpiderRider3
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  source_url: https://commons.wikimedia.org/wiki/File:Steveston_Fisherman%27s_Wharf_-_panoramio.jpg
+  source_name: Wikimedia Commons
 - id: locations-suny-broome-community-college
   src: /media/images/locations/suny-broome-community-college.webp
   small: /media/images/locations/suny-broome-community-college-320.webp
@@ -1368,6 +1492,38 @@
   source_url: https://commons.wikimedia.org/wiki/File%3ABroome_Community_College_Library_front.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: locations-toronto-skyline
+  src: /media/images/locations/toronto-skyline.webp
+  small: /media/images/locations/toronto-skyline-320.webp
+  width: 640
+  height: 427
+  records:
+    - locations/toronto-1985-series-season-3
+  role: place
+  title: Toronto skyline from the lake
+  alt: The Toronto skyline across the water, the CN Tower on the left of a cluster of glass towers.
+  date: 2023-03-09
+  creator: Fabian Roudra Baroi
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:Toronto_Skyline_March_2023_14.jpg
+  source_name: Wikimedia Commons
+- id: locations-tower-of-terror-dca
+  src: /media/images/locations/tower-of-terror-dca.webp
+  small: /media/images/locations/tower-of-terror-dca-320.webp
+  width: 640
+  height: 480
+  records:
+    - locations/tower-of-terror-disney-california-adventure
+  role: place
+  title: The Twilight Zone Tower of Terror at Disney California Adventure
+  alt: A crowd in front of a tall pale hotel building with Moorish arches and a "Hollywood Tower Hotel" sign, among palm trees.
+  date: 2006-04
+  creator: Themeparkfanatic (English Wikipedia)
+  license: Public domain
+  license_reason: Public domain (PD-user)
+  source_url: https://commons.wikimedia.org/wiki/File:DisneyCaliforniaAdventureTowerOfTerror.JPG
+  source_name: Wikimedia Commons
 - id: locations-tower-of-terror-disneys-hollywood-studios
   src: /media/images/locations/tower-of-terror-disneys-hollywood-studios.webp
   small: /media/images/locations/tower-of-terror-disneys-hollywood-studios-320.webp
@@ -1385,6 +1541,22 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AThe_Twilight_Zone_Tower_of_Terror%2C_2024.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: locations-ucla-aerial-1984
+  src: /media/images/locations/ucla-aerial-1984.webp
+  small: /media/images/locations/ucla-aerial-1984-320.webp
+  width: 640
+  height: 424
+  records:
+    - locations/ucla-campus-serling-talks
+  role: place
+  title: UCLA campus and Westwood from the air
+  alt: A black-and-white aerial view over the UCLA campus buildings and playing fields toward the towers of Westwood.
+  date: 1984-07-08
+  creator: Rick Meyer, Los Angeles Times
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:UCLA_campus_and_Westwood.jpg
+  source_name: Wikimedia Commons
 - id: locations-universal-courthouse-square
   src: /media/images/locations/universal-courthouse-square.webp
   small: /media/images/locations/universal-courthouse-square-320.webp
@@ -1402,6 +1574,22 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AUniversal_Studios%2C_1991%2C_Back_To_The_Future%2C_Courthouse_Square_1.jpg
   source_name: Wikimedia Commons
   original_source: Flickr (stephansanders)
+- id: locations-vancouver-aquarium-1981
+  src: /media/images/locations/vancouver-aquarium-1981.webp
+  small: /media/images/locations/vancouver-aquarium-1981-320.webp
+  width: 640
+  height: 445
+  records:
+    - locations/vancouver-aquarium-2002-series
+  role: place
+  title: Orca show at the Vancouver Aquarium, Stanley Park
+  alt: An orca leaping from a blue pool beside a curved bridge where a trainer stands.
+  date: 1981-05-17
+  creator: SoftwareSimian
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:Orca_(Killer_Whale)_performance_at_Vancouver_Aquarium_(1981-May-17).jpg
+  source_name: Wikimedia Commons
 - id: locations-westport-library
   src: /media/images/locations/westport-library.webp
   small: /media/images/locations/westport-library-320.webp
@@ -1437,6 +1625,22 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AA_view_from_Zabriskie_Point_2019-09-15-1.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: organizations-abc-77-west-66th
+  src: /media/images/organizations/abc-77-west-66th.webp
+  small: /media/images/organizations/abc-77-west-66th-320.webp
+  width: 640
+  height: 501
+  records:
+    - organizations/abc
+  role: organization
+  title: ABC headquarters, 77 West 66th Street, New York
+  alt: The brick and stone entrance of an office building with an ABC flag hanging over the sidewalk.
+  date: 2008-11-27
+  creator: Jim.henderson
+  license: Public domain
+  license_reason: Public domain (PD-self)
+  source_url: https://commons.wikimedia.org/wiki/File:ABC_77_W66_jeh.JPG
+  source_name: Wikimedia Commons
 - id: organizations-american-heritage-center
   src: /media/images/organizations/american-heritage-center.webp
   small: /media/images/organizations/american-heritage-center-320.webp
@@ -1454,6 +1658,22 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AAmerican_Heritage_Center.JPG
   source_name: Wikimedia Commons
   original_source: Own work
+- id: organizations-ampas-beverly-hills
+  src: /media/images/organizations/ampas-beverly-hills.webp
+  small: /media/images/organizations/ampas-beverly-hills-320.webp
+  width: 640
+  height: 456
+  records:
+    - organizations/academy-of-motion-picture-arts-and-sciences
+  role: organization
+  title: Academy of Motion Picture Arts and Sciences headquarters, Beverly Hills
+  alt: A glass-fronted office building reflecting palm trees and blue sky.
+  date: 2009-02
+  creator: Ucla90024
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  source_url: https://commons.wikimedia.org/wiki/File:AMPAS.jpg
+  source_name: Wikimedia Commons
 - id: organizations-antioch-college
   src: /media/images/organizations/antioch-college.webp
   small: /media/images/organizations/antioch-college-320.webp
@@ -1488,6 +1708,22 @@
   source_url: https://commons.wikimedia.org/wiki/File:Antioch_campus_grounds.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: organizations-armstrong-cork-pittsburgh
+  src: /media/images/organizations/armstrong-cork-pittsburgh.webp
+  small: /media/images/organizations/armstrong-cork-pittsburgh-320.webp
+  width: 600
+  height: 450
+  records:
+    - organizations/armstrong-world-industries
+  role: organization
+  title: Former Armstrong Cork Company works, Strip District, Pittsburgh
+  alt: A large red-brick factory building with rows of arched windows and a tall chimney behind.
+  date: 2009-12-01
+  creator: Lee Paxton
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:ArmstrongCorkCompany.jpg
+  source_name: Wikimedia Commons
 - id: organizations-bristol-myers
   src: /media/images/organizations/bristol-myers.webp
   small: /media/images/organizations/bristol-myers-320.webp
@@ -1503,6 +1739,23 @@
   license: CC BY-SA 3.0
   license_url: http://creativecommons.org/licenses/by-sa/3.0/
   source_url: https://commons.wikimedia.org/wiki/File:Bristolmyersprincetonfacility.jpg
+  source_name: Wikimedia Commons
+- id: organizations-bundy-museum
+  src: /media/images/organizations/bundy-museum.webp
+  small: /media/images/organizations/bundy-museum-320.webp
+  width: 640
+  height: 517
+  records:
+    - organizations/bundy-museum-of-history-and-art
+    - locations/bundy-museum-rod-serling-archive
+  role: place
+  title: Bundy Museum of History and Art, 129 Main Street, Binghamton
+  alt: A grey-green shingled house with a stone porch and a round corner tower, with a museum sign on the lawn.
+  date: 2011-11-30
+  creator: Ammodramus
+  license: CC0 1.0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  source_url: https://commons.wikimedia.org/wiki/File:Bundy_Museum_of_History_and_Art_1.jpg
   source_name: Wikimedia Commons
 - id: organizations-cbs
   src: /media/images/organizations/cbs.webp
@@ -1521,6 +1774,38 @@
   source_url: https://commons.wikimedia.org/wiki/File%3ACBS_Building_Jul_2021_01.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: organizations-cinderella-castle
+  src: /media/images/organizations/cinderella-castle.webp
+  small: /media/images/organizations/cinderella-castle-320.webp
+  width: 640
+  height: 963
+  records:
+    - organizations/walt-disney-parks
+  role: organization
+  title: Cinderella Castle, Magic Kingdom, Walt Disney World
+  alt: A fairy-tale castle with blue and gold spires above a crowd on Main Street.
+  date: 2021-01-18
+  creator: Backattaxk251
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:Cinderella_Castle_January_2021_Portrait.jpg
+  source_name: Wikimedia Commons
+- id: organizations-colgate-palmolive-300-park
+  src: /media/images/organizations/colgate-palmolive-300-park.webp
+  small: /media/images/organizations/colgate-palmolive-300-park-320.webp
+  width: 640
+  height: 811
+  records:
+    - organizations/colgate-palmolive
+  role: organization
+  title: Colgate-Palmolive Building, 300 Park Avenue, New York
+  alt: A pale 1950s office tower with bands of windows among taller Manhattan buildings.
+  date: 2012-08-04
+  creator: Beyond My Ken
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:Colgate-Palmolive_Building_300_Park_Avenue.jpg
+  source_name: Wikimedia Commons
 - id: organizations-directors-guild-of-america
   src: /media/images/organizations/directors-guild-of-america.webp
   small: /media/images/organizations/directors-guild-of-america-320.webp
@@ -1539,6 +1824,22 @@
   source_url: https://commons.wikimedia.org/wiki/File%3ADirectors_Guild_of_America_HQ.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: organizations-doheny-library-usc
+  src: /media/images/organizations/doheny-library-usc.webp
+  small: /media/images/organizations/doheny-library-usc-320.webp
+  width: 640
+  height: 480
+  records:
+    - organizations/usc-cinematic-arts-library
+  role: organization
+  title: Doheny Memorial Library, University of Southern California
+  alt: A brick library with an arched entrance behind a fountain and red and yellow flower beds.
+  date: 2007-05-27
+  creator: Bobak Ha'Eri
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  source_url: https://commons.wikimedia.org/wiki/File:052607-014-DohenyLibrary-USC.jpg
+  source_name: Wikimedia Commons
 - id: organizations-elmira-college
   src: /media/images/organizations/elmira-college.webp
   small: /media/images/organizations/elmira-college-320.webp
@@ -1575,6 +1876,69 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AElmira_College%2C_Elmira%2C_N.Y_LCCN2007661164.tif
   source_name: Wikimedia Commons
   original_source: https://www.loc.gov/pictures/item/2007661164
+- id: organizations-fcc-hq
+  src: /media/images/organizations/fcc-hq.webp
+  small: /media/images/organizations/fcc-hq-320.webp
+  width: 640
+  height: 480
+  records:
+    - organizations/federal-communications-commission
+  role: organization
+  title: Federal Communications Commission headquarters, 445 12th Street SW, Washington (2009)
+  alt: A modern office block of beige stone and glass on a city corner.
+  creator: Ser Amantio di Nicolao (English Wikipedia)
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  source_url: https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg
+  source_name: Wikimedia Commons
+- id: organizations-funko-everett
+  src: /media/images/organizations/funko-everett.webp
+  small: /media/images/organizations/funko-everett-320.webp
+  width: 640
+  height: 420
+  records:
+    - organizations/funko
+  role: organization
+  title: Funko headquarters and store, Everett, Washington
+  alt: A four-storey building on a street corner with a large "Funko" sign over the shopfront.
+  date: 2019-05-28
+  creator: SounderBruce
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:Funko_Headquarters,_Downtown_Everett,_WA.jpg
+  source_name: Wikimedia Commons
+- id: organizations-general-foods-1937-certificate
+  src: /media/images/organizations/general-foods-1937-certificate.webp
+  small: /media/images/organizations/general-foods-1937-certificate-320.webp
+  width: 500
+  height: 342
+  records:
+    - organizations/general-foods
+  role: organization
+  title: General Foods Corporation specimen stock certificate
+  alt: An engraved share certificate headed "General Foods Corporation" with an allegorical vignette and ornate border.
+  date: 2012-03-30
+  creator: Downingsf
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  source_url: https://commons.wikimedia.org/wiki/File:General_Foods_1937_Specimen_Stock_Certificate.jpg
+  source_name: Wikimedia Commons
+- id: organizations-hallmark-crown-center
+  src: /media/images/organizations/hallmark-crown-center.webp
+  small: /media/images/organizations/hallmark-crown-center-320.webp
+  width: 640
+  height: 483
+  records:
+    - organizations/hallmark-cards
+  role: organization
+  title: Hallmark corporate offices, Crown Center, Kansas City
+  alt: A low glass office building with a "Hallmark Cards" sign, behind a concrete wall and a lawn.
+  date: 2008-08-04
+  creator: Charvex
+  license: Public domain
+  license_reason: Public domain (PD-self)
+  source_url: https://commons.wikimedia.org/wiki/File:Crown_Center_5_Kansas_City_MO.jpg
+  source_name: Wikimedia Commons
 - id: organizations-heritage-auctions
   src: /media/images/organizations/heritage-auctions.webp
   small: /media/images/organizations/heritage-auctions-320.webp
@@ -1609,6 +1973,53 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AView_of_Ithaca_College_from_Eddy_Street.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: organizations-johnson-and-johnson-hq
+  src: /media/images/organizations/johnson-and-johnson-hq.webp
+  small: /media/images/organizations/johnson-and-johnson-hq-320.webp
+  width: 640
+  height: 854
+  records:
+    - organizations/johnson-and-johnson
+  role: organization
+  title: Johnson & Johnson headquarters, New Brunswick, New Jersey
+  alt: A white tower with bands of dark windows rising above bare trees.
+  date: 2009-12-11
+  creator: Daderot
+  license: Public domain
+  license_reason: Public domain (PD-self)
+  source_url: https://commons.wikimedia.org/wiki/File:Johnson_%26_Johnson_HQ_-_IMG_2615.JPG
+  source_name: Wikimedia Commons
+- id: organizations-kimberly-clark-mill-1942
+  src: /media/images/organizations/kimberly-clark-mill-1942.webp
+  small: /media/images/organizations/kimberly-clark-mill-1942-320.webp
+  width: 640
+  height: 469
+  records:
+    - organizations/kimberly-clark
+  role: organization
+  title: Kimberly-Clark paper mill, Niagara, Wisconsin (1942, National Archives)
+  alt: A black-and-white view across a river to a paper mill with tall chimneys and stacks of pulpwood.
+  creator: Unknown photographer (U.S. National Archives)
+  license: Public domain
+  license_reason: Public domain (PD US Government)
+  source_url: https://commons.wikimedia.org/wiki/File:Photograph_of_Paper_Mill_of_the_Kimberly-Clark_Corporation_-_NARA_-_2129448.tif
+  source_name: Wikimedia Commons
+- id: organizations-kraft-northfield
+  src: /media/images/organizations/kraft-northfield.webp
+  small: /media/images/organizations/kraft-northfield-320.webp
+  width: 640
+  height: 480
+  records:
+    - organizations/kraft
+  role: organization
+  title: Kraft Foods headquarters, Northfield, Illinois
+  alt: An aerial view of a long low office complex beside a pond, surrounded by autumn trees and car parks.
+  date: 2012-03-25
+  creator: Kraft Foods Incorporated
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  source_url: https://commons.wikimedia.org/wiki/File:Kraft_Foods_HQ_Northfield_IL.jpg
+  source_name: Wikimedia Commons
 - id: organizations-library-of-congress
   src: /media/images/organizations/library-of-congress.webp
   small: /media/images/organizations/library-of-congress-320.webp
@@ -1625,6 +2036,22 @@
   license_reason: Carol M. Highsmith placed her photographs in the public domain.
   source_url: https://commons.wikimedia.org/wiki/File:LOC_Main_Reading_Room_Highsmith.jpg
   source_name: Wikimedia Commons
+- id: organizations-liggett-myers-st-louis
+  src: /media/images/organizations/liggett-myers-st-louis.webp
+  small: /media/images/organizations/liggett-myers-st-louis-320.webp
+  width: 640
+  height: 426
+  records:
+    - organizations/liggett-and-myers
+  role: organization
+  title: Liggett & Myers Tobacco Company offices, St. Louis (1896 building)
+  alt: An old printed photograph of a long two-storey office building with carved stone trim.
+  date: 2015-05-22
+  creator: Absecon 49
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:LiggettMyersOffices.jpg
+  source_name: Wikimedia Commons
 - id: organizations-louisiana-state-university
   src: /media/images/organizations/louisiana-state-university.webp
   small: /media/images/organizations/louisiana-state-university-320.webp
@@ -1640,6 +2067,22 @@
   license: CC BY 2.0
   license_url: https://creativecommons.org/licenses/by/2.0
   source_url: https://commons.wikimedia.org/wiki/File:Louisiana_State_University,_Baton_Rouge,_LA.png
+  source_name: Wikimedia Commons
+- id: organizations-mbc-chicago-2009
+  src: /media/images/organizations/mbc-chicago-2009.webp
+  small: /media/images/organizations/mbc-chicago-2009-320.webp
+  width: 640
+  height: 480
+  records:
+    - organizations/museum-of-broadcast-communications
+  role: organization
+  title: Museum of Broadcast Communications building under construction, Chicago
+  alt: A glass-walled building under construction on a city street, with an "mbc" banner.
+  date: 2009-05-28
+  creator: Tiberone
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  source_url: https://commons.wikimedia.org/wiki/File:Chicago_MBC_2009.JPG
   source_name: Wikimedia Commons
 - id: organizations-metro-goldwyn-mayer
   src: /media/images/organizations/metro-goldwyn-mayer.webp
@@ -1658,6 +2101,37 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AMGM_Studios_%2800071567%29.jpg
   source_name: Wikimedia Commons
   original_source: Los Angeles Public Library photo collection (item 00071567)
+- id: organizations-nab-hq
+  src: /media/images/organizations/nab-hq.webp
+  small: /media/images/organizations/nab-hq-320.webp
+  width: 640
+  height: 501
+  records:
+    - organizations/national-association-of-broadcasters
+  role: organization
+  title: National Association of Broadcasters headquarters, Washington (Carol M. Highsmith)
+  alt: A curved modern office building with tall dark windows on a corner of older townhouses.
+  creator: Carol M. Highsmith
+  license: Public domain
+  license_reason: Public domain (PD-Highsmith)
+  source_url: https://commons.wikimedia.org/wiki/File:Headquarters_building_of_the_National_Association_of_Broadcasters,_Washington,_D.C_LCCN2011635192.tif
+  source_name: Wikimedia Commons
+- id: organizations-nbc-tower-chicago
+  src: /media/images/organizations/nbc-tower-chicago.webp
+  small: /media/images/organizations/nbc-tower-chicago-320.webp
+  width: 640
+  height: 800
+  records:
+    - organizations/nbc
+  role: organization
+  title: NBC Tower, Chicago
+  alt: The top of a limestone Art Deco-style tower with the NBC peacock on its face and a spire.
+  date: 2019-05-05
+  creator: Paul R. Burley
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:NBC_Tower_Chicago_2019-1486.jpg
+  source_name: Wikimedia Commons
 - id: organizations-paramount
   src: /media/images/organizations/paramount.webp
   small: /media/images/organizations/paramount-320.webp
@@ -1691,6 +2165,38 @@
   source_url: https://commons.wikimedia.org/wiki/File%3AParamount_Pictures_studio_gate%2C_c._1940.jpg
   source_name: Wikimedia Commons
   original_source: Life magazine
+- id: organizations-rptf-2023
+  src: /media/images/organizations/rptf-2023.webp
+  small: /media/images/organizations/rptf-2023-320.webp
+  width: 640
+  height: 480
+  records:
+    - organizations/radio-preservation-task-force
+  role: organization
+  title: Radio Preservation Task Force conference, Baird Auditorium, Smithsonian
+  alt: An audience in a domed auditorium facing speakers seated on a stage before a screen.
+  date: 2023-04-30
+  creator: PrairieHist
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  source_url: https://commons.wikimedia.org/wiki/File:Baird_Auditorium,_Radio_Preservation_Task_Force,_April_30,_2023.jpg
+  source_name: Wikimedia Commons
+- id: organizations-television-academy-1991
+  src: /media/images/organizations/television-academy-1991.webp
+  small: /media/images/organizations/television-academy-1991-320.webp
+  width: 640
+  height: 427
+  records:
+    - organizations/television-academy
+  role: organization
+  title: Academy of Television Arts & Sciences headquarters, North Hollywood
+  alt: A curved pale building with the Academy's name above the entrance, palm trees and people crossing a plaza.
+  date: 1991-08-01
+  creator: Alan Light
+  license: CC BY 2.0
+  license_url: https://creativecommons.org/licenses/by/2.0
+  source_url: https://commons.wikimedia.org/wiki/File:Academy_of_Television_Arts_%26_Sciences_(2076600212).jpg
+  source_name: Wikimedia Commons
 - id: organizations-ucla-library-special-collections
   src: /media/images/organizations/ucla-library-special-collections.webp
   small: /media/images/organizations/ucla-library-special-collections-320.webp
@@ -1709,6 +2215,22 @@
   source_url: https://commons.wikimedia.org/wiki/File%3A2019_UCLA_Charles_E._Young_Research_Library.jpg
   source_name: Wikimedia Commons
   original_source: Own work
+- id: organizations-ucsb-library
+  src: /media/images/organizations/ucsb-library.webp
+  small: /media/images/organizations/ucsb-library-320.webp
+  width: 640
+  height: 427
+  records:
+    - organizations/uc-santa-barbara-library
+  role: organization
+  title: UC Santa Barbara Library, west entrance
+  alt: A library building behind a sunny plaza with palm trees, umbrellas and café tables.
+  date: 2017-07-26
+  creator: UCSB Library
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  source_url: https://commons.wikimedia.org/wiki/File:UC_Santa_Barbara_Library_(35399729253).jpg
+  source_name: Wikimedia Commons
 - id: organizations-university-of-maryland
   src: /media/images/organizations/university-of-maryland.webp
   small: /media/images/organizations/university-of-maryland-320.webp
@@ -1724,6 +2246,22 @@
   license: CC BY-SA 4.0
   license_url: https://creativecommons.org/licenses/by-sa/4.0
   source_url: https://commons.wikimedia.org/wiki/File:University_of_Maryland.png
+  source_name: Wikimedia Commons
+- id: organizations-us-steel-tower
+  src: /media/images/organizations/us-steel-tower.webp
+  small: /media/images/organizations/us-steel-tower-320.webp
+  width: 640
+  height: 960
+  records:
+    - organizations/united-states-steel
+  role: organization
+  title: U.S. Steel Tower, Pittsburgh
+  alt: A tall dark steel skyscraper against a blue sky.
+  date: 2007-03-11
+  creator: Derek Jensen (Tysto)
+  license: Public domain
+  license_reason: Public domain (PD-self)
+  source_url: https://commons.wikimedia.org/wiki/File:Pittsburgh-pennsylvania-usx-tower.jpg
   source_name: Wikimedia Commons
 - id: organizations-writers-guild-of-america
   src: /media/images/organizations/writers-guild-of-america.webp
@@ -16118,6 +16656,37 @@
   license: Public domain
   license_reason: Published in the US 1929 to 1963 and the copyright was not renewed.
   source_url: https://commons.wikimedia.org/wiki/File:Zsa_Zsa_Gabor_-_1959.jpg
+  source_name: Wikimedia Commons
+- id: works-lloyd-bridges-the-loner
+  src: /media/images/works/lloyd-bridges-the-loner.webp
+  small: /media/images/works/lloyd-bridges-the-loner-320.webp
+  width: 640
+  height: 843
+  records:
+    - works/the-loner-premieres-1965
+  role: publicity
+  title: Lloyd Bridges as William Colton in "The Loner" (CBS publicity photo, 1965)
+  alt: Lloyd Bridges in a cowboy hat and frontier clothes, sitting on a rock holding a rifle.
+  date: 1965-09-10
+  creator: CBS Television
+  license: Public domain
+  license_reason: Public domain (PD US no notice)
+  source_url: https://commons.wikimedia.org/wiki/File:Lloyd_Bridges_The_Loner_1965.JPG
+  source_name: Wikimedia Commons
+- id: works-mike-wallace-interviews
+  src: /media/images/works/mike-wallace-interviews.webp
+  small: /media/images/works/mike-wallace-interviews-320.webp
+  width: 564
+  height: 736
+  records:
+    - works/serling-interviewed-by-mike-wallace-1959
+  role: publicity
+  title: Publicity photo for "The Mike Wallace Interview" (ABC, 1957)
+  alt: Four black-and-white shots of Mike Wallace in a suit at a table, talking and smoking.
+  creator: ABC Television
+  license: Public domain
+  license_reason: Public domain (PD US no notice)
+  source_url: https://commons.wikimedia.org/wiki/File:Mike_Wallace_Interviews_1957.JPG
   source_name: Wikimedia Commons
 - id: works-twilight-zone-trial-1986-1987
   src: /media/images/works/twilight-zone-trial-1986-1987.webp
