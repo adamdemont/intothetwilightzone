@@ -11,6 +11,9 @@ episodes:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'AuthorWars (ISFDb): The Twilight Zone: Burned / One Night at Mercy'
+  url: https://authorwars.com/publications/burned--one-night-at-mercy-71400.html
+  note: Read 2026-12-01 for its isbn, pages.
 - title: 'books.google.com: The Twilight Zone: Burned / One Night at Mercy'
   url: https://books.google.com/books/about/Twilight_Zone.html?id=ab-DOQAACAAJ
   note: Read 2026-12-01 for its publisher, date, ISBN or page count.
@@ -20,6 +23,8 @@ sources:
   url: https://en.wikipedia.org/wiki/Twilight_Zone_literature
 last_verified: '2026-11-19'
 locked: true
+isbn: '9781844161799'
+pages: 408
 editions:
 - publisher: Black Flame, 2005
   isbn: '184416179X'

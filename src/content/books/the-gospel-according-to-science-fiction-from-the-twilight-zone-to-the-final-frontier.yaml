@@ -5,6 +5,9 @@ kind: scholarly
 relevance: related
 published: '2007'
 sources:
+- title: 'Open Library: The Gospel According to Science Fiction: From The Twilight Zone to The Final Frontier'
+  url: https://openlibrary.org/isbn/9780664229016
+  note: Read 2026-12-01 for its isbn, pages.
 - title: 'books.google.com: The Gospel According to Science Fiction: From The Twilight Zone to The Final Frontier'
   url: https://books.google.com/books/about/The_Gospel_According_to_Science_Fiction.html?id=shHxWHqkG5IC
   note: Read 2026-12-01 for its publisher, date, ISBN or page count.
@@ -21,6 +24,8 @@ locked: true
 description: Gabriel McKee's study of religious ideas in science fiction, which uses The Twilight Zone as one of
   its main examples. Only part of the book is about the show.
 publisher: Westminster John Knox Press
+isbn: '9780664229016'
+pages: 291
 editions:
 - publisher: Westminster John Knox Press, 2007
   isbn: '0664229018'

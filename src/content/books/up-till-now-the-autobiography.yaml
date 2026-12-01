@@ -12,6 +12,9 @@ categories:
 - reading/cast-and-crew-memoirs
 research_confidence: medium
 sources:
+- title: 'Open Library: Up Till Now: The Autobiography'
+  url: https://openlibrary.org/isbn/9780312372651
+  note: Read 2026-12-01 for its isbn, pages.
 - title: 'Open Library: Up Till Now: The Autobiography (all editions)'
   url: https://openlibrary.org/works/OL116036W
   note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
@@ -19,6 +22,8 @@ sources:
   url: https://us.macmillan.com/books/9781427205605/uptillnow
 last_verified: '2026-11-20'
 locked: true
+isbn: '9780312372651'
+pages: 358
 editions:
 - published: '2008'
   publisher: St. Martin's Press

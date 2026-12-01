@@ -11,6 +11,9 @@ episodes:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'AuthorWars (ISFDb): The Twilight Zone: Chosen / The Placebo Effect'
+  url: https://authorwars.com/books/titles/157908/twilight-zone-4--chosen--the-placebo-effect
+  note: Read 2026-12-01 for its isbn.
 - title: 'books.google.com: The Twilight Zone: Chosen / The Placebo Effect'
   url: https://books.google.com/books/about/Twilight_Zone.html?id=xmAEAAAACAAJ
   note: Read 2026-12-01 for its publisher, date, ISBN or page count.
@@ -20,6 +23,7 @@ sources:
   url: https://en.wikipedia.org/wiki/Twilight_Zone_literature
 last_verified: '2026-11-19'
 locked: true
+isbn: '9781844161508'
 editions:
 - publisher: Black Flame, 2005
   isbn: '1844161501'

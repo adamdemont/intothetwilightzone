@@ -131,10 +131,34 @@ and Anne Serling's books are described with care and in our own words.
 
 ## Decided here (Adam reviews later)
 - Table columns and sort order as in section 4 (Adam asked threads to choose per table).
+- Contents are listed only where a contents page was read (30 anthologies). Left without a list, with the reason:
+  *Mysterī Zōn 3* (the library page shows only its first 7 items), *Mysterī Zōn 4*, the two Fanucci volumes, *The
+  Twilight Zone Complete Stories* (sources say which books it reprints, not their order), *Reimagining The Twilight
+  Zone*, *The Twilight Zone Omnibus* (no source found) and *Submitted for Your Approval, Volume 1* (one story confirmed).
+- A story links to an episode only when its own Short story record does, when the book's own episode list names the
+  episode, or (Night Gallery books) when the title matches exactly one segment. FantLab credits two stories in *Twilight
+  Zone: The Original Stories* to "Anne Serling-Sutton"; that credit looks wrong, so those two lines show no author.
+- The 11 novels by the show's writers carry the tag `no-direct-tie` and a sentence saying so (Q1).
+- *The Twilight Zone Companion (3rd edition)* and the expanded *Night Gallery: An After-Hours Tour* are now editions of
+  their parent records (`duplicate_of`, decision keys kept).
+- New books from step 2 start hidden; Adam was asked on a card (2026-12-01) to publish them.
+- Left out of step 2: Walker's seven graphic-novel adaptations (already on Comics); "Rod Serling" (Libellus, 2016, no
+  author named, possibly a translation of Anne Serling's *As I Knew Him*,
+  https://www.livres-cinema.info/en/livre/10698/rod-serling); *The Midnight Vault* (no editor named on the Foundation's
+  page, https://rodserling.com/?p=8786); *A Child's Personal Twilight Zone* became an edition of *Reimagining*.
 
 ## Waiting on Adam
-- Nothing. Q1 to Q7 approved as recommended (2026-12-01 18:44 UTC).
+- Publish the 20 newly found books (card posted 2026-12-01; list in books-2026-12-01/new-books-for-approval.md).
 
-## Found, for later
-- *The Twilight Zone Companion* and *The Twilight Zone Companion (3rd edition)* are two records (fixed in step 1
-  if Q3 is approved).
+## Found, for later (each with why it is not done here)
+- Sources disagree, so our value stays until a primary source settles it: *From the Twilight Zone* (Nelson Doubleday
+  vs Bantam 1962); *Off Beat* (2003 vs 2002); *All of Us Are Dying* (Subterranean 1999 vs 2011 reprint); *Perchance to
+  Dream* (336 vs 320 pages); *Sci Fi TV* (1995 vs 1993); *The 80s Twilight Zone* (White Oak vs Pen & Sword); *The
+  Twilight Zone Complete Stories* (1963, 1962, 1990 and 1998 in four sources); *The Twilight Zone Omnibus* (Open
+  Library's "June 1940" is plainly wrong); the Black Flame novels (2004 vs 2005).
+- *Directing Television* appears on BearManor's page as *Before I Forget: Directing Television, 1948-1988*; *Everything
+  I Need to Know...* now appears as *Lessons from the Twilight Zone*. Renaming changes record ids, so it waits for the
+  next Books pass with the decision keys carried over.
+- Leads not yet read: Phillips and Garcia's *Science Fiction Television Series 1959-1989*, Booker's *Strange TV*, a
+  third Heyne volume, the O'Connor and Clevenger book the Foundation lists as "coming", Burgess Meredith's and J.
+  Michael Straczynski's memoirs. The shared reading budget ran out ten times during step 2.

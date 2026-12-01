@@ -13,6 +13,9 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'Open Library: As I Knew Him: My Dad, Rod Serling'
+  url: https://openlibrary.org/isbn/9780806536156.json
+  note: Read 2026-12-01 for its pages.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Kirkus Reviews
@@ -21,3 +24,4 @@ sources:
   url: https://publishersweekly.com/978-0-8065-3615-6
 last_verified: '2026-11-19'
 locked: true
+pages: 296
