@@ -160,7 +160,7 @@ and Anne Serling's books are described with care and in our own words.
   I Need to Know...* now appears as *Lessons from the Twilight Zone*. Renaming changes record ids, so it waits for the
   next Books pass with the decision keys carried over.
 - Leads read 2026-12-01: added *Strange TV*, *The Essential Science Fiction Television Reader*, *Becoming Superman*
-  (tangential) and the announced *God, Death, Heaven & Hell in the Twilight Zone*, all hidden until Adam approves.
+  (tangential) and the announced *God, Death, Heaven & Hell in the Twilight Zone*, approved by Adam 2026-12-01 23:28 UTC (card).
   Not added because no page shows Twilight Zone content: Phillips and Garcia's *Science Fiction Television Series*
   (1996), Burgess Meredith's *So Far, So Good*, and Heyne's *Magische Schatten* (credited to Greenberg, Matheson and
   Waugh, very probably a German *Original Stories*, but no page says so).

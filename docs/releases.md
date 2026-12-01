@@ -15,8 +15,9 @@ Visitors can now:
 - Read dates, publishers, ISBNs and page counts on far more books (only 9 of 150 published books still lack a date
   and 19 a page count), each with the catalogue or publisher page it came from.
 - See which novels by the show's writers have no direct tie to the show (11, labelled on the page).
-- Find 20 more books: Serling's story collections in French, Dutch, Spanish, Italian and German, and books with a
-  chapter on the show, its makers or its producer.
+- Find 24 more books: Serling's story collections in French, Dutch, Spanish, Italian and German, books with a
+  chapter on the show, its makers or its producer, and one announced book (God, Death, Heaven & Hell in the Twilight
+  Zone, labelled "Announced").
 - Filter the Books table by what each book is about (the 1959, 1985 or 2002 series, the 1983 film, Night Gallery or
   Rod Serling).
 
