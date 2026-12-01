@@ -3,7 +3,8 @@
 **Date:** 2026-12-01. **Decided by:** Adam, in the thread "Design logo and branding options" (23:42 UTC): "Option A
 (door of light). Make sure to still have the site theme's based on the 4 series and 1 movie aesthetic." He chose from
 four sketched directions and today's mark, shown at https://claude.ai/artifact/QAhdr1QxnQLxP7AYDmqGGU (screenshots in
-the project folder, branding-2026-12-01/). The tagline was recommended and is waiting on Adam (see below).
+the project folder, branding-2026-12-01/). He chose the tagline "A fan-made living
+history" on a decision card at 23:47 UTC.
 
 ## Decision
 

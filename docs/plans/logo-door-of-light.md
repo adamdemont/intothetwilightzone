@@ -17,14 +17,12 @@
 
 ## Decided here (Adam reviews later)
 
-- Tagline "A fan-made living history" (recommended; Adam's answer is pending, a one-line change in
-  src/lib/site-links.ts and scripts/build-brand-assets.cjs).
 - The tab and home-screen icons and the share picture use the 1959 colours, since they can't follow a visitor's theme.
 - The phone home-screen icon is drawn square; phones round it themselves.
 
 ## Waiting on Adam
 
-- The tagline choice.
+- Nothing. Adam chose the tagline "A fan-made living history" (23:47 UTC).
 
 ## Found, for later
 
