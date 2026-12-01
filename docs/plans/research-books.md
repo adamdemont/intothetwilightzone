@@ -141,14 +141,14 @@ and Anne Serling's books are described with care and in our own words.
 - The 11 novels by the show's writers carry the tag `no-direct-tie` and a sentence saying so (Q1).
 - *The Twilight Zone Companion (3rd edition)* and the expanded *Night Gallery: An After-Hours Tour* are now editions of
   their parent records (`duplicate_of`, decision keys kept).
-- New books from step 2 start hidden; Adam was asked on a card (2026-12-01) to publish them.
+- New books from step 2: Adam approved publishing all 20 (card, 2026-12-01 22:48 UTC).
 - Left out of step 2: Walker's seven graphic-novel adaptations (already on Comics); "Rod Serling" (Libellus, 2016, no
   author named, possibly a translation of Anne Serling's *As I Knew Him*,
   https://www.livres-cinema.info/en/livre/10698/rod-serling); *The Midnight Vault* (no editor named on the Foundation's
   page, https://rodserling.com/?p=8786); *A Child's Personal Twilight Zone* became an edition of *Reimagining*.
 
 ## Waiting on Adam
-- Publish the 20 newly found books (card posted 2026-12-01; list in books-2026-12-01/new-books-for-approval.md).
+- Nothing. The 20 new books were approved 2026-12-01 22:48 UTC.
 
 ## Found, for later (each with why it is not done here)
 - Sources disagree, so our value stays until a primary source settles it: *From the Twilight Zone* (Nelson Doubleday

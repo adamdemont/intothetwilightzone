@@ -15,12 +15,12 @@ Visitors can now:
 - Read dates, publishers, ISBNs and page counts on far more books (only 9 of 150 published books still lack a date
   and 19 a page count), each with the catalogue or publisher page it came from.
 - See which novels by the show's writers have no direct tie to the show (11, labelled on the page).
+- Find 20 more books: Serling's story collections in French, Dutch, Spanish, Italian and German, and books with a
+  chapter on the show, its makers or its producer.
 - Filter the Books table by what each book is about (the 1959, 1985 or 2002 series, the 1983 film, Night Gallery or
   Rod Serling).
 
 Known not to work yet:
-- 20 newly found books (translations of Serling's story collections and books with a chapter on the show) stay
-  hidden until Adam approves them.
 - Six self-published or obscure books still have no page a reader can open; their sources are Adam's original
   spreadsheets. Sources disagree on a few dates and publishers; those are listed in docs/plans/research-books.md.
 - First editions from before 1967 show no ISBN because none was issued.
