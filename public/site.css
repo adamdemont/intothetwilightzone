@@ -33,6 +33,7 @@
   /* Each theme picks its display face (design/tokens.json, "font"); the brand name keeps the 1959 face in every theme. */
   --font-display: var(--theme-display);
   --font-brand: 'Linden Hill', 'Linden Hill Fallback', 'Iowan Old Style', Georgia, serif;
+  --font-brand-label: 'Lexend Giga', 'Jost', 'Jost Fallback', system-ui, sans-serif;
   --mono: var(--font-mono);
   --radius: var(--radius-md);
 }
@@ -92,12 +93,24 @@ hr { border: 0; border-top: 1px solid var(--line); margin: var(--space-6) 0; }
 .account-slot a:hover { color: var(--brass); }
 
 .header-inner { display: flex; align-items: center; gap: var(--space-5); min-height: var(--layout-header); }
-.brand { display: inline-flex; flex-direction: column; line-height: 1; text-decoration: none; color: var(--text); flex-shrink: 0; }
-.brand-mark { font-family: var(--font-brand); font-size: 1.55rem; letter-spacing: .005em; white-space: nowrap; }
-.brand-mark em { font-style: normal; color: var(--brass); }
-.brand-sub { font-size: .62rem; text-transform: uppercase; letter-spacing: .32em; color: var(--muted); margin-top: 5px; }
+/* The brand (decision 0021): the door mark beside the name. The door takes each era theme's colours. */
+.brand { display: inline-flex; align-items: center; gap: 12px; line-height: 1; text-decoration: none; color: var(--text); flex-shrink: 0; }
+.brand-words { display: flex; flex-direction: column; min-width: 0; }
+.brand-mark { font-family: var(--font-brand); font-size: 1.6rem; letter-spacing: .005em; white-space: nowrap; }
+.brand-mark em { font-style: italic; font-size: .8em; color: var(--muted); }
+.brand-sub { font-family: var(--font-brand-label); font-size: .56rem; font-weight: 500; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin-top: 7px; }
 .brand:hover { color: var(--text); }
 .brand:hover .brand-mark em { color: var(--text); }
+.brand-door { flex: none; display: block; }
+.brand-mark .nw { white-space: nowrap; }
+.bd-tile { fill: var(--surface); stroke: var(--line); }
+.bd-spill { fill: var(--brass); opacity: .3; }
+.bd-light { fill: var(--brass); }
+.bd-leaf { fill: var(--bg); }
+.bd-frame { fill: none; stroke: var(--muted); stroke-width: 2.5; }
+.bd-knob { fill: var(--muted); }
+.brand:hover .bd-light, .brand:focus-visible .bd-light { fill: var(--text); }
+.footer-lockup { display: inline-flex; align-items: center; gap: 10px; }
 
 .verbs { flex: 1; min-width: 0; }
 .verbs > ul { list-style: none; display: flex; justify-content: space-between; margin: 0; padding: 0; gap: 0; }
@@ -527,6 +540,8 @@ table.gt td:first-child > a { font-weight: 500; }
   main.wrap { padding-top: var(--space-3); }
   .brand-mark { font-size: 1.2rem; }
   .brand-sub { display: none; }
+  .brand { gap: 8px; }
+  .brand-door { width: 30px; height: 30px; }
   .hero { padding: var(--space-5) 0 var(--space-4); }
   .hero-stats { grid-template-columns: repeat(2, max-content); }
   .hero-stats strong { font-size: 1.5rem; }
@@ -572,7 +587,7 @@ table.gt td:first-child > a { font-weight: 500; }
   .gt-filters:not(.open) .gt-f { display: none; }
   .preview-banner { font-size: .7rem; padding: 3px 10px; }
 }
-@media (max-width: 360px) { .brand-mark { font-size: 1.05rem; } .header-search .label { display: none; }
+@media (max-width: 360px) { .brand-mark { font-size: 1.05rem; } .brand-door { width: 26px; height: 26px; } .header-search .label { display: none; }
   /* With wider letter and word spacing (WCAG 1.4.12) the name may need two lines rather than push the Menu button off the screen. */
   .brand { flex-shrink: 1; min-width: 0; } .brand-mark { white-space: normal; } .header-inner { gap: 8px; } }
 
