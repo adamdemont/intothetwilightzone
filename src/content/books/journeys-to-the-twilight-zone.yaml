@@ -12,6 +12,9 @@ ids:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'Open Library: Journeys to the Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL1674720W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: "FantLab: Journeys to the Twilight Zone"
   url: https://fantlab.ru/edition364650
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -23,6 +26,30 @@ sources:
   url: https://www.worldswithoutend.com/novel.asp?id=36711
 last_verified: '2026-11-19'
 locked: true
+isbn: '0886775256'
+pages: 287
+editions:
+- published: '1993'
+  publisher: DAW Books
+  isbn: '0886775256'
+  pages: 287
+  source: https://openlibrary.org/books/OL1510713M
+- published: '1993'
+  publisher: DAW/Penguin Group
+  format: mass-market-paperback
+  isbn: '9780886775254'
+  pages: 287
+  source: https://openlibrary.org/books/OL25358695M
+- published: 1993-01
+  publisher: MJF Books
+  format: hardcover
+  isbn: '9781567310931'
+  source: https://openlibrary.org/books/OL8673400M
+- published: 1999-10
+  publisher: Bt Bound
+  format: library-binding
+  isbn: '9780785752325'
+  source: https://openlibrary.org/books/OL9881764M
 contents:
 - title: Introduction
   note: article

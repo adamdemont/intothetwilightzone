@@ -6,6 +6,9 @@ kind: novel
 description: Semi-autobiographical novel of a Virginia mountain family, filmed in 1963 and the root of The Waltons.
   Listed because Earl Hamner, Jr. wrote for The Twilight Zone; the novel itself has no direct tie to the show.
 sources:
+- title: 'Open Library: Spencer''s Mountain (all editions)'
+  url: https://openlibrary.org/works/OL2011657W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'Wikipedia: Spencer''s Mountain'
   url: https://en.wikipedia.org/wiki/Spencer%27s_Mountain
 research_confidence: high
@@ -14,3 +17,44 @@ last_verified: '2026-11-19'
 locked: true
 tags:
 - no-direct-tie
+publisher: 'Dial Press'
+isbn: '0803781806'
+pages: 247
+editions:
+- published: '1961'
+  publisher: Dial Press
+  pages: 247
+  source: https://openlibrary.org/books/OL5827591M
+- published: '1961'
+  publisher: Dial Press
+  isbn: '0803781806'
+  source: https://openlibrary.org/books/OL20325905M
+- published: '1973'
+  publisher: Dell
+  source: https://openlibrary.org/books/OL13748628M
+- published: 1973-05
+  publisher: Dell Pub Co
+  isbn: '9780440981800'
+  source: https://openlibrary.org/books/OL7523736M
+- published: '1978'
+  publisher: Corgi
+  isbn: '0552107220'
+  pages: 255
+  source: https://openlibrary.org/books/OL15060988M
+- published: 1993-06
+  publisher: Buccaneer Books
+  format: library-binding
+  isbn: '9781568490229'
+  pages: 247
+  source: https://openlibrary.org/books/OL8689457M
+- published: '1995-08-15'
+  publisher: Audio Renaissance
+  format: audiobook
+  isbn: '9781559273480'
+  source: https://openlibrary.org/books/OL8609686M
+- published: '2005-08-30'
+  publisher: Center Point Large Print
+  format: hardcover
+  isbn: '9781585476213'
+  pages: 336
+  source: https://openlibrary.org/books/OL8817047M

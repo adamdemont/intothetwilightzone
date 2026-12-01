@@ -9,6 +9,9 @@ description: Serling's hardcover of three original novellas; one, 'Eyes', was la
 relevance: related
 research_confidence: high
 sources:
+- title: 'Open Library: The Season to Be Wary (all editions)'
+  url: https://openlibrary.org/works/OL1674726W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: "TV Tropes: The Season to Be Wary"
   url: https://tvtropes.org/pmwiki/pmwiki.php/Literature/TheSeasonToBeWary
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -20,6 +23,12 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+pages: 276
+editions:
+- published: '1967'
+  publisher: Little, Brown
+  pages: 276
+  source: https://openlibrary.org/books/OL5540415M
 contents:
 - title: The Escape Route
   episode: films/night-gallery-pilot

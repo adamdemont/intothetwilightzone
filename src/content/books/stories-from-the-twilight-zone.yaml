@@ -21,6 +21,12 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'openlibrary.org: Stories From The Twilight Zone'
+  url: https://openlibrary.org/works/OL20119902W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: Stories From The Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL1674753W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: "Rising Shadow: Stories From The Twilight Zone"
   url: https://www.risingshadow.net/book/79568-stories-from-the-twilight-zone
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -34,6 +40,32 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+editions:
+- published: '1960'
+  publisher: Bantam Books
+  format: paperback
+  pages: 151
+  source: https://openlibrary.org/books/OL26212799M
+- published: '1964'
+  publisher: Bantam Books
+  pages: 151
+  source: https://openlibrary.org/books/OL5907767M
+- published: '1983'
+  publisher: Bantam Books
+  format: paperback
+  isbn: '0553234730'
+  pages: 151
+  source: https://openlibrary.org/books/OL10633444M
+- published: '1986'
+  publisher: Bantam Books
+  isbn: '0553343297'
+  pages: 418
+  source: https://openlibrary.org/books/OL2741414M
+- published: '1989-11-01'
+  publisher: Spectra
+  format: mass-market-paperback
+  isbn: '9780553265149'
+  source: https://openlibrary.org/books/OL7823348M
 contents:
 - title: The Mighty Casey
   episode: 1959/the-mighty-casey

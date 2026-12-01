@@ -13,9 +13,24 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'Open Library: Rod Serling and The Twilight Zone: The 50th Anniversary Tribute (all editions)'
+  url: https://openlibrary.org/works/OL21034103W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SF Encyclopedia: Serling, Rod'
   url: https://sf-encyclopedia.com/entry/serling_rod
 last_verified: '2026-11-19'
 locked: true
+isbn: '9781569804278'
+pages: 246
+editions:
+- published: '2009'
+  publisher: Barricade Books, Incorporated
+  isbn: '9781569804278'
+  source: https://openlibrary.org/books/OL36779791M
+- published: '2012'
+  publisher: Barricade Books, Incorporated
+  isbn: '9781569804605'
+  pages: 246
+  source: https://openlibrary.org/books/OL28472055M

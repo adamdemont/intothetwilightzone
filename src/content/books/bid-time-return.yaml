@@ -6,6 +6,9 @@ kind: novel
 description: A time-travel romance, filmed as Somewhere in Time (1980) and later republished under that title. Listed
   because Richard Matheson wrote for The Twilight Zone; the novel itself has no direct tie to the show.
 sources:
+- title: 'Open Library: Bid Time Return (all editions)'
+  url: https://openlibrary.org/works/OL64224W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'Wikipedia: Bid Time Return'
   url: https://en.wikipedia.org/wiki/Bid_Time_Return
 research_confidence: high
@@ -14,3 +17,61 @@ last_verified: '2026-11-19'
 locked: true
 tags:
 - no-direct-tie
+publisher: 'Viking Press'
+isbn: '0670162329'
+pages: 278
+editions:
+- published: '1975'
+  publisher: Viking Press
+  isbn: '0670162329'
+  pages: 278
+  source: https://openlibrary.org/books/OL5044609M
+- published: '1975'
+  publisher: Unknown
+  isbn: '0899665144'
+  pages: 229
+  source: https://openlibrary.org/books/OL25895067M
+- published: 1975-01
+  publisher: Books On Tape
+  format: audiobook
+  isbn: '9785557085557'
+  source: https://openlibrary.org/books/OL12580587M
+- published: 1976-02
+  publisher: Ballentine
+  isbn: '9780345248107'
+  source: https://openlibrary.org/books/OL24332822M
+- published: 1976-06
+  publisher: Amereon Ltd
+  format: hardcover
+  isbn: '9780848810948'
+  source: https://openlibrary.org/books/OL9650808M
+- published: '1977'
+  publisher: Sphere
+  isbn: '0722158947'
+  pages: 255
+  source: https://openlibrary.org/books/OL17138859M
+- published: '1979'
+  publisher: Sphere
+  isbn: '0722158866'
+  pages: 255
+  source: https://openlibrary.org/books/OL17210835M
+- published: '1980-08-12'
+  publisher: Ballantine Books
+  format: mass-market-paperback
+  isbn: '9780345289001'
+  pages: 278
+  source: https://openlibrary.org/books/OL9636757M
+- published: '1981'
+  publisher: Sphere
+  isbn: '0722159250'
+  source: https://openlibrary.org/books/OL21502790M
+- published: '1982-02-12'
+  publisher: Ballantine Books
+  format: mass-market-paperback
+  isbn: '9780345306388'
+  source: https://openlibrary.org/books/OL10684017M
+- published: '1985-07-12'
+  publisher: Ballantine Books
+  format: mass-market-paperback
+  isbn: '9780345331113'
+  source: https://openlibrary.org/books/OL9741825M

@@ -11,6 +11,12 @@ ids:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'openlibrary.org: Return to The Twilight Zone'
+  url: https://openlibrary.org/works/OL15411388W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: Return to The Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL8602631W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: "FantLab: Return to The Twilight Zone"
   url: https://fantlab.ru/edition365259
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -20,6 +26,25 @@ sources:
   url: https://worldswithoutend.com/novel.asp?id=36710
 last_verified: '2026-11-19'
 locked: true
+isbn: '9780886775766'
+pages: 320
+editions:
+- published: '1994'
+  publisher: MJF Books
+  isbn: '9781567310924'
+  pages: 336
+  source: https://openlibrary.org/books/OL24381675M
+- published: '1994-12-01'
+  publisher: DAW
+  format: paperback
+  isbn: '9780886775766'
+  pages: 320
+  source: https://openlibrary.org/books/OL8195889M
+- published: 1997-07
+  publisher: MJF Books
+  format: hardcover
+  isbn: '9781567310924'
+  source: https://openlibrary.org/books/OL8673399M
 contents:
 - title: Introduction
   note: article

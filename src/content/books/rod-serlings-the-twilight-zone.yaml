@@ -17,6 +17,9 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'Open Library: Rod Serling''s The Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL1674749W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Martin Grams, 'Revisiting Twilight Zone Books' (2025)
@@ -25,3 +28,13 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 last_verified: '2026-11-19'
 locked: true
+editions:
+- published: '1963'
+  publisher: Grosset & Dunlap
+  pages: 207
+  source: https://openlibrary.org/books/OL5886481M
+- published: 1974-03
+  publisher: Price Stern Sloan Pub
+  format: paperback
+  isbn: '9780448116921'
+  source: https://openlibrary.org/books/OL9632131M

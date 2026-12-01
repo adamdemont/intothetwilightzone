@@ -6,8 +6,17 @@ relevance: core
 tags:
 - self-published
 sources:
+- title: 'books.google.com: Reimagining The Twilight Zone: A Young Fan’s Stories'
+  url: https://books.google.com/books/about/Reimagining_The_Twilight_Zone_A_Young_Fa.html?id=6fi3zgEACAAJ
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 locked: true
 description: Short stories by Elayne Zalis that retell or riff on Twilight Zone episodes from a young fan's point
   of view. Probably self-published fan fiction.
+publisher: Elayne Zalis
+isbn: '057896239X'
+editions:
+- publisher: Elayne Zalis, 2021
+  isbn: '057896239X'
+  source: https://books.google.com/books/about/Reimagining_The_Twilight_Zone_A_Young_Fa.html?id=6fi3zgEACAAJ

@@ -21,6 +21,9 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: 'Open Library: More Stories From The Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL1674751W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: "Rising Shadow: More Stories From The Twilight Zone"
   url: https://www.risingshadow.net/book/79570-more-stories-from-the-twilight-zone
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -34,6 +37,20 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+editions:
+- published: '1961'
+  publisher: Bantam Books
+  pages: 149
+  source: https://openlibrary.org/books/OL5817584M
+- published: '1966'
+  publisher: Bantam Books
+  pages: 149
+  source: https://openlibrary.org/books/OL16576629M
+- published: 1982-05
+  publisher: Bantam Books
+  format: paperback
+  isbn: '9780553227819'
+  source: https://openlibrary.org/books/OL7821008M
 contents:
 - title: The Lonely
   episode: 1959/the-lonely

@@ -11,7 +11,16 @@ categories:
 - reading/cast-and-crew-memoirs
 research_confidence: medium
 sources:
+- title: 'Open Library: Once Around the Bloch: An Unauthorized Autobiography (all editions)'
+  url: https://openlibrary.org/works/OL6395588W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'Twilight Zone: The Movie - Wikipedia (references)'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 last_verified: '2026-11-20'
 locked: true
+editions:
+- published: 1995-10
+  publisher: Tor Books
+  format: paperback
+  isbn: '9780312859756'
+  source: https://openlibrary.org/books/OL10393625M

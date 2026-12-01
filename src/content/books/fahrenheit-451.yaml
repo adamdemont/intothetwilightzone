@@ -6,6 +6,9 @@ kind: novel
 description: Dystopian novel about a fireman who burns books; filmed by François Truffaut (1966) and HBO (2018).
   Listed because Ray Bradbury wrote for The Twilight Zone; the novel itself has no direct tie to the show.
 sources:
+- title: 'Open Library: Fahrenheit 451 (all editions)'
+  url: https://openlibrary.org/works/OL103123W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'Wikipedia: Fahrenheit 451'
   url: https://en.wikipedia.org/wiki/Fahrenheit_451
 research_confidence: high
@@ -14,3 +17,10 @@ last_verified: '2026-11-19'
 locked: true
 tags:
 - no-direct-tie
+publisher: 'Ballantine Books'
+pages: 199
+editions:
+- published: '1953'
+  publisher: Ballantine Books
+  pages: 199
+  source: https://openlibrary.org/books/OL6137190M

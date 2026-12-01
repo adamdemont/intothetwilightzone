@@ -12,8 +12,18 @@ relevance: core
 tags:
 - self-published
 sources:
+- title: 'jobberhouse.com: The Twilight Zone Haiku'
+  url: https://www.jobberhouse.com/books/twilight-zone-haiku/
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'books.google.com: The Twilight Zone Haiku'
+  url: https://books.google.com/books/about/The_Twilight_Zone_Haiku.html?id=uzU80AEACAAJ
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 locked: true
 description: A small-press book of haiku about Twilight Zone episodes, co-written by Tom Elliot, host of The Twilight
   Zone Podcast.
+editions:
+- publisher: Jobber House Press, LLC, 2023
+  isbn: '9798988609209'
+  source: https://books.google.com/books/about/The_Twilight_Zone_Haiku.html?id=uzU80AEACAAJ

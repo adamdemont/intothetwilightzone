@@ -15,6 +15,15 @@ episodes:
 relevance: related
 research_confidence: medium
 sources:
+- title: 'openlibrary.org: Charles Beaumont: Selected Stories (The Howling Man)'
+  url: https://openlibrary.org/works/OL8367560W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'archive.org: Charles Beaumont: Selected Stories (The Howling Man)'
+  url: https://archive.org/details/charlesbeaumonts0000beau
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: Charles Beaumont: Selected Stories (The Howling Man) (all editions)'
+  url: https://openlibrary.org/works/OL4207017W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: "FantLab: Charles Beaumont: Selected Stories (The Howling Man)"
   url: https://fantlab.ru/edition166481
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -26,6 +35,20 @@ sources:
   url: https://www.paperbackswap.com/Howling-Man/book/0812505522
 last_verified: '2026-11-19'
 locked: true
+isbn: '0913165239'
+pages: 404
+editions:
+- published: '1988'
+  publisher: Dark Harvest
+  isbn: '0913165239'
+  pages: 404
+  source: https://openlibrary.org/books/OL1633456M
+- published: 1992-03
+  publisher: Tom Doherty Assoc Llc
+  format: mass-market-paperback
+  isbn: '9780812505528'
+  pages: 572
+  source: https://openlibrary.org/books/OL9530405M
 contents:
 - title: Introduction
   author: Roger Anker

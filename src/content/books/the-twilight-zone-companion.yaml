@@ -13,6 +13,12 @@ ids:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'openlibrary.org: The Twilight Zone Companion'
+  url: https://openlibrary.org/works/OL13402428W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: The Twilight Zone Companion (all editions)'
+  url: https://openlibrary.org/works/OL4296330W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SF Encyclopedia: Twilight Zone, The'
@@ -25,6 +31,8 @@ sources:
   url: https://rodserling.com/?p=2240
 last_verified: '2026-11-19'
 locked: true
+isbn: '0553014161'
+pages: 447
 editions:
 - published: '1982'
   publisher: Bantam Books

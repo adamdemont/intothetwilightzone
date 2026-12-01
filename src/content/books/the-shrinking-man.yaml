@@ -7,6 +7,9 @@ description: A man exposed to a strange mist begins to shrink; Matheson adapted 
   Man (1957). Listed because Richard Matheson wrote for The Twilight Zone; the novel itself has no direct tie to
   the show.
 sources:
+- title: 'Open Library: The Shrinking Man (all editions)'
+  url: https://openlibrary.org/works/OL64219W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'Wikipedia: The Shrinking Man'
   url: https://en.wikipedia.org/wiki/The_Shrinking_Man
 research_confidence: high
@@ -15,3 +18,68 @@ last_verified: '2026-11-19'
 locked: true
 tags:
 - no-direct-tie
+publisher: 'Fawcett Publications'
+pages: 192
+editions:
+- published: '1962'
+  publisher: Fawcett Publications
+  format: paperback
+  pages: 192
+  source: https://openlibrary.org/books/OL22047460M
+- published: '1964'
+  publisher: Fawcett
+  format: mass-market-paperback
+  isbn: '9780449195772'
+  source: https://openlibrary.org/books/OL10266655M
+- published: '1969'
+  publisher: Bantam Books
+  format: paperback
+  isbn: '9780552082457'
+  pages: 188
+  source: https://openlibrary.org/books/OL7790101M
+- published: '1969-05-01'
+  publisher: Bantam
+  isbn: '9780553039702'
+  source: https://openlibrary.org/books/OL45638401M
+- published: '1973'
+  publisher: David Bruce and Watson
+  format: hardcover
+  isbn: '9780851270227'
+  source: https://openlibrary.org/books/OL11597711M
+- published: '1979'
+  publisher: Penguin Publishing Group
+  isbn: '9780425040218'
+  source: https://openlibrary.org/books/OL44265126M
+- published: '1979'
+  publisher: Gregg Press
+  isbn: '0839825471'
+  pages: 413
+  source: https://openlibrary.org/books/OL4412895M
+- published: 1993-02
+  publisher: Buccaneer Books
+  format: library-binding
+  isbn: '9780899683522'
+  source: https://openlibrary.org/books/OL9544115M
+- published: '1995-04-15'
+  publisher: Tor Books
+  format: paperback
+  isbn: '9780812522990'
+  pages: 320
+  source: https://openlibrary.org/books/OL9574169M
+- published: '2001-02-01'
+  publisher: Rebound by Sagebrush
+  format: library-binding
+  isbn: '9781417646654'
+  source: https://openlibrary.org/books/OL11760653M
+- published: '2001-02-24'
+  publisher: Tor Books
+  format: paperback
+  isbn: '9780312856649'
+  pages: 352
+  source: https://openlibrary.org/books/OL9850827M
+- published: '2001-05-20'
+  publisher: Gauntlet
+  format: hardcover
+  isbn: '9781887368483'
+  pages: 302
+  source: https://openlibrary.org/books/OL8708174M

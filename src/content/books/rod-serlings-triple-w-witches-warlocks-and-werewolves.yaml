@@ -9,6 +9,9 @@ description: A paperback anthology of supernatural stories by various writers so
 relevance: related
 research_confidence: high
 sources:
+- title: 'Open Library: Rod Serling’s Triple W: Witches, Warlocks and Werewolves (all editions)'
+  url: https://openlibrary.org/works/OL35677355W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: "Rising Shadow: Rod Serling’s Triple W: Witches, Warlocks and Werewolves"
   url: https://www.risingshadow.net/book/79569-rod-serlings-triple-w
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -18,6 +21,12 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 last_verified: '2026-11-19'
 locked: true
+pages: 181
+editions:
+- published: '1963'
+  publisher: Bantam Books
+  pages: 181
+  source: https://openlibrary.org/books/OL48120536M
 contents:
 - title: Introduction
 - title: The Amulet

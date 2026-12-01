@@ -6,6 +6,9 @@ kind: novel
 description: An afterlife novel, filmed in 1998 with Robin Williams. Listed because Richard Matheson wrote for The
   Twilight Zone; the novel itself has no direct tie to the show.
 sources:
+- title: 'Open Library: What Dreams May Come (all editions)'
+  url: https://openlibrary.org/works/OL64221W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: 'Wikipedia: What Dreams May Come (Matheson novel)'
   url: https://en.wikipedia.org/wiki/What_Dreams_May_Come_(Matheson_novel)
 research_confidence: high
@@ -14,3 +17,60 @@ last_verified: '2026-11-19'
 locked: true
 tags:
 - no-direct-tie
+publisher: 'Putnam'
+isbn: '9780399121487'
+pages: 304
+editions:
+- published: '1978'
+  publisher: Putnam
+  pages: 304
+  source: https://openlibrary.org/books/OL4716413M
+- published: '1978-09-19'
+  publisher: Putnam Pub Group
+  format: hardcover
+  isbn: '9780399121487'
+  source: https://openlibrary.org/books/OL35673035M
+- published: '1979'
+  publisher: Joseph
+  isbn: '0718117980'
+  pages: 304
+  source: https://openlibrary.org/books/OL17262876M
+- published: '1979'
+  publisher: Berkley
+  isbn: '9780425042021'
+  pages: 264
+  source: https://openlibrary.org/books/OL24980994M
+- published: 1979-08
+  publisher: Berkley Pub Group
+  isbn: '9780425042021'
+  source: https://openlibrary.org/books/OL7501036M
+- published: '1981'
+  publisher: Sphere
+  isbn: '0722158823'
+  pages: 264
+  source: https://openlibrary.org/books/OL21502774M
+- published: '1998'
+  publisher: Tom Doherty Associates
+  isbn: '9780812570946'
+  pages: 278
+  source: https://openlibrary.org/books/OL24223649M
+- published: 1998-05
+  publisher: Gauntlet Press
+  format: hardcover
+  isbn: '9781887368179'
+  pages: 320
+  source: https://openlibrary.org/books/OL9447705M
+- published: '1998-10-15'
+  publisher: Tor Books
+  format: paperback
+  isbn: '9780812570946'
+  pages: 288
+  source: https://openlibrary.org/books/OL9618069M
+- published: '1999'
+  publisher: St. Martin's Press
+  isbn: '9780312871444'
+  source: https://openlibrary.org/books/OL51600087M
+- published: '2004'
+  publisher: Tor
+  isbn: '0765308703'
+  source: https://openlibrary.org/books/OL3691076M

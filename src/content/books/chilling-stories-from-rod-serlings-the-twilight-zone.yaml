@@ -12,6 +12,12 @@ episodes:
 relevance: core
 research_confidence: high
 sources:
+- title: 'openlibrary.org: Chilling Stories from Rod Serling''s The Twilight Zone'
+  url: https://openlibrary.org/works/OL8249869W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: Chilling Stories from Rod Serling''s The Twilight Zone (all editions)'
+  url: https://openlibrary.org/works/OL16084182W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Martin Grams, 'Revisiting Twilight Zone Books' (2025)
@@ -22,3 +28,26 @@ sources:
   url: https://en.wikipedia.org/wiki/Twilight_Zone_literature
 last_verified: '2026-11-19'
 locked: true
+pages: 190
+editions:
+- published: '1965'
+  publisher: Grosset & Dunlap
+  pages: 190
+  source: https://openlibrary.org/books/OL24936428M
+- published: '1970'
+  publisher: Tempo Books / Grosset & Dunlap
+  format: mass-market-paperback
+  pages: 190
+  source: https://openlibrary.org/books/OL24980620M
+- published: '1971'
+  publisher: Grosset & Dunlap, Inc.
+  isbn: '9780448047898'
+  source: https://openlibrary.org/books/OL7539714M
+- published: 2000-01
+  publisher: Tempo Books
+  format: paperback
+  isbn: '9780448124858'
+  pages: 190
+  source: https://openlibrary.org/books/OL10265083M
+- isbn: '9780448053974'
+  source: https://openlibrary.org/books/OL7539733M

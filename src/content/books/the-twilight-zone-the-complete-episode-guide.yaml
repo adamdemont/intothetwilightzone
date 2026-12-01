@@ -11,7 +11,15 @@ relevance: core
 tags:
 - self-published
 sources:
+- title: 'books.google.com: The Twilight Zone - The Complete Episode Guide'
+  url: https://books.google.com/books/about/The_Twilight_Zone_The_Complete_Episode_G.html?id=vHlpEAAAQBAJ
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 locked: true
 description: A self-published 2021 episode guide by Nick Naughton.
+editions:
+- published: '2022-02-11'
+  publisher: epubli
+  isbn: '3754949888'
+  source: https://books.google.com/books/about/The_Twilight_Zone_The_Complete_Episode_G.html?id=vHlpEAAAQBAJ

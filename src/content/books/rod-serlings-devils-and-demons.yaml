@@ -9,6 +9,12 @@ description: A Serling-branded paperback anthology of demonic and supernatural t
 relevance: related
 research_confidence: high
 sources:
+- title: 'openlibrary.org: Rod Serling''s Devils and Demons'
+  url: https://openlibrary.org/works/OL35346299W/editions.json
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
+- title: 'Open Library: Rod Serling''s Devils and Demons (all editions)'
+  url: https://openlibrary.org/works/OL1674718W
+  note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
 - title: "Wikipedia: Rod Serling's Devils and Demons"
   url: https://en.wikipedia.org/wiki/Rod_Serling%27s_Devils_and_Demons
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -18,6 +24,15 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 last_verified: '2026-11-19'
 locked: true
+pages: 212
+editions:
+- published: '1967'
+  publisher: Bantam Books
+  pages: 212
+  source: https://openlibrary.org/books/OL5535559M
+- published: '1967-01-01'
+  publisher: Bantam
+  source: https://openlibrary.org/books/OL47761279M
 contents:
 - title: Introduction
   note: introduction

@@ -4,6 +4,10 @@ authors:
 kind: anthology
 relevance: core
 sources:
+- title: 'books.google.com: The New Twilight Zone: 21 Tales By the Greatest Sci-Fi and Dark Fantasy Writers of Our
+    Time'
+  url: https://books.google.com/books?vid=ISBN9780380759262
+  note: Read 2026-12-01 for its publisher, date, ISBN or page count.
 - title: "FantLab: The New Twilight Zone: 21 Tales By the Greatest Sci-Fi and Dark Fantasy Writers of Our Time"
   url: https://fantlab.ru/edition337938
   note: Read 2026-12-01 for the book's contents and edition facts.
@@ -11,6 +15,10 @@ sources:
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 description: An anthology edited by Martin H. Greenberg of new stories in the Twilight Zone tradition, published
   under license from Carol Serling.
+publisher: 'MJF Books'
+published: '1997-07'
+isbn: '1567310834'
+pages: 303
 contents:
 - title: 'Introduction: Two Years in the Twilight Zone'
   author: Alan Brennert
