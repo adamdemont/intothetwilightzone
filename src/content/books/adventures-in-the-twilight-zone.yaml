@@ -13,6 +13,9 @@ ids:
 relevance: core
 research_confidence: medium
 sources:
+- title: "FantLab: Adventures in the Twilight Zone"
+  url: https://fantlab.ru/edition363640
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: PaperbackSwap listing (ISBN 0886776627)
@@ -21,3 +24,57 @@ sources:
   url: https://worldswithoutend.com/novel.asp?id=36712
 last_verified: '2026-11-19'
 locked: true
+contents:
+- title: Introduction
+  note: article
+- title: The Repossessed
+  author: J. Neil Schulman
+- title: Ballad of the Outer Life
+  author: Margaret Ball
+- title: Desert Passage
+  author: Randall Peterson
+- title: A Death in the Valley
+  author: Robert Sampson
+- title: The Sacrifice of Shadows
+  author: Billie Sue Mosiman
+- title: Darkened Roads
+  author: Richard Gilliam
+- title: Dead and Naked
+  author: Pamela Sargent
+- title: My Mother and I Go Shopping
+  author: Lawrence Watt-Evans
+- title: The Knight of Greenwich Village
+  author: Don D'Ammassa
+- title: Peace on Earth
+  author: Terry Beatty, Wendi Lee
+- title: A Breeze from a Distant Shore
+  author: Peter Crowther
+- title: My Wiccan, Wiccan Ways
+  author: Brad Linaweaver
+- title: Dark Secrets
+  author: Edward E. Kramer
+- title: Reality
+  author: Steve Antczak
+- title: Marticora
+  author: Brian McNaughton
+- title: The Shackles of Buried Sins
+  author: Lois Tilton
+- title: Sorcerer's Mate
+  author: M. E. Beckett
+- title: Daddy's Girl
+  author: Kimberly Rufer-Bach
+- title: Something Shiny for Mrs. Cauldwell
+  author: Fred Olen Ray
+- title: Hope as an Element of Cold Dark Matter
+  author: Rick Wilber
+  note: first published 1994
+- title: Mittens and Hotfoot
+  author: Lawrence Watt-Evans
+- title: The House at the Edge of the World
+  author: Juleen Brantingham
+- title: Baby Girl Diamond
+  author: Adam-Troy Castro
+- title: Lindemann's Catch
+  author: Rod Serling
+  note: first published 1960
+contents_source: https://fantlab.ru/edition363640

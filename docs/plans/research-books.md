@@ -1,7 +1,6 @@
 # Content plan: Read > Books
 
-**Date:** 2026-12-01 · **Status:** waiting on Adam's answers to the seven questions in section 8. No research or
-building starts until he answers. · **Approved so far:** Adam chose Books as the next category (card, 2026-12-01).
+**Date:** 2026-12-01 · **Status:** approved by Adam 2026-12-01 18:44 UTC (card: "Approve all seven"), Q1 to Q7 as recommended. · **Approved so far:** Adam chose Books as the next category (card, 2026-12-01).
 **Checklist:** docs/RESEARCH_CHECKLIST.md, Read. **Follows:** docs/plans/research-read.md (2026-11-24, the first
 Read pass), decision 0005 (records with sources are included; fan votes flag doubtful ones), decision 0009 (book
 covers are never hosted), the Serling rule (anything he touched is in), and "media are never categories".
@@ -134,7 +133,7 @@ and Anne Serling's books are described with care and in our own words.
 - Table columns and sort order as in section 4 (Adam asked threads to choose per table).
 
 ## Waiting on Adam
-- Q1 to Q7 above.
+- Nothing. Q1 to Q7 approved as recommended (2026-12-01 18:44 UTC).
 
 ## Found, for later
 - *The Twilight Zone Companion* and *The Twilight Zone Companion (3rd edition)* are two records (fixed in step 1

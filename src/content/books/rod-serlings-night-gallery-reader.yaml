@@ -6,6 +6,9 @@ kind: anthology
 published: '1987'
 relevance: related
 sources:
+- title: "FantLab: Rod Serling's Night Gallery Reader"
+  url: https://fantlab.ru/edition260896
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: 'Open Library: Rod Serling''s Night Gallery Reader (work record)'
   url: https://openlibrary.org/works/OL1674748W/Rod_Serling's_Night_Gallery_Reader
   note: 'Read 2026-11-24: "First published in 1987".'
@@ -15,3 +18,76 @@ last_verified: '2026-11-24'
 locked: true
 description: An anthology edited by Carol Serling and Martin H. Greenberg of the short stories that Night Gallery
   adapted, by writers such as H. P. Lovecraft, Fritz Leiber and Basil Copper.
+contents:
+- title: Introduction
+  author: Carol Serling
+  note: article
+- title: The Escape Route
+  author: Rod Serling
+  episode: films/night-gallery-pilot
+  note: novella
+- title: The Dead Man
+  author: Fritz Leiber
+  story: the-dead-man-leiber-story
+  episode: films/night-gallery-s1e01
+- title: The Little Black Bag
+  author: Cyril M. Kornbluth
+  story: the-little-black-bag-kornbluth-story
+  episode: films/night-gallery-s1e02
+- title: The House
+  author: André Maurois
+  episode: films/night-gallery-s1e03
+- title: The Boy Who Predicted Earthquakes
+  author: Margaret St. Clair
+  story: the-boy-who-predicted-earthquakes-st-clair-story
+  episode: films/night-gallery-s2e01
+- title: The Academy
+  author: David Ely
+  story: the-academy-ely-story
+  episode: films/night-gallery-s2e04
+- title: The Devil Is Not Mocked
+  author: Manly Wade Wellman
+  story: the-devil-is-not-mocked-wellman-story
+  episode: films/night-gallery-s2e06
+- title: Brenda
+  author: Margaret St. Clair
+  story: brenda-st-clair-story
+  episode: films/night-gallery-s2e07
+- title: Big Surprise
+  author: Richard Matheson
+  story: big-surprise-matheson-story
+  episode: films/night-gallery-s2e08
+- title: House — with Ghost
+  author: August Derleth
+  episode: films/night-gallery-s2e09
+- title: The Dark Boy
+  author: August Derleth
+  story: the-dark-boy-derleth-story
+  episode: films/night-gallery-s2e10
+- title: Pickman's Model
+  author: H. P. Lovecraft
+  story: pickmans-model-lovecraft-story
+  episode: films/night-gallery-s2e11
+- title: Cool Air
+  author: H. P. Lovecraft
+  story: cool-air-lovecraft-story
+  episode: films/night-gallery-s2e12
+- title: Sorworth Place
+  author: Russell Kirk
+  story: sorworth-place-kirk-story
+  episode: films/night-gallery-s2e17
+- title: The Return of the Sorcerer
+  author: Clark Ashton Smith
+  story: the-return-of-the-sorcerer-smith-story
+  episode: films/night-gallery-s3e01
+- title: The Girl with the Hungry Eyes
+  author: Fritz Leiber
+  story: the-girl-with-the-hungry-eyes-leiber-story
+  episode: films/night-gallery-s3e02
+- title: The Horsehair Trunk
+  author: Davis Grubb
+  story: the-horsehair-trunk-grubb-story
+  episode: films/night-gallery-s1e06
+- title: The Ring with the Velvet Ropes
+  author: Edward D. Hoch
+contents_source: https://fantlab.ru/edition260896

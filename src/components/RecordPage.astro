@@ -113,7 +113,7 @@ const jsonld = LD_TYPE[col] ? Object.fromEntries(Object.entries({
     </section>
   )}
   {publicTags(d.tags).length > 0 && <p class="small">{publicTags(d.tags).map((t) => <span class="tag">{t.replace(/-/g, ' ')}</span>)}</p>}
-  {(d.ids || d.links || d.url) && <p class="small">{d.url && <><a href={d.url} rel="noopener">Collection page</a>{(d.ids || d.links) && ' · '}</>}<ExtLinks ids={d.ids} links={d.links} /></p>}
+  {(d.ids || d.links || d.url) && <p class="small">{d.url && <><a href={d.url} rel="noopener">Collection page</a>{(d.ids || d.links) && ' · '}</>}<ExtLinks ids={d.ids} links={d.links} shops={col !== 'books'} /></p>}
   <Related recKey={key} />
   <Media media={d.media} recKey={key} />
   <Sources sources={d.sources ?? []} verified={d.last_verified} />

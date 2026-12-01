@@ -21,6 +21,9 @@ ids:
 relevance: core
 research_confidence: high
 sources:
+- title: "Rising Shadow: Stories From The Twilight Zone"
+  url: https://www.risingshadow.net/book/79568-stories-from-the-twilight-zone
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Martin Grams, 'Revisiting Twilight Zone Books' (2025)
@@ -31,3 +34,17 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+contents:
+- title: The Mighty Casey
+  episode: 1959/the-mighty-casey
+- title: Escape Clause
+  episode: 1959/escape-clause
+- title: Walking Distance
+  episode: 1959/walking-distance
+- title: The Fever
+  episode: 1959/the-fever
+- title: Where Is Everybody?
+  episode: 1959/where-is-everybody
+- title: The Monsters Are Due on Maple Street
+  episode: 1959/the-monsters-are-due-on-maple-street
+contents_source: https://www.risingshadow.net/book/79568-stories-from-the-twilight-zone

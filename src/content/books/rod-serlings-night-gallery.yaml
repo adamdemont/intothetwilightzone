@@ -9,6 +9,9 @@ description: A paperback of Serling's prose versions of stories he wrote for his
 relevance: related
 research_confidence: high
 sources:
+- title: "FantLab: Rod Serling's Night Gallery"
+  url: https://fantlab.ru/work14707
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SF Encyclopedia: Serling, Rod'
@@ -17,3 +20,15 @@ last_verified: '2026-11-19'
 locked: true
 categories:
 - reading/serling-own-writing
+contents:
+- title: The Sole Survivor
+- title: Make Me Laugh
+  episode: films/night-gallery-s1e04
+- title: Pamela's Voice
+  episode: films/night-gallery-s1e05
+- title: Does the Name Grimsby Do Anything to You?
+- title: Clean Kills and Other Trophies
+  episode: films/night-gallery-s1e04
+- title: They're Tearing Down Tim Riley's Bar
+  episode: films/night-gallery-s1e06
+contents_source: https://fantlab.ru/work14707

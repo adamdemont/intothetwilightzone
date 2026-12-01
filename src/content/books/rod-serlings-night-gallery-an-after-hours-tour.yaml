@@ -12,7 +12,19 @@ description: Detailed production history and episode guide to Night Gallery, the
 relevance: related
 research_confidence: medium
 sources:
+- title: 'Night Gallery (the authors’ site): The Books'
+  url: https://www.nightgallery.net/books
+  note: Read 2026-12-01 for the second edition.
 - title: RodSerling.com books page
   url: https://rodserling.com/?p=2240
 last_verified: '2026-11-19'
 locked: true
+editions:
+- published: '1999'
+  publisher: Syracuse University Press
+  isbn: '0815605358'
+  note: First edition.
+- publisher: Creature Features
+  format: hardcover
+  note: Second edition, which "revises, updates, and vastly expands the first edition" with new interviews and more than 900 photographs; also issued as a deluxe slipcase version. The authors' page gives no year.
+  source: https://www.nightgallery.net/books

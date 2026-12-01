@@ -14,9 +14,20 @@ ids:
   amazon_asin: 144226067X
 research_confidence: high
 sources:
+- title: 'Open Library: ISBN 9781442260672'
+  url: https://openlibrary.org/books/OL27702873M
+  note: Read 2026-12-01 for the publisher, date, binding and page count.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: LSU Faculty Books repository
   url: https://repository.lsu.edu/facultybooks/130
 last_verified: '2026-11-19'
 locked: true
+pages: 268
+editions:
+- published: '2016-02-02'
+  publisher: Rowman & Littlefield
+  format: hardcover
+  isbn: '9781442260672'
+  pages: 268
+  source: https://openlibrary.org/books/OL27702873M

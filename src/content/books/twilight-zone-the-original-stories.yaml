@@ -47,6 +47,9 @@ ids:
   amazon_asin: 038089601X
 research_confidence: high
 sources:
+- title: "FantLab: Twilight Zone: The Original Stories"
+  url: https://fantlab.ru/edition260792
+  note: Read 2026-12-01 for the book's contents and edition facts.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Worlds Without End: contents'
@@ -55,3 +58,124 @@ sources:
   url: https://blackwells.co.uk/bookshop/product/The-Twilight-Zone-by-Martin-Harry-Greenberg-Richard-Matheson-Charles-Waugh/9780380896011
 last_verified: '2026-11-19'
 locked: true
+contents:
+- title: Preface
+  author: Carol Serling
+  note: article
+- title: Introduction
+  author: Richard Matheson
+  note: article
+- title: One for the Angels
+  episode: 1959/one-for-the-angels
+- title: Perchance to Dream
+  author: Charles Beaumont
+  story: perchance-to-dream-beaumont-story
+  episode: 1959/perchance-to-dream
+- title: Disappearing Act
+  author: Richard Matheson
+  story: disappearing-act-matheson-story
+  episode: 1959/and-when-the-sky-was-opened
+- title: Time Enough at Last
+  author: Lyn Venable
+  story: time-enough-at-last-venable-story
+  episode: 1959/time-enough-at-last
+- title: What You Need
+  author: Lewis Padgett
+  story: what-you-need-padgett-story
+  episode: 1959/what-you-need
+- title: Third from the Sun
+  author: Richard Matheson
+  story: third-from-the-sun-matheson-story
+  episode: 1959/third-from-the-sun
+- title: Elegy
+  author: Charles Beaumont
+  story: elegy-beaumont-story
+  episode: 1959/elegy
+- title: Brothers Beyond the Void
+  author: Paul W. Fairman
+  story: brothers-beyond-the-void-fairman-story
+  episode: 1959/people-are-alike-all-over
+- title: The Howling Man
+  author: Charles Beaumont
+  story: the-howling-man-beaumont-story
+  episode: 1959/the-howling-man
+- title: It's a Good Life
+  author: Jerome Bixby
+  story: its-a-good-life-bixby-story
+  episode: 1959/its-a-good-life
+- title: The Valley Was Still
+  author: Manly Wade Wellman
+  story: the-valley-was-still-wellman-story
+  episode: 1959/still-valley
+- title: The Jungle
+  author: Charles Beaumont
+  story: the-jungle-beaumont-story
+  episode: 1959/the-jungle
+- title: To Serve Man
+  author: Damon Knight
+  story: to-serve-man-knight-story
+  episode: 1959/to-serve-man
+- title: Little Girl Lost
+  author: Richard Matheson
+  story: little-girl-lost-matheson-story
+  episode: 1959/little-girl-lost
+- title: Four O'Clock
+  author: Price Day
+  story: four-oclock-day-story
+  episode: 1959/four-oclock
+- title: I Sing the Body Electric
+  author: Ray Bradbury
+  episode: 1959/i-sing-the-body-electric
+- title: The Changing of the Guard
+  episode: 1959/the-changing-of-the-guard
+- title: In His Image
+  author: Charles Beaumont
+  episode: 1959/in-his-image
+- title: Mute
+  author: Richard Matheson
+  story: mute-matheson-story
+  episode: 1959/mute
+- title: Death Ship
+  author: Richard Matheson
+  story: death-ship-matheson-story
+  episode: 1959/death-ship
+- title: The Devil, You Say?
+  author: Charles Beaumont
+  story: the-devil-you-say-beaumont-story
+  episode: 1959/printers-devil
+- title: Blind Alley
+  author: Malcolm Jameson
+  story: blind-alley-jameson-story
+  episode: 1959/of-late-i-think-of-cliffordville
+- title: Song for a Lady
+  author: Charles Beaumont
+  story: song-for-a-lady-beaumont-story
+  episode: 1959/passage-on-the-lady-anne
+- title: Steel
+  author: Richard Matheson
+  story: steel-matheson-story
+  episode: 1959/steel
+- title: Nightmare at 20,000 Feet
+  author: Richard Matheson
+  story: nightmare-at-20-000-feet-matheson-story
+  episode: 1959/nightmare-at-20-000-feet
+- title: The Old Man
+  author: Henry Slesar
+  story: the-old-man-slesar-story
+  episode: 1959/the-old-man-in-the-cave
+- title: The Self-Improvement of Salvadore Ross
+  author: Henry Slesar
+  story: the-self-improvement-of-salvadore-ross-slesar-story
+  episode: 1959/the-self-improvement-of-salvadore-ross
+- title: The Beautiful People
+  author: Charles Beaumont
+  story: the-beautiful-people-beaumont-story
+  episode: 1959/number-12-looks-just-like-you
+- title: Long Distance Call
+  author: Richard Matheson
+  episode: 1959/long-distance-call
+- title: An Occurrence at Owl Creek Bridge
+  author: Ambrose Bierce
+  story: an-occurrence-at-owl-creek-bridge-bierce-story
+  episode: 1959/an-occurrence-at-owl-creek-bridge
+contents_source: https://fantlab.ru/edition260792
