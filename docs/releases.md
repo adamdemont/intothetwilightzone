@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-02 — Articles: 11 more, on the 2019 series and Anne Serling's memories of her father
+
+Visitors can now:
+- Read how the 2019 series ended after two seasons (SYFY WIRE, TheWrap, /Film) and BGR's 2026 case for a second look.
+- Read the history of the New Year's Twilight Zone marathon (Den of Geek, 2018) and SYFY WIRE on why the show endures.
+- Find five pieces with Anne Serling on her father and her memoir As I Knew Him (Los Angeles Times via HeraldNet, Fox
+  News, We Are Movie Geeks, the Rod Serling Memorial Foundation and Salt Lake Community College's paper), shown on her
+  page and Rod Serling's.
+
+Known not to work yet:
+- A HuffPost piece on Anne Serling's memoir has no byline or date on its page, so it is not added; Reactor's pages could not be read.
+
 ## 2026-12-02 — Essays: Serling's own essays first, 35 new essays and chapters
 
 Visitors can now:
@@ -27,6 +39,7 @@ Known not to work yet:
   (listed in docs/plans/research-essays.md).
 - *The Many Lives of The Twilight Zone* (2022) doesn't list its essays yet: the library catalogue that has its
   contents refused the reader.
+
 ## 2026-12-02 — Articles: 17 more, from Time's 1987 verdict to Carol Serling's obituaries
 
 Visitors can now:
