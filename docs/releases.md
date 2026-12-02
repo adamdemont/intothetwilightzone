@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-02 — Dead links mended after the weekly link check
+
+Visitors can now:
+- Follow working links only on 10 pages: eight radio drama episodes no longer link to Audible listings that Audible
+  has withdrawn ("Audiobook is not available"), and two book pages swap a page that is gone for its Wayback Machine
+  copy or drop it with a note.
+
+Known not to work yet:
+- 13 more Audible radio drama links and 5 other links were reported as broken but could not be confirmed (the sites
+  turned away the checker); they are listed for a person to check in the overnight review sheet.
+
 ## 2026-12-02 — Media Library tables open quickly and sort from the keyboard
 
 Visitors can now:
