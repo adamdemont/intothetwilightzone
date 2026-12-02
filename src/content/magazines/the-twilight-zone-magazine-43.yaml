@@ -1,10 +1,14 @@
 title: 'The Twilight Zone Magazine, #43'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 43
+volume_number: Vol. 6, No. 3
 cover_date: Aug 1986
 order: 43
 publisher: TZ Publications, Inc.
-cover_artist: Len de Lessio (photograph)
 editor: Michael Blaine
+cover_artist: Len de Lessio (photograph)
+description: August 1986 issue, edited by Michael Blaine. Teleplay concluded in Oct 1986 (#44).
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60179
 sources:
@@ -13,23 +17,82 @@ sources:
   note: 'Read 2026-11-24 for the cover credit: "Cover photograph by Len de Lessio" (contents page, printed in capitals).'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'August 1986 issue, edited by Michael Blaine. Fiction: "Watchdogs" by Robert Silverberg; "Post Time"
-  by Bruce Jay Friedman; "Angel''s Eyes" by Garry Kilworth; "Portrait: Edward Larabee" by Barbara Owens; "Milk"
-  by Donald R. Burleson; "I''ll Drown My Book" by Chet Williamson; "This Year, Next Year" by Andrew Weiner; "Epiphany"
-  by John Shea; "In the Gray Place" by Roger Parson. Features: Interview: Whitley Strieber, by Stanley Wiater; Movie
-  Preview: Aliens and Solar Babies, by James Verniere; Breaking In: Chet Williamson (Robin Bromley); Rod Serling''s
-  Most Controversial Teleplay, by Hal Erickson (on ''He''s Alive''); Weird Weekend, by Gahan Wilson. Teleplay: "He''s
-  Alive (Part I)" by Rod Serling (He''s Alive (original series, Season 4, 1963)). Regular columns: In the Twilight
-  Zone; Letters; Books (E. F. Bleiler); Book Notes (Jonathan White); TZ Tech (Robert Edelstein and Stefan Dziemianowicz);
-  Illuminations (Peter Rondinone); Screen (Gahan Wilson); TZ Video (Welch D. Everman). Vol. 6 No. 3. Teleplay concluded
-  in Oct 1986 (#44).'
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Watchdogs
+  author: Robert Silverberg
+  type: fiction
+- title: Post Time
+  author: Bruce Jay Friedman
+  type: fiction
+- title: Angel's Eyes
+  author: Garry Kilworth
+  type: fiction
+- title: 'Portrait: Edward Larabee'
+  author: Barbara Owens
+  type: fiction
+- title: Milk
+  author: Donald R. Burleson
+  type: fiction
+- title: I'll Drown My Book
+  author: Chet Williamson
+  type: fiction
+- title: This Year, Next Year
+  author: Andrew Weiner
+  type: fiction
+- title: Epiphany
+  author: John Shea
+  type: fiction
+- title: In the Gray Place
+  author: Roger Parson
+  type: fiction
+- title: 'Interview: Whitley Strieber'
+  author: Stanley Wiater
+  type: interview
+- title: 'Movie Preview: Aliens and Solar Babies'
+  author: James Verniere
+  type: preview
+- title: 'Breaking In: Chet Williamson'
+  author: Robin Bromley
+  type: article
+- title: Rod Serling's Most Controversial Teleplay
+  author: Hal Erickson (on 'He's Alive')
+  type: article
+- title: Weird Weekend
+  author: Gahan Wilson
+  type: article
+- title: He's Alive (Part I)
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/hes-alive
+- title: In the Twilight Zone
+  type: column
+- title: Letters
+  type: letters
+- title: Books
+  author: E. F. Bleiler
+  type: column
+- title: Book Notes
+  author: Jonathan White
+  type: column
+- title: TZ Tech
+  author: Robert Edelstein and Stefan Dziemianowicz
+  type: column
+- title: Illuminations
+  author: Peter Rondinone
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: TZ Video
+  author: Welch D. Everman
+  type: column
 teleplays:
 - title: He's Alive (part 1 of 2)
   writer: Rod Serling

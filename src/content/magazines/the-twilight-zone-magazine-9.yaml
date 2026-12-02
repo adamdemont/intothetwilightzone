@@ -1,13 +1,17 @@
 title: 'The Twilight Zone Magazine, #9'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 9
+volume_number: Vol. 1, No. 9
 cover_date: Dec 1981
 order: 9
 publisher: TZ Publications, Inc.
-cover_artist: Peter Frommig
 editor: T.E.D. Klein
-description: December 1981 issue with an interview with Harlan Ellison, Mike Ashley's 'Essential Writers' piece
-  on M.R. James paired with a reprint of James's 'The Ash Tree', and fiction by Joe R. Lansdale and Jack McDevitt.
-  It ran part nine of Zicree's guide and Serling's teleplay 'The Midnight Sun'.
+cover_artist: Peter Frommig
+description: December 1981 issue with an interview with Harlan Ellison, Mike Ashley's 'Essential Writers' piece on M.R.
+  James paired with a reprint of James's 'The Ash Tree', and fiction by Joe R. Lansdale and Jack McDevitt. It ran part nine
+  of Zicree's guide and Serling's teleplay 'The Midnight Sun'. "The Emerson Effect" was Jack McDevitt's first professionally
+  published fiction. Haskell Barkin adapted "All a Clone by the Telephone" for Tales from the Darkside.
 episodes:
 - 1959/the-midnight-sun
 links:
@@ -19,8 +23,64 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 9'
   url: https://twilightzonevortex.blogspot.com/2018/06/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: Peter Frommig".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: A Note from the Publisher
+  type: editorial
+  author: Carol Serling
+- title: 'In the Twilight Zone: "Required reading . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'TZ Interview: Harlan Ellison'
+  type: interview
+  author: Tom Staicar
+- title: Age of Reason
+  type: fiction
+  author: David St. Marie
+- title: Forest God
+  type: fiction
+  author: Jaspar Witco
+- title: Handyman
+  type: fiction
+  author: Kenneth Goodman
+- title: The Pasture
+  type: fiction
+  author: Joe R. Lansdale
+- title: All a Clone by the Telephone
+  type: fiction
+  author: Haskell Barkin
+- title: 'TZ Screen Preview: The Quest for Fire'
+  type: preview
+  author: Ed Naha
+- title: 'The Essential Writers: M.R. James'
+  type: article
+  author: Mike Ashley
+- title: The Ash Tree
+  type: fiction
+  author: M.R. James
+- title: On 202
+  type: fiction
+  author: Jeff Hecht
+- title: The Emerson Effect
+  type: fiction
+  author: Jack McDevitt
+- title: 'Show-by-Show Guide: TV''s Twilight Zone: Part Nine'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Midnight Sun
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-midnight-sun
+- title: 'Looking Ahead: In January''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2018/06/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: The Midnight Sun
   writer: Rod Serling

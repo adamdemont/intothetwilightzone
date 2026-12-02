@@ -1,14 +1,16 @@
 title: 'The Twilight Zone Magazine, #4'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 4
+volume_number: Vol. 1, No. 4
 cover_date: Jul 1981
 order: 4
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Linda Lippa
-description: July 1981 issue with a two-part profile of director Richard Donner and fiction by Robert Silverberg,
-  Joe R. Lansdale ('The Dump'), Charles L. Grant, Stanley Schmidt, Ron Goulart and Robert Sheckley. Marc Scott Zicree's
-  episode guide reached the second season (part four), and the reprinted teleplay was Rod Serling's 'The Eye of
-  the Beholder'.
+description: July 1981 issue with a two-part profile of director Richard Donner and fiction by Robert Silverberg, Joe R.
+  Lansdale ('The Dump'), Charles L. Grant, Stanley Schmidt, Ron Goulart and Robert Sheckley. Marc Scott Zicree's episode
+  guide reached the second season (part four), and the reprinted teleplay was Rod Serling's 'The Eye of the Beholder'.
 episodes:
 - 1959/eye-of-the-beholder
 links:
@@ -22,8 +24,70 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 4'
   url: https://twilightzonevortex.blogspot.com/2017/10/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: In The Twilight Zone
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: Camouflage
+  type: fiction
+  author: Stanley Schmidt
+- title: Smiley
+  type: fiction
+  author: Steve Rosse
+- title: Corn Dolly
+  type: fiction
+  author: Eileen Roy
+- title: Papa Gumbo
+  type: fiction
+  author: Ron Goulart
+- title: Silver
+  type: fiction
+  author: Charles L. Grant
+- title: Luna
+  type: fiction
+  author: G.W. Perriwils
+- title: 'TZ Profile: Richard Donner'
+  type: article
+  author: Robert Martin
+- title: 'TZ Profile: Donner as Filmmaker'
+  type: article
+  author: Robert Martin
+- title: A Thousand Paces Along the Via Dolorosa
+  type: fiction
+  author: Robert Silverberg
+- title: The Dump
+  type: fiction
+  author: Joe Lansdale
+- title: Escape
+  type: fiction
+  author: John Keefauver
+- title: The Swamp
+  type: fiction
+  author: Robert Sheckley
+- title: Summer Heat
+  type: fiction
+  author: Carmen C. Carter
+- title: The Rules of the Game
+  type: fiction
+  author: Jack Ritchie
+- title: 'Show-by-Show Guide: TV''s Twilight Zone, Part Four'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Eye of the Beholder
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/eye-of-the-beholder
+- title: 'Looking Ahead: In the August TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2017/10/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: Eye of the Beholder
   writer: Rod Serling

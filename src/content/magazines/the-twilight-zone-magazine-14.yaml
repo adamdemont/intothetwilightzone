@@ -1,14 +1,18 @@
 title: 'The Twilight Zone Magazine, #14'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 14
+volume_number: Vol. 2, No. 2
 cover_date: May 1982
 order: 14
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: William Stoneham
-description: May 1982 issue with Peter Straub's first short story 'The General's Wife', an interview with Terry
-  Gilliam, a set visit to 'Creepshow', and fiction by Connie Willis, Kit Reed, Robert Crais and Chet Williamson.
-  It paired George Clayton Johnson's story 'All of Us Are Dying' with Rod Serling's teleplay adapted from it, 'The
-  Four of Us Are Dying', alongside part fourteen of Zicree's guide.
+description: May 1982 issue with Peter Straub's first short story 'The General's Wife', an interview with Terry Gilliam,
+  a set visit to 'Creepshow', and fiction by Connie Willis, Kit Reed, Robert Crais and Chet Williamson. It paired George
+  Clayton Johnson's story 'All of Us Are Dying' with Rod Serling's teleplay adapted from it, 'The Four of Us Are Dying',
+  alongside part fourteen of Zicree's guide. George Clayton Johnson's story "All of Us Are Dying" ran beside Serling's teleplay
+  adapted from it, "The Four of Us Are Dying".
 episodes:
 - 1959/the-four-of-us-are-dying
 links:
@@ -25,8 +29,71 @@ sources:
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 14'
   url: https://twilightzonevortex.blogspot.com/2019/07/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: Happily ever after . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Music'
+  type: column
+  author: Jack Sullivan
+- title: 'TZ Interview: Terry Gilliam'
+  type: interview
+  author: James Verniere
+- title: The General's Wife
+  type: fiction
+  author: Peter Straub
+- title: Frontiers
+  type: fiction
+  author: Kit Reed
+- title: Front-Row Seats at the Creepshow
+  type: article
+  author: Ed Naha
+- title: 'TZ Screen Preview: Dark Crystal'
+  type: preview
+  author: James Verniere
+- title: The Other One
+  type: fiction
+  author: Rick Norwood
+- title: The Father of the Bride
+  type: fiction
+  author: Connie Willis
+- title: Turn Down for Richmond
+  type: fiction
+  author: G.J.A. O'Toole
+- title: Weigh Station
+  type: fiction
+  author: Robert Crais
+- title: J.C. in the Springtime
+  type: fiction
+  author: I. Daniel Roth
+- title: A Lover's Alibi
+  type: fiction
+  author: Chet Williamson
+- title: The Doomsday Poems
+  type: poem
+  author: Richard L. Tierney
+- title: All of Us Are Dying
+  type: fiction
+  author: George Clayton Johnson
+  story: all-of-us-are-dying-johnson-story
+- title: The Four of Us Are Dying
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-four-of-us-are-dying
+- title: 'Show-by-Show Guide: TV''s Twilight Zone, Part Fourteen'
+  type: guide
+  author: Marc Scott Zicree
+- title: 'Looking Ahead: In June''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2019/07/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: The Four of Us Are Dying
   writer: Rod Serling

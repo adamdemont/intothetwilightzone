@@ -9,7 +9,7 @@ Visitors can now:
 - See the scripts inside every script book, in the book's order, each linked to its episode: all ten volumes of
   Gauntlet Press's *As Timeless As Infinity* (all 92 of Serling's Twilight Zone scripts, with the alternate drafts
   each volume adds), the Best of paperback, and the Beaumont, Hamner, Sohl and both Forgotten Gems volumes.
-- Find the 43 issues of The Twilight Zone Magazine (and one TV Guide) that printed a script, on Read > Scripts and on
+- Find the 48 issues of The Twilight Zone Magazine (and one TV Guide) that printed a script, on Read > Scripts and on
   the episode's page.
 - See which libraries hold an episode's original script, down to box and folder: the Wisconsin Historical Society
   (98 produced and 8 unproduced Twilight Zone scripts), UCLA (46) and Ithaca College.
@@ -20,9 +20,47 @@ Visitors can now:
 
 Known not to work yet:
 - Matheson's two script volumes don't list their scripts: no readable page names all of them.
-- The scripts printed in six 1984-85 issues of the magazine are not yet identified.
 - Ten records found tonight (a Yale collection, six unproduced scripts, three school readers) wait for Adam's review
   before they show.
+
+## 2026-12-02 — Magazines: every issue's contents, and a page for each magazine
+
+Visitors can now:
+- Read the full contents of every issue of Rod Serling's The Twilight Zone Magazine (all 60, 1981 to 1989), all 11
+  issues of Night Cry and the 1983 annual, in printed order, with each piece's kind (fiction, interview, column, episode
+  guide, teleplay) and author. 45 teleplays the magazine printed link to their episodes.
+- Open a page for each magazine, The Twilight Zone Magazine and Night Cry, with its story, its editors and their dates,
+  and every issue in order; step through the run with Previous and Next on each issue.
+- See magazine work on the People pages of contributors who already have one (Stephen King, Richard Matheson, Harlan
+  Ellison and others).
+- Find five more magazines: the December 1984 TZ Trivia Quiz Book special, TV Guide's 1972 Rod Serling cover and its
+  2019 cover story, Fangoria #30 and Starlog #75 on Twilight Zone: The Movie, and Dark Discoveries #14, a 2009 fiftieth-anniversary special.
+- Filter the Magazines table by kind (issue, special, annual, cover story) and see Night Cry numbered 1 to 11.
+
+Known not to work yet:
+- 17 issues of The Twilight Zone Magazine have no cover artist (mostly film-still and photo covers with no photographer
+  credited).
+- The TZ Trivia Quiz Book's contents and editor are unknown; Famous Monsters of Filmland #259's Twilight Zone coverage is
+  still unverified.
+
+## 2026-12-02 — Short stories: eight more adapted stories, and every gap explained
+
+Visitors can now:
+- Read pages for eight more adapted stories, seven behind Night Gallery segments and one behind a 1985 episode, each saying where it
+  first appeared: André Maurois's "The House", Miriam Allen deFord's "A Death in the Family", August Derleth's "House
+  – with Ghost", R. C. Cook's "Green Fingers", Shamus Frazer's "The Tune in Dan's Café", Martin Waddell's "Whisper",
+  Vivian Meik's "The Doll of Death", and Arthur Gray's "The Everlasting Club" (The Cambridge Review, 1910), which
+  became "Devil's Alphabet".
+- See where eight more stories first appeared (among them Kuttner and Moore's "What You Need", Astounding, October 1945,
+  and A. E. van Vogt's "The Witch", Unknown Worlds, February 1943).
+
+Waiting for Adam's approval (preview builds only): the eight new story pages.
+
+Known not to work yet:
+- 13 stories still don't say where they first appeared: catalogues list no printing for them, or list one without
+  naming it. Each is named, with what was searched, in docs/plans/research-short-stories.md.
+- No story page for Night Gallery's "The Flip-Side of Satan", "Hell's Bells" and "Miracle at Camafeo", or the 1985
+  "Need to Know": no source names the stories they came from.
 
 ## 2026-12-02 — Short stories: Serling's own stories, the anthology originals, and where each story first appeared
 

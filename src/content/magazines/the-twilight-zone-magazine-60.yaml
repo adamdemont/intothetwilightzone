@@ -1,38 +1,89 @@
 title: 'The Twilight Zone Magazine, #60'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 60
+volume_number: Vol. 9, No. 2
 cover_date: Jun 1989
 order: 60
 publisher: TZ Publications, Inc.
 editor: Tappan King
 cover_artist: Gottfried Helnwein
-description: 'June 1989 issue, edited by Tappan King. Fiction: "Just Another Perfect Day" by John Varley; "Maggie
-  (TZ First)" by Dan Bennett; "Spuds (TZ First)" by Terry Runte; "The Carnival" by Charles Beaumont; "Timed Exposure"
-  by Richard Christian Matheson; "Exodus: 22:18" by Nancy Baker. Features: Return of the Zone, Part 5 by J. Michael
-  Straczynski; Remembering Charles Beaumont by Roger Anker; Your Three Minutes Are Up by George Clayton Johnson;
-  Rod Serling''s Night Gallery, Part 11 by Kathryn Drennan and J. Michael Straczynski; The Mind''s Ear by Jillian
-  Smith and Margaret Mayo McGlynn. Teleplay: "Nothing in the Dark" by George Clayton Johnson (Nothing in the Dark
-  (original series, 1962)). Regular columns: Editor''s Notes (Tappan King); Letters; Books (Edward Bryant); Screen
-  (Gahan Wilson); In the Twilight Zone; TZ Quiz; TZ Screening Room. Vol. 9 No. 2; final issue.'
+description: June 1989 issue, edited by Tappan King. final issue.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60151
 research_confidence: high
 sources:
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/books/rod-serlings-the-twilight-zone-magazine-june-1989-149947.html
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the June 1989 issue names "Author: Gottfried
-    Helnweinn", the catalogue''s spelling of Gottfried Helnwein.'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the June 1989 issue names "Author: Gottfried Helnweinn",
+    the catalogue''s spelling of Gottfried Helnwein.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
 - title: 'Twilight Zone Vortex: capsule history of the magazine'
   url: http://twilightzonevortex.blogspot.com/2012/01/rod-serlings-twilight-zone-magazine.html
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-24'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
 episodes:
 - 1959/nothing-in-the-dark
+contents:
+- title: Just Another Perfect Day
+  author: John Varley
+  type: fiction
+- title: Maggie (TZ First)
+  author: Dan Bennett
+  type: fiction
+- title: Spuds (TZ First)
+  author: Terry Runte
+  type: fiction
+- title: The Carnival
+  author: Charles Beaumont
+  type: fiction
+- title: Timed Exposure
+  author: Richard Christian Matheson
+  type: fiction
+- title: 'Exodus: 22:18'
+  author: Nancy Baker
+  type: fiction
+- title: Return of the Zone, Part 5
+  author: J. Michael Straczynski
+  type: article
+- title: Remembering Charles Beaumont
+  author: Roger Anker
+  type: article
+- title: Your Three Minutes Are Up
+  author: George Clayton Johnson
+  type: article
+- title: Rod Serling's Night Gallery, Part 11
+  author: Kathryn Drennan and J. Michael Straczynski
+  type: article
+- title: The Mind's Ear
+  author: Jillian Smith and Margaret Mayo McGlynn
+  type: article
+- title: Nothing in the Dark
+  author: George Clayton Johnson
+  type: teleplay
+  episode: 1959/nothing-in-the-dark
+- title: Editor's Notes
+  author: Tappan King
+  type: column
+- title: Letters
+  type: letters
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: In the Twilight Zone
+  type: column
+- title: TZ Quiz
+  type: column
+- title: TZ Screening Room
+  type: column
 teleplays:
 - title: Nothing in the Dark
   writer: George Clayton Johnson

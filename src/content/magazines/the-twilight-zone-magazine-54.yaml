@@ -1,28 +1,89 @@
 title: 'The Twilight Zone Magazine, #54'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 54
+volume_number: Vol. 8, No. 2
 cover_date: Jun 1988
 order: 54
 publisher: TZ Publications, Inc.
 editor: Tappan King
+description: June 1988 issue, edited by Tappan King. Haldeman poem title is garbled in OCR.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60183
 sources:
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'June 1988 issue, edited by Tappan King. Fiction: "Stinger (novel excerpt/preview)" by Robert R. McCammon;
-  "His Mother''s Eyes" by T. M. Wright; "Last Night, in the Kitchen" by Charles L. Grant; "The Last Round" by Charles
-  R. Saunders; "The Music of the Dark Time" by Chet Williamson; "Ain''t Nothin'' but a Hound Dog" by B. W. Clough;
-  "My Name Was Hastings" by Roy Sorrels; "Quantum Leap (TZ First)" by Anita Evangelista; "The Party Over There (TZ
-  First)" by Nancy Baker; "Triolet (poem; OCR title garbled)" by Joe Haldeman; "The Hunchback of Tulsa, Ok. (poem)"
-  by Michael Bishop. Features: ''Ever Et Raw Meat?'' And Other Weird Questions by Stephen King (essay); Truth''s
-  Bodyguard: interview with James Randi by Stanley Wiater; A Conversation With J.G. Ballard by James Verniere; Twilight
-  Zone Gallery: Kelly Freas portfolio; The Ghost in the Gray-Flannel Suit by Deborah Quilter. Regular columns: Books
-  (Edward Bryant); Small Press (Bob Morrish); Screen (Gahan Wilson); In the Twilight Zone; Letters; Hollywood Grapevine;
-  Illuminations; The Other Side. Vol. 8 No. 2. Haldeman poem title is garbled in OCR.'
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Stinger (novel excerpt/preview)
+  author: Robert R. McCammon
+  type: fiction
+- title: His Mother's Eyes
+  author: T. M. Wright
+  type: fiction
+- title: Last Night, in the Kitchen
+  author: Charles L. Grant
+  type: fiction
+- title: The Last Round
+  author: Charles R. Saunders
+  type: fiction
+- title: The Music of the Dark Time
+  author: Chet Williamson
+  type: fiction
+- title: Ain't Nothin' but a Hound Dog
+  author: B. W. Clough
+  type: fiction
+- title: My Name Was Hastings
+  author: Roy Sorrels
+  type: fiction
+- title: Quantum Leap (TZ First)
+  author: Anita Evangelista
+  type: fiction
+- title: The Party Over There (TZ First)
+  author: Nancy Baker
+  type: fiction
+- title: Triolet (poem; OCR title garbled)
+  author: Joe Haldeman
+  type: poem
+- title: The Hunchback of Tulsa, Ok. (poem)
+  author: Michael Bishop
+  type: poem
+- title: '''Ever Et Raw Meat?'' And Other Weird Questions'
+  author: Stephen King (essay)
+  type: article
+- title: 'Truth''s Bodyguard: interview with James Randi'
+  author: Stanley Wiater
+  type: interview
+- title: A Conversation With J.G. Ballard
+  author: James Verniere
+  type: interview
+- title: 'Twilight Zone Gallery: Kelly Freas portfolio'
+  type: article
+- title: The Ghost in the Gray-Flannel Suit
+  author: Deborah Quilter
+  type: article
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Small Press
+  author: Bob Morrish
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: In the Twilight Zone
+  type: column
+- title: Letters
+  type: letters
+- title: Hollywood Grapevine
+  type: column
+- title: Illuminations
+  type: column
+- title: The Other Side
+  type: column

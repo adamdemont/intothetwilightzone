@@ -1,19 +1,12 @@
 title: 'Night Cry #6'
 magazine: Night Cry
+kind: issue
+number: 6
 cover_date: '1986'
 order: 67
 publisher: TZ Publications, Inc.
 editor: Alan Rodgers
-kind: issue
-description: 'Summer 1986 issue edited by Alan Rodgers. Fiction: "The Halloween Man" by William F. Nolan; "Red"
-  by Richard Christian Matheson; "The Sleep of Your Life" by Thomas E. Sanders (Nippawanock); "Yellowing Bowers"
-  by Paul Di Filippo; "The Back Forty" by Charles Wagner; "The Judge''s House" by Bram Stoker; "Bad Medicine" by
-  John Skerchock; "Deadtime Story" by Dennis Etchison; "Faced with Blue Eyes, Again" by Warren Ellifritz; "STUD"
-  by Ray Russell; "Brass (Part II of II)" by David J. Schow; "What Happened to Harper" by Jay Sheckley; "A Table
-  for One" by Richard Wilson; "Seven Graves for Sinbad" by Vann Anson Lister; "Garbage Day in Ewerton" by A. R.
-  Morlan; "The Funny Trick They Played on Old McBundy''s Son" by George Alec Effinger and Jack C. Haldeman II. Also:
-  Introduction (Alan Rodgers); Three Poems: Revisiting Hollywood (Robert Frazier); The Accident (Rochelle Lynn Holt;
-  probably poetry).'
+description: Summer 1986 issue edited by Alan Rodgers.
 research_confidence: medium
 sources:
 - title: 'SFE: Night Cry'
@@ -22,7 +15,66 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2018/05/night-cry-magazine-covers.html
 - title: 'Locus Index checklist: Night Cry'
   url: https://www.locusmag.com/index/chklst/mg0663.htm
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Halloween Man
+  author: William F. Nolan
+  type: fiction
+- title: Red
+  author: Richard Christian Matheson
+  type: fiction
+- title: The Sleep of Your Life
+  author: Thomas E. Sanders
+  type: fiction
+  note: Nippawanock
+- title: Yellowing Bowers
+  author: Paul Di Filippo
+  type: fiction
+- title: The Back Forty
+  author: Charles Wagner
+  type: fiction
+- title: The Judge's House
+  author: Bram Stoker
+  type: fiction
+- title: Bad Medicine
+  author: John Skerchock
+  type: fiction
+- title: Deadtime Story
+  author: Dennis Etchison
+  type: fiction
+- title: Faced with Blue Eyes, Again
+  author: Warren Ellifritz
+  type: fiction
+- title: STUD
+  author: Ray Russell
+  type: fiction
+- title: Brass (Part II of II)
+  author: David J. Schow
+  type: fiction
+- title: What Happened to Harper
+  author: Jay Sheckley
+  type: fiction
+- title: A Table for One
+  author: Richard Wilson
+  type: fiction
+- title: Seven Graves for Sinbad
+  author: Vann Anson Lister
+  type: fiction
+- title: Garbage Day in Ewerton
+  author: A. R. Morlan
+  type: fiction
+- title: The Funny Trick They Played on Old McBundy's Son
+  author: George Alec Effinger and Jack C. Haldeman II
+  type: fiction
+- title: Introduction
+  author: Alan Rodgers
+  type: editorial
+- title: 'Three Poems: Revisiting Hollywood'
+  author: Robert Frazier
+  type: poem
+- title: The Accident
+  author: Rochelle Lynn Holt; probably poetry
+  type: poem

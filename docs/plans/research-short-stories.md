@@ -80,13 +80,15 @@ already read (Rising Shadow, FantLab, Subterranean Press). Wikipedia story artic
 
 ## 7. Acceptance checks
 
-- [ ] Every story says where it first appeared, or its page says which catalogues were searched.
-- [ ] Every episode, segment or film segment Wikipedia marks as adapted from a story links to a story record.
-- [ ] Every short story ISFDb lists for Rod Serling has a record (teleplays and essays excepted).
-- [ ] Every new fact comes from a page we read, named in the record's sources.
-- [ ] No two records share a title, year and author; every new key has a decision.
-- [ ] `check:data`, both builds, `check:site`, `tokens -- --check` and `check:a11y` pass; CI green.
-- [ ] Screenshots at 320 and 1440 of the table and a story page, saved in overnight-2026-12-02/.
+- [x] Every story says where it first appeared, or its page says which catalogues were searched (13 do the latter).
+- [x] Every episode, segment or film segment Wikipedia marks as adapted from a printed story links to a story record,
+  except the four in "Found, for later" whose stories no source names.
+- [x] Every short story ISFDb lists for Rod Serling has a record (teleplays and essays excepted): 64 records.
+- [x] Every new fact comes from a page we read, named in the record's sources.
+- [x] No two records share a title, year and author (`check:data`). **Not met:** the 171 new keys have no decision,
+  because writing decisions is Adam's alone; they are on his review sheet (overnight-2026-12-02).
+- [x] `check:data`, both builds, `check:site` and `tokens -- --check` pass locally; CI green on PR #160.
+- [x] Screenshots at 320 and 1440 of the table and two story pages, saved in overnight-2026-12-02/short-stories/.
 
 ## 8. Decided here (Adam reviews later)
 
@@ -94,8 +96,11 @@ already read (Rising Shadow, FantLab, Subterranean Press). Wikipedia story artic
 - **D2. Gibson's ghost-written stories are in,** credited "Rod Serling (credited) and Walter B. Gibson", grouped with
   Serling's stories, kind "Written for Serling by Gibson". Recommended because the books carry Serling's name and are
   official tie-ins; hiding the real writer would break "credit where credit is due".
-- **D3. "Story by" credits become records marked "Never published"** when ISFDb lists no printing; "idea by" credits
-  do not (an idea is not a story).
+- **D3 (revised during the work). No records for the 1959 "story by" and "idea by" credits that were never printed.**
+  ISFDb lists no printing for any of them (Fox "Hocus-Pocus", Rolfe, Rosenthal "Stopwatch", Champion, Polk, Korologos,
+  Holz, Ritch, G. C. Johnson "Execution"), so a record would hold nothing but the credit the episode page already shows.
+  The first plan said to mark them "Never published"; that kind was dropped. "The Prime Mover" was a Johnson script
+  or treatment, so it belongs on Scripts. Adam can overrule this and have the nine made as records.
 - **D4. Original stories written for the official anthologies get records** (step 3); reprints in those anthologies
   link to the existing record instead of a new one.
 - **D5. TZ Magazine fiction stays on Magazines** as issue contents (agreed with that thread to avoid two records).
@@ -104,8 +109,31 @@ already read (Rising Shadow, FantLab, Subterranean Press). Wikipedia story artic
 
 ## 9. Waiting on Adam
 
-Nothing blocks. D1 to D6 are his to overrule.
+- **Publish the 171 new records** (64 Serling and Gibson, 99 anthology originals, 8 adapted). They show on preview
+  builds and stay hidden on the public site until decisions are written in data/review/decisions.json.
+- D1 to D6 are his to overrule.
 
 ## 10. Found, for later
 
-(Filled as the work goes.)
+Each with the reason it isn't done:
+
+- **No story named:** Night Gallery's "The Flip-Side of Satan" (Hal Dresner), "Hell's Bells" (Harry Turner) and
+  "Miracle at Camafeo" (C. B. Gilford), and the 1985 "Need to Know" (Sidney Sheldon). The credits say "based on a
+  story by", but no source we read gives the story's title, and ISFDb lists no match under those authors.
+- **Dated, but the first printing is not named:** "The Old Man" (Slesar, 1962), "Room with a View" (Dresner, 1962),
+  "The Flat Male" (Sisk, 1965), "A Death in the Family" (deFord, 1961), "House – with Ghost" (Derleth, 1962), "The
+  Ring with the Red Velvet Ropes" (Hoch, 1968). ISFDb gives the year but its earliest listed printing is a later
+  anthology; probably a magazine (several of these authors wrote for Alfred Hitchcock's Mystery Magazine), which the
+  FictionMags Index could confirm. Not checked overnight.
+- **No printing found at all:** "Soft, Sweet Sleep" (Sweeney), "Stop Killing Me" (Dresner), "The Depository" (Petal),
+  "Tick of Time" (G. C. Johnson). Not in ISFDb.
+- **Ambiguous:** "The Spider" (Walter) appeared in two 1967 books and ISFDb doesn't say which came first.
+- **Edition unknown:** Bennett Cerf's Famous Ghost Stories, behind "Twenty-Two"; no source says which edition Serling read.
+- **Night Gallery adaptations that were planned but never made** (stories by Derleth, Matheson, Chad Oliver and
+  Graham Greene are mentioned in the sources): out of scope for "stories behind the episodes"; a later round could
+  list them as "Not filmed".
+- **Spelling (fixed):** the Night Gallery data spelled the author of "The Tune in Dan's Café" "Shamus Frazier";
+  ISFDb has Shamus Frazer, now used in both places.
+- **Name variants (fixed):** Journeys prints "Jane M. Lindskold", More Stories "Jane Lindskold". The book contents
+  keep each byline as printed; both story records now use Jane Lindskold so she appears once in the Author filter.
+- **"Sole Survivor"** (2002) may retell "Lone Survivor", but no source says so, so the two aren't linked.

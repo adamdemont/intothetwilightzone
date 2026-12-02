@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #22'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 22
+volume_number: Vol. 2, No. 11
 cover_date: Jan-Feb 1983
 order: 22
 publisher: TZ Publications, Inc.
-cover_artist: Walter Velez
 editor: T.E.D. Klein
-description: January-February 1983 issue, the first bimonthly, with Lisa Tuttle's interview with Roald Dahl and
-  a reprint of his 'Royal Jelly', Sam Frank's article on Rod Serling's 'lost' Christmas Carol adaptation, a feature
-  on role-playing games, and fiction by Jack McDevitt, Joe R. Lansdale, Charles L. Grant and John Kessel. It ran
-  part twenty-two of Zicree's guide and Serling's teleplay 'One for the Angels'.
+cover_artist: Walter Velez
+description: January-February 1983 issue, the first bimonthly, with Lisa Tuttle's interview with Roald Dahl and a reprint
+  of his 'Royal Jelly', Sam Frank's article on Rod Serling's 'lost' Christmas Carol adaptation, a feature on role-playing
+  games, and fiction by Jack McDevitt, Joe R. Lansdale, Charles L. Grant and John Kessel. It ran part twenty-two of Zicree's
+  guide and Serling's teleplay 'One for the Angels'.
 episodes:
 - 1959/one-for-the-angels
 links:
@@ -20,8 +23,74 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 22'
   url: https://twilightzonevortex.blogspot.com/2020/05/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover art: Walter Velez".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "Dahl''s house . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: Dice-Wielding Warriors
+  type: article
+  author: Lawrence Schick
+- title: Crossing Over
+  type: fiction
+  author: Jack McDevitt
+- title: Optoshock!
+  type: article
+  author: Christopher Hoffman
+- title: Personality Problem
+  type: fiction
+  author: Joe R. Lansdale
+- title: Tommy's Christmas
+  type: fiction
+  author: John R. Little
+- title: Recollections of Annie
+  type: fiction
+  author: Charles L. Grant
+- title: There's a Man Goin' Round Takin' Names
+  type: fiction
+  author: Robert S. Reiser
+- title: 'Fantasy Films ''82: A Critical Guide'
+  type: article
+- title: Below Zero
+  type: fiction
+  author: John Kessel
+- title: Echoes
+  type: fiction
+  author: Lawrence C. Connolly
+- title: A Chance Affair
+  type: fiction
+  author: Mignon Glass
+- title: 'TZ Interview: Roald Dahl'
+  type: interview
+  author: Lisa Tuttle
+- title: 'Required Reading: Royal Jelly'
+  type: fiction
+  author: Roald Dahl
+- title: 'Other Dimensions: The ''So Saying, He Vanished'' Quiz Revisited'
+  type: quiz
+  author: Chet Williamson
+- title: Rod Serling's Lost 'Christmas Carol'
+  type: article
+  author: Sam Frank
+- title: 'Show-By-Show Guide: TV''s Twilight Zone, Part Twenty-Two'
+  type: guide
+  author: Marc Scott Zicree
+- title: One for the Angels
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/one-for-the-angels
+- title: 'Looking Ahead: In April''s Anniversary Issue'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2020/05/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: One for the Angels
   writer: Rod Serling

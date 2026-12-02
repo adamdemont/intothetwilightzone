@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #5'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 5
+volume_number: Vol. 1, No. 5
 cover_date: Aug 1981
 order: 5
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Tito Salomoni
-description: August 1981 issue with George Clayton Johnson's memoir 'Writing for The Twilight Zone', an interview
-  with George A. Romero, and a werewolf-film feature talking to John Landis, Joe Dante and Michael Wadleigh. Fiction
-  came from David Morrell, Lisa Tuttle and James Patrick Kelly; it ran part five of Zicree's episode guide and Serling's
-  teleplay 'The Odyssey of Flight 33'.
+description: August 1981 issue with George Clayton Johnson's memoir 'Writing for The Twilight Zone', an interview with George
+  A. Romero, and a werewolf-film feature talking to John Landis, Joe Dante and Michael Wadleigh. Fiction came from David
+  Morrell, Lisa Tuttle and James Patrick Kelly; it ran part five of Zicree's episode guide and Serling's teleplay 'The Odyssey
+  of Flight 33'.
 episodes:
 - 1959/the-odyssey-of-flight-33
 links:
@@ -22,8 +25,72 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 5'
   url: https://twilightzonevortex.blogspot.com/2017/11/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: Unnatural Resources'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'George Romero: Revealing the Monsters within Us'
+  type: interview
+  author: Tom Seligson
+- title: Swing Low, Sweet Chariot
+  type: fiction
+  author: Reginald Bretnor
+- title: Tiger of the Mind
+  type: fiction
+  author: Ron Wolfe
+- title: A Friend in Need
+  type: fiction
+  author: Lisa Tuttle
+- title: Four
+  type: fiction
+  author: Douglas Jenmac
+- title: Midas Night
+  type: fiction
+  author: Sam Wilson
+- title: Writing for The Twilight Zone
+  type: article
+  author: George Clayton Johnson
+- title: 'TZ Screen Preview: Hollywood Cries Wolf!'
+  type: preview
+- title: The Hidden Laughter
+  type: fiction
+  author: David Morrell
+- title: The Artisan
+  type: fiction
+  author: Lori Allen
+- title: Identity Crisis
+  type: fiction
+  author: James Patrick Kelly
+- title: Dr. Van Helsing's Handy Guide to Ghost Stories
+  type: article
+  author: T.E.D. Klein (as Kurt Van Helsing)
+- title: The Tale the Hermit Told
+  type: fiction
+  author: Alastair Reid
+- title: The Man Who Couldn't Remember
+  type: fiction
+  author: David Curtis
+- title: The Next Time Around
+  type: fiction
+  author: Paul J. Nahin
+- title: 'Show-by-Show Guide: TV''s Twilight Zone, Part Five'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Odyssey of Flight 33
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-odyssey-of-flight-33
+- title: 'Looking Ahead: In September''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2017/11/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: The Odyssey of Flight 33
   writer: Rod Serling

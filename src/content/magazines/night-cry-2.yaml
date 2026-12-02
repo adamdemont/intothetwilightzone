@@ -1,17 +1,14 @@
 title: 'Night Cry #2'
 magazine: Night Cry
+kind: issue
+number: 2
+volume_number: Vol. 1, No. 2
 cover_date: '1985'
 order: 63
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
-kind: issue
-description: 'Summer 1985 issue, the first under the Night Cry name as a regular quarterly; from this point the
-  digest carried mostly new horror fiction alongside some reprints. Numbered Vol. 1, No. 2. Edited by T.E.D. Klein.
-  Fiction: "Scenicruiser and the Silver Lady" by Peter S. Alterman; "The Death Runner" by Thomas Sullivan; "Worms
-  from Mars" by Augustine Funnell; "Food, Gas, Lodging" by Craig W. Anderson; "The Ash-Tree" by M.R. James; "Zombies"
-  by Dolly Ogawa; "Hell Is Murky" by John Alfred Taylor; "Cruising" by Donald Tyson; "The Thing from the Slush"
-  by George Alec Effinger; "The Dark" by Benjamin Gleisser; "Bugs" by Larry Tritten; "W.S." by L. P. Hartley; "The
-  New Man" by Barbara Owens; "Four Days Before the Snow" by A.R. Morlan. Also: From the Editor (T.E.D. Klein).'
+description: Summer 1985 issue, the first under the Night Cry name as a regular quarterly; from this point the digest carried
+  mostly new horror fiction alongside some reprints. Edited by T.E.D. Klein.
 research_confidence: medium
 sources:
 - title: 'SFE: Night Cry'
@@ -20,7 +17,53 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2018/05/night-cry-magazine-covers.html
 - title: 'Locus Index checklist: Night Cry'
   url: https://www.locusmag.com/index/chklst/mg0663.htm
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Scenicruiser and the Silver Lady
+  author: Peter S. Alterman
+  type: fiction
+- title: The Death Runner
+  author: Thomas Sullivan
+  type: fiction
+- title: Worms from Mars
+  author: Augustine Funnell
+  type: fiction
+- title: Food, Gas, Lodging
+  author: Craig W. Anderson
+  type: fiction
+- title: The Ash-Tree
+  author: M.R. James
+  type: fiction
+- title: Zombies
+  author: Dolly Ogawa
+  type: fiction
+- title: Hell Is Murky
+  author: John Alfred Taylor
+  type: fiction
+- title: Cruising
+  author: Donald Tyson
+  type: fiction
+- title: The Thing from the Slush
+  author: George Alec Effinger
+  type: fiction
+- title: The Dark
+  author: Benjamin Gleisser
+  type: fiction
+- title: Bugs
+  author: Larry Tritten
+  type: fiction
+- title: W.S.
+  author: L. P. Hartley
+  type: fiction
+- title: The New Man
+  author: Barbara Owens
+  type: fiction
+- title: Four Days Before the Snow
+  author: A.R. Morlan
+  type: fiction
+- title: From the Editor
+  author: T.E.D. Klein
+  type: article

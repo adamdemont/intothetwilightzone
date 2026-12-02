@@ -1,14 +1,16 @@
 title: 'The Twilight Zone Magazine, #30'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 30
+volume_number: Vol. 4, No. 2
 cover_date: May-Jun 1984
 order: 30
 publisher: TZ Publications, Inc.
-cover_artist: Carl Wesley
 editor: T.E.D. Klein
-description: May-June 1984 issue whose Carl Wesley cover shows William Shatner and the gremlin from 'Nightmare at
-  20,000 Feet'; it reprinted Richard Matheson's teleplay for that episode with his essay 'Matheson Looks at His
-  Nightmare'. Also an interview with John Sayles, part three of the Outer Limits guide, and stories by John Sladek
-  and E.F. Benson.
+cover_artist: Carl Wesley
+description: May-June 1984 issue whose Carl Wesley cover shows William Shatner and the gremlin from 'Nightmare at 20,000
+  Feet'; it reprinted Richard Matheson's teleplay for that episode with his essay 'Matheson Looks at His Nightmare'. Also
+  an interview with John Sayles, part three of the Outer Limits guide, and stories by John Sladek and E.F. Benson.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60192
 research_confidence: high
@@ -20,8 +22,76 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 30'
   url: https://twilightzonevortex.blogspot.com/2026/01/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In The Twilight Zone: "Paranoia Preferred, But Not Necessary'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: Books in Brief
+  type: column
+  author: T.E.D. Klein
+- title: 'TZ Interview: John Sayles'
+  type: interview
+  author: Gerald Peary
+- title: Distant Signals
+  type: fiction
+  author: Andrew Weiner
+- title: Absent Friends
+  type: fiction
+  author: John Sladek
+- title: The Universal All-Purpose Fantasy Quiz
+  type: quiz
+  author: John Morressy
+- title: Pookas
+  type: fiction
+  author: Jim Cort
+- title: End of the Line
+  type: fiction
+  author: Stanley Wiater
+- title: 1984 and Beyond
+  type: article
+  author: T.E.D. Klein
+- title: Intimations of Mortality
+  type: poem
+  author: Joseph Payne Brennan and Arthur Paxton
+- title: 'Beyond the Zone: The Way-Out World of "Feggo'
+  type: other
+- title: 'The Essential Writers: Blood Brothers'
+  type: article
+  author: Mike Ashley
+- title: The Horror-Horn
+  type: fiction
+  author: E.F. Benson
+- title: The Watcher
+  type: fiction
+  author: R.H. Benson
+- title: 'The Outer Limits: Monsters Incorporated'
+  type: article
+  author: David J. Schow
+- title: 'Show-by-Show Guide: The Outer Limits, Part Three'
+  type: guide
+  author: David J. Schow and Jeffrey Frentzen
+- title: Nightmare at 20,000 Feet
+  type: teleplay
+  author: Richard Matheson
+  episode: 1959/nightmare-at-20-000-feet
+- title: Matheson Looks at His 'Nightmare'
+  type: article
+- title: 'Looking Ahead: Next in TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2026/01/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: Nightmare at 20,000 Feet
   writer: Richard Matheson

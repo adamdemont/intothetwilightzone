@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #27'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 27
+volume_number: Vol. 3, No. 5
 cover_date: Nov-Dec 1983
 order: 27
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
-description: November-December 1983 issue with an interview with David Cronenberg and a 'Dead Zone' set report,
-  the start of David J. Schow's history of The Outer Limits, and fiction by Fredric Brown, Ramsey Campbell, John
-  Sladek, Chet Williamson and Thomas M. Disch. With Zicree's guide finished, the issue reprinted Serling's teleplay
-  'It's a Good Life'; the cover used a still from 'Iceman'. The Twilight Zone Vortex review of this issue describes
-  the cover as a "Film image from Iceman (1984)".
+description: November-December 1983 issue with an interview with David Cronenberg and a 'Dead Zone' set report, the start
+  of David J. Schow's history of The Outer Limits, and fiction by Fredric Brown, Ramsey Campbell, John Sladek, Chet Williamson
+  and Thomas M. Disch. With Zicree's guide finished, the issue reprinted Serling's teleplay 'It's a Good Life'; the cover
+  used a still from 'Iceman'. The Twilight Zone Vortex review of this issue describes the cover as a "Film image from Iceman
+  (1984)".
 episodes:
 - 1959/its-a-good-life
 links:
@@ -20,8 +23,74 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 27'
   url: https://twilightzonevortex.blogspot.com/2024/07/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: Film image from Iceman (1984)".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "Calling All Hallows'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Karl Edward Wagner
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: The Children''s Hour Quiz'
+  type: quiz
+  author: A.R. Morlan
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: Imagine
+  type: fiction
+  author: Fredric Brown
+- title: Ursa Minor
+  type: fiction
+  author: John Sladek
+- title: Centaur
+  type: fiction
+  author: Francois Camoin
+- title: Lares & Penates
+  type: fiction
+  author: Chet Williamson
+- title: 'TZ Screen Preview: Iceman'
+  type: preview
+  author: James Verniere
+- title: 'TZ Screen Preview: Dead Zone'
+  type: preview
+- title: On the Set of Dead Zone
+  type: article
+  author: James Verniere
+- title: 'TZ Interview: A Talk with David Cronenberg'
+  type: interview
+  author: James Verniere
+- title: Prairie Path
+  type: fiction
+  author: Michael Beres
+- title: Confessions of a Freelance Fantasist
+  type: article
+  author: Isidore Haiblum
+- title: Just Waiting
+  type: fiction
+  author: Ramsey Campbell
+- title: Music Box
+  type: fiction
+  author: Thomas M. Disch
+- title: She Sells Sea Shells
+  type: fiction
+  author: Paul Darcy Boles
+- title: In and Out of The Outer Limits
+  type: article
+  author: David J. Schow
+- title: It's a Good Life
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/its-a-good-life
+- title: 'Looking Ahead: In Our Next Issue . . .'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2024/07/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: It's a Good Life
   writer: Rod Serling

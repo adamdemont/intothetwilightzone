@@ -1,14 +1,16 @@
 title: 'The Twilight Zone Magazine, #17'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 17
+volume_number: Vol. 2, No. 5
 cover_date: Aug 1982
 order: 17
 publisher: TZ Publications, Inc.
-cover_artist: Ralph Mercer
 editor: T.E.D. Klein
-description: August 1982 issue with Ben Herndon's interview with Twilight Zone director and writer Douglas Heyes,
-  Edgar Allan Poe's unfinished 'The Lighthouse' as completed by Robert Bloch, and Ed Naha on 'Tron', 'E.T.' and
-  'Poltergeist'. Zicree's guide (part seventeen) reached the final season, and the reprinted teleplay was Serling's
-  'The Trade-Ins'.
+cover_artist: Ralph Mercer
+description: August 1982 issue with Ben Herndon's interview with Twilight Zone director and writer Douglas Heyes, Edgar
+  Allan Poe's unfinished 'The Lighthouse' as completed by Robert Bloch, and Ed Naha on 'Tron', 'E.T.' and 'Poltergeist'.
+  Zicree's guide (part seventeen) reached the final season, and the reprinted teleplay was Serling's 'The Trade-Ins'.
 episodes:
 - 1959/the-trade-ins
 links:
@@ -20,8 +22,69 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 17'
   url: https://twilightzonevortex.blogspot.com/2019/12/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: Ralph Mercer".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: On the track of Poe . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Books'
+  type: column
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Music'
+  type: column
+  author: Jack Sullivan
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Interview: Douglas Heyes'
+  type: interview
+  author: Ben Herndon
+- title: The Lighthouse
+  type: fiction
+  author: Edgar Allan Poe and Robert Bloch
+- title: MS. Found in a Bottle
+  type: fiction
+  author: Joseph Cromarty
+- title: Midtown Bodies
+  type: fiction
+  author: John Bensink
+- title: The Chili Connection
+  type: fiction
+  author: Hal Hill
+- title: 'Tron, E.T. and Poltergeist: For the kid in you . . .'
+  type: article
+  author: Ed Naha
+- title: Fun in the Dark
+  type: article
+  author: Deborah Wian
+- title: Slippage
+  type: fiction
+  author: Michael Kube-McDowell
+- title: Something Evil
+  type: fiction
+  author: Barbara Owens
+- title: The Dreamhouse
+  type: fiction
+  author: Gezarija Abartis
+- title: Garage Sale
+  type: fiction
+  author: Janet Fox
+- title: 'The Twilight Zone: The Final Season'
+  type: article
+  author: Marc Scott Zicree
+- title: 'Show-By-Show Guide: TV''s Twilight Zone: Part Seventeen'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Trade-Ins
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-trade-ins
+- title: 'Looking Ahead: In September''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2019/12/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: The Trade-Ins
   writer: Rod Serling

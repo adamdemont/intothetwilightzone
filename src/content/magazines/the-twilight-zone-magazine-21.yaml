@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #21'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 21
+volume_number: Vol. 2, No. 10
 cover_date: Dec 1982
 order: 21
 publisher: TZ Publications, Inc.
-cover_artist: David Christiana
 editor: T.E.D. Klein
-description: December 1982 issue (numbered Vol. 2, No. 10 because No. 9 went to the annual) with an interview with
-  Ridley Scott, Jack Sullivan's essay on L.P. Hartley with a Hartley reprint, and fiction by Pamela Sargent, Mort
-  Castle and David J. Schow. It ran part twenty-one of Zicree's guide and the teleplay 'Living Doll', credited to
-  Charles Beaumont but ghost-written by Jerry Sohl.
+cover_artist: David Christiana
+description: December 1982 issue (numbered Vol. 2, No. 10 because No. 9 went to the annual) with an interview with Ridley
+  Scott, Jack Sullivan's essay on L.P. Hartley with a Hartley reprint, and fiction by Pamela Sargent, Mort Castle and David
+  J. Schow. It ran part twenty-one of Zicree's guide and the teleplay 'Living Doll', credited to Charles Beaumont but ghost-written
+  by Jerry Sohl.
 episodes:
 - 1959/living-doll
 links:
@@ -22,8 +25,75 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 21'
   url: https://twilightzonevortex.blogspot.com/2020/04/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "The first time . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Books'
+  type: column
+  author: T.E.D. Klein
+- title: 'Other Dimensions: The ''Unhappy Is He'' Quiz Revisited'
+  type: quiz
+  author: William Fulwiler
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Interview: Ridley Scott'
+  type: interview
+  author: James Verniere
+- title: The Shrine
+  type: fiction
+  author: Pamela Sargent
+- title: Altenmoor, Where the Dogs Dance
+  type: fiction
+  author: Mort Castle
+- title: 'Comic: Vertigoat'
+  type: other
+  author: Tony Galloway
+- title: Jockeying for Time
+  type: fiction
+  author: David Shifren
+- title: Magic for Sale
+  type: article
+  author: Mathew Kovary
+- title: The Translator
+  type: fiction
+  author: John David Sidley
+- title: 'TZ Screen Preview: Xtro'
+  type: preview
+  author: James Verniere
+- title: 'The Essential Writers: L.P. Hartley'
+  type: article
+  author: Jack Sullivan
+- title: W.S.
+  type: fiction
+  author: L.P. Hartley
+- title: Three Timely Tales
+  type: fiction
+  author: Rick Norwood
+- title: What Really Happened to Uncle Chuckles?
+  type: fiction
+  author: Ron Wolfe
+- title: Creative Writing
+  type: fiction
+  author: Sandré Charbonneau
+- title: Pulpmeister
+  type: fiction
+  author: David J. Schow
+- title: 'Show-by-Show Guide: TV''s Twilight Zone: Part Twenty-One'
+  type: guide
+  author: Marc Scott Zicree
+- title: Living Doll
+  type: teleplay
+  author: Charles Beaumont
+  episode: 1959/living-doll
+- title: 'Looking Ahead: In January''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2020/04/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: Living Doll
   writer: Charles Beaumont

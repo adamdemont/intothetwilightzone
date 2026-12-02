@@ -1,14 +1,18 @@
 title: 'The Twilight Zone Magazine, #24'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 24
+volume_number: Vol. 3, No. 2
 cover_date: May-Jun 1983
 order: 24
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
-description: 'May-June 1983 issue carrying Stephen King''s story ''The Raft'' and Twilight Zone: The Movie coverage,
-  including a profile of segment director George Miller and news on Spielberg''s ''Kick the Can'' and Scatman Crothers.
-  It also had interviews with V.C. Andrews, Mel Gibson and the ''Psycho II'' team, Jack Sullivan on Bernard Herrmann,
-  part twenty-four of Zicree''s guide, and Serling''s teleplay ''The Lonely''. The Twilight Zone Vortex review of
-  this issue credits the cover art to "Artifact"; no person is named.'
+description: 'May-June 1983 issue carrying Stephen King''s story ''The Raft'' and Twilight Zone: The Movie coverage, including
+  a profile of segment director George Miller and news on Spielberg''s ''Kick the Can'' and Scatman Crothers. It also had
+  interviews with V.C. Andrews, Mel Gibson and the ''Psycho II'' team, Jack Sullivan on Bernard Herrmann, part twenty-four
+  of Zicree''s guide, and Serling''s teleplay ''The Lonely''. The Twilight Zone Vortex review of this issue credits the
+  cover art to "Artifact"; no person is named. Stephen King''s "The Raft" had first appeared as an insert in the November
+  1982 Gallery, the magazine''s sister title.'
 episodes:
 - 1959/the-lonely
 links:
@@ -20,8 +24,82 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 24'
   url: https://twilightzonevortex.blogspot.com/2021/05/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: Artifact".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "Cone fever . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Music'
+  type: column
+  author: Jack Sullivan
+- title: 'Other Dimensions: Nostalgia'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Fantasy Acrostic #1'
+  type: quiz
+  author: Peter Cannon
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Interview: V.C. Andrews'
+  type: interview
+  author: Lorenzo Carcaterra
+- title: Cartoon
+  type: other
+  author: Thomas Swick
+- title: The Raft
+  type: fiction
+  author: Stephen King
+- title: 'TZ Preview Section: TZ''s Triple Bill'
+  type: preview
+- title: 'TZ Screen Preview: Something Wicked This Way Comes'
+  type: preview
+  author: Ed Naha
+- title: 'TZ Screen Preview: Psycho II'
+  type: preview
+  author: James Verniere
+- title: 'TZ Screen Preview: The Keep'
+  type: preview
+- title: In the Field of the Dying Cherry Tree
+  type: fiction
+  author: Curtis K. Stadtfeld
+- title: Confessions of a Freelance Fantasist
+  type: article
+  author: Isidore Haiblum
+- title: Harry's Story
+  type: fiction
+  author: Robert H. Curtis
+- title: The Tuck at the Foot of the Bed
+  type: fiction
+  author: Ardath Mayhar
+- title: 'Required Reading: A Fragment of Fact'
+  type: fiction
+  author: Chris Massie
+- title: Takeover Bid
+  type: fiction
+  author: Andrew Weiner
+- title: Listen
+  type: fiction
+  author: Joe R. Lansdale
+- title: The Fantasy Five-Foot Bookshelf
+  type: article
+  author: Thomas M. Disch, Karl Edward Wagner and R.S. Hadji
+- title: 'Show-By-Show Guide: TV''s Twilight Zone, Part Twenty-Four'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Lonely
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-lonely
+- title: 'Looking Ahead: In the August TZ . . .'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2021/05/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: The Lonely
   writer: Rod Serling

@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #25'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 25
+volume_number: Vol. 3, No. 3
 cover_date: Jul-Aug 1983
 order: 25
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Joe Burleson
-description: 'July-August 1983 ''Supernatural Cats'' theme issue with H.P. Lovecraft''s essay ''Something About
-  Cats'', Peter Cannon''s ''interview'' assembled from Lovecraft''s letters, a photo preview of Twilight Zone: The
-  Movie, and fiction by Gahan Wilson and S. Fowler Wright. It ran part twenty-five of Zicree''s guide and Serling''s
-  teleplay ''Five Characters in Search of an Exit''.'
+description: 'July-August 1983 ''Supernatural Cats'' theme issue with H.P. Lovecraft''s essay ''Something About Cats'',
+  Peter Cannon''s ''interview'' assembled from Lovecraft''s letters, a photo preview of Twilight Zone: The Movie, and fiction
+  by Gahan Wilson and S. Fowler Wright. It ran part twenty-five of Zicree''s guide and Serling''s teleplay ''Five Characters
+  in Search of an Exit''.'
 episodes:
 - 1959/five-characters-in-search-of-an-exit
 links:
@@ -23,8 +26,78 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 25'
   url: https://twilightzonevortex.blogspot.com/2021/09/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "Ailurophilia'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: TZ Trivia Crossword #1'
+  type: quiz
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Interview: H.P. Lovecraft'
+  type: interview
+  author: Peter Cannon
+- title: 'Required Reading: Something About Cats'
+  type: article
+  author: H.P. Lovecraft
+- title: Huggins' World
+  type: fiction
+  author: Ennis Duling
+- title: Open Frame
+  type: fiction
+  author: Jack C. Haldeman II
+- title: Cartoon
+  type: other
+  author: Curt Ferguson
+- title: Edison Came to Stay
+  type: fiction
+  author: A. Wayne Carter
+- title: 'TZ Screen Preview: Brainstorm'
+  type: preview
+  author: James Verniere
+- title: 'TZ Screen Preview: An Advanced Look at Twilight Zone: The Movie'
+  type: preview
+- title: Confessions of a Freelance Fantasist
+  type: article
+  author: Isidore Haiblum
+- title: The Fantasy Five-Foot Bookshelf
+  type: article
+  author: Thomas M. Disch, Karl Edward Wagner, R.S. Hadji and T.E.D. Klein
+- title: The Peddler's Bowl
+  type: fiction
+  author: Gordon Linzner
+- title: The Better Choice
+  type: fiction
+  author: S. Fowler Wright
+- title: The Book
+  type: fiction
+  author: Gahan Wilson
+- title: A Feline Portfolio
+  type: other
+- title: Mistral
+  type: fiction
+  author: Jon Wynne-Tyson
+- title: 'Show-by-Show Guide: TV''s Twilight Zone: Part Twenty-Five'
+  type: guide
+  author: Marc Scott Zicree
+- title: Five Characters in Search of an Exit
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/five-characters-in-search-of-an-exit
+- title: Looking Ahead
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2021/09/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: Five Characters in Search of an Exit
   writer: Rod Serling

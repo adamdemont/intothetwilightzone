@@ -143,9 +143,12 @@ them.
 Each with the reason it is not done:
 - **Matheson's two volumes:** no readable page lists the 14 and 6 scripts by title (Publishers Weekly names two,
   Locus none, Cemetery Dance none). Needs the ISFDb contents page (isfdb.org refuses the reader) or a copy.
-- **Twilight Zone Magazine 1984-85:** the teleplays printed in Jul-Aug 1984 through Jan-Feb 1985 and May-Aug 1985
-  (#31-#34, #36, #37) are not named on the ISFDb mirror; the Internet Archive scans of those issues were not found
-  by search.
+- **Twilight Zone Magazine 1984-85:** done after the Magazines work (PR #162) read each issue's ISFDb contents:
+  #31 "The Hitch-Hiker", #32 "To Serve Man", #33 "Escape Clause", #36 "And When the Sky Was Opened" and #37 "The
+  Mighty Casey" now join Scripts. #34's contents list no teleplay.
+- **Two lists of an issue's teleplays.** Magazine issues now have `contents` (type teleplay) from the Magazines work
+  and `teleplays` from this plan; the issue page shows the script list only when its contents don't already. Folding
+  `teleplays` into `contents` is a later clean-up (it needs the table, episode page and taxonomy to read contents).
 - **"Requiem for a Heavyweight and Other Plays"** (spreadsheet only): no catalogue record with this title and
   contents was found. Kept, unverified.
 - **Writing for the Twilight Zone, Twilight Zone Scripts and Stories:** no readable

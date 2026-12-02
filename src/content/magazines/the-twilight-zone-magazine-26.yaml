@@ -1,14 +1,18 @@
 title: 'The Twilight Zone Magazine, #26'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 26
+volume_number: Vol. 3, No. 4
 cover_date: Sep-Oct 1983
 order: 26
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
-description: 'September-October 1983 special issue on Twilight Zone: The Movie, the first with a film still on the
-  cover (''Nightmare at 20,000 Feet''), featuring Paul M. Sammon''s set report and interviews with John Landis,
-  Joe Dante, Richard Matheson, John Lithgow, Scatman Crothers, Kevin McCarthy and Rob Bottin. Zicree''s show-by-show
-  guide concluded with part twenty-six, and George Clayton Johnson''s teleplay ''Kick the Can'' was reprinted with
-  his afterword. The catalogue notes "Cover photos courtesy Warner Bros".'
+description: 'September-October 1983 special issue on Twilight Zone: The Movie, the first with a film still on the cover
+  (''Nightmare at 20,000 Feet''), featuring Paul M. Sammon''s set report and interviews with John Landis, Joe Dante, Richard
+  Matheson, John Lithgow, Scatman Crothers, Kevin McCarthy and Rob Bottin. Zicree''s show-by-show guide concluded with part
+  twenty-six, and George Clayton Johnson''s teleplay ''Kick the Can'' was reprinted with his afterword. The catalogue notes
+  "Cover photos courtesy Warner Bros". A special section on Twilight Zone: The Movie, with interviews with John Landis,
+  Joe Dante, Richard Matheson, Scatman Crothers, Kevin McCarthy, William Schallert, John Lithgow and others.'
 episodes:
 - 1959/kick-the-can
 links:
@@ -22,8 +26,103 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 26'
   url: https://twilightzonevortex.blogspot.com/2024/04/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: TZ Goes Hollywood'
+  type: editorial
+  author: T.E.D. Klein
+- title: A Note from the Publisher
+  type: editorial
+  author: Carol Serling
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Nostalgia'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Fantasy Acrostic #2'
+  type: quiz
+  author: Benjamin Gleisser
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'Special Section: Twilight Zone: The Movie'
+  type: article
+- title: 'Episode 1: John Landis Gives a Guided Tour of Hell'
+  type: article
+- title: On the Set of Twilight Zone
+  type: article
+  author: Paul M. Sammon
+- title: 'TZ Interview: John Landis'
+  type: interview
+  author: Paul M. Sammon
+- title: 'Episode 2: Steven Spielberg Turns Back the Clock'
+  type: article
+- title: 'TZ Interview: Richard Matheson'
+  type: interview
+  author: Randy Lofficier and Jean-Marc Lofficier
+- title: 'TZ Interview: Scatman Crothers'
+  type: interview
+  author: James Verniere
+- title: 'Episode 3: Joe Dante Unleashes Every Adult''s Nightmare'
+  type: article
+- title: 'TZ Interview: William Schallert'
+  type: interview
+  author: James Verniere
+- title: 'TZ Interview: Kevin McCarthy'
+  type: interview
+  author: James Verniere
+- title: 'TZ Interview: Jeremy Licht'
+  type: interview
+  author: James Verniere
+- title: 'TZ Interview: Joe Dante'
+  type: interview
+  author: Randy Lofficier and Jean-Marc Lofficier
+- title: 'TZ Interview: Rob Bottin'
+  type: interview
+  author: James Verniere
+- title: A Twilight Zone Scrapbook (color section)
+  type: other
+- title: 'Episode 4: George Miller Induces a Fear of Flying'
+  type: article
+- title: 'TZ Interview: John Lithgow'
+  type: interview
+  author: James Verniere
+- title: 'TZ Interview: Larry Cedar'
+  type: interview
+- title: Barney
+  type: fiction
+  author: Will Stanton
+- title: One Happy Family
+  type: fiction
+  author: John S. McFarland
+- title: Like a Black Dandelion
+  type: fiction
+  author: John Alfred Taylor
+- title: Go to Sleep
+  type: fiction
+  author: John Skipp
+- title: A View Across The Twilight Zone
+  type: article
+  author: Marc Scott Zicree
+- title: 'Show-By-Show Guide: TV''s Twilight Zone, Part Twenty-Six'
+  type: guide
+  author: Marc Scott Zicree
+- title: Three Cartoons
+  type: other
+- title: Kick the Can
+  type: teleplay
+  author: George Clayton Johnson
+  episode: 1959/kick-the-can
+- title: An Afterword by George Clayton Johnson
+  type: article
+  author: George Clayton Johnson
+- title: 'Looking Ahead: Next in TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2024/04/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: Kick the Can
   writer: George Clayton Johnson

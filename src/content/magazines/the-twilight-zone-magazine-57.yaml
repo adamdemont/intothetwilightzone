@@ -1,10 +1,14 @@
 title: 'The Twilight Zone Magazine, #57'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 57
+volume_number: Vol. 8, No. 5
 cover_date: Dec 1988
 order: 57
 publisher: TZ Publications, Inc.
-cover_artist: Alan Reingold
 editor: Tappan King
+cover_artist: Alan Reingold
+description: December 1988 issue, edited by Tappan King. 30th-anniversary themed issue.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60164
 sources:
@@ -14,24 +18,66 @@ sources:
     interior art by James Stonebraker."'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'December 1988 issue, edited by Tappan King. Fiction: "Deadlines" by Craig Spector; "I''ve Been Waiting
-  All My Life to Meet You" by John Skipp; "The Man Who Wasn''t Nice to Pumpkin Head Dolls" by Darrell Schweitzer;
-  "Perfect Disguises" by Bruce Taylor; "The Falling Man, Part II" by David J. Schow; "Overtime - A Halloween Tale
-  (TZ First)" by John Tibbetts. Features: Spotlight on Rod Serling; TZ 30th Anniversary Ultimate Trivia Quiz, compiled
-  by Jennifer Steinhauer; Return of the Zone (special report on the 1988 CBS/syndicated revival) by J. Michael Straczynski;
-  Fall TV Preview by Craig Miller; TZ Interview: David Cronenberg, by James Verniere. Teleplay: "King Nine Will
-  Not Return" by Rod Serling (King Nine Will Not Return (original series, Season 2 premiere, 1960)). Regular columns:
-  In the Twilight Zone; Publisher''s Note (Carol Serling); Books (Edward Bryant); Screen (Gahan Wilson); Other Dimensions
-  (Jennifer Steinhauer). Vol. 8 No. 5; 30th-anniversary themed issue.'
 episodes:
 - 1959/king-nine-will-not-return
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Deadlines
+  author: Craig Spector
+  type: fiction
+- title: I've Been Waiting All My Life to Meet You
+  author: John Skipp
+  type: fiction
+- title: The Man Who Wasn't Nice to Pumpkin Head Dolls
+  author: Darrell Schweitzer
+  type: fiction
+- title: Perfect Disguises
+  author: Bruce Taylor
+  type: fiction
+- title: The Falling Man, Part II
+  author: David J. Schow
+  type: fiction
+- title: Overtime - A Halloween Tale (TZ First)
+  author: John Tibbetts
+  type: fiction
+- title: Spotlight on Rod Serling
+  type: article
+- title: TZ 30th Anniversary Ultimate Trivia Quiz, compiled
+  author: Jennifer Steinhauer
+  type: quiz
+- title: Return of the Zone (special report on the 1988 CBS/syndicated revival)
+  author: J. Michael Straczynski
+  type: article
+- title: Fall TV Preview
+  author: Craig Miller
+  type: preview
+- title: 'TZ Interview: David Cronenberg'
+  author: James Verniere
+  type: interview
+- title: King Nine Will Not Return
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/king-nine-will-not-return
+- title: In the Twilight Zone
+  type: column
+- title: Publisher's Note
+  author: Carol Serling
+  type: column
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: Other Dimensions
+  author: Jennifer Steinhauer
+  type: column
 teleplays:
 - title: King Nine Will Not Return
   writer: Rod Serling

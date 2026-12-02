@@ -1,35 +1,73 @@
 title: 'The Twilight Zone Magazine, #58'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 58
+volume_number: Vol. 8, No. 6
 cover_date: Feb 1989
 order: 58
 publisher: TZ Publications, Inc.
-cover_artist: Hajime Sorayama
 editor: Tappan King
+cover_artist: Hajime Sorayama
+description: February 1989 issue, edited by Tappan King.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60149
 sources:
 - title: 'FantLab (Russian science fiction catalogue): edition record for the February 1989 issue'
   url: https://fantlab.ru/edition518564
-  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 8, No 6." "Cover art by Hajime
-    Sorayama; interior art by Peter Scanlan, James Stonebraker."'
+  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 8, No 6." "Cover art by Hajime Sorayama;
+    interior art by Peter Scanlan, James Stonebraker."'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'February 1989 issue, edited by Tappan King. Fiction: "At the Summit" by Frederik Pohl; "Unknown Things"
-  by Reginald Bretnor; "You''d Better Watch Out" by J.N. Williamson; "Stocking Stuffers (TZ First)" by Alan Spero;
-  "Telescope, Saxophone and the Pilot''s Death" by Richard Paul Russo. Features: Return of the Zone, chapter 3,
-  by J. Michael Straczynski; TZ Interview: Peter Straub, by Douglas E. Winter; Special Feature: Rod Serling''s Night
-  Gallery by Kathryn M. Drennan and J. Michael Straczynski; Truly Weird Gifts, compiled by Jillian Smith. Teleplay:
-  "The Lateness of the Hour" by Rod Serling (The Lateness of the Hour (original series, Season 2, 1960)). Regular
-  columns: Books (Edward Bryant); Screen (Gahan Wilson); Christmas Quiz (Jennifer Steinhauer). Vol. 8 No. 6 (holiday-themed).'
 episodes:
 - 1959/the-lateness-of-the-hour
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: At the Summit
+  author: Frederik Pohl
+  type: fiction
+- title: Unknown Things
+  author: Reginald Bretnor
+  type: fiction
+- title: You'd Better Watch Out
+  author: J.N. Williamson
+  type: fiction
+- title: Stocking Stuffers (TZ First)
+  author: Alan Spero
+  type: fiction
+- title: Telescope, Saxophone and the Pilot's Death
+  author: Richard Paul Russo
+  type: fiction
+- title: Return of the Zone, chapter 3
+  author: J. Michael Straczynski
+  type: article
+- title: 'TZ Interview: Peter Straub'
+  author: Douglas E. Winter
+  type: interview
+- title: 'Special Feature: Rod Serling''s Night Gallery'
+  author: Kathryn M. Drennan and J. Michael Straczynski
+  type: article
+- title: Truly Weird Gifts, compiled
+  author: Jillian Smith
+  type: article
+- title: The Lateness of the Hour
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/the-lateness-of-the-hour
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: Christmas Quiz
+  author: Jennifer Steinhauer
+  type: column
 teleplays:
 - title: The Lateness of the Hour
   writer: Rod Serling

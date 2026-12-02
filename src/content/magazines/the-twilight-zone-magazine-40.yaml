@@ -1,9 +1,15 @@
 title: 'The Twilight Zone Magazine, #40'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 40
+volume_number: Vol. 5, No. 6
 cover_date: Feb 1986
 order: 40
 publisher: TZ Publications, Inc.
 editor: Michael Blaine
+description: February 1986 issue, edited by Michael Blaine. Stephen King issue. Contents page sets titles and bylines in
+  separate columns, so several feature/column bylines are inferred and uncertain. The catalogue notes that the cover "is
+  a photograph of Stephen King".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60173
 sources:
@@ -12,26 +18,74 @@ sources:
   note: Read 2026-11-24 for the cover credit.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'February 1986 issue, edited by Michael Blaine. Fiction: "The Fifth Quarter" by Stephen King; "The
-  Last One Mo'' Once Golden Oldies Revival" by F. Paul Wilson; "The Age of Fish" by Patricia Stoll; "Ska . . . Zik!"
-  by Jeffrey Whitmore; "The Crossing" by Peter Heyrman; "The Gift" by Richard Partlow; "Pillaging Poe" by A.R. Morlan;
-  "Televisionaries" by Larry Tritten. Features: Talking Terror with Stephen King, interview by Douglas E. Winter;
-  King Directs ''Overdrive'' (Maximum Overdrive), by Tyson Blue; Collecting King; Movie Preview: F/X; The Tube Fantastic;
-  Show-by-Show Guide to ''Night Gallery'', Part 6 (series by Kathryn M. Drennan and J. Michael Straczynski). Teleplay:
-  "Will the Real Martian Please Stand Up?" by Rod Serling (Will the Real Martian Please Stand Up? (original series,
-  Season 2, 1961)). Regular columns: Illuminations (Peter Rondinone?); TZ Tech (Robert Edelstein); Books (Doc Kennedy);
-  Screen (Gahan Wilson?); TZ Video (Welch Everman?). Vol. 5 No. 6; Stephen King issue. Contents page sets titles
-  and bylines in separate columns, so several feature/column bylines are inferred and uncertain. The catalogue notes
-  that the cover "is a photograph of Stephen King".'
 episodes:
 - 1959/will-the-real-martian-please-stand-up
 research_confidence: medium
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Fifth Quarter
+  author: Stephen King
+  type: fiction
+- title: The Last One Mo' Once Golden Oldies Revival
+  author: F. Paul Wilson
+  type: fiction
+- title: The Age of Fish
+  author: Patricia Stoll
+  type: fiction
+- title: Ska . . . Zik!
+  author: Jeffrey Whitmore
+  type: fiction
+- title: The Crossing
+  author: Peter Heyrman
+  type: fiction
+- title: The Gift
+  author: Richard Partlow
+  type: fiction
+- title: Pillaging Poe
+  author: A.R. Morlan
+  type: fiction
+- title: Televisionaries
+  author: Larry Tritten
+  type: fiction
+- title: Talking Terror with Stephen King, interview
+  author: Douglas E. Winter
+  type: interview
+- title: King Directs 'Overdrive' (Maximum Overdrive)
+  author: Tyson Blue
+  type: article
+- title: Collecting King
+  type: article
+- title: 'Movie Preview: F/X'
+  type: preview
+- title: The Tube Fantastic
+  type: article
+- title: Show-by-Show Guide to 'Night Gallery', Part 6
+  author: series by Kathryn M. Drennan and J. Michael Straczynski
+  type: guide
+- title: Will the Real Martian Please Stand Up?
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/will-the-real-martian-please-stand-up
+- title: Illuminations
+  author: Peter Rondinone?
+  type: column
+- title: TZ Tech
+  author: Robert Edelstein
+  type: column
+- title: Books
+  author: Doc Kennedy
+  type: column
+- title: Screen
+  author: Gahan Wilson?
+  type: column
+- title: TZ Video
+  author: Welch Everman?
+  type: column
 teleplays:
 - title: Will the Real Martian Please Stand Up?
   writer: Rod Serling

@@ -1,17 +1,12 @@
 title: 'Night Cry #8'
 magazine: Night Cry
+kind: issue
+number: 8
 cover_date: '1986'
 order: 69
 publisher: TZ Publications, Inc.
 editor: Alan Rodgers
-kind: issue
-description: 'Winter 1986 issue edited by Alan Rodgers. Fiction: "Little Man" by Ramsey Campbell; "Simon Says" by
-  A. R. Morlan; "Shuck Brother" by Marc Laidlaw; "The Cabbage Leaf" by Mona A. Clee; "The Night Seasons (Part I)"
-  by J. N. Williamson; "Tomcat" by Jay Sheckley; "Lot No. 249" by Arthur Conan Doyle; "The Tender Seed" by Harry
-  Ringel; "Witness" by Avram Davidson; "Live Birth" by Charles Wagner; "The Old Black Hat" by G. L. Raisor; "Jason,
-  Come Home" by Darrell Schweitzer; "Plane Crash Lover" by Dean Wesley Smith; "Blood Rape of the Lust Ghouls" by
-  David J. Schow. Also: Introduction: Mysterious Children (Alan Rodgers); Profile: Arthur Conan Doyle (Mike Ashley);
-  The Anorexic Dreams (poem, Robert Frazier); Four Poems (Susan Sheppard).'
+description: Winter 1986 issue edited by Alan Rodgers.
 research_confidence: high
 sources:
 - title: 'SFE: Night Cry'
@@ -20,7 +15,62 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2018/05/night-cry-magazine-covers.html
 - title: 'Locus Index checklist: Night Cry'
   url: https://www.locusmag.com/index/chklst/mg0663.htm
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Little Man
+  author: Ramsey Campbell
+  type: fiction
+- title: Simon Says
+  author: A. R. Morlan
+  type: fiction
+- title: Shuck Brother
+  author: Marc Laidlaw
+  type: fiction
+- title: The Cabbage Leaf
+  author: Mona A. Clee
+  type: fiction
+- title: The Night Seasons (Part I)
+  author: J. N. Williamson
+  type: fiction
+- title: Tomcat
+  author: Jay Sheckley
+  type: fiction
+- title: Lot No. 249
+  author: Arthur Conan Doyle
+  type: fiction
+- title: The Tender Seed
+  author: Harry Ringel
+  type: fiction
+- title: Witness
+  author: Avram Davidson
+  type: fiction
+- title: Live Birth
+  author: Charles Wagner
+  type: fiction
+- title: The Old Black Hat
+  author: G. L. Raisor
+  type: fiction
+- title: Jason, Come Home
+  author: Darrell Schweitzer
+  type: fiction
+- title: Plane Crash Lover
+  author: Dean Wesley Smith
+  type: fiction
+- title: Blood Rape of the Lust Ghouls
+  author: David J. Schow
+  type: fiction
+- title: 'Introduction: Mysterious Children'
+  author: Alan Rodgers
+  type: editorial
+- title: 'Profile: Arthur Conan Doyle'
+  author: Mike Ashley
+  type: article
+- title: The Anorexic Dreams
+  author: poem, Robert Frazier
+  type: poem
+- title: Four Poems
+  author: Susan Sheppard
+  type: poem

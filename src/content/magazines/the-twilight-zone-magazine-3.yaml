@@ -1,13 +1,16 @@
 title: 'The Twilight Zone Magazine, #3'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 3
+volume_number: Vol. 1, No. 3
 cover_date: Jun 1981
 order: 3
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Darrelyn Wood
-description: June 1981 issue featuring the first appearance of Stephen King's 'The Jaunt', an interview with Robert
-  Bloch, and fiction by Anthony Boucher, Phyllis Eisenstein and Alan Ryan. It ran part three of Marc Scott Zicree's
-  episode guide and reprinted Rod Serling's teleplay 'The After Hours'.
+description: June 1981 issue featuring the first appearance of Stephen King's 'The Jaunt', an interview with Robert Bloch,
+  and fiction by Anthony Boucher, Phyllis Eisenstein and Alan Ryan. It ran part three of Marc Scott Zicree's episode guide
+  and reprinted Rod Serling's teleplay 'The After Hours'.
 episodes:
 - 1959/the-after-hours
 links:
@@ -25,8 +28,64 @@ sources:
   url: https://authorwars.com/books/the-twilight-zone-magazine---1981-1005996.html
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 3'
   url: https://twilightzonevortex.blogspot.com/2017/08/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: In the Twilight Zone
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Interview: Robert Bloch'
+  type: interview
+  author: Tom Collins
+- title: The Jaunt
+  type: fiction
+  author: Stephen King
+- title: Boucher Back-to-Back, "Summer's Cloud" & "The Way I Heard It
+  type: fiction
+  author: Anthony Boucher
+- title: 100 Years of Fantasy Illustration
+  type: article
+  author: Stephen DiLauro
+- title: The Assignment
+  type: fiction
+  author: Mitch Potter
+- title: The Dreamshattering
+  type: fiction
+  author: Mary Kittredge
+- title: 'TZ Screen Preview: "Outland'
+  type: preview
+  author: Robert Martin
+- title: The Fireman's Daughter
+  type: fiction
+  author: Phyllis Eisenstein
+- title: Waiting for the Papers
+  type: fiction
+  author: Alan Ryan
+- title: The Inn of the Dove
+  type: fiction
+  author: Gordon Linzner
+- title: Deadline
+  type: fiction
+  author: Mel Gilden
+- title: Scenicruiser and the Silver Lady
+  type: fiction
+  author: Peter S. Alterman
+- title: 'Show by Show Guide: TV''s Twilight Zone, Part Three'
+  type: guide
+  author: Marc Scott Zicree
+- title: The After Hours
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-after-hours
+- title: 'Looking Ahead: "In July''s TZ . . .'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2017/08/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: The After Hours
   writer: Rod Serling

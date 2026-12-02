@@ -1,16 +1,14 @@
 title: 'The Twilight Zone Magazine, #49'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 49
+volume_number: Vol. 7, No. 3
 cover_date: Aug 1987
 order: 49
 publisher: TZ Publications, Inc.
 editor: Tappan King
-description: 'August 1987 issue, edited by Tappan King. Fiction: "Lights Out (excerpt from Swan Song)" by Robert
-  R. McCammon; "The Others" by Joyce Carol Oates; "Pamela''s Get" by David J. Schow; "The Dream That Follows Darkness
-  (American Indian Magic section)" by Michael Seidman; "As if Bloodied on a Hunt Before Sleep (American Indian Magic
-  section)" by Craig Kee Strete. Features: American Indian Magic special section. Regular columns: In the Twilight
-  Zone; Books (Edward Bryant); On Film (James Verniere); Illuminations; The Other Side (Robert Simpson); Games;
-  Screen (Gahan Wilson); Hollywood Grapevine. Vol. 7 No. 3. Scanned contents page is jumbled in OCR; fiction list
-  may be incomplete and features beyond the special section could not be read reliably.'
+description: August 1987 issue, edited by Tappan King. Scanned contents page is jumbled in OCR; fiction list may be incomplete
+  and features beyond the special section could not be read reliably.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60159
 research_confidence: medium
@@ -19,7 +17,45 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Lights Out (excerpt from Swan Song)
+  author: Robert R. McCammon
+  type: fiction
+- title: The Others
+  author: Joyce Carol Oates
+  type: fiction
+- title: Pamela's Get
+  author: David J. Schow
+  type: fiction
+- title: The Dream That Follows Darkness (American Indian Magic section)
+  author: Michael Seidman
+  type: fiction
+- title: As if Bloodied on a Hunt Before Sleep (American Indian Magic section)
+  author: Craig Kee Strete
+  type: fiction
+- title: American Indian Magic special section
+  type: article
+- title: In the Twilight Zone
+  type: column
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: On Film
+  author: James Verniere
+  type: column
+- title: Illuminations
+  type: column
+- title: The Other Side
+  author: Robert Simpson
+  type: column
+- title: Games
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: Hollywood Grapevine
+  type: column

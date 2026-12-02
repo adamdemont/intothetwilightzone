@@ -1,10 +1,15 @@
 title: 'The Twilight Zone Magazine, #59'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 59
+volume_number: Vol. 9, No. 1
 cover_date: Apr 1989
 order: 59
 publisher: TZ Publications, Inc.
 editor: Tappan King
 cover_artist: Marvin Mattelson
+description: April 1989 issue, edited by Tappan King. OCR listing shows both TZ First stories credited to David E. Myers;
+  may be an OCR/reading error for one of them.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60150
 sources:
@@ -14,24 +19,64 @@ sources:
     its page address on the same site names the April 1989 issue.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'April 1989 issue, edited by Tappan King. Fiction: "Person to Person" by Richard Matheson; "Stoner"
-  by William F. Nolan; "Slice of Life" by Mike Resnick; "Fine or Superfine" by Martha Soukup; "Wolf Trapping" by
-  Kij Johnson; "Double Indemnity (TZ First)" by David E. Myers; "Hickory, Dickory, Dock (TZ First)" by David E.
-  Myers. Features: Return of the Zone, Part IV, by J. Michael Straczynski; The Twilight Zone Review: 1988 (year
-  in film, TV, fiction); Rod Serling''s Night Gallery (episode-guide series) by Kathryn M. Drennan and J. Michael
-  Straczynski; A Star for Rod Serling (Hollywood Walk of Fame); TZ First Contest Winners. Teleplay: "The Obsolete
-  Man" by Rod Serling (The Obsolete Man (original series, Season 2, 1961)). Regular columns: In the Twilight Zone;
-  Editor''s Notes; Letters; Video (Bill Warren). Vol. 9 No. 1. OCR listing shows both TZ First stories credited
-  to David E. Myers; may be an OCR/reading error for one of them.'
 episodes:
 - 1959/the-obsolete-man
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Person to Person
+  author: Richard Matheson
+  type: fiction
+- title: Stoner
+  author: William F. Nolan
+  type: fiction
+- title: Slice of Life
+  author: Mike Resnick
+  type: fiction
+- title: Fine or Superfine
+  author: Martha Soukup
+  type: fiction
+- title: Wolf Trapping
+  author: Kij Johnson
+  type: fiction
+- title: Double Indemnity (TZ First)
+  author: David E. Myers
+  type: fiction
+- title: Hickory, Dickory, Dock (TZ First)
+  author: David E. Myers
+  type: fiction
+- title: Return of the Zone, Part IV
+  author: J. Michael Straczynski
+  type: article
+- title: 'The Twilight Zone Review: 1988'
+  author: year in film, TV, fiction
+  type: review
+- title: Rod Serling's Night Gallery (episode-guide series)
+  author: Kathryn M. Drennan and J. Michael Straczynski
+  type: article
+- title: A Star for Rod Serling
+  author: Hollywood Walk of Fame
+  type: article
+- title: TZ First Contest Winners
+  type: article
+- title: The Obsolete Man
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/the-obsolete-man
+- title: In the Twilight Zone
+  type: column
+- title: Editor's Notes
+  type: column
+- title: Letters
+  type: letters
+- title: Video
+  author: Bill Warren
+  type: column
 teleplays:
 - title: The Obsolete Man
   writer: Rod Serling

@@ -1,13 +1,17 @@
 title: 'The Twilight Zone Magazine, #28'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 28
+volume_number: Vol. 3, No. 6
 cover_date: Jan-Feb 1984
 order: 28
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
-description: January-February 1984 issue with a short story by John Carpenter ('Harlequin'), an interview with Stephen
-  King about 'Christine', an Isaac Bashevis Singer interview and reprint, and the first part of David J. Schow's
-  show-by-show guide to The Outer Limits. It reprinted Serling's teleplay 'Mirror Image' and included a 1984 pull-out
-  calendar. The catalogue notes that the cover "is a still from the motion picture Stephen King's Christine".
+description: January-February 1984 issue with a short story by John Carpenter ('Harlequin'), an interview with Stephen King
+  about 'Christine', an Isaac Bashevis Singer interview and reprint, and the first part of David J. Schow's show-by-show
+  guide to The Outer Limits. It reprinted Serling's teleplay 'Mirror Image' and included a 1984 pull-out calendar. The catalogue
+  notes that the cover "is a still from the motion picture Stephen King's Christine". With Zicree's Twilight Zone guide
+  complete, the episode guide moved on to The Outer Limits.
 episodes:
 - 1959/mirror-image
 links:
@@ -21,8 +25,77 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 28'
   url: https://twilightzonevortex.blogspot.com/2025/01/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "A Scary Christmas to All . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Screen Adaptation Quiz'
+  type: quiz
+  author: William Fulwiler
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'The Essential Writers: Isaac Bashevis Singer'
+  type: article
+  author: Isidore Haiblum
+- title: 'TZ Interview: Isaac Bashevis Singer'
+  type: interview
+  author: Isidore Haiblum
+- title: 'Required Reading: Hanka'
+  type: fiction
+  author: Isaac Bashevis Singer
+- title: 'Double Vision: Two Stories'
+  type: fiction
+  author: Joe Cromarty
+- title: Windigo Country
+  type: fiction
+  author: Dennis Delaney
+- title: Fantasy Films 1983
+  type: article
+- title: 'TZ Screen Preview: Christine'
+  type: preview
+  author: James Verniere
+- title: 'TZ Interview: Stephen King'
+  type: interview
+  author: Randy Lofficier
+- title: Harlequin
+  type: fiction
+  author: John Carpenter
+- title: 'Beyond the Zone: Cartoon'
+  type: other
+  author: Feggo
+- title: Ghost Guessed
+  type: fiction
+  author: Scott Bradfield
+- title: Told After Supper
+  type: fiction
+  author: Jerome K. Jerome
+- title: In and Out of The Outer Limits
+  type: article
+  author: David J. Schow
+- title: 'Show-by-Show Guide: The Outer Limits, Part One'
+  type: guide
+  author: David J. Schow
+- title: Two by Cheney
+  type: other
+  author: Cheney
+- title: Mirror Image
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/mirror-image
+- title: 'Looking Ahead: Next Issue'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2025/01/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: Mirror Image
   writer: Rod Serling

@@ -1,18 +1,109 @@
 title: 'The Twilight Zone Magazine, #36'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 36
+volume_number: Vol. 5, No. 2
 cover_date: May-Jun 1985
 order: 36
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
+cover_artist: Josie Yee
+price: $2.50
+description: May-June 1985 issue (the cover reads June), with a cover illustrating Darrell Schweitzer's "Jungle
+  Eyes". Fiction came from Lisa Tuttle ("Flying to Byzantium"), Roger Zelazny, Charles Baxter and Paul Di Filippo,
+  with two Algernon Blackwood reprints introduced by Mike Ashley. The Night Gallery episode guide by Kathryn M.
+  Drennan and J. Michael Straczynski reached part two, and the teleplay was Serling's "And When the Sky Was Opened".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60193
 sources:
+- title: 'ISFDb publication record #60193'
+  url: https://www.isfdb.org/cgi-bin/pl.cgi?60193
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the
+    Miller/Contento index and FictionMags).
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-may-june-1985-60193.html
   note: Read 2026-11-24 for the cover credit.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: Issue 36 of Rod Serling's The Twilight Zone Magazine (May-Jun 1985), the horror and fantasy fiction
-  magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling. Each issue mixed new
-  short fiction with interviews, film and book coverage and Twilight Zone history; this issue's contents are on
-  the linked ISFDB page. The catalogue notes that the cover illustrates "Jungle Eyes".
+- title: The issue's contents page (scanned copy at the Internet Archive; not linked because the magazine is in
+    copyright)
+  note: 'Read 2026-12-02: the contents page credits the cover to Josie Yee.'
+contents:
+- title: Inspirations
+  type: editorial
+  author: T. E. D. Klein
+- title: 'Other Dimensions: Letters'
+  type: letters
+- title: Response
+  type: article
+  author: Roger F. Dunkley
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Doc Kennedy
+- title: 'Other Dimensions: Screen: Winter Doldrums'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Viewpoint: Broccoli, Oranges, and Science Fiction'
+  type: column
+  author: Stanley Schmidt
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Profile: John Hurt: Man of the Year'
+  type: article
+  author: James Verniere
+- title: 'TZ Profile: Charles Martin Smith: Lighting Up Starman'
+  type: article
+  author: Lorenzo Carcaterra
+- title: 'Other Dimensions: Quiz: Fantasy Film Refresher Course'
+  type: quiz
+  author: William Fulwiler
+- title: Flying to Byzantium
+  type: fiction
+  author: Lisa Tuttle
+- title: Through the Safety Net
+  type: fiction
+  author: Charles Baxter
+- title: Dayblood
+  type: fiction
+  author: Roger Zelazny
+- title: The Screening
+  type: fiction
+  author: Michael Blaine
+- title: Oz Revisited
+  type: article
+  author: James Verniere
+- title: 'Algernon Blackwood: The Ghostly Tale''s Great Visionary'
+  type: article
+  author: Mike Ashley
+- title: The Occupant of the Room
+  type: fiction
+  author: Algernon Blackwood
+- title: The Little Beggar
+  type: fiction
+  author: Algernon Blackwood
+- title: Rescuing Andy
+  type: fiction
+  author: Paul Di Filippo
+- title: Jungle Eyes
+  type: fiction
+  author: Darrell Schweitzer
+- title: Rod Serling's Night Gallery
+  type: article
+  author: Kathryn M. Drennan and J. Michael Straczynski
+- title: 'A Show-by-Show Guide to Rod Serling''s Night Gallery: Part Two'
+  type: guide
+  author: Kathryn M. Drennan and J. Michael Straczynski
+- title: And When the Sky Was Opened
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/and-when-the-sky-was-opened
+- title: 'Looking Ahead: Next in TZ ...'
+  type: preview
+contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60193
+episodes:
+- 1959/and-when-the-sky-was-opened
+last_verified: '2026-12-02'
+teleplays:
+- title: And When the Sky Was Opened
+  writer: Rod Serling
+  episode: 1959/and-when-the-sky-was-opened

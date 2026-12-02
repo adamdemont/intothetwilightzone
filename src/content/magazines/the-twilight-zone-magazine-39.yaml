@@ -1,22 +1,15 @@
 title: 'The Twilight Zone Magazine, #39'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 39
+volume_number: Vol. 5, No. 5
 cover_date: Dec 1985
 order: 39
 publisher: TZ Publications, Inc.
 editor: Michael Blaine
-description: 'December 1985 issue, edited by Michael Blaine. Fiction: "The Vampire Lestat (excerpt, continued)"
-  by Anne Rice; "Fade to Black" by A.M. Ronning; "I Don''t Know Why She Swallowed the Fly" by Jon Cohen; "Why the
-  Stranger Dreams" by Randall Silvis; "Paladin of the Lost Hour" by Harlan Ellison; "Dwindling" by Annette Hard;
-  "Give Us a Big Smile" by Charles L. Grant. Features: Special CBS Twilight Zone preview section on the 1985 revival:
-  Starbursts; Adventures in the Scream Trade; Real Tube Terror; Ellison''s Rules (Ben Herndon); Talking Twilight
-  Zone (Carol Serling talks with producer Philip DeGuere); Movie Preview: The Doctor and the Devils; Show-by-Show
-  Guide to ''Night Gallery'', Part Five (series by Kathryn M. Drennan and J. Michael Straczynski); Stephen King
-  interview (interviewer not identified in OCR). Teleplay: "A Thing About Machines" by Rod Serling (A Thing About
-  Machines (original series, Season 2, 1960)). Regular columns: Books (Doc Kennedy); Illuminations (Peter Rondinone);
-  TZ Tech (Robert Edelstein); TZ Video (Welch Everman); Screen (Gahan Wilson); TZ Terror (F. Paul Wilson). Vol.
-  5 No. 5. Ellison''s ''Paladin of the Lost Hour'' was adapted as a 1985 revival episode. Contents-page OCR is jumbled,
-  so several feature bylines are uncertain and omitted. The catalogue notes that the cover "is a still from the
-  new ''Twilight Zone'' television series".'
+description: December 1985 issue, edited by Michael Blaine. Ellison's 'Paladin of the Lost Hour' was adapted as a 1985 revival
+  episode. Contents-page OCR is jumbled, so several feature bylines are uncertain and omitted. The catalogue notes that
+  the cover "is a still from the new 'Twilight Zone' television series".
 episodes:
 - 1959/a-thing-about-machines
 - 1985/paladin-of-the-lost-hour
@@ -31,10 +24,75 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-24'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Vampire Lestat (excerpt, continued)
+  author: Anne Rice
+  type: fiction
+- title: Fade to Black
+  author: A.M. Ronning
+  type: fiction
+- title: I Don't Know Why She Swallowed the Fly
+  author: Jon Cohen
+  type: fiction
+- title: Why the Stranger Dreams
+  author: Randall Silvis
+  type: fiction
+- title: Paladin of the Lost Hour
+  author: Harlan Ellison
+  type: fiction
+  story: paladin-of-the-lost-hour-ellison-story
+- title: Dwindling
+  author: Annette Hard
+  type: fiction
+- title: Give Us a Big Smile
+  author: Charles L. Grant
+  type: fiction
+- title: 'Special CBS Twilight Zone preview section on the 1985 revival: Starbursts'
+  type: preview
+- title: Adventures in the Scream Trade
+  type: article
+- title: Real Tube Terror
+  type: article
+- title: Ellison's Rules
+  author: Ben Herndon
+  type: article
+- title: Talking Twilight Zone
+  author: Carol Serling talks with producer Philip DeGuere
+  type: interview
+- title: 'Movie Preview: The Doctor and the Devils'
+  type: preview
+- title: Show-by-Show Guide to 'Night Gallery', Part Five
+  author: series by Kathryn M. Drennan and J. Michael Straczynski
+  type: guide
+- title: Stephen King interview
+  author: interviewer not identified in OCR
+  type: interview
+- title: A Thing About Machines
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/a-thing-about-machines
+- title: Books
+  author: Doc Kennedy
+  type: column
+- title: Illuminations
+  author: Peter Rondinone
+  type: column
+- title: TZ Tech
+  author: Robert Edelstein
+  type: column
+- title: TZ Video
+  author: Welch Everman
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: TZ Terror
+  author: F. Paul Wilson
+  type: column
 teleplays:
 - title: A Thing About Machines
   writer: Rod Serling

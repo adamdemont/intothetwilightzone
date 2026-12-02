@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #10'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 10
+volume_number: Vol. 1, No. 10
 cover_date: Jan 1982
 order: 10
 publisher: TZ Publications, Inc.
-cover_artist: Carl Chaplin
 editor: T.E.D. Klein
-description: January 1982 Christmas issue featuring Rod Serling's memoir 'My Most Memorable Christmas', an interview
-  with Frank Belknap Long, a Mike Ashley essay on J. Sheridan Le Fanu with a Le Fanu reprint, and fiction by Connie
-  Willis, Parke Godwin and Robert Sheckley. It ran part ten of Zicree's guide and Serling's teleplay 'The Night
-  of the Meek'.
+cover_artist: Carl Chaplin
+description: January 1982 Christmas issue featuring Rod Serling's memoir 'My Most Memorable Christmas', an interview with
+  Frank Belknap Long, a Mike Ashley essay on J. Sheridan Le Fanu with a Le Fanu reprint, and fiction by Connie Willis, Parke
+  Godwin and Robert Sheckley. It ran part ten of Zicree's guide and Serling's teleplay 'The Night of the Meek'. Parke Godwin's
+  "Influencing the Hell Out of Time and Teresa Golowitz" became the 1987 revival episode "Time and Teresa Golowitz".
 episodes:
 - 1959/the-night-of-the-meek
 links:
@@ -22,8 +25,64 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 10'
   url: https://twilightzonevortex.blogspot.com/2018/09/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In The Twilight Zone: "The sunsets were red . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'TZ Interview: Frank Belknap Long'
+  type: interview
+- title: Influencing the Hell Out of Time and Teresa Golowitz
+  type: fiction
+  author: Parke Godwin
+  story: influencing-the-hell-out-of-time-and-teresa-golowitz-godwin-story
+- title: Miss Mouse and the Fourth Dimension
+  type: fiction
+  author: Robert Sheckley
+- title: Dream Along With Me
+  type: fiction
+  author: Reginald Bretnor
+- title: My Most Memorable Christmas
+  type: article
+  author: Rod Serling
+- title: Lost and Found
+  type: fiction
+  author: Connie Willis
+- title: 'TZ Screen Preview: Ghost Story'
+  type: preview
+  author: Robert Martin
+- title: 'The Essential Writers: J. Sheridan LeFanu'
+  type: article
+  author: Mike Ashley
+- title: 'Required Reading: "An Account of Some Strange Disturbances in Aungier Street'
+  type: fiction
+  author: J. Sheridan LeFanu
+- title: Of Sleds and Forty Winters
+  type: fiction
+  author: Vic Johnson
+- title: The Autumn Visitors
+  type: fiction
+  author: Frank Belknap Long
+- title: Final Version
+  type: fiction
+  author: John Morressy
+- title: 'Show-by-Show Guide: TV''s Twilight Zone: Part Ten'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Night of the Meek
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-night-of-the-meek
+- title: 'Looking Ahead: In February''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2018/09/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: The Night of the Meek
   writer: Rod Serling

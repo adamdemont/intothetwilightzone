@@ -1,14 +1,16 @@
 title: 'The Twilight Zone Magazine, #20'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 20
+volume_number: Vol. 2, No. 8
 cover_date: Nov 1982
 order: 20
 publisher: TZ Publications, Inc.
-cover_artist: Bruce Heapps
 editor: T.E.D. Klein
-description: November 1982 Halloween-season issue containing Stephen King's enthusiastic review of 'The Evil Dead',
-  an interview with John Carpenter, a 'Halloween III' preview, and fiction by Joseph Payne Brennan, Al Sarrantonio,
-  Lewis Shiner and Katherine M. Turney ('Night Cry'). It ran part twenty of Zicree's guide and Serling's teleplay
-  'A Quality of Mercy'.
+cover_artist: Bruce Heapps
+description: November 1982 Halloween-season issue containing Stephen King's enthusiastic review of 'The Evil Dead', an interview
+  with John Carpenter, a 'Halloween III' preview, and fiction by Joseph Payne Brennan, Al Sarrantonio, Lewis Shiner and
+  Katherine M. Turney ('Night Cry'). It ran part twenty of Zicree's guide and Serling's teleplay 'A Quality of Mercy'.
 episodes:
 - 1959/a-quality-of-mercy
 links:
@@ -20,8 +22,75 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 20'
   url: https://twilightzonevortex.blogspot.com/2020/03/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover art: Bruce Heapps".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: Unmasking time . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: The Heroes & Heavies Quiz'
+  type: quiz
+  author: Kathleen Murray
+- title: 'Other Dimensions: War in Fantasyland'
+  type: column
+  author: Baird Searles
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: The Evil Dead
+  type: review
+  author: Stephen King
+- title: 'John Carpenter: Doing His Own Thing'
+  type: interview
+  author: James Verniere
+- title: Hell Is Murky
+  type: fiction
+  author: John Alfred Taylor
+- title: 'Required Reading: Levitation'
+  type: fiction
+  author: Joseph Payne Brennan
+- title: The Opening
+  type: fiction
+  author: Bruce Boston
+- title: 'TZ Screen Preview: Halloween III'
+  type: preview
+  author: James Verniere
+- title: Country of the Dead
+  type: article
+  author: Randy Chisholm and John Bensink
+- title: Night Cry
+  type: fiction
+  author: Katherine M. Turney
+- title: The Spook Man
+  type: fiction
+  author: Al Sarrantonio
+- title: The Circle
+  type: fiction
+  author: Lewis Shiner
+- title: Halloween Girl
+  type: fiction
+  author: Robert Grant
+- title: The Screenplay
+  type: fiction
+  author: Joseph Cromarty
+- title: The Smell of Cherries
+  type: fiction
+  author: Jeffrey Goddin
+- title: 'Show-by-Show Guide: TV''s Twilight Zone: Part Twenty'
+  type: guide
+  author: Marc Scott Zicree
+- title: A Quality of Mercy
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/a-quality-of-mercy
+- title: 'Looking Ahead: In December''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2020/03/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: A Quality of Mercy
   writer: Rod Serling

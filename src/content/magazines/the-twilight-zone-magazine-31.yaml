@@ -1,18 +1,110 @@
 title: 'The Twilight Zone Magazine, #31'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 31
+volume_number: Vol. 4, No. 3
 cover_date: Jul-Aug 1984
 order: 31
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
+price: $2.50
+pages: 104
+description: July-August 1984 issue (the cover reads August). Its film coverage leaned on Star Trek III, with a
+  preview, an interview with Leonard Nimoy and a cover photograph of Cathie Shirriff, alongside a profile of Harrison
+  Ford. Fiction came from Nancy Kress, Steven Millhauser and Chet Williamson; Jack Sullivan wrote on Shirley Jackson
+  and the issue reprinted her "One Ordinary Day, with Peanuts". David J. Schow's Outer Limits guide reached part
+  four, and the classic teleplay was Serling's "The Hitch-Hiker".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60177
 sources:
+- title: 'ISFDb publication record #60177'
+  url: https://www.isfdb.org/cgi-bin/pl.cgi?60177
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the
+    Miller/Contento index and FictionMags).
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-july-august-1984-60177.html
   note: Read 2026-11-24 for the cover credit.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: Issue 31 of Rod Serling's The Twilight Zone Magazine (Jul-Aug 1984), the horror and fantasy fiction
-  magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling. Each issue mixed new
-  short fiction with interviews, film and book coverage and Twilight Zone history; this issue's contents are on
-  the linked ISFDB page. The catalogue notes a "Cover photo of Cathie Shiriff from Star Trek III".
+contents:
+- title: The Great Cartoon Mystery
+  type: editorial
+  author: T. E. D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia: The Kid from Krypton'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: The Spider-Zone Crossword Puzzle'
+  type: quiz
+  author: Al Sarrantonio
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'Harrison Ford: Always in Character'
+  type: article
+  author: James Verniere
+- title: Ten Thousand Pictures, One Word
+  type: fiction
+  author: Nancy Kress
+- title: Cathay
+  type: fiction
+  author: Steven Millhauser
+- title: Shuffling Blues
+  type: fiction
+  author: T. M. Swain
+- title: The Night Listener
+  type: fiction
+  author: Chet Williamson
+- title: 'Firestarter: Turning the Heat on the Hit-Men'
+  type: article
+  author: Lorenzo Carcaterra
+- title: 'TZ Screen Preview: Star Trek III'
+  type: preview
+  author: James Verniere
+- title: 'TZ Interview: Leonard Nimoy'
+  type: interview
+  author: James Verniere
+  note: interview of Leonard Nimoy
+- title: 'TZ Interview: Cathie Shirriff'
+  type: interview
+  author: James Verniere
+  note: interview of Cathie Shirriff
+- title: The Feline Mystique
+  type: article
+  author: Robert E. Howard
+- title: Not a Bad Job
+  type: fiction
+  author: Richard Partlow
+- title: All Fall Down
+  type: fiction
+  author: Don Traverso
+- title: The Haunted Mind of Shirley Jackson
+  type: article
+  author: Jack Sullivan
+- title: One Ordinary Day, with Peanuts
+  type: fiction
+  author: Shirley Jackson
+- title: 'The Outer Limits: And Now, a Word from Our Censor'
+  type: article
+  author: David J. Schow
+- title: 'The Outer Limits: Part Four'
+  type: guide
+  author: Jeffrey Frentzen and David J. Schow
+- title: The Hitch-Hiker
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-hitch-hiker
+- title: 'Looking Ahead: Next in TZ ...'
+  type: preview
+contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60177
+episodes:
+- 1959/the-hitch-hiker
+last_verified: '2026-12-02'
+teleplays:
+- title: The Hitch-Hiker
+  writer: Rod Serling
+  episode: 1959/the-hitch-hiker

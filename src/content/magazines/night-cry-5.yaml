@@ -1,17 +1,12 @@
 title: 'Night Cry #5'
 magazine: Night Cry
+kind: issue
+number: 5
 cover_date: '1986'
 order: 66
 publisher: TZ Publications, Inc.
 editor: Alan Rodgers
-kind: issue
-description: 'Spring 1986 issue edited by Alan Rodgers, with original horror fiction, poetry and commissioned interior
-  art. Fiction: "Special Delivery" by Anita Kranitz Schlank; "Hellcatcher" by Steven Popkes; "The Yougoslaves" by
-  Robert Bloch; "Coming of Age at Apple Creek" by Thomas E. Sanders (Nippawanock); "The Light at the End" by John
-  Skipp and Craig Spector; "The Squaw" by Bram Stoker; "American Dream" by V. K. Gibson; "Brass (Part I of II)"
-  by David J. Schow; "Leaving" by Darrell Schweitzer; "Mayaland" by Paul Witcover; "The Holiday House" by A. R.
-  Morlan; "Still-Life" by Julie Yobst; "The Promise" by Frank Meyer; "The Book of Webster''s" by J. N. Williamson.
-  Also: Introduction (Alan Rodgers); Profile: Bram Stoker; Three Poems (incl. ''The Shaman'', Ronald Terry).'
+description: Spring 1986 issue edited by Alan Rodgers, with original horror fiction, poetry and commissioned interior art.
 research_confidence: medium
 sources:
 - title: 'SFE: Night Cry'
@@ -20,7 +15,59 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2018/05/night-cry-magazine-covers.html
 - title: 'Locus Index checklist: Night Cry'
   url: https://www.locusmag.com/index/chklst/mg0663.htm
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Special Delivery
+  author: Anita Kranitz Schlank
+  type: fiction
+- title: Hellcatcher
+  author: Steven Popkes
+  type: fiction
+- title: The Yougoslaves
+  author: Robert Bloch
+  type: fiction
+- title: Coming of Age at Apple Creek
+  author: Thomas E. Sanders
+  type: fiction
+  note: Nippawanock
+- title: The Light at the End
+  author: John Skipp and Craig Spector
+  type: fiction
+- title: The Squaw
+  author: Bram Stoker
+  type: fiction
+- title: American Dream
+  author: V. K. Gibson
+  type: fiction
+- title: Brass (Part I of II)
+  author: David J. Schow
+  type: fiction
+- title: Leaving
+  author: Darrell Schweitzer
+  type: fiction
+- title: Mayaland
+  author: Paul Witcover
+  type: fiction
+- title: The Holiday House
+  author: A. R. Morlan
+  type: fiction
+- title: Still-Life
+  author: Julie Yobst
+  type: fiction
+- title: The Promise
+  author: Frank Meyer
+  type: fiction
+- title: The Book of Webster's
+  author: J. N. Williamson
+  type: fiction
+- title: Introduction
+  author: Alan Rodgers
+  type: editorial
+- title: 'Profile: Bram Stoker'
+  type: article
+- title: Three Poems
+  author: incl. 'The Shaman', Ronald Terry
+  type: poem

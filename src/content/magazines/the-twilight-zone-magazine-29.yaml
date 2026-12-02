@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #29'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 29
+volume_number: Vol. 4, No. 1
 cover_date: Mar-Apr 1984
 order: 29
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
-description: Third-anniversary issue (March-April 1984) with James H. Burns's interview with Twilight Zone star
-  Burgess Meredith, a feature tracking down the original series' alumni, a Dreamscape preview and cover, part two
-  of David J. Schow's Outer Limits guide, and a Richard Matheson story. It reprinted Serling's teleplay 'Mr. Dingle,
-  the Strong'. The issue's contents page reads "Cover photo of David Patrick Kelly from Dreamscape courtesy Zuprik-Curtis
-  Enterprises, Inc."; the photographer is not named.
+description: Third-anniversary issue (March-April 1984) with James H. Burns's interview with Twilight Zone star Burgess
+  Meredith, a feature tracking down the original series' alumni, a Dreamscape preview and cover, part two of David J. Schow's
+  Outer Limits guide, and a Richard Matheson story. It reprinted Serling's teleplay 'Mr. Dingle, the Strong'. The issue's
+  contents page reads "Cover photo of David Patrick Kelly from Dreamscape courtesy Zuprik-Curtis Enterprises, Inc."; the
+  photographer is not named.
 episodes:
 - 1959/mr-dingle-the-strong
 links:
@@ -25,8 +28,90 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 29'
   url: https://twilightzonevortex.blogspot.com/2025/07/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Zone: "The Winners'' Circle'
+  type: editorial
+  author: T.E.D. Klein
+- title: A Note from the Publisher
+  type: editorial
+  author: Carol Serling
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: Three Cartoons
+  type: other
+  author: Thomas Cheney, Stan Timmons and Chris Roth
+- title: 'Other Dimensions: Screens'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: A Twilight Zone Trivia Quiz'
+  type: quiz
+  author: Gary Frisch
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Interview: Scott Glenn'
+  type: interview
+  author: Lorenzo Carcaterra
+- title: 'TZ Interview: Burgess Meredith'
+  type: interview
+  author: James H. Burns
+- title: Presenting the Winners of Our Third Annual Short Story Contest
+  type: other
+- title: 'First Place: Invitation to a Party'
+  type: fiction
+  author: Jon Cohen
+- title: 'Second Place: Denny at Midnight'
+  type: fiction
+  author: Pamela J. Jessen
+- title: 'Third Place: Dog'
+  type: fiction
+  author: Bertram W.G. Doyle
+- title: 'Bonus Short-Short: Wanna Bet?'
+  type: fiction
+  author: E. Walter Suba, Jr.
+- title: The Last Voyage of Sinbad
+  type: fiction
+  author: Lee Duigon
+- title: 'TZ Screen Preview: Dreamscape'
+  type: preview
+- title: Blunder Buss
+  type: fiction
+  author: Richard Matheson
+- title: Judgment Day
+  type: fiction
+  author: Jack C. Haldeman II
+- title: Coming Soon to a Theater Near You
+  type: fiction
+  author: Oliver Lowenbruck
+- title: God Shed His Grace
+  type: fiction
+  author: Evan Eisenberg
+- title: A Little Two-Chair Barber Shop on Phillips Street
+  type: fiction
+  author: Donald R. Burleson
+- title: Tracking Down the TZ Alum
+  type: article
+  author: Bill Bauernfeind and Allan Asherman
+- title: In and Out of The Outer Limits
+  type: article
+  author: David J. Schow
+- title: 'Show-by-Show Guide: The Outer Limits, Part Two'
+  type: guide
+  author: David J. Schow
+- title: 'Beyond the Zone: The Way Out World of Feggo'
+  type: other
+- title: Mr. Dingle, the Strong
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/mr-dingle-the-strong
+- title: 'Looking Ahead: Next Issue'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2025/07/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: Mr. Dingle, the Strong
   writer: Rod Serling

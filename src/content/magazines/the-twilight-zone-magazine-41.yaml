@@ -1,10 +1,14 @@
 title: 'The Twilight Zone Magazine, #41'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 41
+volume_number: Vol. 6, No. 1
 cover_date: Apr 1986
 order: 41
 publisher: TZ Publications, Inc.
 editor: Michael Blaine
 cover_artist: Len de Lessio
+description: April 1986 issue, edited by Michael Blaine. OCR rendered the teleplay as 'Ranee McGrew'.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60188
 sources:
@@ -14,27 +18,88 @@ sources:
     de Lessio".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'April 1986 issue, edited by Michael Blaine. Fiction: "The Planting Room" by K. E. Morrison; "Roadside
-  Attractions" by Emily Newland; "Peace of Mind" by Wayne Johnson; "The Price of a Toy" by Charles L. Grant; "The
-  Scandal on Via Sesostri" by Dino Buzzati; "Celebrity" by Robley Wilson; "Ruth''s Pool" by Jon Cohen; "The Driving
-  of the Year Nail" by Steven Popkes; "The Good Always Comes Back" by Richard Christian Matheson; "The Coffin Merchant"
-  by Richard Middleton. Features: Breaking In: interviews with Peter Straub, Ramsey Campbell, John Skipp & Craig
-  Spector, Alan Williams and Shawna McCarthy, by Jack Sullivan and TZ staff; Movie Preview: Poltergeist II, by James
-  Verniere; The Tube Fantastic; TZ Profile: Richard Middleton, by Darrell Schweitzer; Show-by-Show Guide to ''Way
-  Out'', by Gary Joseph and Martin H. Friedenthal; Show-by-Show Guide to ''Night Gallery'', Part 7, by Kathryn M.
-  Drennan and J. Michael Straczynski. Teleplay: "Showdown with Rance McGrew" by Rod Serling (Showdown with Rance
-  McGrew (original series, Season 3, 1962)). Regular columns: In the Twilight Zone (Michael Blaine); A Note from
-  the Publisher (Carol Serling); Books (Doc Kennedy); Illuminations (Peter Rondinone); TZ Tech (Robert Edelstein);
-  Screen; TZ Video (Welch Everman / Gahan Wilson). Vol. 6 No. 1. OCR rendered the teleplay as ''Ranee McGrew''.'
 episodes:
 - 1959/showdown-with-rance-mcgrew
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Planting Room
+  author: K. E. Morrison
+  type: fiction
+- title: Roadside Attractions
+  author: Emily Newland
+  type: fiction
+- title: Peace of Mind
+  author: Wayne Johnson
+  type: fiction
+- title: The Price of a Toy
+  author: Charles L. Grant
+  type: fiction
+- title: The Scandal on Via Sesostri
+  author: Dino Buzzati
+  type: fiction
+- title: Celebrity
+  author: Robley Wilson
+  type: fiction
+- title: Ruth's Pool
+  author: Jon Cohen
+  type: fiction
+- title: The Driving of the Year Nail
+  author: Steven Popkes
+  type: fiction
+- title: The Good Always Comes Back
+  author: Richard Christian Matheson
+  type: fiction
+- title: The Coffin Merchant
+  author: Richard Middleton
+  type: fiction
+- title: 'Breaking In: interviews with Peter Straub, Ramsey Campbell, John Skipp & Craig Spector, Alan Williams and Shawna
+    McCarthy'
+  author: Jack Sullivan and TZ staff
+  type: interview
+- title: 'Movie Preview: Poltergeist II'
+  author: James Verniere
+  type: preview
+- title: The Tube Fantastic
+  type: article
+- title: 'TZ Profile: Richard Middleton'
+  author: Darrell Schweitzer
+  type: article
+- title: Show-by-Show Guide to 'Way Out'
+  author: Gary Joseph and Martin H. Friedenthal
+  type: guide
+- title: Show-by-Show Guide to 'Night Gallery', Part 7
+  author: Kathryn M. Drennan and J. Michael Straczynski
+  type: guide
+- title: Showdown with Rance McGrew
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/showdown-with-rance-mcgrew
+- title: In the Twilight Zone
+  author: Michael Blaine
+  type: column
+- title: A Note from the Publisher
+  author: Carol Serling
+  type: column
+- title: Books
+  author: Doc Kennedy
+  type: column
+- title: Illuminations
+  author: Peter Rondinone
+  type: column
+- title: TZ Tech
+  author: Robert Edelstein
+  type: column
+- title: Screen
+  type: column
+- title: TZ Video
+  author: Welch Everman / Gahan Wilson
+  type: column
 teleplays:
 - title: Showdown with Rance McGrew
   writer: Rod Serling

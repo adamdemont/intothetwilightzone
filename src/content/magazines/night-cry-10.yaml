@@ -1,19 +1,12 @@
 title: 'Night Cry #10'
 magazine: Night Cry
+kind: issue
+number: 10
 cover_date: '1987'
 order: 71
 publisher: TZ Publications, Inc.
 editor: Alan Rodgers
-kind: issue
-description: 'Summer 1987 issue edited by Alan Rodgers, the last with a J.K. Potter cover. Fiction: "Traps" by F.
-  Paul Wilson; "The Cleanup" by John Skipp and Craig Spector; "The Cats of Thermidor" by Paul Witcover; "Dancers"
-  by Lewis Shiner; "The Perfect Gift" by Jean Darling; "John Mortonson''s Funeral" by Ambrose Bierce; "The Middle
-  Toe of the Right Foot" by Ambrose Bierce; "The Night Seasons (Part III)" by J. N. Williamson; "There''s Magic
-  in Shakespeare" by Reginald Bretnor; "Just Another Bedtime Story" by A. R. Morlan; "Death Flight" by John Maclay;
-  "Cheapskate" by G. L. Raisor; "The Children of Lommos" by Darrell Schweitzer and John Gregory Betancourt; "The
-  Liquor Cabinet of Dr. Malikudzu" by Marc Laidlaw. Also: Introduction: The Keeper of the Night (Tappan King); Profile:
-  Ambrose Bierce (Thomas E. Sanders); Three Sprites (poems, Tom Disch); Two Poems (David C. Kopaska-Merkel); Books
-  (Al Sarrantonio); Film (T.E.D. Klein).'
+description: Summer 1987 issue edited by Alan Rodgers, the last with a J.K. Potter cover.
 research_confidence: medium
 sources:
 - title: 'SFE: Night Cry'
@@ -22,7 +15,68 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2018/05/night-cry-magazine-covers.html
 - title: 'Locus Index checklist: Night Cry'
   url: https://www.locusmag.com/index/chklst/mg0663.htm
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Traps
+  author: F. Paul Wilson
+  type: fiction
+- title: The Cleanup
+  author: John Skipp and Craig Spector
+  type: fiction
+- title: The Cats of Thermidor
+  author: Paul Witcover
+  type: fiction
+- title: Dancers
+  author: Lewis Shiner
+  type: fiction
+- title: The Perfect Gift
+  author: Jean Darling
+  type: fiction
+- title: John Mortonson's Funeral
+  author: Ambrose Bierce
+  type: fiction
+- title: The Middle Toe of the Right Foot
+  author: Ambrose Bierce
+  type: fiction
+- title: The Night Seasons (Part III)
+  author: J. N. Williamson
+  type: fiction
+- title: There's Magic in Shakespeare
+  author: Reginald Bretnor
+  type: fiction
+- title: Just Another Bedtime Story
+  author: A. R. Morlan
+  type: fiction
+- title: Death Flight
+  author: John Maclay
+  type: fiction
+- title: Cheapskate
+  author: G. L. Raisor
+  type: fiction
+- title: The Children of Lommos
+  author: Darrell Schweitzer and John Gregory Betancourt
+  type: fiction
+- title: The Liquor Cabinet of Dr. Malikudzu
+  author: Marc Laidlaw
+  type: fiction
+- title: 'Introduction: The Keeper of the Night'
+  author: Tappan King
+  type: editorial
+- title: 'Profile: Ambrose Bierce'
+  author: Thomas E. Sanders
+  type: article
+- title: Three Sprites
+  author: poems, Tom Disch
+  type: poem
+- title: Two Poems
+  author: David C. Kopaska-Merkel
+  type: poem
+- title: Books
+  author: Al Sarrantonio
+  type: article
+- title: Film
+  author: T.E.D. Klein
+  type: article

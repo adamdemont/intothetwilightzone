@@ -1,10 +1,14 @@
 title: 'The Twilight Zone Magazine, #48'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 48
+volume_number: Vol. 7, No. 2
 cover_date: Jun 1987
 order: 48
 publisher: TZ Publications, Inc.
 editor: Tappan King
 cover_artist: Ellen Schuster
+description: June 1987 issue, edited by Tappan King. No teleplay listed.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60182
 sources:
@@ -13,18 +17,71 @@ sources:
   note: 'Read 2026-11-24 for the cover credit: the cover-art record for the June 1987 issue names "Author: Ellen Schuster".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'June 1987 issue, edited by Tappan King. Fiction: "Down, Satan!" by Clive Barker; "The Exercise of
-  Faith" by Lucius Shepard; "Wolf/Child" by Jane Yolen; "Dead Man on the Beach" by Richard Paul Russo; "Halley''s
-  Passing" by Michael McDowell; "The Boys in the Rain" by Pat Cadigan; "Ants" by Chet Williamson; "Jesus on Honshu"
-  by John Updike; "Grass Shark" by Paul Walton. Features: Talking Terror with Clive Barker, interview by Douglas
-  E. Winter; Preview: The Witches of Eastwick, by James Verniere; The Witch of Salem: conversation with Laurie Cabot,
-  by James Verniere. Regular columns: Books (Edward Bryant); Screen (Gahan Wilson); Music (Christopher Karwowski);
-  Television (Robin Bromley); Video (Welch D. Everman); Hollywood Grapevine (anonymous); In the Twilight Zone; Illuminations;
-  The Other Side. Vol. 7 No. 2. No teleplay listed.'
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Down, Satan!
+  author: Clive Barker
+  type: fiction
+- title: The Exercise of Faith
+  author: Lucius Shepard
+  type: fiction
+- title: Wolf/Child
+  author: Jane Yolen
+  type: fiction
+- title: Dead Man on the Beach
+  author: Richard Paul Russo
+  type: fiction
+- title: Halley's Passing
+  author: Michael McDowell
+  type: fiction
+- title: The Boys in the Rain
+  author: Pat Cadigan
+  type: fiction
+- title: Ants
+  author: Chet Williamson
+  type: fiction
+- title: Jesus on Honshu
+  author: John Updike
+  type: fiction
+- title: Grass Shark
+  author: Paul Walton
+  type: fiction
+- title: Talking Terror with Clive Barker, interview
+  author: Douglas E. Winter
+  type: interview
+- title: 'Preview: The Witches of Eastwick'
+  author: James Verniere
+  type: preview
+- title: 'The Witch of Salem: conversation with Laurie Cabot'
+  author: James Verniere
+  type: interview
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: Music
+  author: Christopher Karwowski
+  type: column
+- title: Television
+  author: Robin Bromley
+  type: column
+- title: Video
+  author: Welch D. Everman
+  type: column
+- title: Hollywood Grapevine
+  author: anonymous
+  type: column
+- title: In the Twilight Zone
+  type: column
+- title: Illuminations
+  type: column
+- title: The Other Side
+  type: column

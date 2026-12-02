@@ -58,7 +58,7 @@ export function recordType(col: string, d: any): string {
     case 'podcasts': return 'Podcast';
     case 'books': return BOOK_KIND[d.kind] ?? 'Book';
     case 'comics': return 'Comic';
-    case 'magazines': return 'Magazine issue';
+    case 'magazines': return ({ title: 'Magazine', annual: 'Magazine annual', special: 'Magazine special' } as Record<string, string>)[d.kind] ?? 'Magazine issue';
     case 'essays': return ESSAY_KIND[d.kind] ?? 'Article';
     case 'archives': return 'Archive collection';
     case 'quotes': return 'In their words';
@@ -77,7 +77,7 @@ export function recordContext(col: string, d: any, extra: { firstRef?: string } 
     case 'songs': parts.push(d.artist ? `by ${d.artist}` : undefined, year(d.year ?? d.released)); break;
     case 'radio': parts.push(d.series_title, d.series_title === 'The Twilight Zone Radio Dramas' && d.season ? `season ${d.season}${d.season_order ? `, episode ${d.season_order}` : ''}` : undefined); break;
     case 'comics': parts.push(d.publisher, year(d.cover_date)); break;
-    case 'magazines': parts.push(d.magazine, year(d.cover_date)); break;
+    case 'magazines': parts.push(...(d.kind === 'title' ? [d.publisher, d.run] : [d.magazine, d.number != null && d.kind !== 'feature' ? `No. ${d.number}` : undefined, year(d.cover_date)])); break;
     case 'books': parts.push(d.authors?.[0] ? `by ${String(d.authors[0]).replace(/\s*\(.*\)$/, '')}` : undefined, year(d.published ?? d.first_published)); break;
     case 'essays': parts.push(d.authors?.[0] ? `by ${String(d.authors[0]).replace(/\s*\(.*\)$/, '')}` : undefined, d.published_in, year(d.published)); break;
     case 'films': parts.push(year(d.release_date)); break;

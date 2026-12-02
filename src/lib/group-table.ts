@@ -442,10 +442,13 @@ export async function groupTables(): Promise<Map<string, Table>> {
       { key: 'kind', label: 'Kind', filter: true, narrow: true }, topic], { actions: READ });
   }
   {
-    const b = readRows('magazines', (e, d) => ({ v: { issue: d.order != null ? `No. ${d.order}` : undefined, mag: d.magazine ?? e.group, editor: d.editor, artist: d.cover_artist }, o: { issue: d.order != null ? `${sortKey(d.magazine ?? '')}-${String(d.order).padStart(4, '0')}` : undefined, date: iso(d.cover_date) } }));
+    // Magazines plan (2026-12-02): No. is the issue's own number within its magazine; Kind tells issues from specials,
+    // the annual, other magazines' cover stories and the page for the magazine itself.
+    const MAG_KIND: Record<string, string> = { issue: 'Issue', special: 'Special', annual: 'Annual', feature: 'Cover story', title: 'The magazine' };
+    const b = readRows('magazines', (e, d) => ({ v: { issue: d.number != null ? `No. ${d.number}` : undefined, mag: d.magazine ?? e.group, editor: d.kind === 'title' ? undefined : d.editor, artist: d.cover_artist, mkind: MAG_KIND[d.kind ?? ''] ?? 'Cover story', ...(d.kind === 'title' ? { date: d.run } : {}) }, o: { issue: d.order != null ? `${sortKey(d.magazine ?? '')}-${String(Math.round((d.order ?? 0) * 10)).padStart(5, '0')}` : undefined, date: iso(d.cover_date) } }));
     finish('reading/magazines', READ_LABEL.magazines, 'magazine issues', b, [
-      { key: 'mag', label: 'Magazine', filter: true }, { key: 'issue', label: 'Issue order', sort: 'text', narrow: true }, { key: 'date', label: 'Cover date', sort: 'date', narrow: true },
-      { key: 'editor', label: 'Editor', filter: true, narrow: true }, { key: 'artist', label: 'Cover artist', filter: true, narrow: true }, topic, off], { actions: READ });
+      { key: 'mag', label: 'Magazine', filter: true }, { key: 'issue', label: 'No.', sort: 'text', narrow: true }, { key: 'date', label: 'Cover date', sort: 'date', narrow: true },
+      { key: 'mkind', label: 'Kind', filter: true, narrow: true }, { key: 'editor', label: 'Editor', filter: true, narrow: true }, { key: 'artist', label: 'Cover artist', filter: true, narrow: true }, topic, off], { actions: READ });
   }
   {
     // Scripts plan (2026-12-02, section 4): one row per publication or holding. Show and Episodes come from the
@@ -488,14 +491,13 @@ export async function groupTables(): Promise<Map<string, Table>> {
       if (k === 'radio-play' || /radio/i.test(e.desc ?? '') && k !== 'short-story' && k !== 'prose-adaptation') return 'Radio play';
       if (k === 'source-book') return 'Anecdote';
       if ((d.authors ?? []).some((n: string) => /walter b\. gibson/i.test(n))) return 'Written for Serling by Gibson';
-      if (d.unpublished) return 'Never published';
       const serling = (d.authors ?? []).some((n: string) => /rod serling/i.test(n));
       if (k === 'prose-adaptation') return serling ? "Serling's prose version" : 'Prose version of an episode';
       if (serling || e.group === "Rod Serling's short stories") return "Serling's own story";
       if (k === 'original-story') return 'Written for an official anthology';
       return 'Short story';
     };
-    const b = readRows('short-stories', (e, d) => ({ v: { author: d.authors ?? d.creator, first: d.unpublished ? 'Never published' : d.first_published_in ?? d.published_in, became: storySeries((d.episodes ?? [])[0]) ?? 'Not filmed', kind: storyKind(d, e) }, o: { author: by(d.authors ?? d.creator), year: yearIn(d.first_published ?? d.published ?? e.meta) } }));
+    const b = readRows('short-stories', (e, d) => ({ v: { author: d.authors ?? d.creator, first: d.first_published_in ?? d.published_in, became: storySeries((d.episodes ?? [])[0]) ?? 'Not filmed', kind: storyKind(d, e) }, o: { author: by(d.authors ?? d.creator), year: yearIn(d.first_published ?? d.published ?? e.meta) } }));
     finish('reading/short-stories', READ_LABEL['short-stories'], 'stories', b, [
       { key: 'author', label: 'Author', filter: true, sort: 'text' }, { key: 'first', label: 'First published in', filter: true }, { key: 'year', label: 'Year', sort: 'date', narrow: true },
       { key: 'became', label: 'On screen', filter: true }, { key: 'kind', label: 'Kind', filter: true, narrow: true }, topic], { actions: READ });

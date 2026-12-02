@@ -1,19 +1,15 @@
 title: 'The Twilight Zone Magazine, #45'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 45
+volume_number: Vol. 6, No. 5
 cover_date: Dec 1986
 order: 45
 publisher: TZ Publications, Inc.
-editor: Tappan King (editor-in-chief
+editor: Tappan King
 cover_artist: J. K. Potter
-description: 'December 1986 issue, edited by Tappan King (editor-in-chief. Fiction: "The Black Pumpkin" by Dean
-  R. Koontz; "A Perfect Halloween Night" by Rose Rinaldi; "The Spirit of Things" by John Skipp; "Red Light" by David
-  J. Schow; "Fractures" by Kim Antieau; "The Cryptogram" by Donald R. Burleson; "Hotel Hunting" by Charles Sheffield;
-  "The Hole Truth" by Lois McMaster Bujold. Features: Dean of Suspense: interview with Dean R. Koontz by Joe R.
-  Lansdale; Probing by Fire: Craig Spector talks with David J. Schow; Interview: Stephen King, by Tyson Blue; Film
-  Preview: Trick or Treat, by James Verniere; TZ/TV: Fall TV Preview, by Robin Bromley; Next Stop: The Twilight
-  Zone, by Michael Reaves. Teleplay: "Her Pilgrim Soul" by Alan Brennert (Her Pilgrim Soul (1985-89 CBS revival,
-  Season 1, 1985)). Regular columns: Books (E. F. Bleiler); Book Notes (Jonathan White); Screen (Gahan Wilson).
-  Vol. 6 No. 5; Halloween-themed. Revival-series teleplay rather than a classic Serling script.'
+description: December 1986 issue, edited by Tappan King (editor-in-chief). Halloween-themed. Revival-series teleplay rather
+  than a classic Serling script.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60200
 research_confidence: high
@@ -28,12 +24,67 @@ sources:
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
 - title: 'Twilight Zone Vortex: capsule history of the magazine'
   url: http://twilightzonevortex.blogspot.com/2012/01/rod-serlings-twilight-zone-magazine.html
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-24'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
 episodes:
 - 1985/her-pilgrim-soul
+contents:
+- title: The Black Pumpkin
+  author: Dean R. Koontz
+  type: fiction
+- title: A Perfect Halloween Night
+  author: Rose Rinaldi
+  type: fiction
+- title: The Spirit of Things
+  author: John Skipp
+  type: fiction
+- title: Red Light
+  author: David J. Schow
+  type: fiction
+- title: Fractures
+  author: Kim Antieau
+  type: fiction
+- title: The Cryptogram
+  author: Donald R. Burleson
+  type: fiction
+- title: Hotel Hunting
+  author: Charles Sheffield
+  type: fiction
+- title: The Hole Truth
+  author: Lois McMaster Bujold
+  type: fiction
+- title: 'Dean of Suspense: interview with Dean R. Koontz'
+  author: Joe R. Lansdale
+  type: interview
+- title: 'Probing by Fire: Craig Spector talks with David J. Schow'
+  type: interview
+- title: 'Interview: Stephen King'
+  author: Tyson Blue
+  type: interview
+- title: 'Film Preview: Trick or Treat'
+  author: James Verniere
+  type: preview
+- title: 'TZ/TV: Fall TV Preview'
+  author: Robin Bromley
+  type: preview
+- title: 'Next Stop: The Twilight Zone'
+  author: Michael Reaves
+  type: article
+- title: Her Pilgrim Soul
+  author: Alan Brennert
+  type: teleplay
+  episode: 1985/her-pilgrim-soul
+- title: Books
+  author: E. F. Bleiler
+  type: column
+- title: Book Notes
+  author: Jonathan White
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
 teleplays:
 - title: Her Pilgrim Soul
   writer: Alan Brennert

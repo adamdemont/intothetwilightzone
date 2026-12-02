@@ -1,13 +1,17 @@
 title: 'The Twilight Zone Magazine, #7'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 7
+volume_number: Vol. 1, No. 7
 cover_date: Oct 1981
 order: 7
 publisher: TZ Publications, Inc.
-cover_artist: Tito Salomoni
 editor: T.E.D. Klein
+cover_artist: Tito Salomoni
 description: October 1981 issue concluding James H. Burns's Richard Matheson interview, with fiction by Pamela Sargent,
-  Robert Sheckley, Chet Williamson and George Clayton Johnson ('Sea Change'). Zicree's guide (part seven) moved
-  into the third season, and the reprinted teleplay was Serling's 'The Big Tall Wish'.
+  Robert Sheckley, Chet Williamson and George Clayton Johnson ('Sea Change'). Zicree's guide (part seven) moved into the
+  third season, and the reprinted teleplay was Serling's 'The Big Tall Wish'. "Offices" was Chet Williamson's first professionally
+  published story. George Clayton Johnson's "Sea Change", written in 1962, first appeared here about twenty years later.
 episodes:
 - 1959/the-big-tall-wish
 links:
@@ -18,10 +22,72 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 7'
   url: https://twilightzonevortex.blogspot.com/2018/02/reading-rod-serlings-twilight-zone.html
-  note: 'Read 2026-11-24 for the cover credit: "Cover Art: Tito Solomoni (for “Offices” by Chet Williamson)"; the
-    issue pages for August 1981 and March 1982 spell the artist Tito Salomoni.'
-last_verified: '2026-11-24'
+  note: 'Read 2026-11-24 for the cover credit: "Cover Art: Tito Solomoni (for “Offices” by Chet Williamson)"; the issue
+    pages for August 1981 and March 1982 spell the artist Tito Salomoni.'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "Wonders Never Cease'
+  type: editorial
+  author: T.E.D. Klein
+- title: Publisher's Note
+  type: editorial
+  author: Carol Serling
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'TZ Interview: Richard Matheson'
+  type: interview
+  author: James H. Burns
+- title: Out of Place
+  type: fiction
+  author: Pamela Sargent
+- title: Shootout in the Toy Shop
+  type: fiction
+  author: Robert Sheckley
+- title: Zeke
+  type: fiction
+  author: Timothy Robert Sullivan
+- title: The Burden of Indigo
+  type: fiction
+  author: Gene O'Neill
+- title: Sea Change
+  type: fiction
+  author: George Clayton Johnson
+- title: 'TZ Screen Preview: The Beast Within'
+  type: preview
+  author: Robert Martin
+- title: Dr. Van Helsing's Handy Guide to Ghost Stories, Part III
+  type: article
+  author: T.E.D. Klein (as Kurt Van Helsing)
+- title: Offices
+  type: fiction
+  author: Chet Williamson
+- title: The Tear Collector
+  type: fiction
+  author: Donald Olson
+- title: The Great Elvis Presley Look-Alike Murder Mystery
+  type: fiction
+  author: Mick Farren
+- title: Paintjob
+  type: fiction
+  author: Jay Rothbell
+- title: 'The Twilight Zone: The Third Season'
+  type: article
+  author: Marc Scott Zicree
+- title: 'Show-By-Show Guide: TV''s Twilight Zone: Part Seven'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Big, Tall Wish
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-big-tall-wish
+- title: 'Looking Ahead: In November''s TZ . . .'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2018/02/reading-rod-serlings-twilight-zone.html
 teleplays:
 - title: The Big Tall Wish
   writer: Rod Serling

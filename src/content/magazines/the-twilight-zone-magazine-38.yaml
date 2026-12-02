@@ -1,9 +1,15 @@
 title: 'The Twilight Zone Magazine, #38'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 38
+volume_number: Vol. 5, No. 4
 cover_date: Oct 1985
 order: 38
 publisher: TZ Publications, Inc.
-editor: Michael Blaine (first issue as editor-in-chief, per SF Encyclopedia dates)
+editor: Michael Blaine
+description: October 1985 issue, edited by Michael Blaine (first issue as editor-in-chief, per SF Encyclopedia dates). OCR
+  layout of contents page is garbled; column bylines uncertain. The catalogue describes the cover as the "Cover painting
+  for The Vampire Lestat by Anne Rice"; Anne Rice wrote the novel, and the painter is not named.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60209
 sources:
@@ -12,26 +18,77 @@ sources:
   note: Read 2026-11-24 for the cover credit.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'October 1985 issue, edited by Michael Blaine (first issue as editor-in-chief, per SF Encyclopedia
-  dates). Fiction: "The Vampire Lestat (excerpt)" by Anne Rice; "The Love Pet" by Ted Hughes; "Compensation" by
-  John Sherman; "The Terminator" by Donald R. Burleson; "He and My Shadow" by T.M. Swain; "Post Awful" by William
-  John Watkins; "The Night People" by Michael Reaves; "Where You Lead .. I Will Follow" by Robert Grant; "The Secret
-  of Rowena" by Ray Russell; "My Darkest Fantasy" by John Skipp. Features: Explorers (film feature) by Robert Martin;
-  ''Max''s'' Mythmaker (Max Headroom) by Hal Erickson; Serling and the Censors by J. Michael Straczynski and Kathryn
-  M. Drennan; Show-by-Show Guide to ''Night Gallery'', Part Four. Teleplay: "The Purple Testament" by Rod Serling
-  (The Purple Testament (original series, Season 1, 1960)). Regular columns: In the Twilight Zone; Letters; Books
-  (D.W. ''Doc'' Kennedy); TZ Tech; Illuminations; Screen; TZ Video (bylines partly uncertain). Vol. 5 No. 4. OCR
-  layout of contents page is garbled; column bylines uncertain. The catalogue describes the cover as the "Cover
-  painting for The Vampire Lestat by Anne Rice"; Anne Rice wrote the novel, and the painter is not named.'
 episodes:
 - 1959/the-purple-testament
 research_confidence: medium
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Vampire Lestat (excerpt)
+  author: Anne Rice
+  type: fiction
+- title: The Love Pet
+  author: Ted Hughes
+  type: fiction
+- title: Compensation
+  author: John Sherman
+  type: fiction
+- title: The Terminator
+  author: Donald R. Burleson
+  type: fiction
+- title: He and My Shadow
+  author: T.M. Swain
+  type: fiction
+- title: Post Awful
+  author: William John Watkins
+  type: fiction
+- title: The Night People
+  author: Michael Reaves
+  type: fiction
+- title: Where You Lead .. I Will Follow
+  author: Robert Grant
+  type: fiction
+- title: The Secret of Rowena
+  author: Ray Russell
+  type: fiction
+- title: My Darkest Fantasy
+  author: John Skipp
+  type: fiction
+- title: Explorers (film feature)
+  author: Robert Martin
+  type: article
+- title: '''Max''s'' Mythmaker (Max Headroom)'
+  author: Hal Erickson
+  type: article
+- title: Serling and the Censors
+  author: J. Michael Straczynski and Kathryn M. Drennan
+  type: article
+- title: Show-by-Show Guide to 'Night Gallery', Part Four
+  type: guide
+- title: The Purple Testament
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/the-purple-testament
+- title: In the Twilight Zone
+  type: column
+- title: Letters
+  type: letters
+- title: Books
+  author: D.W. 'Doc' Kennedy
+  type: column
+- title: TZ Tech
+  type: column
+- title: Illuminations
+  type: column
+- title: Screen
+  type: column
+- title: TZ Video
+  author: bylines partly uncertain
+  type: column
 teleplays:
 - title: The Purple Testament
   writer: Rod Serling
