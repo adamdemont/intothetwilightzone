@@ -1,30 +1,84 @@
 title: 'The Twilight Zone # 19'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1967-01
+on_sale: '1966-11-10'
 order: 23
 creators:
+- George Wilson (cover)
 - Dick Wood (writer)
 - Bob Lubbers (pencils, inks)
+- Ben Oda (letters)
 - Joe Certa (pencils, inks)
 - Joe Orlando (pencils)
-- Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1967-01
+description: 'Issue 19 of Gold Key''s licensed Twilight Zone anthology comic (January 1967), with a painted cover by George
+  Wilson. Stories: "The Crime-A-Day Town" (Bob Lubbers); "Big Foot" (Joe Certa); "The Man Who Mastered Yoga" (Joe Orlando);
+  "Our Man on Planet Ergo" (Joe Certa).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: The Crime-a-Day Town
+  kind: comic story
+  pages: 11
+  credits:
+  - Dick Wood (writer)
+  - Bob Lubbers (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #45 (Bastei Verlag, 1974 series)'
+- title: Into Worlds Beyond
+  kind: comic story
+  pages: 4
+  credits:
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #45 (Bastei Verlag, 1974 series)'
+- title: Big-Foot
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #48 (Bastei Verlag, 1974 series)'
+- title: Visitors from Elsewhere
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Man Who Mastered Yoga
+  kind: comic story
+  pages: 6
+  credits:
+  - Joe Orlando (pencils)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #46 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #15 (Western, 1972 series)'
+- title: Our Man on Planet Ergo
+  kind: comic story
+  pages: 7
+  credits:
+  - Dick Wood (writer)
+  - Joe Certa (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #45 (Bastei Verlag, 1974 series)'
+contents_source: https://www.comics.org/issue/20675/
 ids:
-  amazon_asin: B0C1VW79RS
-links:
-  info: https://www.comics.org/issue/20675/
+  gcd: '20675'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=20675
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #19'
+  url: https://www.comics.org/issue/20675/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 19 of Gold Key''s licensed Twilight Zone anthology comic (January 1967), with a painted cover
-  by George Wilson. Stories: "The Crime-A-Day Town" (Bob Lubbers); "Big Foot" (Joe Certa); "The Man Who Mastered
-  Yoga" (Joe Orlando); "Our Man on Planet Ergo" (Joe Certa).'

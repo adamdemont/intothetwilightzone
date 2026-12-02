@@ -1,31 +1,69 @@
 title: 'The Twilight Zone # 82'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1978-01
 order: 86
 creators:
+- Jack Sparling (cover, pencils, inks)
 - Gary Poole (writer)
-- Jack Sparling (pencils, inks, cover)
 - Al McWilliams (pencils, inks, letters)
 - Jose Delbo (pencils, inks)
 - Juan Ortiz (pencils, inks)
-cover_date: 1978-01
-links:
-  info: https://www.comics.org/issue/31856/
+description: 'Issue 82 of Gold Key''s licensed Twilight Zone anthology comic (January 1978), with a cover painted over a
+  Jack Sparling drawing. Stories: "Every Dog Has His Day" (Jack Sparling); "The Fate Changer" (Al McWilliams); "The Fast
+  Ball" (Jose Delbo); "Back Where You Came From" (Juan Ortiz).'
+price: $0.35
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Jack Sparling (cover)
+- title: Every Dog Has His Day
+  kind: comic story
+  pages: 6
+  credits:
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #221 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #370 (Bastei Verlag, 1978 series)'
+- title: The Fate Changer
+  kind: comic story
+  pages: 6
+  credits:
+  - Gary Poole (writer)
+  - Al McWilliams (pencils, inks, letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #221 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #371 (Bastei Verlag, 1978 series)'
+- title: The Fast Ball
+  kind: comic story
+  pages: 7
+  credits:
+  - Jose Delbo (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #258 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #349 (Bastei Verlag, 1978 series)'
+- title: Back Where You Came From
+  kind: comic story
+  pages: 4
+  credits:
+  - Juan Ortiz (pencils, inks)
+  reprinted_in:
+  - 'Spuk Geschichten #1 (Bastei Verlag, 1978 series)'
+contents_source: https://www.comics.org/issue/31856/
+ids:
+  gcd: '31856'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=31856
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #82'
+  url: https://www.comics.org/issue/31856/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
 - title: 'Comic Collector Live: Twilight Zone (1962) issues 74-92'
   url: https://www.comiccollectorlive.com/issues/comic-books/Twilight-Zone-1962/page-2/8ebd1f9c-ba05-48ed-9391-5442a75185e7?find=50
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 82 of Gold Key''s licensed Twilight Zone anthology comic (January 1978), with a cover painted
-  over a Jack Sparling drawing. Stories: "Every Dog Has His Day" (Jack Sparling); "The Fate Changer" (Al McWilliams);
-  "The Fast Ball" (Jose Delbo); "Back Where You Came From" (Juan Ortiz).'

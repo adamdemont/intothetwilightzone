@@ -1,34 +1,70 @@
 title: 'The Twilight Zone # 54'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1974-01
 order: 58
 creators:
-- John Warner (writer)
+- George Wilson (cover)
+- Arnold Drake (writer)
 - John Celardo (pencils, inks)
 - Joe Certa (pencils, inks)
 - Walter Simonson (pencils, inks)
-- Luis Dominguez (pencils, inks)
-- Jack Sparling (pencils, inks)
 - Gaspar Saladino (letters)
-- George Wilson (cover)
-cover_date: 1974-01
+- Luis Dominguez (pencils, inks)
+- John Warner (writer)
+- Jack Sparling (pencils, inks)
+description: 'Issue 54 of Gold Key''s licensed Twilight Zone anthology comic (January 1974). Stories: "Why so Pale, Henry
+  Lad?" (John Celardo); "The Prisoner" (Walter Simonson); "Caldwell''s Last Stand" (Luis Dominguez); "The Copy Machine"
+  (John Warner and Jack Sparling).'
+price: $0.20
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Why So Pale, Henry Lad?
+  kind: comic story
+  pages: 8
+  credits:
+  - Arnold Drake (writer)
+  - John Celardo (pencils, inks)
+- title: Ultra-Crepi-Clarian
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Prisoner
+  kind: comic story
+  pages: 4
+  credits:
+  - Walter Simonson (pencils, inks)
+  - Gaspar Saladino (letters)
+- title: Colonel Caldwell's Last Stand!
+  kind: comic story
+  pages: 6
+  credits:
+  - Arnold Drake (writer)
+  - Luis Dominguez (pencils, inks)
+- title: The Copy Machine
+  kind: comic story
+  pages: 6
+  credits:
+  - John Warner (writer)
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #1 (Western, 1976 series)'
+contents_source: https://www.comics.org/issue/27080/
 ids:
-  amazon_asin: B003NQZL9S
-links:
-  info: https://www.comics.org/issue/27080/
+  gcd: '27080'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=27080
-  note: 'Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence). Credits the index marks as uncertain, left off the list: John Celardo (letters).'
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #54'
+  url: https://www.comics.org/issue/27080/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 54 of Gold Key''s licensed Twilight Zone anthology comic (January 1974). Stories: "Why so Pale,
-  Henry Lad?" (John Celardo); "The Prisoner" (Walter Simonson); "Caldwell''s Last Stand" (Luis Dominguez); "The
-  Copy Machine" (John Warner and Jack Sparling).'

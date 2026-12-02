@@ -1,30 +1,61 @@
 title: 'The Twilight Zone # 44'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 48
 cover_date: 1972-07
-ids:
-  amazon_asin: B08SJ2PK9R
-links:
-  info: https://www.comics.org/issue/25266/
-research_confidence: high
-sources:
-- title: IntoTheTwilightZone research spreadsheets
-  note: Originally listed in Adam's research spreadsheets.
-- title: 'Heritage Auctions comic issue index: Twilight Zone'
-  url: https://comics.ha.com/comic-issue-index/?id=1541
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #44'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=25266
-last_verified: '2026-11-20'
-locked: true
-description: 'Issue 44 of Gold Key''s licensed Twilight Zone anthology comic (July 1972). Stories: "The Camera Doesn''t
-  Lie" (art not identified); "The Mysterious Grass" (illustration Joe Certa (1-page text)); "The Call" (art Oscar
-  Novelle); "The Swampscott Explosion" (pencils/inks/letters John Celardo); "The Science Teacher" (art Luis Dominguez).
-  Cover: George Wilson (painted). All new; no reprint links recorded. ''The Camera Doesn''t Lie'' is the cover story.'
+order: 48
 creators:
 - George Wilson (cover)
-- Luis Dominguez
-- Oscar Novelle
-- illustration Joe Certa
-- not identified
-- pencils/inks/letters John Celardo
+- Joe Certa (pencils, inks)
+- Oscar Novelle (pencils, inks)
+- John Celardo (pencils, inks, letters)
+- Luis Dominguez (pencils, inks)
+description: 'Issue 44 of Gold Key''s licensed Twilight Zone anthology comic (July 1972). Stories: "The Camera Doesn''t
+  Lie" (art not identified); "The Mysterious Grass" (illustration Joe Certa (1-page text)); "The Call" (art Oscar Novelle);
+  "The Swampscott Explosion" (pencils/inks/letters John Celardo); "The Science Teacher" (art Luis Dominguez). Cover: George
+  Wilson (painted). All new; no reprint links recorded. ''The Camera Doesn''t Lie'' is the cover story.'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'Au Dela Du Réel #44 (Western, 1972 series)'
+- title: The Camera Doesn't Lie
+  kind: comic story
+  pages: 8
+- title: The Mysterious Grass
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Call
+  kind: comic story
+  pages: 4
+  credits:
+  - Oscar Novelle (pencils, inks)
+- title: The Swampscott Explosion
+  kind: comic story
+  pages: 6
+  credits:
+  - John Celardo (pencils, inks, letters)
+- title: The Science Teacher
+  kind: comic story
+  pages: 6
+  credits:
+  - Luis Dominguez (pencils, inks)
+contents_source: https://www.comics.org/issue/25266/
+ids:
+  gcd: '25266'
+research_confidence: high
+sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #44'
+  url: https://www.comics.org/issue/25266/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: IntoTheTwilightZone research spreadsheets
+  note: Originally listed in Adam's research spreadsheets.
+last_verified: '2026-12-02'
+locked: true

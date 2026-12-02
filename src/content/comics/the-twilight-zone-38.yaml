@@ -1,29 +1,73 @@
 title: 'The Twilight Zone # 38'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1971-07
 order: 42
 creators:
+- George Wilson (cover)
 - Luis Dominguez (pencils, inks)
 - Joe Certa (pencils, inks)
+- Paul S. Newman (writer)
 - Win Mortimer (pencils, inks)
 - Frank Bolle (pencils, inks)
-- George Wilson (cover)
-cover_date: 1971-07
+description: 'Issue 38 of Gold Key''s licensed Twilight Zone anthology comic (July 1971). Stories: "A Date With Death" (Luis
+  Dominguez); "The Cat With the Evil Eye" (Win Mortimer); "Buried Alive" (Frank Bolle); "The General''s Statue" (Joe Certa).'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: A Date with Death
+  kind: comic story
+  pages: 8
+  credits:
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #22 (Bastei Verlag, 1974 series)'
+- title: Return from the Grave
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Cat with the Evil Eye
+  kind: comic story
+  pages: 4
+  credits:
+  - Paul S. Newman (writer)
+  - Win Mortimer (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #22 (Bastei Verlag, 1974 series)'
+- title: Jokes on You
+  kind: text article
+  pages: 1
+- title: Buried Alive
+  kind: comic story
+  pages: 6
+  credits:
+  - Frank Bolle (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #22 (Bastei Verlag, 1974 series)'
+- title: The General's Statue
+  kind: comic story
+  pages: 6
+  credits:
+  - Paul S. Newman (writer)
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #22 (Bastei Verlag, 1974 series)'
+contents_source: https://www.comics.org/issue/24353/
 ids:
-  amazon_asin: B08SJ6B5YM
-links:
-  info: https://www.comics.org/issue/24353/
+  gcd: '24353'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=24353
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #38'
+  url: https://www.comics.org/issue/24353/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 38 of Gold Key''s licensed Twilight Zone anthology comic (July 1971). Stories: "A Date With
-  Death" (Luis Dominguez); "The Cat With the Evil Eye" (Win Mortimer); "Buried Alive" (Frank Bolle); "The General''s
-  Statue" (Joe Certa).'

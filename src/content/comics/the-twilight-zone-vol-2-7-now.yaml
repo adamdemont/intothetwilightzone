@@ -1,22 +1,50 @@
 title: 'The Twilight Zone Vol 2 #7 (Now)'
 series_name: The Twilight Zone
 publisher: Now Comics
+cover_date: 1992-05
 order: 104
-cover_date: '1992-05'
 creators:
+- Steve Lieber (cover, pencils, inks, colors)
 - Dean Schreck (writer)
-- Steve Lieber (artist, cover)
+- Andrea Albert (letters)
+- Joan Weis (writer)
 description: 'Stories: "The Outcast" and "Ghost Horse".'
+price: $1.95; C$2.50
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Steve Lieber (cover)
+- title: The Outcast
+  kind: comic story
+  pages: 15
+  credits:
+  - Dean Schreck (writer)
+  - Steve Lieber (pencils, inks, colors)
+  - Andrea Albert (letters)
+- title: Ghost Horse
+  kind: comic story
+  pages: 12
+  credits:
+  - Dean Schreck (writer)
+  - Steve Lieber (pencils, inks, colors)
+  - Andrea Albert (letters)
+- title: '[no title indexed]'
+  kind: letters page
+  pages: 1
+  credits:
+  - Joan Weis (writer)
+contents_source: https://www.comics.org/issue/333774/
 ids:
-  amazon_asin: B076621WKW
-links:
-  info: https://www.comics.org/issue/333774/
+  gcd: '333774'
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Now, 1991 series) #7 [Direct]'
+  url: https://www.comics.org/issue/333774/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Mycomicshop: Twilight Zone (1991 Now 2nd Series)'
-  url: https://mycomicshop.com/search?TID=159721
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 2)'
-  url: https://atomicavenue.com/atomic/series/19811/1/Twilight-Zone-The-Vol-2
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

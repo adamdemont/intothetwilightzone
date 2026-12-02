@@ -1,23 +1,106 @@
 title: The Twilight Zone FC 1173
 series_name: The Twilight Zone
 publisher: Dell Comics
-creators:
-- 'Leo Dorfman (writer)'
-- 'Reed Crandall (artist, pencils)'
-- 'George Evans (artist, inks)'
 cover_date: May 1961
+on_sale: '1960-12-29'
 order: 2
+creators:
+- Rod Serling (writer)
+- Leo Dorfman (writer)
+- Reed Crandall (pencils, inks)
+- George Evans (pencils, inks)
+- Ben Oda (letters)
+- Paul S. Newman (writer)
+description: One of the four Twilight Zone comics Dell published in 1961-1962 (this one dated May 1961), before the packager
+  Western Publishing moved the license to its own new Gold Key imprint. Like the later Gold Key run, it carries new stories
+  rather than adaptations of episodes. Its creators are identifications by comics historian Martin O'Hearn (the comic printed
+  no credits).
+price: $0.15
+pages: 36
+contents:
+- title: 'Cover: The Phantom Lighthouse'
+  kind: cover
+  pages: 1
+  reprinted_in:
+  - 'Domingos Alegres #438 (Editorial Novaro, 1954 series)'
+  - 'The Twilight Zone #21 (Western, 1962 series)'
+- title: '[no title indexed]'
+  kind: introduction
+  pages: 1
+  credits:
+  - Rod Serling (writer)
+  reprinted_in:
+  - 'The Twilight Zone #21 (Western, 1962 series)'
+- title: Specter of Youth
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - Reed Crandall (pencils, inks)
+  - George Evans (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #36 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #274 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #21 (Western, 1962 series)'
+- title: The Phantom Lighthouse
+  kind: comic story
+  pages: 12
+  credits:
+  - Paul S. Newman (writer)
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #35 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #270 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #21 (Western, 1962 series)'
+- title: Doom by Prediction
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - Reed Crandall (pencils)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #33 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #262 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #25 (Western, 1962 series)'
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: Journeys into the Twilight Zone
+  kind: comic story
+  pages: 1
+  credits:
+  - George Evans (pencils)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #29 (Western, 1962 series)'
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: Travelers in the Twilight Zone
+  kind: text article
+  pages: 1
+  credits:
+  - George Evans (pencils)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #26 (Western, 1962 series)'
+  - 'Mystery Comics Digest #21 (Western, 1972 series)'
+contents_source: https://www.comics.org/issue/16579/
+ids:
+  gcd: '16579'
 links:
   info: https://twilightzone.fandom.com/wiki/The_Twilight_Zone_(Dell)_02
-ids:
-  amazon_asin: B004GGQKO4
 sources:
-- title: "Martin O'Hearn: Twilight Zone (Dell) Writer (9 January 2012)"
+- title: 'Grand Comics Database: Four Color (Dell, 1942 series) #1173 - The Twilight Zone'
+  url: https://www.comics.org/issue/16579/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: 'Martin O''Hearn: Twilight Zone (Dell) Writer (9 January 2012)'
   url: https://martinohearn.blogspot.com/2012/01/twilight-zone-dell-writer.html
-  note: 'Read 2026-11-24. Comics historian Martin O''Hearn credits the Dell issues'' stories to Leo Dorfman ("The Twilight Zone at Dell—Written by Leo Dorfman"; the one-page fillers "By an Unknown Writer") and names "the artist I see doing the most on pencils or inks" for each story: "Specter of Youth" (p: Reed Crandall, i: George Evans), "The Phantom Lighthouse" and "Doom by Prediction" (Crandall), the filler (Evans). These are identifications from the art, not printed credits. He names no artist for this cover.'
+  note: 'Read 2026-11-24. Comics historian Martin O''Hearn credits the Dell issues'' stories to Leo Dorfman ("The Twilight
+    Zone at Dell—Written by Leo Dorfman"; the one-page fillers "By an Unknown Writer") and names "the artist I see doing
+    the most on pencils or inks" for each story: "Specter of Youth" (p: Reed Crandall, i: George Evans), "The Phantom Lighthouse"
+    and "Doom by Prediction" (Crandall), the filler (Evans). These are identifications from the art, not printed credits.
+    He names no artist for this cover.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: One of the four Twilight Zone comics Dell published in 1961-1962 (this one dated May 1961), before
-  the packager Western Publishing moved the license to its own new Gold Key imprint. Like the later Gold Key run,
-  it carries new stories rather than adaptations of episodes. Its creators are identifications by comics historian Martin O'Hearn (the comic printed no credits).
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

@@ -1,20 +1,47 @@
 title: 'The Twilight Zone #5 (IDW, 2025)'
 series_name: The Twilight Zone (IDW, 2025 series)
 publisher: IDW Publishing
-cover_date: '2026-03'
-creators:
-- Francesco Francavilla (writer, artist)
-- L. Marlow Francavilla (writer)
-- Robert Hack (cover)
+cover_date: 2026-03
+on_sale: '2026-03-04'
 kind: issue
-description: A scientist tries to decode strange audio signals coming from a meteor that sank into the
-  ocean, while officials ignore her warnings. Part of IDW's black-and-white anthology series of stand-alone
-  stories, each by a different creative team.
+creators:
+- Robert Hack (cover)
+- L. Marlow Francavilla (writer)
+- Francesco Francavilla (writer, pencils, inks)
+- Sandy Tanaka (letters)
+description: A scientist tries to decode strange audio signals coming from a meteor that sank into the ocean, while officials
+  ignore her warnings. Part of IDW's black-and-white anthology series of stand-alone stories, each by a different creative
+  team.
+price: $4.99
+pages: 36
+contents:
+- title: 'Cover: The Relic'
+  kind: cover
+  pages: 1
+  credits:
+  - Robert Hack (cover)
+- title: Silent Warning
+  kind: comic story
+  pages: 22
+  credits:
+  - L. Marlow Francavilla (writer)
+  - Francesco Francavilla (writer, pencils, inks)
+  - Sandy Tanaka (letters)
+- title: '[Cover Gallery]'
+  kind: illustration
+  pages: 3
+contents_source: https://www.comics.org/issue/2820639/
+variants:
+- Cover B by Francesco Francavilla
+ids:
+  gcd: '2820639'
 research_confidence: medium
 sources:
-- title: 'Atomic Avenue: The Twilight Zone (5th Series), IDW'
-  url: https://atomicavenue.com/atomic/series/90708/1/The-Twilight-Zone-5th-Series
+- title: 'Grand Comics Database: Twilight Zone (IDW, 2025 series) #5 [Cover A - Robert Hack]'
+  url: https://www.comics.org/issue/2820639/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Sanctuary forum thread: The Twilight Zone #1-6 (IDW, release notes and solicitations)'
   url: https://forum.sanctuary.fr/t/the-twilight-zone-1-6-collectif/197474
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

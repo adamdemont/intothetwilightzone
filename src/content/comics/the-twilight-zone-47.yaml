@@ -1,32 +1,77 @@
 title: 'The Twilight Zone # 47'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 51
 cover_date: 1973-01
-ids:
-  amazon_asin: B004CNJNAO
-links:
-  info: https://www.comics.org/issue/25819/
-research_confidence: high
-sources:
-- title: IntoTheTwilightZone research spreadsheets
-  note: Originally listed in Adam's research spreadsheets.
-- title: 'Heritage Auctions comic issue index: Twilight Zone'
-  url: https://comics.ha.com/comic-issue-index/?id=1541
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #47'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=25819
-last_verified: '2026-11-20'
-locked: true
-description: 'Issue 47 of Gold Key''s licensed Twilight Zone anthology comic (January 1973). Stories: "And Where
-  It Stops, Nobody Knows..." (script Len Wein; pencils Rich Buckler; inks Sal Trapani); "Golden Dreams" (illustration
-  Joe Certa (1-page text)); "The Man Who Hated Mankind" (art Jack Sparling); "Something New in Town" (art Jack Sparling);
-  "The Space Prize" (art John Celardo). Cover: George Wilson (painted). All new; no reprint links recorded. ''Something
-  New in Town'' is the cover story. Wein credit from 2002 interview.'
+on_sale: 1972-11
+order: 51
 creators:
 - George Wilson (cover)
-- Jack Sparling
-- John Celardo
-- Len Wein
-- Rich Buckler
-- Sal Trapani
-- illustration Joe Certa
+- Len Wein (writer)
+- Rich Buckler (pencils)
+- Sal Trapani (inks)
+- Joe Certa (pencils, inks)
+- Jack Sparling (pencils, inks)
+- John Celardo (pencils, inks)
+description: 'Issue 47 of Gold Key''s licensed Twilight Zone anthology comic (January 1973). Stories: "And Where It Stops,
+  Nobody Knows..." (script Len Wein; pencils Rich Buckler; inks Sal Trapani); "Golden Dreams" (illustration Joe Certa (1-page
+  text)); "The Man Who Hated Mankind" (art Jack Sparling); "Something New in Town" (art Jack Sparling); "The Space Prize"
+  (art John Celardo). Cover: George Wilson (painted). All new; no reprint links recorded. ''Something New in Town'' is the
+  cover story. Wein credit from 2002 interview.'
+price: $0.15
+pages: 36
+contents:
+- title: 'Cover: Monster Street Lights'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: And Where It Stops, Nobody Knows...
+  kind: comic story
+  pages: 8
+  credits:
+  - Len Wein (writer)
+  - Rich Buckler (pencils)
+  - Sal Trapani (inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #58 (Bastei Verlag, 1974 series)'
+- title: Golden Dreams
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Man Who Hated Mankind
+  kind: comic story
+  pages: 4
+  credits:
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #55 (Bastei Verlag, 1974 series)'
+- title: Something New in Town
+  kind: comic story
+  pages: 6
+  credits:
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #59 (Bastei Verlag, 1974 series)'
+- title: The Space Prize
+  kind: comic story
+  pages: 6
+  credits:
+  - John Celardo (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #57 (Bastei Verlag, 1974 series)'
+contents_source: https://www.comics.org/issue/25819/
+variants:
+- 20¢ edition ($0.20)
+ids:
+  gcd: '25819'
+research_confidence: high
+sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #47 [15¢]'
+  url: https://www.comics.org/issue/25819/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: IntoTheTwilightZone research spreadsheets
+  note: Originally listed in Adam's research spreadsheets.
+last_verified: '2026-12-02'
+locked: true

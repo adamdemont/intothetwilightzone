@@ -1,30 +1,78 @@
 title: 'The Twilight Zone # 45'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 49
 cover_date: 1972-09
+order: 49
+creators:
+- George Wilson (cover)
+- Luis Dominguez (pencils, inks)
+- Joe Certa (pencils, inks)
+- Jack Sparling (pencils, inks)
+- Adolfo Buylla (pencils, inks)
+- Paul S. Newman (writer)
+- John Celardo (pencils, inks)
+description: 'Issue 45 of Gold Key''s licensed Twilight Zone anthology comic (September 1972). Stories: "A Call for Mr.
+  Travers" (art Luis Dominguez); "What''s in a Name?" (art Joe Certa); "The Experiment" (art Jack Sparling); "The Curse
+  of Seal Bay" (art Adolfo Buylla); "Art for Art''s Sake" (art John Celardo; letters John Celardo (?)). Cover: George Wilson
+  (painted). New material; cover and all five stories were reprinted in #71 (Jul 1976).'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'Au Dela Du Réel #45 (Western, 1972 series)'
+  - 'The Twilight Zone #71 (Western, 1962 series)'
+  - The Art of George Wilson (Hermes Press, 2025 series)
+- title: A Call for Mr. Travers
+  kind: comic story
+  pages: 8
+  credits:
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #71 (Western, 1962 series)'
+- title: What's in a Name?
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #71 (Western, 1962 series)'
+- title: The Experiment
+  kind: comic story
+  pages: 4
+  credits:
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #71 (Western, 1962 series)'
+- title: The Curse of Seal Bay
+  kind: comic story
+  pages: 6
+  credits:
+  - Adolfo Buylla (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #71 (Western, 1962 series)'
+- title: Art for Art's Sake
+  kind: comic story
+  pages: 6
+  credits:
+  - Paul S. Newman (writer)
+  - John Celardo (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #71 (Western, 1962 series)'
+contents_source: https://www.comics.org/issue/25427/
 ids:
-  amazon_asin: B006L7YP84
-links:
-  info: https://www.comics.org/issue/25427/
+  gcd: '25427'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #45'
+  url: https://www.comics.org/issue/25427/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 1)'
-  url: https://atomicavenue.com/atomic/series/794/1/The-Twilight-Zone-Vol-1
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #45'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=25427
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 45 of Gold Key''s licensed Twilight Zone anthology comic (September 1972). Stories: "A Call
-  for Mr. Travers" (art Luis Dominguez); "What''s in a Name?" (art Joe Certa); "The Experiment" (art Jack Sparling);
-  "The Curse of Seal Bay" (art Adolpho Buylla); "Art for Art''s Sake" (art John Celardo; letters John Celardo (?)).
-  Cover: George Wilson (painted). New material; cover and all five stories were reprinted in #71 (Jul 1976).'
-creators:
-- Adolpho Buylla
-- George Wilson (cover)
-- Jack Sparling
-- Joe Certa
-- John Celardo
-- Luis Dominguez

@@ -1,31 +1,94 @@
 title: 'The Twilight Zone # 2'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1963-02
+on_sale: '1962-11-08'
 order: 6
 creators:
-- Leo Dorfman (writer)
-- Tom Gill (pencils, inks)
+- George Wilson (cover)
 - Giovanni Ticci (pencils)
-- Mel Crawford (pencils, inks)
 - Alberto Giolitti (inks)
 - Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1963-02
+- Mel Crawford (pencils, inks)
+- Leo Dorfman (writer)
+description: 'Issue 2 of Gold Key''s licensed Twilight Zone anthology comic (February 1963). Stories: "The Lost Colonie"
+  (Giovanni Ticci and Alberto Giolitti); "Journey into Jeopardy" (Giovanni Ticci and Alberto Giolitti); "The Ray of Phobos"
+  (Giovanni Ticci and Alberto Giolitti).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - The Twilight Zone Annual (World Distributors, 1965 series)
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: 'The Sea, Number 8: Island Life'
+  kind: comic story
+  pages: 1
+- title: The Lost Colonie
+  kind: comic story
+  pages: 9
+  credits:
+  - Giovanni Ticci (pencils)
+  - Alberto Giolitti (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #27 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #258 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #28 (Western, 1962 series)'
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: The Living Fossil
+  kind: text article
+  pages: 1
+  credits:
+  - Mel Crawford (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #28 (Western, 1962 series)'
+  - 'Hit Comics #131 (BSV - Williams, 1966 series)'
+- title: Journey into Jeopardy
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - Giovanni Ticci (pencils)
+  - Alberto Giolitti (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #26 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #271 (Bastei Verlag, 1978 series)'
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: The Ray of Phobos
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - Giovanni Ticci (pencils)
+  - Alberto Giolitti (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #30 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: 'The Sea, Number 10: Coral Reef Fish'
+  kind: comic story
+  pages: 1
+- title: Twilight Zone Pin-Up No. 2
+  kind: illustration
+  pages: 1
+contents_source: https://www.comics.org/issue/17514/
 ids:
-  amazon_asin: B00QCBZ4AC
-links:
-  info: https://www.comics.org/issue/17514/
+  gcd: '17514'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=17514
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #2'
+  url: https://www.comics.org/issue/17514/
+  note: 'Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out. Credited
+    here before but not confirmed by the GCD today, so left off: Tom Gill.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 2 of Gold Key''s licensed Twilight Zone anthology comic (February 1963). Stories: "The Lost
-  Colonie" (Giovanni Ticci and Alberto Giolitti); "Journey into Jeopardy" (Giovanni Ticci and Alberto Giolitti);
-  "The Ray of Phobos" (Giovanni Ticci and Alberto Giolitti).'

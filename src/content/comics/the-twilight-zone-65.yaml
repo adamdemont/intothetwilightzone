@@ -1,33 +1,76 @@
 title: 'The Twilight Zone # 65'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1975-08
+on_sale: '1975-06-26'
 order: 69
 creators:
+- Luis Dominguez (cover)
 - Jose Luis Garcia-Lopez (pencils, inks)
 - Fred Carrillo (pencils, inks)
+- Esphid Mahilum (letters)
 - Alex Niño (pencils, inks)
 - Jose Delbo (pencils, inks)
 - Joe Certa (pencils, inks)
-- Esphid Mahilum (letters)
-- Luis Dominguez (cover)
-cover_date: 1975-08
+description: 'Issue 65 of Gold Key''s licensed Twilight Zone anthology comic (August 1975), with a cover painted over a
+  Luis Dominguez drawing. Stories: "The Unseen" (Jose Luis Garcia-Lopez); "Over My Dead Body" (Fred Carrillo); "The Silver
+  Ghost" (Alex Nino); "Big Foot" (Jose Delbo).'
+price: $0.25
+pages: 36
+contents:
+- title: 'Cover: The Unseen!'
+  kind: cover
+  pages: 1
+  credits:
+  - Luis Dominguez (cover)
+- title: The Unseen
+  kind: comic story
+  pages: 7
+  credits:
+  - Jose Luis Garcia-Lopez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #87 (Bastei Verlag, 1974 series)'
+  - 'Geister Geschichten #62 (Bastei Verlag, 1980 series)'
+- title: Over My Dead Body
+  kind: comic story
+  pages: 6
+  credits:
+  - Fred Carrillo (pencils, inks)
+  - Esphid Mahilum (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #87 (Bastei Verlag, 1974 series)'
+- title: The Silver Ghost
+  kind: comic story
+  pages: 6
+  credits:
+  - Alex Niño (pencils, inks)
+  - Esphid Mahilum (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #89 (Bastei Verlag, 1974 series)'
+- title: Big Foot
+  kind: comic story
+  pages: 5
+  credits:
+  - Jose Delbo (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #90 (Bastei Verlag, 1974 series)'
+- title: The Unmoveable Coffin
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+contents_source: https://www.comics.org/issue/28881/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B0C34H9KWN
-links:
-  info: https://www.comics.org/issue/28881/
+  gcd: '28881'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=28881
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #65 [Gold Key]'
+  url: https://www.comics.org/issue/28881/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 65 of Gold Key''s licensed Twilight Zone anthology comic (August 1975), with a cover painted
-  over a Luis Dominguez drawing. Stories: "The Unseen" (Jose Luis Garcia-Lopez); "Over My Dead Body" (Fred Carrillo);
-  "The Silver Ghost" (Alex Nino); "Big Foot" (Jose Delbo).'

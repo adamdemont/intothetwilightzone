@@ -429,10 +429,12 @@ export async function groupTables(): Promise<Map<string, Table>> {
       { key: 'pages', label: 'Pages', sort: 'num', narrow: true, show: false }, { key: 'status', label: 'Status', filter: true, show: false }, topic, off], { actions: READ });
   }
   {
-    const b = readRows('comics', (e, d) => ({ v: { issue: d.order != null ? `No. ${d.order}` : undefined, series: d.series_name ?? d.publisher, creators: list(d.creators).map((x) => x.replace(/\s*\(.*\)$/, '')), adapts: list(d.episodes).map((x) => SERIES[x.split('/')[0]] ? x.split('/')[1]?.replace(/-/g, ' ') : undefined).filter(Boolean) as string[] }, o: { issue: d.order != null ? `${sortKey(d.series_name ?? '')}-${String(d.order).padStart(4, '0')}` : undefined, date: iso(d.cover_date) } }));
+    // Comics plan (2026-12-02): publisher and kind as filters; country for editions published abroad.
+    const b = readRows('comics', (e, d) => ({ v: { issue: d.order != null ? `No. ${d.order}` : undefined, series: d.series_name ?? d.publisher, publisher: d.publisher, kind: human(d.kind), country: d.country ?? 'United States', creators: list(d.creators).map((x) => x.replace(/\s*\(.*\)$/, '')), adapts: [...new Set([...list(d.episodes), ...list((d.contents ?? []).map((c: any) => c.episode).filter(Boolean))])].map((x) => SERIES[x.split('/')[0]] ? x.split('/')[1]?.replace(/-/g, ' ') : undefined).filter(Boolean) as string[] }, o: { issue: d.order != null ? `${sortKey(d.series_name ?? '')}-${String(d.order).padStart(4, '0')}` : undefined, date: iso(d.cover_date) } }));
     finish('reading/comics', READ_LABEL.comics, 'comics', b, [
       { key: 'series', label: 'Series', filter: true }, { key: 'issue', label: 'Issue order', sort: 'text', show: true, narrow: true }, { key: 'date', label: 'Cover date', sort: 'date', narrow: true },
-      { key: 'creators', label: 'Creators', filter: true }, { key: 'adapts', label: 'Adapts', filter: true, show: false }, topic, off], { actions: READ });
+      { key: 'publisher', label: 'Publisher', filter: true, show: false }, { key: 'kind', label: 'Kind', filter: true, narrow: true, show: false },
+      { key: 'creators', label: 'Creators', filter: true }, { key: 'adapts', label: 'Adapts', filter: true, show: false }, { key: 'country', label: 'Country', filter: true, show: false }, topic, off], { actions: READ });
   }
   {
     const KIND: Record<string, string> = { essay: 'Essay', 'journal-article': 'Journal article', 'book-chapter': 'Book chapter', speech: 'Speech', review: 'Review', 'academic-thesis': 'Thesis', lecture: 'Lecture', interview: 'Interview', article: 'Article', script: 'Script' };

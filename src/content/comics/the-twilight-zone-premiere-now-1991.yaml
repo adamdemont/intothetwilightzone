@@ -1,22 +1,63 @@
 title: The Twilight Zone Premiere (Now, 1991)
 series_name: The Twilight Zone Premiere
 publisher: Now Comics
-cover_date: '1991-10'
-creators:
-- Harlan Ellison (writer)
-- Neal Adams (artist, cover)
-- Joan M. Weis (editor)
+cover_date: 1991-10
 kind: one-shot
-description: A 1991 reissue of the Ellison/Adams "Crazy as a Soup Sandwich" adaptation, released ahead
-  of the relaunched Now series and sold in several formats (newsstand, direct, collector's). Its letters
-  page explains the publishing delays caused by Now's change of ownership.
+creators:
+- Neal Adams (cover, pencils, inks)
+- Harlan Ellison (writer)
+- Cory Adams (colors)
+- Patrick Williams (letters)
+- M. C. Valada (photographs, pencils, inks)
+- Susan Ellison (interviewer)
+- Joan M. Weis (editor)
+description: A 1991 reissue of the Ellison/Adams "Crazy as a Soup Sandwich" adaptation, released ahead of the relaunched
+  Now series and sold in several formats (newsstand, direct, collector's). Its letters page explains the publishing delays
+  caused by Now's change of ownership.
+price: $2.50
+pages: 36
 episodes:
 - 1985/crazy-as-a-soup-sandwich
+contents:
+- title: Cover
+  kind: cover
+  pages: 2
+  credits:
+  - Neal Adams (cover)
+- title: Crazy As a Soup Sandwich
+  kind: comic story
+  pages: 26
+  credits:
+  - Harlan Ellison (writer)
+  - Neal Adams (pencils, inks)
+  - Cory Adams (colors)
+  - Patrick Williams (letters)
+  note: 'Reprinted from The Twilight Zone #1 (Now, 1990 series).'
+- title: 'Introduction: Riding the Nightmare'
+  kind: introduction
+  pages: 2
+  credits:
+  - Harlan Ellison (writer)
+  - M. C. Valada (photographs, pencils, inks)
+  note: 'Reprinted from The Twilight Zone #1 (Now, 1990 series).'
+- title: Where the Horizon Burns--Harlan Ellison
+  kind: text article
+  pages: 4
+  credits:
+  - Harlan Ellison (writer)
+  - Susan Ellison (interviewer)
+contents_source: https://www.comics.org/issue/50257/
+variants:
+- Newsstand edition ($2.50; C$2.95)
+ids:
+  gcd: '50257'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone Premiere (Now, 1991 series) #1 [Direct]'
+  url: https://www.comics.org/issue/50257/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Sequential Ellison: The Twilight Zone Premiere'
   url: https://sequentialellison.com/node/414
-- title: 'Mycomicshop: Twilight Zone (1990 Now 1st Series)'
-  url: https://www.mycomicshop.com/search?TID=159701
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

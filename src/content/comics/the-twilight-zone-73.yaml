@@ -1,33 +1,75 @@
 title: 'The Twilight Zone # 73'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1976-09
+on_sale: '1976-07-22'
 order: 77
 creators:
-- Len Wein (writer)
-- Jack Sparling (pencils, inks)
-- Oscar Novelle (pencils, inks)
-- Joe Certa (pencils, inks)
-- Luis Dominguez (pencils, inks)
-- Ben Oda (letters)
 - George Wilson (cover)
-cover_date: 1976-09
+- Jack Sparling (pencils, inks)
+- Joe Certa (pencils, inks)
+- Paul S. Newman (writer)
+- Oscar Novelle (pencils, inks)
+- Ben Oda (letters)
+- Len Wein (writer)
+- Luis Dominguez (pencils, inks)
+description: 'Issue 73 of Gold Key''s licensed Twilight Zone anthology comic (September 1976). Stories: "A Charmed Life"
+  (Jack Sparling); "Premonition" (Oscar Novelle); "The Missing Link" (Joe Certa); "The Last Voyage" (Len Wein and Luis Dominguez).'
+price: $0.30
+pages: 36
+contents:
+- title: 'Cover: A Charmed Life'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  note: 'Reprinted from The Twilight Zone #40 (Western, 1962 series).'
+- title: A Charmed Life
+  kind: comic story
+  pages: 8
+  credits:
+  - Jack Sparling (pencils, inks)
+  note: 'Reprinted from The Twilight Zone #40 (Western, 1962 series).'
+- title: Door to Oblivion
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  note: 'Reprinted from The Twilight Zone #40 (Western, 1962 series).'
+- title: Premonition
+  kind: comic story
+  pages: 4
+  credits:
+  - Paul S. Newman (writer)
+  - Oscar Novelle (pencils, inks)
+  note: 'Reprinted from The Twilight Zone #40 (Western, 1962 series).'
+- title: The Missing Link
+  kind: comic story
+  pages: 6
+  credits:
+  - Paul S. Newman (writer)
+  - Joe Certa (pencils, inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #40 (Western, 1962 series).'
+- title: The Last Voyage
+  kind: comic story
+  pages: 6
+  credits:
+  - Len Wein (writer)
+  - Luis Dominguez (pencils, inks)
+  note: 'Reprinted from The Twilight Zone #40 (Western, 1962 series).'
+contents_source: https://www.comics.org/issue/30197/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B0C34N5M5Y
-links:
-  info: https://www.comics.org/issue/30197/
+  gcd: '30197'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=30197
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #73 [Gold Key]'
+  url: https://www.comics.org/issue/30197/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 73 of Gold Key''s licensed Twilight Zone anthology comic (September 1976). Stories: "A Charmed
-  Life" (Jack Sparling); "Premonition" (Oscar Novelle); "The Missing Link" (Joe Certa); "The Last Voyage" (Len Wein
-  and Luis Dominguez).'

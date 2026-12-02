@@ -1,24 +1,33 @@
 title: 'The Twilight Zone Shadow & Substance #4'
 series_name: 'The Twilight Zone: Shadow & Substance'
 publisher: Dynamite Entertainment
-order: 135
 cover_date: '2015'
+on_sale: '2015-04-29'
+order: 135
+kind: issue
 creators:
 - Mark Rahner (writer)
 - Edu Menna (artist)
-kind: issue
 description: Final issue of the miniseries, concluding the "Jailbreak" story.
+price: $3.99
+pages: 36
+variants:
+- Cover B by Francesco Francavilla
 ids:
-  amazon_asin: B00WAKCRB8
+  gcd: '1344727'
 links:
   info: https://www.dynamite.com/htmlfiles/viewProduct.html?PRO=C72513022564104011
 research_confidence: medium
 sources:
+- title: 'Grand Comics Database: The Twilight Zone: Shadow & Substance (Dynamite Entertainment, 2015 series) #4'
+  url: https://www.comics.org/issue/1344727/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Comic Bastards review: Shadow and Substance #3'
   url: https://comicbastards.com/comics/review-the-twilight-zone-shadow-and-substance-3
 - title: 'ICv2: Shadow & Substance TP'
   url: https://icv2.com/print/article/35540
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

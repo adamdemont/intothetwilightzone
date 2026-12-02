@@ -1,23 +1,51 @@
 title: 'The Twilight Zone Shadow & Substance #1'
 series_name: 'The Twilight Zone: Shadow & Substance'
 publisher: Dynamite Entertainment
+cover_date: 2015-01
+on_sale: '2015-01-21'
 order: 132
-cover_date: '2015-01'
-creators:
-- Mark Rahner (writer)
-- Edu Menna (artist)
 kind: issue
-description: 'Part one of "Stumbling Distance," a darker riff on "Walking Distance": troubled writer William
-  Gaunt returns to his hometown for a signing and slips back to the 1970s, where he meets his drunken
-  mother and his abused younger self.'
+creators:
+- Guiu Vilanova (cover)
+- Mark Rahner (writer)
+- Edu Menna (pencils, inks)
+- Thiago Ribeiro (colors)
+- Rob Steen (letters)
+description: 'Part one of "Stumbling Distance," a darker riff on "Walking Distance": troubled writer William Gaunt returns
+  to his hometown for a signing and slips back to the 1970s, where he meets his drunken mother and his abused younger self.'
+price: $3.99
+pages: 36
 episodes:
 - 1959/walking-distance
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Guiu Vilanova (cover)
+- title: Stumblind Distance, Part 1
+  kind: comic story
+  pages: 20
+  credits:
+  - Mark Rahner (writer)
+  - Edu Menna (pencils, inks)
+  - Thiago Ribeiro (colors)
+  - Rob Steen (letters)
+contents_source: https://www.comics.org/issue/1309431/
+variants:
+- Cover B by Francesco Francavilla
+- Cover A
 ids:
-  amazon_asin: B01M1XROE2
+  gcd: '1309431'
 links:
   info: https://www.dynamite.com/htmlfiles/viewProduct.html?PRO=C72513022564101011
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone: Shadow & Substance (Dynamite Entertainment, 2015 series) #1 [Cover A
+    Guiu Vilanova]'
+  url: https://www.comics.org/issue/1309431/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Paste: Talking Shadow and Substance with Mark Rahner'
@@ -26,5 +54,5 @@ sources:
   url: https://graphicpolicy.com/2015/01/22/preview-twilight-zone-shadow-substance-1/
 - title: 'ICv2: Shadow & Substance TP'
   url: https://icv2.com/print/article/35540
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

@@ -1,27 +1,62 @@
 title: 'The Twilight Zone Vol 2 #9 (Now)'
 series_name: The Twilight Zone
 publisher: Now Comics
+cover_date: 1992-07
 order: 106
-cover_date: '1992-07'
 creators:
 - James Bradshaw (writer)
-- Alan Hopkins (artist)
-- Tony DeZuniga (inker)
+- Alan Hopkins (pencils)
+- Tony DeZuniga (inks)
+- Suzanne Dechnik (colors, pencils, inks)
+- Andrea Albert (letters, colors)
 - Jeff Kapalka (writer)
+- Joe Koziarski (pencils)
+- Mark Stegbauer (inks)
+- Susan Dorne (letters)
 - Joan Weis (writer)
-description: 'Stories: "Dirty Lyle''s House of Fun"; released both as a bagged 3-D hologram-cover edition
-  with 3-D glasses ($2.95) and a prestige-format edition ($4.95) adding "The Hell-E-Phone Lines Are Open"
-  and "Tabula Rasa".'
+description: 'Stories: "Dirty Lyle''s House of Fun"; released both as a bagged 3-D hologram-cover edition with 3-D glasses
+  ($2.95) and a prestige-format edition ($4.95) adding "The Hell-E-Phone Lines Are Open" and "Tabula Rasa".'
+price: $4.95; C$5.50
+pages: 52
+contents:
+- title: Cover
+  kind: cover
+  pages: 2
+- title: Dirty Lyle's House of Fun
+  kind: comic story
+  pages: 28
+  credits:
+  - James Bradshaw (writer)
+  - Alan Hopkins (pencils)
+  - Tony DeZuniga (inks)
+  - Suzanne Dechnik (colors)
+  - Andrea Albert (letters)
+- title: The Hell-e-Phone Lines Are Open
+  kind: comic story
+  pages: 9
+  credits:
+  - Jeff Kapalka (writer)
+  - Joe Koziarski (pencils)
+  - Mark Stegbauer (inks)
+  - Andrea Albert (colors)
+  - Susan Dorne (letters)
+- title: Tabula Rasa
+  kind: text story
+  pages: 4
+  credits:
+  - Joan Weis (writer)
+  - Suzanne Dechnik (pencils, inks, colors)
+contents_source: https://www.comics.org/issue/333776/
+variants:
+- 3-D edition, direct market ($2.95; C$3.95)
 ids:
-  amazon_asin: B076621WL1
-links:
-  info: https://www.comics.org/issue/333776/
+  gcd: '333776'
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Now, 1991 series) #9 [prestige]'
+  url: https://www.comics.org/issue/333776/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Mycomicshop: Twilight Zone (1991 Now 2nd Series)'
-  url: https://mycomicshop.com/search?TID=159721
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 2)'
-  url: https://atomicavenue.com/atomic/series/19811/1/Twilight-Zone-The-Vol-2
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

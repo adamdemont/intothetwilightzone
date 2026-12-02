@@ -9,15 +9,29 @@ creators:
 - Fred Fredericks
 - Joe Certa
 - Mel Crawford
-description: 'Another Novaro Domingos Alegres issue headed ''Dimensión Desconocida'', translating American Twilight
-  Zone comics into Spanish. Search results list further Tebeosfera issue pages for this line (#677, 726, 741, 752,
-  792, 802, 963, 968) and a #1384 ''Serie Águila'' copy, but I have not checked those.'
+description: 'Another Novaro Domingos Alegres issue headed ''Dimensión Desconocida'', translating American Twilight Zone
+  comics into Spanish. Search results list further Tebeosfera issue pages for this line (#677, 726, 741, 752, 792, 802,
+  963, 968) and a #1384 ''Serie Águila'' copy, but I have not checked those.'
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+contents_source: https://www.comics.org/issue/516059/
 relevance: core
 categories:
 - reading/foreign-language
+ids:
+  gcd: '516059'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: Domingos Alegres (Editorial Novaro, 1954 series) #615'
+  url: https://www.comics.org/issue/516059/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Tebeosfera: Domingos Alegres (1954, SEA / Novaro) 615'
   url: https://tebeosfera.com/numeros/domingos_alegres_1954_sea_novaro_615.html
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true

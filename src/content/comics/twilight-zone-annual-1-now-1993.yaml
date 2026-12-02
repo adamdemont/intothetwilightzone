@@ -1,19 +1,67 @@
 title: 'Twilight Zone Annual #1 (Now, 1993)'
 series_name: Twilight Zone Annual
 publisher: Now Comics
-cover_date: '1993-04'
+cover_date: 1993-04
+kind: annual
 creators:
+- Michael Davis (cover)
+- Bob Hanzel (writer)
+- Kevin Tuma (pencils)
+- Barb Kaalberg (inks)
+- Andrea Albert (colors, letters)
+- Suzanne Dechnik (colors)
+- Holly Sanfelippo (colors)
+- Matt Janz (letters)
+- Jeff Kapalka (writer)
+- Joe Koziarski (pencils)
+- Tony DeZuniga (inks)
 - Len Wein (writer)
 - Rick Stasi (artist, cover)
-kind: annual
-description: 'Now Comics'' only Twilight Zone annual, released in spring 1993 between the end of Vol.
-  2 and the start of Vol. 3. The retailer listing credits it with Len Wein and Rick Stasi''s "Mother,
-  May I Go Out to Play", the same story listed for Vol. 3 #1, so its contents need confirming.'
+description: 'Now Comics'' only Twilight Zone annual, released in spring 1993 between the end of Vol. 2 and the start of
+  Vol. 3. The retailer listing credits it with Len Wein and Rick Stasi''s "Mother, May I Go Out to Play", the same story
+  listed for Vol. 3 #1, so its contents need confirming.'
+price: $2.50; C$3.25
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Michael Davis (cover)
+- title: Historical Perspective
+  kind: comic story
+  pages: 24
+  credits:
+  - Bob Hanzel (writer)
+  - Kevin Tuma (pencils)
+  - Barb Kaalberg (inks)
+  - Andrea Albert (colors)
+  - Suzanne Dechnik (colors)
+  - Holly Sanfelippo (colors)
+  - Matt Janz (letters)
+- title: P.O.V.
+  kind: comic story
+  pages: 6
+  credits:
+  - Jeff Kapalka (writer)
+  - Joe Koziarski (pencils)
+  - Tony DeZuniga (inks)
+  - Suzanne Dechnik (colors)
+  - Holly Sanfelippo (colors)
+  - Andrea Albert (letters)
+- title: '[no title indexed]'
+  kind: letters page
+  pages: 1
+contents_source: https://www.comics.org/issue/335428/
+ids:
+  gcd: '335428'
 research_confidence: medium
 sources:
-- title: 'Mycomicshop: Twilight Zone (1993 Now) Annual'
-  url: https://ww.mycomicshop.com/search?tid=419491
+- title: 'Grand Comics Database: The Twilight Zone Annual (Now, 1993 series) #1'
+  url: https://www.comics.org/issue/335428/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Headhunter''s Holosuite Wiki: Twilight Zone Vol 2 (lists Annual 1)'
   url: https://headhuntersholosuite.fandom.com/wiki/Twilight_Zone_Vol_2
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

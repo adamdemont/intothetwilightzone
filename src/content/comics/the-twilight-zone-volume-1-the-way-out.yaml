@@ -1,22 +1,88 @@
 title: 'The Twilight Zone Volume 1: The Way Out'
 series_name: The Twilight Zone (Dynamite, 2014 series)
 publisher: Dynamite Entertainment
-cover_date: '2014-06'
-creators:
-- J. Michael Straczynski (writer)
-- Guiu Vilanova (artist)
-- Francesco Francavilla (cover)
+cover_date: 2014-06
+on_sale: '2014-06-18'
 kind: collection
-description: 'Trade paperback collecting issues #1-4 of Straczynski''s series, the arc about a crooked
-  financier who buys a new identity and discovers what that bargain costs.'
+creators:
+- Francesco Francavilla (cover)
+- J. Michael Straczynski (writer)
+- Guiu Vilanova (pencils, inks)
+- Vinicius Andrade (colors)
+- Rob Steen (letters)
+description: 'Trade paperback collecting issues #1-4 of Straczynski''s series, the arc about a crooked financier who buys
+  a new identity and discovers what that bargain costs.'
+price: $15.99
+pages: 124
 isbn: '9781606905050'
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Francesco Francavilla (cover)
+  note: 'Reprinted from The Twilight Zone #4 (Dynamite Entertainment, 2013 series).'
+- title: The Way Out Act One
+  kind: comic story
+  pages: 22
+  credits:
+  - J. Michael Straczynski (writer)
+  - Guiu Vilanova (pencils, inks)
+  - Vinicius Andrade (colors)
+  - Rob Steen (letters)
+  note: 'Reprinted from The Twilight Zone #1 (Dynamite Entertainment, 2013 series).'
+- title: The Way Out Act Two
+  kind: comic story
+  pages: 24
+  credits:
+  - J. Michael Straczynski (writer)
+  - Guiu Vilanova (pencils, inks)
+  - Vinicius Andrade (colors)
+  - Rob Steen (letters)
+  note: 'Reprinted from The Twilight Zone #2 (Dynamite Entertainment, 2013 series).'
+- title: The Way Out Act Three
+  kind: comic story
+  pages: 21
+  credits:
+  - J. Michael Straczynski (writer)
+  - Guiu Vilanova (pencils, inks)
+  - Vinicius Andrade (colors)
+  - Rob Steen (letters)
+  note: 'Reprinted from The Twilight Zone #3 (Dynamite Entertainment, 2013 series).'
+- title: The Way Out Act Four
+  kind: comic story
+  pages: 21
+  credits:
+  - J. Michael Straczynski (writer)
+  - Guiu Vilanova (pencils, inks)
+  - Vinicius Andrade (colors)
+  - Rob Steen (letters)
+  note: 'Reprinted from The Twilight Zone #4 (Dynamite Entertainment, 2013 series).'
+- title: 'The Twilight Zone Issue One: The Way Out'
+  kind: text story
+  pages: 15
+  credits:
+  - J. Michael Straczynski (writer)
+  - Guiu Vilanova (pencils, inks)
+- title: Character Designs
+  kind: illustration
+  pages: 1
+  credits:
+  - Guiu Vilanova (pencils, inks)
+contents_source: https://www.comics.org/issue/1334661/
+ids:
+  gcd: '1334661'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Dynamite Entertainment, 2014 series) #1 - The Way Out'
+  url: https://www.comics.org/issue/1334661/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: MIT Press Bookstore listing
   url: https://mitpressbookstore.mit.edu/book/9781606905050
 - title: 'ICv2 preview: The Twilight Zone Vol. 1 TP'
   url: https://icv2.com/articles/comics/view/28849/preview-the-twilight-zone-vol-1-tp
 - title: 'Comic Previews: Twilight Zone TP series'
   url: https://comicpreviews.com/series/twilight-zone-tp-2025
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

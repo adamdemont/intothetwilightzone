@@ -2,28 +2,97 @@ title: 'The Twilight Zone # 1'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
 cover_date: 1962-11
-creators:
-- Leo Dorfman (writer)
-- Joe Certa (pencils, inks)
-- Reed Crandall (pencils, inks)
-- George Evans (pencils, inks)
-- Tom Gill (pencils, inks)
-- Ben Oda (letters)
-- George Wilson (cover)
+on_sale: '1962-08-09'
 order: 5
-links:
-  info: https://www.comics.org/issue/17262/
+creators:
+- George Wilson (cover, pencils, inks, colors)
+- Joe Certa (pencils, inks)
+- Leo Dorfman (writer)
+- George Evans (pencils)
+- Reed Crandall (inks, pencils)
+- Ben Oda (letters)
+- Mike Peppe (inks)
+- Tom Gill (pencils, inks)
+description: 'Issue 1 of Gold Key''s licensed Twilight Zone anthology comic (November 1962). Stories: "Frozen Worlds of
+  Space" (Joe Certa); "Perilous Journey" (Reed Crandall); "Do Not Touch Exhibit" (George Evans and Reed Crandall); "Voyage
+  to Nowhere" (Reed Crandall); "Custer''s Last Stand" (Tom Gill).'
+price: $0.12
+pages: 36
+contents:
+- title: 'Cover: Voyage to Nowhere'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Frozen Worlds of Space
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: Perilous Journey
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - George Evans (pencils)
+  - Reed Crandall (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+  - 'The Twilight Zone #92 (Western, 1962 series)'
+- title: Do Not Touch Exhibit
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - George Evans (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+  - 'The Twilight Zone #92 (Western, 1962 series)'
+- title: Wings of Death
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+  - 'The Twilight Zone #92 (Western, 1962 series)'
+- title: Voyage to Nowhere
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+  - 'The Twilight Zone #92 (Western, 1962 series)'
+- title: Custer's Last Stand
+  kind: text article
+  pages: 1
+  credits:
+  - Tom Gill (pencils, inks)
+- title: Twilight Zone Pin-Up No. 1
+  kind: illustration
+  pages: 1
+  credits:
+  - George Wilson (pencils, inks, colors)
+contents_source: https://www.comics.org/issue/17262/
+ids:
+  gcd: '17262'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=17262
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #1'
+  url: https://www.comics.org/issue/17262/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 1 of Gold Key''s licensed Twilight Zone anthology comic (November 1962). Stories: "Frozen Worlds
-  of Space" (Joe Certa); "Perilous Journey" (Reed Crandall); "Do Not Touch Exhibit" (George Evans and Reed Crandall);
-  "Voyage to Nowhere" (Reed Crandall); "Custer''s Last Stand" (Tom Gill).'

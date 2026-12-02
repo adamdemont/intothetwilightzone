@@ -1,31 +1,61 @@
 title: 'The Twilight Zone # 55'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1974-03
 order: 59
 creators:
+- George Wilson (cover)
+- Arnold Drake (writer)
 - John Celardo (pencils, inks)
 - Jack Abel (pencils, inks)
+- John Warner (writer)
 - Walter Simonson (pencils, inks)
 - Frank Bolle (pencils, inks)
-- George Wilson (cover)
-cover_date: 1974-03
+description: 'Issue 55 of Gold Key''s licensed Twilight Zone anthology comic (March 1974). Stories: "Now You See It" (John
+  Celardo); "Forget Me Not" (Jack Abel); "Musk''s Daughter" (Walt Simonson); "Clothes Make The Woman" (Frank Bolle).'
+price: $0.20
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Now You See It...
+  kind: comic story
+  pages: 8
+  credits:
+  - Arnold Drake (writer)
+  - John Celardo (pencils, inks)
+- title: Forget Me Not
+  kind: comic story
+  pages: 5
+  credits:
+  - Jack Abel (pencils, inks)
+- title: Musk's Daughter
+  kind: comic story
+  pages: 6
+  credits:
+  - John Warner (writer)
+  - Walter Simonson (pencils, inks)
+- title: Clothes Make the Woman
+  kind: comic story
+  pages: 6
+  credits:
+  - John Warner (writer)
+  - Frank Bolle (pencils, inks)
+contents_source: https://www.comics.org/issue/27233/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B0C34H8NLK
-links:
-  info: https://www.comics.org/issue/27233/
+  gcd: '27233'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=27233
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #55 [Gold Key]'
+  url: https://www.comics.org/issue/27233/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 55 of Gold Key''s licensed Twilight Zone anthology comic (March 1974). Stories: "Now You See
-  It" (John Celardo); "Forget Me Not" (Jack Abel); "Musk''s Daughter" (Walt Simonson); "Clothes Make The Woman"
-  (Frank Bolle).'

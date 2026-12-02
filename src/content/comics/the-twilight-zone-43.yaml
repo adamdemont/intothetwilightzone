@@ -1,31 +1,61 @@
 title: 'The Twilight Zone # 43'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 47
 cover_date: 1972-05
-ids:
-  amazon_asin: B007MN2WCC
-links:
-  info: https://www.comics.org/issue/25097/
-research_confidence: high
-sources:
-- title: IntoTheTwilightZone research spreadsheets
-  note: Originally listed in Adam's research spreadsheets.
-- title: 'Heritage Auctions comic issue index: Twilight Zone'
-  url: https://comics.ha.com/comic-issue-index/?id=1541
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #43'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=25097
-last_verified: '2026-11-20'
-locked: true
-description: 'Issue 43 of Gold Key''s licensed Twilight Zone anthology comic (May 1972). Stories: "The Man Who Kidnapped
-  Death" (art John Celardo); "3 Tombstones" (illustration Joe Certa (1-page text)); "This Is Your -Bzzzzzz- Captain
-  Speaking" (art Tom Gill; letters Tom Gill (?)); "10 Seconds to Live" (art Jack Sparling); "The Face of Justice"
-  (art not identified). Cover: George Wilson (painted). All new; no reprint links recorded. ''10 Seconds to Live''
-  is the cover story.'
+order: 47
 creators:
 - George Wilson (cover)
-- Jack Sparling
-- John Celardo
-- Tom Gill
-- illustration Joe Certa
-- not identified
+- John Celardo (pencils, inks)
+- Joe Certa (pencils, inks)
+- Tom Gill (pencils, inks)
+- Jack Sparling (pencils, inks)
+description: 'Issue 43 of Gold Key''s licensed Twilight Zone anthology comic (May 1972). Stories: "The Man Who Kidnapped
+  Death" (art John Celardo); "3 Tombstones" (illustration Joe Certa (1-page text)); "This Is Your -Bzzzzzz- Captain Speaking"
+  (art Tom Gill; letters Tom Gill (?)); "10 Seconds to Live" (art Jack Sparling); "The Face of Justice" (art not identified).
+  Cover: George Wilson (painted). All new; no reprint links recorded. ''10 Seconds to Live'' is the cover story.'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: The Man Who Kidnapped Death
+  kind: comic story
+  pages: 8
+  credits:
+  - John Celardo (pencils, inks)
+- title: 3 Tombstones
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: This Is Your -Bzzzzzz- Captain Speaking
+  kind: comic story
+  pages: 4
+  credits:
+  - Tom Gill (pencils, inks)
+- title: 10 Seconds to Live
+  kind: comic story
+  pages: 6
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: The Face of Justice
+  kind: comic story
+  pages: 6
+contents_source: https://www.comics.org/issue/25097/
+variants:
+- 20¢ edition ($0.20)
+ids:
+  gcd: '25097'
+research_confidence: high
+sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #43 [15¢]'
+  url: https://www.comics.org/issue/25097/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: IntoTheTwilightZone research spreadsheets
+  note: Originally listed in Adam's research spreadsheets.
+last_verified: '2026-12-02'
+locked: true

@@ -1,32 +1,86 @@
 title: 'The Twilight Zone # 39'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 43
 cover_date: 1971-09
+order: 43
+creators:
+- George Wilson (cover)
+- John Celardo (pencils, inks)
+- Joe Certa (pencils, inks)
+- Oscar Novelle (pencils, inks)
+- Len Wein (writer)
+- Alan Weiss (pencils, inks)
+- Paul S. Newman (writer)
+- Jack Sparling (pencils, inks)
+description: 'Issue 39 of Gold Key''s licensed Twilight Zone anthology comic (September 1971). Stories: "The Youngest Witch"
+  (art John Celardo); "The Plane of Death" (art Joe Certa); "Wedding March" (art Oscar Novelle (signed)); "Fool''s Gold"
+  (script Len Wein; art Alan Weiss); "Escape Artist" (art Jack Sparling). Cover: George Wilson (painted). All new stories;
+  all five were later reprinted in #79 (Aug 1977). Len Wein script credit comes from a 2002 Wein interview.'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'The Twilight Zone #79 (Western, 1962 series)'
+- title: The Youngest Witch
+  kind: comic story
+  pages: 8
+  credits:
+  - John Celardo (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #10 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #246 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #79 (Western, 1962 series)'
+- title: The Plane of Death
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #79 (Western, 1962 series)'
+- title: Wedding March
+  kind: comic story
+  pages: 4
+  credits:
+  - Oscar Novelle (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #11 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #228 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #79 (Western, 1962 series)'
+- title: Fool's Gold
+  kind: comic story
+  pages: 6
+  credits:
+  - Len Wein (writer)
+  - Alan Weiss (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #14 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #245 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #79 (Western, 1962 series)'
+- title: Escape Artist
+  kind: comic story
+  pages: 6
+  credits:
+  - Paul S. Newman (writer)
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #14 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #237 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #79 (Western, 1962 series)'
+contents_source: https://www.comics.org/issue/24487/
 ids:
-  amazon_asin: B0C47J25BW
-links:
-  info: https://www.comics.org/issue/24487/
+  gcd: '24487'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #39'
+  url: https://www.comics.org/issue/24487/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 1)'
-  url: https://atomicavenue.com/atomic/series/794/1/The-Twilight-Zone-Vol-1
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #39'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=24487
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 39 of Gold Key''s licensed Twilight Zone anthology comic (September 1971). Stories: "The Youngest
-  Witch" (art John Celardo); "The Plane of Death" (art Joe Certa); "Wedding March" (art Oscar Novelle (signed));
-  "Fool''s Gold" (script Len Wein; art Alan Weiss); "Escape Artist" (art Jack Sparling). Cover: George Wilson (painted).
-  All new stories; all five were later reprinted in #79 (Aug 1977). Len Wein script credit comes from a 2002 Wein
-  interview.'
-creators:
-- Alan Weiss
-- George Wilson (cover)
-- Jack Sparling
-- Joe Certa
-- John Celardo
-- Len Wein
-- Oscar Novelle

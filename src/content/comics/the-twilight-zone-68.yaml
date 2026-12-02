@@ -1,29 +1,57 @@
 title: 'The Twilight Zone # 68'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1976-01
 order: 72
 creators:
-- Frank Bolle (pencils, inks)
-- Jack Sparling (pencils, inks, cover)
+- Jack Sparling (cover, pencils, inks)
 - George Wilson (cover)
-cover_date: 1976-01
+- Frank Bolle (pencils, inks)
+description: 'Issue 68 of Gold Key''s licensed Twilight Zone anthology comic (January 1976), with a cover painted over a
+  Jack Sparling sketch. Stories: "The Second Will"; "A Lease On Death" (Frank Bolle); "The Wide Open Spaces" (Jack Sparling);
+  "Discovery".'
+price: $0.25
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Jack Sparling (cover)
+  - George Wilson (cover)
+  reprinted_in:
+  - The Art of George Wilson (Hermes Press, 2025 series)
+- title: The Second Will
+  kind: comic story
+  pages: 6
+  reprinted_in:
+  - 'Gespenster Geschichten #130 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #289 (Bastei Verlag, 1978 series)'
+- title: A Lease on Death
+  kind: comic story
+  pages: 3
+  credits:
+  - Frank Bolle (pencils, inks)
+- title: The Wide Open Spaces
+  kind: comic story
+  pages: 7
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: Discovery
+  kind: comic story
+  pages: 7
+contents_source: https://www.comics.org/issue/29454/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B004CNMMJI
-links:
-  info: https://www.comics.org/issue/29454/
+  gcd: '29454'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=29454
-  note: 'Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence). Credits the index marks as uncertain, left off the list: Frank Bolle (letters).'
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #68 [Gold Key]'
+  url: https://www.comics.org/issue/29454/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 68 of Gold Key''s licensed Twilight Zone anthology comic (January 1976), with a cover painted
-  over a Jack Sparling sketch. Stories: "The Second Will"; "A Lease On Death" (Frank Bolle); "The Wide Open Spaces"
-  (Jack Sparling); "Discovery".'

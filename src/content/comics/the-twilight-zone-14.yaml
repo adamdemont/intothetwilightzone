@@ -1,34 +1,104 @@
 title: 'The Twilight Zone # 14'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1966-02
+on_sale: '1965-11-11'
 order: 18
 creators:
-- Dick Wood (writer)
-- Leo Dorfman (writer)
 - Joe Certa (pencils, inks)
+- Dick Wood (writer)
 - Reed Crandall (pencils, inks)
-- Giovanni Ticci (pencils)
-- Joe Orlando (pencils, inks)
-- Angelo Torres (pencils, inks)
-- Alberto Giolitti (inks)
 - Ben Oda (letters)
-cover_date: 1966-02
+- Paul S. Newman (writer)
+- Giovanni Ticci (pencils)
+- Alberto Giolitti (inks)
+- Joe Orlando (pencils, inks)
+- Leo Dorfman (writer)
+- Angelo Torres (pencils, inks)
+description: 'Issue 14 of Gold Key''s licensed Twilight Zone anthology comic (February 1966). Stories: "The Ship That Vanished"
+  (Joe Certa); "The Day That Vanished" (Reed Crandall); "The Death Car" (Giovanni Ticci and Alberto Giolitti); "The Lost
+  Genius" (Joe Orlando); "The Lost Oasis" (Angelo Torres); "A Nightmare Tale" (Joe Certa); "The Thing From the Sky" (Joe
+  Certa).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+- title: The Ship That Vanished
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Day That Vanished
+  kind: comic story
+  pages: 11
+  credits:
+  - Dick Wood (writer)
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: The Death Car
+  kind: comic story
+  pages: 4
+  credits:
+  - Paul S. Newman (writer)
+  - Giovanni Ticci (pencils)
+  - Alberto Giolitti (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: The Amazing Mr. Home
+  kind: text article
+  pages: 1
+  reprinted_in:
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+  - 'Dr. Spektor Presents Spine-Tingling Tales #4 (Western, 1975 series)'
+- title: The Lost Genius
+  kind: comic story
+  pages: 5
+  credits:
+  - Dick Wood (writer)
+  - Joe Orlando (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Hiper #8 (Editora Brasil-América [EBAL], 1971 series)'
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: The Lost Oasis
+  kind: comic story
+  pages: 9
+  credits:
+  - Leo Dorfman (writer)
+  - Angelo Torres (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+  - 'Fantomet #7-8/2010 (Hjemmet / Egmont, 1998 series)'
+- title: A Nightmare Tale
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: The Thing from the Sky
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  - Ben Oda (letters)
+contents_source: https://www.comics.org/issue/19835/
 ids:
-  amazon_asin: B0C1VXVB1P
-links:
-  info: https://www.comics.org/issue/19835/
+  gcd: '19835'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=19835
-  note: 'Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence). Credits the index marks as uncertain, left off the list: George Wilson (cover).'
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #14'
+  url: https://www.comics.org/issue/19835/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 14 of Gold Key''s licensed Twilight Zone anthology comic (February 1966). Stories: "The Ship
-  That Vanished" (Joe Certa); "The Day That Vanished" (Reed Crandall); "The Death Car" (Giovanni Ticci and Alberto
-  Giolitti); "The Lost Genius" (Joe Orlando); "The Lost Oasis" (Angelo Torres); "A Nightmare Tale" (Joe Certa);
-  "The Thing From the Sky" (Joe Certa).'

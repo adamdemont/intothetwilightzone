@@ -1,31 +1,68 @@
 title: 'The Twilight Zone # 28'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1969-03
+on_sale: '1968-12-26'
 order: 32
 creators:
+- George Wilson (cover)
 - Giovanni Ticci (pencils)
-- Mel Crawford (pencils, inks)
-- Sal Trapani (pencils, inks)
-- Luis Dominguez (pencils, inks)
 - Alberto Giolitti (inks)
 - Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1969-03
+- Mel Crawford (pencils, inks)
+- Paul S. Newman (writer)
+- Sal Trapani (pencils, inks)
+- Luis Dominguez (pencils, inks)
+description: 'Issue 28 of Gold Key''s licensed Twilight Zone anthology comic (March 1969), with a painted cover by George
+  Wilson. Stories: "The Lost Colonie" (Giovanni Ticci and Alberto Giolitti); "Strange Visit At Sea" (Sal Trapani); "The
+  Captive Town" (Luis Dominguez). Note: Reprints "The Lost Colonie" from issue 2.'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: The Lost Colonie [sic]
+  kind: comic story
+  pages: 9
+  credits:
+  - Giovanni Ticci (pencils)
+  - Alberto Giolitti (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #2 (Western, 1962 series).'
+- title: The Living Fossil
+  kind: text article
+  pages: 1
+  credits:
+  - Mel Crawford (pencils, inks)
+  note: 'Reprinted from The Twilight Zone #2 (Western, 1962 series).'
+- title: Strange Visit at Sea
+  kind: comic story
+  pages: 4
+  credits:
+  - Paul S. Newman (writer)
+  - Sal Trapani (pencils, inks)
+  reprinted_in:
+  - 'Mystery Comics Digest #24 (Western, 1972 series)'
+- title: The Captive Town
+  kind: comic story
+  pages: 12
+  credits:
+  - Paul S. Newman (writer)
+  - Luis Dominguez (pencils, inks)
+  - Ben Oda (letters)
+contents_source: https://www.comics.org/issue/22586/
 ids:
-  amazon_asin: B005YD9LHQ
-links:
-  info: https://www.comics.org/issue/22586/
+  gcd: '22586'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=22586
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #28'
+  url: https://www.comics.org/issue/22586/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 28 of Gold Key''s licensed Twilight Zone anthology comic (March 1969), with a painted cover
-  by George Wilson. Stories: "The Lost Colonie" (Giovanni Ticci and Alberto Giolitti); "Strange Visit At Sea" (Sal
-  Trapani); "The Captive Town" (Luis Dominguez). Note: Reprints "The Lost Colonie" from issue 2.'

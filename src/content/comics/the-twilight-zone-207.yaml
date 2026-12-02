@@ -1,23 +1,96 @@
 title: The Twilight Zone 207
 series_name: The Twilight Zone
 publisher: Dell Comics
-creators:
-- 'Leo Dorfman (writer)'
-- 'Mike Sekowsky (pencils)'
-- 'Frank Giacoia (inks)'
 cover_date: May-July 1962
+on_sale: '1962-02-13'
 order: 3
+creators:
+- George Wilson (cover)
+- Leo Dorfman (writer)
+- Mike Sekowsky (pencils)
+- Frank Giacoia (inks)
+- Ben Oda (letters)
+- Joe Giella (pencils)
+description: One of the four Twilight Zone comics Dell published in 1961-1962 (this one dated May-July 1962), before the
+  packager Western Publishing moved the license to its own new Gold Key imprint. Like the later Gold Key run, it carries
+  new stories rather than adaptations of episodes. Its creators are identifications by comics historian Martin O'Hearn (the
+  comic printed no credits).
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1, (World Distributors, 1964 series)'
+- title: The Man from Nowhere
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - Mike Sekowsky (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+- title: Beyond the Window
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - Mike Sekowsky (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+- title: Hard-Luck Harvey
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - Joe Giella (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+- title: Luck in the Twilight Zone
+  kind: comic story
+  pages: 1
+  credits:
+  - Mike Sekowsky (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: Lost in the Twilight Zone
+  kind: comic story
+  pages: 1
+  credits:
+  - Mike Sekowsky (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #33 (Western, 1962 series)'
+  - 'Gespenster Geschichten #67 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+contents_source: https://www.comics.org/issue/16931/
+ids:
+  gcd: '16931'
 links:
   info: https://twilightzone.fandom.com/wiki/The_Twilight_Zone_(Dell)_03
-ids:
-  amazon_asin: B006TM1GQU
 sources:
-- title: "Martin O'Hearn: Twilight Zone (Dell) Writer (9 January 2012)"
+- title: 'Grand Comics Database: The Twilight Zone (Dell, 1962 series) #01860-207'
+  url: https://www.comics.org/issue/16931/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: 'Martin O''Hearn: Twilight Zone (Dell) Writer (9 January 2012)'
   url: https://martinohearn.blogspot.com/2012/01/twilight-zone-dell-writer.html
-  note: 'Read 2026-11-24. O''Hearn lists this issue as 01-860-207 (May-July 1962), credits its stories to Leo Dorfman, and identifies the art from the page: "The Man from Nowhere" and "Beyond the Window" (p: Mike Sekowsky, i: Frank Giacoia). Left off the list: Joe Giella on "Hard-Luck Harvey", which he calls "a wild guess on my part", and the fillers'' inker ("Giacoia?"). He names no cover artist. These are identifications, not printed credits.'
+  note: 'Read 2026-11-24. O''Hearn lists this issue as 01-860-207 (May-July 1962), credits its stories to Leo Dorfman, and
+    identifies the art from the page: "The Man from Nowhere" and "Beyond the Window" (p: Mike Sekowsky, i: Frank Giacoia).
+    Left off the list: Joe Giella on "Hard-Luck Harvey", which he calls "a wild guess on my part", and the fillers'' inker
+    ("Giacoia?"). He names no cover artist. These are identifications, not printed credits.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: One of the four Twilight Zone comics Dell published in 1961-1962 (this one dated May-July 1962), before
-  the packager Western Publishing moved the license to its own new Gold Key imprint. Like the later Gold Key run,
-  it carries new stories rather than adaptations of episodes. Its creators are identifications by comics historian Martin O'Hearn (the comic printed no credits).
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

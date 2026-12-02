@@ -1,32 +1,99 @@
 title: 'The Twilight Zone # 33'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1970-06
 order: 37
 creators:
+- George Wilson (cover)
+- Sal Trapani (inks)
 - George Evans (pencils, inks)
+- Ben Oda (letters)
 - Joe Certa (pencils, inks)
 - Mike Sekowsky (pencils)
-- Ed Robbins (pencils, inks)
-- Sal Trapani (inks)
 - Frank Giacoia (inks)
-- Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1970-06
+- Ed Robbins (pencils, inks)
+description: 'Issue 33 of Gold Key''s licensed Twilight Zone anthology comic (June 1970). Stories: "The Bounty Hunters"
+  (Sal Trapani); "Calling the Twilight Zone" (George Evans); "The Bookworm" (Joe Certa); "Lost In The Twilight Zone" (Mike
+  Sekowsky and Frank Giacoia); "Manolete''s Last Fight" (Ed Robbins).'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: The Bounty Hunters
+  kind: comic story
+  pages: 9
+  credits:
+  - Sal Trapani (inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #3 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #231 (Bastei Verlag, 1978 series)'
+- title: Calling the Twilight Zone
+  kind: comic story
+  pages: 1
+  credits:
+  - George Evans (pencils, inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from Four Color #1288 (Dell, 1942 series).'
+  reprinted_in:
+  - 'Gespenster Geschichten #23 (Bastei Verlag, 1974 series)'
+- title: The Bookworm
+  kind: comic story
+  pages: 4
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #25 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #21 (Western, 1972 series)'
+- title: Reader's Page - Animals
+  kind: illustration
+  pages: 1
+- title: Reader's Page - Airplanes
+  kind: illustration
+  pages: 1
+- title: Jokes On You
+  kind: text story
+  pages: 1
+- title: Lost in the Twilight Zone
+  kind: comic story
+  pages: 1
+  credits:
+  - Mike Sekowsky (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #01860-207 (Dell, 1962 series).'
+  reprinted_in:
+  - 'Gespenster Geschichten #67 (Bastei Verlag, 1974 series)'
+- title: The Killer Doll
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: Manolete's Last Fight
+  kind: comic story
+  pages: 10
+  credits:
+  - Ed Robbins (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #7 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #223 (Bastei Verlag, 1978 series)'
+  - 'Mystery Comics Digest #24 (Western, 1972 series)'
+- title: Mini-Comics
+  kind: comic story
+  pages: 0.5
+contents_source: https://www.comics.org/issue/23523/
 ids:
-  amazon_asin: B010MUCIY8
-links:
-  info: https://www.comics.org/issue/23523/
+  gcd: '23523'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=23523
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #33'
+  url: https://www.comics.org/issue/23523/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 33 of Gold Key''s licensed Twilight Zone anthology comic (June 1970). Stories: "The Bounty Hunters"
-  (Sal Trapani); "Calling the Twilight Zone" (George Evans); "The Bookworm" (Joe Certa); "Lost In The Twilight Zone"
-  (Mike Sekowsky and Frank Giacoia); "Manolete''s Last Fight" (Ed Robbins).'

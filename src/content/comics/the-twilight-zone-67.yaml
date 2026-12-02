@@ -1,31 +1,65 @@
 title: 'The Twilight Zone # 67'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1975-11
 order: 71
 creators:
-- Freff (writer)
 - Jose Luis Garcia-Lopez (pencils, inks)
 - Joe Certa (pencils, inks)
+- Freff (writer)
 - Ricardo Villamonte (pencils, inks)
 - Sandy Plunkett (pencils, inks)
-cover_date: 1975-11
+description: 'Issue 67 of Gold Key''s licensed Twilight Zone anthology comic (November 1975). Stories: "Unburied Alive"
+  (Jose Luis Garcia-Lopez); "No Witness To Death" (Joe Certa); "The Challenger" (Freff and Ricardo Villamonte); "Somewhere
+  Far From Trouble" (Frank Cirocco).'
+price: $0.25
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+- title: Unburied Alive!
+  kind: comic story
+  pages: 8
+  credits:
+  - Jose Luis Garcia-Lopez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #110 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #353 (Bastei Verlag, 1978 series)'
+- title: No Witness to Death
+  kind: comic story
+  pages: 4
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #110 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #299 (Bastei Verlag, 1978 series)'
+- title: The Challenger
+  kind: comic story
+  pages: 6
+  credits:
+  - Freff (writer)
+  - Ricardo Villamonte (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #126 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #286 (Bastei Verlag, 1978 series)'
+- title: Somewhere Far from Trouble!
+  kind: comic story
+  pages: 6
+  credits:
+  - Sandy Plunkett (pencils, inks)
+contents_source: https://www.comics.org/issue/29211/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B000HYV9CC
-links:
-  info: https://www.comics.org/issue/29211/
+  gcd: '29211'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=29211
-  note: 'Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence). Credits the index marks as uncertain, left off the list: Sandy Plunkett (letters).'
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #67 [Gold Key]'
+  url: https://www.comics.org/issue/29211/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 67 of Gold Key''s licensed Twilight Zone anthology comic (November 1975). Stories: "Unburied
-  Alive" (Jose Luis Garcia-Lopez); "No Witness To Death" (Joe Certa); "The Challenger" (Freff and Ricardo Villamonte);
-  "Somewhere Far From Trouble" (Frank Cirocco).'

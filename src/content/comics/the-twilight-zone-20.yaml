@@ -1,30 +1,71 @@
 title: 'The Twilight Zone # 20'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1967-03
+on_sale: '1967-01-05'
 order: 24
 creators:
-- Leo Dorfman (writer)
 - Joe Certa (pencils, inks)
+- Leo Dorfman (writer)
 - Joe Orlando (pencils, inks)
+- Ben Oda (letters)
 - Sal Trapani (pencils, inks)
 - André LeBlanc (pencils, inks)
-- Ben Oda (letters)
-cover_date: 1967-03
+description: 'Issue 20 of Gold Key''s licensed Twilight Zone anthology comic (March 1967). Stories: "The Phantom Bullets"
+  (Joe Certa); "The Plague" (Joe Orlando); "The Day That Couldn''t Get Lost" (Sal Trapani); "The Portal" (Andre LeBlanc).'
+price: $0.12
+pages: 36
+contents:
+- title: 'Cover: The Plague'
+  kind: cover
+  pages: 1
+- title: The Phantom Bullets
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Plague
+  kind: comic story
+  pages: 9
+  credits:
+  - Leo Dorfman (writer)
+  - Joe Orlando (pencils, inks)
+  - Ben Oda (letters)
+- title: The Wonderful Lulu Hearst
+  kind: text story
+  pages: 1
+- title: The Prodigy
+  kind: comic story
+  pages: 4
+  credits:
+  - Leo Dorfman (writer)
+  - Ben Oda (letters)
+- title: The Day that Couldn't Get Lost
+  kind: comic story
+  pages: 5
+  credits:
+  - Sal Trapani (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Fantomen #2/1970 (Semic, 1958 series)'
+  - 'Fantomet #8/1971 (Romanforlaget, 1966 series)'
+- title: The Portal
+  kind: comic story
+  pages: 6.5
+  credits:
+  - Leo Dorfman (writer)
+  - André LeBlanc (pencils, inks)
+  - Ben Oda (letters)
+contents_source: https://www.comics.org/issue/20823/
 ids:
-  amazon_asin: B00938QL5S
-links:
-  info: https://www.comics.org/issue/20823/
+  gcd: '20823'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=20823
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #20'
+  url: https://www.comics.org/issue/20823/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 20 of Gold Key''s licensed Twilight Zone anthology comic (March 1967). Stories: "The Phantom
-  Bullets" (Joe Certa); "The Plague" (Joe Orlando); "The Day That Couldn''t Get Lost" (Sal Trapani); "The Portal"
-  (Andre LeBlanc).'

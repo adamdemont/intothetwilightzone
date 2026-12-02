@@ -1,32 +1,97 @@
 title: 'The Twilight Zone # 5'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1963-11
+on_sale: '1963-08-01'
 order: 9
 creators:
+- George Wilson (cover, pencils, inks, colors)
 - Leo Dorfman (writer)
 - Mike Sekowsky (pencils)
+- Mike Peppe (inks)
+- Ben Oda (letters)
 - Tom Gill (pencils, inks)
 - Mel Crawford (pencils, inks)
 - Frank Thorne (pencils, inks)
-- Mike Peppe (inks)
-- Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1963-11
+description: 'Issue 5 of Gold Key''s licensed Twilight Zone anthology comic (November 1963). Stories: "The Legacy of Hans
+  Burkel" (Mike Sekowsky and Mike Peppe); "Poor Little Sylvester" (Tom Gill); "The Shadow of Fate" (Mike Sekowsky and Mike
+  Peppe); "The Fortune Hunters" (Frank Thorne).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - The Art of George Wilson (Hermes Press, 2025 series)
+- title: 'Archaeology, Number 11: Cunieform Writing [sic]'
+  kind: comic story
+  pages: 1
+- title: The Legacy of Hans Burkel
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - Mike Sekowsky (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: Poor Little Sylvester
+  kind: comic story
+  pages: 8
+  credits:
+  - Leo Dorfman (writer)
+  - Tom Gill (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: The Shadow of Fate
+  kind: comic story
+  pages: 4
+  credits:
+  - Leo Dorfman (writer)
+  - Mike Sekowsky (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: Journey into the Frozen Past
+  kind: text article
+  pages: 1
+  credits:
+  - Mel Crawford (pencils, inks)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: The Fortune Hunters
+  kind: comic story
+  pages: 9
+  credits:
+  - Leo Dorfman (writer)
+  - Frank Thorne (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: 'Astronomy, Number 6: The Sun and Sunspots'
+  kind: comic story
+  pages: 1
+- title: Twilight Zone Pin-Up No. 5
+  kind: illustration
+  pages: 1
+  credits:
+  - George Wilson (pencils, inks, colors)
+contents_source: https://www.comics.org/issue/17997/
 ids:
-  amazon_asin: B009QNOG4I
-links:
-  info: https://www.comics.org/issue/17997/
+  gcd: '17997'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=17997
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #5'
+  url: https://www.comics.org/issue/17997/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 5 of Gold Key''s licensed Twilight Zone anthology comic (November 1963). Stories: "The Legacy
-  of Hans Burkel" (Mike Sekowsky and Mike Peppe); "Poor Little Sylvester" (Tom Gill); "The Shadow of Fate" (Mike
-  Sekowsky and Mike Peppe); "The Fortune Hunters" (Frank Thorne).'

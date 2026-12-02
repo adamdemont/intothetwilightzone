@@ -1,22 +1,47 @@
 title: 'The Twilight Zone Vol 2 #3 (Now)'
 series_name: The Twilight Zone
 publisher: Now Comics
+cover_date: 1992-01
 order: 100
-cover_date: '1992-01'
 creators:
+- Norm Dwyer (cover, pencils, inks)
 - Tony Caputo (writer)
-- Norm Dwyer (artist, cover)
+- Suzanne Dechnik (colors)
+- Vickie Williams (letters)
+- Joan Weis (writer)
 description: 'Stories: "Big Shot".'
+price: $1.95; C$2.50
+pages: 36
+contents:
+- title: 'Cover: The Twilight Zone'
+  kind: cover
+  pages: 1
+  credits:
+  - Norm Dwyer (cover)
+- title: Big Shot
+  kind: comic story
+  pages: 24
+  credits:
+  - Tony Caputo (writer)
+  - Norm Dwyer (pencils, inks)
+  - Suzanne Dechnik (colors)
+  - Vickie Williams (letters)
+- title: Enter ... The Twilight Zone
+  kind: letters page
+  pages: 1
+  credits:
+  - Joan Weis (writer)
+contents_source: https://www.comics.org/issue/333770/
+variants:
+- Newsstand edition
 ids:
-  amazon_asin: B07661NB2K
-links:
-  info: https://www.comics.org/issue/333770/
+  gcd: '333770'
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Now, 1991 series) #3 [Direct]'
+  url: https://www.comics.org/issue/333770/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Mycomicshop: Twilight Zone (1991 Now 2nd Series)'
-  url: https://mycomicshop.com/search?TID=159721
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 2)'
-  url: https://atomicavenue.com/atomic/series/19811/1/Twilight-Zone-The-Vol-2
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

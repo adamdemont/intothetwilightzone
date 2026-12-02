@@ -1,13 +1,13 @@
 title: 'The Twilight Zone Vol 1 #1 (Now, 1990) Newsstand Edition'
 series_name: The Twilight Zone (Now, 1990 series)
 publisher: Now Comics
-cover_date: '1990-11'
+cover_date: 1990-11
+kind: one-shot
 creators:
 - Harlan Ellison (writer)
 - Neal Adams (artist, cover)
-kind: one-shot
-description: 'The newsstand version of Now Comics'' 1990 Twilight Zone #1, with a Neal Adams cover in
-  place of the Sienkiewicz art and a $1.75 cover price.'
+description: 'The newsstand version of Now Comics'' 1990 Twilight Zone #1, with a Neal Adams cover in place of the Sienkiewicz
+  art and a $1.75 cover price.'
 episodes:
 - 1985/crazy-as-a-soup-sandwich
 research_confidence: medium
@@ -16,3 +16,4 @@ sources:
   url: https://www.mycomicshop.com/search?TID=159701
 last_verified: '2026-11-19'
 locked: true
+duplicate_of: comics/the-twilight-zone-vol-1-1-now-1990-direct-market-edition
