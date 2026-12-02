@@ -1,15 +1,101 @@
 title: 'The Twilight Zone Magazine, #33'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 33
+volume_number: Vol. 4, No. 5
 cover_date: Nov-Dec 1984
 order: 33
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
+price: $2.50
+description: November-December 1984 issue (the cover reads December), with a cover photograph of Sting from Dune and the
+  Lofficiers' account of that film's long road to the screen. Robert Bloch's "Pumpkin" headed the fiction, Lisa Tuttle interviewed
+  James Herbert, and Robert M. Price traced the legend of Lovecraft's Necronomicon. The teleplay was Serling's "Escape Clause".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60198
 sources:
+- title: 'ISFDb publication record #60198'
+  url: https://www.isfdb.org/cgi-bin/pl.cgi?60198
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
+    index and FictionMags).
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: Issue 33 of Rod Serling's The Twilight Zone Magazine (Nov-Dec 1984), the horror and fantasy fiction
-  magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling. Each issue mixed new
-  short fiction with interviews, film and book coverage and Twilight Zone history; this issue's contents are on
-  the linked ISFDB page.
+contents:
+- title: Leaders of the Banned
+  type: editorial
+  author: T. E. D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: More Books'
+  type: column
+  author: T. E. D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia: The Ghost of Cornell Woolrich'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Letters'
+  type: letters
+- title: 'Other Dimensions: Year of the Rat Quiz'
+  type: quiz
+  author: Gregory Nicoll
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Profile: Vincent Price: ''Raven'' Maven'
+  type: article
+  author: Lorenzo Carcaterra
+- title: 'TZ Profile: Marc Singer: Earth''s Secret Weapon'
+  type: article
+  author: James Verniere
+- title: Pumpkin
+  type: fiction
+  author: Robert Bloch
+- title: Kush
+  type: fiction
+  author: Michael Blaine
+- title: 'TZ Interview: James Herbert: Bloody Good Storyteller'
+  type: interview
+  author: Lisa Tuttle
+  note: interview of James Herbert
+- title: Borderland
+  type: fiction
+  author: John Brizzolara
+- title: 'TZ Screen Preview: The Long, Long Road to Dune'
+  type: preview
+  author: Jean-Marc Lofficier and Randy Lofficier
+- title: The Grey Lawns Cold
+  type: fiction
+  author: Larry Tritten
+- title: 'Hexes and Hoaxes: The Curious Career of Lovecraft''s Necronomicon'
+  type: article
+  author: Robert M. Price
+- title: Leader of the Band
+  type: fiction
+  author: Peter Heyrman
+- title: Autumn Love
+  type: fiction
+  author: Timothy Lindop
+- title: A Change of Lifestyle
+  type: fiction
+  author: Joe R. Lansdale and Karen Lansdale
+- title: 'The Outer Limits: Read the Story, See the Film'
+  type: article
+  author: David J. Schow
+- title: 'The Outer Limits: Part Six'
+  type: guide
+  author: Jeffrey Frentzen and David J. Schow
+- title: Bag Hag
+  type: poem
+  author: Joseph Payne Brennan
+- title: Escape Clause
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/escape-clause
+- title: 'Looking Ahead: Next in TZ ...'
+  type: preview
+contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60198
+episodes:
+- 1959/escape-clause
+last_verified: '2026-12-02'

@@ -1,31 +1,82 @@
 title: 'The Twilight Zone Magazine, #50'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 50
+volume_number: Vol. 7, No. 4
 cover_date: Oct 1987
 order: 50
 publisher: TZ Publications, Inc.
 editor: Tappan King
 cover_artist: Peter Goodfellow
-description: 'October 1987 issue, edited by Tappan King. Fiction: "The Forge of God (excerpt)" by Greg Bear; "Voices
-  in the Earth" by Alan Brennert; "Ambition" by Barry N. Malzberg; "Alien Mail to the White House" by Jay Sheckley;
-  "Davi Leiko Till Midnight" by William F. Wu; "Mad City Beneath the Sands" by Richard Paul Russo; "Delta Sly Honey"
-  by Lucius Shepard; "The Cuttlefish" by A.R. Morlan. Features: BIOFUTURES: The Next Turn of the Corkscrew by Frederik
-  Pohl; The Twilight Zone Gallery: Jim Burns; On Film by James Verniere; Science Fiction in the Twilight Zone by
-  Marc Scott Zicree; Ultimate Getaways by Mark Arnold. Regular columns: Books (Edward Bryant); Screen (Gahan Wilson);
-  In the Twilight Zone; Illuminations; The Other Side; Hollywood Grapevine. Vol. 7 No. 4; a science-fiction themed
-  issue. Brennert''s ''Voices in the Earth'' is presented as prose based on his teleplay for the 1985-89 revival
-  series (episode ''Voices in the Earth'', 1987); no classic teleplay listed.'
+description: October 1987 issue, edited by Tappan King. a science-fiction themed issue. Brennert's 'Voices in the Earth'
+  is presented as prose based on his teleplay for the 1985-89 revival series (episode 'Voices in the Earth', 1987); no classic
+  teleplay listed.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60203
 research_confidence: high
 sources:
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-october-1987-60203.html
-  note: 'Read 2026-11-24 for the cover credit: "Cover art by Peter Goodfellow/Quantum Artists Limited/courtesy of Avon Books" (contents page).'
+  note: 'Read 2026-11-24 for the cover credit: "Cover art by Peter Goodfellow/Quantum Artists Limited/courtesy of Avon Books"
+    (contents page).'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-24'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Forge of God (excerpt)
+  author: Greg Bear
+  type: fiction
+- title: Voices in the Earth
+  author: Alan Brennert
+  type: fiction
+- title: Ambition
+  author: Barry N. Malzberg
+  type: fiction
+- title: Alien Mail to the White House
+  author: Jay Sheckley
+  type: fiction
+- title: Davi Leiko Till Midnight
+  author: William F. Wu
+  type: fiction
+- title: Mad City Beneath the Sands
+  author: Richard Paul Russo
+  type: fiction
+- title: Delta Sly Honey
+  author: Lucius Shepard
+  type: fiction
+- title: The Cuttlefish
+  author: A.R. Morlan
+  type: fiction
+- title: 'BIOFUTURES: The Next Turn of the Corkscrew'
+  author: Frederik Pohl
+  type: article
+- title: 'The Twilight Zone Gallery: Jim Burns'
+  type: article
+- title: On Film
+  author: James Verniere
+  type: article
+- title: Science Fiction in the Twilight Zone
+  author: Marc Scott Zicree
+  type: article
+- title: Ultimate Getaways
+  author: Mark Arnold
+  type: article
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: In the Twilight Zone
+  type: column
+- title: Illuminations
+  type: column
+- title: The Other Side
+  type: column
+- title: Hollywood Grapevine
+  type: column

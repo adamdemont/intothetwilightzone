@@ -1,23 +1,13 @@
 title: Great Stories from Rod Serling's The Twilight Zone Magazine (1983 Annual)
-magazine: Rod Serling's The Twilight Zone Magazine
+magazine: The Twilight Zone Magazine
+kind: annual
 cover_date: '1983'
+order: 21.5
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
-kind: annual
-description: 'A letter-size, perfect-bound retrospective annual of stories from the magazine''s early issues, released
-  around December 1982 as the 1983 annual; it was the only one produced. Klein said the skipped number Vol. 2, No.
-  9 of the magazine was assigned to it, though the book carries no such number. Edited by T.E.D. Klein. Fiction:
-  "Playing the Game" by Gardner Dozois and Jack Dann; "The Rose Wall" by Joyce Carol Oates; "The Jaunt" by Stephen
-  King; "Remembering Melody" by George R. R. Martin; "The Dump" by Joe R. Lansdale; "My Most Memorable Christmas"
-  by Rod Serling; "Night of the Meek" by Rod Serling; "Sea Change" by George Clayton Johnson; "Carousel" by Thomas
-  M. Disch; "Grail" by Harlan Ellison; "Groucho" by Ron Goulart; "The Father of the Bride" by Connie Willis; "The
-  River Styx Runs Upstream" by Dan Simmons; "I''ll Be Seeing You" by W. G. Norris; "The Doll" by Richard Matheson;
-  "The Swamp" by Robert Sheckley; "Again" by Ramsey Campbell; "Not Our Brother" by Robert Silverberg. Also: A Note
-  from the Publisher (Carol Serling); Refresher Course (T.E.D. Klein); Rod Serling: First Citizen of the Twilight
-  Zone (Marc Scott Zicree and Carol Serling); The Gargoyles of Gotham (Don Hamerman and Stephen DiLauro); The Story
-  Behind Richard Matheson''s The Doll (Marc Scott Zicree); Rod Serling: The Facts of Life (interview, Rod Serling
-  and Linda Brevelle).'
-order: 73
+description: A letter-size, perfect-bound retrospective annual of stories from the magazine's early issues, released around
+  December 1982 as the 1983 annual; it was the only one produced. Klein said the skipped number Vol. 2, No. 9 of the magazine
+  was assigned to it, though the book carries no such number. Edited by T.E.D. Klein.
 research_confidence: high
 sources:
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
@@ -28,5 +18,78 @@ sources:
   url: https://www.locusmag.com/index/chklst/mg0446.htm
 - title: Fantlab edition 183162
   url: https://fantlab.ru/edition183162
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Playing the Game
+  author: Gardner Dozois and Jack Dann
+  type: fiction
+- title: The Rose Wall
+  author: Joyce Carol Oates
+  type: fiction
+- title: The Jaunt
+  author: Stephen King
+  type: fiction
+- title: Remembering Melody
+  author: George R. R. Martin
+  type: fiction
+- title: The Dump
+  author: Joe R. Lansdale
+  type: fiction
+- title: My Most Memorable Christmas
+  author: Rod Serling
+  type: fiction
+- title: Night of the Meek
+  author: Rod Serling
+  type: fiction
+- title: Sea Change
+  author: George Clayton Johnson
+  type: fiction
+- title: Carousel
+  author: Thomas M. Disch
+  type: fiction
+- title: Grail
+  author: Harlan Ellison
+  type: fiction
+- title: Groucho
+  author: Ron Goulart
+  type: fiction
+- title: The Father of the Bride
+  author: Connie Willis
+  type: fiction
+- title: The River Styx Runs Upstream
+  author: Dan Simmons
+  type: fiction
+- title: I'll Be Seeing You
+  author: W. G. Norris
+  type: fiction
+- title: The Doll
+  author: Richard Matheson
+  type: fiction
+- title: The Swamp
+  author: Robert Sheckley
+  type: fiction
+- title: Again
+  author: Ramsey Campbell
+  type: fiction
+- title: Not Our Brother
+  author: Robert Silverberg
+  type: fiction
+- title: A Note from the Publisher
+  author: Carol Serling
+  type: editorial
+- title: Refresher Course
+  author: T.E.D. Klein
+  type: editorial
+- title: 'Rod Serling: First Citizen of the Twilight Zone'
+  author: Marc Scott Zicree and Carol Serling
+  type: article
+- title: The Gargoyles of Gotham
+  author: Don Hamerman and Stephen DiLauro
+  type: article
+- title: The Story Behind Richard Matheson's The Doll
+  author: Marc Scott Zicree
+  type: article
+- title: 'Rod Serling: The Facts of Life'
+  author: Rod Serling and Linda Brevelle
+  type: interview

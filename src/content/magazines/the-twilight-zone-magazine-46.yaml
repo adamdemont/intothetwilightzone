@@ -1,20 +1,14 @@
 title: 'The Twilight Zone Magazine, #46'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 46
+volume_number: Vol. 6, No. 6
 cover_date: Feb 1987
 order: 46
 publisher: TZ Publications, Inc.
 editor: Tappan King
-description: 'February 1987 issue, edited by Tappan King. Fiction: "Nackles" by Donald E. Westlake; "Listen to the
-  Music in My Hands" by Charles L. Grant; "Happy Hour" by J. N. Williamson; "Bringing It Home" by Barry N. Malzberg
-  and Jack Dann; "Contention" by Karen Joy Fowler; "Snowblind" by Marc Laidlaw; "Nightskin" by John Brizzolara;
-  "Preserves" by Jon Cohen; "Dead Man''s Tie" by Jack C. Haldeman II. Features: The Twilight Zone Gallery: J. K.
-  Potter portfolio, with interview by Joe R. Lansdale; Harlan Ellison''s account of writing (and the fate of) his
-  ''Nackles'' teleplay. Teleplay: "Nackles" by Harlan Ellison (from the Donald E. Westlake story) (Nackles - written
-  for the 1985-89 CBS revival but never produced). Regular columns: In the Twilight Zone and Illuminations (Tappan
-  King); Books (E. F. Bleiler); Book Notes (Jonathan White); The Other Side (Welch D. Everman); The Goulart Archipelago
-  (Ron Goulart); Screen (Gahan Wilson); Video. Vol. 6 No. 6; Christmas issue printing Westlake''s original story
-  alongside Ellison''s unproduced revival teleplay. The catalogue notes that the cover art is titled "Winter Dreams";
-  the artist is not named.'
+description: February 1987 issue, edited by Tappan King. Christmas issue printing Westlake's original story alongside Ellison's
+  unproduced revival teleplay. The catalogue notes that the cover art is titled "Winter Dreams"; the artist is not named.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60167
 research_confidence: high
@@ -26,9 +20,65 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Wikipedia: The Twilight Zone (1985 TV series) (references)'
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Nackles
+  author: Donald E. Westlake
+  type: fiction
+- title: Listen to the Music in My Hands
+  author: Charles L. Grant
+  type: fiction
+- title: Happy Hour
+  author: J. N. Williamson
+  type: fiction
+- title: Bringing It Home
+  author: Barry N. Malzberg and Jack Dann
+  type: fiction
+- title: Contention
+  author: Karen Joy Fowler
+  type: fiction
+- title: Snowblind
+  author: Marc Laidlaw
+  type: fiction
+- title: Nightskin
+  author: John Brizzolara
+  type: fiction
+- title: Preserves
+  author: Jon Cohen
+  type: fiction
+- title: Dead Man's Tie
+  author: Jack C. Haldeman II
+  type: fiction
+- title: 'The Twilight Zone Gallery: J. K. Potter portfolio, with interview'
+  author: Joe R. Lansdale
+  type: interview
+- title: Harlan Ellison's account of writing (and the fate of) his 'Nackles' teleplay
+  type: article
+- title: Nackles
+  author: Harlan Ellison
+  type: teleplay
+- title: In the Twilight Zone and Illuminations
+  author: Tappan King
+  type: column
+- title: Books
+  author: E. F. Bleiler
+  type: column
+- title: Book Notes
+  author: Jonathan White
+  type: column
+- title: The Other Side
+  author: Welch D. Everman
+  type: column
+- title: The Goulart Archipelago
+  author: Ron Goulart
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: Video
+  type: column

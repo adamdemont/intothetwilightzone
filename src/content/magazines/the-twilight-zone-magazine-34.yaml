@@ -1,15 +1,105 @@
 title: 'The Twilight Zone Magazine, #34'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 34
+volume_number: Vol. 4, No. 6
 cover_date: Jan-Feb 1985
 order: 34
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
+cover_artist: David Shannon
+price: $3.00
+description: January-February 1985 issue (the cover reads February). It printed "Changing of the Guard", a story credited
+  to Anne Serling and Rod Serling, and Douglas E. Winter's interview with Stephen King and Peter Straub about The Talisman.
+  Other features covered David Lynch, Helen Slater, John Lithgow and the film 2010; no classic teleplay appeared in this
+  issue.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60172
 sources:
+- title: 'ISFDb publication record #60172'
+  url: https://www.isfdb.org/cgi-bin/pl.cgi?60172
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
+    index and FictionMags).
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: Issue 34 of Rod Serling's The Twilight Zone Magazine (Jan-Feb 1985), the horror and fantasy fiction
-  magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling. Each issue mixed new
-  short fiction with interviews, film and book coverage and Twilight Zone history; this issue's contents are on
-  the linked ISFDB page.
+- title: The issue's contents page (scanned copy at the Internet Archive; not linked because the magazine is in copyright)
+  note: 'Read 2026-12-02: the contents page credits the cover to David Shannon.'
+contents:
+- title: The Story Hour
+  type: editorial
+  author: T. E. D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia: Old Dark House for Rent'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Letters'
+  type: letters
+- title: Movie Teaser Quiz
+  type: quiz
+  author: William D. Munster
+- title: The Man Who Killed Santa Claus
+  type: article
+  author: Bruce J. Balfour
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Profile: Helen Slater: ''Supergirl'' with Smarts'
+  type: article
+  author: James Verniere
+- title: Changing of the Guard
+  type: fiction
+  author: Anne Serling and Rod Serling
+- title: Family Obligations
+  type: fiction
+  author: Lori Allen
+- title: The Time Wife
+  type: fiction
+  author: Thomas Tolnay
+- title: In Late December, Before the Storm
+  type: fiction
+  author: Paul M. Sammon
+- title: 'David Lynch: From Art School to Arrakis'
+  type: article
+  author: Jean-Marc Lofficier and Randy Lofficier
+- title: Twisted Shadow
+  type: fiction
+  author: Roger F. Dunkley
+- title: 'TZ Screen Preview: 2010: Hollywood Reprises a Classic'
+  type: preview
+  author: James Verniere
+- title: 'John Lithgow: No Fear of Flying'
+  type: article
+  author: James Verniere
+- title: Stephen King, Peter Straub, & the Quest for 'The Talisman'
+  type: interview
+  author: Douglas E. Winter
+  note: interview of Stephen King and Peter Straub
+- title: Lonesome Coyote Blues
+  type: fiction
+  author: David J. Schow (as Oliver Lowenbruck)
+- title: Laughs! Thrills! Romance!!
+  type: fiction
+  author: Ron Wolfe
+- title: Legacy
+  type: fiction
+  author: Leigh Essex
+- title: The Weight of Zero
+  type: fiction
+  author: John Alfred Taylor
+- title: Nightmare
+  type: fiction
+  author: Larry Brown
+- title: 'The Outer Limits: Read the Story, See the Film'
+  type: article
+  author: David J. Schow
+- title: 'The Outer Limits: Part Seven'
+  type: guide
+  author: Jeffrey Frentzen and David J. Schow
+- title: 'Looking Ahead: Next in TZ ...'
+  type: preview
+contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60172
+last_verified: '2026-12-02'

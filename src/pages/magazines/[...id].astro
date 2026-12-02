@@ -1,9 +1,82 @@
 ---
+// A magazine page (Magazines plan, 2026-12-02). An issue shows its contents in printed order, linked to the episodes
+// its teleplays and guide parts cover and to the Short stories records of stories that became episodes, plus the
+// issues either side of it. A title record (kind: title) is the magazine as a whole: its run, its editors and every
+// issue in order.
 import RecordPage from '../../components/RecordPage.astro';
 import { getCollection } from 'astro:content';
+import { resolveRef, personUrl } from '../../lib/data';
 export async function getStaticPaths() {
   return (await getCollection('magazines')).filter((r) => !r.data.duplicate_of).map((r) => ({ params: { id: r.id }, props: { entry: r } }));
 }
 const { entry } = Astro.props;
+const d = entry.data;
+const all = (await getCollection('magazines')).filter((r) => !r.data.duplicate_of);
+const books = new Set((await getCollection('books')).map((b) => b.id));
+const people = new Set((await getCollection('people')).map((p) => p.id));
+const ORDER = (r: any) => r.data.order ?? 9999;
+const isTitle = d.kind === 'title';
+const titleRec = isTitle ? entry : all.find((r) => r.data.kind === 'title' && r.data.magazine === d.magazine);
+const siblings = all.filter((r) => r.data.kind !== 'title' && r.data.magazine === d.magazine).sort((a, b) => ORDER(a) - ORDER(b));
+const at = siblings.findIndex((r) => r.id === entry.id);
+const prev = !isTitle && titleRec && at > 0 ? siblings[at - 1] : undefined;
+const next = !isTitle && titleRec && at >= 0 && at < siblings.length - 1 ? siblings[at + 1] : undefined;
+const TYPE: Record<string, string> = { fiction: 'Fiction', teleplay: 'Teleplay', interview: 'Interview', article: 'Article', column: 'Column', guide: 'Episode guide', poem: 'Poem', editorial: 'Editorial', preview: 'Preview', quiz: 'Quiz', letters: 'Letters', review: 'Review', other: 'Other' };
+const PLURAL: Record<string, string> = { fiction: 'fiction', letters: 'letters', other: 'other pieces', quiz: 'quizzes', guide: 'episode guide parts' };
+const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+// A contributor links to their People page when one exists; "A and B" credits link each name.
+const names = (s?: string) => (s ?? '').split(/\s+(?:and|&)\s+|,\s+(?=[A-Z])/).map((n) => n.trim()).filter(Boolean);
+const link = (n: string) => { const id = slug(n.replace(/\s*\(.*\)$/, '')); return people.has(id) ? personUrl(n.replace(/\s*\(.*\)$/, '')) : undefined; };
+const contents = await Promise.all((d.contents ?? []).map(async (c: any) => ({
+  c,
+  story: c.story && books.has(c.story) ? `/books/${c.story}/` : undefined,
+  ep: c.episode ? await resolveRef(c.episode) : undefined,
+  by: names(c.author).map((n) => ({ n, href: link(n) })),
+})));
+const counts = Object.entries(contents.reduce((m: Record<string, number>, { c }) => { const t = c.type ?? 'other'; m[t] = (m[t] ?? 0) + 1; return m; }, {}));
+const SITE: Record<string, string> = { 'twilightzonevortex.blogspot.com': 'The Twilight Zone Vortex', 'authorwars.com': 'AuthorWars (ISFDb)', 'www.locusmag.com': 'the Locus Index', 'locusmag.com': 'the Locus Index', 'fantlab.ru': 'FantLab' };
+const site = (u: string) => { try { const h = new URL(u).hostname; return SITE[h] ?? h.replace(/^www\./, ''); } catch { return 'source'; } };
+const year = (s?: string) => (s ?? '').match(/\d{4}/)?.[0];
 ---
-<RecordPage col="magazines" entry={entry} />
+<RecordPage col="magazines" entry={entry} skip={['contents', 'contents_source', 'editors', 'number', 'magazine', 'kind', 'run', ...(isTitle ? ['cover_date'] : [])]}>
+  <Fragment slot="facts">
+    {!isTitle && d.magazine && <><dt>Magazine</dt><dd>{titleRec ? <a href={`/magazines/${titleRec.id}/`}>{d.magazine}</a> : d.magazine}{d.number != null && <> · No. {d.number}</>}</dd></>}
+    {isTitle && d.editors?.length > 0 && <><dt>Editors</dt><dd>{d.editors.map((e: any, i: number) => <>{i > 0 && '; '}{link(e.name) ? <a href={link(e.name)}>{e.name}</a> : e.name} <span class="muted">({e.period})</span></>)}</dd></>}
+    {isTitle && d.run && <><dt>Run</dt><dd>{d.run.replace('-', ' to ')}</dd></>}
+    {isTitle && <><dt>Issues</dt><dd>{(() => { const n = siblings.filter((r) => r.data.kind === 'issue').length; const extra = siblings.filter((r) => r.data.kind !== 'issue').map((r) => `the ${r.data.cover_date} ${r.data.kind}`); return `${n} issues${extra.length ? `, plus ${extra.join(' and ')}` : ''}`; })()}</dd></>}
+  </Fragment>
+  {contents.length > 0 && (
+    <section>
+      <h2>Contents</h2>
+      <p class="small muted">{contents.length} pieces in printed order: {counts.map(([t, n]) => `${n} ${n === 1 ? (TYPE[t] ?? t).toLowerCase() : (PLURAL[t] ?? `${(TYPE[t] ?? t).toLowerCase()}s`)}`).join(', ')}. A teleplay or guide part links to its episode; a story that became an episode links to its page.</p>
+      <ol class="contents-list">
+        {contents.map(({ c, story, ep, by }) => (
+          <li>
+            <span class="small muted">{TYPE[c.type] ?? 'Item'} · </span>{story ? <a href={story}>{c.title}</a> : <cite>{c.title}</cite>}
+            {by.length > 0 && <span class="muted"> by {by.map((b, i) => <>{i > 0 && (i === by.length - 1 ? ' and ' : ', ')}{b.href ? <a href={b.href}>{b.n}</a> : b.n}</>)}</span>}
+            {ep && <> · <a href={ep.url}>{c.type === 'teleplay' ? 'the episode' : ep.title}</a></>}
+            {c.note && <span class="small muted"> ({c.note})</span>}
+          </li>
+        ))}
+      </ol>
+      {d.contents_source && <p class="small">Contents from <a href={d.contents_source}>{site(d.contents_source)}</a>; see Sources below for every page read.</p>}
+    </section>
+  )}
+  {isTitle && siblings.length > 0 && (
+    <section>
+      <h2>Every issue</h2>
+      <p class="small muted">In publication order.</p>
+      <ul class="plain">
+        {siblings.map((r) => (
+          <li><a href={`/magazines/${r.id}/`}>{r.data.number != null ? `No. ${r.data.number}` : r.data.title}</a> <span class="muted">· {r.data.cover_date ?? year(r.data.title)}{r.data.editor && ` · ed. ${r.data.editor}`}{r.data.cover_artist && ` · cover by ${r.data.cover_artist}`}</span></li>
+        ))}
+      </ul>
+    </section>
+  )}
+  {(prev || next) && (
+    <nav class="issue-nav" aria-label="Other issues">
+      {prev ? <a href={`/magazines/${prev.id}/`} rel="prev">Previous issue: {prev.data.cover_date ?? prev.data.title}</a> : <span></span>}
+      {next && <a href={`/magazines/${next.id}/`} rel="next">Next issue: {next.data.cover_date ?? next.data.title}</a>}
+    </nav>
+  )}
+</RecordPage>

@@ -1,9 +1,15 @@
 title: 'The Twilight Zone Magazine, #47'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 47
+volume_number: Vol. 7, No. 1
 cover_date: Apr 1987
 order: 47
 publisher: TZ Publications, Inc.
 editor: Tappan King
+description: April 1987 issue, edited by Tappan King. Contents page is cut off in OCR; last four fiction entries were found
+  elsewhere in the issue text and may include contest entries. The catalogue notes that the cover art is titled "Devil Doll";
+  the artist is not named.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60155
 sources:
@@ -12,19 +18,55 @@ sources:
   note: Read 2026-11-24 for the cover credit.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'April 1987 issue, edited by Tappan King. Fiction: "Sixth Annual TZ Short Story Contest winners and
-  runners-up" by various; "The Other Side" by Ramsey Campbell; "An Image in Twisted Silver" by Charles L. Grant;
-  "The Man Who Devoured Literature" by George Alec Effinger; "The Leash" by Pamela Sargent; "General Jaruzelski
-  at the Zoo" by George Zebrowski; "Clay Devils" by Pat Murphy; "The Flat-Brimmed Hat" by Nancy Etchemendy; "At
-  the Rummage Sale" by Vicki Grove; "short-short (title not read)" by Algis Budrys. Features: Interview with Carol
-  Serling by Bob Rosenbaum; Interviews with Ramsey Campbell and Charles L. Grant by Stanley Wiater and Douglas E.
-  Winter. Regular columns: In the Twilight Zone (Tappan King); Books (E. F. Bleiler); Illuminations. Vol. 7 No.
-  1. Contents page is cut off in OCR; last four fiction entries were found elsewhere in the issue text and may include
-  contest entries. The catalogue notes that the cover art is titled "Devil Doll"; the artist is not named.'
 research_confidence: medium
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Sixth Annual TZ Short Story Contest winners and runners-up
+  author: various
+  type: fiction
+- title: The Other Side
+  author: Ramsey Campbell
+  type: fiction
+- title: An Image in Twisted Silver
+  author: Charles L. Grant
+  type: fiction
+- title: The Man Who Devoured Literature
+  author: George Alec Effinger
+  type: fiction
+- title: The Leash
+  author: Pamela Sargent
+  type: fiction
+- title: General Jaruzelski at the Zoo
+  author: George Zebrowski
+  type: fiction
+- title: Clay Devils
+  author: Pat Murphy
+  type: fiction
+- title: The Flat-Brimmed Hat
+  author: Nancy Etchemendy
+  type: fiction
+- title: At the Rummage Sale
+  author: Vicki Grove
+  type: fiction
+- title: short-short (title not read)
+  author: Algis Budrys
+  type: fiction
+- title: Interview with Carol Serling
+  author: Bob Rosenbaum
+  type: interview
+- title: Interviews with Ramsey Campbell and Charles L. Grant
+  author: Stanley Wiater and Douglas E. Winter
+  type: interview
+- title: In the Twilight Zone
+  author: Tappan King
+  type: column
+- title: Books
+  author: E. F. Bleiler
+  type: column
+- title: Illuminations
+  type: column

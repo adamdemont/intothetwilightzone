@@ -118,7 +118,8 @@ export const CATEGORIES: Record<string, CategoryInfo> = {
     description: "Rod Serling's The Twilight Zone Magazine, Night Cry, and other magazines' Twilight Zone coverage.",
     intro: [
       "Rod Serling's The Twilight Zone Magazine (1981-1989) was a licensed horror and fantasy fiction magazine that also printed Serling's teleplays, an episode guide, interviews and film coverage, and published early work by many writers who became major names in the field. Its companion Night Cry (1984-1987) ran eleven issues of horror fiction.",
-      'Other magazines, from TV Guide to Cinefantastique, covered the show and its revivals; those issues are listed for the coverage they contain.',
+      'Every issue of both magazines lists its contents in printed order: the stories, interviews, columns, the episode guide, and the classic teleplay, which links to its episode. Each magazine has its own page with its history, its editors and every issue in order.',
+      'Other magazines, from TV Guide to Fangoria and Starlog, put the show, the 1983 film, Rod Serling or Night Gallery on the cover or ran a cover story; those issues are listed for that coverage.',
     ],
     connection: 'The Twilight Zone Magazine and Night Cry are part of the franchise; other magazines are listed only for specific Twilight Zone coverage, described on each entry.',
   },

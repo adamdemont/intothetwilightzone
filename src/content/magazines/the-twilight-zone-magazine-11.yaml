@@ -1,13 +1,17 @@
 title: 'The Twilight Zone Magazine, #11'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 11
+volume_number: Vol. 1, No. 11
 cover_date: Feb 1982
 order: 11
 publisher: TZ Publications, Inc.
-cover_artist: John Oberdorf
 editor: T.E.D. Klein
-description: February 1982 issue with an interview with Wes Craven, a new music column by Jack Sullivan,
-  a preview of 'Swamp Thing', and fiction by Gardner Dozois and Jack Dann, Charles L. Grant and George
-  Alec Effinger. It ran part eleven of Zicree's guide and Serling's teleplay 'A Stop at Willoughby'.
+cover_artist: John Oberdorf
+description: February 1982 issue with an interview with Wes Craven, a new music column by Jack Sullivan, a preview of 'Swamp
+  Thing', and fiction by Gardner Dozois and Jack Dann, Charles L. Grant and George Alec Effinger. It ran part eleven of
+  Zicree's guide and Serling's teleplay 'A Stop at Willoughby'. "The Gargoyles of Gotham" was the magazine's first photography
+  feature.
 episodes:
 - 1959/a-stop-at-willoughby
 links:
@@ -19,5 +23,61 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 11'
   url: https://twilightzonevortex.blogspot.com/2018/12/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover art: John Oberdorf".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: A word or two of explanation . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Robert Sheckley
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Music'
+  type: column
+  author: Jack Sullivan
+- title: Playing the Game
+  type: fiction
+  author: Gardner Dozois and Jack Dann
+- title: Essence of Charlotte
+  type: fiction
+  author: Charles L. Grant
+- title: Other
+  type: fiction
+  author: Jor Jennings
+- title: My Old Man
+  type: fiction
+  author: George Alec Effinger
+- title: The Other Train Phenomenon
+  type: fiction
+  author: Richard Bowker
+- title: 'TZ Interview: Wes Craven'
+  type: interview
+  author: Tom Seligson
+- title: 'TZ Screen Preview: Swamp Thing'
+  type: preview
+  author: Jim Verniere
+- title: The Gargoyles of Gotham
+  type: article
+  author: Don Hamerman and Stephen DiLauro
+- title: Holiday
+  type: fiction
+  author: Richard Christian Matheson
+- title: Top of the Stairs
+  type: fiction
+  author: Stephen Schlich
+- title: The Voices of the Dead
+  type: fiction
+  author: Leslie Horvitz
+- title: 'Show-by-Show Guide: TV''s Twilight Zone, Part Eleven'
+  type: guide
+  author: Marc Scott Zicree
+- title: A Stop at Willoughby
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/a-stop-at-willoughby
+- title: 'Looking Ahead: In the March TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2018/12/reading-rod-serlings-twilight-zone.html

@@ -1,22 +1,115 @@
 title: 'The Twilight Zone Magazine, #18'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 18
+volume_number: Vol. 2, No. 6
 cover_date: Sep 1982
 order: 18
 publisher: TZ Publications, Inc.
-cover_artist: James Nazz
 editor: T.E.D. Klein
-description: September 1982 issue with an interview with Paul Schrader, Mike Ashley's essay on Arthur
-  Machen plus a Machen sampler, previews of 'Creepshow' and 'Something Wicked This Way Comes', and fiction
-  by Jonathan Carroll ('The Jane Fonda Room') and newcomer John Skipp. It carried part eighteen of Zicree's
-  guide and a Rod Serling script, 'A Machine to Answer the Question'.
+cover_artist: James Nazz
+price: $2.00
+pages: 104
+description: September 1982 issue with an interview with Paul Schrader, Mike Ashley's essay on Arthur Machen plus a Machen
+  sampler, previews of 'Creepshow' and 'Something Wicked This Way Comes', and fiction by Jonathan Carroll ('The Jane Fonda
+  Room') and newcomer John Skipp. It carried part eighteen of Zicree's guide and a Rod Serling script, 'A Machine to Answer
+  the Question'.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60206
 research_confidence: high
 sources:
+- title: 'ISFDb publication record #60206'
+  url: https://www.isfdb.org/cgi-bin/pl.cgi?60206
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
+    index and FictionMags).
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 18'
   url: https://twilightzonevortex.blogspot.com/2020/01/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: James Nazz".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: A Letter from Machen ...
+  type: editorial
+  author: T. E. D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'Other Dimensions: The ''Unhappy Is He'' Quiz'
+  type: quiz
+  author: William Fulwiler
+- title: 'Paul Schrader: Embracing the Beast'
+  type: article
+  author: James Verniere
+- title: The Red-Eyed Thing
+  type: fiction
+  author: Jere Cunningham
+- title: MTA Announces New Plan to Ease Subway Congestion
+  type: fiction
+  author: Gordon Linzner
+- title: Cruising
+  type: fiction
+  author: Donald Tyson
+- title: The Long Ride
+  type: fiction
+  author: John Skipp
+- title: Behind the Doors
+  type: fiction
+  author: Susan Johnson
+- title: The Jane Fonda Room
+  type: fiction
+  author: Jonathan Carroll
+- title: 'TZ Screen Preview: Creepshow'
+  type: preview
+  author: Robert Martin
+- title: 'TZ on the Set: Something Wicked This Way Comes'
+  type: article
+  author: Ed Naha
+- title: The Reaper
+  type: fiction
+  author: Jim Cort
+- title: Arthur Machen
+  type: article
+  author: Mike Ashley
+- title: From The Great God Pan (excerpt)
+  type: fiction
+  author: Arthur Machen
+- title: From 'The Inmost Light' (excerpt)
+  type: fiction
+  author: Arthur Machen
+- title: From 'The White People' (excerpt)
+  type: fiction
+  author: Arthur Machen
+- title: From 'The Happy Children' (excerpt)
+  type: fiction
+  author: Arthur Machen
+- title: From Far Off Things (excerpt)
+  type: fiction
+  author: Arthur Machen
+- title: From The Hills of Dreams (excerpt)
+  type: fiction
+  author: Arthur Machen
+- title: From 'The Great Return' (excerpt)
+  type: fiction
+  author: Arthur Machen
+- title: From 'A Fragment of Life' (excerpt)
+  type: fiction
+  author: Arthur Machen
+- title: TV's Twilight Zone Part Eighteen
+  type: guide
+  author: Marc Scott Zicree
+- title: 'TZ Discovery: A Word from the Publisher About the Following Script ...'
+  type: editorial
+  author: Carol Serling
+- title: A Machine to Answer the Question
+  type: teleplay
+  author: Rod Serling
+- title: 'Looking Ahead: In October''s TZ ...'
+  type: preview
+contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60206

@@ -1,14 +1,16 @@
 title: 'The Twilight Zone Magazine, #19'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 19
+volume_number: Vol. 2, No. 7
 cover_date: Oct 1982
 order: 19
 publisher: TZ Publications, Inc.
-cover_artist: Rob Sauber
 editor: T.E.D. Klein
-description: October 1982 issue with an interview with 'Star Trek II' director Nicholas Meyer, an essay
-  on Star Trek's enduring appeal, a Simon Marsden photo feature, and fiction by Avram Davidson, Robert
-  Sheckley, Al Sarrantonio and Gary Brandner. It ran part nineteen of Zicree's guide and Serling's teleplay
-  'In Praise of Pip'.
+cover_artist: Rob Sauber
+description: October 1982 issue with an interview with 'Star Trek II' director Nicholas Meyer, an essay on Star Trek's enduring
+  appeal, a Simon Marsden photo feature, and fiction by Avram Davidson, Robert Sheckley, Al Sarrantonio and Gary Brandner.
+  It ran part nineteen of Zicree's guide and Serling's teleplay 'In Praise of Pip'.
 episodes:
 - 1959/in-praise-of-pip
 links:
@@ -20,5 +22,69 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 19'
   url: https://twilightzonevortex.blogspot.com/2020/02/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover art: Rob Sauber (for “Summer of Monsters” by Dale Hammell)".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: Royalty . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Spoken Word Records'
+  type: column
+  author: Ronald Smith
+- title: 'Other Dimensions: The ''So Saying, He Vanished'' Quiz'
+  type: quiz
+  author: Chet Williamson
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: Summer of Monsters
+  type: fiction
+  author: Dale Hammell
+- title: Mexican Merry-Go-Round
+  type: fiction
+  author: Avram Davidson
+- title: Five Minutes Early
+  type: fiction
+  author: Robert Sheckley
+- title: The Silly Stuff
+  type: fiction
+  author: Al Sarrantonio
+- title: 'TZ Interview: Nicholas Meyer'
+  type: interview
+  author: Mark Denis Shepard
+- title: 'Another View: Star Trek: The Great American Love Story'
+  type: article
+  author: Richard Matturo
+- title: Broken Walls, Shattered Dreams
+  type: article
+  author: Duncan McLaren and Simon Marsden
+- title: In a Green Shade
+  type: fiction
+  author: Melissa Mia Hall
+- title: One Small Change
+  type: fiction
+  author: Gary Brandner
+- title: Alive and Well in . . .
+  type: fiction
+  author: Michael S. Smith
+- title: Pigs are Sensitive
+  type: fiction
+  author: Jon Wynne-Tyson
+- title: Saratoga Winter
+  type: fiction
+  author: Jeff Hecht
+- title: 'Show-By-Show Guide: TV''s Twilight Zone: Part Nineteen'
+  type: guide
+  author: Marc Scott Zicree
+- title: In Praise of Pip
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/in-praise-of-pip
+- title: 'Looking Ahead: In November''s TZ . . .'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2020/02/reading-rod-serlings-twilight-zone.html

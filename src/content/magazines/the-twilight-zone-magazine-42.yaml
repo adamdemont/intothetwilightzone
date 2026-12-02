@@ -1,35 +1,98 @@
 title: 'The Twilight Zone Magazine, #42'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 42
+volume_number: Vol. 6, No. 2
 cover_date: Jun 1986
 order: 42
 publisher: TZ Publications, Inc.
 editor: Michael Blaine
 cover_artist: J. Stephen Hicks (photograph)
+description: June 1986 issue, edited by Michael Blaine. Matheson father-and-son issue. Contents page lists contributor names
+  (James Verniere, Gary Joseph & Martin H. Friedenthal, Alan Tromp, etc.) without pairing them to features, so interviewers
+  are not recorded.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60194
 sources:
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-june-1986-60194.html
-  note: 'Read 2026-11-24 for the cover credit: "Cover photograph of Richard Matheson and Richard Christian Matheson by J. Stephen Hicks".'
+  note: 'Read 2026-11-24 for the cover credit: "Cover photograph of Richard Matheson and Richard Christian Matheson by J.
+    Stephen Hicks".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'June 1986 issue, edited by Michael Blaine. Fiction: "Getting Together" by Richard Matheson; "Cancelled"
-  by Richard Christian Matheson; "Shaggy Dog Story" by David Gerrold; "Well-Read" by Dana Andrew Jennings; "Stooges"
-  by George Zebrowski; "Seeing the World" by Ramsey Campbell; "The Metamoosophis" by Perry Glasser; "With Justifiable
-  Pride" by Julio Cortázar; "Early Autumn" by J. Paul Jacks. Features: Interview: Richard Matheson; Interview: Richard
-  Christian Matheson; Movie Preview: Big Trouble in Little China; The Tube Fantastic; Breaking In: Rockne S. O''Bannon;
-  Show-by-Show Guide to ''Way Out'' (the 1961 CBS anthology hosted by Roald Dahl); Incredible Fifties Film Quiz.
-  Teleplay: "The Rip Van Winkle Caper" by Rod Serling (The Rip Van Winkle Caper (original series, Season 2, 1961)).
-  Regular columns: In the Twilight Zone (Michael Blaine); Books (E. F. Bleiler); Book Notes (Jonathan White); TZ
-  Tech (Robert Edelstein and Stefan Dziemianowicz); Letters; Illuminations; TZ Video; Screen. Vol. 6 No. 2; Matheson
-  father-and-son issue. Contents page lists contributor names (James Verniere, Gary Joseph & Martin H. Friedenthal,
-  Alan Tromp, etc.) without pairing them to features, so interviewers are not recorded.'
 episodes:
 - 1959/the-rip-van-winkle-caper
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Getting Together
+  author: Richard Matheson
+  type: fiction
+- title: Cancelled
+  author: Richard Christian Matheson
+  type: fiction
+- title: Shaggy Dog Story
+  author: David Gerrold
+  type: fiction
+- title: Well-Read
+  author: Dana Andrew Jennings
+  type: fiction
+- title: Stooges
+  author: George Zebrowski
+  type: fiction
+- title: Seeing the World
+  author: Ramsey Campbell
+  type: fiction
+- title: The Metamoosophis
+  author: Perry Glasser
+  type: fiction
+- title: With Justifiable Pride
+  author: Julio Cortázar
+  type: fiction
+- title: Early Autumn
+  author: J. Paul Jacks
+  type: fiction
+- title: 'Interview: Richard Matheson'
+  type: interview
+- title: 'Interview: Richard Christian Matheson'
+  type: interview
+- title: 'Movie Preview: Big Trouble in Little China'
+  type: preview
+- title: The Tube Fantastic
+  type: article
+- title: 'Breaking In: Rockne S. O''Bannon'
+  type: article
+- title: Show-by-Show Guide to 'Way Out'
+  author: the 1961 CBS anthology hosted by Roald Dahl
+  type: guide
+- title: Incredible Fifties Film Quiz
+  type: quiz
+- title: The Rip Van Winkle Caper
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/the-rip-van-winkle-caper
+- title: In the Twilight Zone
+  author: Michael Blaine
+  type: column
+- title: Books
+  author: E. F. Bleiler
+  type: column
+- title: Book Notes
+  author: Jonathan White
+  type: column
+- title: TZ Tech
+  author: Robert Edelstein and Stefan Dziemianowicz
+  type: column
+- title: Letters
+  type: letters
+- title: Illuminations
+  type: column
+- title: TZ Video
+  type: column
+- title: Screen
+  type: column

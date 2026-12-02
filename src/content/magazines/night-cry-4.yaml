@@ -1,20 +1,14 @@
 title: 'Night Cry #4'
 magazine: Night Cry
+kind: issue
+number: 4
+volume_number: Vol. 1, No. 4
 cover_date: '1985'
 order: 65
 publisher: TZ Publications, Inc.
 editor: Alan Rodgers
-kind: issue
-description: 'Winter 1985 issue, Alan Rodgers''s first as editor and the first of seven consecutive J.K. Potter
-  covers; the last issue to carry reprints from the parent magazine. Numbered Vol. 1, No. 4. Fiction: "Bargain Cinema"
-  by Jay Sheckley; "A Thousand Paces Along the Via Dolorosa" by Robert Silverberg; "My Old Man" by George Alec Effinger;
-  "The Dog That Ate the Baby" by Peter A. Bobley; "Heimlich''s Curse" by Evan Eisenberg; "Bunny Didn''t Tell Us"
-  by David J. Schow; "The Long Ride" by John Skipp; "Occupational Hazard" by G.L. Raisor; "Monarch of the Glen"
-  by Jon Wynne-Tyson; "Arcade" by Thomas Wylde; "Adam and Eve and Pinch Me" by A.E. Coppard; "An Exciting New Technology
-  Comes to Pickerington, Ohio" by Linda Haught; "Midtown Bodies" by John Robert Bensink; "Going Native" by Andrew
-  Weiner; "Scrap When Empty" by A.R. Morlan; "Bright Segment" by Theodore Sturgeon. Also: Introduction (Alan Rodgers);
-  Profile: A. E. Coppard (Thomas E. Sanders/Nippawanock); An Appreciation: Theodore Sturgeon (Samuel R. Delany);
-  Poem: A Haunted House (Susan Sheppard).'
+description: Winter 1985 issue, Alan Rodgers's first as editor and the first of seven consecutive J.K. Potter covers; the
+  last issue to carry reprints from the parent magazine.
 research_confidence: high
 sources:
 - title: 'SFE: Night Cry'
@@ -23,7 +17,68 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2018/05/night-cry-magazine-covers.html
 - title: 'Locus Index checklist: Night Cry'
   url: https://www.locusmag.com/index/chklst/mg0663.htm
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Bargain Cinema
+  author: Jay Sheckley
+  type: fiction
+- title: A Thousand Paces Along the Via Dolorosa
+  author: Robert Silverberg
+  type: fiction
+- title: My Old Man
+  author: George Alec Effinger
+  type: fiction
+- title: The Dog That Ate the Baby
+  author: Peter A. Bobley
+  type: fiction
+- title: Heimlich's Curse
+  author: Evan Eisenberg
+  type: fiction
+- title: Bunny Didn't Tell Us
+  author: David J. Schow
+  type: fiction
+- title: The Long Ride
+  author: John Skipp
+  type: fiction
+- title: Occupational Hazard
+  author: G.L. Raisor
+  type: fiction
+- title: Monarch of the Glen
+  author: Jon Wynne-Tyson
+  type: fiction
+- title: Arcade
+  author: Thomas Wylde
+  type: fiction
+- title: Adam and Eve and Pinch Me
+  author: A.E. Coppard
+  type: fiction
+- title: An Exciting New Technology Comes to Pickerington, Ohio
+  author: Linda Haught
+  type: fiction
+- title: Midtown Bodies
+  author: John Robert Bensink
+  type: fiction
+- title: Going Native
+  author: Andrew Weiner
+  type: fiction
+- title: Scrap When Empty
+  author: A.R. Morlan
+  type: fiction
+- title: Bright Segment
+  author: Theodore Sturgeon
+  type: fiction
+- title: Introduction
+  author: Alan Rodgers
+  type: editorial
+- title: 'Profile: A. E. Coppard'
+  author: Thomas E. Sanders/Nippawanock
+  type: article
+- title: 'An Appreciation: Theodore Sturgeon'
+  author: Samuel R. Delany
+  type: article
+- title: 'Poem: A Haunted House'
+  author: Susan Sheppard
+  type: poem

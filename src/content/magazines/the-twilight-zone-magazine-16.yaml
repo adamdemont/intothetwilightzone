@@ -1,14 +1,16 @@
 title: 'The Twilight Zone Magazine, #16'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 16
+volume_number: Vol. 2, No. 4
 cover_date: Jul 1982
 order: 16
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: David White
-description: July 1982 issue with Stephen King's film essay 'Digging The Boogens', an interview with Robertson
-  Davies alongside his story 'Offer of Immortality', and fiction by Robert Silverberg, Joe R. Lansdale
-  ('Chompers'), Lewis Shiner and Joan Aiken. It ran part sixteen of Zicree's guide and Serling's teleplay
-  'A Hundred Yards Over the Rim'.
+description: July 1982 issue with Stephen King's film essay 'Digging The Boogens', an interview with Robertson Davies alongside
+  his story 'Offer of Immortality', and fiction by Robert Silverberg, Joe R. Lansdale ('Chompers'), Lewis Shiner and Joan
+  Aiken. It ran part sixteen of Zicree's guide and Serling's teleplay 'A Hundred Yards Over the Rim'.
 episodes:
 - 1959/a-hundred-yards-over-the-rim
 links:
@@ -22,5 +24,68 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 16'
   url: https://twilightzonevortex.blogspot.com/2019/10/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: Market report . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Screen ("Digging The Boogens")'
+  type: column
+  author: Stephen King
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Music'
+  type: column
+  author: Jack Sullivan
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Interview: Robertson Davies'
+  type: interview
+  author: Terence M. Green
+- title: Offer of Immortality
+  type: fiction
+  author: Robertson Davies
+- title: A Glimpse of Ghostly Britain
+  type: article
+  author: Stephen DiLauro and Don Hamerman
+- title: Tommy and the Talking Dog
+  type: fiction
+  author: Lewis Shiner
+- title: Chompers
+  type: fiction
+  author: Joe R. Lansdale
+- title: On Location with The Last Horror Film
+  type: article
+  author: Steve Swires
+- title: 'TZ Screen Preview: The Thing'
+  type: preview
+  author: Robert Martin
+- title: Not Our Brother
+  type: fiction
+  author: Robert Silverberg
+- title: Why the Traveling Salesman from Aldebaran Doesn't Stop in Omaha Anymore
+  type: fiction
+  author: Hal Goodman
+- title: 3 Journeys Into Nightmare
+  type: other
+- title: Picnic Area
+  type: fiction
+  author: Joan Aiken
+- title: A Trip to New York
+  type: fiction
+  author: Nina Downey
+- title: Food, Gas, Lodging
+  type: fiction
+  author: Craig W. Anderson
+- title: 'Show-By-Show Guide: TV''s Twilight Zone: Part Sixteen'
+  type: guide
+  author: Marc Scott Zicree
+- title: A Hundred Yards Over the Rim
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/a-hundred-yards-over-the-rim
+- title: 'Looking Ahead: In the August TZ . . .'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2019/10/reading-rod-serlings-twilight-zone.html

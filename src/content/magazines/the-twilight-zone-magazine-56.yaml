@@ -1,33 +1,82 @@
 title: 'The Twilight Zone Magazine, #56'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 56
+volume_number: Vol. 8, No. 4
 cover_date: Oct 1988
 order: 56
 publisher: TZ Publications, Inc.
-cover_artist: Richard Newton
 editor: Tappan King
+cover_artist: Richard Newton
+description: October 1988 issue, edited by Tappan King. No teleplay listed. Schow serial continues next issue. The catalogue
+  notes that the cover art "first appeared on Cat in a Cradle, published by Zebra Books".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60204
 sources:
 - title: 'FantLab (Russian science fiction catalogue): edition record for the October 1988 issue'
   url: https://fantlab.ru/edition518115
-  note: 'Read 2026-11-24 for the cover credit: "Cover art by Richard Newton; interior art by Brad Hamann, Scott Hunt" (edition description, Vol 8, No 4).'
+  note: 'Read 2026-11-24 for the cover credit: "Cover art by Richard Newton; interior art by Brad Hamann, Scott Hunt" (edition
+    description, Vol 8, No 4).'
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-october-1988-60204.html
   note: Read 2026-11-24 for the cover credit.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'October 1988 issue, edited by Tappan King. Fiction: "The Falling Man, Part I" by David J. Schow; "Animals"
-  by Elizabeth Mitchell; "Memoirs of a Bottle Djinn" by Jane Yolen; "Floodgate" by Stanley Schmidt; "Dreams of Drowning
-  (TZ First)" by Wells Lord Hough; "The Name on the Book" by Richard Wilson; "Heart''s Desire" by James Killus.
-  Features: Inside The New Horror by Philip Nutman; TZ Interview: David Lynch, by James Verniere; Reader''s Survey
-  Results; Illuminations: Marina Sirtis piece by Robert Simpson. Regular columns: Editor''s Notes (Tappan King);
-  Books (Edward Bryant); Video - Confessions of a Video Junkie (David W. Dow); Screen (Gahan Wilson); In the Twilight
-  Zone; Letters; TZ Screening Room. Vol. 8 No. 4. No teleplay listed. Schow serial continues next issue. The catalogue
-  notes that the cover art "first appeared on Cat in a Cradle, published by Zebra Books".'
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Falling Man, Part I
+  author: David J. Schow
+  type: fiction
+- title: Animals
+  author: Elizabeth Mitchell
+  type: fiction
+- title: Memoirs of a Bottle Djinn
+  author: Jane Yolen
+  type: fiction
+- title: Floodgate
+  author: Stanley Schmidt
+  type: fiction
+- title: Dreams of Drowning (TZ First)
+  author: Wells Lord Hough
+  type: fiction
+- title: The Name on the Book
+  author: Richard Wilson
+  type: fiction
+- title: Heart's Desire
+  author: James Killus
+  type: fiction
+- title: Inside The New Horror
+  author: Philip Nutman
+  type: article
+- title: 'TZ Interview: David Lynch'
+  author: James Verniere
+  type: interview
+- title: Reader's Survey Results
+  type: article
+- title: 'Illuminations: Marina Sirtis piece'
+  author: Robert Simpson
+  type: article
+- title: Editor's Notes
+  author: Tappan King
+  type: column
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Video - Confessions of a Video Junkie
+  author: David W. Dow
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: In the Twilight Zone
+  type: column
+- title: Letters
+  type: letters
+- title: TZ Screening Room
+  type: column
