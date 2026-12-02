@@ -1,32 +1,107 @@
 title: 'The Twilight Zone # 27'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1968-12
+on_sale: '1968-09-24'
 order: 31
 creators:
+- George Wilson (cover)
 - Leo Dorfman (writer)
 - George Evans (pencils, inks)
-- Joe Certa (pencils, inks)
-- Art Saaf (pencils, inks)
 - Reed Crandall (inks)
 - Frank Frazetta (inks)
 - Ben Oda (letters)
+- Joe Certa (pencils, inks)
+- Art Saaf (pencils, inks)
 - Jon D'Agostino (letters)
-cover_date: 1968-12
+- Gaylord DuBois (writer)
+- Rex Maxon (pencils, inks)
+description: 'Issue 27 of Gold Key''s licensed Twilight Zone anthology comic (December 1968). Stories: "The Ring" (George
+  Evans); "Unidentified Aircraft" (Art Saaf); "The Scrapfaggot Witch" (Art Saaf); "The Collector" (George Evans, inked by
+  Frank Frazetta).'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  note: 'Reprinted from The Twilight Zone #01-860-210 (Dell, 1962 series).'
+- title: The Ring
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - George Evans (pencils, inks)
+  - Reed Crandall (inks)
+  - Frank Frazetta (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #01-860-210 (Dell, 1962 series).'
+- title: The House of Evil
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'Hit Comics #131 (BSV - Williams, 1966 series)'
+  - 'Dr. Spektor Presents Spine-Tingling Tales #1 (Western, 1975 series)'
+- title: Unidentified Aircraft
+  kind: comic story
+  pages: 2
+  credits:
+  - Art Saaf (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #5 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #229 (Bastei Verlag, 1978 series)'
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: Reader's Page Airplanes
+  kind: illustration
+  pages: 1
+- title: Jokes on You
+  kind: text article
+  pages: 1
+- title: The Scrapfaggot Witch
+  kind: comic story
+  pages: 2
+  credits:
+  - Art Saaf (pencils, inks)
+  - Jon D'Agostino (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #8 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #227 (Bastei Verlag, 1978 series)'
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: The Collector
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - George Evans (pencils)
+  - Frank Frazetta (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #01-860-210 (Dell, 1962 series).'
+- title: '[Cat on Canvas]'
+  kind: comic story
+  pages: 0.5
+- title: '[Sure Shot Fish Lure]'
+  kind: comic story
+  pages: 0.5
+- title: Dinosauria Pteranodon
+  kind: text article
+  pages: 1
+  credits:
+  - Gaylord DuBois (writer)
+  - Rex Maxon (pencils, inks)
+contents_source: https://www.comics.org/issue/22391/
 ids:
-  amazon_asin: B0C2DFG3X9
-links:
-  info: https://www.comics.org/issue/22391/
+  gcd: '22391'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=22391
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #27'
+  url: https://www.comics.org/issue/22391/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 27 of Gold Key''s licensed Twilight Zone anthology comic (December 1968). Stories: "The Ring"
-  (George Evans); "Unidentified Aircraft" (Art Saaf); "The Scrapfaggot Witch" (Art Saaf); "The Collector" (George
-  Evans, inked by Frank Frazetta).'

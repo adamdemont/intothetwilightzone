@@ -1,30 +1,81 @@
 title: 'The Twilight Zone # 8'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1964-08
+on_sale: '1964-05-14'
 order: 12
 creators:
 - Dick Wood (writer)
-- Paul S. Newman (writer)
 - Fred Fredericks (pencils, inks, letters)
 - Mel Crawford (pencils, inks)
+- Ben Oda (letters)
+- Paul S. Newman (writer)
 - Dick Rockwell (pencils, inks)
 - Ray Bailey (pencils, inks)
-- Ben Oda (letters)
-cover_date: 1964-08
+description: 'Issue 8 of Gold Key''s licensed Twilight Zone anthology comic (August 1964). Stories: "Hamilton''s Creature"
+  (Fred Fredericks); "The Night Stalker of Paris" (Mel Crawford); "Iron Man #1" (Dick Rockwell).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+- title: 'Astronomy, Number 9: Earth''s Neighbors'
+  kind: comic story
+  pages: 1
+- title: Hamilton's Creature
+  kind: comic story
+  pages: 14
+  credits:
+  - Dick Wood (writer)
+  - Fred Fredericks (pencils, inks, letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #58 (Bastei Verlag, 1974 series)'
+- title: Raptures of the Deep
+  kind: text story
+  pages: 1
+  reprinted_in:
+  - 'Golden Comics Digest #5 (Western, 1969 series)'
+- title: The Night Striker of Paris
+  kind: comic story
+  pages: 4
+  credits:
+  - Dick Wood (writer)
+  - Mel Crawford (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #57 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #180 (Bastei Verlag, 1978 series)'
+  - 'Hiper #2 (Editora Brasil-América [EBAL], 1971 series)'
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: Iron Man No. 1
+  kind: comic story
+  pages: 13
+  credits:
+  - Paul S. Newman (writer)
+  - Dick Rockwell (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #57 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: 'Domestic Animals, Number 13: The Bulldog'
+  kind: comic story
+  pages: 1
+  credits:
+  - Ray Bailey (pencils, inks)
+- title: Twilight Zone Pin-Up
+  kind: illustration
+  pages: 1
+contents_source: https://www.comics.org/issue/18558/
 ids:
-  amazon_asin: B006L7YPKW
-links:
-  info: https://www.comics.org/issue/18558/
+  gcd: '18558'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=18558
-  note: 'Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence). Credits the index marks as uncertain, left off the list: George Wilson (cover).'
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #8'
+  url: https://www.comics.org/issue/18558/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 8 of Gold Key''s licensed Twilight Zone anthology comic (August 1964). Stories: "Hamilton''s
-  Creature" (Fred Fredericks); "The Night Stalker of Paris" (Mel Crawford); "Iron Man #1" (Dick Rockwell).'

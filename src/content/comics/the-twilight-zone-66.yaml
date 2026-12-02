@@ -1,31 +1,66 @@
 title: 'The Twilight Zone # 66'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1975-09
 order: 70
 creators:
-- Freff (writer)
+- Amador Garcia (cover, pencils, inks)
 - Frank Bolle (pencils, inks)
+- Freff (writer)
 - Jose Delbo (pencils, inks)
-- Amador Garcia (pencils, inks, cover)
 - Ricardo Villamonte (pencils, inks)
-cover_date: 1975-09
+description: 'Issue 66 of Gold Key''s licensed Twilight Zone anthology comic (September 1975), with a painted cover by Amador
+  Garcia. Stories: "Photographic Memory" (Frank Bolle); "Perchance To Dream" (Freff and Jose Delbo); "The Inheritors" (Amador
+  Garcia); "Thar''s Gold In Them Thar Hills" (Ricardo Villamonte).'
+price: $0.25
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Amador Garcia (cover)
+- title: The Photographic Memory
+  kind: comic story
+  pages: 8
+  credits:
+  - Frank Bolle (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #87 (Bastei Verlag, 1974 series)'
+- title: Perchance to Dream
+  kind: comic story
+  pages: 5
+  credits:
+  - Freff (writer)
+  - Jose Delbo (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #91 (Bastei Verlag, 1974 series)'
+- title: The Inheritors
+  kind: comic story
+  pages: 6
+  credits:
+  - Amador Garcia (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #88 (Bastei Verlag, 1974 series)'
+- title: There's Gold in Them Thar Hills
+  kind: comic story
+  pages: 6
+  credits:
+  - Ricardo Villamonte (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #89 (Bastei Verlag, 1974 series)'
+contents_source: https://www.comics.org/issue/28992/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B0CGY2HWX8
-links:
-  info: https://www.comics.org/issue/28992/
+  gcd: '28992'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=28992
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #66 [Gold Key]'
+  url: https://www.comics.org/issue/28992/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 66 of Gold Key''s licensed Twilight Zone anthology comic (September 1975), with a painted cover
-  by Amador Garcia. Stories: "Photographic Memory" (Frank Bolle); "Perchance To Dream" (Freff and Jose Delbo); "The
-  Inheritors" (Amador Garcia); "Thar''s Gold In Them Thar Hills" (Ricardo Villamonte).'

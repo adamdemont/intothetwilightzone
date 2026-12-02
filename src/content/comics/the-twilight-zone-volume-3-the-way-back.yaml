@@ -1,20 +1,28 @@
 title: 'The Twilight Zone Volume 3: The Way Back'
 series_name: The Twilight Zone (Dynamite, 2014 series)
 publisher: Dynamite Entertainment
-cover_date: '2015-03'
+cover_date: 2015-03
+on_sale: '2015-03-25'
+kind: collection
 creators:
 - J. Michael Straczynski (writer)
 - Guiu Vilanova (artist)
 - Francesco Francavilla (cover)
-kind: collection
-description: 'Trade paperback collecting issues #9-12, the closing arc in which investigator Ben Chambers
-  is sent back to the night of a murder he is trying to solve.'
+description: 'Trade paperback collecting issues #9-12, the closing arc in which investigator Ben Chambers is sent back to
+  the night of a murder he is trying to solve.'
+price: $15.99
 isbn: '9781606905852'
+ids:
+  gcd: '1334681'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Dynamite Entertainment, 2014 series) #3 - The Way Back'
+  url: https://www.comics.org/issue/1334681/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: MIT Press Bookstore listing
   url: https://mitpressbookstore.mit.edu/book/9781606905852
 - title: 'Comic Previews: Twilight Zone TP series'
   url: https://comicpreviews.com/series/twilight-zone-tp-2025
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

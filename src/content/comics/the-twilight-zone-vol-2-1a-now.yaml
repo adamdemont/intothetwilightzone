@@ -1,23 +1,47 @@
 title: 'The Twilight Zone Vol 2 #1A (Now)'
 series_name: The Twilight Zone
 publisher: Now Comics
+cover_date: 1991-11
 order: 97
-cover_date: '1991-11'
 creators:
+- Eddy Newell (cover, pencils)
 - Bruce Jones (writer)
-- Eddy Newell (artist, cover)
-- John Stangeland (artist)
+- John Stangeland (inks)
+- Joe Allen (letters)
+- Joan Weis (writer)
 description: 'Stories: "The Big Dry"; direct market edition.'
+price: $1.95; C$2.50
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Eddy Newell (cover)
+- title: The Big Dry
+  kind: comic story
+  pages: 22
+  credits:
+  - Bruce Jones (writer)
+  - Eddy Newell (pencils)
+  - John Stangeland (inks)
+  - Joe Allen (letters)
+- title: '[no title indexed]'
+  kind: letters page
+  pages: 2
+  credits:
+  - Joan Weis (writer)
+contents_source: https://www.comics.org/issue/333768/
+variants:
+- Newsstand edition
 ids:
-  amazon_asin: B07PJ4NGN1
-links:
-  info: https://www.comics.org/issue/333768/
+  gcd: '333768'
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Now, 1991 series) #1 [Direct]'
+  url: https://www.comics.org/issue/333768/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Mycomicshop: Twilight Zone (1991 Now 2nd Series)'
-  url: https://mycomicshop.com/search?TID=159721
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 2)'
-  url: https://atomicavenue.com/atomic/series/19811/1/Twilight-Zone-The-Vol-2
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

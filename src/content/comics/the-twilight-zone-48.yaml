@@ -1,31 +1,81 @@
 title: 'The Twilight Zone # 48'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 52
 cover_date: 1973-03
+order: 52
+creators:
+- George Wilson (cover)
+- Luis Dominguez (pencils, inks)
+- Joe Certa (pencils, inks)
+- Gaspar Saladino (letters)
+- Stanley Pitt (pencils)
+- Reginald Pitt (inks)
+description: 'Issue 48 of Gold Key''s licensed Twilight Zone anthology comic (March 1973). Stories: "Nightmare in Miniature"
+  (art Luis Dominguez); "Fiery Death" (art Joe Certa (1 page)); "The Numbers Game" (art Luis Dominguez); "The Killer Light"
+  (art Joe Certa; letters Gaspar Saladino); "Perfect Partners" (pencils Stanley Pitt; inks Reginald Pitt). Cover: George
+  Wilson (painted). New material; all five stories were later reprinted in #86 (Aug 1978). Cover story ''The Killer Light!''.
+  Australian artists Stanley and Reginald Pitt on ''Perfect Partners''.'
+price: $0.15
+pages: 36
+contents:
+- title: 'Cover: The Killer Light!'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Nightmare in Miniature
+  kind: comic story
+  pages: 8
+  credits:
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #231 (Bastei Verlag, 1974 series)'
+  - 'The Twilight Zone #86 (Western, 1962 series)'
+- title: Fiery Death
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #86 (Western, 1962 series)'
+- title: The Numbers Game
+  kind: comic story
+  pages: 4
+  credits:
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #230 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #253 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #86 (Western, 1962 series)'
+- title: The Killer Light
+  kind: comic story
+  pages: 6
+  credits:
+  - Joe Certa (pencils, inks)
+  - Gaspar Saladino (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #233 (Bastei Verlag, 1974 series)'
+  - 'The Twilight Zone #86 (Western, 1962 series)'
+- title: Perfect Partners
+  kind: comic story
+  pages: 6
+  credits:
+  - Stanley Pitt (pencils)
+  - Reginald Pitt (inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #247 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #381 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #86 (Western, 1962 series)'
+contents_source: https://www.comics.org/issue/26015/
 ids:
-  amazon_asin: B00NG23II0
-links:
-  info: https://www.comics.org/issue/26015/
+  gcd: '26015'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #48'
+  url: https://www.comics.org/issue/26015/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Heritage Auctions comic issue index: Twilight Zone'
-  url: https://comics.ha.com/comic-issue-index/?id=1541
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #48'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=26015
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 48 of Gold Key''s licensed Twilight Zone anthology comic (March 1973). Stories: "Nightmare in
-  Miniature" (art Luis Dominguez); "Fiery Death" (art Joe Certa (1 page)); "The Numbers Game" (art Luis Dominguez);
-  "The Killer Light" (art Joe Certa; letters Gaspar Saladino); "Perfect Partners" (pencils Stanley Pitt; inks Reginald
-  Pitt). Cover: George Wilson (painted). New material; all five stories were later reprinted in #86 (Aug 1978).
-  Cover story ''The Killer Light!''. Australian artists Stanley and Reginald Pitt on ''Perfect Partners''.'
-creators:
-- Gaspar Saladino
-- George Wilson (cover)
-- Joe Certa
-- Luis Dominguez
-- Reginald Pitt
-- Stanley Pitt

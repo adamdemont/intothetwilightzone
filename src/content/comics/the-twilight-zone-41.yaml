@@ -1,33 +1,80 @@
 title: 'The Twilight Zone # 41'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 45
 cover_date: 1972-01
+order: 45
+creators:
+- George Wilson (cover)
+- Dan Spiegle (pencils, inks)
+- Bill Spicer (letters)
+- Len Wein (writer)
+- Jack Sparling (pencils, inks)
+- Frank Bolle (pencils, inks)
+- Win Mortimer (pencils, inks)
+- John Celardo (pencils, inks)
+description: 'Issue 41 of Gold Key''s licensed Twilight Zone anthology comic (January 1972). Stories: "Guilt Has a Thousand
+  Eyes" (art Dan Spiegle; letters Bill Spicer); "Harbinger of Death" (text page); "A Matter of Time" (script Len Wein; art
+  Jack Sparling); "The Chimpanzee" (art Frank Bolle); "The Magic Herb" (art Win Mortimer); "Long Laugh the King!" (art John
+  Celardo). Cover: George Wilson (painted). All new. ''Long Laugh the King!'' (cover story) was later reprinted in Dan Curtis
+  Giveaways: The Twilight Zone #3 (1974).'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Guilt Has a Thousand Eyes
+  kind: comic story
+  pages: 6
+  credits:
+  - Dan Spiegle (pencils, inks)
+  - Bill Spicer (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #56 (Bastei Verlag, 1974 series)'
+- title: Harbinger of Death
+  kind: text story
+  pages: 1
+- title: A Matter of Time
+  kind: comic story
+  pages: 6
+  credits:
+  - Len Wein (writer)
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #56 (Bastei Verlag, 1974 series)'
+- title: The Chimpanzee
+  kind: comic story
+  pages: 1
+  credits:
+  - Frank Bolle (pencils, inks)
+- title: The Magic Herb
+  kind: comic story
+  pages: 4
+  credits:
+  - Win Mortimer (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #52 (Bastei Verlag, 1974 series)'
+- title: Long Laugh the King!
+  kind: comic story
+  pages: 8
+  credits:
+  - John Celardo (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #56 (Bastei Verlag, 1974 series)'
+  - 'Geister Geschichten #58 (Bastei Verlag, 1980 series)'
+  - 'Dan Curtis Giveaways The Twilight Zone #3 (Western, 1974 series)'
+contents_source: https://www.comics.org/issue/24791/
 ids:
-  amazon_asin: B0C34FG555
-links:
-  info: https://www.comics.org/issue/24791/
+  gcd: '24791'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #41'
+  url: https://www.comics.org/issue/24791/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 1)'
-  url: https://atomicavenue.com/atomic/series/794/1/The-Twilight-Zone-Vol-1
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #41'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=24791
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 41 of Gold Key''s licensed Twilight Zone anthology comic (January 1972). Stories: "Guilt Has
-  a Thousand Eyes" (art Dan Spiegle; letters Bill Spicer); "Harbinger of Death" (text page); "A Matter of Time"
-  (script Len Wein; art Jack Sparling); "The Chimpanzee" (art Frank Bolle); "The Magic Herb" (art Win Mortimer);
-  "Long Laugh the King!" (art John Celardo). Cover: George Wilson (painted). All new. ''Long Laugh the King!'' (cover
-  story) was later reprinted in Dan Curtis Giveaways: The Twilight Zone #3 (1974).'
-creators:
-- Bill Spicer
-- Dan Spiegle
-- Frank Bolle
-- George Wilson (cover)
-- Jack Sparling
-- John Celardo
-- Len Wein
-- Win Mortimer

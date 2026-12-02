@@ -1,19 +1,45 @@
 title: 'The Twilight Zone #7 (IDW, 2025)'
 series_name: The Twilight Zone (IDW, 2025 series)
 publisher: IDW Publishing
-cover_date: '2026-06'
-creators:
-- Tony Fleecs (writer)
-- Andy Price (artist, cover)
+cover_date: 2026-06
+on_sale: '2026-06-03'
 kind: issue
-description: A lonely taxidermist wishes for a companion who will not be repelled by his hobby, and the
-  Twilight Zone obliges. Part of IDW's black-and-white anthology series of stand-alone stories, each by
-  a different creative team.
+creators:
+- Andy Price (cover, pencils)
+- Tony Fleecs (writer, letters)
+- Maria Keane (pencils)
+description: A lonely taxidermist wishes for a companion who will not be repelled by his hobby, and the Twilight Zone obliges.
+  Part of IDW's black-and-white anthology series of stand-alone stories, each by a different creative team.
+price: $4.99
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Andy Price (cover)
+- title: The Taxidermist
+  kind: comic story
+  pages: 22
+  credits:
+  - Tony Fleecs (writer, letters)
+  - Andy Price (pencils)
+  - Maria Keane (pencils)
+- title: '[Cover Gallery]'
+  kind: illustration
+  pages: 3
+contents_source: https://www.comics.org/issue/2839275/
+variants:
+- Cover B by Juni Ba (connecting cover)
+ids:
+  gcd: '2839275'
 research_confidence: medium
 sources:
-- title: 'Atomic Avenue: The Twilight Zone (5th Series), IDW'
-  url: https://atomicavenue.com/atomic/series/90708/1/The-Twilight-Zone-5th-Series
+- title: 'Grand Comics Database: Twilight Zone (IDW, 2025 series) #7 [Cover A - Andy Price]'
+  url: https://www.comics.org/issue/2839275/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Sanctuary forum thread: The Twilight Zone #1-6 (IDW, release notes and solicitations)'
   url: https://forum.sanctuary.fr/t/the-twilight-zone-1-6-collectif/197474
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

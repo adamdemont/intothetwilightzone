@@ -1,30 +1,65 @@
 title: 'The Twilight Zone # 56'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1974-05
 order: 60
 creators:
-- Adolpho Buylla (pencils, inks)
-- John Celardo (pencils, inks)
-- Luis Dominguez (pencils, inks)
 - George Wilson (cover)
-cover_date: 1974-05
+- Arnold Drake (writer)
+- Adolfo Buylla (pencils, inks)
+- John Celardo (pencils, inks)
+- Paul S. Newman (writer)
+- Luis Dominguez (pencils, inks)
+- John Warner (writer)
+description: 'Issue 56 of Gold Key''s licensed Twilight Zone anthology comic (May 1974). Stories: "The Vandals" (Adolfo
+  Buylla); "The Sorceror''s Apprentice" (John Celardo); "A Taste of Immortality" (Luis Dominguez); "The Night of the Ravens"
+  (Adolfo Buylla).'
+price: $0.20
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: The Vandals
+  kind: comic story
+  pages: 8
+  credits:
+  - Arnold Drake (writer)
+  - Adolfo Buylla (pencils, inks)
+- title: The Sorcerer's Apprentice
+  kind: comic story
+  pages: 4
+  credits:
+  - John Celardo (pencils, inks)
+- title: A Taste of Immortality
+  kind: comic story
+  pages: 6
+  credits:
+  - Paul S. Newman (writer)
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #142 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #289 (Bastei Verlag, 1978 series)'
+- title: The Night of the Ravens
+  kind: comic story
+  pages: 7
+  credits:
+  - John Warner (writer)
+  - Adolfo Buylla (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #144 (Bastei Verlag, 1974 series)'
+contents_source: https://www.comics.org/issue/27385/
 ids:
-  amazon_asin: B0C34HLPK2
-links:
-  info: https://www.comics.org/issue/27385/
+  gcd: '27385'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=27385
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #56 [Gold Key]'
+  url: https://www.comics.org/issue/27385/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 56 of Gold Key''s licensed Twilight Zone anthology comic (May 1974). Stories: "The Vandals"
-  (Adolpho Buylla); "The Sorceror''s Apprentice" (John Celardo); "A Taste of Immortality" (Luis Dominguez); "The
-  Night of the Ravens" (Adolpho Buylla).'

@@ -1,29 +1,55 @@
 title: 'The Twilight Zone # 64'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1975-07
 order: 68
 creators:
 - Jack Sparling (pencils, inks)
-- Ricardo Villamonte (pencils, inks)
 - Esphid Mahilum (letters)
-cover_date: 1975-07
+- Ricardo Villamonte (pencils, inks)
+description: 'Issue 64 of Gold Key''s licensed Twilight Zone anthology comic (July 1975). Stories: "The Weather Picture"
+  (Jack Sparling); "An Object of Fear" (Jack Sparling); "The Graffiti Wants You"; "Raise The Dead" (Ricardo Villamonte).'
+price: $0.25
+pages: 36
+contents:
+- title: 'Cover: The Graffiti Wants You!'
+  kind: cover
+  pages: 1
+- title: The Weather Picture
+  kind: comic story
+  pages: 7
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: An Object of Fear
+  kind: comic story
+  pages: 6
+  credits:
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #156 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #298 (Bastei Verlag, 1978 series)'
+- title: The Graffiti Wants You!
+  kind: comic story
+  pages: 5
+  credits:
+  - Esphid Mahilum (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #148 (Bastei Verlag, 1974 series)'
+- title: Raise the Dead
+  kind: comic story
+  pages: 7
+  credits:
+  - Ricardo Villamonte (pencils, inks)
+contents_source: https://www.comics.org/issue/28766/
 ids:
-  amazon_asin: B003J44V8G
-links:
-  info: https://www.comics.org/issue/28766/
+  gcd: '28766'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=28766
-  note: 'Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence). Credits the index marks as uncertain, left off the list: Frank Redondo (pencils, inks).'
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #64 [Gold Key]'
+  url: https://www.comics.org/issue/28766/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 64 of Gold Key''s licensed Twilight Zone anthology comic (July 1975). Stories: "The Weather
-  Picture" (Jack Sparling); "An Object of Fear" (Jack Sparling); "The Graffiti Wants You"; "Raise The Dead" (Ricardo
-  Villamonte).'

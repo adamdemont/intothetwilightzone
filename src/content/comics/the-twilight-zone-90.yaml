@@ -1,30 +1,66 @@
 title: 'The Twilight Zone # 90'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 94
 cover_date: 1979-04
+on_sale: '1979-02-22'
+order: 94
+creators:
+- George Wilson (cover)
+- Gary Poole (writer)
+- Frank Bolle (pencils, inks)
+- Win Mortimer (pencils, inks)
+description: 'Issue 90 of Gold Key''s licensed Twilight Zone anthology comic (April 1979). Stories: "Horror Movie" (script
+  Gary Poole; art Frank Bolle); "Falcon''s Curse" (art unidentified (possibly same artist as #84)); "A Loss of Face" (art
+  Win Mortimer); "Braddley Manor" (art Mike Roy (?)). Cover: George Wilson (painted). Four stories; GCD records no reprint
+  links, suggesting new material. ''Horror Movie'' is the cover story.'
+price: $0.40
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Horror Movie
+  kind: comic story
+  pages: 6
+  credits:
+  - Gary Poole (writer)
+  - Frank Bolle (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #319 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #402 (Bastei Verlag, 1978 series)'
+- title: Falcon's Curse
+  kind: comic story
+  pages: 6
+  reprinted_in:
+  - 'Gespenster Geschichten #463 (Bastei Verlag, 1974 series)'
+- title: A Loss of Face
+  kind: comic story
+  pages: 5
+  credits:
+  - Win Mortimer (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #325 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #360 (Bastei Verlag, 1978 series)'
+- title: Braddley Manor
+  kind: comic story
+  pages: 5
+  reprinted_in:
+  - 'Gespenster Geschichten #314 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #358 (Bastei Verlag, 1978 series)'
+contents_source: https://www.comics.org/issue/33276/
 ids:
-  amazon_asin: B003NYTHTK
-links:
-  info: https://www.comics.org/issue/33276/
+  gcd: '33276'
 research_confidence: medium
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #90'
+  url: https://www.comics.org/issue/33276/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Heritage Auctions comic issue index: Twilight Zone'
-  url: https://comics.ha.com/comic-issue-index/?id=1541
 - title: 'Comic Collector Live: Twilight Zone (1962) issues 74-92'
   url: https://www.comiccollectorlive.com/issues/comic-books/Twilight-Zone-1962/page-2/8ebd1f9c-ba05-48ed-9391-5442a75185e7?find=50
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #90'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=33276
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 90 of Gold Key''s licensed Twilight Zone anthology comic (April 1979). Stories: "Horror Movie"
-  (script Gary Poole; art Frank Bolle); "Falcon''s Curse" (art unidentified (possibly same artist as #84)); "A Loss
-  of Face" (art Win Mortimer); "Braddley Manor" (art Mike Roy (?)). Cover: George Wilson (painted). Four stories;
-  GCD records no reprint links, suggesting new material. ''Horror Movie'' is the cover story.'
-creators:
-- Frank Bolle
-- Gary Poole
-- George Wilson (cover)
-- Win Mortimer

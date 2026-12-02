@@ -12,14 +12,21 @@ creators:
 - Rex Maxon
 - Frank Frazetta
 - Reed Crandall
-description: A Mexican Spanish-language comic in Novaro's Domingos Alegres line, headed 'Dimensión Desconocida'.
-  It translates Twilight Zone comic stories from the US.
+description: A Mexican Spanish-language comic in Novaro's Domingos Alegres line, headed 'Dimensión Desconocida'. It translates
+  Twilight Zone comic stories from the US.
+pages: 36
 relevance: core
 categories:
 - reading/foreign-language
+ids:
+  gcd: '515933'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: Domingos Alegres (Editorial Novaro, 1954 series) #489'
+  url: https://www.comics.org/issue/515933/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Tebeosfera: Domingos Alegres (1954, SEA / Novaro) 489'
   url: https://tebeosfera.com/numeros/domingos_alegres_1954_sea_novaro_489.html
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true

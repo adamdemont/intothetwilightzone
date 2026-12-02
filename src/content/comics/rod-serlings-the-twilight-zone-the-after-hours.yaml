@@ -1,20 +1,72 @@
 title: 'Rod Serling''s The Twilight Zone: The After Hours'
 series_name: Rod Serling's The Twilight Zone
 publisher: Bloomsbury, Walker & Company
+cover_date: '2008'
+kind: graphic novel
 creators:
-- 'Rod Serling (story)'
-- 'Mark Kneece (writer)'
-- 'Rebekah Isaacs (artist)'
+- Rebekah Isaacs (cover, pencils, inks)
+- Anna Marlis Burgard (writer)
+- Mia Paluzzi (colors, letters)
+- Matthew Razzano (colors, letters)
+- Rod Serling (original story)
+- Mark Kneece (adaptation, writer)
+description: A graphic-novel adaptation of Rod Serling's teleplay for “The After Hours”, part of the 2008-2009 series of
+  officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each written by Mark Kneece and drawn
+  by a different artist, with the original script reprinted.
+price: $9.99
+pages: 76
+isbn: 978-0-8027-9717-9
+episodes:
+- 1959/the-after-hours
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Rebekah Isaacs (cover)
+- title: Introduction
+  kind: introduction
+  pages: 2
+  credits:
+  - Anna Marlis Burgard (writer)
+  - Rebekah Isaacs (pencils, inks)
+  - Mia Paluzzi (colors)
+  - Matthew Razzano (colors)
+- title: The After Hours
+  kind: comic story
+  pages: 65
+  credits:
+  - Rod Serling (original story)
+  - Mark Kneece (adaptation)
+  - Rebekah Isaacs (pencils, inks)
+  - Mia Paluzzi (colors, letters)
+  - Matthew Razzano (colors, letters)
+  episode: 1959/the-after-hours
+- title: Adapting Stories from Rod Serling's the Twilight Zone
+  kind: text article
+  pages: 2
+  credits:
+  - Mark Kneece (writer)
+contents_source: https://www.comics.org/issue/796701/
+variants:
+- Hardcover edition (ISBN 978-0-8027-9716-2, $16.99, 80 pages)
+ids:
+  gcd: '796701'
 sources:
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: The After Hours (Walker & Company, 2008 series)'
+  url: https://www.comics.org/issue/796701/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: The After Hours (Walker & Company, 2008 series) #[nn]'
+  url: https://www.comics.org/issue/1156168/
+  note: 'Read 2026-12-02: the other binding of this book, with its ISBN.'
 - title: 'Kirkus Reviews: The After Hours'
   url: https://www.kirkusreviews.com/book-reviews/mark-kneece/the-twilight-zone/
-  note: 'Read 2026-11-24: "adapted by Mark Kneece & illustrated by Rebekah Isaacs", Walker, Oct. 1, 2008, ISBN 978-0-8027-9716-2. ICv2 spells the name "Issacs"; Kirkus and ComicMix write Isaacs.'
+  note: 'Read 2026-11-24: "adapted by Mark Kneece & illustrated by Rebekah Isaacs", Walker, Oct. 1, 2008, ISBN 978-0-8027-9716-2.
+    ICv2 spells the name "Issacs"; Kirkus and ComicMix write Isaacs.'
 - title: 'ComicMix: review of the Twilight Zone graphic novels (29 December 2008)'
   url: https://comicmix.com/2008/12/29/review-twilight-zone-graphic-novels/
   note: 'Read 2026-11-24: names Rebekah Isaacs as the artist of The After Hours and Dove McHargue of Walking Distance.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: A graphic-novel adaptation of Rod Serling's teleplay for “The After Hours”, part of the 2008-2009 series
-  of officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each written by Mark Kneece
-  and drawn by a different artist, with the original script reprinted.
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

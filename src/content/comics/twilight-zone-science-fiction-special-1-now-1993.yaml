@@ -1,20 +1,30 @@
 title: 'Twilight Zone Science Fiction Special #1 (Now, 1993)'
 series_name: Twilight Zone Science Fiction Special
 publisher: Now Comics
-cover_date: '1993-03'
-creators:
-- Antonio Seguro Cervera (writer)
-- Suly Velazquez (writer)
-- Luis Bermejo Rojo (artist)
-- Sandra Chang (cover)
+cover_date: 1993-03
 kind: special
-description: A double-sized 48-page Now Comics special built around the story "The Final Firearm" by a
-  Spanish creative team. It came polybagged with a Twilight Zone hologram button, and also sold unbagged.
+creators:
+- Sandra Chang (cover)
+description: A double-sized 48-page Now Comics special built around the story "The Final Firearm" by a Spanish creative
+  team. It came polybagged with a Twilight Zone hologram button, and also sold unbagged.
+price: $3.50; C$4.50
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Sandra Chang (cover)
+contents_source: https://www.comics.org/issue/704997/
+variants:
+- Newsstand edition
+ids:
+  gcd: '704997'
 research_confidence: high
 sources:
-- title: 'Mycomicshop: Twilight Zone Science Fiction Special (1993)'
-  url: https://mycomicshop.com/search?TID=385451
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 2)'
-  url: https://atomicavenue.com/atomic/series/19811/1/Twilight-Zone-The-Vol-2
-last_verified: '2026-11-19'
+- title: 'Grand Comics Database: The Twilight Zone Science Fiction Special (Now, 1993 series) #1 [Direct]'
+  url: https://www.comics.org/issue/704997/
+  note: 'Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out. Credited
+    here before but not confirmed by the GCD today, so left off: Antonio Seguro Cervera, Suly Velazquez, Luis Bermejo Rojo.'
+last_verified: '2026-12-02'
 locked: true

@@ -1,26 +1,48 @@
 title: 'The Twilight Zone The Shadow #1'
 series_name: The Twilight Zone / The Shadow
 publisher: Dynamite Entertainment
-order: 136
 cover_date: '2016'
-creators:
-- David Avallone (writer)
-- Dave Acosta (artist)
-- Francesco Francavilla (cover)
+on_sale: '2016-04-20'
+order: 136
 kind: issue
-description: Opening chapter of a four-issue crossover in which pulp vigilante The Shadow finds himself
-  in a reality where his heroic identity exists only as a role on a radio drama.
+creators:
+- Francesco Francavilla (cover)
+- David Avallone (writer)
+- Dave Acosta (pencils, inks)
+- Omi Remalante Jr. (colors)
+- Taylor Esposito (letters)
+description: Opening chapter of a four-issue crossover in which pulp vigilante The Shadow finds himself in a reality where
+  his heroic identity exists only as a role on a radio drama.
+price: $3.99
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Francesco Francavilla (cover)
+- title: Shadow of a Doubt
+  kind: comic story
+  pages: 20
+  credits:
+  - David Avallone (writer)
+  - Dave Acosta (pencils, inks)
+  - Omi Remalante Jr. (colors)
+  - Taylor Esposito (letters)
+contents_source: https://www.comics.org/issue/1559966/
 ids:
-  amazon_asin: B01D5KGK32
+  gcd: '1559966'
 links:
   info: https://www.dynamite.com/htmlfiles/viewProduct.html?PRO=C72513024651601011
 research_confidence: medium
 sources:
+- title: 'Grand Comics Database: Twilight Zone The Shadow (Dynamite Entertainment, 2016 series) #1'
+  url: https://www.comics.org/issue/1559966/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'ICv2 preview: Twilight Zone / The Shadow TP'
   url: https://icv2.com/articles/previews/view/35795/preview-twilight-zone-the-shadow-tp
-- title: 'Atomic Avenue: The Twilight Zone: The Shadow'
-  url: https://atomicavenue.com/atomic/series/51096/1/The-Twilight-Zone-The-Shadow
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

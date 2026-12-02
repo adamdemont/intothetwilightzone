@@ -1,35 +1,99 @@
 title: 'The Twilight Zone # 16'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1966-07
+on_sale: '1966-05-05'
 order: 20
 creators:
-- Dick Wood (writer)
-- Leo Dorfman (writer)
-- Paul S. Newman (writer)
-- Joe Certa (pencils, inks)
-- Joe Orlando (pencils, inks)
-- Angelo Torres (pencils, inks)
-- Jose Delbo (pencils, inks)
-- Frank Bolle (pencils, inks)
-- Ben Oda (letters)
 - George Wilson (cover)
-cover_date: 1966-07
+- Joe Certa (pencils, inks)
+- Dick Wood (writer)
+- Joe Orlando (pencils, inks)
+- Ben Oda (letters)
+- Angelo Torres (pencils, inks)
+- Leo Dorfman (writer)
+- Jose Delbo (pencils, inks)
+- Paul S. Newman (writer)
+- Frank Bolle (pencils, inks)
+description: 'Issue 16 of Gold Key''s licensed Twilight Zone anthology comic (July 1966), with a painted cover by George
+  Wilson. Stories: "Prophecy of Doom" (Joe Certa); "Nightmare for an Astronaut" (Joe Orlando); "The Ghost Gunner" (Angelo
+  Torres); "The Wisdom of the Beast" (Joe Certa); "The Perfect Criminal" (Jose Delbo); "When the Ball is Over" (Frank Bolle);
+  "The Warning" (Joe Certa).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'Mystery Comics Digest #15 (Western, 1972 series)'
+- title: The Prophecy of Doom
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: Nightmare for an Astronaut
+  kind: comic story
+  pages: 11
+  credits:
+  - Dick Wood (writer)
+  - Joe Orlando (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #15 (Western, 1972 series)'
+- title: The Ghost Gunner
+  kind: comic story
+  pages: 4
+  credits:
+  - Angelo Torres (pencils, inks)
+  - Ben Oda (letters)
+- title: The Wisdom of the Beast
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  - Ben Oda (letters)
+- title: Footprints in the Night
+  kind: text article
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Perfect Criminal
+  kind: comic story
+  pages: 5
+  credits:
+  - Leo Dorfman (writer)
+  - Jose Delbo (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: When the Ball Is Over
+  kind: comic story
+  pages: 8
+  credits:
+  - Paul S. Newman (writer)
+  - Frank Bolle (pencils, inks)
+  reprinted_in:
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: The Warning
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #90 (Bastei Verlag, 1974 series)'
+contents_source: https://www.comics.org/issue/20184/
 ids:
-  amazon_asin: B0BDBLPFPF
-links:
-  info: https://www.comics.org/issue/20184/
+  gcd: '20184'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=20184
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #16'
+  url: https://www.comics.org/issue/20184/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 16 of Gold Key''s licensed Twilight Zone anthology comic (July 1966), with a painted cover by
-  George Wilson. Stories: "Prophecy of Doom" (Joe Certa); "Nightmare for an Astronaut" (Joe Orlando); "The Ghost
-  Gunner" (Angelo Torres); "The Wisdom of the Beast" (Joe Certa); "The Perfect Criminal" (Jose Delbo); "When the
-  Ball is Over" (Frank Bolle); "The Warning" (Joe Certa).'

@@ -1,20 +1,49 @@
 title: 'Twilight Zone 3-D Winter Special #1 (Now, 1993)'
 series_name: Twilight Zone 3-D Special
 publisher: Now Comics
-cover_date: '1993-04'
+cover_date: 1993-04
+kind: special
 creators:
-- Antonio Seguro Cervera (writer)
-- Luis Bermejo Rojo (artist)
 - Sandra Chang (cover)
 - Tony DeZuniga (cover)
-kind: special
-description: A 32-page 3-D one-shot from Now Comics featuring "The Pyramid of the Black Sun", sold polybagged
-  with 3-D glasses and also unbagged without them.
+- Antonio Seguro Cervera (writer)
+- Sully Velazquez (writer)
+- Luis Bermejo (pencils, inks)
+- Bob Staake (colors)
+- Andrea Albert (letters)
+- Luis Bermejo Rojo (artist)
+description: A 32-page 3-D one-shot from Now Comics featuring "The Pyramid of the Black Sun", sold polybagged with 3-D glasses
+  and also unbagged without them.
+price: $2.95; C$3.75
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Sandra Chang (cover)
+  - Tony DeZuniga (cover)
+- title: The Pyramid of the Black Sun
+  kind: comic story
+  pages: 24
+  credits:
+  - Antonio Seguro Cervera (writer)
+  - Sully Velazquez (writer)
+  - Luis Bermejo (pencils, inks)
+  - Bob Staake (colors)
+  - Andrea Albert (letters)
+contents_source: https://www.comics.org/issue/335427/
+variants:
+- Newsstand edition
+ids:
+  gcd: '335427'
 research_confidence: high
 sources:
-- title: 'Mycomicshop: Twilight Zone 3-D Winter Special (1993)'
-  url: https://www.mycomicshop.com/search?TID=419511
+- title: 'Grand Comics Database: Twilight Zone 3-D Special (Now, 1993 series) #1 [Direct]'
+  url: https://www.comics.org/issue/335427/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Stereoscopy.com 3-D book database: The Twilight Zone 3-D'
   url: https://www.stereoscopy.com/database/books/1873.html
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

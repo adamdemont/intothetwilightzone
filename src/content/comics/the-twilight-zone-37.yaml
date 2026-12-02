@@ -1,31 +1,82 @@
 title: 'The Twilight Zone # 37'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1971-05
 order: 41
 creators:
+- George Wilson (cover)
 - Paul S. Newman (writer)
-- Len Wein (writer)
 - Luis Dominguez (pencils, inks)
 - Joe Certa (pencils, inks)
+- Len Wein (writer)
 - Jack Sparling (pencils, inks)
+- George Allard (writer)
 - John Celardo (pencils, inks)
-- George Wilson (cover)
-cover_date: 1971-05
+description: 'Issue 37 of Gold Key''s licensed Twilight Zone anthology comic (May 1971). Stories: "The Man Beast of Paris"
+  (Paul S. Newman and Luis Dominguez); "The Tall Corn" (Len Wein and Jack Sparling); "The Threshold" (Len Wein and Luis
+  Dominguez); "The Fall Guy" (Len Wein and John Celardo).'
+price: $0.15
+pages: 36
+contents:
+- title: 'Cover: Fall Guy'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: The Man-Beast of Paris
+  kind: comic story
+  pages: 8
+  credits:
+  - Paul S. Newman (writer)
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #24 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #24 (Western, 1972 series)'
+- title: Enigma in the Sky
+  kind: text story
+  pages: 1
+  credits:
+  - Paul S. Newman (writer)
+  - Joe Certa (pencils, inks)
+- title: The Tall Corn
+  kind: comic story
+  pages: 4
+  credits:
+  - Len Wein (writer)
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #37 (Bastei Verlag, 1974 series)'
+- title: Barr Dollar Bills are Readily Available
+  kind: text article
+  pages: 1
+  credits:
+  - George Allard (writer)
+- title: The Threshold
+  kind: comic story
+  pages: 6
+  credits:
+  - Len Wein (writer)
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #24 (Bastei Verlag, 1974 series)'
+- title: Fall Guy
+  kind: comic story
+  pages: 6
+  credits:
+  - Len Wein (writer)
+  - John Celardo (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #24 (Bastei Verlag, 1974 series)'
+contents_source: https://www.comics.org/issue/24222/
 ids:
-  amazon_asin: B0C1VY6JT9
-links:
-  info: https://www.comics.org/issue/24222/
+  gcd: '24222'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=24222
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #37'
+  url: https://www.comics.org/issue/24222/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 37 of Gold Key''s licensed Twilight Zone anthology comic (May 1971). Stories: "The Man Beast
-  of Paris" (Paul S. Newman and Luis Dominguez); "The Tall Corn" (Len Wein and Jack Sparling); "The Threshold" (Len
-  Wein and Luis Dominguez); "The Fall Guy" (Len Wein and John Celardo).'

@@ -1,18 +1,42 @@
 title: 'The Twilight Zone #6 (IDW, 2025)'
 series_name: The Twilight Zone (IDW, 2025 series)
 publisher: IDW Publishing
-cover_date: '2026-04'
-creators:
-- Nicole Goux (writer, artist, cover)
+cover_date: 2026-04
+on_sale: '2026-04-08'
 kind: issue
-description: Piper, who can barely look after herself, orders a food delivery and receives a baby-shaped
-  vegetable she must learn to raise. Part of IDW's black-and-white anthology series of stand-alone stories,
-  each by a different creative team.
+creators:
+- Nicole Goux (cover, writer, pencils, inks, letters)
+description: Piper, who can barely look after herself, orders a food delivery and receives a baby-shaped vegetable she must
+  learn to raise. Part of IDW's black-and-white anthology series of stand-alone stories, each by a different creative team.
+price: $4.99
+pages: 36
+contents:
+- title: 'Cover: Growth'
+  kind: cover
+  pages: 1
+  credits:
+  - Nicole Goux (cover)
+- title: Growth
+  kind: comic story
+  pages: 22
+  credits:
+  - Nicole Goux (writer, pencils, inks, letters)
+- title: '[Cover Gallery]'
+  kind: illustration
+  pages: 3
+contents_source: https://www.comics.org/issue/2827013/
+variants:
+- Retailer incentive cover by Carla Wyzgala
+- Cover B by Juni Ba (connecting cover)
+ids:
+  gcd: '2827013'
 research_confidence: medium
 sources:
-- title: 'Atomic Avenue: The Twilight Zone (5th Series), IDW'
-  url: https://atomicavenue.com/atomic/series/90708/1/The-Twilight-Zone-5th-Series
+- title: 'Grand Comics Database: Twilight Zone (IDW, 2025 series) #6 [Cover A - Nicole Goux]'
+  url: https://www.comics.org/issue/2827013/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Sanctuary forum thread: The Twilight Zone #1-6 (IDW, release notes and solicitations)'
   url: https://forum.sanctuary.fr/t/the-twilight-zone-1-6-collectif/197474
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

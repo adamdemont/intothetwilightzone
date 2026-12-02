@@ -1,9 +1,70 @@
 ---
+// A comic page (Comics plan, 2026-12-02): the shared record page, plus the issue's contents story by story with
+// their credits and the episodes they adapt, where its stories were reprinted, its variants, and where to find it
+// in a database, a library or from its publisher, never a shop (plan Q4).
 import RecordPage from '../../components/RecordPage.astro';
 import { getCollection } from 'astro:content';
+import { resolveRef, personUrl, splitCredit, formatDate } from '../../lib/data';
 export async function getStaticPaths() {
   return (await getCollection('comics')).filter((r) => !r.data.duplicate_of).map((r) => ({ params: { id: r.id }, props: { entry: r } }));
 }
 const { entry } = Astro.props;
+const d = entry.data;
+const contents = await Promise.all((d.contents ?? []).map(async (c: any) => ({ c, ep: c.episode ? await resolveRef(c.episode) : undefined })));
+const gcd = d.ids?.gcd ? `https://www.comics.org/issue/${d.ids.gcd}/` : undefined;
+const isbn = d.isbn?.replace(/[^0-9X]/gi, '');
+const find: [string, string][] = [
+  ...(gcd ? [['Grand Comics Database (stories, credits and cover)', gcd] as [string, string]] : []),
+  ...(isbn ? [['WorldCat (find it in a library near you)', `https://search.worldcat.org/search?q=bn:${isbn}`] as [string, string], ['Open Library', `https://openlibrary.org/isbn/${isbn}`] as [string, string]] : []),
+  ...(d.links?.publisher ? [["The publisher's page", d.links.publisher] as [string, string]] : []),
+];
+const reprints = contents.filter(({ c }) => c.reprinted_in?.length).map(({ c }) => c);
+const SITE: Record<string, string> = { 'www.comics.org': 'the Grand Comics Database', 'comics.org': 'the Grand Comics Database' };
+const site = (u: string) => { try { const h = new URL(u).hostname; return SITE[h] ?? h.replace(/^www\./, ''); } catch { return 'source'; } };
 ---
-<RecordPage col="comics" entry={entry} />
+<RecordPage col="comics" entry={entry} skip={['contents', 'contents_source', 'variants', 'pages', 'price', 'on_sale', 'isbn', 'country', 'language']}>
+  <Fragment slot="facts">
+    {d.on_sale && <><dt>On sale</dt><dd>{formatDate(d.on_sale)}</dd></>}
+    {d.price && <><dt>Cover price</dt><dd>{d.price}</dd></>}
+    {d.pages && <><dt>Pages</dt><dd>{d.pages}</dd></>}
+    {d.isbn && <><dt>ISBN</dt><dd>{d.isbn}</dd></>}
+    {d.country && <><dt>Published in</dt><dd>{d.country}{d.language && ` (${d.language})`}</dd></>}
+  </Fragment>
+  {contents.length > 0 && (
+    <section>
+      <h2>Contents</h2>
+      <p class="small muted">{contents.length} {contents.length === 1 ? 'item' : 'items'}, in the issue's order. Credits the database marks as uncertain are left out.</p>
+      <ol class="contents-list">
+        {contents.map(({ c, ep }) => (
+          <li>
+            <cite>{c.title}</cite>{(c.kind || c.pages) && <span class="small muted"> ({[c.kind, c.pages && `${c.pages} ${c.pages === 1 ? 'page' : 'pages'}`].filter(Boolean).join(', ')})</span>}
+            {c.credits?.length > 0 && <> · {c.credits.map((x: string, i: number) => { const p = splitCredit(x); return <>{i > 0 && ', '}<a href={personUrl(p.name)}>{p.name}</a>{p.roles.length > 0 && <span class="muted"> ({p.roles.join(', ')})</span>}</>; })}</>}
+            {ep && <> · adapts <a href={ep.url}>{ep.title}</a></>}
+            {c.note && <span class="small"> {c.note}</span>}
+          </li>
+        ))}
+      </ol>
+      {d.contents_source && <p class="small">Contents and credits from <a href={d.contents_source}>{site(d.contents_source)}</a>.</p>}
+    </section>
+  )}
+  {reprints.length > 0 && (
+    <section>
+      <h2>Reprinted in</h2>
+      <p class="small muted">Where this issue's stories were printed again, here and abroad, as the Grand Comics Database records them.</p>
+      <ul class="plain">{reprints.map((c: any) => <li><cite>{c.title}</cite>: {c.reprinted_in.join('; ')}</li>)}</ul>
+    </section>
+  )}
+  {d.variants?.length > 0 && (
+    <section>
+      <h2>Variants</h2>
+      <ul class="plain">{d.variants.map((v: string) => <li>{v}</li>)}</ul>
+    </section>
+  )}
+  {find.length > 0 && (
+    <section>
+      <h2>Find a copy</h2>
+      <p class="small">Databases, libraries and the publisher only: this site sells nothing and recommends no shop.</p>
+      <ul class="plain">{find.map(([t, u]) => <li><a href={u}>{t}</a></li>)}</ul>
+    </section>
+  )}
+</RecordPage>

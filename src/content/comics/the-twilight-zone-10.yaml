@@ -1,28 +1,94 @@
 title: 'The Twilight Zone # 10'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1965-02
+on_sale: '1964-11-12'
 order: 14
 creators:
 - Dick Wood (writer)
 - Frank Thorne (pencils, inks)
-- Joe Certa (pencils, inks)
 - Ben Oda (letters)
-cover_date: 1965-02
+- Joe Certa (pencils, inks)
+description: 'Issue 10 of Gold Key''s licensed Twilight Zone anthology comic (February 1965). Stories: "The Bewitching Window",
+  "Lost Acre", "The Patient Workers", "The Demon Light", "The Mystic Book" and "The Midas Wheel" (all Frank Thorne). Note:
+  An all-Frank Thorne issue.'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+- title: 'Achitecture, Number 2: Ancient Monuments'
+  kind: comic story
+  pages: 1
+- title: The Bewitching Window
+  kind: comic story
+  pages: 8
+  credits:
+  - Dick Wood (writer)
+  - Frank Thorne (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #15 (Western, 1972 series)'
+- title: Lost Acre
+  kind: comic story
+  pages: 7
+  credits:
+  - Dick Wood (writer)
+  - Frank Thorne (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: The Men on the Moon
+  kind: text article
+  pages: 1
+- title: The Patient Workers
+  kind: comic story
+  pages: 1
+  credits:
+  - Dick Wood (writer)
+  - Frank Thorne (pencils, inks)
+  - Ben Oda (letters)
+- title: The Demon Light
+  kind: comic story
+  pages: 10
+  credits:
+  - Dick Wood (writer)
+  - Frank Thorne (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: The Mystic Book
+  kind: comic story
+  pages: 4
+  credits:
+  - Dick Wood (writer)
+  - Frank Thorne (pencils, inks)
+  - Ben Oda (letters)
+- title: The Midas Wheel
+  kind: comic story
+  pages: 1
+  credits:
+  - Dick Wood (writer)
+  - Frank Thorne (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: 'People of Asia, Number 1: The Laotians'
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+contents_source: https://www.comics.org/issue/18964/
 ids:
-  amazon_asin: B0C1VXQQB3
-links:
-  info: https://www.comics.org/issue/18964/
+  gcd: '18964'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=18964
-  note: 'Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence). Credits the index marks as uncertain, left off the list: George Wilson (cover).'
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #10'
+  url: https://www.comics.org/issue/18964/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 10 of Gold Key''s licensed Twilight Zone anthology comic (February 1965). Stories: "The Bewitching
-  Window", "Lost Acre", "The Patient Workers", "The Demon Light", "The Mystic Book" and "The Midas Wheel" (all Frank
-  Thorne). Note: An all-Frank Thorne issue.'

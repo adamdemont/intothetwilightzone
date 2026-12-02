@@ -1,30 +1,55 @@
 title: 'The Twilight Zone # 53'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1973-11
 order: 57
 creators:
-- Adolpho Buylla (pencils, inks)
+- George Wilson (cover)
+- Paul S. Newman (writer)
+- Adolfo Buylla (pencils, inks)
 - Luis Dominguez (pencils, inks)
 - Jack Abel (pencils, inks)
 - Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1973-11
+description: 'Issue 53 of Gold Key''s licensed Twilight Zone anthology comic (November 1973). Stories: "The Expert" (Adolfo
+  Buylla); "Who''s Afraid of the Ju-Ju Man?" (Luis Dominguez); "Those Good Ol'' Days" (Jack Abel).'
+price: $0.20
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: The Expert
+  kind: comic story
+  pages: 8
+  credits:
+  - Paul S. Newman (writer)
+  - Adolfo Buylla (pencils, inks)
+- title: Who's Afraid of the Ju-Ju Man?
+  kind: comic story
+  pages: 5
+  credits:
+  - Luis Dominguez (pencils, inks)
+- title: The Isle of the Dead
+  kind: comic story
+  pages: 6
+- title: Those Good Ol' Days
+  kind: comic story
+  pages: 6
+  credits:
+  - Jack Abel (pencils, inks)
+  - Ben Oda (letters)
+contents_source: https://www.comics.org/issue/26865/
 ids:
-  amazon_asin: B003NQXJWY
-links:
-  info: https://www.comics.org/issue/26865/
+  gcd: '26865'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=26865
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #53'
+  url: https://www.comics.org/issue/26865/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 53 of Gold Key''s licensed Twilight Zone anthology comic (November 1973). Stories: "The Expert"
-  (Adolpho Buylla); "Who''s Afraid of the Ju-Ju Man?" (Luis Dominguez); "Those Good Ol'' Days" (Jack Abel).'

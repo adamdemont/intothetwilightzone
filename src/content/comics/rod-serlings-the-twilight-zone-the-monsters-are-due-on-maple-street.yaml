@@ -1,17 +1,64 @@
 title: 'Rod Serling''s The Twilight Zone: The Monsters are Due on Maple Street'
 series_name: Rod Serling's The Twilight Zone
 publisher: Bloomsbury, Walker & Company
+cover_date: '2009'
+kind: graphic novel
 creators:
-- 'Rod Serling (story)'
-- 'Mark Kneece (writer)'
-- 'Rich Ellis (artist)'
+- Anna Marlis Burgard (writer)
+- Rich Ellis (pencils)
+- Robert Grabe (inks)
+- Rod Serling (original story)
+- Mark Kneece (adaptation, writer)
+- Mia Paluzzi (letters)
+- Matthew Razzano (letters)
+description: A graphic-novel adaptation of Rod Serling's teleplay for “The Monsters are Due on Maple Street”, part of the
+  2008-2009 series of officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each written by
+  Mark Kneece and drawn by a different artist, with the original script reprinted.
+price: $9.99
+pages: 76
+isbn: 978-0-8027-9713-1
+episodes:
+- 1959/the-monsters-are-due-on-maple-street
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+- title: Introduction
+  kind: introduction
+  pages: 2
+  credits:
+  - Anna Marlis Burgard (writer)
+  - Rich Ellis (pencils)
+  - Robert Grabe (inks)
+- title: The Monsters Are Due on Maple Street
+  kind: comic story
+  pages: 65
+  credits:
+  - Rod Serling (original story)
+  - Mark Kneece (adaptation)
+  - Rich Ellis (pencils)
+  - Robert Grabe (inks)
+  - Mia Paluzzi (letters)
+  - Matthew Razzano (letters)
+  episode: 1959/the-monsters-are-due-on-maple-street
+- title: Adapting Stories from Rod Serling's the Twilight Zone
+  kind: text story
+  pages: 2
+  credits:
+  - Mark Kneece (writer)
+contents_source: https://www.comics.org/issue/772876/
+ids:
+  gcd: '772876'
 sources:
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: The Monsters Are Due on Maple Street (Walker & Company,
+    2009 series)'
+  url: https://www.comics.org/issue/772876/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Kirkus Reviews: The Monsters Are Due on Maple Street'
   url: https://www.kirkusreviews.com/book-reviews/rod-serling/the-monsters-are-due-on-maple-street/
-  note: 'Read 2026-11-24: "by Rod Serling and adapted by Mark Kneece and illustrated by Rich Ellis", Walker, Jan. 1, 2009, ISBN 978-0-8027-9712-4.'
+  note: 'Read 2026-11-24: "by Rod Serling and adapted by Mark Kneece and illustrated by Rich Ellis", Walker, Jan. 1, 2009,
+    ISBN 978-0-8027-9712-4.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: A graphic-novel adaptation of Rod Serling's teleplay for “The Monsters are Due on Maple Street”, part
-  of the 2008-2009 series of officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each
-  written by Mark Kneece and drawn by a different artist, with the original script reprinted.
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

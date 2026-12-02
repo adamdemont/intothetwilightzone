@@ -1,33 +1,102 @@
 title: 'The Twilight Zone # 12'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1965-08
+on_sale: '1965-05-13'
 order: 16
 creators:
-- Leo Dorfman (writer)
+- George Wilson (cover, pencils, inks, colors)
 - Joe Certa (pencils, inks)
+- Leo Dorfman (writer)
 - Joe Orlando (pencils)
+- Ben Oda (letters)
 - Al Williamson (pencils, inks)
 - Don Heck (pencils)
-- Angelo Torres (inks)
 - Mike Peppe (inks)
-- Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1965-08
+description: 'Issue 12 of Gold Key''s licensed Twilight Zone anthology comic (August 1965), with a painted cover by George
+  Wilson. Stories: "The Shadow With Claws" (Joe Orlando); "The Revolt of the Machines" (Al Williamson); "The Voice in the
+  Mist" (Joe Certa); "They Dwell Among Us" (Don Heck and Mike Peppe).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: 'Architecture, Number 6: The Assyrians'
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Shadow with Claws
+  kind: comic story
+  pages: 15
+  credits:
+  - Leo Dorfman (writer)
+  - Joe Orlando (pencils)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+  - 'Gespenster Geschichten #47 (Bastei Verlag, 1974 series)'
+  - 'Geister Geschichten #74 (Bastei Verlag, 1980 series)'
+- title: The Haunted Sentry Box
+  kind: text story
+  pages: 1
+  reprinted_in:
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: The Revolt of the Machines
+  kind: comic story
+  pages: 4
+  credits:
+  - Leo Dorfman (writer)
+  - Al Williamson (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #168 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #216 (Bastei Verlag, 1978 series)'
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: The Voice in the Mist
+  kind: comic story
+  pages: 1
+  credits:
+  - Leo Dorfman (writer)
+  - Joe Certa (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #61 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: They Dwell Among Us
+  kind: comic story
+  pages: 9
+  credits:
+  - Leo Dorfman (writer)
+  - Don Heck (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: 'People of Asia, Number 3: The Iranians'
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: Twilight Zone Pin-Up
+  kind: illustration
+  pages: 1
+  credits:
+  - George Wilson (pencils, inks, colors)
+contents_source: https://www.comics.org/issue/19374/
 ids:
-  amazon_asin: B00PE110YU
-links:
-  info: https://www.comics.org/issue/19374/
+  gcd: '19374'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=19374
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #12'
+  url: https://www.comics.org/issue/19374/
+  note: 'Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out. Credited
+    here before but not confirmed by the GCD today, so left off: Angelo Torres.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 12 of Gold Key''s licensed Twilight Zone anthology comic (August 1965), with a painted cover
-  by George Wilson. Stories: "The Shadow With Claws" (Joe Orlando); "The Revolt of the Machines" (Al Williamson);
-  "The Voice in the Mist" (Joe Certa); "They Dwell Among Us" (Don Heck and Mike Peppe).'

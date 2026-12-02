@@ -1,21 +1,47 @@
 title: 'The Twilight Zone Vol 3 #4 (Now)'
 series_name: The Twilight Zone
 publisher: Now Comics
+cover_date: 1993-08
 order: 113
-cover_date: '1993-08'
 creators:
+- Sandra Chang (cover, pencils)
 - Robert L. Graff (writer)
-- Sandra Chang (artist, cover)
-- Tony DeZuniga (inker)
+- Tony DeZuniga (inks)
+- Holly Sanfelippo (colors)
+- Susan Dorne (letters)
+- Joan Weis (writer)
 description: 'Stories: "Cafe Yesterday"; final Now Comics Twilight Zone issue.'
+price: $2.50; C$2.95
+pages: 36
+contents:
+- title: 'Cover: Cafe Yesterday'
+  kind: cover
+  pages: 1
+  credits:
+  - Sandra Chang (cover)
+- title: Cafe Yesterday
+  kind: comic story
+  pages: 20
+  credits:
+  - Robert L. Graff (writer)
+  - Sandra Chang (pencils)
+  - Tony DeZuniga (inks)
+  - Holly Sanfelippo (colors)
+  - Susan Dorne (letters)
+- title: '[no title indexed]'
+  kind: letters page
+  pages: 1
+  credits:
+  - Joan Weis (writer)
+contents_source: https://www.comics.org/issue/333782/
 ids:
-  amazon_asin: B000R12NDO
-links:
-  info: https://www.mycomicshop.com/search?TID=159741
+  gcd: '333782'
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Now, 1993 series) #4'
+  url: https://www.comics.org/issue/333782/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Mycomicshop: Twilight Zone (1993 Now 3rd Series)'
-  url: https://www.mycomicshop.com/search?TID=159741
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

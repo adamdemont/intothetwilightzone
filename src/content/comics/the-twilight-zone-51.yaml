@@ -1,33 +1,70 @@
 title: 'The Twilight Zone # 51'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1973-08
 order: 55
 creators:
+- George Wilson (cover)
 - Frank Bolle (pencils, inks, letters)
 - Joe Certa (pencils, inks)
+- Paul S. Newman (writer)
 - Oscar Novelle (pencils, inks)
 - Jack Sparling (pencils, inks)
-- Al Williamson (pencils, inks)
 - Gaspar Saladino (letters)
-- George Wilson (cover)
-cover_date: 1973-08
+- Al Williamson (pencils, inks)
+description: 'Issue 51 of Gold Key''s licensed Twilight Zone anthology comic (August 1973). Stories: "The Yesterday Window"
+  (Frank Bolle); "The Manuscript" (Oscar Novelle); "Time Is On His Hands" (Jack Sparling); "Telephone From The Tomb" (Al
+  Williamson).'
+price: $0.20
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - The Art of George Wilson (Hermes Press, 2025 series)
+- title: The Yesterday Window
+  kind: comic story
+  pages: 8
+  credits:
+  - Frank Bolle (pencils, inks, letters)
+- title: The Torment of Esther Cox
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Manuscript
+  kind: comic story
+  pages: 4
+  credits:
+  - Paul S. Newman (writer)
+  - Oscar Novelle (pencils, inks)
+- title: Time on His Hands
+  kind: comic story
+  pages: 6
+  credits:
+  - Paul S. Newman (writer)
+  - Jack Sparling (pencils, inks)
+  - Gaspar Saladino (letters)
+- title: Telephone from the Tomb
+  kind: comic story
+  pages: 6
+  credits:
+  - Al Williamson (pencils, inks)
+contents_source: https://www.comics.org/issue/26526/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B09V96J2GG
-links:
-  info: https://www.comics.org/issue/26526/
+  gcd: '26526'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=26526
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #51 [Gold Key]'
+  url: https://www.comics.org/issue/26526/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 51 of Gold Key''s licensed Twilight Zone anthology comic (August 1973). Stories: "The Yesterday
-  Window" (Frank Bolle); "The Manuscript" (Oscar Novelle); "Time Is On His Hands" (Jack Sparling); "Telephone From
-  The Tomb" (Al Williamson).'

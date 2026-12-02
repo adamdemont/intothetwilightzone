@@ -1,32 +1,77 @@
 title: 'The Twilight Zone # 50'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 54
 cover_date: 1973-07
+order: 54
+creators:
+- George Wilson (cover)
+- Adolfo Buylla (pencils, inks)
+- Joe Certa (pencils, inks)
+- Walter Simonson (pencils, inks)
+- Paul S. Newman (writer)
+- Luis Dominguez (pencils, inks)
+- Frank Bolle (pencils, inks, letters)
+description: 'Issue 50 of Gold Key''s licensed Twilight Zone anthology comic (July 1973). Stories: "Water, Water Everywhere!"
+  (art Adolfo Buylla); "3 Dreams of Death" (illustration Joe Certa (1-page text)); "Nature''s Way" (script Gerry Boudreau
+  (?); art Walter Simonson); "Join the Club" (art Luis Dominguez); "The Vampire of East 29th Street" (pencils/inks/letters
+  Frank Bolle). Cover: George Wilson (painted). New material; ''Nature''s Way'', ''Join the Club'' (cover story) and ''The
+  Vampire of East 29th Street'' were later reprinted in #83 (Apr 1978). Walter Simonson art.'
+price: $0.20
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Water, Water Everywhere!
+  kind: comic story
+  pages: 8
+  credits:
+  - Adolfo Buylla (pencils, inks)
+- title: 3 Dreams of Death
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: Nature's Way
+  kind: comic story
+  pages: 4
+  credits:
+  - Walter Simonson (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #253 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #332 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #83 (Western, 1962 series)'
+- title: Join the Club
+  kind: comic story
+  pages: 6
+  credits:
+  - Paul S. Newman (writer)
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #241 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #384 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #83 (Western, 1962 series)'
+- title: The Vampire of East 29th Street
+  kind: comic story
+  pages: 6
+  credits:
+  - Frank Bolle (pencils, inks, letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #240 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #387 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #83 (Western, 1962 series)'
+contents_source: https://www.comics.org/issue/26424/
 ids:
-  amazon_asin: B0C34N4ZPG
-links:
-  info: https://www.comics.org/issue/26424/
+  gcd: '26424'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #50'
+  url: https://www.comics.org/issue/26424/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Heritage Auctions comic issue index: Twilight Zone'
-  url: https://comics.ha.com/comic-issue-index/?id=1541
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #50'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=26424
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 50 of Gold Key''s licensed Twilight Zone anthology comic (July 1973). Stories: "Water, Water
-  Everywhere!" (art Adolpho Buylla); "3 Dreams of Death" (illustration Joe Certa (1-page text)); "Nature''s Way"
-  (script Gerry Boudreau (?); art Walter Simonson); "Join the Club" (art Luis Dominguez); "The Vampire of East 29th
-  Street" (pencils/inks/letters Frank Bolle). Cover: George Wilson (painted). New material; ''Nature''s Way'', ''Join
-  the Club'' (cover story) and ''The Vampire of East 29th Street'' were later reprinted in #83 (Apr 1978). Walter
-  Simonson art.'
-creators:
-- Adolpho Buylla
-- George Wilson (cover)
-- Luis Dominguez
-- Walter Simonson
-- illustration Joe Certa
-- pencils/inks/letters Frank Bolle

@@ -1,22 +1,58 @@
 title: The Twilight Zone Premiere / Prestige Edition (Now, 1991)
 series_name: The Twilight Zone Premiere
 publisher: Now Comics
-cover_date: '1991-10'
-creators:
-- Harlan Ellison (writer)
-- Neal Adams (artist, cover)
-- Joan M. Weis (editor)
+cover_date: 1991-10
 kind: special
-description: A squarebound 52-page prestige version of the Premiere with Neal Adams' complete wraparound
-  cover. Besides "Crazy as a Soup Sandwich" and Ellison's introduction, it adds an Ellison piece found
-  only in this edition, "Darkness Upon the Face of the Deep".
+creators:
+- Neal Adams (cover, pencils, inks)
+- Harlan Ellison (writer)
+- M. C. Valada (photographs, pencils, inks)
+- Cory Adams (colors)
+- Patrick Williams (letters)
+- Joan M. Weis (editor)
+description: A squarebound 52-page prestige version of the Premiere with Neal Adams' complete wraparound cover. Besides
+  "Crazy as a Soup Sandwich" and Ellison's introduction, it adds an Ellison piece found only in this edition, "Darkness
+  Upon the Face of the Deep".
+price: $4.95; C$5.50
+pages: 52
 episodes:
 - 1985/crazy-as-a-soup-sandwich
+contents:
+- title: Cover
+  kind: cover
+  pages: 2
+  credits:
+  - Neal Adams (cover)
+- title: Riding the Daymare
+  kind: text article
+  pages: 2
+  credits:
+  - Harlan Ellison (writer)
+  - M. C. Valada (photographs, pencils, inks)
+- title: Crazy As a Soup Sandwich
+  kind: comic story
+  pages: 26
+  credits:
+  - Harlan Ellison (writer)
+  - Neal Adams (pencils, inks)
+  - Cory Adams (colors)
+  - Patrick Williams (letters)
+  note: 'Reprinted from The Twilight Zone #1 (Now, 1990 series).'
+- title: Darkness upon the Face of the Deep
+  kind: text story
+  pages: 18
+  credits:
+  - Harlan Ellison (writer)
+contents_source: https://www.comics.org/issue/729511/
+ids:
+  gcd: '729511'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone Premiere / Prestige Edition (Now, 1991 series)'
+  url: https://www.comics.org/issue/729511/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Sequential Ellison: The Twilight Zone Premiere, Prestige Edition'
   url: https://sequentialellison.com/node/110
-- title: 'Mycomicshop: Twilight Zone (1990 Now 1st Series)'
-  url: https://www.mycomicshop.com/search?TID=159701
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

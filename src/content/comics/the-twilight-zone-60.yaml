@@ -1,29 +1,64 @@
 title: 'The Twilight Zone # 60'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1974-11
+on_sale: '1974-09-26'
 order: 64
 creators:
-- Ricardo Villamonte (pencils, inks, cover)
+- Ricardo Villamonte (cover, pencils, inks)
+- Freff (writer)
 - Jack Sparling (pencils, inks)
-- Adolpho Buylla (pencils, inks)
-cover_date: 1974-11
+- Adolfo Buylla (pencils, inks)
+description: 'Issue 60 of Gold Key''s licensed Twilight Zone anthology comic (November 1974), with a painted cover by Ricardo
+  Villamonte. Stories: "Stay Tuned" (Ricardo Villamonte); "The Race" (Jack Sparling); "A Dream of Conquest" (Adolfo Buylla);
+  "Please Wait For The Death Tone" (Jack Sparling).'
+price: $0.25
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Ricardo Villamonte (cover)
+- title: Stay Tuned
+  kind: comic story
+  pages: 6
+  credits:
+  - Freff (writer)
+  - Ricardo Villamonte (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #153 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #312 (Bastei Verlag, 1978 series)'
+- title: The Race
+  kind: comic story
+  pages: 5
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: A Dream of Conquest
+  kind: comic story
+  pages: 6
+  credits:
+  - Adolfo Buylla (pencils, inks)
+- title: Please Wait for the Death Tone
+  kind: comic story
+  pages: 8
+  credits:
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #168 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #337 (Bastei Verlag, 1978 series)'
+contents_source: https://www.comics.org/issue/27917/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B01ABXT9WA
-links:
-  info: https://www.comics.org/issue/27917/
+  gcd: '27917'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=27917
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #60 [Gold Key]'
+  url: https://www.comics.org/issue/27917/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 60 of Gold Key''s licensed Twilight Zone anthology comic (November 1974), with a painted cover
-  by Ricardo Villamonte. Stories: "Stay Tuned" (Ricardo Villamonte); "The Race" (Jack Sparling); "A Dream of Conquest"
-  (Adolpho Buylla); "Please Wait For The Death Tone" (Jack Sparling).'

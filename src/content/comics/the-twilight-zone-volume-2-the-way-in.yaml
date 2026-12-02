@@ -1,22 +1,28 @@
 title: 'The Twilight Zone Volume 2: The Way In'
 series_name: The Twilight Zone (Dynamite, 2014 series)
 publisher: Dynamite Entertainment
-cover_date: '2014-11'
+cover_date: 2014-11
+on_sale: '2014-11-26'
+kind: collection
 creators:
 - J. Michael Straczynski (writer)
 - Guiu Vilanova (artist)
 - Francesco Francavilla (cover)
-kind: collection
-description: 'Trade paperback collecting issues #5-8, the arc about Diana Westby, a woman who abruptly
-  gains telepathy and foresight of a nuclear threat; includes the complete script of its first chapter.'
+description: 'Trade paperback collecting issues #5-8, the arc about Diana Westby, a woman who abruptly gains telepathy and
+  foresight of a nuclear threat; includes the complete script of its first chapter.'
+price: $15.99
 isbn: '9781606905432'
+ids:
+  gcd: '1334667'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Dynamite Entertainment, 2014 series) #2 - The Way In'
+  url: https://www.comics.org/issue/1334667/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: MIT Press Bookstore listing
   url: https://mitpressbookstore.mit.edu/book/9781606905432
 - title: 'Comic Previews: Twilight Zone TP series'
   url: https://comicpreviews.com/series/twilight-zone-tp-2025
-- title: 'Atomic Avenue: The Twilight Zone (4th Series)'
-  url: https://atomicavenue.com/atomic/series/42987/1/The-Twilight-Zone-4th-Series
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

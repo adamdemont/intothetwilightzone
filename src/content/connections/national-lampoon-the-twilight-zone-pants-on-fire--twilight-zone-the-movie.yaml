@@ -1,0 +1,10 @@
+from: works/national-lampoon-the-twilight-zone-pants-on-fire
+to: films/twilight-zone-the-movie
+kind: parody
+confidence: documented
+summary: A National Lampoon comic satirising the fatal helicopter crash on the film's set.
+sources:
+- title: 'Grand Comics Database: National Lampoon Magazine #v2#55 (February 1983)'
+  url: https://www.comics.org/issue/1331495/
+last_verified: '2026-12-02'
+locked: true

@@ -23,6 +23,27 @@ Known not to work yet:
 - Ten records found tonight (a Yale collection, six unproduced scripts, three school readers) wait for Adam's review
   before they show.
 
+## 2026-12-02 — Comics: every story inside each issue, who made it, and where it was reprinted
+
+Visitors can now:
+- Open a comic and see its stories in order, with page counts, the writer and artists of each (linked to their People
+  pages), and the episode a story adapts: 166 of the 185 comics on the site, 973 stories and features in all, from the
+  Grand Comics Database, which is credited and linked on every page.
+- See where each Gold Key story was printed again, in the US and abroad (Germany, Mexico, the Netherlands, Norway,
+  Sweden, the UK and more): 314 stories.
+- Read the on-sale date, cover price and page count of most issues, and see cover and price variants listed inside
+  the issue instead of as separate rows.
+- Go from each of the 8 Walker graphic novels to the episode it adapts.
+- Find a copy through the Grand Comics Database, a library (WorldCat, Open Library) or the publisher. Comic pages no
+  longer link to shops.
+- Filter the Comics table by publisher, kind and country.
+
+Known not to work yet:
+- 22 comics found overnight (editions from Australia, the Philippines, South Africa, Mexico and Germany, IDW's
+  Twilight Zone #12, a 1976 mini-comic and Bantam's 1979 collection) wait for Adam's approval before they appear.
+- The Mark Jewelers editions still cite only a shop listing; *Tales Between Light and Shadow* has no contents yet.
+- Foreign anthologies that reprinted Gold Key stories are named in text, without pages of their own.
+
 ## 2026-12-02 — Magazines: every issue's contents, and a page for each magazine
 
 Visitors can now:

@@ -1,32 +1,89 @@
 title: 'The Twilight Zone # 40'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 44
 cover_date: 1971-11
+on_sale: '1971-09-30'
+order: 44
+creators:
+- George Wilson (cover)
+- Jack Sparling (pencils, inks)
+- Joe Certa (pencils, inks)
+- Paul S. Newman (writer)
+- Oscar Novelle (pencils, inks)
+- Ben Oda (letters)
+- Len Wein (writer)
+- Luis Dominguez (pencils, inks)
+description: 'Issue 40 of Gold Key''s licensed Twilight Zone anthology comic (November 1971). Stories: "A Charmed Life"
+  (art Jack Sparling); "Door to Oblivion" (art Joe Certa (?) (1 page)); "Premonition" (art Oscar Novelle); "The Missing
+  Link" (art Joe Certa; letters Ben Oda); "The Last Voyage" (script Len Wein; art Luis Dominguez). Cover: George Wilson
+  (painted). New material; cover and all stories are linked to The Twilight Zone #73 (Sep 1976), which by date must be the
+  later reprint. Wein script credit from interview.'
+price: $0.15
+pages: 36
+contents:
+- title: 'Cover: A Charmed Life'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'The Twilight Zone #73 (Western, 1962 series)'
+- title: A Charmed Life
+  kind: comic story
+  pages: 8
+  credits:
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #13 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #241 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #73 (Western, 1962 series)'
+- title: Door to Oblivion
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #73 (Western, 1962 series)'
+- title: Premonition
+  kind: comic story
+  pages: 4
+  credits:
+  - Paul S. Newman (writer)
+  - Oscar Novelle (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #30 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #261 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #73 (Western, 1962 series)'
+- title: The Missing Link
+  kind: comic story
+  pages: 6
+  credits:
+  - Paul S. Newman (writer)
+  - Joe Certa (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #19 (Bastei Verlag, 1974 series)'
+  - 'The Twilight Zone #73 (Western, 1962 series)'
+- title: The Last Voyage
+  kind: comic story
+  pages: 6
+  credits:
+  - Len Wein (writer)
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #10 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #236 (Bastei Verlag, 1978 series)'
+  - 'The Twilight Zone #73 (Western, 1962 series)'
+contents_source: https://www.comics.org/issue/24629/
 ids:
-  amazon_asin: B0084UX3PC
-links:
-  info: https://www.comics.org/issue/24629/
+  gcd: '24629'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #40'
+  url: https://www.comics.org/issue/24629/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 1)'
-  url: https://atomicavenue.com/atomic/series/794/1/The-Twilight-Zone-Vol-1
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #40'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=24629
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 40 of Gold Key''s licensed Twilight Zone anthology comic (November 1971). Stories: "A Charmed
-  Life" (art Jack Sparling); "Door to Oblivion" (art Joe Certa (?) (1 page)); "Premonition" (art Oscar Novelle);
-  "The Missing Link" (art Joe Certa; letters Ben Oda); "The Last Voyage" (script Len Wein; art Luis Dominguez).
-  Cover: George Wilson (painted). New material; cover and all stories are linked to The Twilight Zone #73 (Sep 1976),
-  which by date must be the later reprint. Wein script credit from interview.'
-creators:
-- Ben Oda
-- George Wilson (cover)
-- Jack Sparling
-- Joe Certa
-- Len Wein
-- Luis Dominguez
-- Oscar Novelle

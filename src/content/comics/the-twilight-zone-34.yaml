@@ -1,30 +1,68 @@
 title: 'The Twilight Zone # 34'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1970-09
 order: 38
 creators:
+- George Wilson (cover)
 - John Celardo (pencils, inks)
 - Joe Certa (pencils, inks)
 - Oscar Novelle (pencils, inks)
 - Alberto Giolitti (pencils, inks)
-- Dan Spiegle (pencils, inks)
 - Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1970-09
+- Dan Spiegle (pencils, inks)
+description: 'Issue 34 of Gold Key''s licensed Twilight Zone anthology comic (September 1970). Stories: "Beware The Kewpie
+  Doll" (John Celardo); "Mirage" (Oscar Novelle); "The Unseen Thing" (Alberto Giolitti).'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Beware the Kewpie Dolls
+  kind: comic story
+  pages: 9
+  credits:
+  - John Celardo (pencils, inks)
+  reprinted_in:
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: Dream of Gold
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: Mirage
+  kind: comic story
+  pages: 4
+  credits:
+  - Oscar Novelle (pencils, inks)
+  reprinted_in:
+  - 'Mystery Comics Digest #24 (Western, 1972 series)'
+- title: The Unseen Thing
+  kind: comic story
+  pages: 12
+  credits:
+  - Alberto Giolitti (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #21 (Western, 1972 series)'
+- title: 'Your Future: As a Cosmetologist/As an Air Traffic Controller'
+  kind: text story
+  pages: 1
+  credits:
+  - Dan Spiegle (pencils, inks)
+contents_source: https://www.comics.org/issue/23709/
 ids:
-  amazon_asin: B003MOE99E
-links:
-  info: https://www.comics.org/issue/23709/
+  gcd: '23709'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=23709
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #34'
+  url: https://www.comics.org/issue/23709/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 34 of Gold Key''s licensed Twilight Zone anthology comic (September 1970). Stories: "Beware
-  The Kewpie Doll" (John Celardo); "Mirage" (Oscar Novelle); "The Unseen Thing" (Alberto Giolitti).'

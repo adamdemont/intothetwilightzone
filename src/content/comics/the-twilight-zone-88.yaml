@@ -1,33 +1,61 @@
 title: 'The Twilight Zone # 88'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1978-12
 order: 92
 creators:
+- Mike Roy (cover, pencils, inks)
 - Frank Bolle (pencils, inks)
-- Mike Roy (pencils, inks, cover)
 - Sal Trapani (pencils, inks)
-cover_date: 1978-12
+description: 'Issue 88 of Gold Key''s licensed Twilight Zone anthology comic (December 1978), with a cover painted over
+  a Mike Roy drawing. Stories: "The Meek Shall Inherit..." (Frank Bolle); "Farewell Performance" (Mike Roy); "Super Star"
+  (Sal Trapani).'
+price: $0.35
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Mike Roy (cover)
+- title: The Meek Shall Inherit...
+  kind: comic story
+  pages: 10
+  credits:
+  - Frank Bolle (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #285 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #346 (Bastei Verlag, 1978 series)'
+- title: Farewell Performance
+  kind: comic story
+  pages: 10
+  credits:
+  - Mike Roy (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #287 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #373 (Bastei Verlag, 1978 series)'
+- title: Super Star
+  kind: comic story
+  pages: 2
+  credits:
+  - Sal Trapani (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #292 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #342 (Bastei Verlag, 1978 series)'
+contents_source: https://www.comics.org/issue/32844/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B003UT3GDG
-links:
-  info: https://www.comics.org/issue/32844/
+  gcd: '32844'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=32844
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #88 [Gold Key]'
+  url: https://www.comics.org/issue/32844/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 1)'
-  url: https://atomicavenue.com/atomic/series/794/1/The-Twilight-Zone-Vol-1
 - title: 'Comic Collector Live: Twilight Zone (1962) issues 74-92'
   url: https://www.comiccollectorlive.com/issues/comic-books/Twilight-Zone-1962/page-2/8ebd1f9c-ba05-48ed-9391-5442a75185e7?find=50
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 88 of Gold Key''s licensed Twilight Zone anthology comic (December 1978), with a cover painted
-  over a Mike Roy drawing. Stories: "The Meek Shall Inherit..." (Frank Bolle); "Farewell Performance" (Mike Roy);
-  "Super Star" (Sal Trapani).'
