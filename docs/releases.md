@@ -3,6 +3,21 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-02 — Articles: 17 more, from Time's 1987 verdict to Carol Serling's obituaries
+
+Visitors can now:
+- Read about the 1983 film's trial in Time's 1987 report on the verdict and the Christian Science Monitor's piece on
+  the film industry's safety response, plus a 2026 Collider retrospective on the film.
+- Find Rod Serling's hometown obituary from the Binghamton Press (30 June 1975), four pieces on Carol Serling's death
+  in 2020, Binghamton's tributes at his centenary and on the fiftieth anniversary of his death, and profiles of his war
+  service and life.
+- Read The A.V. Club's guide to the 1985 series, SYFY WIRE's look back at the 2002 series, a Night Gallery book
+  story, and Joe Dante on the 1983 film (Film Comment).
+
+Known not to work yet:
+- The Los Angeles Times archive and the New York Times refuse automated reading, so their 1975 Serling obituaries,
+  the 2020 Carol Serling obituary and the 1990 and 1999 Twilight Zone features are not added.
+
 ## 2026-12-02 — Headings no longer hide under the menu; quicker image credits
 
 Visitors can now:
