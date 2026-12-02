@@ -349,7 +349,7 @@ export const TAXONOMY = [
       // Read plan (docs/plans/research-read.md, section 2): one record per published story, play or radio play an
       // episode or segment adapts. The stories belong to their authors, so the shelf shows no official split.
       // Adam (2026-11-28) named it Short stories; Serling's own short stories join it.
-      { slug: 'short-stories', title: 'Short stories', isNew: true, side: 'neither', groups: ['The Twilight Zone (1959)', 'The Twilight Zone (1985)', 'The Twilight Zone (2019)', 'Night Gallery', "Rod Serling's short stories"], blurb: 'The short stories the episodes and Night Gallery segments adapt (with the one radio play and one book of anecdotes they also draw on), and Rod Serling\'s own short stories: who wrote them and where they first appeared.', connection: 'Each story was adapted as an episode of The Twilight Zone or a segment of Night Gallery, or was written by Rod Serling; the page links to it. Where it first appeared is given only where a source we read says so.' },
+      { slug: 'short-stories', title: 'Short stories', isNew: true, side: 'neither', groups: ['The Twilight Zone (1959)', 'The Twilight Zone (1985)', 'The Twilight Zone (2002)', 'The Twilight Zone (2019)', 'Twilight Zone: The Movie', 'Night Gallery', "Rod Serling's short stories", 'Written for the official anthologies'], blurb: 'Every short story behind an episode, a Night Gallery segment or the 1983 film (with the one radio play and one book of anecdotes they also draw on), every short story Rod Serling wrote, and the stories written for the official Twilight Zone anthologies: who wrote them, where they first appeared, and what they became.', connection: 'Each story was adapted for The Twilight Zone or Night Gallery, was written by Rod Serling, or was written for an official Twilight Zone anthology; the page links to the episode or book. Where it first appeared is given only where a catalogue we read says so.' },
     ],
   },
   {
@@ -709,6 +709,19 @@ export function musicSeries(id, d) {
 const chronoSort = (d) => `${String(d.year ?? '9999').slice(0, 4)} ${sortKey(d.title ?? '')}`;
 /** Kinds of book record that are a story an episode adapts (Read plan, section 2). */
 export const SOURCE_KINDS = new Set(['short-story', 'radio-play', 'source-book']);
+// Short stories plan (2026-12-02): stories that retell an episode in prose (Serling's own, Gibson's) or were written for
+// an official anthology. They sit on Short stories but are not what an episode is "based on".
+export const STORY_KINDS = new Set([...SOURCE_KINDS, 'prose-adaptation', 'original-story']);
+// Which show a story's first linked episode belongs to (Short stories table, "Became" column and groups).
+export const storySeries = (ep) => {
+  const first = String(ep ?? '');
+  if (!first) return undefined;
+  if (/^films\/night-gallery/.test(first)) return 'Night Gallery';
+  if (/^films\/twilight-zone-the-movie/.test(first)) return 'Twilight Zone: The Movie';
+  if (/^(1985|2002|2019)\//.test(first)) return `The Twilight Zone (${first.slice(0, 4)})`;
+  if (/^1959\//.test(first)) return 'The Twilight Zone (1959)';
+  return undefined;
+};
 const BOOK_GROUP = {
   anthology: 'Story anthologies', scripts: 'Scripts and teleplays', scholarly: 'Scholarship and criticism', novel: 'Novels', reference: 'Guides and reference',
   novelization: 'Novelizations', biography: 'Biography and memoir', memoir: 'Biography and memoir', juvenile: 'Young readers', 'puzzle-trivia': 'Art, poetry and puzzle books',
@@ -986,9 +999,13 @@ export function place(col, id, d, ctx = {}) {
       // group from its kind. Books with no Twilight Zone in them ("related") are grouped by who made them.
       // Scripts plan (2026-12-02): script books, stage plays, and school readers and anthologies that print a teleplay.
       if (SCRIPT_BOOK_GROUP[d.kind]) { add('reading', 'scripts', SCRIPT_BOOK_GROUP[d.kind]); break; }
-      if (SOURCE_KINDS.has(d.kind)) {
-        const first = String((d.episodes ?? [])[0] ?? '');
-        add('reading', 'short-stories', /^films\/night-gallery/.test(first) ? 'Night Gallery' : /^(1985|2019)\//.test(first) ? `The Twilight Zone (${first.slice(0, 4)})` : 'The Twilight Zone (1959)');
+      if (STORY_KINDS.has(d.kind)) {
+        // Short stories plan (2026-12-02): Serling's own stories (and those written for him by Gibson) in one group,
+        // stories written for the official anthologies in another, every adapted story by the show it became.
+        const g = (d.authors ?? []).some(isSerlingName) ? "Rod Serling's short stories"
+          : d.kind === 'original-story' ? 'Written for the official anthologies'
+          : storySeries((d.episodes ?? [])[0]) ?? 'The Twilight Zone (1959)';
+        add('reading', 'short-stories', g);
         break;
       }
       const authors = (d.authors ?? []).join(' ');

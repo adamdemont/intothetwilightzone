@@ -5,7 +5,7 @@
 // /tables/<key>.json, built here, so pages stay small.
 import { getCollection } from 'astro:content';
 import { catalog, entityRows, type CatInfo, type Entry } from './catalog';
-import { VERBS, COLLECT_FROM, LEGACY_FROM, READ_ORDER, READ_COLLECTIONS, sortKey } from './taxonomy.mjs';
+import { VERBS, COLLECT_FROM, LEGACY_FROM, READ_ORDER, READ_COLLECTIONS, sortKey, storySeries } from './taxonomy.mjs';
 import { READ_LABEL, unofficialOf } from './nav';
 import { allPeople } from './data';
 import { slugify } from './slug';
@@ -481,10 +481,24 @@ export async function groupTables(): Promise<Map<string, Table>> {
       { key: 'where', label: 'Publisher or archive', filter: true }, { key: 'eps', label: 'Episodes', show: false }, topic, off], { actions: READ });
   }
   {
-    const b = readRows('short-stories', (e, d) => ({ v: { author: d.authors ?? d.creator, first: d.first_published_in, became: e.group, kind: /radio/i.test(`${d.kind ?? ''} ${e.desc ?? ''}`) ? 'Radio play' : /anthology/i.test(`${d.kind ?? ''}`) ? 'Anthology' : e.group === "Rod Serling's short stories" ? "Serling's own story" : 'Short story' }, o: { author: by(d.authors ?? d.creator), year: yearIn(d.first_published ?? d.published ?? e.meta) } }));
+    // Short stories plan (2026-12-02): "Became" is the show of the story's first linked episode; the kind says what
+    // sort of story it is (adapted, Serling's own, written for him by Gibson, never published, an anthology original).
+    const storyKind = (d: any, e: Entry): string => {
+      const k = d.kind ?? '';
+      if (k === 'radio-play' || /radio/i.test(e.desc ?? '') && k !== 'short-story' && k !== 'prose-adaptation') return 'Radio play';
+      if (k === 'source-book') return 'Anecdote';
+      if ((d.authors ?? []).some((n: string) => /walter b\. gibson/i.test(n))) return 'Written for Serling by Gibson';
+      if (d.unpublished) return 'Never published';
+      const serling = (d.authors ?? []).some((n: string) => /rod serling/i.test(n));
+      if (k === 'prose-adaptation') return serling ? "Serling's prose version" : 'Prose version of an episode';
+      if (serling || e.group === "Rod Serling's short stories") return "Serling's own story";
+      if (k === 'original-story') return 'Written for an official anthology';
+      return 'Short story';
+    };
+    const b = readRows('short-stories', (e, d) => ({ v: { author: d.authors ?? d.creator, first: d.unpublished ? 'Never published' : d.first_published_in ?? d.published_in, became: storySeries((d.episodes ?? [])[0]) ?? 'Not filmed', kind: storyKind(d, e) }, o: { author: by(d.authors ?? d.creator), year: yearIn(d.first_published ?? d.published ?? e.meta) } }));
     finish('reading/short-stories', READ_LABEL['short-stories'], 'stories', b, [
       { key: 'author', label: 'Author', filter: true, sort: 'text' }, { key: 'first', label: 'First published in', filter: true }, { key: 'year', label: 'Year', sort: 'date', narrow: true },
-      { key: 'became', label: 'Became an episode of', filter: true }, { key: 'kind', label: 'Kind', filter: true, narrow: true }, topic], { actions: READ });
+      { key: 'became', label: 'On screen', filter: true }, { key: 'kind', label: 'Kind', filter: true, narrow: true }, topic], { actions: READ });
   }
 
   // ---------- Play, Collect, Legacy: one table each ----------

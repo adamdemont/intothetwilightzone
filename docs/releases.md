@@ -24,6 +24,27 @@ Known not to work yet:
 - Ten records found tonight (a Yale collection, six unproduced scripts, three school readers) wait for Adam's review
   before they show.
 
+## 2026-12-02 — Short stories: Serling's own stories, the anthology originals, and where each story first appeared
+
+Visitors can now:
+- See where and when 33 more of the stories behind the episodes first appeared (Weird Tales, Galaxy, Playboy, Omni,
+  the Pan horror anthologies and others), each from its ISFDb catalogue page.
+- Find the two stories Twilight Zone: The Movie (1983) remade, linked from the film.
+- On a story's page, see every book on this site that collects it ("Collected in").
+- Filter the Short stories table by where a story went on screen (each series, Night Gallery, the 1983 film, or not
+  filmed) and by kind (adapted story, Serling's own story, Serling's prose version of a script, written for Serling by
+  Walter B. Gibson, written for an official anthology).
+
+Waiting for Adam's approval (shown on preview builds, hidden on the public site until he approves them):
+- 64 stories by Rod Serling: his prose versions of 19 Twilight Zone and 9 Night Gallery scripts, the three novellas of
+  The Season to Be Wary, two stories published after his death, and the 26 stories Walter B. Gibson wrote under his
+  name for young readers (1963 and 1964).
+- 99 stories written for the official anthologies (Carol Serling's five and J. Michael Straczynski's Tales from the
+  New Twilight Zone).
+
+Known not to work yet:
+- 14 adapted stories still don't say where they first appeared, and 20 adapted stories have no page yet (both in progress).
+
 ## 2026-12-01 — A new mark: the door of light
 
 Visitors can now:
