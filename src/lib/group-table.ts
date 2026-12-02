@@ -451,7 +451,9 @@ export async function groupTables(): Promise<Map<string, Table>> {
     // Scripts plan (2026-12-02, section 4): one row per publication or holding. Show and Episodes come from the
     // scripts each row holds (a book's contents, a magazine's teleplays, an archive's holdings).
     const KIND: Record<string, string> = { scripts: 'Script book', play: 'Stage play', 'school-reader': 'School reader or anthology', teleplay: 'Single teleplay' };
-    const SHOW_OF = (ref: string) => { const p = ref.split('/')[0]; return SERIES_SHORT[p] ?? (/^films\/night-gallery/.test(ref) ? 'Night Gallery' : /twilight-zone-the-movie/.test(ref) ? '1983 film' : p === 'films' ? "Serling's other work" : undefined); };
+    // Unmade Twilight Zone scripts (films records) count as the 1959 series; 'series/<year>' names a series itself.
+    const UNMADE_TZ = /^films\/(.*-(unproduced|unmade)-tz|the-happy-place)$/;
+    const SHOW_OF = (ref: string) => { const [p, q] = ref.split('/'); return SERIES_SHORT[p] ?? (p === 'series' ? SERIES_SHORT[q] : undefined) ?? (/^films\/night-gallery/.test(ref) ? 'Night Gallery' : /twilight-zone-the-movie/.test(ref) ? '1983 film' : UNMADE_TZ.test(ref) ? '1959 series' : p === 'films' ? "Serling's other work" : undefined); };
     const epTitle = new Map<string, string>(); for (const [k, r] of R) if (r.col === 'episodes') epTitle.set(r.id, r.data.title);
     const b = readRows('scripts', (e, d, col) => {
       const items: any[] = col === 'archives' ? d.holdings ?? [] : col === 'magazines' ? d.teleplays ?? [] : d.contents ?? [];
@@ -461,12 +463,16 @@ export async function groupTables(): Promise<Map<string, Table>> {
       const ORDER = ['1959 series', '1985 series', '2002 series', '2019 series', 'Night Gallery', '1983 film', "Serling's other work"];
       const shows = [...new Set(refs.map(SHOW_OF).filter(Boolean) as string[])].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
       if (!shows.length && /Night Gallery/i.test(e.title)) shows.push('Night Gallery');
-      if (!shows.length && (col === 'films' || /Serling/i.test(`${list(d.authors ?? d.writers).join(' ')}`))) shows.push(col === 'films' && /twilight zone/i.test(`${d.summary ?? ''} ${(d.categories ?? []).join(' ')}`) ? '1959 series' : "Serling's other work");
-      const writer = col === 'archives' ? undefined : col === 'magazines' ? items.map((x) => x.writer).filter(Boolean) : col === 'films' ? d.writers : d.authors ?? d.creator;
+      if (!shows.length && (col === 'films' || /Serling/i.test(`${list(d.authors ?? d.writers).join(' ')}`))) shows.push(col === 'films' && (UNMADE_TZ.test(e.key) || (d.categories ?? []).includes('series/pilots-unmade') || /twilight zone/i.test(`${d.summary ?? ''}`)) ? '1959 series' : "Serling's other work");
+      // Writers: the scripts' own authors when the contents name them; else the book's authors, but only the first
+      // for a collection, since the others are its editors (Albarella, Wiater, Anker, Conlon).
+      const named = [...new Set(items.flatMap((x) => list(x.author ?? x.writer)))] as string[];
+      const authors = list(d.authors ?? d.creator) as string[];
+      const writer = col === 'archives' ? undefined : named.length ? named : col === 'magazines' ? undefined : col === 'films' ? d.writers : d.kind === 'teleplay' ? authors : authors.slice(0, 1);
       const where = col === 'archives' ? d.institution : col === 'magazines' ? d.magazine : col === 'films' ? undefined : d.publisher;
       return {
         v: { writer, kind, show: shows, where, eps: refs.map((r) => epTitle.get(r)).filter(Boolean) as string[] },
-        o: { writer: by(writer), year: yearIn(col === 'magazines' ? d.cover_date : col === 'archives' ? d.dates : d.published ?? d.release_date ?? e.meta), n: items.length || (col === 'films' ? 1 : undefined) },
+        o: { writer: by(writer), year: yearIn(col === 'magazines' ? d.cover_date : col === 'archives' ? d.dates : d.published ?? d.release_date ?? e.meta), n: (col === 'archives' ? items.filter((x) => x.where || x.episode).length : items.length) || (col === 'films' ? 1 : undefined) },
       };
     });
     finish('reading/scripts', READ_LABEL.scripts, 'scripts', b, [

@@ -4,8 +4,8 @@ authors:
 publisher: BearManor Media
 published: '2006'
 kind: scripts
-description: The second volume of Andrew Ramage's collection of teleplays for less-celebrated episodes
-  of the original series.
+description: Five more original-series teleplays by writers other than Serling, Matheson and Beaumont, with Andrew
+  Ramage's commentary, and the unproduced 'Dreamflight' by William F. Nolan and George Clayton Johnson.
 ids:
   goodreads: '792955'
   amazon_asin: '1593930305'
@@ -16,5 +16,45 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: BearManor Media product page
   url: https://www.bearmanormedia.com/products/forgotten-gems-from-the-twilight-zone-vol-2-edited-by-andrew-ramage
-last_verified: '2026-11-19'
+- title: 'Twilight Zone Vortex: Twilight Zone books, teleplays section (September 2012)'
+  url: https://twilightzonevortex.blogspot.com/2012/09
+  note: 'Read 2026-12-02: same six scripts; Dreamflight unproduced; volumes 2005 and 2006.'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Incredible World of Horace Ford
+  episode: 1959/the-incredible-world-of-horace-ford
+  author: Reginald Rose
+- title: What's in the Box
+  episode: 1959/whats-in-the-box
+  author: Martin M. Goldsmith
+- title: The Encounter
+  episode: 1959/the-encounter
+  author: Martin M. Goldsmith
+- title: Number 12 Looks Just Like You
+  episode: 1959/number-12-looks-just-like-you
+  author: John Tomerlin
+- title: Dreamflight
+  note: unproduced
+  author: William F. Nolan and George Clayton Johnson
+- title: Come Wander with Me
+  episode: 1959/come-wander-with-me
+  author: Anthony Wilson
+contents_source: https://www.bearmanormedia.com/products/forgotten-gems-from-the-twilight-zone-vol-2-hardback
+episodes:
+- 1959/the-incredible-world-of-horace-ford
+- 1959/whats-in-the-box
+- 1959/the-encounter
+- 1959/number-12-looks-just-like-you
+- 1959/come-wander-with-me
+editions:
+- publisher: BearManor Media
+  format: trade-paperback
+  isbn: '9781593930301'
+  pages: 352
+  note: AuthorWars dates this listing 2015.
+  source: https://authorwars.com/publications/forgotten-gems-from-the-twilight-zone-volume-2-744734.html
+- publisher: BearManor Media
+  format: hardcover
+  isbn: '9798887713212'
+  source: https://www.bearmanormedia.com/products/forgotten-gems-from-the-twilight-zone-vol-2-hardback

@@ -123,9 +123,10 @@ them.
 - **Q8. Sohl's three scripts.** BearManor describes the stories (Talky Tina, Martin Senescu's wax museum, the ageless
   star Pamela Morris) instead of naming them; the book's contents name the episodes those stories match ("Living
   Doll", "The New Exhibit", "Queen of the Nile"), labelled as such.
-- **Q9. Unproduced scripts in the finding aids.** Wisconsin files eight scripts under unproduced Twilight Zone work;
-  six that have no record yet became unproduced-script records (writer Serling, labelled as inferred from their place
-  in his papers). UCLA's scripts by other writers with no episode of that title are listed on the archive page only.
+- **Q9. Unproduced scripts in the finding aids.** Wisconsin files eight scripts under unproduced Twilight Zone work
+  (seven, plus a copy of "The Arrival"); six that had no record became unproduced-script records. No writer is
+  recorded, because the finding aid names none; each summary says Serling's authorship is only inferred from their
+  place in his papers. UCLA's scripts by other writers with no episode of that title are listed on the archive page only.
 - **Q10. Magazine #18.** "A Machine to Answer the Question" is a Serling radio script (ISFDb), not a teleplay; the
   issue stays on Scripts, labelled so.
 
@@ -147,7 +148,7 @@ Each with the reason it is not done:
   by search.
 - **"Requiem for a Heavyweight and Other Plays"** (spreadsheet only): no catalogue record with this title and
   contents was found. Kept, unverified.
-- **Forgotten Gems volume 2, Writing for the Twilight Zone, Twilight Zone Scripts and Stories:** no readable
+- **Writing for the Twilight Zone, Twilight Zone Scripts and Stories:** no readable
   contents page found. George Clayton Johnson's book also exists as a 1977 advance copy, "Scripts and Stories Written
   for 'The Twilight Zone'" (San Diego, Valcour Krueger), in Theodore Sturgeon's papers at the University of Kansas
   (MS 254, box 8, folder 1): https://archives.lib.ku.edu/repositories/3/archival_objects/243598.

@@ -8,5 +8,5 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 ---
 <RecordPage col="magazines" entry={entry} skip={['teleplays']}>
-  <ScriptList heading="Script printed in this issue" items={entry.data.teleplays} />
+  <ScriptList heading={entry.data.teleplays.length > 1 ? 'Scripts printed in this issue' : 'Script printed in this issue'} items={entry.data.teleplays} />
 </RecordPage>

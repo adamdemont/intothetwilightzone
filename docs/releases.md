@@ -8,7 +8,7 @@ known not to work yet.
 Visitors can now:
 - See the scripts inside every script book, in the book's order, each linked to its episode: all ten volumes of
   Gauntlet Press's *As Timeless As Infinity* (all 92 of Serling's Twilight Zone scripts, with the alternate drafts
-  each volume adds), the Best of paperback, and the Beaumont, Hamner, Sohl and Forgotten Gems volumes.
+  each volume adds), the Best of paperback, and the Beaumont, Hamner, Sohl and both Forgotten Gems volumes.
 - Find the 43 issues of The Twilight Zone Magazine (and one TV Guide) that printed a script, on Read > Scripts and on
   the episode's page.
 - See which libraries hold an episode's original script, down to box and folder: the Wisconsin Historical Society

@@ -9,8 +9,8 @@ description: 'The largest institutional body of Serling''s working papers: corre
   The Twilight Zone among the series represented. Its distinctive feature is a large run of dictabelts on which
   Serling dictated drafts of scripts, speeches and letters, often several versions of the same story; WCFTR received
   a CLIR Recordings at Risk grant to digitize 1,152 of them. The finding aid lists the scripts of 98 produced Twilight
-  Zone episodes by box and folder (most by Serling, some by the show''s other writers), eight unproduced Twilight
-  Zone scripts, and the Night Gallery pilot pages.'
+  Zone episodes by box and folder (most by Serling, some by the show''s other writers), seven unproduced Twilight
+  Zone scripts (plus a copy of "The Arrival" filed with them), and the Night Gallery pilot pages.'
 url: https://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives&didno=uw-whs-us0043an&subview=standard&view=reslist
 research_confidence: high
 sources:
@@ -326,9 +326,11 @@ holdings:
 - title: The Black Letter Day
   where: box/folder 78/1
   note: unproduced
+  episode: films/the-black-letter-day-unproduced-tz
 - title: The Depository
   where: box/folder 78/2
   note: unproduced
+  episode: films/the-depository-unproduced-tz
 - title: The Happy Place
   where: box/folder 78/3
   note: unproduced
@@ -336,15 +338,19 @@ holdings:
 - title: Method of Execution
   where: box/folder 78/4
   note: unproduced
+  episode: films/method-of-execution-unproduced-tz
 - title: The Thirteenth Mannequin
   where: box/folder 78/5
   note: unproduced
+  episode: films/the-thirteenth-mannequin-unproduced-tz
 - title: Won't You Play a Simple Melody
   where: box/folder 78/6
   note: unproduced
+  episode: films/wont-you-play-a-simple-melody-unproduced-tz
 - title: Vertical Deep
   where: box/folder 78/7
   note: unproduced
+  episode: films/vertical-deep-unproduced-tz
 - title: Night Gallery pilot script pages
   where: box/folder 55/4; dictabelts Audio 1690A/1-38
   note: for the story "Eyes" and an unfilmed story about a corrupt judge
