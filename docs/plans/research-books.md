@@ -151,19 +151,20 @@ and Anne Serling's books are described with care and in our own words.
 - Nothing. The 20 new books were approved 2026-12-01 22:48 UTC.
 
 ## Found, for later (each with why it is not done here)
-- Sources disagree, so our value stays until a primary source settles it: *From the Twilight Zone* (Nelson Doubleday
-  vs Bantam 1962); *Off Beat* (2003 vs 2002); *All of Us Are Dying* (Subterranean 1999 vs 2011 reprint); *Perchance to
-  Dream* (336 vs 320 pages); *Sci Fi TV* (1995 vs 1993); *The 80s Twilight Zone* (White Oak vs Pen & Sword); *The
-  Twilight Zone Complete Stories* (1963, 1962, 1990 and 1998 in four sources); *The Twilight Zone Omnibus* (Open
-  Library's "June 1940" is plainly wrong); the Black Flame novels (2004 vs 2005).
-- *Directing Television* appears on BearManor's page as *Before I Forget: Directing Television, 1948-1988*; *Everything
-  I Need to Know...* now appears as *Lessons from the Twilight Zone*. Renaming changes record ids, so it waits for the
-  next Books pass with the decision keys carried over.
-- Leads read 2026-12-01: added *Strange TV*, *The Essential Science Fiction Television Reader*, *Becoming Superman*
-  (tangential) and the announced *God, Death, Heaven & Hell in the Twilight Zone*, approved by Adam 2026-12-01 23:28 UTC (card).
-  Not added because no page shows Twilight Zone content: Phillips and Garcia's *Science Fiction Television Series*
-  (1996), Burgess Meredith's *So Far, So Good*, and Heyne's *Magische Schatten* (credited to Greenberg, Matheson and
-  Waugh, very probably a German *Original Stories*, but no page says so).
-- Seven self-published titles still have no page naming them with their author (coloring books, guides, trivia,
-  *Twists in the Twilight*); searches on 2026-12-01 found no catalogue, platform or publisher page. Under Q6 they are
-  candidates for exclusion if no page turns up.
+- Settled 2026-12-01 from primary sources, each noted on its record: *From the Twilight Zone* (Nelson Doubleday book
+  club, 1962; no Bantam edition exists), *Off Beat* (2003), *All of Us Are Dying* (August 1999, 463 pages), *Perchance
+  to Dream* (336 pages; catalogues say "xiv, 320"), *Sci Fi TV* (Pioneer 1993; HarperPrism 1995 added as an edition),
+  *The 80s Twilight Zone* (Pen & Sword, 11 November 2026), *The Twilight Zone Complete Stories* (TV Books 1998), *The
+  Twilight Zone Omnibus* (Amereon 1998), the Black Flame novels (2004 and 2005), the Oberon play (2017; Methuen 2022
+  added), *Spaceships and Politics* (Lexington 2010), Naughton's guide (epubli), *The Martian Chronicles* (Doubleday
+  1950), *Famous Ghost Stories* (1944), *Fictioneer* (Vivien Kooper, 2013).
+- Retitled: *Before I Forget: Directing Television, 1948-1988* (title corrected; id kept so its decision stays);
+  *Everything I Need to Know...* keeps its title, with Macmillan's newer title *Lessons from the Twilight Zone* shown
+  as an edition.
+- Confirmed: *The Twilight Zone Revisited and Reviewed* (Wasteland Press 2010) and *My Mystical Life with Rod Serling*
+  (2015, in the author's Wikipedia bibliography).
+- No page names *The Twilight Zone Retrospective* (James Forster) or *Memo to the Twilight Zone* (Ken Ardizzone)
+  beyond Goodreads; Adam was asked on 2026-12-01 whether to hide them. The other six unconfirmed self-published
+  listings were already excluded by Adam.
+- Still open, with reason: the exact release day of Naughton's guide (sources give three dates; the German national
+  library refused the fetch); the page count of *Spaceships and Politics* (156 or 166).

@@ -12,6 +12,11 @@ ids:
 relevance: core
 research_confidence: medium
 sources:
+- title: 'Publishers Weekly review (23 Jan 2017): Everything I Need to Know I Learned in the Twilight Zone, Mark
+    Dawidziak, Thomas'
+  url: https://www.publishersweekly.com/9781250082374
+  note: 'Read 2026-12-01. Macmillan''s page for this ISBN now carries the title "Lessons from the Twilight Zone:
+    Submitted for Your Improvement" (copyright 2017, 2020); catalogues keep the original title.'
 - title: 'Google Books: Everything I Need to Know I Learned in the Twilight Zone'
   url: https://books.google.com/books?vid=ISBN9781250082374
   note: Read 2026-12-01 for its isbn, pages.
@@ -29,3 +34,7 @@ last_verified: '2026-11-19'
 locked: true
 isbn: '9781250082374'
 pages: 352
+editions:
+- title: 'Lessons from the Twilight Zone: Submitted for Your Improvement'
+  publisher: St. Martin's Press
+  note: The title Macmillan's page now uses for this book (copyright 2017, 2020).
