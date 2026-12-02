@@ -67,7 +67,9 @@ const titleOf = new Map(lib.flatMap((it) => it.on.map((o) => [o.key, o.title] as
 </Base>
 <style>
   .credit-list { list-style: none; padding: 0; margin: 0 0 var(--space-6); display: grid; gap: var(--space-4); }
-  .credit-list li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-4); align-items: start; padding-bottom: var(--space-4); border-bottom: 1px solid var(--line); scroll-margin-top: 120px; }
+  .credit-list li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-4); align-items: start; padding-bottom: var(--space-4); border-bottom: 1px solid var(--line); scroll-margin-top: var(--space-4);
+    /* A thousand entries: the browser lays out only the ones near the screen (about a second less work on a phone). */
+    content-visibility: auto; contain-intrinsic-size: auto 140px; }
   .credit-list img { width: 96px; height: auto; border-radius: var(--radius-sm, 4px); border: 1px solid var(--line); }
   .credit-list p { margin: 0 0 4px; }
   .credit-title { font-weight: 500; color: var(--text); }
