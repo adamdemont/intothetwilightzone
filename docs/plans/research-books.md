@@ -164,7 +164,7 @@ and Anne Serling's books are described with care and in our own words.
 - Confirmed: *The Twilight Zone Revisited and Reviewed* (Wasteland Press 2010) and *My Mystical Life with Rod Serling*
   (2015, in the author's Wikipedia bibliography).
 - No page names *The Twilight Zone Retrospective* (James Forster) or *Memo to the Twilight Zone* (Ken Ardizzone)
-  beyond Goodreads; Adam was asked on 2026-12-01 whether to hide them. The other six unconfirmed self-published
+  beyond Goodreads; Adam hid both on 2026-12-02. The other six unconfirmed self-published
   listings were already excluded by Adam.
 - Still open, with reason: the exact release day of Naughton's guide (sources give three dates; the German national
   library refused the fetch); the page count of *Spaceships and Politics* (156 or 166).
