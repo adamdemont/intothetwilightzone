@@ -77,7 +77,8 @@ export function recordContext(col: string, d: any, extra: { firstRef?: string } 
     case 'songs': parts.push(d.artist ? `by ${d.artist}` : undefined, year(d.year ?? d.released)); break;
     case 'radio': parts.push(d.series_title, d.series_title === 'The Twilight Zone Radio Dramas' && d.season ? `season ${d.season}${d.season_order ? `, episode ${d.season_order}` : ''}` : undefined); break;
     case 'comics': parts.push(d.publisher, year(d.cover_date)); break;
-    case 'magazines': parts.push(...(d.kind === 'title' ? [d.publisher, d.run] : [d.magazine, d.number != null && d.kind !== 'feature' ? `No. ${d.number}` : undefined, year(d.cover_date)])); break;
+    // An issue whose title already names its magazine doesn't repeat it (keeps the 320 px header short).
+    case 'magazines': parts.push(...(d.kind === 'title' ? [d.publisher, d.run] : [d.magazine && !String(d.title ?? '').startsWith(d.magazine) ? d.magazine : undefined, d.number != null && d.kind !== 'feature' ? `No. ${d.number}` : undefined, year(d.cover_date)])); break;
     case 'books': parts.push(d.authors?.[0] ? `by ${String(d.authors[0]).replace(/\s*\(.*\)$/, '')}` : undefined, year(d.published ?? d.first_published)); break;
     case 'essays': parts.push(d.authors?.[0] ? `by ${String(d.authors[0]).replace(/\s*\(.*\)$/, '')}` : undefined, d.published_in, year(d.published)); break;
     case 'films': parts.push(year(d.release_date)); break;
