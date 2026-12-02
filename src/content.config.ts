@@ -307,6 +307,8 @@ const books = defineCollection({
     // A story an episode adapts (Read plan, 2026-11-24): where and when it first appeared, only as a source states it.
     first_published_in: z.string().optional(),
     first_published: z.string().optional(),
+    // Short stories plan (2026-12-02): a story credited on screen that no catalogue we read shows in print.
+    unpublished: z.boolean().optional(),
     // Books plan (2026-12-01, Q3): one record per book, every edition inside it, each from a page we read.
     editions: z.array(z.object({
       published: z.string().optional(),
