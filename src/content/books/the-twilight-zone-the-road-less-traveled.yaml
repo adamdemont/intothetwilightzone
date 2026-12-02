@@ -1,10 +1,9 @@
 title: 'The Twilight Zone: The Road Less Traveled'
 authors:
 - George R. R. Martin
-kind: scripts
-description: 'George R. R. Martin''s teleplay for the 1986 revival episode. It has been printed in his
-  collections (for example GRRM: A RRetrospective, Subterranean Press, 2003) rather than as a stand-alone
-  book.'
+kind: teleplay
+description: 'George R. R. Martin''s teleplay for the 1986 episode of the 1985 series. It was printed in his collection
+  GRRM: A RRetrospective (Subterranean Press, September 2003), one of the book''s two television scripts.'
 episodes:
 - 1985/the-road-less-traveled
 relevance: core
@@ -16,5 +15,16 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Locus Index 2003 (contents of GRRM: A RRetrospective)'
   url: https://locusmag.com/index/yr2003/t32.htm
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true
+editions:
+- published: 2003-09
+  publisher: Subterranean Press
+  format: hardcover
+  title: 'GRRM: A RRetrospective'
+  isbn: '1931081905'
+  pages: 1283
+  note: 'Printed as "The Twilight Zone: The Road Less Traveled", with the pilot script "Doorways".'
+  source: https://locusmag.com/index/yr2003/t32.htm
+published: 2003-09
+publisher: Subterranean Press

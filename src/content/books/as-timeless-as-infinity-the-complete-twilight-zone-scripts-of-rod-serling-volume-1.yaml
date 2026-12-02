@@ -7,10 +7,11 @@ published: '2004'
 pages: 448
 isbn: '9781887368711'
 kind: scripts
-description: Volume 1 of Gauntlet Press's ten-volume hardcover set collecting every Twilight Zone teleplay
-  Rod Serling wrote, edited and annotated by Tony Albarella. It reprints 9 of Serling's scripts, some
-  in alternate drafts, with commentary and background material.
+description: Volume 1 of As Timeless As Infinity, Gauntlet Press's ten-volume signed limited edition of every Twilight
+  Zone teleplay Rod Serling wrote, edited with commentary by Tony Albarella from Serling's own copies. It holds
+  9 scripts, some with an earlier draft or alternate version beside the shooting script.
 episodes:
+- films/the-time-element
 - 1959/where-is-everybody
 - 1959/eye-of-the-beholder
 - 1959/third-from-the-sun
@@ -32,7 +33,29 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 - title: Goodreads series page
   url: https://www.goodreads.com/series/259667-as-timeless-as-infinity-the-complete-twilight-zone-scripts-of-rod-serli
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true
 categories:
 - reading/serling-own-writing
+contents:
+- title: The Time Element
+  note: the unofficial 1958 pilot, an hour-long Desilu Playhouse script
+  episode: films/the-time-element
+- title: Where Is Everybody?
+  episode: 1959/where-is-everybody
+- title: Eye of the Beholder
+  episode: 1959/eye-of-the-beholder
+- title: Third from the Sun
+  episode: 1959/third-from-the-sun
+- title: The Purple Testament
+  episode: 1959/the-purple-testament
+- title: The Big Tall Wish
+  episode: 1959/the-big-tall-wish
+- title: A Most Unusual Camera
+  episode: 1959/a-most-unusual-camera
+  note: final shooting script and a complete alternate version
+- title: The Mind and the Matter
+  episode: 1959/the-mind-and-the-matter
+- title: The Dummy
+  episode: 1959/the-dummy
+contents_source: https://www.gauntletpress.com/?p=1121

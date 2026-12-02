@@ -9,20 +9,21 @@ publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Joe Burleson
 price: $2.50
-description: September-October 1984 issue (the cover reads October). It led with Cezarija Abartis's "The Rocking Horse",
-  the cover story, and printed Ray Bradbury's "Banshee". James H. Burns wrote on Serling's forgotten screenplay of "It's
-  a Good Life", Jack Sullivan profiled H. R. Wakefield, and the Lofficiers interviewed Joe Dante about Gremlins. The teleplay
-  was Serling's "To Serve Man".
+description: September-October 1984 issue (the cover reads October). It led with Cezarija Abartis's "The Rocking
+  Horse", the cover story, and printed Ray Bradbury's "Banshee". James H. Burns wrote on Serling's forgotten screenplay
+  of "It's a Good Life", Jack Sullivan profiled H. R. Wakefield, and the Lofficiers interviewed Joe Dante about
+  Gremlins. The teleplay was Serling's "To Serve Man".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60208
 sources:
 - title: 'ISFDb publication record #60208'
   url: https://www.isfdb.org/cgi-bin/pl.cgi?60208
-  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
-    index and FictionMags).
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the
+    Miller/Contento index and FictionMags).
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-- title: The issue's contents page (scanned copy at the Internet Archive; not linked because the magazine is in copyright)
+- title: The issue's contents page (scanned copy at the Internet Archive; not linked because the magazine is in
+    copyright)
   note: 'Read 2026-12-02: the contents page credits the cover to Joe Burleson.'
 contents:
 - title: From the Slush to the Slicks
@@ -102,3 +103,7 @@ contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60208
 episodes:
 - 1959/to-serve-man
 last_verified: '2026-12-02'
+teleplays:
+- title: To Serve Man
+  writer: Rod Serling
+  episode: 1959/to-serve-man

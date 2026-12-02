@@ -2,7 +2,7 @@ title: 'Patterns: Four Television Plays with the Author''s Personal Commentaries
 authors:
 - Rod Serling
 kind: scripts
-published: '1957'
+published: '1957-09-05'
 relevance: related
 sources:
 - title: 'Open Library: Patterns (work record)'
@@ -10,10 +10,26 @@ sources:
   note: 'Read 2026-11-24: "First published in 1957".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-last_verified: '2026-11-24'
+- title: Kirkus review (September 5, 1957)
+  url: https://www.kirkusreviews.com/book-reviews/rod-serling-2/patterns-3/print/
+  note: 'Read 2026-12-02: Simon & Schuster; the four plays, an introduction and commentaries.'
+- title: Texas A&M University Libraries catalogue
+  url: https://libcat.library.tamu.edu/Record/in00000650594
+last_verified: '2026-12-02'
 locked: true
 description: Rod Serling's 1957 collection of four of his live-television plays (Patterns, The Rack, Old MacDonald
   Had a Curve and Requiem for a Heavyweight), with his own commentary on writing for television. It predates The
   Twilight Zone and shows the dramatist Serling was before it.
 categories:
 - reading/serling-own-writing
+publisher: Simon & Schuster
+contents:
+- title: Patterns
+  episode: films/patterns-1955-teleplay
+- title: The Rack
+  episode: films/the-rack-us-steel-hour
+- title: Old MacDonald Had a Curve
+  episode: films/old-macdonald-had-a-curve
+- title: Requiem for a Heavyweight
+  episode: films/requiem-for-a-heavyweight-1956-teleplay
+contents_source: https://www.kirkusreviews.com/book-reviews/rod-serling-2/patterns-3/print/

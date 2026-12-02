@@ -19,7 +19,8 @@ research_confidence: high
 sources:
 - title: 'ISFDB: cover art title record'
   url: https://www.isfdb.org/cgi-bin/title.cgi?149961
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July 1982 issue names "Author: David White".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July 1982 issue names "Author: David
+    White".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 16'
@@ -89,3 +90,7 @@ contents:
 - title: 'Looking Ahead: In the August TZ . . .'
   type: preview
 contents_source: https://twilightzonevortex.blogspot.com/2019/10/reading-rod-serlings-twilight-zone.html
+teleplays:
+- title: A Hundred Yards Over the Rim
+  writer: Rod Serling
+  episode: 1959/a-hundred-yards-over-the-rim

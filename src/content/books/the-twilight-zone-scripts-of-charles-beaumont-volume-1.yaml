@@ -6,8 +6,9 @@ publisher: Gauntlet Press
 published: '2004'
 isbn: '1887368736'
 kind: scripts
-description: A collection of Charles Beaumont's teleplays for the original series, edited by Roger Anker
-  with notes and recollections.
+description: 'Charles Beaumont''s own Twilight Zone teleplays (only those he wrote alone), edited by Roger Anker,
+  with a preface by Christopher Beaumont, a foreword by Richard Matheson and an afterword by Earl Hamner: eight
+  produced scripts and the unproduced ''Gentlemen, Be Seated''.'
 relevance: core
 research_confidence: medium
 sources:
@@ -17,5 +18,45 @@ sources:
   url: https://www.publishersweekly.com/9781887368735
 - title: Gauntlet Press product page
   url: https://www.gauntletpress.com/product/the-twilight-zone-scripts-of-charles-beaumont/
-last_verified: '2026-11-19'
+- title: 'AuthorWars (ISFDb): The Twilight Zone Scripts of Charles Beaumont, Volume One'
+  url: https://authorwars.com/publications/the-twilight-zone-scripts-of-charles-beaumont-volume-one-369206.html
+  note: 'Read 2026-12-02: 2004, 440 pages, hardcover, ISBN-10 1887368736.'
+- title: 'Gauntlet Press: The Twilight Zone Scripts of Charles Beaumont'
+  url: https://www.gauntletpress.com/?p=293
+  note: 'Read 2026-12-02: published 2004; only scripts Beaumont wrote alone.'
+- title: 'Camelot Books: contents of volume 1'
+  url: https://camelotbooks.com/the-twilight-zone-scripts-of-charles-beaumont-vol.-1.html
+  note: 'Read 2026-12-02: the only page found that lists the contents.'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Perchance to Dream
+  episode: 1959/perchance-to-dream
+- title: A Nice Place to Visit
+  episode: 1959/a-nice-place-to-visit
+- title: The Howling Man
+  episode: 1959/the-howling-man
+- title: The Prime Mover
+  episode: 1959/the-prime-mover
+- title: The Jungle
+  episode: 1959/the-jungle
+- title: Person or Persons Unknown
+  episode: 1959/person-or-persons-unknown
+- title: In His Image
+  episode: 1959/in-his-image
+- title: Passage on the Lady Anne
+  episode: 1959/passage-on-the-lady-anne
+- title: Gentlemen, Be Seated
+  note: unproduced teleplay, final draft; later made for radio
+  episode: radio/gentlemen-be-seated
+contents_source: https://camelotbooks.com/the-twilight-zone-scripts-of-charles-beaumont-vol.-1.html
+episodes:
+- 1959/perchance-to-dream
+- 1959/a-nice-place-to-visit
+- 1959/the-howling-man
+- 1959/the-prime-mover
+- 1959/the-jungle
+- 1959/person-or-persons-unknown
+- 1959/in-his-image
+- 1959/passage-on-the-lady-anne
+pages: 440

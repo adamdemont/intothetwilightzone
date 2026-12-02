@@ -4,6 +4,7 @@
 // issues either side of it. A title record (kind: title) is the magazine as a whole: its run, its editors and every
 // issue in order.
 import RecordPage from '../../components/RecordPage.astro';
+import ScriptList from '../../components/ScriptList.astro';
 import { getCollection } from 'astro:content';
 import { resolveRef, personUrl } from '../../lib/data';
 export async function getStaticPaths() {
@@ -38,13 +39,15 @@ const SITE: Record<string, string> = { 'twilightzonevortex.blogspot.com': 'The T
 const site = (u: string) => { try { const h = new URL(u).hostname; return SITE[h] ?? h.replace(/^www\./, ''); } catch { return 'source'; } };
 const year = (s?: string) => (s ?? '').match(/\d{4}/)?.[0];
 ---
-<RecordPage col="magazines" entry={entry} skip={['contents', 'contents_source', 'editors', 'number', 'magazine', 'kind', 'run', ...(isTitle ? ['cover_date'] : [])]}>
+<RecordPage col="magazines" entry={entry} skip={['teleplays', 'contents', 'contents_source', 'editors', 'number', 'magazine', 'kind', 'run', ...(isTitle ? ['cover_date'] : [])]}>
   <Fragment slot="facts">
     {!isTitle && d.magazine && <><dt>Magazine</dt><dd>{titleRec ? <a href={`/magazines/${titleRec.id}/`}>{d.magazine}</a> : d.magazine}{d.number != null && <> · No. {d.number}</>}</dd></>}
     {isTitle && d.editors?.length > 0 && <><dt>Editors</dt><dd>{d.editors.map((e: any, i: number) => <>{i > 0 && '; '}{link(e.name) ? <a href={link(e.name)}>{e.name}</a> : e.name} <span class="muted">({e.period})</span></>)}</dd></>}
     {isTitle && d.run && <><dt>Run</dt><dd>{d.run.replace('-', ' to ')}</dd></>}
     {isTitle && <><dt>Issues</dt><dd>{(() => { const n = siblings.filter((r) => r.data.kind === 'issue').length; const extra = siblings.filter((r) => r.data.kind !== 'issue').map((r) => `the ${r.data.cover_date} ${r.data.kind}`); return `${n} issues${extra.length ? `, plus ${extra.join(' and ')}` : ''}`; })()}</dd></>}
   </Fragment>
+  {/* Scripts plan (2026-12-02): the script list shows only when the contents don't already list the teleplay. */}
+  {!contents.some(({ c }) => c.type === 'teleplay') && d.teleplays.length > 0 && <ScriptList heading={d.teleplays.length > 1 ? 'Scripts printed in this issue' : 'Script printed in this issue'} items={d.teleplays} />}
   {contents.length > 0 && (
     <section>
       <h2>Contents</h2>

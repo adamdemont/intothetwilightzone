@@ -9,23 +9,24 @@ publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Josie Yee
 price: $2.50
-description: May-June 1985 issue (the cover reads June), with a cover illustrating Darrell Schweitzer's "Jungle Eyes". Fiction
-  came from Lisa Tuttle ("Flying to Byzantium"), Roger Zelazny, Charles Baxter and Paul Di Filippo, with two Algernon Blackwood
-  reprints introduced by Mike Ashley. The Night Gallery episode guide by Kathryn M. Drennan and J. Michael Straczynski reached
-  part two, and the teleplay was Serling's "And When the Sky Was Opened".
+description: May-June 1985 issue (the cover reads June), with a cover illustrating Darrell Schweitzer's "Jungle
+  Eyes". Fiction came from Lisa Tuttle ("Flying to Byzantium"), Roger Zelazny, Charles Baxter and Paul Di Filippo,
+  with two Algernon Blackwood reprints introduced by Mike Ashley. The Night Gallery episode guide by Kathryn M.
+  Drennan and J. Michael Straczynski reached part two, and the teleplay was Serling's "And When the Sky Was Opened".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60193
 sources:
 - title: 'ISFDb publication record #60193'
   url: https://www.isfdb.org/cgi-bin/pl.cgi?60193
-  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
-    index and FictionMags).
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the
+    Miller/Contento index and FictionMags).
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-may-june-1985-60193.html
   note: Read 2026-11-24 for the cover credit.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-- title: The issue's contents page (scanned copy at the Internet Archive; not linked because the magazine is in copyright)
+- title: The issue's contents page (scanned copy at the Internet Archive; not linked because the magazine is in
+    copyright)
   note: 'Read 2026-12-02: the contents page credits the cover to Josie Yee.'
 contents:
 - title: Inspirations
@@ -102,3 +103,7 @@ contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60193
 episodes:
 - 1959/and-when-the-sky-was-opened
 last_verified: '2026-12-02'
+teleplays:
+- title: And When the Sky Was Opened
+  writer: Rod Serling
+  episode: 1959/and-when-the-sky-was-opened

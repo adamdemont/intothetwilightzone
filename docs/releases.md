@@ -3,6 +3,26 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-02 — Scripts: where to read every Twilight Zone script
+
+Visitors can now:
+- See the scripts inside every script book, in the book's order, each linked to its episode: all ten volumes of
+  Gauntlet Press's *As Timeless As Infinity* (all 92 of Serling's Twilight Zone scripts, with the alternate drafts
+  each volume adds), the Best of paperback, and the Beaumont, Hamner, Sohl and both Forgotten Gems volumes.
+- Find the 48 issues of The Twilight Zone Magazine (and one TV Guide) that printed a script, on Read > Scripts and on
+  the episode's page.
+- See which libraries hold an episode's original script, down to box and folder: the Wisconsin Historical Society
+  (98 produced and 8 unproduced Twilight Zone scripts), UCLA (46) and Ithaca College.
+- Open any episode page and find "The script" at the top of In print: every book and magazine that prints it and
+  every archive that keeps it.
+- Sort and filter the Scripts table by writer, kind (script book, magazine, archive, unproduced script, single
+  teleplay, stage play), show, number of scripts, year and publisher or archive, and search it by episode title.
+
+Known not to work yet:
+- Matheson's two script volumes don't list their scripts: no readable page names all of them.
+- Ten records found tonight (a Yale collection, six unproduced scripts, three school readers) wait for Adam's review
+  before they show.
+
 ## 2026-12-02 — Comics: every story inside each issue, who made it, and where it was reprinted
 
 Visitors can now:

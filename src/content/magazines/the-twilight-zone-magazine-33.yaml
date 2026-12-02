@@ -8,16 +8,17 @@ order: 33
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 price: $2.50
-description: November-December 1984 issue (the cover reads December), with a cover photograph of Sting from Dune and the
-  Lofficiers' account of that film's long road to the screen. Robert Bloch's "Pumpkin" headed the fiction, Lisa Tuttle interviewed
-  James Herbert, and Robert M. Price traced the legend of Lovecraft's Necronomicon. The teleplay was Serling's "Escape Clause".
+description: November-December 1984 issue (the cover reads December), with a cover photograph of Sting from Dune
+  and the Lofficiers' account of that film's long road to the screen. Robert Bloch's "Pumpkin" headed the fiction,
+  Lisa Tuttle interviewed James Herbert, and Robert M. Price traced the legend of Lovecraft's Necronomicon. The
+  teleplay was Serling's "Escape Clause".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60198
 sources:
 - title: 'ISFDb publication record #60198'
   url: https://www.isfdb.org/cgi-bin/pl.cgi?60198
-  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
-    index and FictionMags).
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the
+    Miller/Contento index and FictionMags).
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 contents:
@@ -99,3 +100,7 @@ contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60198
 episodes:
 - 1959/escape-clause
 last_verified: '2026-12-02'
+teleplays:
+- title: Escape Clause
+  writer: Rod Serling
+  episode: 1959/escape-clause

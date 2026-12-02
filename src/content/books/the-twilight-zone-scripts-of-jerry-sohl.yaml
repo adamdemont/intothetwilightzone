@@ -6,8 +6,10 @@ published: '2004'
 relevance: core
 isbn: '1593930100'
 kind: scripts
-description: Three scripts Jerry Sohl ghost-wrote for credited writer Charles Beaumont, two published
-  for the first time, with an introduction by Christopher Conlon and an afterword by George Clayton Johnson.
+description: The three Twilight Zone scripts Jerry Sohl ghost-wrote for Charles Beaumont, edited with an introduction
+  by Christopher Conlon and an afterword by George Clayton Johnson; two had never been published. The publisher
+  describes the stories (Talky Tina, Martin Senescu's wax museum, the ageless star Pamela Morris) rather than naming
+  them; the titles are the episodes those stories match.
 episodes:
 - 1959/living-doll
 - 1959/the-new-exhibit
@@ -21,5 +23,19 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: BearManor Media page
   url: https://www.bearmanormedia.com/products/the-twilight-zone-scripts-of-jerry-sohl-edited-by-christopher-conlon
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Living Doll
+  author: Jerry Sohl
+  episode: 1959/living-doll
+  note: credited on screen to Charles Beaumont
+- title: The New Exhibit
+  author: Jerry Sohl
+  episode: 1959/the-new-exhibit
+  note: credited on screen to Charles Beaumont
+- title: Queen of the Nile
+  author: Jerry Sohl
+  episode: 1959/queen-of-the-nile
+  note: credited on screen to Charles Beaumont
+contents_source: https://www.bearmanormedia.com/products/the-twilight-zone-scripts-of-jerry-sohl-edited-by-christopher-conlon

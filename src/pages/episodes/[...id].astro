@@ -18,7 +18,7 @@ import { allEpisodes, formatDate, episodeNumber, personUrl, resolveRef, mediumOf
 import { sortKey } from '../../lib/categories';
 import { podcastsAbout } from '../../lib/podcast-episodes';
 import PlayButton from '../../components/PlayButton.astro';
-import { SOURCE_KINDS } from '../../lib/taxonomy.mjs';
+import { SOURCE_KINDS, SCRIPT_BOOK_GROUP } from '../../lib/taxonomy.mjs';
 
 export async function getStaticPaths() {
   const eps = await allEpisodes();
@@ -54,9 +54,17 @@ const themes = themesOfTags(d.themes);
 const PRINT = [['books', 'Books'], ['comics', 'Comics'], ['magazines', 'Magazines'], ['essays', 'Articles and essays']] as const;
 const printAll = (await Promise.all(PRINT.map(async ([col, label]) => (await getCollection(col)).filter((r: any) => !r.data.duplicate_of && (r.data.episodes ?? []).includes(e.id)).map((r: any) => ({ col, label, id: r.id as string, d: r.data as any }))))).flat();
 const stories = printAll.filter((x) => x.col === 'books' && SOURCE_KINDS.has(x.d.kind));
-const printYear = (x: { d: any }) => String(x.d.published ?? x.d.cover_date ?? '').slice(0, 4);
-const inPrint = PRINT.map(([col, label]) => [label, printAll.filter((x) => x.col === col && !stories.includes(x)).sort((a, b) => (printYear(a) || '9999').localeCompare(printYear(b) || '9999') || sortKey(a.d.title).localeCompare(sortKey(b.d.title)))] as const).filter(([, l]) => l.length > 0);
-const inPrintN = inPrint.reduce((n, [, l]) => n + l.length, 0);
+const printYear = (x: { d: any }) => String(x.d.published ?? x.d.cover_date ?? '').match(/\b(1[89]|20)\d\d\b/)?.[0] ?? '';
+// Scripts plan (2026-12-02): where this episode's script can be read or seen: script books and magazines that print it,
+// and the archives whose finding aids list it (with box and folder).
+const isScript = (x: { col: string; d: any }) => (x.col === 'books' && SCRIPT_BOOK_GROUP[x.d.kind]) || (x.col === 'magazines' && (x.d.teleplays ?? []).some((t: any) => t.episode === e.id));
+const scriptPrint = printAll.filter(isScript).sort((a, b) => (printYear(a) || '9999').localeCompare(printYear(b) || '9999') || sortKey(a.d.title).localeCompare(sortKey(b.d.title)));
+for (const m of (await getCollection('magazines')).filter((r) => !r.data.duplicate_of && r.data.teleplays.some((t) => t.episode === e.id) && !printAll.some((x) => x.col === 'magazines' && x.id === r.id))) scriptPrint.push({ col: 'magazines', label: 'Magazines', id: m.id, d: m.data as any });
+for (const k of (await getCollection('books')).filter((r: any) => !r.data.duplicate_of && SCRIPT_BOOK_GROUP[r.data.kind] && (r.data.contents ?? []).some((c: any) => c.episode === e.id) && !printAll.some((x) => x.col === 'books' && x.id === r.id))) scriptPrint.push({ col: 'books', label: 'Books', id: k.id, d: k.data as any });
+scriptPrint.sort((a, b) => (printYear(a) || '9999').localeCompare(printYear(b) || '9999') || sortKey(a.d.title).localeCompare(sortKey(b.d.title)));
+const scriptHeld = (await getCollection('archives')).filter((r) => !r.data.duplicate_of).flatMap((r) => r.data.holdings.filter((h) => h.episode === e.id).map((h) => ({ id: r.id, name: r.data.name, inst: r.data.institution, where: h.where, note: h.note })));
+const inPrint = PRINT.map(([col, label]) => [label, printAll.filter((x) => x.col === col && !stories.includes(x) && !isScript(x)).sort((a, b) => (printYear(a) || '9999').localeCompare(printYear(b) || '9999') || sortKey(a.d.title).localeCompare(sortKey(b.d.title)))] as const).filter(([, l]) => l.length > 0);
+const inPrintN = inPrint.reduce((n, [, l]) => n + l.length, 0) + scriptPrint.length + scriptHeld.length;
 // Podcasts plan Q3: podcast episodes whose titles name this episode, from the episode table.
 const pods = await podcastsAbout(e.id);
 const podNames = [...new Map(pods.map((r) => [r.podcast.id, r.podcast])).values()].sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
@@ -142,7 +150,16 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
   {inPrintN > 0 && (
     <section id="in-print">
       <h2>In print <span class="muted small">({inPrintN})</span></h2>
-      <p class="small muted">Books, comics, magazines and essays that reprint, adapt or discuss this episode.</p>
+      <p class="small muted">Where to read the script, and the books, comics, magazines and essays that reprint, adapt or discuss this episode.</p>
+      {(scriptPrint.length > 0 || scriptHeld.length > 0) && (
+        <>
+          <h3>The script</h3>
+          <ul class="plain">
+            {scriptPrint.map((x) => <li><a href={`/${x.col}/${x.id}/`}>{x.d.title}</a>{(() => { const m = [x.col === 'magazines' ? 'printed in the magazine' : x.d.authors?.slice(0, 2).join(', '), x.col === 'magazines' ? undefined : x.d.publisher, printYear(x)].filter(Boolean).join(' · '); return m && <span class="muted small"> · {m}</span>; })()}</li>)}
+            {scriptHeld.map((h) => <li><a href={`/archives/${h.id}/`}>{h.name}</a><span class="muted small"> · {[h.inst, h.where, h.note].filter(Boolean).join(' · ')}</span></li>)}
+          </ul>
+        </>
+      )}
       {inPrint.map(([label, list]) => (
         <>
           <h3>{label}</h3>

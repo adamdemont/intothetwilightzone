@@ -10,20 +10,20 @@ editor: T.E.D. Klein
 cover_artist: Gahan Wilson
 price: $2.50
 description: July-August 1985 issue (the cover reads August), the last edited by T.E.D. Klein, whose farewell editorial
-  is titled "Bye!". Gahan Wilson drew the cover and wrote on Cthulhu; the fiction included Nelson S. Bond's "The Bookshop"
-  and an M. R. James reprint. Part three of the Night Gallery guide ran, and the teleplay was Serling's "The Mighty Casey".
-  A printing error duplicated a page in the Cocoon article, which the next issue acknowledged.
+  is titled "Bye!". Gahan Wilson drew the cover and wrote on Cthulhu; the fiction included Nelson S. Bond's "The
+  Bookshop" and an M. R. James reprint. Part three of the Night Gallery guide ran, and the teleplay was Serling's
+  "The Mighty Casey". A printing error duplicated a page in the Cocoon article, which the next issue acknowledged.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60178
 sources:
 - title: 'ISFDb publication record #60178'
   url: https://www.isfdb.org/cgi-bin/pl.cgi?60178
-  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
-    index and FictionMags).
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the
+    Miller/Contento index and FictionMags).
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/books/rod-serlings-the-twilight-zone-magazine-july-august-1985-1272151.html
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July-August 1985 issue names "Author: Gahan
-    Wilson".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July-August 1985 issue names "Author:
+    Gahan Wilson".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 contents:
@@ -107,3 +107,7 @@ contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60178
 episodes:
 - 1959/the-mighty-casey
 last_verified: '2026-12-02'
+teleplays:
+- title: The Mighty Casey
+  writer: Rod Serling
+  episode: 1959/the-mighty-casey

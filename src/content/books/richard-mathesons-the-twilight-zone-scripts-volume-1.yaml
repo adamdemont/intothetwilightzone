@@ -5,8 +5,11 @@ authors:
 publisher: Gauntlet Press
 published: '2001'
 kind: scripts
-description: The first of two volumes collecting Richard Matheson's teleplays for the original series,
-  edited by Stanley Wiater with commentary.
+description: The first of two Gauntlet Press paperbacks of Richard Matheson's Twilight Zone teleplays, edited by
+  Stanley Wiater, with Matheson's commentary on each. Publishers Weekly's review says it holds 14 complete scripts
+  and names 'The Invaders' and 'A World of Difference'. Cemetery Dance's 1998 limited hardcover, which the second
+  paperback reprints from, is described by its publisher as 14 full-length teleplays; the sources do not agree on
+  how the scripts were split, and no readable page lists them all.
 ids:
   goodreads: '219546'
   amazon_asin: '1887368426'
@@ -17,5 +20,31 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: Gauntlet Press Vol. 2 page (linked from series)
   url: https://www.gauntletpress.com/product/richard-mathesons-the-twilight-zone-scripts-vol-2/
-last_verified: '2026-11-19'
+- title: Publishers Weekly review (2001-05-01)
+  url: https://publishersweekly.com/9781887368421
+  note: 'Read 2026-12-02: 14 complete scripts, edited by Stanley Wiater; 392 pages; a second volume to follow.'
+- title: 'Cemetery Dance: Richard Matheson''s The Twilight Zone Scripts (1998 limited edition)'
+  url: https://www.cemeterydance.com/richard-mathesons-the-twilight-zone-scripts.html
+last_verified: '2026-12-02'
 locked: true
+isbn: '9781887368421'
+pages: 392
+contents: []
+episodes:
+- 1959/the-invaders
+- 1959/a-world-of-difference
+editions:
+- published: '1998'
+  publisher: Cemetery Dance Publications
+  format: hardcover
+  title: Richard Matheson's The Twilight Zone Scripts
+  isbn: '1881475360'
+  pages: 655
+  note: Limited edition of 500 signed numbered and 52 lettered copies; the publisher describes "14 full-length teleplays".
+  source: https://www.cemeterydance.com/richard-mathesons-the-twilight-zone-scripts.html
+- published: '2001'
+  publisher: Gauntlet Press
+  format: trade-paperback
+  isbn: '9781887368421'
+  pages: 392
+  source: https://publishersweekly.com/9781887368421

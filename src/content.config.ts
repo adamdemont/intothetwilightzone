@@ -390,6 +390,8 @@ const magazines = defineCollection({
     // or title (the magazine as a whole: its history and every issue in order; Magazines plan, 2026-12-02).
     kind: z.string().optional(),
     isbn: z.string().optional(),
+    // Scripts plan (2026-12-02, Q2): the teleplay or script the issue printed, with the episode it was written for.
+    teleplays: z.array(z.object({ title: z.string(), writer: z.string().optional(), episode: z.string().optional(), where: z.string().optional(), note: z.string().optional() })).default([]),
     // The issue's own number within its magazine (No. 4 of Night Cry), and its volume and number as printed.
     number: z.number().optional(),
     volume_number: z.string().optional(),
@@ -581,6 +583,10 @@ const archives = defineCollection({
     extent: z.string().optional(),
     description: z.string().optional(),
     url: z.string().optional(),
+    // Scripts plan (2026-12-02, Q3): the Twilight Zone, Night Gallery and Serling scripts the finding aid lists, with
+    // box and folder (`where`), from the finding aid named in `holdings_source`.
+    holdings: z.array(z.object({ title: z.string(), writer: z.string().optional(), episode: z.string().optional(), where: z.string().optional(), note: z.string().optional() })).default([]),
+    holdings_source: z.string().url().optional(),
     ...common,
   }),
 });

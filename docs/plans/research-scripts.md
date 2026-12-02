@@ -120,10 +120,51 @@ them.
   the Serling estate are official; archives are neither and sit on the official shelf only when they hold the
   makers' own papers.
 
+- **Q8. Sohl's three scripts.** BearManor describes the stories (Talky Tina, Martin Senescu's wax museum, the ageless
+  star Pamela Morris) instead of naming them; the book's contents name the episodes those stories match ("Living
+  Doll", "The New Exhibit", "Queen of the Nile"), labelled as such.
+- **Q9. Unproduced scripts in the finding aids.** Wisconsin files eight scripts under unproduced Twilight Zone work
+  (seven, plus a copy of "The Arrival"); six that had no record became unproduced-script records. No writer is
+  recorded, because the finding aid names none; each summary says Serling's authorship is only inferred from their
+  place in his papers. UCLA's scripts by other writers with no episode of that title are listed on the archive page only.
+- **Q10. Magazine #18.** "A Machine to Answer the Question" is a Serling radio script (ISFDb), not a teleplay; the
+  issue stays on Scripts, labelled so.
+
 ## 10. Waiting on Adam
 
-(nothing yet)
+- **New records stay pending.** The build process will not let Claude write include decisions, so the 10 records
+  found tonight show on preview builds only until Adam approves them (review sheet
+  /mnt/project-files/overnight-2026-12-02/review-items-scripts.csv): the Yale Beinecke collection, six unproduced
+  scripts from the Wisconsin finding aid, *Tales of Terror*, Scholastic's *A Collection of Prose and Poetry on the
+  Theme of Tomorrow*, and Vidal's *Best Television Plays*.
 
 ## 11. Found, for later
 
-(filled as the work goes)
+Each with the reason it is not done:
+- **Matheson's two volumes:** no readable page lists the 14 and 6 scripts by title (Publishers Weekly names two,
+  Locus none, Cemetery Dance none). Needs the ISFDb contents page (isfdb.org refuses the reader) or a copy.
+- **Twilight Zone Magazine 1984-85:** done after the Magazines work (PR #162) read each issue's ISFDb contents:
+  #31 "The Hitch-Hiker", #32 "To Serve Man", #33 "Escape Clause", #36 "And When the Sky Was Opened" and #37 "The
+  Mighty Casey" now join Scripts. #34's contents list no teleplay.
+- **Two lists of an issue's teleplays.** Magazine issues now have `contents` (type teleplay) from the Magazines work
+  and `teleplays` from this plan; the issue page shows the script list only when its contents don't already. Folding
+  `teleplays` into `contents` is a later clean-up (it needs the table, episode page and taxonomy to read contents).
+- **"Requiem for a Heavyweight and Other Plays"** (spreadsheet only): no catalogue record with this title and
+  contents was found. Kept, unverified.
+- **Writing for the Twilight Zone, Twilight Zone Scripts and Stories:** no readable
+  contents page found. George Clayton Johnson's book also exists as a 1977 advance copy, "Scripts and Stories Written
+  for 'The Twilight Zone'" (San Diego, Valcour Krueger), in Theodore Sturgeon's papers at the University of Kansas
+  (MS 254, box 8, folder 1): https://archives.lib.ku.edu/repositories/3/archival_objects/243598.
+- **Chitlik and Finch:** *Scripts from the New Twilight Zone* (self-published 2026) has no readable contents; the
+  four single 1985-series teleplay rows say no print edition is confirmed.
+- **San Francisco State University Television Scripts Collection** holds Serling's 1952 "The Sergeant" (Armstrong
+  Circle Theatre, with Roger Garis) and, per a part of the finding aid not read word for word, scripts of The Loner;
+  not a Twilight Zone holding, so not added tonight:
+  https://oac.cdlib.org/findaid/ark:/13030/c86h4qq5/entire_text/.
+- **UCLA's Television series scripts collection (PASC 81)** has no item list online, so whether it holds Twilight
+  Zone scripts is unknown.
+- **Unlicensed script copies.** No Film School (2023) links PDFs of three Serling scripts, one hosted by Ithaca College
+  and two by unofficial uploaders; not linked (Q4). The Ithaca-hosted copy could be linked if Ithaca confirms it is
+  meant to be public.
+- **Serling's letters about script requests** (SYFY WIRE, 2026-03-27): he lent and sent scripts to fans and schools.
+  Worth an article record on Read > Articles.

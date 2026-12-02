@@ -5,9 +5,9 @@ authors:
 publisher: Gauntlet Press
 published: '2005'
 kind: scripts
-description: Volume 2 of Gauntlet Press's ten-volume hardcover set collecting every Twilight Zone teleplay
-  Rod Serling wrote, edited and annotated by Tony Albarella. It reprints 9 of Serling's scripts, some
-  in alternate drafts, with commentary and background material.
+description: Volume 2 of As Timeless As Infinity, Gauntlet Press's ten-volume signed limited edition of every Twilight
+  Zone teleplay Rod Serling wrote, edited with commentary by Tony Albarella from Serling's own copies. It holds
+  9 scripts, some with an earlier draft or alternate version beside the shooting script.
 episodes:
 - 1959/walking-distance
 - 1959/judgment-night
@@ -17,6 +17,7 @@ episodes:
 - 1959/the-trade-ins
 - 1959/of-late-i-think-of-cliffordville
 - 1959/a-short-drink-from-a-certain-fountain
+- 1959/i-am-the-nightcolor-me-black
 relevance: core
 research_confidence: high
 sources:
@@ -28,7 +29,29 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 - title: Goodreads series page
   url: https://www.goodreads.com/series/259667-as-timeless-as-infinity-the-complete-twilight-zone-scripts-of-rod-serli
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true
 categories:
 - reading/serling-own-writing
+contents:
+- title: Walking Distance
+  episode: 1959/walking-distance
+- title: Judgment Night
+  episode: 1959/judgment-night
+- title: King Nine Will Not Return
+  episode: 1959/king-nine-will-not-return
+- title: The Silence
+  episode: 1959/the-silence
+  note: final shooting script and an earlier alternate version
+- title: The Passersby
+  episode: 1959/the-passersby
+- title: The Trade-Ins
+  episode: 1959/the-trade-ins
+- title: Of Late I Think of Cliffordville
+  episode: 1959/of-late-i-think-of-cliffordville
+  note: hour-long script
+- title: A Short Drink from a Certain Fountain
+  episode: 1959/a-short-drink-from-a-certain-fountain
+- title: I Am the Night - Color Me Black
+  episode: 1959/i-am-the-nightcolor-me-black
+contents_source: https://www.gauntletpress.com/product/the-complete-twilight-zone-scripts-of-rod-serling-2/

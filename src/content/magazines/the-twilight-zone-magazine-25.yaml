@@ -20,7 +20,8 @@ research_confidence: high
 sources:
 - title: 'ISFDB: cover art title record'
   url: https://www.isfdb.org/cgi-bin/title.cgi?149962
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July/August 1983 issue names "Author: Joe Burleson".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July/August 1983 issue names "Author:
+    Joe Burleson".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 25'
@@ -97,3 +98,7 @@ contents:
 - title: Looking Ahead
   type: preview
 contents_source: https://twilightzonevortex.blogspot.com/2021/09/reading-rod-serlings-twilight-zone.html
+teleplays:
+- title: Five Characters in Search of an Exit
+  writer: Rod Serling
+  episode: 1959/five-characters-in-search-of-an-exit

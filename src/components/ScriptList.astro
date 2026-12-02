@@ -1,0 +1,23 @@
+---
+// Scripts plan (2026-12-02): the scripts a magazine issue printed or an archive holds, each linked to the episode it
+// was written for. Used by the magazine and archive pages; the book page lists its own contents.
+import { resolveRef } from '../lib/data';
+interface Item { title: string; writer?: string; episode?: string; where?: string; note?: string }
+interface Props { heading: string; items: Item[]; intro?: string; source?: string; sourceLabel?: string }
+const { heading, items, intro, source, sourceLabel } = Astro.props;
+const rows = await Promise.all(items.map(async (c) => ({ c, ep: c.episode ? await resolveRef(c.episode) : undefined })));
+// When the script's title is the episode's, the title itself links to the episode; otherwise "for <episode>" follows.
+const same = (a: string, b: string) => { const k = (t: string) => t.toLowerCase().replace(/^(the|a|an)\s+/, '').replace(/[^a-z0-9]/g, ''); return k(a) === k(b); };
+---
+{rows.length > 0 && (
+  <section id="scripts">
+    <h2>{heading} <span class="muted small">({rows.length})</span></h2>
+    {intro && <p class="small muted">{intro}</p>}
+    <ol class="contents-list">
+      {rows.map(({ c, ep }) => (
+        <li>{ep && same(c.title, ep.title) ? <a href={ep.url}>{c.title}</a> : <cite>{c.title}</cite>}{c.writer && <span class="muted"> by {c.writer}</span>}{ep && !same(c.title, ep.title) && <> · for <a href={ep.url}>{ep.title}</a></>}{c.where && <span class="small muted"> · {c.where}</span>}{c.note && <span class="small muted"> ({c.note})</span>}</li>
+      ))}
+    </ol>
+    {source && <p class="small">From <a href={source}>{sourceLabel ?? 'the finding aid'}</a>.</p>}
+  </section>
+)}

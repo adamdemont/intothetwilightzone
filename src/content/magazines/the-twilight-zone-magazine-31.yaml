@@ -9,18 +9,18 @@ publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 price: $2.50
 pages: 104
-description: July-August 1984 issue (the cover reads August). Its film coverage leaned on Star Trek III, with a preview,
-  an interview with Leonard Nimoy and a cover photograph of Cathie Shirriff, alongside a profile of Harrison Ford. Fiction
-  came from Nancy Kress, Steven Millhauser and Chet Williamson; Jack Sullivan wrote on Shirley Jackson and the issue reprinted
-  her "One Ordinary Day, with Peanuts". David J. Schow's Outer Limits guide reached part four, and the classic teleplay
-  was Serling's "The Hitch-Hiker".
+description: July-August 1984 issue (the cover reads August). Its film coverage leaned on Star Trek III, with a
+  preview, an interview with Leonard Nimoy and a cover photograph of Cathie Shirriff, alongside a profile of Harrison
+  Ford. Fiction came from Nancy Kress, Steven Millhauser and Chet Williamson; Jack Sullivan wrote on Shirley Jackson
+  and the issue reprinted her "One Ordinary Day, with Peanuts". David J. Schow's Outer Limits guide reached part
+  four, and the classic teleplay was Serling's "The Hitch-Hiker".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60177
 sources:
 - title: 'ISFDb publication record #60177'
   url: https://www.isfdb.org/cgi-bin/pl.cgi?60177
-  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
-    index and FictionMags).
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the
+    Miller/Contento index and FictionMags).
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-july-august-1984-60177.html
   note: Read 2026-11-24 for the cover credit.
@@ -104,3 +104,7 @@ contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60177
 episodes:
 - 1959/the-hitch-hiker
 last_verified: '2026-12-02'
+teleplays:
+- title: The Hitch-Hiker
+  writer: Rod Serling
+  episode: 1959/the-hitch-hiker
