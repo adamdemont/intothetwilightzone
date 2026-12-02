@@ -23,6 +23,25 @@ Known not to work yet:
 - The TZ Trivia Quiz Book's contents and editor are unknown; Famous Monsters of Filmland #259's Twilight Zone coverage is
   still unverified.
 
+## 2026-12-02 — Short stories: eight more adapted stories, and every gap explained
+
+Visitors can now:
+- Read pages for eight more adapted stories, seven behind Night Gallery segments and one behind a 1985 episode, each saying where it
+  first appeared: André Maurois's "The House", Miriam Allen deFord's "A Death in the Family", August Derleth's "House
+  – with Ghost", R. C. Cook's "Green Fingers", Shamus Frazer's "The Tune in Dan's Café", Martin Waddell's "Whisper",
+  Vivian Meik's "The Doll of Death", and Arthur Gray's "The Everlasting Club" (The Cambridge Review, 1910), which
+  became "Devil's Alphabet".
+- See where eight more stories first appeared (among them Kuttner and Moore's "What You Need", Astounding, October 1945,
+  and A. E. van Vogt's "The Witch", Unknown Worlds, February 1943).
+
+Waiting for Adam's approval (preview builds only): the eight new story pages.
+
+Known not to work yet:
+- 13 stories still don't say where they first appeared: catalogues list no printing for them, or list one without
+  naming it. Each is named, with what was searched, in docs/plans/research-short-stories.md.
+- No story page for Night Gallery's "The Flip-Side of Satan", "Hell's Bells" and "Miracle at Camafeo", or the 1985
+  "Need to Know": no source names the stories they came from.
+
 ## 2026-12-02 — Short stories: Serling's own stories, the anthology originals, and where each story first appeared
 
 Visitors can now:
