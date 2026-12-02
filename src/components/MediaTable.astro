@@ -1,6 +1,8 @@
 ---
 // A sortable, filterable table of Media Library items (one type per page). ?in=<category or category/sub>,
-// ?rights= and ?q= preset the filters; #<item id> highlights one item.
+// ?rights= and ?q= preset the filters; #<item id> highlights one item. Every row is in the page (so search, filters,
+// sorting and the site search see them all), but only the first 100 that match are shown, with Show more and Show all
+// buttons: laying out a thousand rows at once made long tables slow to open on phones.
 import { catalog, type LibItem } from '../lib/catalog';
 import { sortKey } from '../lib/taxonomy.mjs';
 interface Props { items: LibItem[] }
@@ -19,10 +21,11 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
   <label>Search <input id="f-q" type="search" placeholder="Title, credit, source, page" /></label>
   <span id="f-count" class="small muted" role="status"></span>
 </form>
+<script is:inline>document.documentElement.classList.add('lib-paging');</script>
 <div class="table-wrap">
   <table class="lib" id="lib">
     <thead><tr>
-      <th data-sort="title">Title</th><th data-sort="credit">Credit and source</th><th data-sort="date">Date</th><th>Rights</th><th data-sort="on">Appears on</th>
+      <th data-sort="title"><button type="button">Title</button></th><th data-sort="credit"><button type="button">Credit and source</button></th><th data-sort="date"><button type="button">Date</button></th><th>Rights</th><th data-sort="on"><button type="button">Appears on</button></th>
     </tr></thead>
     <tbody>
       {items.map((m) => (
@@ -40,6 +43,10 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
     </tbody>
   </table>
 </div>
+<p class="gt-more lib-more">
+  <button type="button" class="btn" id="lib-more" hidden>Show 100 more</button>
+  <button type="button" class="btn" id="lib-all" hidden>Show all</button>
+</p>
 <script is:inline>
   (() => {
     const $ = (id) => document.getElementById(id);
@@ -50,29 +57,46 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
     $('f-in').value = p.get('in') || '';
     if ($('f-rights')) $('f-rights').value = p.get('rights') || '';
     $('f-q').value = p.get('q') || '';
+    const PAGE = 100;
+    let limit = PAGE, hits = rows;
+    const show = () => {
+      const keep = new Set(hits.slice(0, limit));
+      for (const row of rows) row.hidden = !keep.has(row);
+      const n = Math.min(limit, hits.length);
+      $('f-count').textContent = hits.length === rows.length
+        ? (n < rows.length ? `${n} of ${rows.length} shown` : `All ${rows.length} shown`)
+        : `${hits.length} of ${rows.length} match${n < hits.length ? `, first ${n} shown` : ''}`;
+      $('lib-more').hidden = $('lib-all').hidden = n >= hits.length;
+      $('lib-more').textContent = `Show ${Math.min(PAGE, hits.length - n)} more`;
+      $('lib-all').textContent = `Show all ${hits.length}`;
+    };
     const apply = () => {
       const inn = $('f-in').value, r = $('f-rights')?.value || '', q = $('f-q').value.trim().toLowerCase();
-      let n = 0;
-      for (const row of rows) {
-        const ok = (!inn || row.dataset.in.split(' ').includes(inn)) && (!r || row.dataset.rights === r) && (!q || row.dataset.text.includes(q));
-        row.hidden = !ok; if (ok) n++;
-      }
-      $('f-count').textContent = `${n} of ${rows.length} shown`;
+      // Rows in their current (sorted) order.
+      hits = [...tbody.rows].filter((row) => (!inn || row.dataset.in.split(' ').includes(inn)) && (!r || row.dataset.rights === r) && (!q || row.dataset.text.includes(q)));
+      limit = PAGE;
+      show();
       const u = new URLSearchParams();
       if (inn) u.set('in', inn); if (r) u.set('rights', r); if (q) u.set('q', q);
       history.replaceState(null, '', `${location.pathname}${u.toString() ? '?' + u : ''}${location.hash}`);
     };
+    $('lib-more').addEventListener('click', () => { const first = hits[limit]; limit += PAGE; show(); first?.querySelector('a')?.focus(); });
+    $('lib-all').addEventListener('click', () => { const first = hits[limit]; limit = hits.length; show(); first?.querySelector('a')?.focus(); });
     for (const id of ['f-in', 'f-rights']) $(id)?.addEventListener('change', apply);
     $('f-q').addEventListener('input', apply);
     let dir = 1, last = '';
-    for (const th of document.querySelectorAll('#lib th[data-sort]')) th.addEventListener('click', () => {
+    for (const th of document.querySelectorAll('#lib th[data-sort]')) th.querySelector('button').addEventListener('click', () => {
       const k = th.dataset.sort; dir = last === k ? -dir : 1; last = k;
       const val = (r) => k === 'on' ? String(r.dataset.on).padStart(4, '0') : r.dataset[k] || '~';
       rows.sort((a, b) => val(a).localeCompare(val(b)) * dir).forEach((r) => tbody.appendChild(r));
       document.querySelectorAll('#lib th').forEach((x) => x.removeAttribute('aria-sort'));
       th.setAttribute('aria-sort', dir > 0 ? 'ascending' : 'descending');
+      const kept = new Set(hits);
+      hits = [...tbody.rows].filter((row) => kept.has(row));
+      show();
     });
     apply();
-    if (location.hash) { const r = document.getElementById(location.hash.slice(1)); if (r) { r.hidden = false; r.classList.add('hit'); r.scrollIntoView({ block: 'center' }); } }
+    document.documentElement.classList.remove('lib-paging');
+    if (location.hash) { const r = document.getElementById(location.hash.slice(1)); if (r) { if (!hits.includes(r)) hits = [...hits, r]; limit = Math.max(limit, hits.indexOf(r) + 1); show(); r.classList.add('hit'); r.scrollIntoView({ block: 'center' }); } }
   })();
 </script>
