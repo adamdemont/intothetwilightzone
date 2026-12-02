@@ -1031,10 +1031,14 @@ export function place(col, id, d, ctx = {}) {
         add('reviews', { contemporary: 'contemporary', retrospective: 'retrospective', ranking: 'rankings', 'awards-citation': 'awards-citations' }[rt]);
       } else if (k === 'speech' || k === 'lecture') {
         add('lectures', (d.authors ?? []).some(isSerlingName) ? 'serling-lectures' : 'academic', (d.authors ?? []).some(isSerlingName) ? 'Speeches and lectures' : undefined);
+        // Essays plan (2026-12-02, D3): Serling's speeches whose text is in print or online also sit on Essays.
+        if (k === 'speech' && (d.authors ?? []).some(isSerlingName) && d.links?.online) add('reading', 'essays', "Rod Serling's own essays and speeches", '00');
       } else if (k === 'script') add('reading', 'scripts', 'Single scripts');
       // A short story by Serling himself (The Strand, 2024) sits on Short stories (Adam, 2026-11-28), not Essays.
       else if (/\bshort story\b/i.test(d.description ?? '') && (d.authors ?? []).some(isSerlingName)) add('reading', 'short-stories', "Rod Serling's short stories");
       else if (k === 'interview' || k === 'article') add('reading', 'articles', k === 'interview' ? 'Interviews' : 'Articles');
+      // Essays plan (2026-12-02, D3): Serling's own essays head the Essays table.
+      else if (k === 'essay' && (d.authors ?? []).some(isSerlingName)) add('reading', 'essays', "Rod Serling's own essays and speeches", '00');
       else add('reading', 'essays', { 'journal-article': 'Journal articles', 'book-chapter': 'Book chapters', essay: 'Essays', 'academic-thesis': 'Theses and dissertations' }[k] ?? 'Essays');
       break;
     }

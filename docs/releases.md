@@ -3,6 +3,29 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-02 — Essays: Serling's own essays first, 35 new essays and chapters
+
+Visitors can now:
+- Start the Essays table with Rod Serling's own essays and printed speeches, gathered in one group: his Writer's
+  Digest essays of 1953, 1955 and 1957, his introductions to the anthologies *Triple W* (1963) and *Devils and Demons*
+  (1967), "Reflections on War" (2019, credited with Anne Serling), and his commencement speeches with their texts.
+- Read about 29 more critical essays, journal articles and book chapters, each linked to its publisher or DOI:
+  all of *Philosophy in The Twilight Zone*'s chapters, Derek Kompare in *How to Watch Television*, Lester H. Hunt's
+  Oxford Bibliographies guide, chapters on Matheson's noir, Wes Craven's 1985 segments, Spielberg and the 1983 film,
+  Bradbury, aging, Jewish science fiction and baseball, Matt Zoller Seitz on the show's metaphors, and a Brazilian thesis.
+- Filter the Essays table by what a piece is about (which series, the 1983 film, Night Gallery or Serling himself)
+  and by who wrote it (Serling or others), and find essays on the episode pages they discuss ("Nick of Time",
+  "Nothing in the Dark", "A Piano in the House", "The Invaders", "Eye of the Beholder", "The Monsters Are Due on Maple
+  Street").
+
+Known not to work yet:
+- About 40 signed essays still sit on Articles; they move to Essays in the next change, after the Articles work that
+  edits the same records.
+- Three chapters with no author in any source read, and two titles that may only borrow the phrase, are left out
+  (listed in docs/plans/research-essays.md).
+- *The Many Lives of The Twilight Zone* (2022) doesn't list its essays yet: the library catalogue that has its
+  contents refused the reader.
+
 ## 2026-12-02 — Scripts: where to read every Twilight Zone script
 
 Visitors can now:

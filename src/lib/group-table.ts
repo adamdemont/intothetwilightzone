@@ -438,10 +438,25 @@ export async function groupTables(): Promise<Map<string, Table>> {
   }
   {
     const KIND: Record<string, string> = { essay: 'Essay', 'journal-article': 'Journal article', 'book-chapter': 'Book chapter', speech: 'Speech', review: 'Review', 'academic-thesis': 'Thesis', lecture: 'Lecture', interview: 'Interview', article: 'Article', script: 'Script' };
-    const b = readRows('essays', (e, d) => ({ v: { author: d.authors, pub: d.published_in, kind: KIND[d.kind] }, o: { author: by(d.authors), year: yearIn(d.published ?? e.meta) } }));
+    // Essays plan (2026-12-02, section 4): "About" says which show a piece is about, from the episodes it names,
+    // else from its title; "Serling" marks his own essays and printed speeches.
+    const about = (e: Entry, d: any): string[] => {
+      const out = new Set<string>();
+      for (const r of list(d.episodes)) { const p = r.split('/')[0]; if (SERIES_SHORT[p]) out.add(SERIES_SHORT[p]); }
+      const t = `${e.title} ${d.published_in ?? ''}`;
+      if (/Night Gallery/i.test(t)) out.add('Night Gallery');
+      if (/Twilight Zone: The Movie|Spielberg/i.test(t)) out.add('1983 film');
+      if (/\(1985\)|1985 Twilight Zone|Wes Craven/i.test(t)) out.add('1985 series');
+      if (/\b(2019|Peele)\b/.test(e.title)) out.add('2019 series');
+      if (!out.size && /Rod Serling|Serling\b/i.test(e.title)) out.add('Rod Serling');
+      if (!out.size && /Twilight Zone/i.test(t)) out.add('The Twilight Zone');
+      return [...out];
+    };
+    const b = readRows('essays', (e, d) => ({ v: { author: d.authors, pub: d.published_in, kind: KIND[d.kind], about: about(e, d), own: list(d.authors).some((a) => /rod serling/i.test(a)) ? 'Rod Serling' : 'Others' }, o: { author: by(d.authors), year: yearIn(d.published ?? e.meta) } }));
     finish('reading/essays', READ_LABEL.essays, 'essays', b, [
       { key: 'author', label: 'Author', filter: true, sort: 'text' }, { key: 'pub', label: 'Published in', filter: true }, { key: 'year', label: 'Year', sort: 'date', narrow: true },
-      { key: 'kind', label: 'Kind', filter: true, narrow: true }, topic], { actions: READ });
+      { key: 'kind', label: 'Kind', filter: true, narrow: true }, { key: 'about', label: 'About', filter: true, narrow: true },
+      { key: 'own', label: 'Written by', filter: true, show: false }, topic], { actions: READ });
   }
   {
     // Magazines plan (2026-12-02): No. is the issue's own number within its magazine; Kind tells issues from specials,
