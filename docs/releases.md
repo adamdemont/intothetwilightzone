@@ -14,7 +14,7 @@ Visitors can now:
 - See magazine work on the People pages of contributors who already have one (Stephen King, Richard Matheson, Harlan
   Ellison and others).
 - Find five more magazines: the December 1984 TZ Trivia Quiz Book special, TV Guide's 1972 Rod Serling cover and its
-  2019 cover story, Fangoria #30 and Starlog #75 on Twilight Zone: The Movie.
+  2019 cover story, Fangoria #30 and Starlog #75 on Twilight Zone: The Movie, and Dark Discoveries #14, a 2009 fiftieth-anniversary special.
 - Filter the Magazines table by kind (issue, special, annual, cover story) and see Night Cry numbered 1 to 11.
 
 Known not to work yet:

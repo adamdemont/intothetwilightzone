@@ -119,5 +119,7 @@ checklists. Other magazines: Wikipedia's lists of TV Guide and Fangoria covers; 
   their records already say which are uncertain.
 - **Part 18 of the Vortex series** was not found from here; issue 18's contents come from ISFDb instead.
 - **More cover stories:** the Wikipedia cover lists for TV Guide (1950s to 2010s) and Fangoria were read in full; Starlog
-  issues were checked only for 1983 and 1985. A wider sweep (Starlog's full run, Cinefantastique, Filmfax, Scarlet
+  issues were checked only for 1983 and 1985. Dark Discoveries #14 (the 2009 fiftieth-anniversary special) was added from
+  two reviews. Filmfax 113, 114, 115 and 119 carry single Twilight Zone interviews (Klugman, Persoff, Del Reisman) per
+  moviemags.com, which go to Articles, not here. A wider sweep (Starlog's full run, Cinefantastique, Filmfax, Scarlet
   Street, RetroFan) needs indexes this session could not reach (moviemags.com lists contents for only some issues).
