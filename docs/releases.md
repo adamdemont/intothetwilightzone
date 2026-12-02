@@ -17,6 +17,29 @@ grew (12,479 links); it now checks many sites at once and always writes its repo
 
 Known not to work yet:
 - The Images table in the Media Library (about 1,000 rows) is still slower to open on older phones than other pages.
+## 2026-12-02 — Articles: every article tied to what it is about, and 26 more
+
+Visitors can now:
+- Open any article, interview or essay and see an "About" line linking the people, films and series it covers, with
+  "Episodes discussed" linking the episodes (139 of the 153 articles and interviews now name their subject).
+- Find articles on the pages of the people, films and series they are about, for example the 1975 Time death notice
+  on Rod Serling's page and the Associated Press obituary on Earl Hamner's (the episodes they discuss already list them
+  under In print).
+- Filter the Articles table by a new About column (1959, 1985, 2002 and 2019 series, the 1983 film, Night Gallery, Rod
+  Serling, the Serling family, cast and crew, the radio dramas, Tower of Terror) and by Obituary as a kind.
+- Read 26 more pieces, each checked for its byline and date: Time's 1958 profile that first mentions the coming
+  "Twilight Zone", Time's 1975 death notice, obituaries of Richard Matheson, George Clayton Johnson and Earl Hamner,
+  history features from HISTORY, Mental Floss, CBS News and The Spokesman-Review, a SYFY WIRE piece on Night Gallery,
+  seven pieces on the making of the 2019 series, and interviews with child actors from five classic episodes, with
+  John Tomerlin (first printed in Filmfax) and with James Gunn about his unfinished Serling film.
+
+Known not to work yet:
+- 14 articles name no subject: six Tower of Terror pieces cover the Disney rides in general (no single place fits),
+  and the rest name only the show.
+- Interviews are shown on the pages of the people they are with and in the Media Library, not on the Articles table
+  (interviews are content, by Adam's rule).
+- Two pages could not be read (UPI's Matheson obituary, Bloody Disgusting's animated 1963 interview), so they are not
+  added.
 
 ## 2026-12-02 — Scripts: where to read every Twilight Zone script
 
