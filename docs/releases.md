@@ -42,6 +42,22 @@ Known not to work yet:
 - The Los Angeles Times archive and the New York Times refuse automated reading, so their 1975 Serling obituaries,
   the 2020 Carol Serling obituary and the 1990 and 1999 Twilight Zone features are not added.
 
+## 2026-12-02 — Headings no longer hide under the menu; quicker image credits
+
+Visitors can now:
+- Follow a link to a section (such as "How it ends" on an episode page) on a computer and see its heading in full:
+  it used to stop under the menu bar.
+- Hear the home link read as "Into the Twilight Zone, A fan-made living history (home page)", the words on screen,
+  so voice-control users can say what they see.
+- Use the menu from the keyboard on phones and zoomed-in screens: opening Menu now moves to its first item, and
+  tabbing out of any menu closes it so it never covers the link in focus.
+- Scroll the Image credits page (over 1,000 pictures) with less delay on phones.
+
+Behind the scenes: the weekly check for broken links to other websites had started running out of time as the site
+grew (12,479 links); it now checks many sites at once and always writes its report.
+
+Known not to work yet:
+- The Images table in the Media Library (about 1,000 rows) is still slower to open on older phones than other pages.
 ## 2026-12-02 — Articles: every article tied to what it is about, and 26 more
 
 Visitors can now:

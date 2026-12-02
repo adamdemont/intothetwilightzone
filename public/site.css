@@ -38,7 +38,9 @@
   --radius: var(--radius-md);
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+/* Anchored headings and focused links stop below the sticky header: 111 px tall with the utility bar, 59 px on phones. */
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 128px; }
+@media (max-width: 900px) { html { scroll-padding-top: 76px; } }
 body {
   margin: 0;
   background: var(--bg);
@@ -76,7 +78,7 @@ main.wrap { padding-top: var(--space-5); padding-bottom: var(--space-8); min-hei
 main > p, main > ul, main > ol, main > dl, main > section > p, .prose p { max-width: var(--layout-measure); }
 /* Running lists in a section (Did you know, trivia) keep the reading measure too. */
 main > section > ul:not([class]), main > section > ol:not([class]) { max-width: var(--layout-measure); }
-section, [role="tabpanel"] { scroll-margin-top: 88px; }
+section, [role="tabpanel"] { scroll-margin-top: var(--space-4); }
 hr { border: 0; border-top: 1px solid var(--line); margin: var(--space-6) 0; }
 
 /* ---------- 3. Header and navigation ---------- */

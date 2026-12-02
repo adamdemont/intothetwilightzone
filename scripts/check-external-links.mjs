@@ -66,12 +66,18 @@ for (let i = 0; i < wikiUrls.length; i += 50) {
   } catch (e) { batch.forEach((u) => unchecked.push({ url: u, why: 'Wikipedia API: ' + e.message })); }
 }
 
-// Everything else: one request per link, a few at a time and at most two at once per site.
+// Everything else: one request per link, sixteen at a time and at most two at once per site. Each worker takes the
+// next link from a site that is not already busy, so one large or slow site (the Grand Comics Database has thousands
+// of links) cannot hold up the rest. A time budget keeps the run inside the job's limit: links not reached in time are
+// listed under "could not check" and the report is still written.
 const rest = urls.filter((u) => !WIKI.test(u));
+const queues = new Map(); // host -> [url]
+for (const u of rest) { const h = new URL(u).host; if (!queues.has(h)) queues.set(h, []); queues.get(h).push(u); }
 const busy = new Map();
-async function check(url) {
-  const host = new URL(url).host;
-  while ((busy.get(host) ?? 0) >= 2) await new Promise((r) => setTimeout(r, 100));
+const BUDGET_MS = Number(process.env.LINK_BUDGET_MIN ?? 40) * 60000;
+const started = Date.now();
+let done = 0;
+async function check(url, host) {
   busy.set(host, (busy.get(host) ?? 0) + 1);
   try {
     let r;
@@ -88,8 +94,22 @@ async function check(url) {
     else unchecked.push({ url, why: code });
   } finally { busy.set(host, busy.get(host) - 1); }
 }
-let next = 0;
-await Promise.all(Array.from({ length: 16 }, async () => { while (next < rest.length) await check(rest[next++]); }));
+function take() {
+  for (const [host, q] of queues) {
+    if (!q.length) { queues.delete(host); continue; }
+    if ((busy.get(host) ?? 0) < 2) return [q.shift(), host];
+  }
+  return null;
+}
+await Promise.all(Array.from({ length: 16 }, async () => {
+  while (queues.size && Date.now() - started < BUDGET_MS) {
+    const job = take();
+    if (!job) { await new Promise((r) => setTimeout(r, 50)); continue; }
+    await check(...job);
+    if (++done % 1000 === 0) console.log(`${done} of ${rest.length} checked (${Math.round((Date.now() - started) / 60000)} min)`);
+  }
+}));
+for (const q of queues.values()) for (const url of q) unchecked.push({ url, why: 'not reached within the time limit' });
 
 // For each broken link, suggest a replacement: the closest Wikipedia article for a missing one, and otherwise the
 // Wayback Machine's latest copy, if it has one. Suggestions are reported, never applied: a person checks each one.

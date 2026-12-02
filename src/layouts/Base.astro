@@ -105,12 +105,13 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
         </div>
       </div>
       <div class="wrap header-inner">
-        <a class="brand" href="/" aria-label="IntoTheTwilightZone.com home">
+        <a class="brand" href="/">
           <BrandDoor />
           <span class="brand-words">
             <span class="brand-mark">Into <em>the</em> <span class="nw">Twilight Zone</span></span>
             <span class="brand-sub">{BRAND_TAGLINE}</span>
           </span>
+          <span class="visually-hidden">(home page)</span>
         </a>
         <nav class="verbs" id="verbs-bar" aria-label="Watch, listen, read and more">
           <ul>
@@ -161,7 +162,15 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
         document.addEventListener('click', (e) => { if (!e.target.closest('.verbs')) ds.forEach((d) => (d.open = false)); });
         const t = document.querySelector('.menu-toggle'), bar = document.getElementById('verbs-bar');
         const setOpen = (open) => { bar.classList.toggle('open', open); t.setAttribute('aria-expanded', String(open)); t.querySelector('.menu-word').textContent = open ? 'Close' : 'Menu'; };
-        t?.addEventListener('click', (e) => { e.stopPropagation(); setOpen(!bar.classList.contains('open')); });
+        // Opening the phone menu moves focus into it: the menu comes before the button in the page, so Tab alone would
+        // skip it. Focus leaving a menu (Tab past its end) closes it, so an open menu never covers the focused link.
+        t?.addEventListener('click', (e) => { e.stopPropagation(); const open = !bar.classList.contains('open'); setOpen(open); if (open) bar.querySelector('summary, a')?.focus(); });
+        bar?.addEventListener('focusout', (e) => {
+          const to = e.relatedTarget;
+          if (!to) return;
+          ds.forEach((d) => { if (d.open && !d.contains(to)) d.open = false; });
+          if (bar.classList.contains('open') && !bar.contains(to) && to !== t) setOpen(false);
+        });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { ds.forEach((d) => (d.open = false)); if (bar.classList.contains('open')) { setOpen(false); t.focus(); } } });
         // Theme menu: remembers the choice in this browser.
         const root = document.documentElement;
