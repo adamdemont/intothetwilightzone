@@ -48,7 +48,7 @@ Articles about a person that never mention their Twilight Zone, Night Gallery or
 | D3 | Show the subject on the article page? | Yes: an "About" line in the connection panel links each person, film, series or episode. |
 | D4 | New "About" column on the table? | Yes: which show or person each article is about (1959 series, 1985 series, 2002 series, 2019 series, 1983 film, Night Gallery, Rod Serling, other people), filterable. |
 | D5 | Obituaries as their own label? | Yes, as a Kind ("Obituary") on the table from the tag `obituary`; they stay `kind: article`. No new category. |
-| D6 | Oral-history video interviews (Television Academy Foundation) count as interviews? | Yes: they are published interviews with a transcript-style chapter list on the archive's page. Linked only, never embedded or copied. |
+| D6 | Oral-history video interviews (Television Academy Foundation)? | Already one record listing all 44; it now names each of the 36 interviewees with a People page in `content_of`, so it shows on their pages. No separate records (they would duplicate it). |
 | D7 | Publish new records? | Yes, each with a source read tonight, under Adam's 06:06 UTC instruction; each is a row in the review sheet so he can reverse it. |
 
 ## 4. On every article page
@@ -93,6 +93,19 @@ described with respect and no speculation. Nothing is hosted; the publisher's pa
 
 - Nothing.
 
+## Found while building (2026-12-02)
+
+- **Interviews are content, not table rows.** By Adam's rule ("media and content are never categories") and the code
+  (`contentOf` in taxonomy.mjs), `kind: interview` records attach to the people and works they are about and sit in the
+  Media Library; the Articles table lists articles only. The table blurb now says so.
+- **Round 1 added 26 records** (18 articles, 8 interviews), each read on 2026-12-02 for byline and date: listed one by
+  one in review-items-articles.csv.
+- **Pages that could not be read:** UPI's Matheson obituary and Bloody Disgusting's animated 1963 interview (fetch
+  refused); GenealogyBank's TZ premiere post (now redirects to the blog index). Not added.
+- **Essays boundary:** the Essays thread is re-kinding about 37 signed critical pieces from article to essay after this
+  merges; they keep their About links (the About line and page attachment apply to every essays record but reviews).
+
 ## Found, for later
 
-- (filled in as work goes)
+- Filmfax: only issues 97 (Tomerlin, via Conlon's repost) and 119 (Del Reisman, already on file) are confirmed to carry
+  Twilight Zone interviews; moviemags.com lists contents for few issues.

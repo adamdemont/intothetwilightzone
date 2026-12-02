@@ -40,10 +40,13 @@ const LABEL: Record<string, string> = {
 };
 const label = (k: string) => LABEL[k] ?? (k.charAt(0).toUpperCase() + k.slice(1)).replace(/_/g, ' ');
 const isDate = (k: string) => /date|published|released|first_episode|born|died/.test(k);
-const facts = Object.entries(d).filter(([k, v]) => !SKIP.has(k) && !skip.includes(k) && v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && v.length === 0) && (typeof v !== 'object' || Array.isArray(v)));
+const facts = Object.entries(d).filter(([k, v]) => !SKIP.has(k) && !skip.includes(k) && !(k === 'content_of' && col === 'essays' && d.kind !== 'review') && v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && v.length === 0) && (typeof v !== 'object' || Array.isArray(v)));
 
 const refList: string[] = [...(d.episodes ?? []), ...(d.appears_in ?? []), ...(d.reviews ?? []), ...(d.covers ?? []), ...(d.adapts_episode ? [d.adapts_episode] : [])];
 const refs = (await Promise.all([...new Set(refList)].map(async (r) => ({ r, t: await resolveRef(r) }))));
+// Articles plan (2026-12-02, D3): an article, interview or essay names what it is about (its `content_of` refs) on its page.
+const isArticle = col === 'essays' && d.kind !== 'review';
+const about = isArticle ? (await Promise.all([...new Set<string>(d.content_of ?? [])].map(async (r) => ({ r, t: await resolveRef(r) })))).filter((x) => x.t) : [];
 const conns = (await getCollection('connections')).filter((c) => c.data.from === key);
 const targets = await Promise.all(conns.map(async (c) => ({ c, t: await resolveRef(c.data.to) })));
 const epRefs = conns.map((c) => c.data.to).filter((t) => /^\d{4}\//.test(t));
@@ -91,11 +94,12 @@ const jsonld = LD_TYPE[col] ? Object.fromEntries(Object.entries({
     </dl>
   )}
   <nav class="page-tabs" aria-label="On this page" data-pagefind-ignore data-auto-contents><ul></ul></nav>
-  {(a || targets.length > 0 || refs.length > 0) && (
+  {(a || targets.length > 0 || refs.length > 0 || about.length > 0) && (
     <section class="tz-link">
       <h2>Twilight Zone connection</h2>
       {a?.connection && !(text ?? '').includes(a.connection.slice(0, 60).replace(/…$/, '')) && <p>{a.connection}</p>}
-      {refs.length > 0 && <p>{col === 'characters' ? 'Appears in' : col === 'essays' && d.kind === 'review' ? 'Reviews' : 'Refers to'}: {refs.map(({ r, t }, i) => <>{i > 0 && ', '}{t ? <a href={t.url}>{t.title}</a> : r}</>)}</p>}
+      {about.length > 0 && <p>About: {about.map(({ t }, i) => <>{i > 0 && ', '}<a href={t!.url}>{t!.title}</a></>)}</p>}
+      {refs.length > 0 && <p>{col === 'characters' ? 'Appears in' : col === 'essays' && d.kind === 'review' ? 'Reviews' : isArticle ? 'Episodes discussed' : 'Refers to'}: {refs.map(({ r, t }, i) => <>{i > 0 && ', '}{t ? <a href={t.url}>{t.title}</a> : r}</>)}</p>}
       {targets.length > 0 && (
         <ul class="plain">
           {targets.map(({ c, t }) => <li><span class="tag">{CONNECTION_LABELS[c.data.kind]}</span>{t ? <a href={t.url}>{t.title}</a> : c.data.to} <span class={`tag ${c.data.confidence}`}>{CONFIDENCE_LABELS[c.data.confidence]}</span> <LinkVote id={c.id} />{c.data.evidence && <span class="small"> {c.data.evidence}</span>}</li>)}

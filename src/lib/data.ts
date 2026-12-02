@@ -123,6 +123,14 @@ export async function resolveRef(ref: string): Promise<{ title: string; url: str
     const l = (await getCollection('locations')).find((x) => x.id === id);
     return l && !l.data.duplicate_of ? { title: l.data.name, url: `/places/${l.id}/`, kind: 'Place' } : undefined;
   }
+  if (collection === 'people') {
+    const p = (await getCollection('people')).find((x) => x.id === id);
+    return p && !(p.data as any).duplicate_of ? { title: (p.data as any).name, url: `/people/${p.id}/`, kind: 'Person' } : undefined;
+  }
+  if (collection === 'essays') {
+    const e = (await getCollection('essays')).find((x) => x.id === id);
+    return e && !e.data.duplicate_of ? { title: e.data.title, url: `/essays/${e.id}/`, kind: 'Article' } : undefined;
+  }
   if (collection === 'organizations') {
     const o = (await getCollection('organizations')).find((x) => x.id === id);
     return o && { title: o.data.name, url: `/organizations/${o.id}/`, kind: 'Organization' };
