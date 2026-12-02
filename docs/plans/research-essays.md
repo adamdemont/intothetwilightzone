@@ -21,7 +21,7 @@ printed speeches.
 collection, which also holds the articles, interviews, reviews and speeches that other tables show.
 
 **What is wrong or missing:**
-- **Signed essays are filed as articles.** About 40 signed critical, analytical or personal pieces (The New York
+- **Signed essays are filed as articles.** 36 signed critical, analytical or personal pieces (The New York
   Review of Books, Current Affairs, City Journal, Grantland, Tor.com, the Rod Serling Memorial Foundation's signed
   essays by Tony Albarella, Christopher Conlon and others, Anne Serling's 60th-anniversary piece, Serling's own TV
   Guide column) have `kind: article`, so they sit on Articles with the news.
@@ -62,8 +62,9 @@ mirror), Gettysburg College's repository, RogerEbert.com, and web search. About 
 
 ## 6. Steps (one pull request each)
 
-1. **This plan, the new records, the table columns and the Serling group** (one PR, since tonight's window is short).
-2. **Re-kind the signed essays** filed as articles, after the Articles thread's PR that edits the same files merges.
+1. **This plan, the new records, the table columns, the Serling group, and the 36 signed essays filed as articles
+   moved to Essays** (one PR, #167, since tonight's window is short; the move waited for the Articles PR #166, which
+   edits the same files, and was merged in after it).
 
 ## 7. Acceptance checks
 

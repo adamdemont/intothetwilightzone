@@ -404,10 +404,29 @@ export async function groupTables(): Promise<Map<string, Table>> {
   const by = (n?: unknown) => { const a = list(n)[0]; return a ? sortKey(a.split(/\s+/).pop() + ' ' + a) : undefined; };
   {
     const KIND: Record<string, string> = { interview: 'Interview', review: 'Review', article: 'Article', essay: 'Article' };
-    const b = readRows('articles', (e, d) => ({ v: { author: d.authors, pub: d.published_in, kind: KIND[d.kind] ?? (d.review_type ? 'Review' : 'Article') }, o: { author: by(d.authors), pub: d.published_in ? sortKey(d.published_in) : undefined, date: iso(d.published ?? e.meta) } }));
+    // Articles plan (2026-12-02, D4, D5): what each article is about, from its `content_of` and `episodes`; obituaries by tag.
+    const FAMILY = new Set(['people/rod-serling', 'people/anne-serling', 'people/jodi-serling', 'people/carol-serling']);
+    const aboutOf = (e: Entry, d: any): string[] => {
+      const out = new Set<string>();
+      for (const r of [...list(d.content_of), ...list(d.episodes)]) {
+        const [c, id] = [r.split('/')[0], r.split('/').slice(1).join('/')];
+        if (SERIES_SHORT[c]) out.add(SERIES_SHORT[c]);
+        else if (c === 'series' && SERIES_SHORT[id]) out.add(SERIES_SHORT[id]);
+        else if (r === 'films/twilight-zone-the-movie') out.add('1983 film');
+        else if (r === 'films/night-gallery' || /^films\/night-gallery/.test(r)) out.add('Night Gallery');
+        else if (r === 'people/rod-serling') out.add('Rod Serling');
+        else if (FAMILY.has(r)) out.add('The Serling family');
+        else if (c === 'people') out.add('Cast and crew');
+        else if (c === 'radio') out.add('Radio dramas');
+        else if (c === 'films') out.add('Other screen work');
+      }
+      if (/Tower of Terror/i.test(`${e.title} ${d.description ?? ''}`)) out.add('Tower of Terror');
+      return [...out].sort();
+    };
+    const b = readRows('articles', (e, d) => ({ v: { author: d.authors, pub: d.published_in, kind: list(d.tags).includes('obituary') ? 'Obituary' : KIND[d.kind] ?? (d.review_type ? 'Review' : 'Article'), about: aboutOf(e, d) }, o: { author: by(d.authors), pub: d.published_in ? sortKey(d.published_in) : undefined, date: iso(d.published ?? e.meta) } }));
     finish('reading/articles', READ_LABEL.articles, 'articles', b, [
       { key: 'author', label: 'Author', filter: true, sort: 'text' }, { key: 'pub', label: 'Publication', filter: true, sort: 'text' }, { key: 'date', label: 'Date', sort: 'date', narrow: true },
-      { key: 'kind', label: 'Kind', filter: true, narrow: true }, topic], { actions: READ });
+      { key: 'kind', label: 'Kind', filter: true, narrow: true }, { key: 'about', label: 'About', filter: true, narrow: true }, topic], { actions: READ });
   }
   {
     // "About" (Books plan, section 4): which show the book covers, from the episodes it names, else its title and group.

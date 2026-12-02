@@ -334,7 +334,7 @@ export const TAXONOMY = [
     ],
     connection: 'Everything here is about the show, reprints or adapts its scripts and source stories, continues it under license, or documents Rod Serling and Night Gallery. Self-published, unverified and duplicate titles are labelled rather than removed.',
     subs: [
-      { slug: 'articles', title: 'Articles and interviews', blurb: 'Newspaper and magazine articles and interviews.' },
+      { slug: 'articles', title: 'Articles and interviews', blurb: 'Newspaper, magazine and web articles: news, features, profiles and obituaries. Interviews are on the pages of the people they are with.' },
       { slug: 'books', title: 'Books', blurb: 'Histories, companions, story collections, novels and biographies.' },
       { slug: 'comics', title: 'Comics', blurb: 'Dell, Gold Key, Now Comics, Walker & Company, Dynamite and IDW.' },
       { slug: 'essays', title: 'Essays and scholarship', blurb: 'Journal articles, essays and book chapters.' },

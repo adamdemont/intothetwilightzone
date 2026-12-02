@@ -3,7 +3,7 @@ authors:
 - Andrew Delbanco
 published_in: The New York Review of Books
 published: '2020-11-19'
-kind: article
+kind: essay
 description: Review-essay prompted by Koren Shadmi's graphic biography arguing that Serling used fantasy to explore
   isolation, fear and prejudice that sponsors would not let him address directly, while keeping an earnest faith
   in human decency.
@@ -15,3 +15,6 @@ sources:
   url: https://www.nybooks.com/articles/2020/11/19/twilight-zone-night-terrors/
 last_verified: '2026-11-20'
 locked: true
+content_of:
+- people/koren-shadmi
+- people/rod-serling
