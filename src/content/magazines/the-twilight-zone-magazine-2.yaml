@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #2'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 2
+volume_number: Vol. 1, No. 2
 cover_date: May 1981
 order: 2
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: René Magritte
-description: May 1981 issue with an interview with Peter Straub and fiction by Roger Zelazny, Robert Silverberg,
-  Tanith Lee, Joe Haldeman, Spider Robinson, Lewis Shiner and George Clayton Johnson. It carried part
-  two of Marc Scott Zicree's episode guide and reprinted Rod Serling's teleplay 'The Monsters Are Due
-  on Maple Street'; the cover used Magritte's painting 'The Pleasure Principle'.
+description: May 1981 issue with an interview with Peter Straub and fiction by Roger Zelazny, Robert Silverberg, Tanith
+  Lee, Joe Haldeman, Spider Robinson, Lewis Shiner and George Clayton Johnson. It carried part two of Marc Scott Zicree's
+  episode guide and reprinted Rod Serling's teleplay 'The Monsters Are Due on Maple Street'; the cover used Magritte's painting
+  'The Pleasure Principle'.
 episodes:
 - 1959/the-monsters-are-due-on-maple-street
 links:
@@ -24,5 +27,57 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2017/07/reading-rod-serlings-twilight-zone.html
 - title: 'AuthorWars (ISFDB data): The Twilight Zone Magazine 1981 issues'
   url: https://authorwars.com/books/the-twilight-zone-magazine---1981-1005996.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: In the Twilight Zone
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: Peter Straub Interview
+  type: interview
+  author: Jay Gregory
+- title: In the Sunken Museum
+  type: fiction
+  author: Gregory Frost
+- title: Blood Relations
+  type: fiction
+  author: Lewis Shiner
+- title: And I Only Am Escaped to Tell Thee
+  type: fiction
+  author: Roger Zelazny
+- title: Chronic Offender
+  type: fiction
+  author: Spider Robinson
+- title: Seven and the Stars
+  type: fiction
+  author: Joe Haldeman
+- title: 'TZ Screen Preview: The Hand'
+  type: preview
+- title: Drum Dancer
+  type: fiction
+  author: George Clayton Johnson
+- title: Brief Encounter
+  type: fiction
+  author: Michael Garrett
+- title: How They Pass the Time in Pelpel
+  type: fiction
+  author: Robert Silverberg
+- title: Magritte's Secret Agent
+  type: fiction
+  author: Tanith Lee
+- title: 'Show by Show Guide: TV''s The Twilight Zone'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Monsters are Due on Maple Street
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-monsters-are-due-on-maple-street
+- title: 'Looking Ahead: "In the June TZ . . .'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2017/07/reading-rod-serlings-twilight-zone.html

@@ -1,15 +1,104 @@
 title: 'The Twilight Zone Magazine, #32'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 32
+volume_number: Vol. 4, No. 4
 cover_date: Sep-Oct 1984
 order: 32
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
+cover_artist: Joe Burleson
+price: $2.50
+description: September-October 1984 issue (the cover reads October). It led with Cezarija Abartis's "The Rocking Horse",
+  the cover story, and printed Ray Bradbury's "Banshee". James H. Burns wrote on Serling's forgotten screenplay of "It's
+  a Good Life", Jack Sullivan profiled H. R. Wakefield, and the Lofficiers interviewed Joe Dante about Gremlins. The teleplay
+  was Serling's "To Serve Man".
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60208
 sources:
+- title: 'ISFDb publication record #60208'
+  url: https://www.isfdb.org/cgi-bin/pl.cgi?60208
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
+    index and FictionMags).
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: Issue 32 of Rod Serling's The Twilight Zone Magazine (Sep-Oct 1984), the horror and fantasy fiction
-  magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling. Each issue mixed new
-  short fiction with interviews, film and book coverage and Twilight Zone history; this issue's contents are on
-  the linked ISFDB page.
+- title: The issue's contents page (scanned copy at the Internet Archive; not linked because the magazine is in copyright)
+  note: 'Read 2026-12-02: the contents page credits the cover to Joe Burleson.'
+contents:
+- title: From the Slush to the Slicks
+  type: editorial
+  author: T. E. D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Nostalgia: The George Zucco Film Festival'
+  type: column
+  author: Ron Goulart
+- title: 'Other Dimensions: Letters'
+  type: letters
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'It''s a Good Life: Rod Serling''s Forgotten Screenplay'
+  type: article
+  author: James H. Burns
+- title: 'Michael Paré: The Hot One'
+  type: article
+  author: James Verniere
+- title: Banshee
+  type: fiction
+  author: Ray Bradbury
+- title: The Rocking Horse
+  type: fiction
+  author: Cezarija Abartis
+- title: 'Other Dimensions: More Books'
+  type: column
+  author: T. E. D. Klein
+- title: 'The Philadelphia Experiment: Invisible No Longer'
+  type: article
+  author: Stephen Rebello
+- title: Voyage to Oblivion
+  type: article
+  author: Paul Hoffman
+- title: 'TZ Interview: Joe Dante''s Eccentric Fairy Tale'
+  type: interview
+  author: Jean-Marc Lofficier and Randy Lofficier
+  note: interview of Joe Dante
+- title: The Care and Feeding of Gremlins
+  type: article
+- title: Casey's Next Time at the Bat
+  type: fiction
+  author: C. Brian Kelly
+- title: Set Point
+  type: fiction
+  author: J. M. Favors
+- title: The Seventeenth Hole at Duncaster
+  type: fiction
+  author: H. Russell Wakefield
+- title: 'H. R. Wakefield: The Last of His Breed'
+  type: article
+  author: Jack Sullivan
+- title: Answer
+  type: fiction
+  author: Fredric Brown
+- title: 'The Outer Limits: Unknownophobia'
+  type: article
+  author: David J. Schow
+- title: 'The Outer Limits: Part Five'
+  type: guide
+  author: Jeffrey Frentzen and David J. Schow
+- title: 'Richard Fleischer: Vikings'' Captain'
+  type: article
+  author: James Verniere
+- title: To Serve Man
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/to-serve-man
+- title: 'Looking Ahead: Next in TZ ...'
+  type: preview
+contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60208
+episodes:
+- 1959/to-serve-man
+last_verified: '2026-12-02'

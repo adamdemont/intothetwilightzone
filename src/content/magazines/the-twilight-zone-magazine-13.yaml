@@ -1,15 +1,19 @@
 title: 'The Twilight Zone Magazine, #13'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 13
+volume_number: Vol. 2, No. 1
 cover_date: Apr 1982
 order: 13
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Kevin Larson
-description: First-anniversary issue (April 1982) with Linda Brevelle's interview with Rod Serling and
-  a photo feature on a Twilight Zone reunion. Fiction included Harlan Ellison's Locus Award-winning 'Djinn,
-  No Chaser', Dan Simmons's first published story 'The River Styx Runs Upstream' (co-winner of the magazine's
-  story contest), Ramsey Campbell and Joan Aiken, plus a William Hope Hodgson reprint; part thirteen of
-  Zicree's guide ran, but no teleplay.
+description: 'First-anniversary issue (April 1982) with Linda Brevelle''s interview with Rod Serling and a photo feature
+  on a Twilight Zone reunion. Fiction included Harlan Ellison''s Locus Award-winning ''Djinn, No Chaser'', Dan Simmons''s
+  first published story ''The River Styx Runs Upstream'' (co-winner of the magazine''s story contest), Ramsey Campbell and
+  Joan Aiken, plus a William Hope Hodgson reprint; part thirteen of Zicree''s guide ran, but no teleplay. The first issue
+  with no Serling teleplay. Winners of the magazine''s first short story contest: "I''ll Be Seeing You" and "The River Styx
+  Runs Upstream" (Dan Simmons''s first published story) tied for first, "The Seed" second.'
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60154
 research_confidence: high
@@ -23,5 +27,62 @@ sources:
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 13'
   url: https://twilightzonevortex.blogspot.com/2019/05/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Publisher's Letter
+  type: editorial
+  author: Carol Serling
+- title: 'In the Twilight Zone: One Year Older'
+  type: editorial
+  author: T.E.D. Klein
+- title: A Reunion in the Twilight Zone
+  type: article
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Robert Sheckley and T.E.D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Music'
+  type: column
+  author: Jack Sullivan
+- title: 'TZ Interview: Rod Serling: The Facts of Life'
+  type: interview
+  author: Linda Brevelle
+- title: I'll Be Seeing You
+  type: fiction
+  author: W.G. Norris
+- title: The River Styx Runs Upstream
+  type: fiction
+  author: Dan Simmons
+- title: The Seed
+  type: fiction
+  author: Joseph Bocchi
+- title: 'TZ Screen Preview: Cat People'
+  type: preview
+  author: Robert Martin
+- title: The Thing from the Slush
+  type: fiction
+  author: George Alec Effinger
+- title: Old Fillikin
+  type: fiction
+  author: Joan Aiken
+- title: 'The Essential Writers: William Hope Hodgson'
+  type: article
+  author: Mike Ashley
+- title: The Voice in the Night
+  type: fiction
+  author: William Hope Hodgson
+- title: Snakes & Ladders
+  type: fiction
+  author: Ramsey Campbell
+- title: Djinn, No Chaser
+  type: fiction
+  author: Harlan Ellison
+- title: 'Show-By-Show Guide: TV''s Twilight Zone, Part Thirteen'
+  type: guide
+  author: Marc Scott Zicree
+- title: 'Looking Ahead: In the May TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2019/05/reading-rod-serlings-twilight-zone.html

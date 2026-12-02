@@ -1,26 +1,80 @@
 title: 'The Twilight Zone Magazine, #53'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 53
+volume_number: Vol. 8, No. 1
 cover_date: Apr 1988
 order: 53
 publisher: TZ Publications, Inc.
 editor: Tappan King
+description: April 1988 issue, edited by Tappan King. No teleplay listed in contents.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60156
 sources:
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'April 1988 issue, edited by Tappan King. Fiction: "The Woman in the Wall" by Graham Masterton; "Night
-  Moves" by Tim Powers; "Two Views of a Cave Painting" by James P. Blaylock; "Claws That Catch" by Warren Norwood;
-  "The Cleaning Lady" by Susan Casper; "The Witch of the New Moon" by Cezarija Abartis; "Things That He Cannot Name
-  Are Lost" by Robert Frazier; "Grasping the Bird''s Tail (TZ First)" by Gay Partington Terry; "Third World (poem)"
-  by Chris King; "Terminal (TZ First)" by Annie Gerard. Features: Beyond Communion: interview with Whitley Strieber
-  by Stanley Wiater; Ronald Reagan vs. ''The Zero Factor'' by Deborah Quilter; The Twilight Zone Review: 1987; Twilight
-  Zone Gallery: H.R. Giger. Regular columns: Books (Edward Bryant); Screen (Gahan Wilson); Comics (Alan Rodgers);
-  In the Twilight Zone; A Personal Message; Illuminations; The Other Side. Vol. 8 No. 1. No teleplay listed in contents.'
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Woman in the Wall
+  author: Graham Masterton
+  type: fiction
+- title: Night Moves
+  author: Tim Powers
+  type: fiction
+- title: Two Views of a Cave Painting
+  author: James P. Blaylock
+  type: fiction
+- title: Claws That Catch
+  author: Warren Norwood
+  type: fiction
+- title: The Cleaning Lady
+  author: Susan Casper
+  type: fiction
+- title: The Witch of the New Moon
+  author: Cezarija Abartis
+  type: fiction
+- title: Things That He Cannot Name Are Lost
+  author: Robert Frazier
+  type: fiction
+- title: Grasping the Bird's Tail (TZ First)
+  author: Gay Partington Terry
+  type: fiction
+- title: Third World (poem)
+  author: Chris King
+  type: poem
+- title: Terminal (TZ First)
+  author: Annie Gerard
+  type: fiction
+- title: 'Beyond Communion: interview with Whitley Strieber'
+  author: Stanley Wiater
+  type: interview
+- title: Ronald Reagan vs. 'The Zero Factor'
+  author: Deborah Quilter
+  type: article
+- title: 'The Twilight Zone Review: 1987'
+  type: review
+- title: 'Twilight Zone Gallery: H.R. Giger'
+  type: article
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: Comics
+  author: Alan Rodgers
+  type: column
+- title: In the Twilight Zone
+  type: column
+- title: A Personal Message
+  type: column
+- title: Illuminations
+  type: column
+- title: The Other Side
+  type: column

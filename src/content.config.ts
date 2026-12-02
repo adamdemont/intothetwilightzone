@@ -366,8 +366,30 @@ const magazines = defineCollection({
     // Who painted or drew the cover (Read plan, 2026-11-24), only as a source names them.
     cover_artist: z.string().optional(),
     description: z.string().optional(),
+    // issue, annual, special, feature (another magazine's issue listed for its Twilight Zone cover or cover story),
+    // or title (the magazine as a whole: its history and every issue in order; Magazines plan, 2026-12-02).
     kind: z.string().optional(),
     isbn: z.string().optional(),
+    // The issue's own number within its magazine (No. 4 of Night Cry), and its volume and number as printed.
+    number: z.number().optional(),
+    volume_number: z.string().optional(),
+    price: z.string().optional(),
+    pages: z.number().optional(),
+    // A title record: when it ran, and its editors in order.
+    run: z.string().optional(),
+    editors: z.array(z.object({ name: z.string(), period: z.string() })).default([]),
+    // Magazines plan: the issue's contents in printed order, only from a contents list we read. `type` is fiction,
+    // teleplay, interview, article, column, guide, poem, editorial, preview, quiz, letters or other; `episode` is the
+    // episode a teleplay or guide part is about; `story` the id of a Short stories record (books/<id>).
+    contents: z.array(z.object({
+      title: z.string(),
+      author: z.string().optional(),
+      type: z.enum(['fiction', 'teleplay', 'interview', 'article', 'column', 'guide', 'poem', 'editorial', 'preview', 'quiz', 'letters', 'review', 'other']).optional(),
+      episode: z.string().optional(),
+      story: z.string().optional(),
+      note: z.string().optional(),
+    })).default([]),
+    contents_source: z.string().url().optional(),
     episodes: names,
     ...common,
   }),

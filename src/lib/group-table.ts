@@ -442,10 +442,13 @@ export async function groupTables(): Promise<Map<string, Table>> {
       { key: 'kind', label: 'Kind', filter: true, narrow: true }, topic], { actions: READ });
   }
   {
-    const b = readRows('magazines', (e, d) => ({ v: { issue: d.order != null ? `No. ${d.order}` : undefined, mag: d.magazine ?? e.group, editor: d.editor, artist: d.cover_artist }, o: { issue: d.order != null ? `${sortKey(d.magazine ?? '')}-${String(d.order).padStart(4, '0')}` : undefined, date: iso(d.cover_date) } }));
+    // Magazines plan (2026-12-02): No. is the issue's own number within its magazine; Kind tells issues from specials,
+    // the annual, other magazines' cover stories and the page for the magazine itself.
+    const MAG_KIND: Record<string, string> = { issue: 'Issue', special: 'Special', annual: 'Annual', feature: 'Cover story', title: 'The magazine' };
+    const b = readRows('magazines', (e, d) => ({ v: { issue: d.number != null ? `No. ${d.number}` : undefined, mag: d.magazine ?? e.group, editor: d.kind === 'title' ? undefined : d.editor, artist: d.cover_artist, mkind: MAG_KIND[d.kind ?? ''] ?? 'Cover story', ...(d.kind === 'title' ? { date: d.run } : {}) }, o: { issue: d.order != null ? `${sortKey(d.magazine ?? '')}-${String(Math.round((d.order ?? 0) * 10)).padStart(5, '0')}` : undefined, date: iso(d.cover_date) } }));
     finish('reading/magazines', READ_LABEL.magazines, 'magazine issues', b, [
-      { key: 'mag', label: 'Magazine', filter: true }, { key: 'issue', label: 'Issue order', sort: 'text', narrow: true }, { key: 'date', label: 'Cover date', sort: 'date', narrow: true },
-      { key: 'editor', label: 'Editor', filter: true, narrow: true }, { key: 'artist', label: 'Cover artist', filter: true, narrow: true }, topic, off], { actions: READ });
+      { key: 'mag', label: 'Magazine', filter: true }, { key: 'issue', label: 'No.', sort: 'text', narrow: true }, { key: 'date', label: 'Cover date', sort: 'date', narrow: true },
+      { key: 'mkind', label: 'Kind', filter: true, narrow: true }, { key: 'editor', label: 'Editor', filter: true, narrow: true }, { key: 'artist', label: 'Cover artist', filter: true, narrow: true }, topic, off], { actions: READ });
   }
   {
     const b = readRows('scripts', (e, d) => ({ v: { writer: d.authors ?? d.creator, kind: /unproduced|unmade|never/i.test(`${d.kind ?? ''} ${e.desc ?? ''}`) ? 'Unproduced script' : /radio/i.test(`${d.kind ?? ''}`) ? 'Radio script' : /screenplay/i.test(`${d.kind ?? ''} ${e.title}`) ? 'Screenplay' : 'Teleplay or published script' }, o: { writer: by(d.authors ?? d.creator), year: yearIn(d.published ?? e.meta) } }));

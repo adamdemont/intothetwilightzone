@@ -1,19 +1,14 @@
 title: 'The Twilight Zone Magazine, #44'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 44
+volume_number: Vol. 6, No. 4
 cover_date: Oct 1986
 order: 44
 publisher: TZ Publications, Inc.
-editor: Michael Blaine (editor-in-chief on masthead)
-description: 'October 1986 issue, edited by Michael Blaine (editor-in-chief on masthead). Fiction: "Yellowjacket
-  Summer" by Robert R. McCammon; "Juleeeeeeeeeeen!" by Jay and Robert Sheckley; "Bakarak" by Luigi Malerba; "Yard
-  Sale" by Jon Cohen; "Brahms'' Wallaby" by E. W. Smith; "Child of the Century" by Elizabeth Graham Monk; "Summer
-  Will Rise" by John Herrmann; "Piggies" by Anita Kranitz Schlank. Features: Interview: Robert R. McCammon, by Joe
-  R. Lansdale; Movie Preview: The Fly, by James Verniere; Breaking In: T. E. D. Klein, by Jack Sullivan; The Tube
-  Fantastic, by Tyson Blue. Teleplay: "He''s Alive (Part II)" by Rod Serling (He''s Alive (original series, Season
-  4, 1963)). Regular columns: Books (E. F. Bleiler); Book Notes (Jonathan White); Dataline and Illuminations (Peter
-  Rondinone); TZ Tech (Stefan Dziemianowicz and Robert Edelstein); Screen (Welch Everman); Gahan Wilson; TZ Video;
-  In the Twilight Zone; Letters. Vol. 6 No. 4. Teleplay serialized; Part I presumably in Aug 1986 (#43). Some department
-  bylines uncertain due to garbled OCR.'
+editor: Michael Blaine
+description: October 1986 issue, edited by Michael Blaine (editor-in-chief on masthead). Teleplay serialized; Part I presumably
+  in Aug 1986 (#43). Some department bylines uncertain due to garbled OCR.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60210
 research_confidence: high
@@ -24,7 +19,73 @@ sources:
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
 - title: 'Twilight Zone Vortex: capsule history of the magazine'
   url: http://twilightzonevortex.blogspot.com/2012/01/rod-serlings-twilight-zone-magazine.html
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Yellowjacket Summer
+  author: Robert R. McCammon
+  type: fiction
+- title: Juleeeeeeeeeeen!
+  author: Jay and Robert Sheckley
+  type: fiction
+- title: Bakarak
+  author: Luigi Malerba
+  type: fiction
+- title: Yard Sale
+  author: Jon Cohen
+  type: fiction
+- title: Brahms' Wallaby
+  author: E. W. Smith
+  type: fiction
+- title: Child of the Century
+  author: Elizabeth Graham Monk
+  type: fiction
+- title: Summer Will Rise
+  author: John Herrmann
+  type: fiction
+- title: Piggies
+  author: Anita Kranitz Schlank
+  type: fiction
+- title: 'Interview: Robert R. McCammon'
+  author: Joe R. Lansdale
+  type: interview
+- title: 'Movie Preview: The Fly'
+  author: James Verniere
+  type: preview
+- title: 'Breaking In: T. E. D. Klein'
+  author: Jack Sullivan
+  type: article
+- title: The Tube Fantastic
+  author: Tyson Blue
+  type: article
+- title: He's Alive (Part II)
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/hes-alive
+- title: Books
+  author: E. F. Bleiler
+  type: column
+- title: Book Notes
+  author: Jonathan White
+  type: column
+- title: Dataline and Illuminations
+  author: Peter Rondinone
+  type: column
+- title: TZ Tech
+  author: Stefan Dziemianowicz and Robert Edelstein
+  type: column
+- title: Screen
+  author: Welch Everman
+  type: column
+- title: Gahan Wilson
+  type: column
+- title: TZ Video
+  type: column
+- title: In the Twilight Zone
+  type: column
+- title: Letters
+  type: letters
+episodes:
+- 1959/hes-alive
