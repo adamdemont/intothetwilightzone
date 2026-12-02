@@ -10,6 +10,8 @@ Visitors can now:
   it used to stop under the menu bar.
 - Hear the home link read as "Into the Twilight Zone, A fan-made living history (home page)", the words on screen,
   so voice-control users can say what they see.
+- Use the menu from the keyboard on phones and zoomed-in screens: opening Menu now moves to its first item, and
+  tabbing out of any menu closes it so it never covers the link in focus.
 - Scroll the Image credits page (over 1,000 pictures) with less delay on phones.
 
 Behind the scenes: the weekly check for broken links to other websites had started running out of time as the site
