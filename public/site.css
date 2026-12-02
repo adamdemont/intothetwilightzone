@@ -409,8 +409,12 @@ input[type="search"], input[type="text"], input[type="date"], select, textarea, 
 }
 input:focus, select:focus, textarea:focus { border-color: var(--brass); outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--brass) 30%, transparent); }
 table.lib th[data-sort] { cursor: pointer; white-space: nowrap; }
-table.lib th[data-sort]::after { content: ' ↕'; opacity: .5; }
+table.lib th[data-sort] button::after { content: ' ↕'; opacity: .5; }
 table.lib tr.hit { outline: 2px solid var(--brass); }
+/* Media Library tables show 100 rows at a time (src/components/MediaTable.astro); until its script runs, the rest wait. */
+.lib-paging table.lib tbody tr:nth-child(n+101) { display: none; }
+table.lib th button { all: unset; cursor: pointer; white-space: nowrap; }
+table.lib th button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 /* Group tables (GroupTable.astro): sort buttons in the headings; on phones each row is a card and the short
    columns sit side by side, each with its label. */
 table.gt th button { all: unset; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; min-height: 24px; }

@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-02 — Media Library tables open quickly and sort from the keyboard
+
+Visitors can now:
+- Open the Media Library's longer tables (Images has over 1,000 rows) quickly on a phone: the first 100 rows show,
+  with Show 100 more and Show all buttons, as on the category tables. Search, the filters and sorting still cover
+  every row, and a link to one item still opens the table at that item.
+- Sort a Media Library table from the keyboard: the column headings are now buttons.
+
+Known not to work yet:
+- Nothing known.
+
 ## 2026-12-02 — Essays: Serling's own essays first, 35 new essays and chapters
 
 Visitors can now:
