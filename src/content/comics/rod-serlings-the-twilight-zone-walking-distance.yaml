@@ -1,11 +1,80 @@
 title: 'Rod Serling''s The Twilight Zone: Walking Distance'
 series_name: Rod Serling's The Twilight Zone
 publisher: Bloomsbury, Walker & Company
+cover_date: '2008'
+kind: graphic novel
 creators:
-- 'Rod Serling (story)'
-- 'Mark Kneece (writer)'
-- 'Dove McHargue (artist)'
+- Dove McHargue (cover, pencils, inks)
+- Anna Marlis Burgard (writer)
+- Rod Serling (original story)
+- Mark Kneece (adaptation, writer)
+- Cassandra Wedeking (colors)
+- Andre R. Frattino (colors)
+- Kyle C. Ladd (colors)
+- Daria Makaialohilohi (colors)
+- Pickard Hoey (colors)
+- Shawn C. Gilchrist (colors)
+- Sean Toenniges (colors)
+- Mia Paluzzi (letters)
+- Matthew Razzano (letters)
+description: A graphic-novel adaptation of Rod Serling's teleplay for “Walking Distance”, part of the 2008-2009 series of
+  officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each written by Mark Kneece and drawn
+  by a different artist, with the original script reprinted.
+price: $9.99
+pages: 76
+isbn: 0-8027-9715-6
+episodes:
+- 1959/walking-distance
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Dove McHargue (cover)
+- title: Introduction
+  kind: introduction
+  pages: 2
+  credits:
+  - Anna Marlis Burgard (writer)
+  - Dove McHargue (pencils, inks)
+- title: Walking Distance
+  kind: comic story
+  pages: 64
+  credits:
+  - Rod Serling (original story)
+  - Mark Kneece (adaptation)
+  - Dove McHargue (pencils, inks)
+  - Cassandra Wedeking (colors)
+  - Andre R. Frattino (colors)
+  - Kyle C. Ladd (colors)
+  - Daria Makaialohilohi (colors)
+  - Pickard Hoey (colors)
+  - Shawn C. Gilchrist (colors)
+  - Sean Toenniges (colors)
+  - Mia Paluzzi (letters)
+  - Matthew Razzano (letters)
+  episode: 1959/walking-distance
+- title: 'Walking Distance Season One, Episode #4'
+  kind: text article
+  pages: 1
+- title: Adapting Stories from Rod Serling's the Twilight Zone
+  kind: introduction
+  pages: 2
+  credits:
+  - Mark Kneece (writer)
+contents_source: https://www.comics.org/issue/1722180/
+variants:
+- Hardcover edition (ISBN 0-8027-9714-8)
+ids:
+  gcd: '1722180'
 sources:
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: Walking Distance (Walker & Company, 2008 series)'
+  url: https://www.comics.org/issue/1722180/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: Walking Distance (Walker & Company, 2008 series)'
+  url: https://www.comics.org/issue/1712587/
+  note: 'Read 2026-12-02: the other binding of this book, with its ISBN.'
 - title: 'ICv2: Twilight Zone graphic novels (9 April 2008)'
   url: https://icv2.com/articles/comics/view/12374/twilight-zone-graphic-novels
   note: 'Read 2026-11-24: Mark Kneece "is adapting the episodes"; Walking Distance "is illustrated by Dove McHargue".'
@@ -14,7 +83,4 @@ sources:
   note: 'Read 2026-11-24: the review names Walking Distance as "illustrated by Dove McHargue".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: A graphic-novel adaptation of Rod Serling's teleplay for “Walking Distance”, part of the 2008-2009
-  series of officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each written by Mark
-  Kneece and drawn by a different artist, with the original script reprinted.
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

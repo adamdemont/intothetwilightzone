@@ -1,31 +1,92 @@
 title: 'The Twilight Zone # 3'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1963-05
+on_sale: '1963-02-14'
 order: 7
 creators:
+- George Wilson (cover, pencils, inks, colors)
 - Joe Certa (pencils, inks)
 - Mike Sekowsky (pencils)
-- Alex Toth (pencils)
-- Jack Sparling (pencils, inks)
 - Mike Peppe (inks)
 - Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1963-05
+- Alex Toth (pencils)
+- Jack Sparling (pencils, inks)
+description: 'Issue 3 of Gold Key''s licensed Twilight Zone anthology comic (May 1963). Stories: "The Last Battle" (Mike
+  Sekowsky and Mike Peppe); "Birds of A Feather" (Mike Sekowsky and Mike Peppe); "The Queen Is Dead--Long Live The Queen"
+  (Alex Toth).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+  - The Art of George Wilson (Hermes Press, 2025 series)
+- title: 'Roads and Vehicles, Number 3: Primitive Transportation'
+  kind: comic story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Last Battle
+  kind: comic story
+  pages: 11
+  credits:
+  - Mike Sekowsky (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+- title: The Ghost in the Drifting Tomb
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone #25 (Western, 1962 series)'
+  - 'Golden Comics Digest #16 (Western, 1969 series)'
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: Birds of a Feather
+  kind: comic story
+  pages: 9
+  credits:
+  - Mike Sekowsky (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: The Queen Is Dead-- Long Live the Queen
+  kind: comic story
+  pages: 11
+  credits:
+  - Alex Toth (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+- title: 'Roads and Vehicles, Number 6: The Roman Road'
+  kind: comic story
+  pages: 1
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: Twilight Zone Pin-Up No. 3
+  kind: illustration
+  pages: 1
+  credits:
+  - George Wilson (pencils, inks, colors)
+contents_source: https://www.comics.org/issue/17667/
 ids:
-  amazon_asin: B0C2DVSWLY
-links:
-  info: https://www.comics.org/issue/17667/
+  gcd: '17667'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=17667
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #3'
+  url: https://www.comics.org/issue/17667/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 3 of Gold Key''s licensed Twilight Zone anthology comic (May 1963). Stories: "The Last Battle"
-  (Mike Sekowsky and Mike Peppe); "Birds of A Feather" (Mike Sekowsky and Mike Peppe); "The Queen Is Dead--Long
-  Live The Queen" (Alex Toth).'

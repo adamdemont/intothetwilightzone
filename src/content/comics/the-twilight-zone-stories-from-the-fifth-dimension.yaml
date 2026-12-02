@@ -1,7 +1,9 @@
 title: 'The Twilight Zone: Stories from the Fifth Dimension'
 series_name: The Twilight Zone (IDW, 2025 series)
 publisher: IDW Publishing
-cover_date: '2026-09'
+cover_date: 2026-09
+on_sale: '2026-09-01'
+kind: collection
 creators:
 - Dan Watters
 - Morgan Beem
@@ -10,13 +12,19 @@ creators:
 - Nate Powell
 - L. Marlow Francavilla
 - Francesco Francavilla
-kind: collection
-description: Black-and-white paperback gathering the first stand-alone stories from IDW's anthology series,
-  pitched as a kind of spiritual sixth season of the original show.
+description: Black-and-white paperback gathering the first stand-alone stories from IDW's anthology series, pitched as a
+  kind of spiritual sixth season of the original show.
+price: $19.99; C$26.99
 isbn: '9798887245294'
+ids:
+  gcd: '2864497'
 research_confidence: medium
 sources:
+- title: 'Grand Comics Database: Twilight Zone: Stories from the Fifth Dimension (IDW, 2026 series)'
+  url: https://www.comics.org/issue/2864497/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: Penguin Random House listing
   url: https://www.penguinrandomhouse.com/books/828012/the-twilight-zone-stories-from-the-fifth-dimension-by-dan-watters-morgan-beem-tom-scioli-james-stokoe-nate-powell-l-marlow-francesco-francavilla/9798887245294/
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

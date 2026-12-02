@@ -1,23 +1,101 @@
 title: The Twilight Zone 210
 series_name: The Twilight Zone
 publisher: Dell Comics
-creators:
-- 'Leo Dorfman (writer)'
-- 'George Evans (artist, pencils)'
-- 'Frank Frazetta (inks)'
 cover_date: August-October 1962
+on_sale: '1962-05-29'
 order: 4
+creators:
+- George Wilson (cover)
+- Leo Dorfman (writer)
+- George Evans (pencils, inks)
+- Reed Crandall (inks)
+- Frank Frazetta (inks)
+- Ben Oda (letters)
+description: One of the four Twilight Zone comics Dell published in 1961-1962 (this one dated August-October 1962), before
+  the packager Western Publishing moved the license to its own new Gold Key imprint. Like the later Gold Key run, it carries
+  new stories rather than adaptations of episodes. Its creators are identifications by comics historian Martin O'Hearn (the
+  comic printed no credits).
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'Domingos Alegres #489 (Editorial Novaro, 1954 series)'
+  - 'The Twilight Zone #27 (Western, 1962 series)'
+- title: The Ring
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - George Evans (pencils, inks)
+  - Reed Crandall (inks)
+  - Frank Frazetta (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #52 (Bastei Verlag, 1974 series)'
+  - 'The Twilight Zone #27 (Western, 1962 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+- title: The Collector
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - George Evans (pencils)
+  - Frank Frazetta (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #27 (Western, 1962 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+  - 'Gespenster Geschichten #2 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #232 (Bastei Verlag, 1978 series)'
+- title: The Time Machine
+  kind: comic story
+  pages: 11
+  credits:
+  - George Evans (pencils)
+  - Frank Frazetta (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #32 (Western, 1962 series)'
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: Creatures from the Twilight Zone
+  kind: text article
+  pages: 1
+  credits:
+  - George Evans (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: Time Travel Into the Twilight Zone
+  kind: text article
+  pages: 1
+  credits:
+  - George Evans (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #32 (Western, 1962 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+contents_source: https://www.comics.org/issue/17098/
+ids:
+  gcd: '17098'
 links:
   info: https://twilightzone.fandom.com/wiki/The_Twilight_Zone_(Dell)_04
-ids:
-  amazon_asin: B002BYTJ0U
 sources:
-- title: "Martin O'Hearn: Twilight Zone (Dell) Writer (9 January 2012)"
+- title: 'Grand Comics Database: The Twilight Zone (Dell, 1962 series) #01-860-210'
+  url: https://www.comics.org/issue/17098/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: 'Martin O''Hearn: Twilight Zone (Dell) Writer (9 January 2012)'
   url: https://martinohearn.blogspot.com/2012/01/twilight-zone-dell-writer.html
-  note: 'Read 2026-11-24. O''Hearn lists this issue as 12-860-210 (Aug-Oct 1962; misnumbered 01-860-210 in the indicia), credits its stories to Leo Dorfman, and identifies the art: "The Ring" and "The Collector" (p: Evans, i: Frank Frazetta), "The Time Machine" and the filler (Evans). The Frazetta credit rests on a report: "Hearing that Frank Frazetta inked Evans on the fourth issue, I give him the credit on the stories that look least like Evans'' own inks." He names no cover artist.'
+  note: 'Read 2026-11-24. O''Hearn lists this issue as 12-860-210 (Aug-Oct 1962; misnumbered 01-860-210 in the indicia),
+    credits its stories to Leo Dorfman, and identifies the art: "The Ring" and "The Collector" (p: Evans, i: Frank Frazetta),
+    "The Time Machine" and the filler (Evans). The Frazetta credit rests on a report: "Hearing that Frank Frazetta inked
+    Evans on the fourth issue, I give him the credit on the stories that look least like Evans'' own inks." He names no
+    cover artist.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: One of the four Twilight Zone comics Dell published in 1961-1962 (this one dated August-October 1962),
-  before the packager Western Publishing moved the license to its own new Gold Key imprint. Like the later Gold
-  Key run, it carries new stories rather than adaptations of episodes. Its creators are identifications by comics historian Martin O'Hearn (the comic printed no credits).
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

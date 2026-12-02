@@ -1,31 +1,58 @@
 title: 'The Twilight Zone # 81'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1977-11
 order: 85
 creators:
-- Luis Dominguez (pencils, inks, cover)
+- Luis Dominguez (cover, pencils, inks)
 - Dan Spiegle (pencils, inks)
-- Juan Ortiz (pencils, inks)
 - Bill Spicer (letters)
-cover_date: 1977-11
+- Juan Ortiz (pencils, inks)
+description: 'Issue 81 of Gold Key''s licensed Twilight Zone anthology comic (November 1977). Stories: "No Joking Matter"
+  (Luis Dominguez); "The Little Rich Man" (Dan Spiegle); "Heart of Stone" (Juan Ortiz).'
+price: $0.30
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Luis Dominguez (cover)
+- title: No Joking Matter
+  kind: comic story
+  pages: 10
+  credits:
+  - Luis Dominguez (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #227 (Bastei Verlag, 1974 series)'
+- title: The Rich Little Man
+  kind: comic story
+  pages: 8
+  credits:
+  - Dan Spiegle (pencils, inks)
+  - Bill Spicer (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #223 (Bastei Verlag, 1974 series)'
+- title: Heart of Stone
+  kind: comic story
+  pages: 5
+  credits:
+  - Juan Ortiz (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #224 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #330 (Bastei Verlag, 1978 series)'
+contents_source: https://www.comics.org/issue/31630/
 ids:
-  amazon_asin: B006L7YUKM
-links:
-  info: https://www.comics.org/issue/31630/
+  gcd: '31630'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=31630
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #81'
+  url: https://www.comics.org/issue/31630/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
 - title: 'Comic Collector Live: Twilight Zone (1962) issues 74-92'
   url: https://www.comiccollectorlive.com/issues/comic-books/Twilight-Zone-1962/page-2/8ebd1f9c-ba05-48ed-9391-5442a75185e7?find=50
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 81 of Gold Key''s licensed Twilight Zone anthology comic (November 1977). Stories: "No Joking
-  Matter" (Luis Dominguez); "The Little Rich Man" (Dan Spiegle); "Heart of Stone" (Juan Ortiz).'

@@ -1,27 +1,69 @@
 title: 'The Twilight Zone Vol 1 #1 (Now, 1990) Direct Market Edition'
 series_name: The Twilight Zone (Now, 1990 series)
 publisher: Now Comics
-cover_date: '1990-11'
-creators:
-- Harlan Ellison (writer)
-- Neal Adams (artist)
-- Don Glut (writer)
-- Eddy Newell (artist)
-- John Stangeland
-- Bill Sienkiewicz (cover)
+cover_date: 1990-11
 kind: one-shot
-description: 'Now Comics'' first Twilight Zone comic, a 52-page anthology led by Harlan Ellison and Neal
-  Adams'' adaptation of Ellison''s teleplay "Crazy as a Soup Sandwich" from the 1980s revival, plus Ellison''s
-  introduction "Riding the Daymare" and a backup story, "Wishing Book". The direct-market edition carries
-  a mixed-media Bill Sienkiewicz cover; no issue #2 followed, and the title relaunched in 1991 as Vol.
-  2.'
+creators:
+- Bill Sienkiewicz (cover)
+- Harlan Ellison (writer)
+- Neal Adams (pencils, inks)
+- Cory Adams (colors)
+- Patrick Williams (letters)
+- M. C. Valada (pencils, inks)
+- Don Glut (writer)
+- Eddy Newell (pencils)
+- John Stangeland (inks)
+description: 'Now Comics'' first Twilight Zone comic, a 52-page anthology led by Harlan Ellison and Neal Adams'' adaptation
+  of Ellison''s teleplay "Crazy as a Soup Sandwich" from the 1980s revival, plus Ellison''s introduction "Riding the Daymare"
+  and a backup story, "Wishing Book". The direct-market edition carries a mixed-media Bill Sienkiewicz cover; no issue #2
+  followed, and the title relaunched in 1991 as Vol. 2.'
+price: $2.95; C$3.50
+pages: 52
 episodes:
 - 1985/crazy-as-a-soup-sandwich
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Bill Sienkiewicz (cover)
+- title: Crazy as a Soup Sandwich
+  kind: comic story
+  pages: 26
+  credits:
+  - Harlan Ellison (writer)
+  - Neal Adams (pencils, inks)
+  - Cory Adams (colors)
+  - Patrick Williams (letters)
+  reprinted_in:
+  - The Twilight Zone Premiere / Prestige Edition (Now, 1991 series)
+  - 'The Twilight Zone Premiere #1 (Now, 1991 series)'
+- title: 'Introduction: Riding the Daymare'
+  kind: introduction
+  pages: 2
+  credits:
+  - Harlan Ellison (writer)
+  - M. C. Valada (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone Premiere #1 (Now, 1991 series)'
+- title: Wishing Book
+  kind: comic story
+  pages: 10
+  credits:
+  - Don Glut (writer)
+  - Eddy Newell (pencils)
+  - John Stangeland (inks)
+  - Patrick Williams (letters)
+contents_source: https://www.comics.org/issue/729513/
+ids:
+  gcd: '729513'
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Now, 1990 series) #1'
+  url: https://www.comics.org/issue/729513/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Sequential Ellison: The Twilight Zone Vol. 1 #1, direct market edition'
   url: https://sequentialellison.com/node/108
-- title: 'Mycomicshop: Twilight Zone (1990 Now 1st Series)'
-  url: https://www.mycomicshop.com/search?TID=159701
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

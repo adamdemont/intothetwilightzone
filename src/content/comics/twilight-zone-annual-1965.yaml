@@ -3,19 +3,34 @@ series_name: Twilight Zone Annual (UK)
 publisher: World Distributors
 cover_date: '1964'
 creators:
+- George Wilson (cover)
 - Giovanni Ticci
 - Alberto Giolitti
 - Frank Thorne
 - Reed Crandall
 - George Evans
 - Dick Rockwell
-description: 'A 96-page full-colour British hardback annual reprinting eight Gold Key Twilight Zone stories, with
-  a cover taken from Gold Key #2. The source calls it the only UK Twilight Zone annual. It lists some stories as
-  coming from 1967 issues, which does not fit a 1964 date, so the dates need checking.'
+description: 'A 96-page full-colour British hardback annual reprinting eight Gold Key Twilight Zone stories, with a cover
+  taken from Gold Key #2. The source calls it the only UK Twilight Zone annual. It lists some stories as coming from 1967
+  issues, which does not fit a 1964 date, so the dates need checking.'
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  note: 'Reprinted from The Twilight Zone #2 (Western, 1962 series).'
+contents_source: https://www.comics.org/issue/1433474/
 relevance: core
+ids:
+  gcd: '1433474'
 research_confidence: medium
 sources:
+- title: 'Grand Comics Database: The Twilight Zone Annual (World Distributors, 1965 series)'
+  url: https://www.comics.org/issue/1433474/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'British Comics Database: Twilight Zone Annual 1965'
   url: https://britishcomicsdatabase.blogspot.com/2018/12/twilight-zone-annual-1965.html
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true

@@ -1,29 +1,43 @@
 title: 'The Twilight Zone: 1959'
 series_name: The Twilight Zone
 publisher: Dynamite Entertainment
+cover_date: 2016-02
+on_sale: '2016-02-17'
 order: 130
-cover_date: '2016-02'
+kind: one-shot
 creators:
+- Jonathan Lau (cover)
 - Tom Peyer (writer)
 - Mark Rahner (writer)
 - John Layman (writer)
 - Randy Valiente (artist)
 - Colton Worley (artist)
-kind: one-shot
-description: 'A one-shot with three period-set tales: "The Laughing Matter" about a bully''s grim comeuppance,
-  "Initiation" about a hazing gone wrong, and "The Comics Code" about an anti-comics crusader who learns
-  he was nearer the truth than he knew.'
+description: 'A one-shot with three period-set tales: "The Laughing Matter" about a bully''s grim comeuppance, "Initiation"
+  about a hazing gone wrong, and "The Comics Code" about an anti-comics crusader who learns he was nearer the truth than
+  he knew.'
+price: $5.99
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Jonathan Lau (cover)
+contents_source: https://www.comics.org/issue/1538510/
 ids:
-  amazon_asin: B01BU0PB2K
+  gcd: '1538510'
 links:
   info: https://www.dynamite.com/htmlfiles/viewProduct.html?PRO=C72513024491801011
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Dynamite Entertainment, 2016 series) #1959'
+  url: https://www.comics.org/issue/1538510/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Graphic Policy review: The Twilight Zone 1959'
   url: https://graphicpolicy.com/2016/02/17/review-the-twilight-zone-1959/
 - title: 'Comic Book Roundup: The Twilight Zone: 1959 (One-Shot)'
   url: https://comicbookroundup.com/comic-books/reviews/dynamite/the-twilight-zone-1959-(one-shot)
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

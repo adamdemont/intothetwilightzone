@@ -2,16 +2,34 @@ title: 'Dan Curtis Giveaways #3: The Twilight Zone'
 series_name: Dan Curtis Giveaways
 publisher: Western Publishing
 cover_date: '1974'
-description: A small vending-machine premium comic, one of a nine-book set, that ran a shortened reprint of Gold
-  Key Twilight Zone material; it carried no cover price. It may be the same item as one of the three Cayuga mini-comics
-  listed separately.
+description: A small vending-machine premium comic, one of a nine-book set, that ran a shortened reprint of Gold Key Twilight
+  Zone material; it carried no cover price. It may be the same item as one of the three Cayuga mini-comics listed separately.
+price: 0.00 FRE
+pages: 24
+contents:
+- title: 'Cover: The Twilight Zone'
+  kind: cover
+  pages: 1
+- title: Long Laugh the King
+  kind: comic story
+  pages: 22
+  note: 'Reprinted from The Twilight Zone #41 (Western, 1962 series).'
+contents_source: https://www.comics.org/issue/289627/
 relevance: core
+ids:
+  gcd: '289627'
 research_confidence: medium
 sources:
+- title: 'Grand Comics Database: Dan Curtis Giveaways The Twilight Zone (Western, 1974 series) #3'
+  url: https://www.comics.org/issue/289627/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Star Trek Comics Checklist: Dan Curtis Giveaway reprints of Gold Key Star Trek comics'
   url: https://startrekcomics.info/dancurtisgiveaway.html
-  note: 'Read 2026-11-24: "A set of nine 6" x 3" mini-comics intended for use as vending machine premiums was printed around 1974", reprinting stories from titles including the Twilight Zone. It names no stories or creators for the Twilight Zone book.'
+  note: 'Read 2026-11-24: "A set of nine 6" x 3" mini-comics intended for use as vending machine premiums was printed around
+    1974", reprinting stories from titles including the Twilight Zone. It names no stories or creators for the Twilight
+    Zone book.'
 - title: 'Wixiban: Dan Curtis Giveaways checklist'
   url: http://www.wixiban.com/comics/dancurtis.htm
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true

@@ -1,29 +1,72 @@
 title: 'The Twilight Zone: Lost Tales'
 series_name: The Twilight Zone
 publisher: Dynamite Entertainment
+cover_date: 2014-10
+on_sale: '2008-10-08'
 order: 131
-cover_date: '2014-10'
-creators:
-- Mark Rahner (writer)
-- Randy Valiente (artist)
-- Rod Rodolfo (artist)
-- Edu Menna (artist)
-- Roberto Castro (cover)
 kind: one-shot
-description: 'A 48-page one-shot of three Mark Rahner stories: a former detainee confronting the politician
-  who approved his torture, a terraforming crew on a world that is already inhabited, and a tech executive
-  whose prototype glasses reveal people''s souls.'
+creators:
+- Roberto Castro (cover)
+- Mark Rahner (writer)
+- Randy Valiente (pencils, inks)
+- Viviane Souza (colors)
+- Rob Steen (letters)
+- Edu Menna (pencils, inks)
+- Sandra Molina (colors)
+- Rod Rodolfo (pencils, inks)
+- Marco Lesko (colors)
+description: 'A 48-page one-shot of three Mark Rahner stories: a former detainee confronting the politician who approved
+  his torture, a terraforming crew on a world that is already inhabited, and a tech executive whose prototype glasses reveal
+  people''s souls.'
+price: $7.99
+pages: 52
+isbn: 978-1-60690-556-2
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Roberto Castro (cover)
+- title: Hangnail on a Monkey's Paw
+  kind: comic story
+  pages: 18
+  credits:
+  - Mark Rahner (writer)
+  - Randy Valiente (pencils, inks)
+  - Viviane Souza (colors)
+  - Rob Steen (letters)
+- title: Cold Calculation
+  kind: comic story
+  pages: 15
+  credits:
+  - Mark Rahner (writer)
+  - Edu Menna (pencils, inks)
+  - Sandra Molina (colors)
+  - Rob Steen (letters)
+- title: It's All How You Frame It
+  kind: comic story
+  pages: 15
+  credits:
+  - Mark Rahner (writer)
+  - Rod Rodolfo (pencils, inks)
+  - Marco Lesko (colors)
+  - Rob Steen (letters)
+contents_source: https://www.comics.org/issue/1325939/
 ids:
-  amazon_asin: B00NWZOQLO
+  gcd: '1325939'
 links:
   info: https://www.dynamite.com/htmlfiles/viewProduct.html?PRO=C1606905562
 research_confidence: medium
 sources:
+- title: 'Grand Comics Database: The Twilight Zone Special: Lost Tales (Dynamite Entertainment, 2014 series) #1'
+  url: https://www.comics.org/issue/1325939/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Graphic Policy preview: The Twilight Zone: Lost Tales'
   url: https://graphicpolicy.com/2014/10/17/preview-the-twilight-zone-lost-tales/
 - title: 'ICv2: The Twilight Zone: Shadow & Substance TP'
   url: https://icv2.com/print/article/35540
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

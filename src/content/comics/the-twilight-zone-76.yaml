@@ -1,31 +1,64 @@
 title: 'The Twilight Zone # 76'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1977-03
 order: 80
 creators:
-- Steve Skeates (writer)
+- Joe Certa (cover, pencils, inks)
 - Bob McLeod (pencils, inks)
+- Arnold Drake (writer)
 - Jose Delbo (pencils, inks)
-- Joe Certa (pencils, inks)
 - Jack Sparling (pencils, inks)
-cover_date: 1977-03
-links:
-  info: https://www.comics.org/issue/30839/
+- Steve Skeates (writer)
+description: 'Issue 76 of Gold Key''s licensed Twilight Zone anthology comic (March 1977), with a cover painted over Joe
+  Certa line art. Stories: "Ride the High Country" (Bob McLeod); "The Gift" (Jose Delbo); "Poster Man" (Joe Certa); "The
+  Game Show" (Jack Sparling).'
+price: $0.30
+pages: 36
+contents:
+- title: 'Cover: The Poster Man'
+  kind: cover
+  pages: 1
+  credits:
+  - Joe Certa (cover)
+- title: Ride the High Country
+  kind: comic story
+  pages: 3
+  credits:
+  - Bob McLeod (pencils, inks)
+- title: The Gift
+  kind: comic story
+  pages: 5
+  credits:
+  - Arnold Drake (writer)
+  - Jose Delbo (pencils, inks)
+- title: Poster Man
+  kind: comic story
+  pages: 4
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Game Show
+  kind: comic story
+  pages: 8
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: Return of the Dream
+  kind: comic story
+  pages: 3
+  credits:
+  - Steve Skeates (writer)
+contents_source: https://www.comics.org/issue/30839/
+ids:
+  gcd: '30839'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=30839
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #76'
+  url: https://www.comics.org/issue/30839/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
 - title: 'Comic Collector Live: Twilight Zone (1962) issues 74-92'
   url: https://www.comiccollectorlive.com/issues/comic-books/Twilight-Zone-1962/page-2/8ebd1f9c-ba05-48ed-9391-5442a75185e7?find=50
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 76 of Gold Key''s licensed Twilight Zone anthology comic (March 1977), with a cover painted
-  over Joe Certa line art. Stories: "Ride the High Country" (Bob McLeod); "The Gift" (Jose Delbo); "Poster Man"
-  (Joe Certa); "The Game Show" (Jack Sparling).'

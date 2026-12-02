@@ -3,16 +3,124 @@ series_name: The Twilight Zone Comic Album
 publisher: World Distributors
 cover_date: 1964-01
 creators:
-- Leo Dorfman
-- Reed Crandall
-- Frank Frazetta
-- Ben Oda
-description: 'A British album of eight stories reprinted from Dell''s Twilight Zone one-shot and Gold Key #1 and
-  #6. It opens with ''Voyage to Nowhere'', about a fisherman obsessed with a vanished woman he saw at sea.'
+- Leo Dorfman (writer)
+- Reed Crandall (pencils, inks)
+- Frank Frazetta (inks)
+- Ben Oda (letters)
+- Mel Crawford (pencils, inks)
+- Dick Wood (writer)
+- George Tuska (pencils)
+- Don Heck (inks)
+- Joe Certa (pencils, inks)
+- Joe Giella (pencils)
+- Frank Giacoia (inks)
+- George Evans (pencils, inks)
+- Mike Sekowsky (pencils)
+- Mike Peppe (inks)
+description: 'A British album of eight stories reprinted from Dell''s Twilight Zone one-shot and Gold Key #1 and #6. It
+  opens with ''Voyage to Nowhere'', about a fisherman obsessed with a vanished woman he saw at sea.'
+pages: 100
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  note: 'Reprinted from The Twilight Zone #01860-207 (Dell, 1962 series).'
+- title: Voyage to Nowhere
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - Reed Crandall (pencils)
+  - Frank Frazetta (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #1 (Western, 1962 series).'
+- title: The Strange Sleep
+  kind: text article
+  pages: 1
+  credits:
+  - Mel Crawford (pencils, inks)
+  note: 'Reprinted from The Twilight Zone #6 (Western, 1962 series).'
+- title: Perilous Journey
+  kind: comic story
+  pages: 10
+  credits:
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #1 (Western, 1962 series).'
+- title: Captives of the Mirage
+  kind: comic story
+  pages: 17
+  credits:
+  - Dick Wood (writer)
+  - George Tuska (pencils)
+  - Don Heck (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #6 (Western, 1962 series).'
+- title: Wings of Death
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  note: 'Reprinted from The Twilight Zone #1 (Western, 1962 series).'
+- title: Hard-Luck Harvey
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - Joe Giella (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #01860-207 (Dell, 1962 series).'
+- title: Do Not Touch Exhibit
+  kind: comic story
+  pages: 10
+  credits:
+  - George Evans (pencils, inks)
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #1 (Western, 1962 series).'
+- title: The Last Sixty Seconds
+  kind: comic story
+  pages: 10
+  credits:
+  - Dick Wood (writer)
+  - Mike Sekowsky (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #6 (Western, 1962 series).'
+- title: The Man from Nowhere
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - Mike Sekowsky (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #01860-207 (Dell, 1962 series).'
+- title: Beyond the Window
+  kind: comic story
+  pages: 11
+  credits:
+  - Leo Dorfman (writer)
+  - Mike Sekowsky (pencils)
+  - Frank Giacoia (inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #01860-207 (Dell, 1962 series).'
+- title: Cover
+  kind: cover
+  pages: 1
+  note: 'Reprinted from The Twilight Zone #01860-207 (Dell, 1962 series).'
+contents_source: https://www.comics.org/issue/1533230/
 relevance: core
+ids:
+  gcd: '1533230'
 research_confidence: medium
 sources:
+- title: 'Grand Comics Database: The Twilight Zone Comic Album (World Distributors, 1964 series) #1'
+  url: https://www.comics.org/issue/1533230/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'comicbooks.com: The Twilight Zone Comic Album #1'
   url: https://comicbooks.com/issue/the-twilight-zone-comic-album-1
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 locked: true

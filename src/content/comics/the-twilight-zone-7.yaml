@@ -1,32 +1,88 @@
 title: 'The Twilight Zone # 7'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1964-05
+on_sale: '1964-02-13'
 order: 11
 creators:
-- Dick Wood (writer)
+- George Wilson (cover, pencils, inks, colors)
 - Jack Sparling (pencils, inks)
+- Dick Wood (writer)
 - Frank Thorne (pencils, inks)
+- Ben Oda (letters)
 - Fred Fredericks (pencils, inks, letters)
 - Dick Rockwell (pencils, inks)
 - Jerry Robinson (pencils, inks)
-- Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1964-05
+description: 'Issue 7 of Gold Key''s licensed Twilight Zone anthology comic (May 1964), with a painted cover by George Wilson.
+  Stories: "Shield of Medusa" (Frank Thorne); "Menace From Out There" (Fred Fredericks); "The Man Who Haunted Himself" (Dick
+  Rockwell).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'Al-Moughamer / Adventurer] #82 (بيسات الريح [Bissat al-Rih / Flying Carpet], 1963 series)'
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: 'Roads and Vehicles, Number 25: Classic Roman Vehicles'
+  kind: comic story
+  pages: 1
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: The Shield of Medusa
+  kind: comic story
+  pages: 15
+  credits:
+  - Dick Wood (writer)
+  - Frank Thorne (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: Human Radio Receivers
+  kind: text article
+  pages: 1
+  reprinted_in:
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: The Menace from Out There
+  kind: comic story
+  pages: 4
+  credits:
+  - Dick Wood (writer)
+  - Fred Fredericks (pencils, inks, letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #18 (Western, 1972 series)'
+- title: The Man Who Haunted Himself
+  kind: comic story
+  pages: 12
+  credits:
+  - Dick Wood (writer)
+  - Dick Rockwell (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #12 (Western, 1972 series)'
+- title: 'Seagoing Vessels, Number 13: The Frigate'
+  kind: comic story
+  pages: 1
+  credits:
+  - Jerry Robinson (pencils, inks)
+- title: Twilight Zone Pin-Up
+  kind: illustration
+  pages: 1
+  credits:
+  - George Wilson (pencils, inks, colors)
+contents_source: https://www.comics.org/issue/18383/
 ids:
-  amazon_asin: B0C34H83TG
-links:
-  info: https://www.comics.org/issue/18383/
+  gcd: '18383'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=18383
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #7'
+  url: https://www.comics.org/issue/18383/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 7 of Gold Key''s licensed Twilight Zone anthology comic (May 1964), with a painted cover by
-  George Wilson. Stories: "Shield of Medusa" (Frank Thorne); "Menace From Out There" (Fred Fredericks); "The Man
-  Who Haunted Himself" (Dick Rockwell).'

@@ -1,28 +1,70 @@
 title: 'The Twilight Zone # 21'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1967-05
+on_sale: '1967-03-09'
 order: 25
 creators:
 - Leo Dorfman (writer)
 - Reed Crandall (pencils, inks)
 - George Evans (pencils, inks)
-- Joe Certa (pencils, inks)
 - Ben Oda (letters)
-cover_date: 1967-05
+- Paul S. Newman (writer)
+- André LeBlanc (pencils, inks)
+- Joe Certa (pencils, inks)
+description: 'Issue 21 of Gold Key''s licensed Twilight Zone anthology comic (May 1967). Stories: "Specter of Youth" (Reed
+  Crandall); "The Phantom Lighthouse" (Reed Crandall).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  note: 'Reprinted from Four Color #1173 (Dell, 1942 series).'
+- title: '[no title indexed]'
+  kind: introduction
+  pages: 1
+  note: 'Reprinted from Four Color #1173 (Dell, 1942 series).'
+- title: Specter of Youth
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - Reed Crandall (pencils, inks)
+  - George Evans (pencils, inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from Four Color #1173 (Dell, 1942 series).'
+- title: Mystifying Disappearances
+  kind: comic story
+  pages: 4
+  credits:
+  - Paul S. Newman (writer)
+  - André LeBlanc (pencils, inks)
+  reprinted_in:
+  - 'Dr. Spektor Presents Spine-Tingling Tales #1 (Western, 1975 series)'
+- title: The Vanishing Islands
+  kind: text article
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: The Phantom Lighthouse
+  kind: comic story
+  pages: 11
+  credits:
+  - Paul S. Newman (writer)
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from Four Color #1173 (Dell, 1942 series).'
+contents_source: https://www.comics.org/issue/20975/
 ids:
-  amazon_asin: B0C1VYFJH8
-links:
-  info: https://www.comics.org/issue/20975/
+  gcd: '20975'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=20975
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #21'
+  url: https://www.comics.org/issue/20975/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 21 of Gold Key''s licensed Twilight Zone anthology comic (May 1967). Stories: "Specter of Youth"
-  (Reed Crandall); "The Phantom Lighthouse" (Reed Crandall).'

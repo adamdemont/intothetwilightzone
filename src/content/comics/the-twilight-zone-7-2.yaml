@@ -1,29 +1,51 @@
 title: 'The Twilight Zone # 7'
 series_name: The Twilight Zone
 publisher: Dynamite Entertainment
+cover_date: 2014-07
+on_sale: '2014-07-23'
 order: 123
-cover_date: '2014-07'
-creators:
-- J. Michael Straczynski (writer)
-- Guiu Vilanova (artist)
-- Francesco Francavilla (cover)
 kind: issue
-description: Part 3 of 4 in the second arc, collected as The Way In, following Diana Westby, an ordinary
-  woman who suddenly hears thoughts and glimpses a nuclear threat to Manhattan. The three arcs of J. Michael
-  Straczynski's 12-issue run interlock into one larger story.
+creators:
+- Francesco Francavilla (cover)
+- J. Michael Straczynski (writer)
+- Guiu Vilanova (pencils, inks)
+- Vinicius Andrade (colors)
+- Rob Steen (letters)
+description: Part 3 of 4 in the second arc, collected as The Way In, following Diana Westby, an ordinary woman who suddenly
+  hears thoughts and glimpses a nuclear threat to Manhattan. The three arcs of J. Michael Straczynski's 12-issue run interlock
+  into one larger story.
+price: $3.99
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Francesco Francavilla (cover)
+- title: '[no title indexed]'
+  kind: comic story
+  pages: 22
+  credits:
+  - J. Michael Straczynski (writer)
+  - Guiu Vilanova (pencils, inks)
+  - Vinicius Andrade (colors)
+  - Rob Steen (letters)
+contents_source: https://www.comics.org/issue/1244823/
 ids:
-  amazon_asin: B01D5K8IGY
+  gcd: '1244823'
 links:
   info: https://www.dynamite.com/htmlfiles/viewProduct.html?PRO=C72513021267207011
 research_confidence: high
 sources:
+- title: 'Grand Comics Database: The Twilight Zone (Dynamite Entertainment, 2013 series) #7'
+  url: https://www.comics.org/issue/1244823/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'Atomic Avenue: The Twilight Zone (4th Series), Dynamite'
-  url: https://atomicavenue.com/atomic/series/42987/1/The-Twilight-Zone-4th-Series
 - title: 'The Beat: Straczynski on the Twilight Zone comic structure'
   url: https://www.comicsbeat.com/straczynskizone/
 - title: 'MIT Press Bookstore: The Twilight Zone Volume 2: The Way In'
   url: https://mitpressbookstore.mit.edu/book/9781606905432
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

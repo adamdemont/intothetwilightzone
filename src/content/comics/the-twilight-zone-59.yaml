@@ -1,33 +1,73 @@
 title: 'The Twilight Zone # 59'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1974-09
 order: 63
 creators:
+- Joe Certa (layouts, cover)
 - John Warner (writer)
-- Freff (writer)
-- Arnold Drake (writer)
 - Frank Bolle (pencils, inks)
-- Adolpho Buylla (pencils)
+- Freff (writer)
+- Adolfo Buylla (pencils)
+- Arnold Drake (writer)
 - Jose Delbo (pencils)
 - Jack Sparling (pencils)
-cover_date: 1974-09
+description: 'Issue 59 of Gold Key''s licensed Twilight Zone anthology comic (September 1974), with a cover painted from
+  a Joe Certa drawing. Stories: "The Plague" (John Warner and Frank Bolle); "The Stand-In" (Freff and Adolfo Buylla); "Shock
+  Treatment" (Arnold Drake and Jose Delbo); "The Golden Glove" (John Warner and Jack Sparling).'
+price: $0.25
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Joe Certa (layouts, cover)
+- title: The Plague!
+  kind: comic story
+  pages: 8
+  credits:
+  - John Warner (writer)
+  - Frank Bolle (pencils, inks)
+- title: The Stand-In
+  kind: comic story
+  pages: 5
+  credits:
+  - Freff (writer)
+  - Adolfo Buylla (pencils)
+  reprinted_in:
+  - 'Gespenster Geschichten #120 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #322 (Bastei Verlag, 1978 series)'
+- title: Shock Treatment
+  kind: comic story
+  pages: 6
+  credits:
+  - Arnold Drake (writer)
+  - Jose Delbo (pencils)
+  reprinted_in:
+  - 'Gespenster Geschichten #120 (Bastei Verlag, 1974 series)'
+  - 'Spuk Geschichten #318 (Bastei Verlag, 1978 series)'
+- title: The Golden Glove
+  kind: comic story
+  pages: 6
+  credits:
+  - John Warner (writer)
+  - Jack Sparling (pencils)
+  reprinted_in:
+  - 'Gespenster Geschichten #126 (Bastei Verlag, 1974 series)'
+  - 'Geister Geschichten #76 (Bastei Verlag, 1980 series)'
+contents_source: https://www.comics.org/issue/27726/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B006L7YPZ2
-links:
-  info: https://www.comics.org/issue/27726/
+  gcd: '27726'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=27726
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #59 [Gold Key]'
+  url: https://www.comics.org/issue/27726/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 59 of Gold Key''s licensed Twilight Zone anthology comic (September 1974), with a cover painted
-  from a Joe Certa drawing. Stories: "The Plague" (John Warner and Frank Bolle); "The Stand-In" (Freff and Adolpho
-  Buylla); "Shock Treatment" (Arnold Drake and Jose Delbo); "The Golden Glove" (John Warner and Jack Sparling).'

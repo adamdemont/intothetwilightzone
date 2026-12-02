@@ -351,6 +351,26 @@ const comics = defineCollection({
     description: z.string().optional(),
     kind: z.string().optional(),
     isbn: z.string().optional(),
+    // Comics plan (2026-12-02): facts read on the Grand Comics Database issue page (ids.gcd).
+    on_sale: z.string().optional(),
+    price: z.string().optional(),
+    pages: z.number().optional(),
+    // Editions published abroad: the country and language, in words.
+    country: z.string().optional(),
+    language: z.string().optional(),
+    // Each story or feature in the issue's order, with its confirmed credits ("Name (role, role)").
+    contents: z.array(z.object({
+      title: z.string(),
+      kind: z.string().optional(),
+      pages: z.number().optional(),
+      credits: z.array(z.string()).default([]),
+      episode: z.string().optional(),
+      note: z.string().optional(),
+      reprinted_in: z.array(z.string()).default([]),
+    })).default([]),
+    contents_source: z.string().url().optional(),
+    // Cover, price and logo variants of this issue (Comics plan Q2: one record per issue).
+    variants: z.array(z.string()).default([]),
     episodes: names,
     ...common,
   }),

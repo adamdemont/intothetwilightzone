@@ -1,30 +1,57 @@
 title: 'The Twilight Zone # 91'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
-order: 95
 cover_date: 1979-06
-ids:
-  amazon_asin: B0C34H4D7C
-links:
-  info: https://www.comics.org/issue/33438/
-research_confidence: medium
-sources:
-- title: IntoTheTwilightZone research spreadsheets
-  note: Originally listed in Adam's research spreadsheets.
-- title: 'Atomic Avenue: The Twilight Zone (Vol. 1)'
-  url: https://atomicavenue.com/atomic/series/794/1/The-Twilight-Zone-Vol-1
-- title: 'Comic Collector Live: Twilight Zone (1962) issues 74-92'
-  url: https://www.comiccollectorlive.com/issues/comic-books/Twilight-Zone-1962/page-2/8ebd1f9c-ba05-48ed-9391-5442a75185e7?find=50
-- title: 'Heritage Auctions comic issue index (GCD data): The Twilight Zone #91'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=33438
-last_verified: '2026-11-20'
-locked: true
-description: 'Issue 91 of Gold Key''s licensed Twilight Zone anthology comic (June 1979). Stories: "Soldier of Death"
-  (art Mike Roy); "Design for Treachery" (art Win Mortimer); "Good Samaritan" (art Jack Sparling); "Lookalike" (art
-  Jack Sparling). Cover: George Wilson (painted). Four stories; GCD records no reprint links. ''Soldier of Death''
-  is the cover story. Last issue before the 1982 revival issue #92.'
+order: 95
 creators:
 - George Wilson (cover)
-- Jack Sparling
-- Mike Roy
-- Win Mortimer
+- Mike Roy (pencils, inks)
+- Win Mortimer (pencils, inks)
+- Jack Sparling (pencils, inks)
+description: 'Issue 91 of Gold Key''s licensed Twilight Zone anthology comic (June 1979). Stories: "Soldier of Death" (art
+  Mike Roy); "Design for Treachery" (art Win Mortimer); "Good Samaritan" (art Jack Sparling); "Lookalike" (art Jack Sparling).
+  Cover: George Wilson (painted). Four stories; GCD records no reprint links. ''Soldier of Death'' is the cover story. Last
+  issue before the 1982 revival issue #92.'
+price: $0.40
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: Soldier of Death
+  kind: comic story
+  pages: 6
+  credits:
+  - Mike Roy (pencils, inks)
+- title: Design for Treachery
+  kind: comic story
+  pages: 6
+  credits:
+  - Win Mortimer (pencils, inks)
+- title: Good Samaritan
+  kind: comic story
+  pages: 4
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: Lookalike
+  kind: comic story
+  pages: 6
+  credits:
+  - Jack Sparling (pencils, inks)
+contents_source: https://www.comics.org/issue/33438/
+ids:
+  gcd: '33438'
+research_confidence: medium
+sources:
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #91'
+  url: https://www.comics.org/issue/33438/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: IntoTheTwilightZone research spreadsheets
+  note: Originally listed in Adam's research spreadsheets.
+- title: 'Comic Collector Live: Twilight Zone (1962) issues 74-92'
+  url: https://www.comiccollectorlive.com/issues/comic-books/Twilight-Zone-1962/page-2/8ebd1f9c-ba05-48ed-9391-5442a75185e7?find=50
+last_verified: '2026-12-02'
+locked: true

@@ -1,30 +1,53 @@
 title: 'The Twilight Zone # 72'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1976-08
 order: 76
 creators:
-- Bill Ziegler (pencils, inks)
-- Jack Sparling (pencils, inks)
-- Bill Spicer (letters)
 - George Wilson (cover)
-cover_date: 1976-08
+- Bill Ziegler (pencils, inks)
+- Bill Spicer (letters)
+- Jack Sparling (pencils, inks)
+description: 'Issue 72 of Gold Key''s licensed Twilight Zone anthology comic (August 1976). Stories: "Cave of the Time-Mists"
+  (Bill Ziegler); "Your Daily Horror-Scope" (Jack Sparling); "Sorry, The President Cannot See You Today" (Jack Sparling).'
+price: $0.25
+pages: 36
+contents:
+- title: 'Cover: Cave of the Time-Mists'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - The Art of George Wilson (Hermes Press, 2025 series)
+- title: Cave of the Time-Mists
+  kind: comic story
+  pages: 8
+  credits:
+  - Bill Ziegler (pencils, inks)
+  - Bill Spicer (letters)
+- title: Your Daily Horror-Scope
+  kind: comic story
+  pages: 8
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: Sorry, the President Cannot See You Today
+  kind: comic story
+  pages: 7
+  credits:
+  - Jack Sparling (pencils, inks)
+contents_source: https://www.comics.org/issue/30100/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B077X1B2R8
-links:
-  info: https://www.comics.org/issue/30100/
+  gcd: '30100'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=30100
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #72 [Gold Key]'
+  url: https://www.comics.org/issue/30100/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 72 of Gold Key''s licensed Twilight Zone anthology comic (August 1976). Stories: "Cave of the
-  Time-Mists" (Bill Ziegler); "Your Daily Horror-Scope" (Jack Sparling); "Sorry, The President Cannot See You Today"
-  (Jack Sparling).'

@@ -1,21 +1,49 @@
 title: 'The Twilight Zone #1 (IDW, 2025)'
 series_name: The Twilight Zone (IDW, 2025 series)
 publisher: IDW Publishing
-cover_date: '2025-09'
-creators:
-- Dan Watters (writer)
-- Morgan Beem (artist, cover)
+cover_date: 2025-09
+on_sale: '2025-09-24'
 kind: issue
-description: '"Blanks": a frightened witness tells a detective about people frozen like statues as a city
-  empties and its residents are swapped for featureless copies. Part of IDW''s black-and-white anthology
-  series of stand-alone stories, each by a different creative team.'
+creators:
+- Morgan Beem (cover, pencils, inks)
+- Dan Watters (writer)
+- Sandy Tanaka (letters)
+description: '"Blanks": a frightened witness tells a detective about people frozen like statues as a city empties and its
+  residents are swapped for featureless copies. Part of IDW''s black-and-white anthology series of stand-alone stories,
+  each by a different creative team.'
+price: $4.99
+pages: 36
+contents:
+- title: 'Cover: Blanks'
+  kind: cover
+  pages: 1
+  credits:
+  - Morgan Beem (cover)
+- title: Blanks
+  kind: comic story
+  pages: 22
+  credits:
+  - Dan Watters (writer)
+  - Morgan Beem (pencils, inks)
+  - Sandy Tanaka (letters)
+- title: '[Cover Gallery]'
+  kind: illustration
+  pages: 1
+contents_source: https://www.comics.org/issue/2772840/
+variants:
+- Cover B by Francesco Francavilla
+- Retailer incentive cover by Elizabeth Beals
+ids:
+  gcd: '2772840'
 research_confidence: high
 sources:
-- title: 'Atomic Avenue: The Twilight Zone (5th Series), IDW'
-  url: https://atomicavenue.com/atomic/series/90708/1/The-Twilight-Zone-5th-Series
+- title: 'Grand Comics Database: Twilight Zone (IDW, 2025 series) #1 [Cover A - Morgan Beem]'
+  url: https://www.comics.org/issue/2772840/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Sanctuary forum thread: The Twilight Zone #1-6 (IDW, release notes and solicitations)'
   url: https://forum.sanctuary.fr/t/the-twilight-zone-1-6-collectif/197474
 - title: 'SYFY Wire: IDW announces black-and-white Twilight Zone comic'
   url: https://www.syfy.com/index%2Ephp/syfy-wire/official-the-twilight-zone-comic-book-series-announced-by-idw
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

@@ -1,24 +1,110 @@
 title: The Twilight Zone FC 1288
 series_name: The Twilight Zone
 publisher: Dell Comics
-creators:
-- 'Leo Dorfman (writer)'
-- 'George Evans (artist, inks)'
-- 'Reed Crandall (artist, pencils)'
-- 'George Wilson (cover)'
 cover_date: February-April 1961
+on_sale: '1961-11-14'
 order: 1
+creators:
+- George Wilson (cover)
+- George Evans (pencils, inks)
+- Reed Crandall (pencils, inks)
+- Leo Dorfman (writer)
+- Ben Oda (letters)
+- Paul S. Newman (writer)
+description: One of the four Twilight Zone comics Dell published in 1961-1962 (this one dated February-April 1961), before
+  the packager Western Publishing moved the license to its own new Gold Key imprint. Like the later Gold Key run, it carries
+  new stories rather than adaptations of episodes. Its creators are identifications by comics historian Martin O'Hearn (the
+  comic printed no credits).
+price: $0.15
+pages: 36
+contents:
+- title: 'Cover: The Joiner'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'The Twilight Zone #26 (Western, 1962 series)'
+  - 'Fantomet #7-8/2010 (Hjemmet / Egmont, 1998 series)'
+- title: The Bridegroom / Secret Weapon / The Joiner
+  kind: introduction
+  pages: 1
+  credits:
+  - George Evans (pencils, inks)
+  - Reed Crandall (pencils, inks)
+- title: The Bridegroom
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - George Evans (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #26 (Western, 1962 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+- title: Secret Weapon
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - George Evans (pencils, inks)
+  - Ben Oda (letters)
+- title: Voices from the Twilight Zone
+  kind: comic story
+  pages: 2
+  credits:
+  - Paul S. Newman (writer)
+  - George Evans (pencils, inks)
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #25 (Western, 1962 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+- title: The Joiner
+  kind: comic story
+  pages: 10
+  credits:
+  - Paul S. Newman (writer)
+  - Reed Crandall (pencils)
+  - George Evans (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #26 (Western, 1962 series)'
+- title: Voyage into the Twilight Zone
+  kind: comic story
+  pages: 1
+  credits:
+  - George Evans (pencils, inks)
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #6 (Western, 1972 series)'
+- title: Calling the Twilight Zone
+  kind: comic story
+  pages: 1
+  credits:
+  - George Evans (pencils, inks)
+  - Reed Crandall (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone #33 (Western, 1962 series)'
+  - 'Gespenster Geschichten #23 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+contents_source: https://www.comics.org/issue/17345/
+ids:
+  gcd: '17345'
 links:
   info: https://twilightzone.fandom.com/wiki/The_Twilight_Zone_(Dell)_01
-ids:
-  amazon_asin: B006TM1H3W
 sources:
-- title: "Martin O'Hearn: Twilight Zone (Dell) Writer (9 January 2012)"
+- title: 'Grand Comics Database: Four Color (Dell, 1942 series) #1288 - The Twilight Zone'
+  url: https://www.comics.org/issue/17345/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: 'Martin O''Hearn: Twilight Zone (Dell) Writer (9 January 2012)'
   url: https://martinohearn.blogspot.com/2012/01/twilight-zone-dell-writer.html
-  note: 'Read 2026-11-24. Martin O''Hearn credits the stories to Leo Dorfman and identifies the art: "The Bridegroom" and "Secret Weapon" (Evans), "The Joiner" (p: Crandall, i: Evans), the three fillers (Evans); "The second issue cover painting is by George Wilson." These are identifications from the art, not printed credits.'
+  note: 'Read 2026-11-24. Martin O''Hearn credits the stories to Leo Dorfman and identifies the art: "The Bridegroom" and
+    "Secret Weapon" (Evans), "The Joiner" (p: Crandall, i: Evans), the three fillers (Evans); "The second issue cover painting
+    is by George Wilson." These are identifications from the art, not printed credits.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: One of the four Twilight Zone comics Dell published in 1961-1962 (this one dated February-April 1961),
-  before the packager Western Publishing moved the license to its own new Gold Key imprint. Like the later Gold
-  Key run, it carries new stories rather than adaptations of episodes. Its creators are identifications by comics historian Martin O'Hearn (the comic printed no credits).
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

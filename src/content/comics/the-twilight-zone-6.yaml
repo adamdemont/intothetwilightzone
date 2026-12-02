@@ -1,33 +1,98 @@
 title: 'The Twilight Zone # 6'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1964-02
+on_sale: '1963-11-07'
 order: 10
 creators:
-- Dick Wood (writer)
+- George Wilson (cover, pencils, inks, colors)
 - Jack Sparling (pencils, inks)
+- Dick Wood (writer)
 - George Tuska (pencils)
+- Don Heck (inks)
+- Ben Oda (letters)
 - Mel Crawford (pencils, inks)
 - Mike Sekowsky (pencils)
-- Don Heck (inks)
 - Mike Peppe (inks)
-- Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1964-02
+description: 'Issue 6 of Gold Key''s licensed Twilight Zone anthology comic (February 1964), with a painted cover by George
+  Wilson. Stories: "Captives of the Mirage" (George Tuska and Don Heck); "Night People of London" (Mike Sekowsky and Mike
+  Peppe); "The Last Sixty Seconds" (Mike Sekowsky and Mike Peppe).'
+price: $0.12
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'Domingos Alegres #559 (Editorial Novaro, 1954 series)'
+- title: 'Seagoing Vessels, Number 20: The Whaling Bark'
+  kind: comic story
+  pages: 1
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: Captives of the Mirage
+  kind: comic story
+  pages: 17
+  credits:
+  - Dick Wood (writer)
+  - George Tuska (pencils)
+  - Don Heck (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: The Strange Sleep
+  kind: text article
+  pages: 1
+  credits:
+  - Mel Crawford (pencils, inks)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+- title: The Night People of London
+  kind: comic story
+  pages: 4
+  credits:
+  - Dick Wood (writer)
+  - Mike Sekowsky (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Hiper #1 (Editora Brasil-América [EBAL], 1971 series)'
+  - 'Mystery Comics Digest #9 (Western, 1972 series)'
+- title: The Last Sixty Seconds
+  kind: comic story
+  pages: 10
+  credits:
+  - Dick Wood (writer)
+  - Mike Sekowsky (pencils)
+  - Mike Peppe (inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'The Twilight Zone Comic Album #1 (World Distributors, 1964 series)'
+  - 'Mystery Comics Digest #3 (Western, 1972 series)'
+- title: 'Roads and Vehicles, Number 41: Pioneer Motorists'
+  kind: comic story
+  pages: 1
+  credits:
+  - Jack Sparling (pencils, inks)
+- title: Twilight Zone Pin-Up
+  kind: illustration
+  pages: 1
+  credits:
+  - George Wilson (pencils, inks, colors)
+contents_source: https://www.comics.org/issue/18237/
 ids:
-  amazon_asin: B001P2MFTG
-links:
-  info: https://www.comics.org/issue/18237/
+  gcd: '18237'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=18237
-  note: 'Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence). Credits the index marks as uncertain, left off the list: Don Heck (pencils).'
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #6'
+  url: https://www.comics.org/issue/18237/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 6 of Gold Key''s licensed Twilight Zone anthology comic (February 1964), with a painted cover
-  by George Wilson. Stories: "Captives of the Mirage" (George Tuska and Don Heck); "Night People of London" (Mike
-  Sekowsky and Mike Peppe); "The Last Sixty Seconds" (Mike Sekowsky and Mike Peppe).'

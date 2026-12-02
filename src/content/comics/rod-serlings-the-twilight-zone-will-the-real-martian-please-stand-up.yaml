@@ -1,21 +1,75 @@
 title: 'Rod Serling''s The Twilight Zone: Will the Real Martian Please Stand Up?'
 series_name: Rod Serling's The Twilight Zone
 publisher: Bloomsbury, Walker & Company
+cover_date: '2009'
+kind: graphic novel
 creators:
-- 'Rod Serling (story)'
-- 'Mark Kneece (writer)'
-- 'Rich Ellis (artist, cover)'
-- 'Thomas Zielonka (letters)'
+- Rich Ellis (cover, pencils, inks)
+- Anna Marlis Burgard (writer)
+- Rod Serling (writer)
+- Mark Kneece (adaptation, writer)
+- Thomas Zielonka (letters)
+description: A graphic-novel adaptation of Rod Serling's teleplay for “Will the Real Martian Please Stand Up?”, part of
+  the 2008-2009 series of officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each written
+  by Mark Kneece and drawn by a different artist, with the original script reprinted.
+price: $16.99
+pages: 80
+isbn: 0-8027-9726-1
+episodes:
+- 1959/will-the-real-martian-please-stand-up
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Rich Ellis (cover)
+- title: '[no title indexed]'
+  kind: introduction
+  pages: 2
+  credits:
+  - Anna Marlis Burgard (writer)
+  - Rich Ellis (pencils, inks)
+- title: '[no title indexed]'
+  kind: text story
+  pages: 1
+  credits:
+  - Rod Serling (writer)
+- title: Will the Real Martian Please Stand Up?
+  kind: comic story
+  pages: 64
+  credits:
+  - Rod Serling (writer)
+  - Mark Kneece (adaptation)
+  - Rich Ellis (pencils, inks)
+  - Thomas Zielonka (letters)
+  episode: 1959/will-the-real-martian-please-stand-up
+- title: Adapting Stories from Rod Serling's The Twilight Zone
+  kind: text article
+  pages: 2
+  credits:
+  - Mark Kneece (writer)
+contents_source: https://www.comics.org/issue/1712583/
+variants:
+- Trade paperback edition (ISBN 978-0-8027-9727-8)
+ids:
+  gcd: '1712583'
 sources:
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: Will the Real Martian Please Stand Up? (Walker & Company,
+    2009 series)'
+  url: https://www.comics.org/issue/1712583/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: Will the Real Martian Please Stand Up? (Walker & Company,
+    2009 series)'
+  url: https://www.comics.org/issue/1713344/
+  note: 'Read 2026-12-02: the other binding of this book, with its ISBN.'
 - title: 'Junior Library Guild: Will the Real Martian Please Stand Up?'
   url: https://juniorlibraryguild.com/rod-serling-s-the-twilight-zone-will-the-9780802797278j
   note: 'Read 2026-11-24: "Adapted by Mark Kneece, Rod Serling", "Illustrated by Rich Ellis", ISBN 9780802797261.'
 - title: 'ComicBooks.com: Will the Real Martian Please Stand Up?'
   url: https://comicbooks.com/issue/rod-serling-s-the-twilight-zone-will-the-real-martian-please-stand-up-nn-1712583
-  note: 'Read 2026-11-24: "writer Rod Serling · writer Mark Kneece · artist, inker Rich Ellis · letterer Thomas Zielonka · cover Rich Ellis".'
+  note: 'Read 2026-11-24: "writer Rod Serling · writer Mark Kneece · artist, inker Rich Ellis · letterer Thomas Zielonka
+    · cover Rich Ellis".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: A graphic-novel adaptation of Rod Serling's teleplay for “Will the Real Martian Please Stand Up?”,
-  part of the 2008-2009 series of officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury),
-  each written by Mark Kneece and drawn by a different artist, with the original script reprinted.
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

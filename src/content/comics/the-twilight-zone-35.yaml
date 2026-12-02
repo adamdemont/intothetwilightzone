@@ -1,33 +1,96 @@
 title: 'The Twilight Zone # 35'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1970-12
 order: 39
 creators:
-- Len Wein (writer)
-- George Allard (writer)
+- George Wilson (cover)
 - Alberto Giolitti (pencils, inks)
+- Ben Oda (letters)
 - Joe Certa (pencils, inks)
+- Len Wein (writer)
 - Jack Sparling (pencils, inks)
+- George Allard (writer)
 - Ed Robbins (pencils, inks)
 - Dan Spiegle (pencils, inks)
-- Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1970-12
+description: 'Issue 35 of Gold Key''s licensed Twilight Zone anthology comic (December 1970). Stories: "The Singing Sword"
+  (Alberto Giolitti); "A Thing About Cats" (Len Wein and Jack Sparling); "To The Death" (Ed Robbins); "The Shivering Stars"
+  (Len Wein and Alberto Giolitti).'
+price: $0.15
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+- title: The Singing Sword
+  kind: comic story
+  pages: 9
+  credits:
+  - Alberto Giolitti (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #42 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #24 (Western, 1972 series)'
+- title: Death Drinks a Toast
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+- title: A Thing About Cats
+  kind: comic story
+  pages: 4
+  credits:
+  - Len Wein (writer)
+  - Jack Sparling (pencils, inks)
+  reprinted_in:
+  - 'Gespenster Geschichten #42 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #21 (Western, 1972 series)'
+- title: Club News
+  kind: text article
+  pages: 1
+- title: Paupua and New Guinea
+  kind: text article
+  pages: 1
+  credits:
+  - George Allard (writer)
+- title: 'Reader''s Page: Monsters'
+  kind: illustration
+  pages: 1
+- title: To the Death!
+  kind: comic story
+  pages: 6
+  credits:
+  - Ed Robbins (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #42 (Bastei Verlag, 1974 series)'
+- title: The Shivering Stars
+  kind: comic story
+  pages: 6
+  credits:
+  - Len Wein (writer)
+  - Alberto Giolitti (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Gespenster Geschichten #42 (Bastei Verlag, 1974 series)'
+  - 'Mystery Comics Digest #21 (Western, 1972 series)'
+- title: 'Your Future: As an Oceanographer / As an Interior Designer and Decorator'
+  kind: text story
+  pages: 1
+  credits:
+  - Dan Spiegle (pencils, inks)
+contents_source: https://www.comics.org/issue/23892/
 ids:
-  amazon_asin: B0C34QDPK3
-links:
-  info: https://www.comics.org/issue/23892/
+  gcd: '23892'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=23892
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #35'
+  url: https://www.comics.org/issue/23892/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 35 of Gold Key''s licensed Twilight Zone anthology comic (December 1970). Stories: "The Singing
-  Sword" (Alberto Giolitti); "A Thing About Cats" (Len Wein and Jack Sparling); "To The Death" (Ed Robbins); "The
-  Shivering Stars" (Len Wein and Alberto Giolitti).'

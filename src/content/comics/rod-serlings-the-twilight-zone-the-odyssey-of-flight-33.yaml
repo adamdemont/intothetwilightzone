@@ -1,16 +1,73 @@
 title: 'Rod Serling''s The Twilight Zone: The Odyssey of Flight 33'
 series_name: Rod Serling's The Twilight Zone
 publisher: Bloomsbury, Walker & Company
+cover_date: '2009'
+kind: graphic novel
 creators:
-- 'Rod Serling (story)'
-- 'Mark Kneece (writer)'
-- 'Robert Grabe (artist, cover)'
+- Robert Grabe (cover, pencils, inks)
+- Anna Marlis Burgard (writer)
+- Rod Serling (writer)
+- Mark Kneece (adaptation, writer)
+- Thomas Zielonka (letters)
+description: A graphic-novel adaptation of Rod Serling's teleplay for “The Odyssey of Flight 33”, part of the 2008-2009
+  series of officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each written by Mark Kneece
+  and drawn by a different artist, with the original script reprinted.
+price: $9.99
+pages: 76
+isbn: 978-0-8027-9719-3
+episodes:
+- 1959/the-odyssey-of-flight-33
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Robert Grabe (cover)
+- title: Introduction
+  kind: introduction
+  pages: 2
+  credits:
+  - Anna Marlis Burgard (writer)
+  - Robert Grabe (pencils, inks)
+- title: '[The Odyssey of Flight 33]'
+  kind: comic story
+  pages: 64
+  credits:
+  - Rod Serling (writer)
+  - Mark Kneece (adaptation)
+  - Robert Grabe (pencils, inks)
+  - Thomas Zielonka (letters)
+  episode: 1959/the-odyssey-of-flight-33
+- title: The Odyssey of Flight 33
+  kind: text article
+  pages: 1
+- title: Adapting Stories from Rod Serling's The Twilight Zone
+  kind: text article
+  pages: 2
+  credits:
+  - Mark Kneece (writer)
+- title: '[Publication Data]'
+  kind: text article
+  pages: 1
+  credits:
+  - Robert Grabe (pencils, inks)
+contents_source: https://www.comics.org/issue/771214/
+variants:
+- Hardcover edition (ISBN 978-0-8027-9719-3)
+ids:
+  gcd: '771214'
 sources:
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: The Odyssey of Flight 33 (Walker & Company, 2009 series)
+    #[nn]'
+  url: https://www.comics.org/issue/771214/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
+- title: 'Grand Comics Database: Rod Serling''s The Twilight Zone: The Odyssey of Flight 33 (Walker & Company, 2009 series)'
+  url: https://www.comics.org/issue/1714064/
+  note: 'Read 2026-12-02: the other binding of this book, with its ISBN.'
 - title: 'PREVIEWSworld: Twilight Zone SC Odyssey of Flight 33'
-  note: 'Read 2026-11-24: "(W) Mark Kneece, Rod Serling (A/CA) Robert Grabe"; in shops Dec 31, 2008. The page was later taken down by the site, and the Wayback Machine has no copy (checked 2026-11-28).'
+  note: 'Read 2026-11-24: "(W) Mark Kneece, Rod Serling (A/CA) Robert Grabe"; in shops Dec 31, 2008. The page was later
+    taken down by the site, and the Wayback Machine has no copy (checked 2026-11-28).'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: A graphic-novel adaptation of Rod Serling's teleplay for “The Odyssey of Flight 33”, part of the 2008-2009
-  series of officially licensed Twilight Zone adaptations from Walker & Company (Bloomsbury), each written by Mark
-  Kneece and drawn by a different artist, with the original script reprinted.
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'

@@ -1,31 +1,81 @@
 title: 'The Twilight Zone # 25'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1968-04
+on_sale: '1968-01-11'
 order: 29
 creators:
+- George Wilson (cover)
+- Leo Dorfman (writer)
 - Luis Dominguez (pencils, inks)
+- Ben Oda (letters)
 - Joe Certa (pencils, inks)
 - Alex Toth (pencils, inks)
 - George Evans (pencils, inks)
 - Reed Crandall (pencils)
-- Ben Oda (letters)
-- George Wilson (cover)
-cover_date: 1968-04
+description: 'Issue 25 of Gold Key''s licensed Twilight Zone anthology comic (April 1968), with a painted cover by George
+  Wilson. Stories: "Tombstone Valley" (Luis Dominguez); "The Captive" (Alex Toth); "Voices from the Twilight Zone" (George
+  Evans); "Doom by Prediction" (Reed Crandall). Note: Reprints Toth''s "The Captive" from issue 4.'
+price: $0.12
+pages: 36
+contents:
+- title: 'Cover: Tombstone Valley'
+  kind: cover
+  pages: 1
+  credits:
+  - George Wilson (cover)
+  reprinted_in:
+  - 'Mystery Comics Digest #21 (Western, 1972 series)'
+- title: Tombstone Valley
+  kind: comic story
+  pages: 9
+  credits:
+  - Leo Dorfman (writer)
+  - Luis Dominguez (pencils, inks)
+  - Ben Oda (letters)
+  reprinted_in:
+  - 'Mystery Comics Digest #21 (Western, 1972 series)'
+- title: The Ghost in the Drifting Tomb
+  kind: text story
+  pages: 1
+  credits:
+  - Joe Certa (pencils, inks)
+  note: 'Reprinted from The Twilight Zone #3 (Western, 1962 series).'
+- title: The Captive
+  kind: comic story
+  pages: 4
+  credits:
+  - Alex Toth (pencils, inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from The Twilight Zone #4 (Western, 1962 series).'
+- title: Voices from The Twilight Zone
+  kind: comic story
+  pages: 2
+  credits:
+  - George Evans (pencils, inks)
+  - Ben Oda (letters)
+  note: 'Reprinted from Four Color #1288 (Dell, 1942 series).'
+- title: Doom by Prediction
+  kind: comic story
+  pages: 10
+  credits:
+  - Leo Dorfman (writer)
+  - Reed Crandall (pencils)
+  - Ben Oda (letters)
+  note: 'Reprinted from Four Color #1173 (Dell, 1942 series).'
+- title: '[Vegetables]'
+  kind: comic story
+  pages: 0.5
+contents_source: https://www.comics.org/issue/21790/
 ids:
-  amazon_asin: B0086I6L88
-links:
-  info: https://www.comics.org/issue/21790/
+  gcd: '21790'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=21790
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #25'
+  url: https://www.comics.org/issue/21790/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 1'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 25 of Gold Key''s licensed Twilight Zone anthology comic (April 1968), with a painted cover
-  by George Wilson. Stories: "Tombstone Valley" (Luis Dominguez); "The Captive" (Alex Toth); "Voices from the Twilight
-  Zone" (George Evans); "Doom by Prediction" (Reed Crandall). Note: Reprints Toth''s "The Captive" from issue 4.'

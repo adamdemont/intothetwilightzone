@@ -1,19 +1,46 @@
 title: 'The Twilight Zone #11 (IDW, 2025)'
 series_name: The Twilight Zone (IDW, 2025 series)
 publisher: IDW Publishing
-cover_date: '2026-10'
-creators:
-- Mark Russell (writer)
-- Victor Alpi (artist, cover)
+cover_date: 2026-10
+on_sale: '2026-10-21'
 kind: issue
-description: Scientists studying alien plant life spreading across Earth must decide what they would give
-  up to save humanity. Part of IDW's black-and-white anthology series of stand-alone stories, each by
-  a different creative team.
+creators:
+- Victor Alpi (cover, pencils, inks, colors)
+- Mark Russell (writer)
+- Jeff Eckleberry (letters)
+description: Scientists studying alien plant life spreading across Earth must decide what they would give up to save humanity.
+  Part of IDW's black-and-white anthology series of stand-alone stories, each by a different creative team.
+price: $4.99
+pages: 32
+contents:
+- title: 'Cover: Plant Kingdom'
+  kind: cover
+  pages: 1
+  credits:
+  - Victor Alpi (cover)
+- title: Plant Kingdom
+  kind: comic story
+  pages: 22
+  credits:
+  - Mark Russell (writer)
+  - Victor Alpi (pencils, inks, colors)
+  - Jeff Eckleberry (letters)
+- title: '[Cover Gallery]'
+  kind: illustration
+  pages: 4
+contents_source: https://www.comics.org/issue/2874802/
+variants:
+- Retailer incentive cover by Anirudh J
+- Cover B by J. Gonzo
+ids:
+  gcd: '2874802'
 research_confidence: medium
 sources:
-- title: 'Atomic Avenue: The Twilight Zone (5th Series), IDW'
-  url: https://atomicavenue.com/atomic/series/90708/1/The-Twilight-Zone-5th-Series
+- title: 'Grand Comics Database: Twilight Zone (IDW, 2025 series) #11 [Cover A - Victor Alpi]'
+  url: https://www.comics.org/issue/2874802/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: 'Sanctuary forum thread: The Twilight Zone #1-6 (IDW, release notes and solicitations)'
   url: https://forum.sanctuary.fr/t/the-twilight-zone-1-6-collectif/197474
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true

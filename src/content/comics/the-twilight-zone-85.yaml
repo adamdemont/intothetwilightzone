@@ -1,32 +1,63 @@
 title: 'The Twilight Zone # 85'
 series_name: The Twilight Zone
 publisher: Gold Key Comics
+cover_date: 1978-07
+on_sale: '1978-05-11'
 order: 89
 creators:
-- Frank Bolle (pencils, inks)
-- Frank Miller (pencils, inks)
-- Bob Jenney (pencils, inks)
 - Mike Roy (cover)
-cover_date: 1978-07
+- Frank Bolle (pencils, inks)
+- Arnold Drake (writer)
+- Frank Miller (pencils, inks)
+- George Kashdan (writer)
+- Bob Jenney (pencils, inks)
+description: 'Issue 85 of Gold Key''s licensed Twilight Zone anthology comic (July 1978), with a cover painted over a Mike
+  Roy drawing. Stories: "Soundproof Room" (Frank Bolle); "Endless Cloud" (Frank Miller); "An Actor''s Life For Me" (Frank
+  Bolle); "The Bad Joke!" (Bob Jenney). Note: Includes an early Frank Miller story.'
+price: $0.35
+pages: 36
+contents:
+- title: Cover
+  kind: cover
+  pages: 1
+  credits:
+  - Mike Roy (cover)
+- title: Soundproof Room
+  kind: comic story
+  pages: 8
+  credits:
+  - Frank Bolle (pencils, inks)
+- title: Endless Cloud
+  kind: comic story
+  pages: 5
+  credits:
+  - Arnold Drake (writer)
+  - Frank Miller (pencils, inks)
+- title: An Actor's Life for Me
+  kind: comic story
+  pages: 5
+  credits:
+  - George Kashdan (writer)
+  - Frank Bolle (pencils, inks)
+- title: The Bad Joke!
+  kind: comic story
+  pages: 5
+  credits:
+  - Bob Jenney (pencils, inks)
+contents_source: https://www.comics.org/issue/32410/
+variants:
+- Whitman logo edition
 ids:
-  amazon_asin: B0C34WRPBB
-links:
-  info: https://www.comics.org/issue/32410/
+  gcd: '32410'
 research_confidence: high
 sources:
-- title: 'Heritage Auctions comic issue index (Grand Comics Database data)'
-  url: https://comics.ha.com/comic-issue-index/the-twilight-zone.s?id=32410
-  note: Read 2026-11-24 for the creator credits (cover and story pencils, inks, scripts and letters; Heritage states the data is courtesy of the Grand Comics Database under a Creative Commons licence).
+- title: 'Grand Comics Database: The Twilight Zone (Western, 1962 series) #85 [Gold Key]'
+  url: https://www.comics.org/issue/32410/
+  note: Read 2026-12-02 for the contents, page counts, credits, cover price, page count, on-sale date and reprints. GCD
+    data is CC BY-SA 4.0, compiled by its volunteer indexers; credits it marks as uncertain ("?") are left out.
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key), page 2'
-  url: https://www.mycomicshop.com/search?TID=193921&pgi=51
 - title: 'Comic Collector Live: Twilight Zone (1962) issues 74-92'
   url: https://www.comiccollectorlive.com/issues/comic-books/Twilight-Zone-1962/page-2/8ebd1f9c-ba05-48ed-9391-5442a75185e7?find=50
-- title: 'MyComicShop: Twilight Zone (1962 Gold Key) issue listing with contents'
-  url: https://www.mycomicshop.com/search?TID=193921
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
-description: 'Issue 85 of Gold Key''s licensed Twilight Zone anthology comic (July 1978), with a cover painted over
-  a Mike Roy drawing. Stories: "Soundproof Room" (Frank Bolle); "Endless Cloud" (Frank Miller); "An Actor''s Life
-  For Me" (Frank Bolle); "The Bad Joke!" (Bob Jenney). Note: Includes an early Frank Miller story.'
