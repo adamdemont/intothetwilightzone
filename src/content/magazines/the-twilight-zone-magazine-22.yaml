@@ -5,11 +5,10 @@ order: 22
 publisher: TZ Publications, Inc.
 cover_artist: Walter Velez
 editor: T.E.D. Klein
-description: January-February 1983 issue, the first bimonthly, with Lisa Tuttle's interview with Roald
-  Dahl and a reprint of his 'Royal Jelly', Sam Frank's article on Rod Serling's 'lost' Christmas Carol
-  adaptation, a feature on role-playing games, and fiction by Jack McDevitt, Joe R. Lansdale, Charles
-  L. Grant and John Kessel. It ran part twenty-two of Zicree's guide and Serling's teleplay 'One for the
-  Angels'.
+description: January-February 1983 issue, the first bimonthly, with Lisa Tuttle's interview with Roald Dahl and
+  a reprint of his 'Royal Jelly', Sam Frank's article on Rod Serling's 'lost' Christmas Carol adaptation, a feature
+  on role-playing games, and fiction by Jack McDevitt, Joe R. Lansdale, Charles L. Grant and John Kessel. It ran
+  part twenty-two of Zicree's guide and Serling's teleplay 'One for the Angels'.
 episodes:
 - 1959/one-for-the-angels
 links:
@@ -23,3 +22,7 @@ sources:
   note: 'Read 2026-11-24 for the cover credit: "Cover art: Walter Velez".'
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: One for the Angels
+  writer: Rod Serling
+  episode: 1959/one-for-the-angels

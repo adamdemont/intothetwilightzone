@@ -10,7 +10,8 @@ links:
 sources:
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/books/rod-serlings-the-twilight-zone-magazine-april-1986-1272450.html
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the April 1986 issue names "Author: Len de Lessio".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the April 1986 issue names "Author: Len
+    de Lessio".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
@@ -34,3 +35,7 @@ episodes:
 research_confidence: high
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Showdown with Rance McGrew
+  writer: Rod Serling
+  episode: 1959/showdown-with-rance-mcgrew

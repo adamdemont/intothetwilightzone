@@ -5,10 +5,10 @@ order: 5
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Tito Salomoni
-description: August 1981 issue with George Clayton Johnson's memoir 'Writing for The Twilight Zone', an
-  interview with George A. Romero, and a werewolf-film feature talking to John Landis, Joe Dante and Michael
-  Wadleigh. Fiction came from David Morrell, Lisa Tuttle and James Patrick Kelly; it ran part five of
-  Zicree's episode guide and Serling's teleplay 'The Odyssey of Flight 33'.
+description: August 1981 issue with George Clayton Johnson's memoir 'Writing for The Twilight Zone', an interview
+  with George A. Romero, and a werewolf-film feature talking to John Landis, Joe Dante and Michael Wadleigh. Fiction
+  came from David Morrell, Lisa Tuttle and James Patrick Kelly; it ran part five of Zicree's episode guide and Serling's
+  teleplay 'The Odyssey of Flight 33'.
 episodes:
 - 1959/the-odyssey-of-flight-33
 links:
@@ -24,3 +24,7 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2017/11/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The Odyssey of Flight 33
+  writer: Rod Serling
+  episode: 1959/the-odyssey-of-flight-33

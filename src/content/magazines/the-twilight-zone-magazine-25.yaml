@@ -5,10 +5,10 @@ order: 25
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Joe Burleson
-description: 'July-August 1983 ''Supernatural Cats'' theme issue with H.P. Lovecraft''s essay ''Something
-  About Cats'', Peter Cannon''s ''interview'' assembled from Lovecraft''s letters, a photo preview of
-  Twilight Zone: The Movie, and fiction by Gahan Wilson and S. Fowler Wright. It ran part twenty-five
-  of Zicree''s guide and Serling''s teleplay ''Five Characters in Search of an Exit''.'
+description: 'July-August 1983 ''Supernatural Cats'' theme issue with H.P. Lovecraft''s essay ''Something About
+  Cats'', Peter Cannon''s ''interview'' assembled from Lovecraft''s letters, a photo preview of Twilight Zone: The
+  Movie, and fiction by Gahan Wilson and S. Fowler Wright. It ran part twenty-five of Zicree''s guide and Serling''s
+  teleplay ''Five Characters in Search of an Exit''.'
 episodes:
 - 1959/five-characters-in-search-of-an-exit
 links:
@@ -17,10 +17,15 @@ research_confidence: high
 sources:
 - title: 'ISFDB: cover art title record'
   url: https://www.isfdb.org/cgi-bin/title.cgi?149962
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July/August 1983 issue names "Author: Joe Burleson".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July/August 1983 issue names "Author:
+    Joe Burleson".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 25'
   url: https://twilightzonevortex.blogspot.com/2021/09/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Five Characters in Search of an Exit
+  writer: Rod Serling
+  episode: 1959/five-characters-in-search-of-an-exit

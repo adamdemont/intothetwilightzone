@@ -5,9 +5,9 @@ authors:
 publisher: Gauntlet Press
 published: '2011'
 kind: scripts
-description: Volume 8 of Gauntlet Press's ten-volume hardcover set collecting every Twilight Zone teleplay
-  Rod Serling wrote, edited and annotated by Tony Albarella. Its exact contents were not verified for
-  this record.
+description: Volume 8 of As Timeless As Infinity, Gauntlet Press's ten-volume signed limited edition of every Twilight
+  Zone teleplay Rod Serling wrote, edited with commentary by Tony Albarella from Serling's own copies. It holds
+  10 scripts, some with an earlier draft or alternate version beside the shooting script.
 relevance: core
 research_confidence: medium
 sources:
@@ -17,7 +17,48 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 - title: Goodreads series page
   url: https://www.goodreads.com/series/259667-as-timeless-as-infinity-the-complete-twilight-zone-scripts-of-rod-serli
-last_verified: '2026-11-19'
+- title: 'Gauntlet Press: The Complete Twilight Zone Scripts of Rod Serling, volume 8 (contents read 2026-12-02)'
+  url: https://www.gauntletpress.com/product/the-complete-twilight-zone-scripts-of-rod-serling-8/
+- title: 'AuthorWars (ISFDb): As Timeless As Infinity, vol. 8'
+  url: https://authorwars.com/books/as-timeless-as-infinity-the-complete-twilight-zone-scripts-of-rod-serling-vol-8-1254788.html
+  note: 'Read 2026-12-02: 388 pages, hardcover, ISBN 9781934267226.'
+last_verified: '2026-12-02'
 locked: true
 categories:
 - reading/serling-own-writing
+contents:
+- title: What You Need
+  episode: 1959/what-you-need
+- title: Nightmare as a Child
+  episode: 1959/nightmare-as-a-child
+- title: The Rip Van Winkle Caper
+  episode: 1959/the-rip-van-winkle-caper
+- title: The Shelter
+  episode: 1959/the-shelter
+- title: It's a Good Life
+  episode: 1959/its-a-good-life
+- title: A Quality of Mercy
+  episode: 1959/a-quality-of-mercy
+- title: One More Pallbearer
+  episode: 1959/one-more-pallbearer
+- title: The Thirty-Fathom Grave
+  episode: 1959/the-thirty-fathom-grave
+  note: hour-long script
+- title: Sounds and Silences
+  episode: 1959/sounds-and-silences
+- title: The Jeopardy Room
+  episode: 1959/the-jeopardy-room
+contents_source: https://www.gauntletpress.com/product/the-complete-twilight-zone-scripts-of-rod-serling-8/
+episodes:
+- 1959/what-you-need
+- 1959/nightmare-as-a-child
+- 1959/the-rip-van-winkle-caper
+- 1959/the-shelter
+- 1959/its-a-good-life
+- 1959/a-quality-of-mercy
+- 1959/one-more-pallbearer
+- 1959/the-thirty-fathom-grave
+- 1959/sounds-and-silences
+- 1959/the-jeopardy-room
+pages: 388
+isbn: '9781934267226'

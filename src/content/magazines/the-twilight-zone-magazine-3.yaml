@@ -5,9 +5,9 @@ order: 3
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Darrelyn Wood
-description: June 1981 issue featuring the first appearance of Stephen King's 'The Jaunt', an interview
-  with Robert Bloch, and fiction by Anthony Boucher, Phyllis Eisenstein and Alan Ryan. It ran part three
-  of Marc Scott Zicree's episode guide and reprinted Rod Serling's teleplay 'The After Hours'.
+description: June 1981 issue featuring the first appearance of Stephen King's 'The Jaunt', an interview with Robert
+  Bloch, and fiction by Anthony Boucher, Phyllis Eisenstein and Alan Ryan. It ran part three of Marc Scott Zicree's
+  episode guide and reprinted Rod Serling's teleplay 'The After Hours'.
 episodes:
 - 1959/the-after-hours
 links:
@@ -27,3 +27,7 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2017/08/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The After Hours
+  writer: Rod Serling
+  episode: 1959/the-after-hours

@@ -5,10 +5,10 @@ order: 18
 publisher: TZ Publications, Inc.
 cover_artist: James Nazz
 editor: T.E.D. Klein
-description: September 1982 issue with an interview with Paul Schrader, Mike Ashley's essay on Arthur
-  Machen plus a Machen sampler, previews of 'Creepshow' and 'Something Wicked This Way Comes', and fiction
-  by Jonathan Carroll ('The Jane Fonda Room') and newcomer John Skipp. It carried part eighteen of Zicree's
-  guide and a Rod Serling script, 'A Machine to Answer the Question'.
+description: September 1982 issue with an interview with Paul Schrader, Mike Ashley's essay on Arthur Machen plus
+  a Machen sampler, previews of 'Creepshow' and 'Something Wicked This Way Comes', and fiction by Jonathan Carroll
+  ('The Jane Fonda Room') and newcomer John Skipp. It carried part eighteen of Zicree's guide and a Rod Serling
+  script, 'A Machine to Answer the Question'.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60206
 research_confidence: high
@@ -20,3 +20,7 @@ sources:
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: James Nazz".'
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: A Machine to Answer the Question
+  writer: Rod Serling
+  note: a radio script, not a Twilight Zone teleplay (ISFDb lists it as "radio script")

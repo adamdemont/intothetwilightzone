@@ -5,10 +5,9 @@ order: 6
 publisher: TZ Publications, Inc.
 cover_artist: Ralph Mercer
 editor: T.E.D. Klein
-description: 'September 1981 issue built around Richard Matheson: part one of James H. Burns''s interview
-  with him plus a profile of his film work, alongside Allan Asherman''s look at the show''s forerunners.
-  Fiction by Parke Godwin, Gary Brandner and John Sladek; part six of Zicree''s guide and Serling''s teleplay
-  ''Time Enough at Last''.'
+description: 'September 1981 issue built around Richard Matheson: part one of James H. Burns''s interview with him
+  plus a profile of his film work, alongside Allan Asherman''s look at the show''s forerunners. Fiction by Parke
+  Godwin, Gary Brandner and John Sladek; part six of Zicree''s guide and Serling''s teleplay ''Time Enough at Last''.'
 episodes:
 - 1959/time-enough-at-last
 links:
@@ -22,3 +21,7 @@ sources:
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: Ralph Mercer".'
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Time Enough at Last
+  writer: Rod Serling
+  episode: 1959/time-enough-at-last

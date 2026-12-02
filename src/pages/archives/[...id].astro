@@ -1,9 +1,14 @@
 ---
 import RecordPage from '../../components/RecordPage.astro';
+import ScriptList from '../../components/ScriptList.astro';
 import { getCollection } from 'astro:content';
 export async function getStaticPaths() {
   return (await getCollection('archives')).filter((r) => !r.data.duplicate_of).map((r) => ({ params: { id: r.id }, props: { entry: r } }));
 }
 const { entry } = Astro.props;
+const d = entry.data;
 ---
-<RecordPage col="archives" entry={entry} />
+<RecordPage col="archives" entry={entry} skip={['holdings', 'holdings_source']}>
+  <ScriptList heading="Scripts in this collection" items={d.holdings} source={d.holdings_source} sourceLabel="the collection's finding aid"
+    intro="Twilight Zone, Night Gallery and Rod Serling scripts the finding aid lists, with box and folder. The scripts are kept by the library and are not copied here." />
+</RecordPage>

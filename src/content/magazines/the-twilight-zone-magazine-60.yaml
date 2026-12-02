@@ -19,7 +19,8 @@ research_confidence: high
 sources:
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/books/rod-serlings-the-twilight-zone-magazine-june-1989-149947.html
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the June 1989 issue names "Author: Gottfried Helnweinn", the catalogue''s spelling of Gottfried Helnwein.'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the June 1989 issue names "Author: Gottfried
+    Helnweinn", the catalogue''s spelling of Gottfried Helnwein.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
@@ -32,3 +33,7 @@ last_verified: '2026-11-24'
 locked: true
 episodes:
 - 1959/nothing-in-the-dark
+teleplays:
+- title: Nothing in the Dark
+  writer: George Clayton Johnson
+  episode: 1959/nothing-in-the-dark

@@ -5,8 +5,8 @@ authors:
 publisher: Gauntlet Press (Edge Books)
 published: '2014'
 kind: scripts
-description: A single-volume trade paperback of selected Serling teleplays drawn from Albarella's ten-volume
-  complete-scripts set.
+description: A trade paperback of ten of Serling's Twilight Zone scripts chosen by Carol Serling and Tony Albarella
+  from the As Timeless As Infinity set. By contract they are the only scripts from that set to appear in paperback.
 ids:
   goodreads: '23375532'
   amazon_asin: '1934267457'
@@ -19,7 +19,43 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 - title: Gauntlet Press product page
   url: https://www.gauntletpress.com/?p=1269
-last_verified: '2026-11-19'
+- title: 'Cemetery Dance: The Best of Rod Serling''s Twilight Zone Scripts (2014-10-03)'
+  url: https://www.cemeterydance.com/extras/wp-json/wp/v2/posts/5479
+  note: 'Read 2026-12-02: the ten scripts, chosen by Carol Serling and Tony Albarella.'
+last_verified: '2026-12-02'
 locked: true
 categories:
 - reading/serling-own-writing
+contents:
+- title: Walking Distance
+  episode: 1959/walking-distance
+- title: Time Enough at Last
+  episode: 1959/time-enough-at-last
+- title: The Monsters Are Due on Maple Street
+  episode: 1959/the-monsters-are-due-on-maple-street
+- title: A Stop at Willoughby
+  episode: 1959/a-stop-at-willoughby
+- title: A Passage for Trumpet
+  episode: 1959/a-passage-for-trumpet
+- title: Eye of the Beholder
+  episode: 1959/eye-of-the-beholder
+- title: The Obsolete Man
+  episode: 1959/the-obsolete-man
+- title: The Shelter
+  episode: 1959/the-shelter
+- title: Deaths-Head Revisited
+  episode: 1959/deaths-head-revisited
+- title: To Serve Man
+  episode: 1959/to-serve-man
+contents_source: https://www.cemeterydance.com/extras/wp-json/wp/v2/posts/5479
+episodes:
+- 1959/walking-distance
+- 1959/time-enough-at-last
+- 1959/the-monsters-are-due-on-maple-street
+- 1959/a-stop-at-willoughby
+- 1959/a-passage-for-trumpet
+- 1959/eye-of-the-beholder
+- 1959/the-obsolete-man
+- 1959/the-shelter
+- 1959/deaths-head-revisited
+- 1959/to-serve-man

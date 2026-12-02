@@ -5,9 +5,9 @@ order: 8
 publisher: TZ Publications, Inc.
 cover_artist: Clayton Campbell
 editor: T.E.D. Klein
-description: November 1981 special Halloween issue with fiction by Tanith Lee, Thomas M. Disch, Ramsey
-  Campbell and Melissa Mia Hall and an interview with John Saul. It carried part eight of Zicree's episode
-  guide and Rod Serling's teleplay 'Deaths-Head Revisited'.
+description: November 1981 special Halloween issue with fiction by Tanith Lee, Thomas M. Disch, Ramsey Campbell
+  and Melissa Mia Hall and an interview with John Saul. It carried part eight of Zicree's episode guide and Rod
+  Serling's teleplay 'Deaths-Head Revisited'.
 episodes:
 - 1959/deaths-head-revisited
 links:
@@ -21,3 +21,7 @@ sources:
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: Clayton Campbell".'
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Deaths-Head Revisited
+  writer: Rod Serling
+  episode: 1959/deaths-head-revisited

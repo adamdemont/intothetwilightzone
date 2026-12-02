@@ -5,9 +5,9 @@ authors:
 publisher: Gauntlet Press
 published: '2013'
 kind: scripts
-description: Volume 10 of Gauntlet Press's ten-volume hardcover set collecting every Twilight Zone teleplay
-  Rod Serling wrote, edited and annotated by Tony Albarella. It reprints 9 of Serling's scripts, some
-  in alternate drafts, with commentary and background material.
+description: Volume 10 of As Timeless As Infinity, Gauntlet Press's ten-volume signed limited edition of every Twilight
+  Zone teleplay Rod Serling wrote, edited with commentary by Tony Albarella from Serling's own copies. It holds
+  9 scripts, some with an earlier draft or alternate version beside the shooting script.
 episodes:
 - 1959/the-after-hours
 - 1959/a-thing-about-machines
@@ -16,6 +16,7 @@ episodes:
 - 1959/five-characters-in-search-of-an-exit
 - 1959/the-gift
 - 1959/the-bard
+- 1959/the-last-night-of-a-jockey
 - 1959/the-fear
 relevance: core
 research_confidence: high
@@ -28,7 +29,28 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 - title: Goodreads series page
   url: https://www.goodreads.com/series/259667-as-timeless-as-infinity-the-complete-twilight-zone-scripts-of-rod-serli
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true
 categories:
 - reading/serling-own-writing
+contents:
+- title: The After Hours
+  episode: 1959/the-after-hours
+- title: A Thing About Machines
+  episode: 1959/a-thing-about-machines
+- title: The Lateness of the Hour
+  episode: 1959/the-lateness-of-the-hour
+- title: Back There
+  episode: 1959/back-there
+- title: Five Characters in Search of an Exit
+  episode: 1959/five-characters-in-search-of-an-exit
+- title: The Gift
+  episode: 1959/the-gift
+- title: The Bard
+  episode: 1959/the-bard
+  note: hour-long script
+- title: Last Night of a Jockey
+  episode: 1959/the-last-night-of-a-jockey
+- title: The Fear
+  episode: 1959/the-fear
+contents_source: https://www.gauntletpress.com/?p=1166

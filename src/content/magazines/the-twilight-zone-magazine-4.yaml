@@ -5,10 +5,10 @@ order: 4
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Linda Lippa
-description: July 1981 issue with a two-part profile of director Richard Donner and fiction by Robert
-  Silverberg, Joe R. Lansdale ('The Dump'), Charles L. Grant, Stanley Schmidt, Ron Goulart and Robert
-  Sheckley. Marc Scott Zicree's episode guide reached the second season (part four), and the reprinted
-  teleplay was Rod Serling's 'The Eye of the Beholder'.
+description: July 1981 issue with a two-part profile of director Richard Donner and fiction by Robert Silverberg,
+  Joe R. Lansdale ('The Dump'), Charles L. Grant, Stanley Schmidt, Ron Goulart and Robert Sheckley. Marc Scott Zicree's
+  episode guide reached the second season (part four), and the reprinted teleplay was Rod Serling's 'The Eye of
+  the Beholder'.
 episodes:
 - 1959/eye-of-the-beholder
 links:
@@ -24,3 +24,7 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2017/10/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Eye of the Beholder
+  writer: Rod Serling
+  episode: 1959/eye-of-the-beholder

@@ -5,10 +5,10 @@ order: 10
 publisher: TZ Publications, Inc.
 cover_artist: Carl Chaplin
 editor: T.E.D. Klein
-description: January 1982 Christmas issue featuring Rod Serling's memoir 'My Most Memorable Christmas',
-  an interview with Frank Belknap Long, a Mike Ashley essay on J. Sheridan Le Fanu with a Le Fanu reprint,
-  and fiction by Connie Willis, Parke Godwin and Robert Sheckley. It ran part ten of Zicree's guide and
-  Serling's teleplay 'The Night of the Meek'.
+description: January 1982 Christmas issue featuring Rod Serling's memoir 'My Most Memorable Christmas', an interview
+  with Frank Belknap Long, a Mike Ashley essay on J. Sheridan Le Fanu with a Le Fanu reprint, and fiction by Connie
+  Willis, Parke Godwin and Robert Sheckley. It ran part ten of Zicree's guide and Serling's teleplay 'The Night
+  of the Meek'.
 episodes:
 - 1959/the-night-of-the-meek
 links:
@@ -24,3 +24,7 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2018/09/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The Night of the Meek
+  writer: Rod Serling
+  episode: 1959/the-night-of-the-meek

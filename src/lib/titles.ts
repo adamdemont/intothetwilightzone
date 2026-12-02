@@ -31,7 +31,7 @@ const PLACE_KIND: Record<string, string> = {
   'filming-location': 'Filming location', 'in-story': 'Place in the stories', memorial: 'Memorial',
   'museum-exhibit': 'Museum or exhibit', 'serling-place': "Place in Rod Serling's life",
 };
-const BOOK_KIND: Record<string, string> = { anthology: 'Anthology', novel: 'Novel', novelization: 'Novelization', reference: 'Reference book', 'short-story': 'Short story', 'radio-play': 'Radio play', 'source-novel': 'Novel', 'source-book': 'Book', scripts: 'Script book', play: 'Published play' };
+const BOOK_KIND: Record<string, string> = { anthology: 'Anthology', novel: 'Novel', novelization: 'Novelization', reference: 'Reference book', 'short-story': 'Short story', 'radio-play': 'Radio play', 'source-novel': 'Novel', 'source-book': 'Book', scripts: 'Script book', play: 'Published play', 'school-reader': 'School reader', teleplay: 'Teleplay' };
 
 const lcFirst = (t: string) => (/^[A-Z]{2}/.test(t) ? t : t.charAt(0).toLowerCase() + t.slice(1));
 const humanize = (s: string) => (s.charAt(0).toUpperCase() + s.slice(1)).replace(/[-_]+/g, ' ');

@@ -5,10 +5,10 @@ order: 21
 publisher: TZ Publications, Inc.
 cover_artist: David Christiana
 editor: T.E.D. Klein
-description: December 1982 issue (numbered Vol. 2, No. 10 because No. 9 went to the annual) with an interview
-  with Ridley Scott, Jack Sullivan's essay on L.P. Hartley with a Hartley reprint, and fiction by Pamela
-  Sargent, Mort Castle and David J. Schow. It ran part twenty-one of Zicree's guide and the teleplay 'Living
-  Doll', credited to Charles Beaumont but ghost-written by Jerry Sohl.
+description: December 1982 issue (numbered Vol. 2, No. 10 because No. 9 went to the annual) with an interview with
+  Ridley Scott, Jack Sullivan's essay on L.P. Hartley with a Hartley reprint, and fiction by Pamela Sargent, Mort
+  Castle and David J. Schow. It ran part twenty-one of Zicree's guide and the teleplay 'Living Doll', credited to
+  Charles Beaumont but ghost-written by Jerry Sohl.
 episodes:
 - 1959/living-doll
 links:
@@ -24,3 +24,8 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2020/04/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Living Doll
+  writer: Charles Beaumont
+  episode: 1959/living-doll
+  note: credited to Beaumont, ghost-written by Jerry Sohl

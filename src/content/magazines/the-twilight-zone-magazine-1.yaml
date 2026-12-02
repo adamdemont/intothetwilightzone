@@ -5,10 +5,10 @@ order: 1
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Jim Warren
-description: Premiere issue with a message from Carol Serling, a profile of Rod Serling by Klein and Marc
-  Scott Zicree, Charles L. Grant's interview with Stephen King, and fiction by Harlan Ellison ('Grail'),
-  George R.R. Martin, Joyce Carol Oates, Ramsey Campbell and Robert Sheckley. It began Zicree's show-by-show
-  episode guide and reprinted Serling's teleplay 'Walking Distance'.
+description: Premiere issue with a message from Carol Serling, a profile of Rod Serling by Klein and Marc Scott
+  Zicree, Charles L. Grant's interview with Stephen King, and fiction by Harlan Ellison ('Grail'), George R.R. Martin,
+  Joyce Carol Oates, Ramsey Campbell and Robert Sheckley. It began Zicree's show-by-show episode guide and reprinted
+  Serling's teleplay 'Walking Distance'.
 episodes:
 - 1959/walking-distance
 links:
@@ -28,3 +28,7 @@ sources:
   url: https://authorwars.com/books/the-twilight-zone-magazine---1981-1005996.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Walking Distance
+  writer: Rod Serling
+  episode: 1959/walking-distance

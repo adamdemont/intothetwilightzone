@@ -5,11 +5,10 @@ order: 23
 publisher: TZ Publications, Inc.
 cover_artist: Kari Brayman
 editor: T.E.D. Klein
-description: 'Second-anniversary issue (March-April 1983) printing Rod Serling''s unproduced ''Notes for
-  a Twilight Zone Movie'' treatment and news on the upcoming Twilight Zone: The Movie segments by Joe
-  Dante and George Miller, plus an interview with Colin Wilson and Richard Matheson''s story ''And Now
-  I''m Waiting''. It ran part twenty-three of Zicree''s guide and Matheson''s teleplay ''A World of His
-  Own''.'
+description: 'Second-anniversary issue (March-April 1983) printing Rod Serling''s unproduced ''Notes for a Twilight
+  Zone Movie'' treatment and news on the upcoming Twilight Zone: The Movie segments by Joe Dante and George Miller,
+  plus an interview with Colin Wilson and Richard Matheson''s story ''And Now I''m Waiting''. It ran part twenty-three
+  of Zicree''s guide and Matheson''s teleplay ''A World of His Own''.'
 episodes:
 - 1959/a-world-of-his-own
 links:
@@ -23,6 +22,11 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 23'
   url: https://twilightzonevortex.blogspot.com/2021/04/reading-rod-serlings-twilight-zone.html
-  note: 'Read 2026-11-24 for the cover credit: "Cover Art: Kari Brayman"; the Internet Archive scan''s text layer reads the contents-page line as "Covef art by Kari Broymon", an OCR misreading.'
+  note: 'Read 2026-11-24 for the cover credit: "Cover Art: Kari Brayman"; the Internet Archive scan''s text layer
+    reads the contents-page line as "Covef art by Kari Broymon", an OCR misreading.'
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: A World of His Own
+  writer: Richard Matheson
+  episode: 1959/a-world-of-his-own

@@ -24,7 +24,8 @@ research_confidence: high
 sources:
 - title: 'FantLab (Russian science fiction catalogue): edition record for the March/April 1985 issue'
   url: https://fantlab.ru/edition517383
-  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 5, No 1." "Cover art by Luke Ryan; interior art by Brad Hamann."'
+  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 5, No 1." "Cover art by Luke Ryan;
+    interior art by Brad Hamann."'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Wikipedia: The Twilight Zone (1985 TV series) (references)'
@@ -37,3 +38,7 @@ last_verified: '2026-11-24'
 locked: true
 episodes:
 - 1959/where-is-everybody
+teleplays:
+- title: Where Is Everybody?
+  writer: Rod Serling
+  episode: 1959/where-is-everybody

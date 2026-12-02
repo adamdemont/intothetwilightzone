@@ -10,7 +10,8 @@ links:
 sources:
 - title: 'FantLab (Russian science fiction catalogue): edition record for the February 1989 issue'
   url: https://fantlab.ru/edition518564
-  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 8, No 6." "Cover art by Hajime Sorayama; interior art by Peter Scanlan, James Stonebraker."'
+  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 8, No 6." "Cover art by Hajime
+    Sorayama; interior art by Peter Scanlan, James Stonebraker."'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
@@ -29,3 +30,7 @@ episodes:
 research_confidence: high
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The Lateness of the Hour
+  writer: Rod Serling
+  episode: 1959/the-lateness-of-the-hour

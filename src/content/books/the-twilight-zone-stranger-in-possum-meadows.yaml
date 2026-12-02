@@ -2,13 +2,21 @@ title: 'The Twilight Zone: Stranger in Possum Meadows'
 authors:
 - Jeremy Bertrand Finch
 - Paul Chitlik
-kind: scripts
+kind: teleplay
 relevance: core
 tags:
+- no-print-edition-confirmed
 - teleplay
 sources:
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
+- title: 'TVmaze: episode crew'
+  url: https://www.tvmaze.com/episodes/220723/the-twilight-zone-3x17-stranger-in-possum-meadows/crew
+  note: 'Read in search results 2026-12-02: writing credit.'
 locked: true
 description: The teleplay by Jeremy Bertrand Finch and Paul Chitlik for "Stranger in Possum Meadows", a 1989 episode
-  of the 1985 revival's syndicated third season. Publisher and year not yet verified.
+  of the 1985 revival's syndicated third season. No printed edition of the script has been confirmed. Scripts from
+  the New Twilight Zone (self-published, 2026), a book of six Chitlik and Finch teleplays, may hold it; its contents
+  were not readable.
+episodes:
+- 1985/stranger-in-possum-meadows

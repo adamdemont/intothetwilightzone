@@ -448,9 +448,31 @@ export async function groupTables(): Promise<Map<string, Table>> {
       { key: 'editor', label: 'Editor', filter: true, narrow: true }, { key: 'artist', label: 'Cover artist', filter: true, narrow: true }, topic, off], { actions: READ });
   }
   {
-    const b = readRows('scripts', (e, d) => ({ v: { writer: d.authors ?? d.creator, kind: /unproduced|unmade|never/i.test(`${d.kind ?? ''} ${e.desc ?? ''}`) ? 'Unproduced script' : /radio/i.test(`${d.kind ?? ''}`) ? 'Radio script' : /screenplay/i.test(`${d.kind ?? ''} ${e.title}`) ? 'Screenplay' : 'Teleplay or published script' }, o: { writer: by(d.authors ?? d.creator), year: yearIn(d.published ?? e.meta) } }));
+    // Scripts plan (2026-12-02, section 4): one row per publication or holding. Show and Episodes come from the
+    // scripts each row holds (a book's contents, a magazine's teleplays, an archive's holdings).
+    const KIND: Record<string, string> = { scripts: 'Script book', play: 'Stage play', 'school-reader': 'School reader or anthology', teleplay: 'Single teleplay' };
+    const SHOW_OF = (ref: string) => { const p = ref.split('/')[0]; return SERIES_SHORT[p] ?? (/^films\/night-gallery/.test(ref) ? 'Night Gallery' : /twilight-zone-the-movie/.test(ref) ? '1983 film' : p === 'films' ? "Serling's other work" : undefined); };
+    const epTitle = new Map<string, string>(); for (const [k, r] of R) if (r.col === 'episodes') epTitle.set(r.id, r.data.title);
+    const b = readRows('scripts', (e, d, col) => {
+      const items: any[] = col === 'archives' ? d.holdings ?? [] : col === 'magazines' ? d.teleplays ?? [] : d.contents ?? [];
+      const refs = [...new Set([...items.map((x) => x.episode).filter(Boolean), ...(col === 'books' ? list(d.episodes) : [])])] as string[];
+      const unproduced = col === 'films' || /unproduced|unmade|never (made|filmed|produced)/i.test(`${d.kind ?? ''} ${(d.tags ?? []).join(' ')}`);
+      const kind = col === 'archives' ? 'Archive' : col === 'magazines' ? 'Printed in a magazine' : unproduced ? 'Unproduced script' : KIND[d.kind] ?? 'Script book';
+      const ORDER = ['1959 series', '1985 series', '2002 series', '2019 series', 'Night Gallery', '1983 film', "Serling's other work"];
+      const shows = [...new Set(refs.map(SHOW_OF).filter(Boolean) as string[])].sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
+      if (!shows.length && /Night Gallery/i.test(e.title)) shows.push('Night Gallery');
+      if (!shows.length && (col === 'films' || /Serling/i.test(`${list(d.authors ?? d.writers).join(' ')}`))) shows.push(col === 'films' && /twilight zone/i.test(`${d.summary ?? ''} ${(d.categories ?? []).join(' ')}`) ? '1959 series' : "Serling's other work");
+      const writer = col === 'archives' ? undefined : col === 'magazines' ? items.map((x) => x.writer).filter(Boolean) : col === 'films' ? d.writers : d.authors ?? d.creator;
+      const where = col === 'archives' ? d.institution : col === 'magazines' ? d.magazine : col === 'films' ? undefined : d.publisher;
+      return {
+        v: { writer, kind, show: shows, where, eps: refs.map((r) => epTitle.get(r)).filter(Boolean) as string[] },
+        o: { writer: by(writer), year: yearIn(col === 'magazines' ? d.cover_date : col === 'archives' ? d.dates : d.published ?? d.release_date ?? e.meta), n: items.length || (col === 'films' ? 1 : undefined) },
+      };
+    });
     finish('reading/scripts', READ_LABEL.scripts, 'scripts', b, [
-      { key: 'writer', label: 'Writer', filter: true, sort: 'text' }, { key: 'kind', label: 'Kind', filter: true }, { key: 'year', label: 'Year', sort: 'date', narrow: true }, topic], { actions: READ });
+      { key: 'writer', label: 'Writer', filter: true, sort: 'text' }, { key: 'kind', label: 'Kind', filter: true, narrow: true }, { key: 'show', label: 'Show', filter: true, narrow: true },
+      { key: 'n', label: 'Scripts', sort: 'num', narrow: true, first: 'desc' }, { key: 'year', label: 'Year', sort: 'date', narrow: true },
+      { key: 'where', label: 'Publisher or archive', filter: true }, { key: 'eps', label: 'Episodes', show: false }, topic, off], { actions: READ });
   }
   {
     const b = readRows('short-stories', (e, d) => ({ v: { author: d.authors ?? d.creator, first: d.first_published_in, became: e.group, kind: /radio/i.test(`${d.kind ?? ''} ${e.desc ?? ''}`) ? 'Radio play' : /anthology/i.test(`${d.kind ?? ''}`) ? 'Anthology' : e.group === "Rod Serling's short stories" ? "Serling's own story" : 'Short story' }, o: { author: by(d.authors ?? d.creator), year: yearIn(d.first_published ?? d.published ?? e.meta) } }));

@@ -5,8 +5,8 @@ publisher: BearManor Media
 published: '2005'
 isbn: '9781593930141'
 kind: scripts
-description: A collection of teleplays for lesser-known episodes of the original series, edited by Andrew
-  Ramage with background notes.
+description: Five original-series teleplays by writers other than Serling, Matheson and Beaumont, with Andrew Ramage's
+  scene-by-scene commentary, and Charles Beaumont's unproduced script 'Pattern for Doomsday'.
 ids:
   goodreads: '232298'
   amazon_asin: '1593930143'
@@ -19,5 +19,36 @@ sources:
   url: https://www.bearmanormedia.com/products/forgotten-gems-from-the-twilight-zone-vol-1-edited-by-andrew-ramage
 - title: Blackwell's listing
   url: https://blackwells.co.uk/bookshop/product/Forgotten-Gems-from-the-Twilight-Zone-Volume-1-by-Ramage-Andrew/9781593930141
-last_verified: '2026-11-19'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Chaser
+  episode: 1959/the-chaser
+  author: Robert Presnell Jr.
+- title: The Trouble with Templeton
+  episode: 1959/the-trouble-with-templeton
+  author: E. Jack Neuman
+- title: Long Distance Call
+  episode: 1959/long-distance-call
+  author: William Idelson
+- title: Dead Man's Shoes
+  episode: 1959/dead-mans-shoes
+  author: OCee Ritch
+- title: I Dream of Genie
+  episode: 1959/i-dream-of-genie
+  author: John Furia Jr.
+- title: Pattern for Doomsday
+  note: later made for radio
+  author: Charles Beaumont
+contents_source: https://www.bearmanormedia.com/products/forgotten-gems-from-the-twilight-zone-vol-1-edited-by-andrew-ramage
+episodes:
+- 1959/the-chaser
+- 1959/the-trouble-with-templeton
+- 1959/long-distance-call
+- 1959/dead-mans-shoes
+- 1959/i-dream-of-genie
+editions:
+- publisher: BearManor Media
+  isbn: '9781629331379'
+  note: Later printing listed on the publisher's page.
+  source: https://www.bearmanormedia.com/products/forgotten-gems-from-the-twilight-zone-vol-1-edited-by-andrew-ramage

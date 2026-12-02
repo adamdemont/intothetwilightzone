@@ -5,9 +5,9 @@ authors:
 publisher: Gauntlet Press
 published: '2007'
 kind: scripts
-description: Volume 4 of Gauntlet Press's ten-volume hardcover set collecting every Twilight Zone teleplay
-  Rod Serling wrote, edited and annotated by Tony Albarella. It reprints 10 of Serling's scripts, some
-  in alternate drafts, with commentary and background material.
+description: Volume 4 of As Timeless As Infinity, Gauntlet Press's ten-volume signed limited edition of every Twilight
+  Zone teleplay Rod Serling wrote, edited with commentary by Tony Albarella from Serling's own copies. It holds
+  10 scripts, some with an earlier draft or alternate version beside the shooting script.
 episodes:
 - 1959/the-fever
 - 1959/the-monsters-are-due-on-maple-street
@@ -30,7 +30,36 @@ sources:
   url: https://sf-encyclopedia.com/entry/serling_rod
 - title: Goodreads series page
   url: https://www.goodreads.com/series/259667-as-timeless-as-infinity-the-complete-twilight-zone-scripts-of-rod-serli
-last_verified: '2026-11-19'
+- title: 'AuthorWars (ISFDb): As Timeless As Infinity, vol. 4'
+  url: https://authorwars.com/publications/as-timeless-as-infinity-the-complete-twilight-zone-scripts-of-rod-serling-vol-4-138441.html
+  note: 'Listed on the AuthorWars page for the Monsters teleplay (read 2026-12-02): ISBN-10 1887368922, 486 pages,
+    hardcover.'
+last_verified: '2026-12-02'
 locked: true
 categories:
 - reading/serling-own-writing
+contents:
+- title: The Fever
+  episode: 1959/the-fever
+- title: The Monsters Are Due on Maple Street
+  episode: 1959/the-monsters-are-due-on-maple-street
+- title: The Midnight Sun
+  episode: 1959/the-midnight-sun
+- title: The Obsolete Man
+  episode: 1959/the-obsolete-man
+- title: A Hundred Yards Over the Rim
+  episode: 1959/a-hundred-yards-over-the-rim
+- title: The Mirror
+  episode: 1959/the-mirror
+- title: Four O'Clock
+  episode: 1959/four-oclock
+- title: No Time Like the Past
+  episode: 1959/no-time-like-the-past
+  note: hour-long script
+- title: In Praise of Pip
+  episode: 1959/in-praise-of-pip
+- title: The Old Man in the Cave
+  episode: 1959/the-old-man-in-the-cave
+contents_source: https://www.gauntletpress.com/product/the-complete-twilight-zone-scripts-of-rod-serling-4/
+isbn: '9781887368926'
+pages: 486

@@ -10,7 +10,8 @@ links:
 sources:
 - title: 'FantLab (Russian science fiction catalogue): edition record for the December 1988 issue'
   url: https://fantlab.ru/edition518126
-  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 8, No 5." "Cover art by Alan Reingold; interior art by James Stonebraker."'
+  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 8, No 5." "Cover art by Alan Reingold;
+    interior art by James Stonebraker."'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
@@ -31,3 +32,7 @@ episodes:
 research_confidence: high
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: King Nine Will Not Return
+  writer: Rod Serling
+  episode: 1959/king-nine-will-not-return

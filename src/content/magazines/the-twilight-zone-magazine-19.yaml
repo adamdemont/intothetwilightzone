@@ -5,10 +5,9 @@ order: 19
 publisher: TZ Publications, Inc.
 cover_artist: Rob Sauber
 editor: T.E.D. Klein
-description: October 1982 issue with an interview with 'Star Trek II' director Nicholas Meyer, an essay
-  on Star Trek's enduring appeal, a Simon Marsden photo feature, and fiction by Avram Davidson, Robert
-  Sheckley, Al Sarrantonio and Gary Brandner. It ran part nineteen of Zicree's guide and Serling's teleplay
-  'In Praise of Pip'.
+description: October 1982 issue with an interview with 'Star Trek II' director Nicholas Meyer, an essay on Star
+  Trek's enduring appeal, a Simon Marsden photo feature, and fiction by Avram Davidson, Robert Sheckley, Al Sarrantonio
+  and Gary Brandner. It ran part nineteen of Zicree's guide and Serling's teleplay 'In Praise of Pip'.
 episodes:
 - 1959/in-praise-of-pip
 links:
@@ -22,3 +21,7 @@ sources:
   note: 'Read 2026-11-24 for the cover credit: "Cover art: Rob Sauber (for “Summer of Monsters” by Dale Hammell)".'
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: In Praise of Pip
+  writer: Rod Serling
+  episode: 1959/in-praise-of-pip

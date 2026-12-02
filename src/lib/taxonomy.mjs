@@ -345,7 +345,7 @@ export const TAXONOMY = [
       { slug: 'foreign-language', title: 'Foreign-language editions', isNew: true, blurb: 'Translations and books published outside English.' },
       { slug: 'serling-foundation-papers', title: 'Rod Serling Memorial Foundation publications', isNew: true, blurb: 'Journals and papers published by the foundation.' },
       { slug: 'serling-own-writing', title: "Rod Serling's own writing", isNew: true, blurb: 'Articles, essays and fiction Serling wrote himself.' },
-      { slug: 'scripts', title: 'Scripts and teleplays', blurb: 'Published scripts, including Gauntlet Press\'s Serling volumes.', isNew: true },
+      { slug: 'scripts', title: 'Scripts and teleplays', blurb: 'Where to read the scripts: script books, magazines and school readers that print them, the archives that keep the originals, and scripts never filmed.', isNew: true },
       // Read plan (docs/plans/research-read.md, section 2): one record per published story, play or radio play an
       // episode or segment adapts. The stories belong to their authors, so the shelf shows no official split.
       // Adam (2026-11-28) named it Short stories; Serling's own short stories join it.
@@ -867,6 +867,8 @@ export function contentParents(col, d) {
  *   assessSub(key) -> the review assessment's subcategory label, if any
  *   connKinds(key) -> connection kinds where this record is the `from` end
  */
+/** Read > Scripts: the group a book of scripts sits in, by its kind (Scripts plan, 2026-12-02). */
+export const SCRIPT_BOOK_GROUP = { scripts: 'Script books', play: 'Stage plays', 'school-reader': 'Printed in school readers and anthologies', teleplay: 'Single teleplays' };
 /** Groups on "Rod Serling's films", by his part in each (film field serling_role). */
 const SERLING_ROLE = {
   written: 'Written by Serling',
@@ -897,6 +899,8 @@ export function place(col, id, d, ctx = {}) {
   const subtype = lc(d.subtype);
   const content = contentOf(col, d);
   if (content) {
+    // Scripts plan (2026-12-02, Q3): an archive that holds scripts is listed on Read > Scripts as well.
+    if (col === 'archives' && (d.holdings ?? []).length) add('reading', 'scripts', 'Archives that hold the scripts');
     // Artwork is both a category and content: a poster is listed under Artwork as well.
     if (content.kind === 'ad' && /poster|one-sheet|key-art/.test(subtype)) add('artwork', 'posters-key-art', 'Posters and key art');
     return out;
@@ -980,7 +984,8 @@ export function place(col, id, d, ctx = {}) {
     case 'books': {
       // Read plan (2026-11-24): a script book sits on Scripts and teleplays only; every other book takes its
       // group from its kind. Books with no Twilight Zone in them ("related") are grouped by who made them.
-      if (d.kind === 'scripts' || d.kind === 'play') { add('reading', 'scripts', 'Books'); break; }
+      // Scripts plan (2026-12-02): script books, stage plays, and school readers and anthologies that print a teleplay.
+      if (SCRIPT_BOOK_GROUP[d.kind]) { add('reading', 'scripts', SCRIPT_BOOK_GROUP[d.kind]); break; }
       if (SOURCE_KINDS.has(d.kind)) {
         const first = String((d.episodes ?? [])[0] ?? '');
         add('reading', 'short-stories', /^films\/night-gallery/.test(first) ? 'Night Gallery' : /^(1985|2019)\//.test(first) ? `The Twilight Zone (${first.slice(0, 4)})` : 'The Twilight Zone (1959)');
@@ -999,6 +1004,7 @@ export function place(col, id, d, ctx = {}) {
       break;
     case 'magazines':
       add('reading', 'magazines', asub);
+      if ((d.teleplays ?? []).length) add('reading', 'scripts', 'Printed in magazines');
       break;
     case 'essays': {
       const k = d.kind;

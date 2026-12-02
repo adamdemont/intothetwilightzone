@@ -17,7 +17,7 @@ research_confidence: high
 sources:
 - title: 'Internet Archive: scan of the issue (text layer)'
   url: https://archive.org/stream/Twilight_Zone_v04n01_1984-04_noads/Twilight_Zone_v04n01_1984-04_noads_djvu.txt
-  note: 'Read 2026-11-24 for the cover credit.'
+  note: Read 2026-11-24 for the cover credit.
 - title: 'ISFDB: issue record'
   url: https://www.isfdb.org/cgi-bin/pl.cgi?60171
   note: Read 2026-11-24 for the cover credit.
@@ -27,3 +27,7 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2025/07/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Mr. Dingle, the Strong
+  writer: Rod Serling
+  episode: 1959/mr-dingle-the-strong

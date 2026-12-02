@@ -6,9 +6,9 @@ publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: René Magritte
 description: May 1981 issue with an interview with Peter Straub and fiction by Roger Zelazny, Robert Silverberg,
-  Tanith Lee, Joe Haldeman, Spider Robinson, Lewis Shiner and George Clayton Johnson. It carried part
-  two of Marc Scott Zicree's episode guide and reprinted Rod Serling's teleplay 'The Monsters Are Due
-  on Maple Street'; the cover used Magritte's painting 'The Pleasure Principle'.
+  Tanith Lee, Joe Haldeman, Spider Robinson, Lewis Shiner and George Clayton Johnson. It carried part two of Marc
+  Scott Zicree's episode guide and reprinted Rod Serling's teleplay 'The Monsters Are Due on Maple Street'; the
+  cover used Magritte's painting 'The Pleasure Principle'.
 episodes:
 - 1959/the-monsters-are-due-on-maple-street
 links:
@@ -26,3 +26,7 @@ sources:
   url: https://authorwars.com/books/the-twilight-zone-magazine---1981-1005996.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The Monsters Are Due on Maple Street
+  writer: Rod Serling
+  episode: 1959/the-monsters-are-due-on-maple-street

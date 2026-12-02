@@ -5,10 +5,10 @@ order: 30
 publisher: TZ Publications, Inc.
 cover_artist: Carl Wesley
 editor: T.E.D. Klein
-description: May-June 1984 issue whose Carl Wesley cover shows William Shatner and the gremlin from 'Nightmare
-  at 20,000 Feet'; it reprinted Richard Matheson's teleplay for that episode with his essay 'Matheson
-  Looks at His Nightmare'. Also an interview with John Sayles, part three of the Outer Limits guide, and
-  stories by John Sladek and E.F. Benson.
+description: May-June 1984 issue whose Carl Wesley cover shows William Shatner and the gremlin from 'Nightmare at
+  20,000 Feet'; it reprinted Richard Matheson's teleplay for that episode with his essay 'Matheson Looks at His
+  Nightmare'. Also an interview with John Sayles, part three of the Outer Limits guide, and stories by John Sladek
+  and E.F. Benson.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60192
 research_confidence: high
@@ -22,3 +22,9 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2026/01/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: Nightmare at 20,000 Feet
+  writer: Richard Matheson
+  episode: 1959/nightmare-at-20-000-feet
+episodes:
+- 1959/nightmare-at-20-000-feet

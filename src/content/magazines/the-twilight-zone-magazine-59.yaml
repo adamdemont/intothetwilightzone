@@ -10,7 +10,8 @@ links:
 sources:
 - title: 'ISFDB: cover art title record'
   url: https://www.isfdb.org/cgi-bin/title.cgi?149946
-  note: 'Read 2026-11-24 for the cover credit: the catalogue''s 1989 cover-art record names "Author: Marvin Mattelson"; its page address on the same site names the April 1989 issue.'
+  note: 'Read 2026-11-24 for the cover credit: the catalogue''s 1989 cover-art record names "Author: Marvin Mattelson";
+    its page address on the same site names the April 1989 issue.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
@@ -31,3 +32,7 @@ episodes:
 research_confidence: high
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The Obsolete Man
+  writer: Rod Serling
+  episode: 1959/the-obsolete-man

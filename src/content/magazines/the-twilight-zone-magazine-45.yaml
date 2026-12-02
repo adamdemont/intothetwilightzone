@@ -20,7 +20,8 @@ research_confidence: high
 sources:
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/books/rod-serlings-the-twilight-zone-magazine-december-1986-1236509.html
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the December 1986 issue names "Author: J. K. Potter".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the December 1986 issue names "Author: J.
+    K. Potter".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
@@ -33,3 +34,7 @@ last_verified: '2026-11-24'
 locked: true
 episodes:
 - 1985/her-pilgrim-soul
+teleplays:
+- title: Her Pilgrim Soul
+  writer: Alan Brennert
+  episode: 1985/her-pilgrim-soul

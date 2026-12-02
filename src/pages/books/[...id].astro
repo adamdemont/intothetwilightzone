@@ -15,6 +15,9 @@ const contents = await Promise.all((d.contents ?? []).map(async (c: any) => ({
   story: c.story && stories.has(c.story) ? `/books/${c.story}/` : undefined,
   ep: c.episode ? await resolveRef(c.episode) : undefined,
 })));
+// Scripts plan (2026-12-02): a script book's contents link each script to the episode it was written for.
+const scriptBook = ['scripts', 'play', 'school-reader', 'teleplay'].includes(d.kind ?? '');
+const same = (a: string, b: string) => { const k = (t: string) => t.toLowerCase().replace(/^(the|a|an)\s+/, '').replace(/[^a-z0-9]/g, ''); return k(a) === k(b); };
 const FORMAT: Record<string, string> = { hardcover: 'Hardcover', paperback: 'Paperback', 'mass-market-paperback': 'Mass-market paperback', 'e-book': 'E-book', audiobook: 'Audiobook', 'library-binding': 'Library binding', 'trade-paperback': 'Trade paperback' };
 const editions = [...(d.editions ?? [])].sort((a: any, b: any) => String(a.published ?? '9999').localeCompare(String(b.published ?? '9999')));
 const SITE: Record<string, string> = { 'openlibrary.org': 'Open Library', 'authorwars.com': 'AuthorWars (ISFDb)', 'www.isfdb.org': 'ISFDb', 'catalog.loc.gov': 'Library of Congress', 'lccn.loc.gov': 'Library of Congress' };
@@ -23,7 +26,7 @@ const date = (v?: string) => (v && /^\d{4}(-\d{2}){0,2}$/.test(v) ? formatDate(v
 const isbns = [...new Set([d.isbn, ...editions.map((e: any) => e.isbn)].filter(Boolean).map((x: string) => x.replace(/[^0-9X]/gi, '')))];
 const isbn = isbns[0];
 const q = encodeURIComponent(`${d.title} ${(d.authors ?? [])[0]?.replace(/\s*\(.*\)$/, '') ?? ''}`.trim());
-const find: [string, string][] = d.kind === 'short-story' || d.kind === 'radio-play' ? [] : [
+const find: [string, string][] = d.kind === 'short-story' || d.kind === 'radio-play' || d.kind === 'teleplay' ? [] : [
   ['Open Library', isbn ? `https://openlibrary.org/isbn/${isbn}` : `https://openlibrary.org/search?q=${q}`],
   ['WorldCat (find it in a library near you)', isbn ? `https://search.worldcat.org/search?q=bn:${isbn}` : `https://search.worldcat.org/search?q=${q}`],
   ...(d.links?.publisher ? [["The publisher's page", d.links.publisher] as [string, string]] : []),
@@ -38,10 +41,10 @@ const find: [string, string][] = d.kind === 'short-story' || d.kind === 'radio-p
   {contents.length > 0 && (
     <section>
       <h2>Contents</h2>
-      <p class="small muted">{contents.length} {contents.length === 1 ? 'piece' : 'pieces'}, in the book's order. A story that became an episode links to its page.</p>
+      <p class="small muted">{contents.length} {contents.length === 1 ? 'piece' : 'pieces'}, in the book's order. {scriptBook ? 'Each script links to the episode it was written for.' : 'A story that became an episode links to its page.'}</p>
       <ol class="contents-list">
         {contents.map(({ c, story, ep }) => (
-          <li>{story ? <a href={story}>{c.title}</a> : <cite>{c.title}</cite>}{c.author && <span class="muted"> by {c.author}</span>}{ep && <> · became <a href={ep.url}>{ep.title}</a></>}{c.note && <span class="small muted"> ({c.note})</span>}</li>
+          <li>{story ? <a href={story}>{c.title}</a> : scriptBook && ep && same(c.title, ep.title) ? <a href={ep.url}>{c.title}</a> : <cite>{c.title}</cite>}{c.author && <span class="muted"> by {c.author}</span>}{ep && !(scriptBook && !story && same(c.title, ep.title)) && <> · {scriptBook ? 'for' : 'became'} <a href={ep.url}>{ep.title}</a></>}{c.note && <span class="small muted"> ({c.note})</span>}</li>
         ))}
       </ol>
       {d.contents_source && <p class="small">Contents from <a href={d.contents_source}>{site(d.contents_source)}</a>.</p>}

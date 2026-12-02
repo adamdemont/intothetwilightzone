@@ -10,7 +10,8 @@ links:
 sources:
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-june-1986-60194.html
-  note: 'Read 2026-11-24 for the cover credit: "Cover photograph of Richard Matheson and Richard Christian Matheson by J. Stephen Hicks".'
+  note: 'Read 2026-11-24 for the cover credit: "Cover photograph of Richard Matheson and Richard Christian Matheson
+    by J. Stephen Hicks".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
@@ -33,3 +34,7 @@ episodes:
 research_confidence: high
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The Rip Van Winkle Caper
+  writer: Rod Serling
+  episode: 1959/the-rip-van-winkle-caper

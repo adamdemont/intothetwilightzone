@@ -5,10 +5,9 @@ order: 12
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Tito Salomoni
-description: March 1982 issue spotlighting Fritz Leiber, with his story 'The Man Who Never Grew Young'
-  and an interview by Paul Sammon, plus Ed Naha's preview of John Carpenter's 'The Thing' and fiction
-  by Ron Goulart and Steve Rasnic Tem. It ran part twelve of Zicree's guide and Serling's teleplay 'A
-  Passage for Trumpet'.
+description: March 1982 issue spotlighting Fritz Leiber, with his story 'The Man Who Never Grew Young' and an interview
+  by Paul Sammon, plus Ed Naha's preview of John Carpenter's 'The Thing' and fiction by Ron Goulart and Steve Rasnic
+  Tem. It ran part twelve of Zicree's guide and Serling's teleplay 'A Passage for Trumpet'.
 episodes:
 - 1959/a-passage-for-trumpet
 links:
@@ -17,10 +16,15 @@ research_confidence: high
 sources:
 - title: 'ISFDB: cover art title record'
   url: https://www.isfdb.org/cgi-bin/title.cgi?149966
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record "Cover: Rod Serling''s The Twilight Zone Magazine, March 1982" names "Author: Tito Salomoni".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record "Cover: Rod Serling''s The Twilight Zone Magazine,
+    March 1982" names "Author: Tito Salomoni".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 12'
   url: https://twilightzonevortex.blogspot.com/2019/02/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: A Passage for Trumpet
+  writer: Rod Serling
+  episode: 1959/a-passage-for-trumpet

@@ -5,10 +5,10 @@ order: 15
 publisher: TZ Publications, Inc.
 cover_artist: Malcolm McNeill
 editor: T.E.D. Klein
-description: June 1982 issue featuring an interview with Philip K. Dick (by John Boonstra) and a 'Blade
-  Runner' preview. Instead of a Serling script it printed Richard Matheson's unproduced Twilight Zone
-  teleplay 'The Doll' with Zicree's account of its history, plus part fifteen of the episode guide and
-  fiction by Richard Christian Matheson, Steve Rasnic Tem and Pamela Sargent.
+description: June 1982 issue featuring an interview with Philip K. Dick (by John Boonstra) and a 'Blade Runner'
+  preview. Instead of a Serling script it printed Richard Matheson's unproduced Twilight Zone teleplay 'The Doll'
+  with Zicree's account of its history, plus part fifteen of the episode guide and fiction by Richard Christian
+  Matheson, Steve Rasnic Tem and Pamela Sargent.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60181
 research_confidence: high
@@ -22,3 +22,10 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2019/09/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The Doll
+  writer: Richard Matheson
+  episode: films/the-doll-matheson-unmade-tz
+  note: unproduced; written for the fifth season
+episodes:
+- films/the-doll-matheson-unmade-tz

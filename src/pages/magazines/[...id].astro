@@ -1,9 +1,12 @@
 ---
 import RecordPage from '../../components/RecordPage.astro';
+import ScriptList from '../../components/ScriptList.astro';
 import { getCollection } from 'astro:content';
 export async function getStaticPaths() {
   return (await getCollection('magazines')).filter((r) => !r.data.duplicate_of).map((r) => ({ params: { id: r.id }, props: { entry: r } }));
 }
 const { entry } = Astro.props;
 ---
-<RecordPage col="magazines" entry={entry} />
+<RecordPage col="magazines" entry={entry} skip={['teleplays']}>
+  <ScriptList heading="Script printed in this issue" items={entry.data.teleplays} />
+</RecordPage>

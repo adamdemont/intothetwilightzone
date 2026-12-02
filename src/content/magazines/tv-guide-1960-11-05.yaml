@@ -3,8 +3,8 @@ magazine: TV Guide
 cover_date: '1960-11-05'
 publisher: Triangle Publications
 kind: feature
-description: TV Guide printed the opening pages of the script for 'Eye of the Beholder' a week before
-  the episode first aired on November 11, 1960.
+description: TV Guide printed the opening pages of the script for 'Eye of the Beholder' a week before the episode
+  first aired on November 11, 1960.
 episodes:
 - 1959/eye-of-the-beholder
 order: 76
@@ -14,3 +14,8 @@ sources:
   url: https://remindmagazine.com/gallery/the-twilight-zone-original-tv-guide-reviews-archives
 last_verified: '2026-11-19'
 locked: true
+teleplays:
+- title: Eye of the Beholder
+  writer: Rod Serling
+  episode: 1959/eye-of-the-beholder
+  note: the opening pages only, a week before the episode aired

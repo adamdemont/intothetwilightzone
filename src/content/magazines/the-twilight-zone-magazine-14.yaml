@@ -5,10 +5,10 @@ order: 14
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: William Stoneham
-description: May 1982 issue with Peter Straub's first short story 'The General's Wife', an interview with
-  Terry Gilliam, a set visit to 'Creepshow', and fiction by Connie Willis, Kit Reed, Robert Crais and
-  Chet Williamson. It paired George Clayton Johnson's story 'All of Us Are Dying' with Rod Serling's teleplay
-  adapted from it, 'The Four of Us Are Dying', alongside part fourteen of Zicree's guide.
+description: May 1982 issue with Peter Straub's first short story 'The General's Wife', an interview with Terry
+  Gilliam, a set visit to 'Creepshow', and fiction by Connie Willis, Kit Reed, Robert Crais and Chet Williamson.
+  It paired George Clayton Johnson's story 'All of Us Are Dying' with Rod Serling's teleplay adapted from it, 'The
+  Four of Us Are Dying', alongside part fourteen of Zicree's guide.
 episodes:
 - 1959/the-four-of-us-are-dying
 links:
@@ -17,7 +17,8 @@ research_confidence: high
 sources:
 - title: 'ISFDB: cover art title record'
   url: https://www.isfdb.org/cgi-bin/title.cgi?149970
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the May 1982 issue names "Author: William Stoneham".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the May 1982 issue names "Author: William
+    Stoneham".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
@@ -26,3 +27,7 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2019/07/reading-rod-serlings-twilight-zone.html
 last_verified: '2026-11-24'
 locked: true
+teleplays:
+- title: The Four of Us Are Dying
+  writer: Rod Serling
+  episode: 1959/the-four-of-us-are-dying

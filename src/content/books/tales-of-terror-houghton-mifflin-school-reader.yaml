@@ -1,0 +1,31 @@
+title: Tales of Terror
+publisher: Houghton Mifflin
+pages: 63
+isbn: '0395459958'
+kind: school-reader
+description: A slim Houghton Mifflin grade 7 reader, one of six school volumes that share one ISBN, that prints
+  Rod Serling's teleplay 'The Monsters Are Due on Maple Street' alongside W. W. Jacobs and Louis N. Parker's play
+  'The Monkey's Paw'. The copy recorded in the ISFDb is a second printing; its year is not given.
+contents:
+- title: The Monsters Are Due on Maple Street
+  author: Rod Serling
+  episode: 1959/the-monsters-are-due-on-maple-street
+- title: The Monkey's Paw
+  author: W. W. Jacobs and Louis N. Parker
+  note: a short play
+contents_source: https://authorwars.com/publications/tales-of-terror-436875.html
+episodes:
+- 1959/the-monsters-are-due-on-maple-street
+relevance: core
+research_confidence: medium
+tags:
+- school-reader
+- teleplay
+sources:
+- title: 'AuthorWars (ISFDb): Tales of Terror'
+  url: https://authorwars.com/publications/tales-of-terror-436875.html
+  note: 'Read 2026-12-02: Houghton Mifflin, 63 pages, ISBN 0395459958; the Monsters teleplay is the title reference;
+    grade 7.'
+- title: 'AuthorWars (ISFDb): The Monsters Are Due on Maple Street (teleplay), every printing'
+  url: https://authorwars.com/books/the-monsters-are-due-on-maple-street-teleplay-1093937.html
+last_verified: '2026-12-02'
