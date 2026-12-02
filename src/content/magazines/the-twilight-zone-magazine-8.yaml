@@ -1,13 +1,16 @@
 title: 'The Twilight Zone Magazine, #8'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 8
+volume_number: Vol. 1, No. 8
 cover_date: Nov 1981
 order: 8
 publisher: TZ Publications, Inc.
-cover_artist: Clayton Campbell
 editor: T.E.D. Klein
-description: November 1981 special Halloween issue with fiction by Tanith Lee, Thomas M. Disch, Ramsey
-  Campbell and Melissa Mia Hall and an interview with John Saul. It carried part eight of Zicree's episode
-  guide and Rod Serling's teleplay 'Deaths-Head Revisited'.
+cover_artist: Clayton Campbell
+description: November 1981 special Halloween issue with fiction by Tanith Lee, Thomas M. Disch, Ramsey Campbell and Melissa
+  Mia Hall and an interview with John Saul. It carried part eight of Zicree's episode guide and Rod Serling's teleplay 'Deaths-Head
+  Revisited'. "Heimlich's Curse" was Evan Eisenberg's first published fiction.
 episodes:
 - 1959/deaths-head-revisited
 links:
@@ -19,5 +22,62 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 8'
   url: https://twilightzonevortex.blogspot.com/2018/05/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: Clayton Campbell".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "We get letters . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'John Saul: ''Remember, it''s only a story.'''
+  type: interview
+  author: Laura Kramer
+- title: Because Our Skins Are Finer
+  type: fiction
+  author: Tanith Lee
+- title: Carousel
+  type: fiction
+  author: Thomas M. Disch
+- title: Heimlich's Curse
+  type: fiction
+  author: Evan Eisenberg
+- title: The Specialist
+  type: fiction
+  author: Clark Howard
+- title: Wishing Will Make It So
+  type: fiction
+  author: Melissa Mia Hall
+- title: Moshigawa's Homecoming
+  type: fiction
+  author: Gordon Linzner
+- title: 'TZ Screen Preview: Halloween II'
+  type: preview
+  author: Robert Martin
+- title: Again
+  type: fiction
+  author: Ramsey Campbell
+- title: Dr. Van Helsing's Handy Guide to Ghost Stories, Part IV
+  type: article
+  author: T.E.D. Klein (as Kurt Van Helsing)
+- title: The Old Man's Room
+  type: fiction
+  author: Juleen Brantingham
+- title: Tweedlioop
+  type: fiction
+  author: Stanley Schmidt
+- title: 'Show by Show Guide: TV''s Twilight Zone: Part Eight'
+  type: guide
+  author: Marc Scott Zicree
+- title: Death's Head Revisited
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/deaths-head-revisited
+- title: 'Looking Ahead: In December''s TZ'
+  type: preview
+  author: T.E.D. Klein
+contents_source: https://twilightzonevortex.blogspot.com/2018/05/reading-rod-serlings-twilight-zone.html

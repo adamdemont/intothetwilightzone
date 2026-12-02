@@ -44279,6 +44279,18 @@
   "subcategory": "Comics Interview",
   "sort": "comics interview 000040"
  },
+ "magazines/dark-discoveries-14": {
+  "connection": "A special Twilight Zone issue of the horror magazine Dark Discoveries, published for the series' fiftieth anniversary in 2009 and co-edited by Jason V. Brock.",
+  "tier": "related",
+  "tier_reason": "Another magazine's coverage of the show.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "File 770: Dark Discoveries Features TZ at 50 (20 August 2009)",
+  "source_url": "https://file770.com/dark-discoveries-features-tz-at-50",
+  "title": "Dark Discoveries #14",
+  "subcategory": "Dark Discoveries",
+  "sort": "dark discoveries 000014"
+ },
  "magazines/entertainment-weekly-april-5-12-2019": {
   "connection": "James Hibberd's feature on the CBS All Access revival premiering April 1, 2019, centered on host and executive producer Jordan Peele and the challenge of updating Rod Serling's social-commentary anthology.",
   "tier": "related",
@@ -44303,6 +44315,18 @@
   "subcategory": "Famous Monsters of Filmland",
   "sort": "famous monsters of filmland 000259"
  },
+ "magazines/fangoria-30": {
+  "connection": "The October 1983 issue of the horror film magazine Fangoria, whose cover subject was Twilight Zone: The Movie, released that summer.",
+  "tier": "related",
+  "tier_reason": "Another magazine's coverage of the show.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Wikipedia: List of covers of Fangoria Magazine",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_covers_of_Fangoria_Magazine",
+  "title": "Fangoria #30",
+  "subcategory": "Fangoria",
+  "sort": "fangoria 000030"
+ },
  "magazines/great-stories-from-rod-serlings-the-twilight-zone-magazine-1983-annual": {
   "connection": "A letter-size, perfect-bound retrospective annual of stories from the magazine's early issues, released around December 1982 as the 1983 annual; it was the only one produced.",
   "tier": "core",
@@ -44326,6 +44350,18 @@
   "title": "Imagine #10",
   "subcategory": "Imagine",
   "sort": "imagine 000010"
+ },
+ "magazines/night-cry": {
+  "connection": "The digest-size horror companion to Rod Serling's The Twilight Zone Magazine.",
+  "tier": "core",
+  "tier_reason": "An issue of the show's own licensed magazine.",
+  "recommendation": "include",
+  "reason": "The official magazine run is part of the franchise; list every issue.",
+  "source_title": "The Encyclopedia of Science Fiction: Night Cry",
+  "source_url": "https://sf-encyclopedia.com/entry/night_cry",
+  "title": "Night Cry",
+  "subcategory": "Night Cry",
+  "sort": "night cry"
  },
  "magazines/night-cry-1-rod-serlings-the-twilight-zone-magazine-special": {
   "connection": "The first Night Cry, issued as the digest-size 'Rod Serling's The Twilight Zone Magazine Special', reprinted twenty horror stories and features from the parent magazine's 1981-84 issues chosen by T.E.D. Klein.",
@@ -44459,6 +44495,30 @@
   "subcategory": "Night Cry",
   "sort": "night cry 000009"
  },
+ "magazines/rod-serlings-the-twilight-zone-magazine": {
+  "connection": "A monthly, then bimonthly, fiction magazine published in New York from April 1981 to June 1989 under licence from Viacom Enterprises and Carol Serling, Rod Serling's widow, as a companion to the men's magazine Gallery.",
+  "tier": "core",
+  "tier_reason": "An issue of the show's own licensed magazine.",
+  "recommendation": "include",
+  "reason": "The official magazine run is part of the franchise; list every issue.",
+  "source_title": "The Encyclopedia of Science Fiction: Rod Serling's The Twilight Zone Magazine",
+  "source_url": "https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine",
+  "title": "Rod Serling's The Twilight Zone Magazine",
+  "subcategory": "The Twilight Zone Magazine",
+  "sort": "rod serlings the twilight zone magazine"
+ },
+ "magazines/starlog-75": {
+  "connection": "The October 1983 issue of the science-fiction film magazine Starlog.",
+  "tier": "related",
+  "tier_reason": "Another magazine's coverage of the show.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "The Starlog Project: Starlog #75, October 1983",
+  "source_url": "https://weimarworld.blogspot.com/2010/04/starlog-project-starlog-75-october-1983.html",
+  "title": "Starlog #75",
+  "subcategory": "Starlog",
+  "sort": "starlog 000075"
+ },
  "magazines/the-twilight-zone-magazine-1": {
   "connection": "Premiere issue with a message from Carol Serling, a profile of Rod Serling by Klein and Marc Scott Zicree, Charles L. Grant's interview with Stephen King, and fiction by Harlan Ellison ('Grail'), George R.R. Martin, Joyce Carol Oates, Ramsey Campbell and Robert Sheckley.",
   "tier": "core",
@@ -44573,8 +44633,8 @@
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
   "reason": "The official magazine run is part of the franchise; list every issue.",
-  "source_title": "Twilight Zone Vortex: Reading Rod Serling's The Twilight Zone Magazine, Part 18",
-  "source_url": "https://twilightzonevortex.blogspot.com/2020/01/reading-rod-serlings-twilight-zone.html",
+  "source_title": "ISFDb publication record #60206",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?60206",
   "title": "The Twilight Zone Magazine, #18",
   "subcategory": "The Twilight Zone Magazine",
   "sort": "twilight zone magazine 000018"
@@ -44748,48 +44808,48 @@
   "sort": "twilight zone magazine 000030"
  },
  "magazines/the-twilight-zone-magazine-31": {
-  "connection": "Issue 31 of Rod Serling's The Twilight Zone Magazine (Jul-Aug 1984), the horror and fantasy fiction magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling.",
+  "connection": "July-August 1984 issue (the cover reads August).",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
   "reason": "The official magazine run is part of the franchise; list every issue.",
-  "source_title": "AuthorWars (ISFDb-based catalogue): issue page",
-  "source_url": "https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-july-august-1984-60177.html",
+  "source_title": "ISFDb publication record #60177",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?60177",
   "title": "The Twilight Zone Magazine, #31",
   "subcategory": "The Twilight Zone Magazine",
   "sort": "twilight zone magazine 000031"
  },
  "magazines/the-twilight-zone-magazine-32": {
-  "connection": "Issue 32 of Rod Serling's The Twilight Zone Magazine (Sep-Oct 1984), the horror and fantasy fiction magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling.",
+  "connection": "September-October 1984 issue (the cover reads October).",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
   "reason": "The official magazine run is part of the franchise; list every issue.",
-  "source_title": "Isfdb",
+  "source_title": "ISFDb publication record #60208",
   "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?60208",
   "title": "The Twilight Zone Magazine, #32",
   "subcategory": "The Twilight Zone Magazine",
   "sort": "twilight zone magazine 000032"
  },
  "magazines/the-twilight-zone-magazine-33": {
-  "connection": "Issue 33 of Rod Serling's The Twilight Zone Magazine (Nov-Dec 1984), the horror and fantasy fiction magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling.",
+  "connection": "November-December 1984 issue (the cover reads December), with a cover photograph of Sting from Dune and the Lofficiers' account of that film's long road to the screen.",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
   "reason": "The official magazine run is part of the franchise; list every issue.",
-  "source_title": "Isfdb",
+  "source_title": "ISFDb publication record #60198",
   "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?60198",
   "title": "The Twilight Zone Magazine, #33",
   "subcategory": "The Twilight Zone Magazine",
   "sort": "twilight zone magazine 000033"
  },
  "magazines/the-twilight-zone-magazine-34": {
-  "connection": "Issue 34 of Rod Serling's The Twilight Zone Magazine (Jan-Feb 1985), the horror and fantasy fiction magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling.",
+  "connection": "January-February 1985 issue (the cover reads February).",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
   "reason": "The official magazine run is part of the franchise; list every issue.",
-  "source_title": "Isfdb",
+  "source_title": "ISFDb publication record #60172",
   "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?60172",
   "title": "The Twilight Zone Magazine, #34",
   "subcategory": "The Twilight Zone Magazine",
@@ -44808,25 +44868,25 @@
   "sort": "twilight zone magazine 000035"
  },
  "magazines/the-twilight-zone-magazine-36": {
-  "connection": "Issue 36 of Rod Serling's The Twilight Zone Magazine (May-Jun 1985), the horror and fantasy fiction magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling.",
+  "connection": "May-June 1985 issue (the cover reads June), with a cover illustrating Darrell Schweitzer's \"Jungle Eyes\".",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
   "reason": "The official magazine run is part of the franchise; list every issue.",
-  "source_title": "AuthorWars (ISFDb-based catalogue): issue page",
-  "source_url": "https://authorwars.com/publications/rod-serlings-the-twilight-zone-magazine-may-june-1985-60193.html",
+  "source_title": "ISFDb publication record #60193",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?60193",
   "title": "The Twilight Zone Magazine, #36",
   "subcategory": "The Twilight Zone Magazine",
   "sort": "twilight zone magazine 000036"
  },
  "magazines/the-twilight-zone-magazine-37": {
-  "connection": "Issue 37 of Rod Serling's The Twilight Zone Magazine (Jul-Aug 1985), the horror and fantasy fiction magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling.",
+  "connection": "July-August 1985 issue (the cover reads August), the last edited by T.E.D. Klein, whose farewell editorial is titled \"Bye!\".",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
   "reason": "The official magazine run is part of the franchise; list every issue.",
-  "source_title": "AuthorWars (ISFDb-based catalogue): issue page",
-  "source_url": "https://authorwars.com/books/rod-serlings-the-twilight-zone-magazine-july-august-1985-1272151.html",
+  "source_title": "ISFDb publication record #60178",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?60178",
   "title": "The Twilight Zone Magazine, #37",
   "subcategory": "The Twilight Zone Magazine",
   "sort": "twilight zone magazine 000037"
@@ -44928,7 +44988,7 @@
   "sort": "twilight zone magazine 000044"
  },
  "magazines/the-twilight-zone-magazine-45": {
-  "connection": "December 1986 issue, edited by Tappan King (editor-in-chief.",
+  "connection": "December 1986 issue, edited by Tappan King (editor-in-chief).",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
@@ -45000,7 +45060,7 @@
   "sort": "twilight zone magazine 000005"
  },
  "magazines/the-twilight-zone-magazine-50": {
-  "connection": "October 1987 issue, edited by Tappan King.",
+  "connection": "October 1987 issue, edited by Tappan King. a science-fiction themed issue.",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
@@ -45024,7 +45084,7 @@
   "sort": "twilight zone magazine 000051"
  },
  "magazines/the-twilight-zone-magazine-52": {
-  "connection": "February 1988 issue, edited by Tappan King.",
+  "connection": "February 1988 issue, edited by Tappan King. #52 = Feb 1988 matches counting back from #60 (June 1989).",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
@@ -45084,7 +45144,7 @@
   "sort": "twilight zone magazine 000056"
  },
  "magazines/the-twilight-zone-magazine-57": {
-  "connection": "December 1988 issue, edited by Tappan King.",
+  "connection": "December 1988 issue, edited by Tappan King. 30th-anniversary themed issue.",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
@@ -45132,7 +45192,7 @@
   "sort": "twilight zone magazine 000006"
  },
  "magazines/the-twilight-zone-magazine-60": {
-  "connection": "June 1989 issue, edited by Tappan King.",
+  "connection": "June 1989 issue, edited by Tappan King. final issue.",
   "tier": "core",
   "tier_reason": "An issue of the show's own licensed magazine.",
   "recommendation": "include",
@@ -45226,6 +45286,42 @@
   "title": "TV Guide (1962-06-30)",
   "subcategory": "TV Guide",
   "sort": "tv guide 001962000006000030"
+ },
+ "magazines/tv-guide-1972-06-03": {
+  "connection": "The TV Guide issue for the week of 3 June 1972, with a cover photograph of Rod Serling as host of Night Gallery, then ending its third and last season on NBC.",
+  "tier": "related",
+  "tier_reason": "Another magazine's coverage of the show.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Wikipedia: List of TV Guide covers (1970s)",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_TV_Guide_covers_(1970s)",
+  "title": "TV Guide (1972-06-03)",
+  "subcategory": "TV Guide",
+  "sort": "tv guide 001972000006000003"
+ },
+ "magazines/tv-guide-2019-04-15": {
+  "connection": "The TV Guide issue for 15 to 28 April 2019, whose illustrated cover and cover story profiled the new version of The Twilight Zone, hosted by Jordan Peele, which had premiered on CBS All Access that month.",
+  "tier": "related",
+  "tier_reason": "Another magazine's coverage of the show.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Wikipedia: List of TV Guide covers (2010s)",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_TV_Guide_covers_(2010s)",
+  "title": "TV Guide (2019-04-15)",
+  "subcategory": "TV Guide",
+  "sort": "tv guide 002019000004000015"
+ },
+ "magazines/tz-trivia-quiz-book-twilight-zone-special-2": {
+  "connection": "The second of two Twilight Zone Specials published alongside the magazine (the first became Night Cry), a quiz book issued in December 1984.",
+  "tier": "core",
+  "tier_reason": "An issue of the show's own licensed magazine.",
+  "recommendation": "include",
+  "reason": "The official magazine run is part of the franchise; list every issue.",
+  "source_title": "Locus Index checklist: Rod Serling's The Twilight Zone Magazine Special",
+  "source_url": "https://www.locusmag.com/index/chklst/mg0816.htm",
+  "title": "TZ Trivia Quiz Book (Twilight Zone Special No. 2)",
+  "subcategory": "The Twilight Zone Magazine",
+  "sort": "tz trivia quiz book twilight zone special no 000002"
  },
  "organizations/abc": {
   "connection": "The network that carried The United States Steel Hour, including Serling's The Rack, from 1953 to 1955.",
@@ -48864,7 +48960,7 @@
   "sort": "brad davis"
  },
  "people/brad-turner": {
-  "connection": "Brad Turner directed 1 episode of the 1985 series (“Acts of Terror”); directed 4 episodes of the 2002 series (including “The Pool Guy” and “Azoth the Avenger Is a Friend of Mine”).",
+  "connection": "Brad Turner directed 1 episode of the 1985 series (“Acts of Terror”); directed 4 episodes of the 2002 series (including “Azoth the Avenger Is a Friend of Mine” and “The Pool Guy”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -49584,7 +49680,7 @@
   "sort": "cesare danova"
  },
  "people/charles-aidman": {
-  "connection": "Charles Aidman acted in 2 episodes of the 1959 series (“And When the Sky Was Opened” and “Little Girl Lost”); narrated 80 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”).",
+  "connection": "Charles Aidman acted in 2 episodes of the 1959 series (“And When the Sky Was Opened” and “Little Girl Lost”); narrated 80 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -55944,7 +56040,7 @@
   "sort": "jean carson"
  },
  "people/jean-de-segonzac": {
-  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Night Route” and “Cradle of Darkness”).",
+  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Cradle of Darkness” and “Night Route”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -58008,7 +58104,7 @@
   "sort": "jonathan winters"
  },
  "people/jordan-peele": {
-  "connection": "Jordan Peele wrote 1 episode of the 2019 series (“Downtime”); narrated 20 episodes of the 2019 series (including “The Comedian” and “Nightmare at 30,000 Feet”).",
+  "connection": "Jordan Peele wrote 1 episode of the 2019 series (“Downtime”); narrated 20 episodes of the 2019 series (including “Nightmare at 30,000 Feet” and “The Comedian”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -62676,7 +62772,7 @@
   "sort": "paul le mat"
  },
  "people/paul-lynch": {
-  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “A Message from Charity” and “Examination Day”).",
+  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “Examination Day” and “A Message from Charity”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -67872,7 +67968,7 @@
   "sort": "werner klemperer"
  },
  "people/wes-craven": {
-  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
+  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",

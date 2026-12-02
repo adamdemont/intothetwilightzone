@@ -1,17 +1,14 @@
 title: 'The Twilight Zone Magazine, #51'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 51
+volume_number: Vol. 7, No. 5
 cover_date: Dec 1987
 order: 51
 publisher: TZ Publications, Inc.
 editor: Tappan King
-description: 'December 1987 issue, edited by Tappan King. Fiction: "Life" by Piers Anthony; "The Thing Beneath the
-  Bridge (excerpt from Faerie Tale)" by Raymond E. Feist; "The Stray" by Susan Casper and Gardner Dozois; "Haunted"
-  by Marta Randall; "Pick-up" by Peter Heyrman; "Crybaby" by Harry Turtledove; "Iron Butterflies" by Mona A. Clee.
-  Features: Children of the Night by Robert Simpson; A Conversation with Piers Anthony, by Stanley Wiater; The Ethos
-  of Elfland by Gene Wolfe; Movie Preview: Hellraiser - Douglas E. Winter in conversation with Clive Barker. Regular
-  columns: Books (Edward Bryant); Wordware (Charles Ardai); Screen (Gahan Wilson); In the Twilight Zone (TK); Letters;
-  Hollywood Grapevine; Illuminations; The Other Side. Vol. 7 No. 5. OCR of the contents page is scrambled; some
-  author pairings inferred from page order. No teleplay found.'
+description: December 1987 issue, edited by Tappan King. OCR of the contents page is scrambled; some author pairings inferred
+  from page order. No teleplay found.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60163
 research_confidence: medium
@@ -20,7 +17,60 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Life
+  author: Piers Anthony
+  type: fiction
+- title: The Thing Beneath the Bridge (excerpt from Faerie Tale)
+  author: Raymond E. Feist
+  type: fiction
+- title: The Stray
+  author: Susan Casper and Gardner Dozois
+  type: fiction
+- title: Haunted
+  author: Marta Randall
+  type: fiction
+- title: Pick-up
+  author: Peter Heyrman
+  type: fiction
+- title: Crybaby
+  author: Harry Turtledove
+  type: fiction
+- title: Iron Butterflies
+  author: Mona A. Clee
+  type: fiction
+- title: Children of the Night
+  author: Robert Simpson
+  type: article
+- title: A Conversation with Piers Anthony
+  author: Stanley Wiater
+  type: interview
+- title: The Ethos of Elfland
+  author: Gene Wolfe
+  type: article
+- title: 'Movie Preview: Hellraiser - Douglas E. Winter in conversation with Clive Barker'
+  type: interview
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Wordware
+  author: Charles Ardai
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: In the Twilight Zone
+  author: TK
+  type: column
+- title: Letters
+  type: letters
+- title: Hollywood Grapevine
+  type: column
+- title: Illuminations
+  type: column
+- title: The Other Side
+  type: column

@@ -1,14 +1,16 @@
 title: 'The Twilight Zone Magazine, #6'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 6
+volume_number: Vol. 1, No. 6
 cover_date: Sep 1981
 order: 6
 publisher: TZ Publications, Inc.
-cover_artist: Ralph Mercer
 editor: T.E.D. Klein
-description: 'September 1981 issue built around Richard Matheson: part one of James H. Burns''s interview
-  with him plus a profile of his film work, alongside Allan Asherman''s look at the show''s forerunners.
-  Fiction by Parke Godwin, Gary Brandner and John Sladek; part six of Zicree''s guide and Serling''s teleplay
-  ''Time Enough at Last''.'
+cover_artist: Ralph Mercer
+description: 'September 1981 issue built around Richard Matheson: part one of James H. Burns''s interview with him plus
+  a profile of his film work, alongside Allan Asherman''s look at the show''s forerunners. Fiction by Parke Godwin, Gary
+  Brandner and John Sladek; part six of Zicree''s guide and Serling''s teleplay ''Time Enough at Last''.'
 episodes:
 - 1959/time-enough-at-last
 links:
@@ -20,5 +22,58 @@ sources:
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 6'
   url: https://twilightzonevortex.blogspot.com/2018/01/reading-rod-serlings-twilight-zone.html
   note: 'Read 2026-11-24 for the cover credit: "Cover Art: Ralph Mercer".'
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: "Rationalists and Rogues'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: Matinee at the Flame
+  type: fiction
+  author: Christopher Fahy
+- title: Premonition
+  type: fiction
+  author: Jack Wodhams
+- title: Forerunners of 'The Twilight Zone'
+  type: article
+  author: Allan Asherman
+- title: Stroke of Mercy
+  type: fiction
+  author: Parke Godwin
+- title: Richard Matheson on 'The Honorable Tradition of Writing'
+  type: interview
+  author: James H. Burns
+- title: 'TZ Profile: Matheson in the Movies'
+  type: article
+  author: Robert Martin
+- title: When the Cat's Away. . .
+  type: fiction
+  author: John Alfred Taylor
+- title: Roderick Goes to School
+  type: fiction
+  author: John Sladek
+- title: Dr. Van Helsing's Handy Guide to Ghost Stories, Part II
+  type: article
+  author: T.E.D. Klein (as Kurt Van Helsing)
+- title: The Loaner
+  type: fiction
+  author: Gary Brandner
+- title: Chameleon Junction
+  type: fiction
+  author: Hal Hill
+- title: 'Show-by-Show Guide: TV''s Twilight Zone: Part Six'
+  type: guide
+  author: Marc Scott Zicree
+- title: Time Enough at Last
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/time-enough-at-last
+- title: 'Looking Ahead: In October''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2018/01/reading-rod-serlings-twilight-zone.html

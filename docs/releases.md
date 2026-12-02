@@ -24,6 +24,26 @@ Known not to work yet:
 - The Mark Jewelers editions still cite only a shop listing; *Tales Between Light and Shadow* has no contents yet.
 - Foreign anthologies that reprinted Gold Key stories are named in text, without pages of their own.
 
+## 2026-12-02 — Magazines: every issue's contents, and a page for each magazine
+
+Visitors can now:
+- Read the full contents of every issue of Rod Serling's The Twilight Zone Magazine (all 60, 1981 to 1989), all 11
+  issues of Night Cry and the 1983 annual, in printed order, with each piece's kind (fiction, interview, column, episode
+  guide, teleplay) and author. 45 teleplays the magazine printed link to their episodes.
+- Open a page for each magazine, The Twilight Zone Magazine and Night Cry, with its story, its editors and their dates,
+  and every issue in order; step through the run with Previous and Next on each issue.
+- See magazine work on the People pages of contributors who already have one (Stephen King, Richard Matheson, Harlan
+  Ellison and others).
+- Find five more magazines: the December 1984 TZ Trivia Quiz Book special, TV Guide's 1972 Rod Serling cover and its
+  2019 cover story, Fangoria #30 and Starlog #75 on Twilight Zone: The Movie, and Dark Discoveries #14, a 2009 fiftieth-anniversary special.
+- Filter the Magazines table by kind (issue, special, annual, cover story) and see Night Cry numbered 1 to 11.
+
+Known not to work yet:
+- 17 issues of The Twilight Zone Magazine have no cover artist (mostly film-still and photo covers with no photographer
+  credited).
+- The TZ Trivia Quiz Book's contents and editor are unknown; Famous Monsters of Filmland #259's Twilight Zone coverage is
+  still unverified.
+
 ## 2026-12-02 — Short stories: eight more adapted stories, and every gap explained
 
 Visitors can now:

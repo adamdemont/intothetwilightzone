@@ -1,14 +1,18 @@
 title: 'The Twilight Zone Magazine, #15'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 15
+volume_number: Vol. 2, No. 3
 cover_date: Jun 1982
 order: 15
 publisher: TZ Publications, Inc.
-cover_artist: Malcolm McNeill
 editor: T.E.D. Klein
-description: June 1982 issue featuring an interview with Philip K. Dick (by John Boonstra) and a 'Blade
-  Runner' preview. Instead of a Serling script it printed Richard Matheson's unproduced Twilight Zone
-  teleplay 'The Doll' with Zicree's account of its history, plus part fifteen of the episode guide and
-  fiction by Richard Christian Matheson, Steve Rasnic Tem and Pamela Sargent.
+cover_artist: Malcolm McNeill
+description: June 1982 issue featuring an interview with Philip K. Dick (by John Boonstra) and a 'Blade Runner' preview.
+  Instead of a Serling script it printed Richard Matheson's unproduced Twilight Zone teleplay 'The Doll' with Zicree's account
+  of its history, plus part fifteen of the episode guide and fiction by Richard Christian Matheson, Steve Rasnic Tem and
+  Pamela Sargent. Richard Matheson's teleplay "The Doll", written for The Twilight Zone and never produced there, was printed
+  here; it was filmed for Amazing Stories in 1986.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60181
 research_confidence: high
@@ -20,5 +24,68 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 15'
   url: https://twilightzonevortex.blogspot.com/2019/09/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: The mind''s eye . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Music'
+  type: column
+  author: Jack Sullivan
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: Browning's Lamps
+  type: fiction
+  author: David Nemec
+- title: Fantasy in Clay
+  type: article
+  author: Scott Hyde
+- title: Anniversary Dinner
+  type: fiction
+  author: D.J. Pass
+- title: The Dark Ones
+  type: fiction
+  author: Richard Christian Matheson
+- title: 'TZ Interview: Philip K. Dick (1928-1982)'
+  type: interview
+  author: John Boonstra
+- title: 'TZ Screen Preview: Blade Runner'
+  type: preview
+  author: James Verniere
+- title: Alan's Mother
+  type: fiction
+  author: Steve Rasnic Tem
+- title: Zombies
+  type: fiction
+  author: Dolly Ogawa
+- title: Home Visit
+  type: fiction
+  author: Roger Koch
+- title: Mrs. Halfbooger's Basement
+  type: fiction
+  author: Lawrence C. Connolly
+- title: The Broken Hoop
+  type: fiction
+  author: Pamela Sargent
+- title: Some Days Are Like That
+  type: fiction
+  author: Bruce J. Balfour
+- title: 'Show-By-Show Guide: TV''s Twilight Zone, Part Fifteen'
+  type: guide
+  author: Marc Scott Zicree
+- title: The Story Behind Richard Matheson's The Doll
+  type: article
+  author: Marc Scott Zicree
+- title: The Doll
+  type: teleplay
+  author: Richard Matheson
+- title: 'Looking Ahead: In July''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2019/09/reading-rod-serlings-twilight-zone.html

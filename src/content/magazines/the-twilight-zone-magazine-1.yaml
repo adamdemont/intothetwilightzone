@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #1'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 1
+volume_number: Vol. 1, No. 1
 cover_date: Apr 1981
 order: 1
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Jim Warren
-description: Premiere issue with a message from Carol Serling, a profile of Rod Serling by Klein and Marc
-  Scott Zicree, Charles L. Grant's interview with Stephen King, and fiction by Harlan Ellison ('Grail'),
-  George R.R. Martin, Joyce Carol Oates, Ramsey Campbell and Robert Sheckley. It began Zicree's show-by-show
-  episode guide and reprinted Serling's teleplay 'Walking Distance'.
+description: Premiere issue with a message from Carol Serling, a profile of Rod Serling by Klein and Marc Scott Zicree,
+  Charles L. Grant's interview with Stephen King, and fiction by Harlan Ellison ('Grail'), George R.R. Martin, Joyce Carol
+  Oates, Ramsey Campbell and Robert Sheckley. It began Zicree's show-by-show episode guide and reprinted Serling's teleplay
+  'Walking Distance'. "Remembering Melody" was adapted for HBO's The Hitchhiker in 1984 (teleplay by Alvin Sapinsley).
 episodes:
 - 1959/walking-distance
 links:
@@ -26,5 +29,63 @@ sources:
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
 - title: 'AuthorWars (ISFDB data): The Twilight Zone Magazine 1981 issues'
   url: https://authorwars.com/books/the-twilight-zone-magazine---1981-1005996.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: A Personal Message
+  type: editorial
+  author: Carol Serling
+- title: In the Twilight Zone
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Rod Serling: First Citizen of the Twilight Zone'
+  type: article
+  author: T.E.D. Klein and Marc Scott Zicree
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Theodore Sturgeon
+- title: 'TZ Interview: Stephen King'
+  type: interview
+  author: Charles L. Grant
+- title: Grail
+  type: fiction
+  author: Harlan Ellison
+- title: Remembering Melody
+  type: fiction
+  author: George R.R. Martin
+- title: Author's Query
+  type: fiction
+  author: Fred C. Shapiro
+- title: The Rose Wall
+  type: fiction
+  author: Joyce Carol Oates
+- title: 'TZ Screen Preview: "Escape from New York'
+  type: preview
+- title: The Death Runner
+  type: fiction
+  author: Thomas Sullivan
+- title: The Next Sideshow
+  type: fiction
+  author: Ramsey Campbell
+- title: Absolute Ebony
+  type: fiction
+  author: Felice Picano
+- title: '3 Cautionary Tales: "The Helping Hand," "The Man Who Loved," and "The Wish'
+  type: fiction
+  author: Robert Sheckley
+- title: Groucho
+  type: fiction
+  author: Ron Goulart
+- title: 'America Enters the Twilight Zone: Part 1 of TZ''s Show-by-Show Guide'
+  type: guide
+  author: Marc Scott Zicree
+- title: Walking Distance
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/walking-distance
+- title: 'Looking Ahead: In the May TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2017/05/reading-rod-serlings-twilight-zone.html

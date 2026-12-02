@@ -369,6 +369,9 @@ dl.facts dd ul.plain li:last-child { border-bottom: 0; }
 /* ---------- 7. Lists, tables and indexes ---------- */
 ul.plain { list-style: none; padding: 0; margin: var(--space-3) 0 var(--space-5); max-width: 880px; }
 ul.plain li { padding: 9px 0; border-bottom: 1px solid var(--line); margin: 0; }
+/* Magazine issues: previous and next issue in the run (Magazines plan, 2026-12-02). */
+.issue-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-3); margin: var(--space-5) 0; padding-top: var(--space-3); border-top: 1px solid var(--line); }
+.contents-list li { margin: 4px 0; }
 .columns { columns: 3 240px; column-gap: var(--space-6); padding-left: 0; list-style: none; }
 .columns li { break-inside: avoid; padding: 3px 0; }
 .entries { list-style: none; padding: 0; margin: 0; max-width: 920px; }

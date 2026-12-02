@@ -1,19 +1,109 @@
 title: 'The Twilight Zone Magazine, #37'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 37
+volume_number: Vol. 5, No. 3
 cover_date: Jul-Aug 1985
 order: 37
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Gahan Wilson
+price: $2.50
+description: July-August 1985 issue (the cover reads August), the last edited by T.E.D. Klein, whose farewell editorial
+  is titled "Bye!". Gahan Wilson drew the cover and wrote on Cthulhu; the fiction included Nelson S. Bond's "The Bookshop"
+  and an M. R. James reprint. Part three of the Night Gallery guide ran, and the teleplay was Serling's "The Mighty Casey".
+  A printing error duplicated a page in the Cocoon article, which the next issue acknowledged.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60178
 sources:
+- title: 'ISFDb publication record #60178'
+  url: https://www.isfdb.org/cgi-bin/pl.cgi?60178
+  note: Read 2026-12-02 for the full contents in printed order (record verified by ISFDb volunteers against the Miller/Contento
+    index and FictionMags).
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/books/rod-serlings-the-twilight-zone-magazine-july-august-1985-1272151.html
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July-August 1985 issue names "Author: Gahan Wilson".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the July-August 1985 issue names "Author: Gahan
+    Wilson".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-description: Issue 37 of Rod Serling's The Twilight Zone Magazine (Jul-Aug 1985), the horror and fantasy fiction
-  magazine published by TZ Publications from 1981 to 1989 under license from Carol Serling. Each issue mixed new
-  short fiction with interviews, film and book coverage and Twilight Zone history; this issue's contents are on
-  the linked ISFDB page.
+contents:
+- title: Bye!
+  type: editorial
+  author: T. E. D. Klein
+- title: 'Other Dimensions: Letters: Of Comic Strips and Kings'
+  type: letters
+- title: 'Other Dimensions: Books: A Celebration of Goddesses'
+  type: column
+  author: Doc Kennedy
+- title: 'TZ Profile: Tanya Roberts: Putting Her Stock in Bond'
+  type: article
+  author: James Verniere
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: Swamp Cypress
+  type: poem
+  author: Mary Elizabeth Counselman
+- title: 'Other Dimensions: Quiz: Break a Leg! A Theatrical Fantasy Quiz'
+  type: quiz
+  author: Ben P. Indick
+- title: Terror from the Postal Zone
+  type: article
+  author: Larry Tritten
+- title: 'Other Dimensions: Screen: That Was the Year That Was'
+  type: column
+  author: Gahan Wilson
+- title: I Hear You Callin' Cthulhu
+  type: article
+  author: Gahan Wilson
+- title: Tip of the Scorpion
+  type: fiction
+  author: Steven Popkes
+- title: Ah, Whoreson Caterpillars! Bacon-Fed Knaves!
+  type: fiction
+  author: John Shea
+- title: A Foot in the Door
+  type: fiction
+  author: Bruce Jay Friedman
+- title: Lifeforce
+  type: article
+  author: James Verniere
+- title: The Bookshop
+  type: fiction
+  author: Nelson S. Bond
+- title: Mother's Day
+  type: fiction
+  author: Stephen F. Wilcox
+- title: Image in a Dark Glass
+  type: fiction
+  author: Garry Kilworth
+- title: And the Dutchman Docked at Rotterdam
+  type: fiction
+  author: Richard H. Fawcett
+- title: The Malice of Inanimate Objects
+  type: fiction
+  author: M. R. James
+- title: Snow Blind
+  type: fiction
+  author: Peter Heyrman
+- title: Side Tracked
+  type: fiction
+  author: Roger F. Dunkley
+- title: Rod Serling's Night Gallery
+  type: article
+  author: Kathryn M. Drennan and J. Michael Straczynski
+- title: 'A Show-by-Show Guide to Rod Serling''s Night Gallery: Part Three'
+  type: guide
+  author: Kathryn M. Drennan and J. Michael Straczynski
+- title: Cocoon
+  type: article
+  author: Paul M. Sammon
+- title: The Mighty Casey
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/the-mighty-casey
+- title: 'Looking Ahead: Next in TZ ...'
+  type: preview
+contents_source: https://www.isfdb.org/cgi-bin/pl.cgi?60178
+episodes:
+- 1959/the-mighty-casey
+last_verified: '2026-12-02'

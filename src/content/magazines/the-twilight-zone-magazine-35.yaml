@@ -1,39 +1,108 @@
 title: 'The Twilight Zone Magazine, #35'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 35
+volume_number: Vol. 5, No. 1
 cover_date: Mar-Apr 1985
 order: 35
 publisher: TZ Publications, Inc.
-cover_artist: Luke Ryan
 editor: T.E.D. Klein
-description: 'April 1985 issue, edited by T.E.D. Klein. Fiction: "Wiley''s Hunger" by David B. Schock; "In the Shadow
-  of the Castle" by Randolph Cirilo; "Does It Make a Sound?" by Joseph Calabro; "Airmail" by Ken McCormack; "Bloodfall"
-  by T. Coraghessan Boyle; "Pattern for Survival" by Richard Matheson; "Ben at the Window" by Jon Cohen; "Barter"
-  by Lois McMaster Bujold; "The Magistrate''s Pillow" by Gordon Linzner. Features: Kenneth McMillan: Never Out of
-  Characters, by Lorenzo Carcaterra; Rod Serling Viewed from Beyond ''The Twilight Zone'', by Andrew Sarris; Beyond
-  the Zone, by Feggo (cartoons); TZ Screen Preview: Brazil, by James Verniere; Show-by-Show Guide to ''Night Gallery'',
-  by Kathryn M. Drennan and J. Michael Straczynski; A Russian Looks at ''2010'', by Victor Steinbach; Special Report:
-  ''The Twilight Zone'' Returns (CBS revival), by Jefferson Graham; Brief Encounter, by Jim Ryan; Quiz: Celebrity
-  Autograph Hunt (Herman Darvick?). Teleplay: "Where Is Everybody?" by Rod Serling (Where Is Everybody? (original
-  series pilot/first episode, 1959)). Regular columns: A Word from the Publisher (Carol Serling); In the Twilight
-  Zone; Books (D.W. ''Doc'' Kennedy); Screen (Gahan Wilson); My Darkest Fantasy (Joe R. Lansdale); Etc.; Letters.
-  Vol. 5 No. 1 (masthead reads March/April 1985). Lois McMaster Bujold''s ''Barter'' was her first professional
-  sale.'
+cover_artist: Luke Ryan
+description: April 1985 issue, edited by T.E.D. Klein. Lois McMaster Bujold's 'Barter' was her first professional sale.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60187
 research_confidence: high
 sources:
 - title: 'FantLab (Russian science fiction catalogue): edition record for the March/April 1985 issue'
   url: https://fantlab.ru/edition517383
-  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 5, No 1." "Cover art by Luke Ryan; interior art by Brad Hamann."'
+  note: 'Read 2026-11-24 for the cover credit, from the edition description: "Vol 5, No 1." "Cover art by Luke Ryan; interior
+    art by Brad Hamann."'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Wikipedia: The Twilight Zone (1985 TV series) (references)'
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
 episodes:
 - 1959/where-is-everybody
+contents:
+- title: Wiley's Hunger
+  author: David B. Schock
+  type: fiction
+- title: In the Shadow of the Castle
+  author: Randolph Cirilo
+  type: fiction
+- title: Does It Make a Sound?
+  author: Joseph Calabro
+  type: fiction
+- title: Airmail
+  author: Ken McCormack
+  type: fiction
+- title: Bloodfall
+  author: T. Coraghessan Boyle
+  type: fiction
+- title: Pattern for Survival
+  author: Richard Matheson
+  type: fiction
+- title: Ben at the Window
+  author: Jon Cohen
+  type: fiction
+- title: Barter
+  author: Lois McMaster Bujold
+  type: fiction
+- title: The Magistrate's Pillow
+  author: Gordon Linzner
+  type: fiction
+- title: 'Kenneth McMillan: Never Out of Characters'
+  author: Lorenzo Carcaterra
+  type: article
+- title: Rod Serling Viewed from Beyond 'The Twilight Zone'
+  author: Andrew Sarris
+  type: article
+- title: Beyond the Zone
+  author: Feggo (cartoons)
+  type: article
+- title: 'TZ Screen Preview: Brazil'
+  author: James Verniere
+  type: preview
+- title: Show-by-Show Guide to 'Night Gallery'
+  author: Kathryn M. Drennan and J. Michael Straczynski
+  type: guide
+- title: A Russian Looks at '2010'
+  author: Victor Steinbach
+  type: article
+- title: 'Special Report: ''The Twilight Zone'' Returns (CBS revival)'
+  author: Jefferson Graham
+  type: article
+- title: Brief Encounter
+  author: Jim Ryan
+  type: interview
+- title: 'Quiz: Celebrity Autograph Hunt'
+  author: Herman Darvick?
+  type: quiz
+- title: Where Is Everybody?
+  author: Rod Serling
+  type: teleplay
+  episode: 1959/where-is-everybody
+- title: A Word from the Publisher
+  author: Carol Serling
+  type: column
+- title: In the Twilight Zone
+  type: column
+- title: Books
+  author: D.W. 'Doc' Kennedy
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: My Darkest Fantasy
+  author: Joe R. Lansdale
+  type: column
+- title: Etc
+  type: column
+- title: Letters
+  type: letters

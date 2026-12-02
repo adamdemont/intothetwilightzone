@@ -1,15 +1,18 @@
 title: 'The Twilight Zone Magazine, #23'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 23
+volume_number: Vol. 3, No. 1
 cover_date: Mar-Apr 1983
 order: 23
 publisher: TZ Publications, Inc.
-cover_artist: Kari Brayman
 editor: T.E.D. Klein
-description: 'Second-anniversary issue (March-April 1983) printing Rod Serling''s unproduced ''Notes for
-  a Twilight Zone Movie'' treatment and news on the upcoming Twilight Zone: The Movie segments by Joe
-  Dante and George Miller, plus an interview with Colin Wilson and Richard Matheson''s story ''And Now
-  I''m Waiting''. It ran part twenty-three of Zicree''s guide and Matheson''s teleplay ''A World of His
-  Own''.'
+cover_artist: Kari Brayman
+description: 'Second-anniversary issue (March-April 1983) printing Rod Serling''s unproduced ''Notes for a Twilight Zone
+  Movie'' treatment and news on the upcoming Twilight Zone: The Movie segments by Joe Dante and George Miller, plus an interview
+  with Colin Wilson and Richard Matheson''s story ''And Now I''m Waiting''. It ran part twenty-three of Zicree''s guide
+  and Matheson''s teleplay ''A World of His Own''. Rod Serling''s notes for a Twilight Zone film appeared here for the first
+  time.'
 episodes:
 - 1959/a-world-of-his-own
 links:
@@ -23,6 +26,81 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 23'
   url: https://twilightzonevortex.blogspot.com/2021/04/reading-rod-serlings-twilight-zone.html
-  note: 'Read 2026-11-24 for the cover credit: "Cover Art: Kari Brayman"; the Internet Archive scan''s text layer reads the contents-page line as "Covef art by Kari Broymon", an OCR misreading.'
-last_verified: '2026-11-24'
+  note: 'Read 2026-11-24 for the cover credit: "Cover Art: Kari Brayman"; the Internet Archive scan''s text layer reads
+    the contents-page line as "Covef art by Kari Broymon", an OCR misreading.'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: A Note from the Publisher . . .
+  type: editorial
+  author: Carol Serling
+- title: 'In the Twilight Zone: "Winners . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Thomas M. Disch
+- title: 'Other Dimensions: Video'
+  type: column
+  author: Joel A. Samberg
+- title: 'Other Dimensions: The ''Heroes and Heavies'' Quiz'
+  type: quiz
+  author: Kathleen Murray
+- title: 'Other Dimensions: Etc.'
+  type: column
+- title: 'TZ Interview: Colin Wilson'
+  type: interview
+  author: Lisa Tuttle
+- title: A Colin Wilson Sampler
+  type: article
+  author: Colin Wilson
+- title: The Journey
+  type: fiction
+  author: Abbie Herrick
+- title: Critique
+  type: fiction
+  author: Brian Ferguson
+- title: Evening in the Park
+  type: fiction
+  author: Susan Rooke
+- title: Say Goodbye to Judy
+  type: fiction
+  author: William B. Barfield
+- title: 5th Dimension
+  type: fiction
+  author: Scott Edelman
+- title: Nightbears
+  type: fiction
+  author: Juleen Brantingham
+- title: 'TZ Screen Preview: The Hunger'
+  type: preview
+  author: James Verniere
+- title: 'TZ Discovery: Notes for a "Twilight Zone" Movie'
+  type: article
+  author: Rod Serling
+- title: The Last Adam & Eve Story
+  type: fiction
+  author: Bruce J. Balfour
+- title: Dakota Safari
+  type: fiction
+  author: Gene O'Neill
+- title: Murchison's Dream
+  type: fiction
+  author: Byron Marshall
+- title: And Now I'm Waiting
+  type: fiction
+  author: Richard Matheson
+  story: and-now-im-waiting-matheson-story
+- title: A World of His Own
+  type: teleplay
+  author: Richard Matheson
+  episode: 1959/a-world-of-his-own
+- title: 'Show-By-Show Guide: TV''s Twilight Zone, Part 23'
+  type: guide
+  author: Marc Scott Zicree
+- title: In June's TZ . . .
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2021/04/reading-rod-serlings-twilight-zone.html

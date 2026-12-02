@@ -1,29 +1,76 @@
 title: 'The Twilight Zone Magazine, #55'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 55
+volume_number: Vol. 8, No. 3
 cover_date: Aug 1988
 order: 55
 publisher: TZ Publications, Inc.
 editor: Tappan King
 cover_artist: Marvin Mattelson
+description: August 1988 issue, edited by Tappan King. No teleplay listed.
 links:
   isfdb: https://www.isfdb.org/cgi-bin/pl.cgi?60160
 sources:
 - title: 'AuthorWars (ISFDb-based catalogue): issue page'
   url: https://authorwars.com/books/rod-serlings-the-twilight-zone-magazine-august-1988-1273651.html
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the August 1988 issue names "Author: Marvin Mattleson", a misspelling of the name the catalogue gives as Marvin Mattelson elsewhere.'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record for the August 1988 issue names "Author: Marvin Mattleson",
+    a misspelling of the name the catalogue gives as Marvin Mattelson elsewhere.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
 - title: 'SFE: Rod Serling''s The Twilight Zone Magazine'
   url: https://sf-encyclopedia.com/entry/rod_serlings_the_twilight_zone_magazine
-description: 'August 1988 issue, edited by Tappan King. Fiction: "Dinner with an Angel" by Andrew M. Greeley; "Sliding"
-  by Barbara Owens; "Over the Fence" by John Maclay; "The Promise of Warmth" by Michael Blumlein; "Meeting Mr. Subian"
-  by Roger Parson; "Omniscient Mitch" by Kevin Cook; "In the Belly of the Death Mother" by Craig Kee Strete; "All
-  in a Day''s Work (TZ First)" by Michael Galloglach. Features: TZ Interview: Wade Davis, by Stanley Wiater; TZ
-  Preview: Willow, by James Verniere. Regular columns: Editorial (Tappan King); Books (Edward Bryant); Screen (Gahan
-  Wilson); Hollywood Grapevine (Craig Miller); The Goulart Archipelago (Ron Goulart); People (James H. Burns). Vol.
-  8 No. 3. No teleplay listed.'
 research_confidence: high
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: Dinner with an Angel
+  author: Andrew M. Greeley
+  type: fiction
+- title: Sliding
+  author: Barbara Owens
+  type: fiction
+- title: Over the Fence
+  author: John Maclay
+  type: fiction
+- title: The Promise of Warmth
+  author: Michael Blumlein
+  type: fiction
+- title: Meeting Mr. Subian
+  author: Roger Parson
+  type: fiction
+- title: Omniscient Mitch
+  author: Kevin Cook
+  type: fiction
+- title: In the Belly of the Death Mother
+  author: Craig Kee Strete
+  type: fiction
+- title: All in a Day's Work (TZ First)
+  author: Michael Galloglach
+  type: fiction
+- title: 'TZ Interview: Wade Davis'
+  author: Stanley Wiater
+  type: interview
+- title: 'TZ Preview: Willow'
+  author: James Verniere
+  type: preview
+- title: Editorial
+  author: Tappan King
+  type: column
+- title: Books
+  author: Edward Bryant
+  type: column
+- title: Screen
+  author: Gahan Wilson
+  type: column
+- title: Hollywood Grapevine
+  author: Craig Miller
+  type: column
+- title: The Goulart Archipelago
+  author: Ron Goulart
+  type: column
+- title: People
+  author: James H. Burns
+  type: column

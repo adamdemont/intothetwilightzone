@@ -1,20 +1,14 @@
 title: 'Night Cry #1 (Rod Serling''s The Twilight Zone Magazine Special)'
 magazine: Night Cry
+kind: special
+number: 1
 cover_date: '1984'
 order: 62
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
-kind: special
-description: 'The first Night Cry, issued as the digest-size ''Rod Serling''s The Twilight Zone Magazine Special'',
-  reprinted twenty horror stories and features from the parent magazine''s 1981-84 issues chosen by T.E.D. Klein.
-  Edited by T.E.D. Klein. Fiction: "The Red-Eyed Thing" by Jere Cunningham; "Essence of Charlotte" by Charles L.
-  Grant; "The River Styx Runs Upstream" by Dan Simmons; "Weigh Station" by Robert Crais; "The Next Sideshow" by
-  Ramsey Campbell; "Sea Change" by George Clayton Johnson; "Blood Relations" by Lewis Shiner; "Tiger of the Mind"
-  by Ron Wolfe; "Frontiers" by Kit Reed; "Night Cry" by Katherine M. Turney; "Windigo Country" by Dennis Delaney;
-  "When the Cat''s Away ..." by John Alfred Taylor; "A Chance Affair" by Mignon Glass; "Home Visit" by Roger Koch;
-  "Mistral" by Jon Wynne-Tyson; "Harry''s Story" by Robert H. Curtis; "The Voice in the Night" by William Hope Hodgson;
-  "Go to Sleep" by John Skipp; "Invitation to a Party" by Jon Cohen; "And Now I''m Waiting" by Richard Matheson.
-  Also: Introduction (T.E.D. Klein).'
+description: The first Night Cry, issued as the digest-size 'Rod Serling's The Twilight Zone Magazine Special', reprinted
+  twenty horror stories and features from the parent magazine's 1981-84 issues chosen by T.E.D. Klein. Edited by T.E.D.
+  Klein.
 research_confidence: high
 sources:
 - title: 'SFE: Night Cry'
@@ -23,7 +17,72 @@ sources:
   url: https://twilightzonevortex.blogspot.com/2018/05/night-cry-magazine-covers.html
 - title: 'Locus Index checklist: Rod Serling''s The Twilight Zone Magazine Special'
   url: https://www.locusmag.com/index/chklst/mg0816.htm
-- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine
-    is in copyright.
-last_verified: '2026-11-20'
+- title: Contents checked against a scanned copy of the issue (Internet Archive); not linked because the magazine is in
+    copyright.
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: The Red-Eyed Thing
+  author: Jere Cunningham
+  type: fiction
+- title: Essence of Charlotte
+  author: Charles L. Grant
+  type: fiction
+- title: The River Styx Runs Upstream
+  author: Dan Simmons
+  type: fiction
+- title: Weigh Station
+  author: Robert Crais
+  type: fiction
+- title: The Next Sideshow
+  author: Ramsey Campbell
+  type: fiction
+- title: Sea Change
+  author: George Clayton Johnson
+  type: fiction
+- title: Blood Relations
+  author: Lewis Shiner
+  type: fiction
+- title: Tiger of the Mind
+  author: Ron Wolfe
+  type: fiction
+- title: Frontiers
+  author: Kit Reed
+  type: fiction
+- title: Night Cry
+  author: Katherine M. Turney
+  type: fiction
+- title: Windigo Country
+  author: Dennis Delaney
+  type: fiction
+- title: When the Cat's Away ...
+  author: John Alfred Taylor
+  type: fiction
+- title: A Chance Affair
+  author: Mignon Glass
+  type: fiction
+- title: Home Visit
+  author: Roger Koch
+  type: fiction
+- title: Mistral
+  author: Jon Wynne-Tyson
+  type: fiction
+- title: Harry's Story
+  author: Robert H. Curtis
+  type: fiction
+- title: The Voice in the Night
+  author: William Hope Hodgson
+  type: fiction
+- title: Go to Sleep
+  author: John Skipp
+  type: fiction
+- title: Invitation to a Party
+  author: Jon Cohen
+  type: fiction
+- title: And Now I'm Waiting
+  author: Richard Matheson
+  type: fiction
+  story: and-now-im-waiting-matheson-story
+- title: Introduction
+  author: T.E.D. Klein
+  type: editorial

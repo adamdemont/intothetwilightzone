@@ -228,6 +228,19 @@ export async function allPeople(): Promise<Map<string, Person>> {
     const slug = slugify(q.data.person);
     if (!map.has(slug)) map.set(slug, { slug, name: q.data.person, credits: [] });
   }
+  // Magazines plan (2026-12-02): a magazine issue's contents credit the contributors who already have a page here
+  // (Stephen King's interview, Matheson's stories). Contributors with no other tie get no page of their own; the
+  // issue page names them all.
+  const MAG_ROLE: Record<string, string> = { fiction: 'Magazine fiction', poem: 'Magazine poem', teleplay: 'Teleplay printed', interview: 'Magazine interview', column: 'Magazine column', guide: 'Episode guide', editorial: 'Magazine editorial' };
+  for (const m of await getCollection('magazines')) {
+    const base = { title: m.data.title, url: `/magazines/${m.id}/`, date: m.data.cover_date, detail: m.data.magazine };
+    for (const c of m.data.contents ?? []) {
+      for (const raw of (c.author ?? '').split(/\s+(?:and|&)\s+|,\s+(?=[A-Z])/)) {
+        const slug = slugify(raw.replace(/\s*\(.*\)$/, '').trim());
+        if (slug && map.has(slug)) map.get(slug)!.credits.push({ ...base, role: MAG_ROLE[c.type ?? ''] ?? 'Magazine contributor' });
+      }
+    }
+  }
   peopleCache = map;
   return map;
 }

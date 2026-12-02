@@ -1,14 +1,17 @@
 title: 'The Twilight Zone Magazine, #12'
 magazine: The Twilight Zone Magazine
+kind: issue
+number: 12
+volume_number: Vol. 1, No. 12
 cover_date: Mar 1982
 order: 12
 publisher: TZ Publications, Inc.
 editor: T.E.D. Klein
 cover_artist: Tito Salomoni
-description: March 1982 issue spotlighting Fritz Leiber, with his story 'The Man Who Never Grew Young'
-  and an interview by Paul Sammon, plus Ed Naha's preview of John Carpenter's 'The Thing' and fiction
-  by Ron Goulart and Steve Rasnic Tem. It ran part twelve of Zicree's guide and Serling's teleplay 'A
-  Passage for Trumpet'.
+description: March 1982 issue spotlighting Fritz Leiber, with his story 'The Man Who Never Grew Young' and an interview
+  by Paul Sammon, plus Ed Naha's preview of John Carpenter's 'The Thing' and fiction by Ron Goulart and Steve Rasnic Tem.
+  It ran part twelve of Zicree's guide and Serling's teleplay 'A Passage for Trumpet'. Barbara Owens's "The New Man" became
+  the first episode of Tales from the Darkside.
 episodes:
 - 1959/a-passage-for-trumpet
 links:
@@ -17,10 +20,70 @@ research_confidence: high
 sources:
 - title: 'ISFDB: cover art title record'
   url: https://www.isfdb.org/cgi-bin/title.cgi?149966
-  note: 'Read 2026-11-24 for the cover credit: the cover-art record "Cover: Rod Serling''s The Twilight Zone Magazine, March 1982" names "Author: Tito Salomoni".'
+  note: 'Read 2026-11-24 for the cover credit: the cover-art record "Cover: Rod Serling''s The Twilight Zone Magazine, March
+    1982" names "Author: Tito Salomoni".'
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: 'Twilight Zone Vortex: Reading Rod Serling''s The Twilight Zone Magazine, Part 12'
   url: https://twilightzonevortex.blogspot.com/2019/02/reading-rod-serlings-twilight-zone.html
-last_verified: '2026-11-24'
+last_verified: '2026-12-02'
 locked: true
+contents:
+- title: 'In the Twilight Zone: Pleasant Dreams . . .'
+  type: editorial
+  author: T.E.D. Klein
+- title: 'Other Dimensions: Books'
+  type: column
+  author: Robert Sheckley
+- title: 'Other Dimensions: Screen'
+  type: column
+  author: Gahan Wilson
+- title: 'Other Dimensions: Music'
+  type: column
+  author: Jack Sullivan
+- title: 'TZ Interview: Fritz Leiber'
+  type: interview
+  author: Paul Sammon
+- title: The Man Who Never Grew Young
+  type: fiction
+  author: Fritz Leiber
+- title: The New Man
+  type: fiction
+  author: Barbara Owens
+- title: The Return of the Screw
+  type: fiction
+  author: Kevin Cook
+- title: Crusoe in New York
+  type: fiction
+  author: Ron Goulart
+- title: Some THING wicked This Way Comes!
+  type: article
+  author: Ed Naha
+- title: 'TZ Screen Preview: Stab'
+  type: preview
+  author: James Verniere
+- title: The Bite
+  type: fiction
+  author: Elizabeth Morton
+- title: Incident on Park Bench 37
+  type: fiction
+  author: Robert E. Vardeman
+- title: Three Bananas
+  type: fiction
+  author: Larry Tritten
+- title: Sleep
+  type: fiction
+  author: Steve Rasnic Tem
+- title: Breakthrough
+  type: fiction
+  author: Richard Stooker
+- title: 'Show-by-Show Guide: TV''s Twilight Zone: Part Twelve'
+  type: guide
+  author: Marc Scott Zicree
+- title: A Passage for Trumpet
+  type: teleplay
+  author: Rod Serling
+  episode: 1959/a-passage-for-trumpet
+- title: 'Looking Ahead: In April''s TZ'
+  type: preview
+contents_source: https://twilightzonevortex.blogspot.com/2019/02/reading-rod-serlings-twilight-zone.html
