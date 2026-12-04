@@ -384,7 +384,8 @@ export const TAXONOMY = [
     split: true,
     description: 'How the shows look: title design, make-up and production design, Night Gallery\'s paintings, cover art, and art inspired by The Twilight Zone.',
     intro: [
-      "The show's look is part of its legend: the drifting eye, window and clock of the opening titles, William Tuttle's make-up, the paintings Serling stood beside in Night Gallery, the key art of the 1983 film, Gold Key's painted comic covers, and decades of posters and gallery work by artists who grew up with it.",
+      "The show's look is part of its legend: the drifting eye, window and clock of the opening titles, William Tuttle's make-up, the paintings Serling stood beside in Night Gallery, the make-up effects and matte paintings of the 1983 film, Gold Key's painted comic covers, the covers of Serling's story collections, and decades of gallery work by artists who grew up with it.",
+      'Every piece names the artists the sources name: Tom Wright and Jaroslav Gebr for the Night Gallery paintings, the art departments and make-up artists of every production, the cover painters of the comics, magazines and books. Posters, prints, props and costumes are objects people collect, so they are under Collect.',
       'Artwork is both a category and content. Every piece is listed here, and a cover also shows on the comic or magazine it covers, a poster on the film it advertised.',
     ],
     connection: 'Official artwork was made for the franchise or under its licence: posters, title design, Night Gallery\'s paintings, licensed covers and prints, make-up and props. Unofficial artwork takes the show as its subject; a print is listed as official only where a source says it was licensed. Cover art also appears on the comic, magazine or book it covers.',
@@ -393,10 +394,10 @@ export const TAXONOMY = [
     // Collect with Merchandise, since they are objects people own (MOVES below).
     seeAlso: [['Art exhibitions', '/events/exhibitions/'], ['Props, costumes, posters and prints', '/merchandise/props-costumes/']],
     subs: [
-      { slug: 'art-illustration', title: 'Art and illustration', blurb: 'Artists and works inspired by the show, and art made for the revival\'s campaigns.' },
-      { slug: 'covers', title: 'Cover and comic art', isNew: true, groups: ['Comics', 'Magazines'], blurb: 'Covers and interior art for the comics and magazines. Each cover also appears on the item it covers.' },
-      { slug: 'night-gallery-paintings', title: 'Night Gallery paintings', isNew: true, groups: ['The paintings', 'About the paintings'], blurb: 'The paintings Serling introduced each Night Gallery story with, and the book about them.' },
-      { slug: 'production-design', title: 'Make-up and production design', isNew: true, blurb: 'Make-up and effects designs from the productions, above all William Tuttle\'s.' },
+      { slug: 'art-illustration', title: 'Art and illustration', groups: ['Public art and memorials', 'Portraits and caricatures', 'Art and illustration'], blurb: 'Public art, portraits and caricatures of Serling, artists and works inspired by the show, and art made for the revival\'s campaigns.' },
+      { slug: 'covers', title: 'Cover and comic art', isNew: true, groups: ['Comics', 'Magazines', 'Books'], blurb: 'Covers and interior art for the comics, magazines and books. Each cover also appears on the item it covers.' },
+      { slug: 'night-gallery-paintings', title: 'Night Gallery paintings', isNew: true, groups: ['The paintings', 'Paintings for the syndicated episodes', 'The gallery sculptures', 'About the paintings'], blurb: 'The paintings Serling introduced each Night Gallery story with, the ones made for the syndicated reruns, and the book about them. Each painting also appears on its episode\'s page.' },
+      { slug: 'production-design', title: 'Make-up and production design', isNew: true, groups: ['Make-up and effects', 'Production design and art direction', 'Matte paintings'], blurb: 'Make-up and effects, production design and matte paintings for every production, from William Tuttle\'s masks to the 2019 revival.' },
       { slug: 'other-artwork', title: 'Other artwork', blurb: 'Artwork that fits no other group.' },
       { slug: 'title-design', title: 'Title design', blurb: 'The opening title sequences.' },
     ],
@@ -780,6 +781,9 @@ const ALIASES = {
   'artwork/comic-and-magazine-covers': ['artwork', 'covers'],
   'artwork/makeup-and-production-design': ['artwork', 'production-design'],
   'artwork/exhibitions': ['events', 'exhibitions', 'Art exhibitions'],
+  // Artwork plan (2026-12-04, D6): public art such as the Serling statue keeps its Places record and is also listed here.
+  'artwork/public-art': ['artwork', 'art-illustration', 'Public art and memorials'],
+  'artwork/portraits': ['artwork', 'art-illustration', 'Portraits and caricatures'],
   'events/broadcasts-marathons': ['events', 'broadcasts-marathons', 'TV marathons'],
 };
 /**
@@ -1181,11 +1185,18 @@ function placeWork(d, st, add, id) {
       else if (/poster|key-art/.test(st)) add('artwork', 'posters-key-art', 'Posters and key art');
       else if (/print/.test(st)) add('artwork', 'posters-key-art', 'Art prints');
       else if (/title/.test(st)) add('artwork', 'title-design');
+      else if (/book-cover/.test(st)) add('artwork', 'covers', 'Books');
       else if (/cover|comic-art|magazine-illustration/.test(st)) add('artwork', 'covers', /magazine/.test(st) || /magazine|tv guide/i.test(d.title ?? '') ? 'Magazines' : 'Comics');
-      else if (/night-gallery-painting/.test(st)) add('artwork', 'night-gallery-paintings', 'The paintings');
+      else if (/night-gallery-sculpture/.test(st)) add('artwork', 'night-gallery-paintings', 'The gallery sculptures');
+      else if (/night-gallery-painting/.test(st)) add('artwork', 'night-gallery-paintings', d.details?.syndication ? 'Paintings for the syndicated episodes' : 'The paintings');
       else if (/art-book/.test(st) && /night gallery/i.test(d.title ?? '')) add('artwork', 'night-gallery-paintings', 'About the paintings');
-      else if (/make-?up|mask|design|effects/.test(st)) add('artwork', 'production-design');
-      else if (st) add('artwork', 'art-illustration');
+      // Artwork plan (2026-12-04, section 3): make-up, production design and matte paintings each have a group.
+      else if (/matte/.test(st)) add('artwork', 'production-design', 'Matte paintings');
+      else if (/make-?up|mask|effects/.test(st)) add('artwork', 'production-design', 'Make-up and effects');
+      else if (/design|art-direction/.test(st)) add('artwork', 'production-design', 'Production design and art direction');
+      else if (/caricature|portrait/.test(st)) add('artwork', 'art-illustration', 'Portraits and caricatures');
+      else if (/statue|sculpture|mural|public-art|memorial/.test(st)) add('artwork', 'art-illustration', 'Public art and memorials');
+      else if (st) add('artwork', 'art-illustration', 'Art and illustration');
       else add('artwork', 'other-artwork');
       return;
     case 'stage':
@@ -1274,7 +1285,7 @@ function placeWork(d, st, add, id) {
       return;
     case 'prop':
       if (/collector/.test(st)) add('organizations', 'fan-groups', 'Collectors');
-      else if (/make-?up/.test(st)) add('artwork', 'production-design');
+      else if (/make-?up/.test(st)) add('artwork', 'production-design', 'Make-up and effects');
       else add('artwork', 'props-costumes', /auction/.test(st) ? 'Sold at auction' : /museum|collection/.test(st) ? 'In museums and collections' : /reuse/.test(st) ? 'Reused props' : 'Surviving pieces');
       return;
     case 'production':

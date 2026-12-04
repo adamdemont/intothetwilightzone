@@ -44717,8 +44717,8 @@
   "tier_reason": "A memorial to Rod Serling.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Rod Serling Statue Erected in Binghamton Park - WNBF",
-  "source_url": "https://wnbf.com/rod-serling-statue-erected-binghamton-park/",
+  "source_title": "Rod Serling Memorial Foundation - Rod Serling statue progress report",
+  "source_url": "https://rodserling.com/rod-serling-statue-progress-report/",
   "title": "Rod Serling Statue",
   "subcategory": "Memorials",
   "sort": "rod serling statue"
@@ -53940,7 +53940,7 @@
   "sort": "fielder cook"
  },
  "people/forest-whitaker": {
-  "connection": "Forest Whitaker narrated 43 episodes of the 2002 series (including “Evergreen” and “One Night at Mercy”).",
+  "connection": "Forest Whitaker narrated 43 episodes of the 2002 series (including “One Night at Mercy” and “Evergreen”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -63972,7 +63972,7 @@
   "sort": "paul le mat"
  },
  "people/paul-lynch": {
-  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “Examination Day” and “A Message from Charity”).",
+  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “A Message from Charity” and “Examination Day”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -76439,6 +76439,30 @@
   "subcategory": "In the classroom",
   "sort": "appalachian state university first year seminar  the twilight zone"
  },
+ "works/art-direction-night-gallery": {
+  "connection": "The art directors and set decorators of Night Gallery.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
+  "title": "Art direction and set decoration: Night Gallery",
+  "subcategory": "Artwork",
+  "sort": "art direction and set decoration night gallery"
+ },
+ "works/art-direction-the-twilight-zone-1959-mgm": {
+  "connection": "The art directors and set decorators of the original series.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "TVMaze - The Twilight Zone (1959) crew",
+  "source_url": "https://www.tvmaze.com/shows/787/the-twilight-zone/crew",
+  "title": "Art direction and set decoration: The Twilight Zone (1959)",
+  "subcategory": "Artwork",
+  "sort": "art direction and set decoration the twilight zone 001959"
+ },
  "works/artist-ed-montalvo": {
   "connection": "The Rod Serling Memorial Foundation profiled Ed Montalvo, an illustrator whose body of work is built around Twilight Zone episodes.",
   "tier": "core",
@@ -77506,6 +77530,114 @@
   "title": "Copyright claims over 'Sounds and Silences' and 'A Short Drink From a Certain Fountain'",
   "subcategory": "Other",
   "sort": "copyright claims over sounds and silences and a short drink from a certain fountain"
+ },
+ "works/cover-art-la-quatrieme-dimension-presses-de-la-cite-1985-raymond-hermange": {
+  "connection": "The cover art of a licensed edition of Serling’s book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #330220: La quatrième dimension (Presses de la Cité, 1985)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?330220",
+  "title": "Cover art: La quatrième dimension (Presses de la Cité, 1985) by Raymond Hermange",
+  "subcategory": "Artwork",
+  "sort": "cover art la quatrime dimension presses de la cit 001985 by raymond hermange"
+ },
+ "works/cover-art-les-meilleures-histoires-de-la-quatrieme-dimension-1986-raymond-hermange": {
+  "connection": "The cover art of a licensed edition of Serling’s book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #330227: Les meilleures histoires de la quatrième dimension (Presses de la Cité, 1986)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?330227",
+  "title": "Cover art: Les meilleures histoires de la quatrième dimension (Presses de la Cité, 1986) by Raymond Hermange",
+  "subcategory": "Artwork",
+  "sort": "cover art les meilleures histoires de la quatrime dimension presses de la cit 001986 by raymond hermange"
+ },
+ "works/cover-art-new-stories-from-the-twilight-zone-bantam-1965-robert-foster": {
+  "connection": "The cover art of a licensed edition of Serling’s book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #279148: New Stories from the Twilight Zone (Bantam Pathfinder, 1965)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?279148",
+  "title": "Cover art: New Stories from the Twilight Zone (Bantam Pathfinder, 1965) by Robert Foster",
+  "subcategory": "Artwork",
+  "sort": "cover art new stories from the twilight zone bantam pathfinder 001965 by robert foster"
+ },
+ "works/cover-art-night-gallery-bantam-1971-blossom": {
+  "connection": "The cover art of a licensed edition of Serling’s book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #28416: Rod Serling's Night Gallery (Bantam, 1971)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?28416",
+  "title": "Cover art: Rod Serling's Night Gallery (Bantam, 1971) by Blossom",
+  "subcategory": "Artwork",
+  "sort": "cover art rod serlings night gallery bantam 001971 by blossom"
+ },
+ "works/cover-art-nouvelles-histoires-de-la-quatrieme-dimension-1985-raymond-hermange": {
+  "connection": "The cover art of a licensed edition of Serling’s book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #330221: Nouvelles histoires de la quatrième dimension (Presses de la Cité, 1985)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?330221",
+  "title": "Cover art: Nouvelles histoires de la quatrième dimension (Presses de la Cité, 1985) by Raymond Hermange",
+  "subcategory": "Artwork",
+  "sort": "cover art nouvelles histoires de la quatrime dimension presses de la cit 001985 by raymond hermange"
+ },
+ "works/cover-art-rod-serlings-other-worlds-bantam-1978-bob-larkin": {
+  "connection": "The cover art of a licensed edition of a Serling book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #28417: Rod Serling's Other Worlds (Bantam, 1978)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?28417",
+  "title": "Cover art: Rod Serling's Other Worlds (Bantam, 1978) by Bob Larkin",
+  "subcategory": "Artwork",
+  "sort": "cover art rod serlings other worlds bantam 001978 by bob larkin"
+ },
+ "works/cover-art-rod-serlings-twilight-zone-wings-books-romas-kukalis": {
+  "connection": "The cover art of a licensed edition of Serling’s book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #654429: Rod Serling's Twilight Zone omnibus (Wings Books)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?654429",
+  "title": "Cover art: Rod Serling's Twilight Zone omnibus (Wings Books) by Romas Kukalis",
+  "subcategory": "Artwork",
+  "sort": "cover art rod serlings twilight zone omnibus wings books by romas kukalis"
+ },
+ "works/cover-art-twilight-zone-complete-stories-tv-books-1998-joe-gannon": {
+  "connection": "The cover art of a licensed edition of Serling’s book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #585176: The Twilight Zone Complete Stories (TV Books, 1998)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?585176",
+  "title": "Cover art: The Twilight Zone Complete Stories (TV Books, 1998) by Joe Gannon",
+  "subcategory": "Artwork",
+  "sort": "cover art the twilight zone complete stories tv books 001998 by joe gannon"
+ },
+ "works/cover-art-twilight-zone-revisited-grosset-1964-earl-mayan": {
+  "connection": "The cover art of a licensed edition of Serling’s book.",
+  "tier": "related",
+  "tier_reason": "Cover art of a book by or about the show.",
+  "recommendation": "include",
+  "reason": "Artist named by ISFDb from the book itself (credit or signature).",
+  "source_title": "ISFDb publication record #28420: Rod Serling's Twilight Zone Revisited (Grosset & Dunlap, 1964)",
+  "source_url": "https://www.isfdb.org/cgi-bin/pl.cgi?28420",
+  "title": "Cover art: Rod Serling's Twilight Zone Revisited (Grosset & Dunlap, 1964) by Earl E. Mayan",
+  "subcategory": "Artwork",
+  "sort": "cover art rod serlings twilight zone revisited grosset  dunlap 001964 by earl e mayan"
  },
  "works/ctva-twilight-zone-1959": {
   "connection": "An episode guide to the original series \"compiled by The Classic TV Archive\", with contributions credited to Rina Fox.",
@@ -79139,6 +79271,54 @@
   "subcategory": "Artwork",
   "sort": "william tuttles alien makeups will the real martian please stand up and hocuspocus and frisby"
  },
+ "works/makeup-effects-the-twilight-zone-2002": {
+  "connection": "The make-up effects of the 2002 series.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - The Twilight Zone (2002) full credits",
+  "source_url": "https://scifi-movies.com/en/credits/0003143/the-twilight-zone-2002/",
+  "title": "Make-up effects: The Twilight Zone (2002)",
+  "subcategory": "Artwork",
+  "sort": "makeup effects the twilight zone 002002"
+ },
+ "works/makeup-effects-twilight-zone-the-movie-1983": {
+  "connection": "The make-up effects of the 1983 film.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - Twilight Zone: The Movie (1983) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/",
+  "title": "Make-up effects: Twilight Zone: The Movie (1983)",
+  "subcategory": "Artwork",
+  "sort": "makeup effects twilight zone the movie 001983"
+ },
+ "works/makeup-night-gallery-bud-westmore": {
+  "connection": "The make-up of Night Gallery.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
+  "title": "Make-up: Night Gallery",
+  "subcategory": "Artwork",
+  "sort": "makeup night gallery"
+ },
+ "works/makeup-the-twilight-zone-1985": {
+  "connection": "The make-up of the 1985 series.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - The Twilight Zone (1985) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0000456/the-twilight-zone-1985/",
+  "title": "Make-up: The Twilight Zone (1985)",
+  "subcategory": "Artwork",
+  "sort": "makeup the twilight zone 001985"
+ },
  "works/manhattan-transfer-twilight-zone-twilight-tone": {
   "connection": "The vocal group's disco-jazz single opens with the Constant motif and a Serling-style narration before turning into an original song, becoming a hit in the US and UK in 1980 and the franchise's best-known charting cover.",
   "tier": "core",
@@ -79258,6 +79438,18 @@
   "title": "Richard Matheson's hand-annotated \"Once Upon a Time\" script and materials archive (Heritage lot 1990)",
   "subcategory": "Other",
   "sort": "richard mathesons handannotated once upon a time script and materials archive heritage lot 001990"
+ },
+ "works/matte-paintings-twilight-zone-the-movie-1983": {
+  "connection": "The matte paintings of the 1983 film.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - Twilight Zone: The Movie (1983) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/",
+  "title": "Matte paintings: Twilight Zone: The Movie (1983)",
+  "subcategory": "Artwork",
+  "sort": "matte paintings twilight zone the movie 001983"
  },
  "works/merl-saunders-grateful-dead-tz-soundtrack-digital": {
   "connection": "The Grateful Dead's 1985 Twilight Zone cue suites as an album.",
@@ -79511,6 +79703,18 @@
   "subcategory": "Artwork",
   "sort": "night cry magazine covers"
  },
+ "works/night-gallery-50th-anniversary-art-retrospective-2019": {
+  "connection": "An exhibition of the original Night Gallery paintings, with Tom Wright.",
+  "tier": "related",
+  "tier_reason": "About Night Gallery's art.",
+  "recommendation": "include",
+  "reason": "Reported by Time Out with venue, organizers and dates.",
+  "source_title": "Time Out Los Angeles - Rod Serling's Night Gallery: A 50th Anniversary Art Retrospective",
+  "source_url": "https://www.timeout.com/los-angeles/art/rod-serlings-night-gallery-a-50th-anniversary-art-retrospective",
+  "title": "Rod Serling's Night Gallery: A 50th Anniversary Art Retrospective (Altadena, 2019)",
+  "subcategory": "Artwork",
+  "sort": "rod serlings night gallery a 000050th anniversary art retrospective altadena 002019"
+ },
  "works/night-gallery-blu-ray-kino-imprint": {
   "connection": "Serling's follow-up anthology series, hosted and largely written by him.",
   "tier": "related",
@@ -79522,6 +79726,18 @@
   "title": "Rod Serling's Night Gallery on Blu-ray (Kino Lorber; Imprint box set)",
   "subcategory": "Other",
   "sort": "rod serlings night gallery on bluray kino lorber imprint box set"
+ },
+ "works/night-gallery-gallery-sculptures": {
+  "connection": "The sculptures made for the Night Gallery set.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Credited in a published crew list.",
+  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
+  "title": "Night Gallery gallery sculptures",
+  "subcategory": "Artwork",
+  "sort": "night gallery gallery sculptures"
  },
  "works/night-gallery-goldenberg-pilot-theme-1969": {
   "connection": "Music for Rod Serling's Night Gallery pilot.",
@@ -79547,6 +79763,66 @@
   "subcategory": "Soundtracks and theme releases",
   "sort": "night gallery theme gil mell seasons 000001000002"
  },
+ "works/night-gallery-painting-a-feast-of-blood-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"A Feast of Blood\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "TV Time Machine - The paintings of Night Gallery: interview with artist Tom Wright",
+  "source_url": "https://www.tvtimemachine.imdickenshesfenster.com/radio_show_wrightpics.htm",
+  "title": "Night Gallery painting: \"A Feast of Blood\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting a feast of blood"
+ },
+ "works/night-gallery-painting-brenda-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"Brenda\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "TV Time Machine - The paintings of Night Gallery: interview with artist Tom Wright",
+  "source_url": "https://www.tvtimemachine.imdickenshesfenster.com/radio_show_wrightpics.htm",
+  "title": "Night Gallery painting: \"Brenda\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting brenda"
+ },
+ "works/night-gallery-painting-certain-shadows-on-the-wall-1970": {
+  "connection": "The painting that introduced the Night Gallery segment \"Certain Shadows on the Wall\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"Certain Shadows on the Wall\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting certain shadows on the wall"
+ },
+ "works/night-gallery-painting-clean-kills-and-other-trophies-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"Clean Kills and Other Trophies\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"Clean Kills and Other Trophies\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting clean kills and other trophies"
+ },
+ "works/night-gallery-painting-death-on-a-barge-1973": {
+  "connection": "The painting that introduced the Night Gallery segment \"Death on a Barge\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "TV Time Machine - The paintings of Night Gallery: interview with artist Tom Wright",
+  "source_url": "https://www.tvtimemachine.imdickenshesfenster.com/radio_show_wrightpics.htm",
+  "title": "Night Gallery painting: \"Death on a Barge\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting death on a barge"
+ },
  "works/night-gallery-painting-eyes-joan-crawford-portrait-1969": {
   "connection": "Made for the 1969 Night Gallery pilot written by Rod Serling.",
   "tier": "related",
@@ -79558,6 +79834,42 @@
   "title": "Night Gallery pilot portrait for \"Eyes\" (Joan Crawford)",
   "subcategory": "Artwork",
   "sort": "night gallery pilot portrait for eyes joan crawford"
+ },
+ "works/night-gallery-painting-finnegans-flight-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"Finnegan's Flight\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "TV Time Machine - The paintings of Night Gallery: interview with artist Tom Wright",
+  "source_url": "https://www.tvtimemachine.imdickenshesfenster.com/radio_show_wrightpics.htm",
+  "title": "Night Gallery painting: \"Finnegan's Flight\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting finnegans flight"
+ },
+ "works/night-gallery-painting-ill-never-leave-you-ever-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"I'll Never Leave You – Ever\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "PopMatters - Rod Serling and His Evil Art (Bill Gibron, 2008)",
+  "source_url": "https://popmatters.com/rod-serling-and-his-evil-art-2496157061.html",
+  "title": "Night Gallery painting: \"I'll Never Leave You – Ever\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting ill never leave you  ever"
+ },
+ "works/night-gallery-painting-lone-survivor-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"Lone Survivor\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"Lone Survivor\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting lone survivor"
  },
  "works/night-gallery-painting-make-me-laugh-1971": {
   "connection": "Painting for a Night Gallery segment introduced by Rod Serling.",
@@ -79571,6 +79883,42 @@
   "subcategory": "Artwork",
   "sort": "night gallery painting make me laugh clown tom wright"
  },
+ "works/night-gallery-painting-midnight-never-ends-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"Midnight Never Ends\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "TV Time Machine - The paintings of Night Gallery: interview with artist Tom Wright",
+  "source_url": "https://www.tvtimemachine.imdickenshesfenster.com/radio_show_wrightpics.htm",
+  "title": "Night Gallery painting: \"Midnight Never Ends\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting midnight never ends"
+ },
+ "works/night-gallery-painting-miss-lovecraft-sent-me-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"Miss Lovecraft Sent Me\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"Miss Lovecraft Sent Me\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting miss lovecraft sent me"
+ },
+ "works/night-gallery-painting-pamelas-voice-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"Pamela's Voice\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"Pamela's Voice\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting pamelas voice"
+ },
  "works/night-gallery-painting-pickmans-model-1971": {
   "connection": "Gallery painting for a Night Gallery segment hosted by Rod Serling.",
   "tier": "related",
@@ -79582,6 +79930,42 @@
   "title": "Night Gallery painting: \"Pickman's Model\"",
   "subcategory": "Artwork",
   "sort": "night gallery painting pickmans model"
+ },
+ "works/night-gallery-painting-rare-objects-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"Rare Objects\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "PopMatters - Rod Serling and His Evil Art (Bill Gibron, 2008)",
+  "source_url": "https://popmatters.com/rod-serling-and-his-evil-art-2496157061.html",
+  "title": "Night Gallery painting: \"Rare Objects\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting rare objects"
+ },
+ "works/night-gallery-painting-room-with-a-view-1970": {
+  "connection": "The painting that introduced the Night Gallery segment \"Room with a View\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"Room with a View\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting room with a view"
+ },
+ "works/night-gallery-painting-the-boy-who-predicted-earthquakes-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Boy Who Predicted Earthquakes\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The Boy Who Predicted Earthquakes\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the boy who predicted earthquakes"
  },
  "works/night-gallery-painting-the-caterpillar-1972": {
   "connection": "Painting for a Night Gallery segment hosted by Rod Serling.",
@@ -79607,6 +79991,30 @@
   "subcategory": "Artwork",
   "sort": "night gallery pilot painting for the cemetery"
  },
+ "works/night-gallery-painting-the-dead-man-1970": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Dead Man\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The Dead Man\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the dead man"
+ },
+ "works/night-gallery-painting-the-doll-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Doll\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The Doll\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the doll"
+ },
  "works/night-gallery-painting-the-escape-route-1969": {
   "connection": "Painting from the 1969 Night Gallery pilot written by Rod Serling; the segment's plot turns on paintings in a gallery.",
   "tier": "related",
@@ -79618,6 +80026,138 @@
   "title": "Night Gallery pilot painting for \"The Escape Route\" (Jaroslav Gebr)",
   "subcategory": "Artwork",
   "sort": "night gallery pilot painting for the escape route jaroslav gebr"
+ },
+ "works/night-gallery-painting-the-girl-with-the-hungry-eyes-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Girl with the Hungry Eyes\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Black Gate - Rod Serling's Night Gallery: The Art of Darkness (review)",
+  "source_url": "https://www.blackgate.com/?p=474382",
+  "title": "Night Gallery painting: \"The Girl with the Hungry Eyes\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the girl with the hungry eyes"
+ },
+ "works/night-gallery-painting-the-hand-of-borgus-weems-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Hand of Borgus Weems\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The Hand of Borgus Weems\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the hand of borgus weems"
+ },
+ "works/night-gallery-painting-the-house-1970": {
+  "connection": "The painting that introduced the Night Gallery segment \"The House\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The House\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the house"
+ },
+ "works/night-gallery-painting-the-housekeeper-1970": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Housekeeper\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The Housekeeper\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the housekeeper"
+ },
+ "works/night-gallery-painting-the-last-laurel-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Last Laurel\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The Last Laurel\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the last laurel"
+ },
+ "works/night-gallery-painting-the-late-mr-peddington-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Late Mr. Peddington\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "TV Time Machine - The paintings of Night Gallery: interview with artist Tom Wright",
+  "source_url": "https://www.tvtimemachine.imdickenshesfenster.com/radio_show_wrightpics.htm",
+  "title": "Night Gallery painting: \"The Late Mr. Peddington\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the late mr peddington"
+ },
+ "works/night-gallery-painting-the-little-black-bag-1970": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Little Black Bag\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The Little Black Bag\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the little black bag"
+ },
+ "works/night-gallery-painting-the-nature-of-the-enemy-1970": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Nature of the Enemy\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"The Nature of the Enemy\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the nature of the enemy"
+ },
+ "works/night-gallery-painting-the-sin-eater-1972": {
+  "connection": "A Night Gallery painting by Tom Wright, probably for \"The Sins of the Fathers\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Named and credited in the source; the segment link is labelled as an inference.",
+  "source_title": "PopMatters - Rod Serling and His Evil Art (Bill Gibron, 2008)",
+  "source_url": "https://popmatters.com/rod-serling-and-his-evil-art-2496157061.html",
+  "title": "Night Gallery painting: \"The Sin Eater\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the sin eater"
+ },
+ "works/night-gallery-painting-theyre-tearing-down-tim-rileys-bar-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"They're Tearing Down Tim Riley's Bar\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery painting: \"They're Tearing Down Tim Riley's Bar\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting theyre tearing down tim rileys bar"
+ },
+ "works/night-gallery-painting-witches-feast-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"Witches' Feast\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Black Gate - Rod Serling's Night Gallery: The Art of Darkness (review)",
+  "source_url": "https://www.blackgate.com/?p=474382",
+  "title": "Night Gallery painting: \"Witches' Feast\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting witches feast"
  },
  "works/night-gallery-painting-you-cant-get-help-like-that-anymore-1972": {
   "connection": "Painting introduced on camera by Rod Serling for a Night Gallery segment he wrote (aired Feb. 23, 1972).",
@@ -79679,14 +80219,134 @@
   "subcategory": "Premieres",
   "sort": "night gallery premieres as a series 001970"
  },
+ "works/night-gallery-syndication-painting-can-a-dead-man-strike-from-the-grave": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"Can a Dead Man Strike from the Grave?\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting can a dead man strike from the grave"
+ },
+ "works/night-gallery-syndication-painting-end-credits": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"End Credits\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting end credits"
+ },
+ "works/night-gallery-syndication-painting-five-widows-weeping": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"Five Widows Weeping\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting five widows weeping"
+ },
+ "works/night-gallery-syndication-painting-gallows-in-the-wind": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"Gallows in the Wind\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting gallows in the wind"
+ },
+ "works/night-gallery-syndication-painting-i-did-not-mean-to-slay-thee": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"I Did Not Mean to Slay Thee\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting i did not mean to slay thee"
+ },
+ "works/night-gallery-syndication-painting-lady-lady-take-my-life": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"Lady, Lady, Take My Life\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting lady lady take my life"
+ },
+ "works/night-gallery-syndication-painting-the-house-that-cried-murder": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"The House That Cried Murder\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting the house that cried murder"
+ },
+ "works/night-gallery-syndication-painting-the-man-who-died-at-three-and-nine": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"The Man Who Died at Three and Nine\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting the man who died at three and nine"
+ },
+ "works/night-gallery-syndication-painting-the-shadow-in-the-well": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"The Shadow in the Well\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting the shadow in the well"
+ },
+ "works/night-gallery-syndication-painting-through-a-flame-darkly": {
+  "connection": "A painting made for Night Gallery's syndicated version, which added The Sixth Sense episodes with new Serling introductions.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
+  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
+  "source_url": "https://www.nightgallery.net/the-paintings",
+  "title": "Night Gallery syndication painting: \"Through a Flame Darkly\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery syndication painting through a flame darkly"
+ },
  "works/night-gallery-title-sequence-1970-1972": {
   "connection": "Title design for Rod Serling's Night Gallery, the anthology that followed The Twilight Zone.",
   "tier": "related",
   "tier_reason": "Tied to Rod Serling, Night Gallery or the show's makers.",
   "recommendation": "include",
   "reason": "Pairs with the Twilight Zone title sequences already on the site.",
-  "source_title": "Reflections on Film and Television - Outre Intro: Rod Serling's Night Gallery",
-  "source_url": "https://reflectionsonfilmandtelevision.blogspot.com/2014/10/outre-intro-rod-serlings-night-gallery.html",
+  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
   "title": "Night Gallery opening title sequence (seasons 1-2)",
   "subcategory": "Artwork",
   "sort": "night gallery opening title sequence seasons 000001000002"
@@ -80218,6 +80878,54 @@
   "title": "Producers Guild of America Award – Best Produced Series / Producer (1960), Buck Houghton",
   "subcategory": "Honors and awards",
   "sort": "producers guild of america award  best produced series  producer 001960 buck houghton"
+ },
+ "works/production-design-the-twilight-zone-1985": {
+  "connection": "The production design of the 1985 series.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - The Twilight Zone (1985) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0000456/the-twilight-zone-1985/",
+  "title": "Production design: The Twilight Zone (1985)",
+  "subcategory": "Artwork",
+  "sort": "production design the twilight zone 001985"
+ },
+ "works/production-design-the-twilight-zone-2002": {
+  "connection": "The production design of the 2002 series.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - The Twilight Zone (2002) full credits",
+  "source_url": "https://scifi-movies.com/en/credits/0003143/the-twilight-zone-2002/",
+  "title": "Production design: The Twilight Zone (2002)",
+  "subcategory": "Artwork",
+  "sort": "production design the twilight zone 002002"
+ },
+ "works/production-design-the-twilight-zone-2019": {
+  "connection": "The production design of the 2019 series.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "TVMaze - The Twilight Zone (2019) crew",
+  "source_url": "https://www.tvmaze.com/shows/33153/the-twilight-zone/crew",
+  "title": "Production design: The Twilight Zone (2019)",
+  "subcategory": "Artwork",
+  "sort": "production design the twilight zone 002019"
+ },
+ "works/production-design-twilight-zone-the-movie-1983": {
+  "connection": "The production design of the 1983 film.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - Twilight Zone: The Movie (1983) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/",
+  "title": "Production design: Twilight Zone: The Movie (1983)",
+  "subcategory": "Artwork",
+  "sort": "production design twilight zone the movie 001983"
  },
  "works/pseudonymous-credits-on-twilight-zone-the-movie": {
   "connection": "Melissa Mathison, screenwriter of E.T., co-wrote the 'Kick the Can' segment under the pen name 'Josh Rogan'.",
@@ -82727,6 +83435,18 @@
   "subcategory": "Artwork",
   "sort": "twilight zone 001985 main title sequence"
  },
+ "works/title-sequence-2002-victor-scalise": {
+  "connection": "The title design of the 2002 series.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - The Twilight Zone (2002) full credits",
+  "source_url": "https://scifi-movies.com/en/credits/0003143/the-twilight-zone-2002/",
+  "title": "The Twilight Zone (2002) opening title sequence",
+  "subcategory": "Artwork",
+  "sort": "twilight zone 002002 opening title sequence"
+ },
  "works/title-sequence-2019-methodmade": {
   "connection": "Main title of the 2019 Jordan Peele revival.",
   "tier": "core",
@@ -82738,6 +83458,18 @@
   "title": "The Twilight Zone (2019) main title sequence",
   "subcategory": "Artwork",
   "sort": "twilight zone 002019 main title sequence"
+ },
+ "works/title-sequence-twilight-zone-the-movie-1983": {
+  "connection": "The title design of the 1983 film.",
+  "tier": "core",
+  "tier_reason": "Made for the franchise itself.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - Twilight Zone: The Movie (1983) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/",
+  "title": "Twilight Zone: The Movie (1983) titles",
+  "subcategory": "Artwork",
+  "sort": "twilight zone the movie 001983 titles"
  },
  "works/tmdb-twilight-zone-1959": {
   "connection": "Community database entry with episode metadata and current streaming providers for the original series.",
@@ -84221,8 +84953,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "USPS: \"Early TV Memories\" Stamps Commemorate Golden Age of Television (national release)",
-  "source_url": "https://about.usps.com/news/national-releases/2009/pr09_070.htm",
+  "source_title": "USPS Postal Bulletin 22262 - Stamp Announcement 09-39, Early TV Memories (design credits)",
+  "source_url": "https://about.usps.com/postal-bulletin/2009/pb22262/html/info1_011.htm",
   "title": "USPS Early TV Memories – The Twilight Zone stamp",
   "subcategory": "Events and honors",
   "sort": "usps early tv memories  the twilight zone stamp"
