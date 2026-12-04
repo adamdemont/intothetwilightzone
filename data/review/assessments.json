@@ -50880,7 +50880,7 @@
   "sort": "cesare danova"
  },
  "people/charles-aidman": {
-  "connection": "Charles Aidman acted in 2 episodes of the 1959 series (“And When the Sky Was Opened” and “Little Girl Lost”); narrated 80 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”).",
+  "connection": "Charles Aidman acted in 2 episodes of the 1959 series (“And When the Sky Was Opened” and “Little Girl Lost”); narrated 80 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -53604,7 +53604,7 @@
   "sort": "elsa lanchester"
  },
  "people/emily-c-chang": {
-  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
+  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -63972,7 +63972,7 @@
   "sort": "paul le mat"
  },
  "people/paul-lynch": {
-  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “A Message from Charity” and “Examination Day”).",
+  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “Examination Day” and “A Message from Charity”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -66660,7 +66660,7 @@
   "sort": "sandy martin"
  },
  "people/sara-amini": {
-  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
+  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -69168,7 +69168,7 @@
   "sort": "werner klemperer"
  },
  "people/wes-craven": {
-  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
+  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -76403,6 +76403,30 @@
   "subcategory": "Other",
   "sort": "untilled serling rod serlings attempts to dramatize the emmett till story tony albarella and amy boyle johnston 002008"
  },
+ "works/albarella-rod-serlings-the-loner-2006": {
+  "connection": "Tony Albarella discussed The Loner, Serling's short-lived Western series starring Lloyd Bridges, at Ithaca College's first Rod Serling Conference.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Ithaca College Intercom: Reminder: Serling Conference This Weekend (2006-04-18)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/2006041814035292.html",
+  "title": "\"Rod Serling's The Loner\" (Tony Albarella, Rod Serling Conference, 2006)",
+  "subcategory": "Other",
+  "sort": "rod serlings the loner tony albarella rod serling conference 002006"
+ },
+ "works/albarella-war-and-remembrance-2009": {
+  "connection": "A talk by Tony Albarella at Ithaca College's 2009 conference \"Celebrating 50 Years of The Twilight Zone\", on how war shaped Serling's life and work.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference Events Open to the Campus Community (2009-09-21)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20090921133221113.html",
+  "title": "\"War and Remembrance: Examining the Impact of War on Rod Serling's Life and Work\" (Tony Albarella, 2009)",
+  "subcategory": "Other",
+  "sort": "war and remembrance examining the impact of war on rod serlings life and work tony albarella 002009"
+ },
  "works/american-legends-life-of-rod-serling-audiobook": {
   "connection": "A short biographical audiobook on Rod Serling from Charles River Editors' American Legends line, narrated by Kenneth Ray; the text dates from 2016 and the audio from 2017.",
   "tier": "related",
@@ -77855,6 +77879,18 @@
   "subcategory": "Artwork",
   "sort": "dell four color 001173 the twilight zone 001960 cover"
  },
+ "works/depasquale-from-serling-to-simpson-2009": {
+  "connection": "A talk by Diana DePasquale at Ithaca College's 2009 conference \"Celebrating 50 Years of The Twilight Zone\".",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference Events Open to the Campus Community (2009-09-21)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20090921133221113.html",
+  "title": "\"From Serling to Simpson\" (Diana DePasquale, 2009)",
+  "subcategory": "Other",
+  "sort": "from serling to simpson diana depasquale 002009"
+ },
  "works/directors-guild-of-america-award-1960-outstanding-directorial-achievement-in-television-jo": {
   "connection": "John Brahm won the Directors Guild of America Award for Outstanding Directorial Achievement in Television in 1960 for the original series.",
   "tier": "related",
@@ -79234,6 +79270,18 @@
   "title": "The Twilight Zone (2019) Season 1 key art",
   "subcategory": "Artwork",
   "sort": "twilight zone 002019 season 000001 key art"
+ },
+ "works/kneece-adapting-the-twilight-zone-to-graphic-novel-2009": {
+  "connection": "A talk by Mark Kneece at Ithaca College's 2009 conference \"Celebrating 50 Years of The Twilight Zone\", on adapting the series as graphic novels.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference Events Open to the Campus Community (2009-09-21)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20090921133221113.html",
+  "title": "\"Adapting The Twilight Zone to Graphic Novel\" (Mark Kneece, 2009)",
+  "subcategory": "Other",
+  "sort": "adapting the twilight zone to graphic novel mark kneece 002009"
  },
  "works/ktla-july-4-marathon": {
   "connection": "A long-running holiday marathon.",
@@ -81035,6 +81083,18 @@
   "subcategory": "Artwork",
   "sort": "twilight zone the movie italian release posters"
  },
+ "works/prime-stinton-czuprynski-surviving-the-twilight-zone-2009": {
+  "connection": "A talk by Samuel B. Prime and Dave Stinton-Czuprynski at Ithaca College's 2009 conference \"Celebrating 50 Years of The Twilight Zone\".",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference Events Open to the Campus Community (2009-09-21)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20090921133221113.html",
+  "title": "\"Surviving The Twilight Zone: An Alternate Reality with Alternate Rules\" (Samuel B. Prime and Dave Stinton-Czuprynski, 2009)",
+  "subcategory": "Other",
+  "sort": "surviving the twilight zone an alternate reality with alternate rules samuel b prime and dave stintonczuprynski 002009"
+ },
  "works/prime-video-twilight-zone-classic": {
   "connection": "Streaming page for the original series; press coverage in 2025 notes it is also on Paramount+ and Pluto TV.",
   "tier": "core",
@@ -81298,6 +81358,18 @@
   "title": "r/TwilightZone",
   "subcategory": "Fan communities",
   "sort": "rtwilightzone"
+ },
+ "works/rees-divining-rod-2009": {
+  "connection": "A talk by Richard Rees at Ithaca College's 2009 conference \"Celebrating 50 Years of The Twilight Zone\".",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference Events Open to the Campus Community (2009-09-21)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20090921133221113.html",
+  "title": "\"Divining Rod: Illumination and the Twilight Zone Experience\" (Richard Rees, 2009)",
+  "subcategory": "Other",
+  "sort": "divining rod illumination and the twilight zone experience richard rees 002009"
  },
  "works/requiem-for-a-heavyweight-airs-1956": {
   "connection": "A dated milestone in the life of Rod Serling, who created, hosted and largely wrote The Twilight Zone.",
@@ -82822,6 +82894,174 @@
   "title": "SerlingFest 2026",
   "subcategory": "Anniversaries and festivals",
   "sort": "serlingfest 002026"
+ },
+ "works/serlingfest-2026-a-decade-of-serlingfest-panel": {
+  "connection": "A closing panel marking ten years of SerlingFest, moderated by Mark Dawidziak, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "\"A Decade of SerlingFest: Why Does Rod Serling Matter?\" (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "decade of serlingfest why does rod serling matter serlingfest 002026"
+ },
+ "works/serlingfest-2026-anne-and-jeff-serling": {
+  "connection": "A session with Serling's daughter Anne Serling and Jeff Serling, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "Anne and Jeff Serling (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "anne and jeff serling serlingfest 002026"
+ },
+ "works/serlingfest-2026-bill-mumy-alumni-interview": {
+  "connection": "An interview and audience Q&A with Twilight Zone actor Bill Mumy, conducted by Mark Olshaker, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "Bill Mumy, Twilight Zone alumni interview and Q&A (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "bill mumy twilight zone alumni interview and qa serlingfest 002026"
+ },
+ "works/serlingfest-2026-celebrating-richard-matheson-at-100": {
+  "connection": "A panel with Frank Spotnitz and David Bianculli, moderated by Mark Dawidziak, on the centenary of Twilight Zone writer Richard Matheson, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "\"Celebrating Richard Matheson @ 100\" (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "celebrating richard matheson  000100 serlingfest 002026"
+ },
+ "works/serlingfest-2026-chris-alexander": {
+  "connection": "A session with filmmaker and author Chris Alexander, moderated by Jeff Serling, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "Chris Alexander, filmmaker and author (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "chris alexander filmmaker and author serlingfest 002026"
+ },
+ "works/serlingfest-2026-dougherty-keynote": {
+  "connection": "The opening keynote of SerlingFest 2026 in Binghamton, given by Joe Dougherty with Nick Parisi as moderator, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "Keynote address (Joe Dougherty, SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "keynote address joe dougherty serlingfest 002026"
+ },
+ "works/serlingfest-2026-jodi-serling-presentation": {
+  "connection": "A presentation by Jodi Serling, moderated by Tony Albarella, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "Jodi Serling presentation (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "jodi serling presentation serlingfest 002026"
+ },
+ "works/serlingfest-2026-marc-zicree": {
+  "connection": "A virtual session with Marc Zicree, author of The Twilight Zone Companion, moderated by Nick Parisi, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "Marc Scott Zicree (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "marc scott zicree serlingfest 002026"
+ },
+ "works/serlingfest-2026-mary-badham-alumni-interview": {
+  "connection": "An interview and audience Q&A with Twilight Zone actor Mary Badham, conducted by Tony Albarella, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "Mary Badham, Twilight Zone alumni interview and Q&A (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "mary badham twilight zone alumni interview and qa serlingfest 002026"
+ },
+ "works/serlingfest-2026-richard-matheson-centennial-rc-matheson": {
+  "connection": "A virtual session on Twilight Zone writer Richard Matheson's centenary with RC Matheson and Chris Beumont (the schedule's spelling), moderated by Mark Olshaker, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "\"Richard Matheson Centennial\" (RC Matheson, SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "richard matheson centennial rc matheson serlingfest 002026"
+ },
+ "works/serlingfest-2026-rod-serling-and-jewish-faith": {
+  "connection": "A session on Serling and Jewish faith, moderated by Gail Flug, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "\"Rod Serling & Jewish Faith\" (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "rod serling  jewish faith serlingfest 002026"
+ },
+ "works/serlingfest-2026-rod-serling-archivists": {
+  "connection": "A panel, in person and online, of archivists who hold Serling collections around the United States, moderated by Amy Boyle Johnston, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "\"The Rod Serling Archivists from across the United States\" (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "rod serling archivists from across the united states serlingfest 002026"
+ },
+ "works/serlingfest-2026-serling-documentary-conversation": {
+  "connection": "A conversation about the documentary \"Serling\" with filmmaker Jonah Tulis (spelled Tullis on the schedule), moderated by Paul Gallagher, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "\"SERLING\" documentary conversation (Jonah Tulis, SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "serling documentary conversation jonah tulis serlingfest 002026"
+ },
+ "works/serlingfest-2026-tom-elliott-twilight-zone-podcast": {
+  "connection": "A session with Tom Elliott of The Twilight Zone Podcast, moderated by Paul Gallagher, listed on the Rod Serling Memorial Foundation's published SerlingFest 2026 schedule.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2026 schedule (PDF, May 2026)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2026/05/SF2026-Schedule.pdf",
+  "title": "Tom Elliott, The Twilight Zone Podcast (SerlingFest 2026)",
+  "subcategory": "Other",
+  "sort": "tom elliott the twilight zone podcast serlingfest 002026"
  },
  "works/serlings-advertiser-pitch-film-for-the-twilight-zone-pitches": {
   "connection": "Before the premiere, Serling made on-camera presentations selling the series to advertisers, calling it a 'product'.",
@@ -85450,6 +85690,18 @@
   "title": "Rod Serling Papers, Wisconsin Center for Film and Theater Research",
   "subcategory": "Links and resources",
   "sort": "rod serling papers wisconsin center for film and theater research"
+ },
+ "works/webb-serlings-planet-of-the-apes-2006": {
+  "connection": "Gordon Webb, assistant professor of television-radio at Ithaca College, examined how Serling's screenplay for Planet of the Apes evolved, at the college's first Rod Serling Conference.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Ithaca College Intercom: Reminder: Serling Conference This Weekend (2006-04-18)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/2006041814035292.html",
+  "title": "\"Serling's Planet of the Apes\" (Gordon Webb, Rod Serling Conference, 2006)",
+  "subcategory": "Other",
+  "sort": "serlings planet of the apes gordon webb rod serling conference 002006"
  },
  "works/westport-library-schumer-conversations-2024": {
   "connection": "Two evening conversations in the Westport Library's Serling centennial symposium: Arlen Schumer with Nick Parisi about Parisi's books on Serling (September 27, 2024) and with Mark Dawidziak about his book Everything I Need to Know I Learned in the Twilight Zone (September 28).",
