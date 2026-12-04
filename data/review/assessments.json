@@ -107,6 +107,18 @@
   "subcategory": "Archives and collections",
   "sort": "rod serling papers 001945001969 collection 001035"
  },
+ "archives/san-francisco-state-university-television-scripts-collection": {
+  "connection": "A collection of American television scripts whose online guide lists twenty Rod Serling scripts.",
+  "tier": "core",
+  "tier_reason": "Holds Twilight Zone scripts, papers or recordings.",
+  "recommendation": "include",
+  "reason": "Tells researchers where the primary sources are; low effort, high value.",
+  "source_title": "Online Archive of California: Guide to the San Francisco State University Television Scripts Collection (full text)",
+  "source_url": "https://oac.cdlib.org/findaid/ark:/13030/c86h4qq5/entire_text/",
+  "title": "San Francisco State University Television Scripts Collection",
+  "subcategory": "Archives and collections",
+  "sort": "san francisco state university television scripts collection"
+ },
  "archives/television-scripts-collection-beinecke-ycal-mss-383": {
   "connection": "Scripts collected by David Davidson (1908-1985), among them seven by Rod Serling from CBS Productions, 1957 to 1959.",
   "tier": "core",
@@ -3516,13 +3528,13 @@
   "sort": "academy"
  },
  "books/the-art-of-george-wilson": {
-  "connection": "Monograph on the painter of Gold Key's Twilight Zone comic covers; its 200+ covers include ones scanned from The Twilight Zone.",
+  "connection": "A 288-page hardcover monograph, written by Anthony Taylor and edited by Daniel Herman, on George Wilson, the painter of Dell and Gold Key comic covers; its more than 300 examples of his cover art include The Twilight Zone.",
   "tier": "tangential",
   "tier_reason": "Only touches the show: a mention, homage, parody, borrowed title, genre cousin or unconfirmed resemblance.",
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
-  "source_title": "PREVIEWSworld: Art of George Wilson HC (JAN251713)",
-  "source_url": "https://previewsworld.com/Catalog/JAN251713",
+  "source_title": "downthetubes.net: New book, The Art of George Wilson, out now from Hermes Press",
+  "source_url": "https://downthetubes.net/new-book-the-art-of-george-wilson-out-now-from-hermes-press/",
   "title": "The Art of George Wilson",
   "subcategory": "Other books",
   "sort": "art of george wilson"
@@ -5838,7 +5850,7 @@
   "recommendation": "maybe",
   "reason": "A light, sourced tie: worth keeping if you want the site to map the show's wider footprint.",
   "source_title": "Twilight Zone Museum: Books On Twilight Zone or By Twilight Zone-linked People",
-  "source_url": "https://twilightzonemuseum.com/media/books/index.php",
+  "source_url": "https://web.archive.org/web/20240729225824/https://twilightzonemuseum.com/media/books/index.php",
   "title": "Warm Up the Snake",
   "subcategory": "Biography and memoir",
   "sort": "warm up the snake"
@@ -32031,10 +32043,10 @@
   "connection": "Obituary of George Clayton Johnson, who died on Christmas Day 2015: how Serling paid him $500 for the story that became \"The Four of Us Are Dying\", and the seven episodes he wrote or co-wrote, from \"A Game of Pool\" to \"Kick the Can\".",
   "tier": "related",
   "tier_reason": "Writing by or about Rod Serling.",
-  "recommendation": "include",
-  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "AOL: the article page",
-  "source_url": "https://www.aol.com/article/2015/12/26/george-clayton-johnson-twilight-zone-and-star-trek-writer/21288301/",
+  "recommendation": "maybe",
+  "reason": "Related to the show, but nothing beyond the original spreadsheet backs it up yet.",
+  "source_title": "",
+  "source_url": "",
   "title": "George Clayton Johnson, 'Twilight Zone' and 'Star Trek' Writer, Dies at 86",
   "subcategory": "Articles",
   "sort": "george clayton johnson twilight zone and star trek writer dies at 000086"
@@ -36351,10 +36363,10 @@
   "connection": "A preview of SerlingFest 2024 in Binghamton (13 to 15 September) and the new statue in Recreation Park, the park behind \"Walking Distance\", which shows Serling before a half-open door.",
   "tier": "related",
   "tier_reason": "Writing by or about Rod Serling.",
-  "recommendation": "include",
-  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "Ithaca Journal (via AOL): the article page",
-  "source_url": "https://www.aol.com/visit-real-life-twilight-zone-090257427.html",
+  "recommendation": "maybe",
+  "reason": "Related to the show, but nothing beyond the original spreadsheet backs it up yet.",
+  "source_title": "",
+  "source_url": "",
   "title": "Visit some real-life 'Twilight Zone' inspiration to celebrate Rod Serling's 100th birthday",
   "subcategory": "Articles",
   "sort": "visit some reallife twilight zone inspiration to celebrate rod serlings 000100th birthday"
@@ -50148,7 +50160,7 @@
   "sort": "brad davis"
  },
  "people/brad-turner": {
-  "connection": "Brad Turner directed 1 episode of the 1985 series (“Acts of Terror”); directed 4 episodes of the 2002 series (including “Azoth the Avenger Is a Friend of Mine” and “The Pool Guy”).",
+  "connection": "Brad Turner directed 1 episode of the 1985 series (“Acts of Terror”); directed 4 episodes of the 2002 series (including “The Pool Guy” and “Azoth the Avenger Is a Friend of Mine”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -53592,7 +53604,7 @@
   "sort": "elsa lanchester"
  },
  "people/emily-c-chang": {
-  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
+  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -53928,7 +53940,7 @@
   "sort": "fielder cook"
  },
  "people/forest-whitaker": {
-  "connection": "Forest Whitaker narrated 43 episodes of the 2002 series (including “One Night at Mercy” and “Evergreen”).",
+  "connection": "Forest Whitaker narrated 43 episodes of the 2002 series (including “Evergreen” and “One Night at Mercy”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -57228,7 +57240,7 @@
   "sort": "jean carson"
  },
  "people/jean-de-segonzac": {
-  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Cradle of Darkness” and “Night Route”).",
+  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Night Route” and “Cradle of Darkness”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -66648,7 +66660,7 @@
   "sort": "sandy martin"
  },
  "people/sara-amini": {
-  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
+  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -69156,7 +69168,7 @@
   "sort": "werner klemperer"
  },
  "people/wes-craven": {
-  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
+  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",

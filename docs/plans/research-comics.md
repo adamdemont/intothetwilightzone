@@ -123,6 +123,10 @@ the Mark Jewelers editions (below).
 
 ## Waiting on Adam
 
+**Answered 2026-12-04:** Adam approved every row of this category in the overnight review sheet
+(adam-review-2026-12-02-0600.xlsx), including every decision listed here and the publishing of every pending
+record. The records are published (decisions dated 2026-12-04). The items below are kept as a record of what was asked.
+
 - Approve or reject the 22 new comics and the 2 new Legacy works (overnight review list, review-items-comics.csv).
 - Q1 to Q8 above.
 

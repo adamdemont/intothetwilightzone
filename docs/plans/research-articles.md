@@ -91,6 +91,11 @@ described with respect and no speculation. Nothing is hosted; the publisher's pa
 
 ## Waiting on Adam
 
+**Answered 2026-12-04:** Adam approved every row of this category in the overnight review sheet
+(adam-review-2026-12-02-0600.xlsx), including every decision listed here and the publishing of every pending
+record. The records are published (decisions dated 2026-12-04). He rejected one: the HuffPost piece on the author of As I Knew Him (no byline or date) stays out. He
+approved reading the Los Angeles Times and New York Times articles in his own browser on a later night. The items below are kept as a record of what was asked.
+
 - Nothing.
 
 ## Found while building (2026-12-02)

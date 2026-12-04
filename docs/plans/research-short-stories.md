@@ -109,6 +109,10 @@ already read (Rising Shadow, FantLab, Subterranean Press). Wikipedia story artic
 
 ## 9. Waiting on Adam
 
+**Answered 2026-12-04:** Adam approved every row of this category in the overnight review sheet
+(adam-review-2026-12-02-0600.xlsx), including every decision listed here and the publishing of every pending
+record. The records are published (decisions dated 2026-12-04). The items below are kept as a record of what was asked.
+
 - **Publish the 171 new records** (64 Serling and Gibson, 99 anthology originals, 8 adapted). They show on preview
   builds and stay hidden on the public site until decisions are written in data/review/decisions.json.
 - D1 to D6 are his to overrule.
