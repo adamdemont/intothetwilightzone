@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-04 — Lectures: Ithaca and Bundy conference talks
+
+Visitors can now:
+- Find the talks given at Ithaca College's Serling conferences of 2008 and 2011 (Bill D'Elia's 2011 keynote, papers on
+  "Five Characters in Search of an Exit" and Night Gallery's "Lone Survivor", and the 2008 talk on Serling's Emmett Till
+  scripts) and the five talks of the Bundy Museum's 2023 Rod Serling Legacy Conference.
+- See the 2008 conference on Events, and the right dates for the 2011 one (September 9-10).
+
+Known not to work yet:
+- The 2013 Ithaca conference programme could not be read; its talks are not listed.
 ## 2026-12-04 — Artwork, third pass: more Night Gallery paintings, the 1972 art prints, the gallery sculptures
 
 Visitors can now:

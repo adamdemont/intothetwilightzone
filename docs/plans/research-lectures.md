@@ -105,6 +105,13 @@ Center for Mark Twain Studies' recording), Serling at the University at Buffalo 
 Tulis's SerlingFest 2025 talks, the foundation's 50th-anniversary tribute (2025) and Anne Serling's 2013 library
 reading.
 
+## 9b. Third round (2026-12-04, same window)
+
+Ithaca College's own announcements gave the 2008 conference ("The Life and Legacy of Rod Serling", new event record)
+and its Emmett Till talk, and the 2011 conference's dates (corrected from "October, not verified" to September 9-10),
+keynote (Bill D'Elia) and two titled papers. The Bundy Museum's schedule gave five talks at its 2023 Rod Serling
+Legacy Conference. The 2013 conference's programme could not be read (the fan forum that holds it refused the reader).
+
 ## 10. Waiting on Adam
 
 - The review rows are in /mnt/project-files/window-2026-12-04/review-items-lectures.csv for the window's workbook.
