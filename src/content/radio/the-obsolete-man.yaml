@@ -9,6 +9,21 @@ original_writer: Rod Serling
 adapted_by: Dennis Etchison
 voiced_by:
 - Jason Alexander
+- Christian Stolte
+- Joe Forbrich
+- Meg Thalken
+- Rick Plastina
+- Rob Riley
+- Lynn Foley
+- Carl Amari
+- Roger Wolski
+- Vince Amari
+- Dean Richards
+- Doug James
+cast_roles:
+  "Jason Alexander": "Romney Wordsworth"
+  "Dean Richards": "Special guest star"
+  "Doug James": "Announcer"
 adapts_episode: 1959/the-obsolete-man
 ids:
   imdb: tt28443332
@@ -18,7 +33,7 @@ sources:
 - title: 'Old Time Radio Researchers: The Twilight Zone, broadcast log'
   url: https://otrr.org/FILES/Synopsis_txt/T_Series/Twilight_Zone.htm
   publisher: Old Time Radio Researchers
-  note: 'Dated log of the 2003-04 syndicated broadcasts (read 2026-11-23, data/research/radio-2026-11-23/otrr-episode-log.tsv); gives this episode as broadcast on 22 November 2003.'
+  note: 'Dated log of the 2003-04 syndicated broadcasts (read 2026-11-23, data/research/radio-2026-11-23/otrr-episode-log.tsv); names Dean Richards as special guest star and gives this episode as broadcast on 22 November 2003.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (radio series), episode list (Wikipedia)
@@ -27,6 +42,10 @@ sources:
   note: Read directly on 2026-11-23; season, order in season and star match this record.
 - title: 'The Twilight Zone Vortex: A Dimension of Sound (2017), full episode guide'
   url: https://twilightzonevortex.blogspot.com/2017/03/a-dimension-of-sound.html
+- title: 'IMDb: The Twilight Zone Radio Dramas, “The Obsolete Man” (2003), full cast and crew'
+  url: https://www.imdb.com/title/tt28443332/fullcredits/
+  publisher: IMDb
+  note: 'Read 2026-12-04 in a browser. Cast in IMDb''s credits order, with the parts it names; IMDb is edited by its users. It names more of the cast than the star.'
 description: 'A full-cast audio remake of “The Obsolete Man” from the original 1959 series (season 2, 1961), written
   for television by Rod Serling. Adapted for radio by Dennis Etchison, starring Jason Alexander. The story: In a totalitarian
   state that has banned books and God, librarian Romney Wordsworth is put on trial and declared obsolete. Sentenced to
