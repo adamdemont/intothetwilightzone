@@ -112,6 +112,13 @@ and its Emmett Till talk, and the 2011 conference's dates (corrected from "Octob
 keynote (Bill D'Elia) and two titled papers. The Bundy Museum's schedule gave five talks at its 2023 Rod Serling
 Legacy Conference. The 2013 conference's programme could not be read (the fan forum that holds it refused the reader).
 
+## 9c. Fourth round (2026-12-04, same window)
+
+Ithaca College's Intercom gave the titled talks of the 2006 and 2009 conferences (seven records). The foundation's
+SerlingFest 2026 schedule (May 2026) gave fourteen sessions, added as listed there with medium confidence because a
+schedule published in advance may have changed on the day. "Make that Magic Live" was left out: the schedule names its
+presenters only by first name. The 2013 Ithaca programme is still unreadable (the forum that holds it returns an error).
+
 ## 10. Waiting on Adam
 
 - The review rows are in /mnt/project-files/window-2026-12-04/review-items-lectures.csv for the window's workbook.

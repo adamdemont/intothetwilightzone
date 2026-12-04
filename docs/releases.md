@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-04 — Lectures: Ithaca 2006 and 2009 talks, SerlingFest 2026 programme
+
+Visitors can now:
+- Find the titled talks from Ithaca College's 2006 and 2009 Serling conferences, among them Gordon Webb on Serling's
+  Planet of the Apes screenplay and Mark Kneece on adapting The Twilight Zone as graphic novels.
+- Browse fourteen SerlingFest 2026 sessions, including the Richard Matheson centenary panels and the alumni Q&As with
+  Mary Badham and Bill Mumy.
+
+Known not to work yet:
+- The SerlingFest 2026 sessions come from the published schedule; none has a recording yet.
+- The 2013 Ithaca conference programme still could not be read.
+
 ## 2026-12-04 — Lectures: Ithaca and Bundy conference talks
 
 Visitors can now:
