@@ -351,9 +351,10 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
       if (col === 'series' || col === 'films') {
         for (const rel of d.releases ?? []) {
           // Home video lists physical releases only (Collect plan, section 2); broadcast, syndication and streaming
-          // stay on the show's own page. Grouped by show, in the order the shows were made.
-          if (PHYSICAL_RELEASE.test(rel.format)) put('merchandise', 'home-media', { key: `${key}#release:${rel.title}:${rel.date ?? ''}`, title: rel.title, href: `${e.href}#releases`, sort: sortKey(rel.title), meta: meta(rel.format, yearOf(rel.date), rel.publisher, rel.region), desc: rel.note, group: HOME_VIDEO_OF[key] ?? e.title, official: true });
-          for (const n of orgNames(rel.publisher)) linkOrg(n, 'home-video', { key, title: `${rel.title} (${e.title})`, href: e.href, role: 'Released on home video', official: true });
+          // stay on the show's own page. Grouped by show, in the order the shows were made. A release is official only
+          // where the work it releases is (Collect second pass, D1): another show's DVD is not a Twilight Zone product.
+          if (PHYSICAL_RELEASE.test(rel.format)) put('merchandise', 'home-media', { key: `${key}#release:${rel.title}:${rel.date ?? ''}`, title: rel.title, href: `${e.href}#releases`, sort: sortKey(rel.title), meta: meta(rel.format, yearOf(rel.date), rel.publisher, rel.region), desc: rel.note, group: HOME_VIDEO_OF[key] ?? e.title, official: HOME_VIDEO_OF[key] ? true : first === true });
+          for (const n of orgNames(rel.publisher)) linkOrg(n, 'home-video', { key, title: `${rel.title} (${e.title})`, href: e.href, role: 'Released on home video', official: HOME_VIDEO_OF[key] ? true : first === true });
         }
         for (const h of d.history ?? []) {
           put('events', 'production-history', { key: `${key}#history:${h.date}:${h.title}`, title: h.title, href: e.href, sort: `${h.date}`, meta: meta(h.date), desc: clamp(h.text), group: e.title, official: true });
