@@ -102,7 +102,8 @@ volunteers, Sci-Fi-Movies and TVMaze.
 - **D2. Who painted it.** *Chosen:* pilot paintings are credited to Jaroslav Gebr and series paintings to Thomas J.
   Wright, because Black Gate and PopMatters both say Gebr painted the pilot's and Wright every one after it, and SYFY
   Wire names "The Escape Route" as one of the few not by Wright. The paintings commissioned in 1972 for the syndicated
-  *Sixth Sense* episodes name no artist.
+  *Sixth Sense* episodes are credited to Gebr (batch 3: the Argosy blog, Dangerous Minds and Psycho Drive-In say he
+  painted them).
 - **D3. Paintings show on their episode page** (`content_of` the Night Gallery episode), so artwork is content as well
   as a category.
 - **D4. Book cover art is a new group** under Cover and comic art, one record per edition whose cover artist ISFDb
@@ -128,3 +129,6 @@ Each with the reason it is not done:
   (Statues.com, MARBLECast Products of Utah), and no source read names a person.
 - **Openings of the 1959 series, seasons 1 (late) to 5:** "My Life in the Shadow of The Twilight Zone" counts six
   distinct openings, but no source read names who designed any after UPA's.
+- **Public-domain or CC pictures of the artwork:** none exist. Every painting, cover and design is under copyright
+  (decision 0009, link only), and a photo of the 2024 statue is a derivative work because US law has no freedom of
+  panorama for sculpture. Checked 2026-12-04; nothing added.
