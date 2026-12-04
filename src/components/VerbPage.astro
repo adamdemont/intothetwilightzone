@@ -31,6 +31,7 @@ const SPLIT = 'Each category shows official items (made, licensed or published b
     <p class="kicker">{nShown.toLocaleString('en-US')} entries{!hasTable && <> · {(() => { const k = v.cols.filter((c) => !c.live).length; return `${k} ${k === 1 ? 'category' : 'categories'}`; })()}</>}</p>
     <h1>{v.title}</h1>
     <p class="lead">{v.blurb}</p>
+    {(def as any).intro?.map((x: string) => <p set:html={x} />)}
     {hasTable && <p class="small"><a href="#gt-h">See everything in {v.title} in one table</a></p>}
     {!isDir && <p class="small muted">{hasTable ? 'The table marks each item official (made, licensed or published by the franchise or by Rod Serling) or unofficial and inspired, in its own column.' : SPLIT} Reviews, interviews, clips and documents appear on the pages they belong to, and all together in the <a href="/media/">Media Library</a>.</p>}
     </div>

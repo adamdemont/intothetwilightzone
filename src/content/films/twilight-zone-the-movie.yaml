@@ -254,12 +254,18 @@ international_titles:
   - title: 'Jorudan: トワイライトゾーン 超次元の体験 作品情報'
     url: https://movie.jorudan.co.jp/film/06422/
 releases:
-- date: 1980s
+- date: '1983-12-20'
   format: VHS, Betamax and LaserDisc
   title: 'Twilight Zone: The Movie (home video)'
   publisher: Warner Home Video
-  note: Wikipedia says the film "was issued on VHS, Betamax and LaserDisc by Warner Home Video in the 1980s"; it gives no exact dates or catalogue numbers.
+  note: Wikipedia's "1983 in home video" list dates Warner's release 20 December 1983 (US and Canada); KQEK's DVD
+    review says the first VHS and laserdisc, panned and scanned, came about a year after the film opened. The sources
+    disagree on the date.
   sources:
+  - title: '1983 in home video (WikiMili copy of the Wikipedia list), December 20: Twilight Zone: The Movie, Warner Home Video'
+    url: https://wikimili.com/en/1983_in_home_video
+  - title: 'KQEK: Twilight Zone: The Movie (1983) DVD review'
+    url: https://www.kqek.com/dvd_reviews/t2u/3272_TZMovie1983.htm
   - title: 'Wikipedia: Twilight Zone: The Movie'
     url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
     note: Read 2026-11-24.
@@ -282,19 +288,25 @@ releases:
   title: 'Twilight Zone: The Movie (new Blu-ray)'
   record: works/twilight-zone-movie-new-blu-ray-2025
   region: US
-  note: New Blu-ray edition reviewed late December 2025 to January 2026. Label (possibly Warner Archive) and transfer
-    details not verified.
+  publisher: Warner Home Video
+  note: Plain Blu-ray reissue reviewed late December 2025 to January 2026; CineSavant names Warner Home Video and calls it
+    "an HD reissue", and DVD Corner says its lone extra is the theatrical trailer.
   sources:
   - title: 'Twilight Zone: The Movie Blu-ray review - DVD Corner'
     url: https://dvdcorner.net/2025/12/28/twilight-zone-the-movie-blu-ray-review
   - title: 'Twilight Zone: The Movie - CineSavant'
     url: https://cinesavant.com/reviews/twilight-zone-the-movie/
-- format: DVD
-  title: 'Twilight Zone: The Movie (original DVD)'
+- date: '2007-10-09'
+  format: DVD
+  title: 'Twilight Zone: The Movie (DVD, 2007)'
   publisher: Warner Home Video
   region: Region 1
-  note: Early Warner DVD release of the film; date and specs not yet verified.
+  note: KQEK reviews the Warner Region 1 DVD released 9 October 2007, the same day as the Blu-ray and HD DVD, says it
+    came 24 years after the film opened, and lists a theatrical teaser as the only extra. DVDCompare also lists Warner
+    DVDs for Region 2 (UK, France, Germany, the Netherlands, Scandinavia, Spain) and Region 4, without dates.
   sources:
+  - title: 'KQEK: Twilight Zone: The Movie (1983) DVD review'
+    url: https://www.kqek.com/dvd_reviews/t2u/3272_TZMovie1983.htm
   - title: 'Twilight Zone: The Movie - DVDCompare'
     url: https://mail.dvdcompare.net/comparisons/film.php?fid=2044
   - title: DVD Verdict review

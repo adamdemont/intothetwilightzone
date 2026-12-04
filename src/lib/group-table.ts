@@ -81,6 +81,7 @@ const baseKey = (k: string) => k.split('#')[0];
 
 /** Collect: physical, digital or both, from what the record says (details.medium, set from sources) and its shelf. */
 const PHYSICAL_SHELVES = new Set(['home-media', 'toys-figures', 'trading-cards', 'household-apparel', 'masks-and-costumes', 'replicas', 'props-costumes', 'collectibles', 'posters-prints', 'board-games', 'card-games', 'books', 'comics', 'magazines', 'scripts']);
+const OBJECT_SHELVES = new Set(['toys-figures', 'trading-cards', 'household-apparel', 'masks-and-costumes', 'replicas', 'props-costumes', 'collectibles', 'posters-prints']);
 const DIGITAL_RE = /\b(digital|download(able)?|e-?book|kindle|audiobook|audible|app|ios|android|steam|playstation network|xbox live|eshop|oculus|meta quest|vr|streaming|mp3|itunes|online|pinball fx|zen studios|farsight|pinball arcade|web ?site|browser)\b/i;
 const PHYSICAL_RE = /\b(vinyl|lp|cd|cassette|8-track|vhs|laserdisc|dvd|blu-ray|floppy|cartridge|cd-rom|disc|hardcover|paperback|print(ed)?|figure|card|board game|machine|table|cabinet)\b/i;
 const MEDIUM: Record<string, string> = { Physical: 'Physical', Digital: 'Digital', 'Physical and digital': 'Both', 'Not released on its own': 'Not released on its own', 'Not stated': 'Not stated' };
@@ -88,6 +89,9 @@ function physicalOrDigital(e: Entry, shelf: string, medium?: string): string {
   if (medium && MEDIUM[medium]) return MEDIUM[medium];
   if (e.group === 'Digital versions of the table') return 'Digital';
   if (e.group === 'The 1993 table' || e.group === 'Slot machines') return 'Physical';
+  // An object is physical whatever its description says about where it is sold (Collect second pass, D3); a record can
+  // say otherwise with `details.medium`. Sheet music can be a download, so it is read from its text.
+  if (OBJECT_SHELVES.has(shelf) && e.group !== 'Sheet music') return 'Physical';
   const text = `${e.title} ${e.meta ?? ''} ${e.desc ?? ''}`;
   const d = DIGITAL_RE.test(text), p = PHYSICAL_SHELVES.has(shelf) || PHYSICAL_RE.test(text);
   return d && p ? 'Both' : d ? 'Digital' : p ? 'Physical' : 'Not stated';
@@ -567,14 +571,30 @@ export async function groupTables(): Promise<Map<string, Table>> {
   {
     const b = new Builder();
     const medium = new Map((await getCollection('works')).filter((r: any) => r.data.details?.medium).map((r: any) => [`works/${r.id}`, String(r.data.details.medium)]));
-    const SHELF: Record<string, string> = { 'home-media': 'Home video', 'trading-cards': 'Trading cards', 'masks-and-costumes': 'Masks', replicas: 'Prop replicas', 'other-merchandise': 'Other', books: 'Books', comics: 'Comics', magazines: 'Magazines', scripts: 'Scripts', soundtracks: 'Soundtrack albums', 'pinball-arcade': 'Pinball', 'video-games': 'Video games', 'board-games': 'Board games', 'card-games': 'Card games', 'trivia-games': 'Trivia games' };
+    const SHELF: Record<string, string> = { 'audio-releases': 'Audio releases', 'home-media': 'Home video', 'trading-cards': 'Trading cards', 'masks-and-costumes': 'Masks', replicas: 'Prop replicas', 'other-merchandise': 'Other', books: 'Books', comics: 'Comics', magazines: 'Magazines', scripts: 'Scripts', soundtracks: 'Soundtrack albums', 'pinball-arcade': 'Pinball', 'video-games': 'Video games', 'board-games': 'Board games', 'card-games': 'Card games', 'trivia-games': 'Trivia games' };
     // One row per item (Adam, 2026-11-28): a release listed on two pages (two episodes of one boxed set, or a release on
     // a series page that also has its own record) is one row, the record's own page first. A poster named only
     // "Theatrical release poster" is named for its film.
     const items = COLLECT_FROM.flatMap(([slug, keep]) => shelvesOf(get(slug), keep).flatMap((s) => s.entries.map((e) => ({ s, e }))));
     items.sort((a, z) => Number(a.e.key.includes('#')) - Number(z.e.key.includes('#')));
+    // A row of a show's release table that names a record of its own (`record:`) is that record (Collect second pass,
+    // D2): where the record is one release, the record's row stands for it; where it covers several (the Definitive
+    // Edition's season boxes), each release keeps its row, linked to the record, and the record adds no row of its own.
+    const relRecord = (e: Entry): string | undefined => {
+      if (!e.key.includes('#release:')) return undefined;
+      const t = e.key.split('#release:')[1].replace(/:[^:]*$/, '');
+      const r = (rec(e)?.data?.releases ?? []).find((x: any) => x.title === t)?.record;
+      return r && R.has(r) ? r : undefined;
+    };
+    const inTable = new Set(items.map((x) => x.e.key));
+    const relCount = new Map<string, number>();
+    for (const { e } of items) { const r = relRecord(e); if (r) relCount.set(r, (relCount.get(r) ?? 0) + 1); }
     const seenItem = new Set<string>();
-    for (const { s, e: e0 } of items) {
+    for (const { s, e: e1 } of items) {
+      const rr = relRecord(e1);
+      if (rr && relCount.get(rr) === 1 && inTable.has(rr)) continue;
+      if ((relCount.get(e1.key) ?? 0) > 1) continue;
+      const e0 = rr ? { ...e1, href: `/${rr}/` } : e1;
       const d = rec(e0)?.data ?? {};
       const e = /^(theatrical release )?poster$/i.test(e0.title) && d.title ? { ...e0, title: `${e0.title}: ${d.title}`, sort: sortKey(`${e0.title} ${d.title}`) } : e0;
       const same = `${sortKey(e.title)}|${yearIn(d.year ?? d.published ?? d.cover_date ?? e.meta) ?? ''}|${EDITION_RE.filter(([re]) => re.test(`${e.title} ${e.meta ?? ''}`)).map(([, l]) => l).join()}`;
@@ -590,7 +610,7 @@ export async function groupTables(): Promise<Map<string, Table>> {
         : s.slug === 'collectibles' ? (e.group === 'Tower of Terror souvenirs' ? 'Souvenirs' : e.group === 'Sheet music' ? 'Sheet music' : 'Collectibles')
         : SHELF[s.slug] ?? s.title;
       const edition = EDITION_RE.filter(([re]) => re.test(text)).map(([, l]) => l);
-      b.add(e, { v: { cat, fmt: physicalOrDigital(e, s.slug, medium.get(e.key)), edition, maker: d.publisher ?? d.creator ?? e.meta?.split(' · ').find((x) => /\b(inc|ltd|llc|toys|entertainment|video|records|press|books|comics|publishing|games)\b/i.test(x)), series: e.group && /\(\d{4}\)/.test(e.group) ? e.group : undefined }, o: { year: yearIn(d.year ?? d.published ?? d.cover_date ?? e.meta) } });
+      b.add(e, { v: { cat, fmt: physicalOrDigital(e, s.slug, medium.get(e.key)), edition, maker: d.publisher ?? d.creator ?? list(d.organizations)[0] ?? e.meta?.split(' · ').find((x) => /\b(inc|ltd|llc|toys|entertainment|video|records|press|books|comics|publishing|games)\b/i.test(x) && !/^home video$/i.test(x)), series: e.group && /\(\d{4}\)/.test(e.group) ? e.group : undefined }, o: { year: yearIn(d.year ?? d.published ?? d.cover_date ?? d.volume_released ?? e.meta) } });
     }
     finish('collect', 'Collect', 'things to collect', b, [
       { key: 'cat', label: 'Category', filter: true }, { key: 'fmt', label: 'Physical, digital or both', filter: true, narrow: true }, { key: 'edition', label: 'Edition', filter: true, narrow: true },
