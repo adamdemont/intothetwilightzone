@@ -3,19 +3,36 @@ kind: lecture
 subtype: talk
 year: 2024
 creator: Tony Albarella
-description: A presentation by Tony Albarella on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's
-  centennial festival in Binghamton. The schedule gives only the title.
+description: 'A presentation by Tony Albarella on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation''s
+  centennial festival in Binghamton. Albarella showed rare video of Serling: outtakes from his late public-service announcements,
+  off-the-cuff talks with college students and an appearance on Betty White''s The Pet Set. The foundation streamed it live
+  and keeps the video on its YouTube channel.'
 details:
   date: '2024-09-14'
   venue: Binghamton, New York
   event: works/serlingfest-2024-centennial
+  length: 72 min
 sources:
 - title: 'Rod Serling Memorial Foundation: SerlingFest 2024 schedule'
   url: https://rodserling.com/serlingfest-2024-schedule/
   note: The schedule names the day (Saturday); the festival ran September 13-15, 2024, so Saturday was September 14.
+- title: Rod Serling Memorial Foundation newsletter, Fall 2024 (SerlingFest 2024 report)
+  url: https://rodserling.com/wp-content/uploads/2025/08/Serling_Newsletter_fall_2024_Final.pdf
+- title: 'The Rod Serling Memorial Foundation (YouTube): SerlingFest 2024: Serling Unscripted: Tony Albarella'
+  url: https://www.youtube.com/watch?v=6zB-Hu2aJ_A
+media:
+- type: video
+  title: 'SerlingFest 2024: Serling Unscripted: Tony Albarella'
+  url: https://www.youtube.com/watch?v=6zB-Hu2aJ_A
+  embed: true
+  uploader: The Rod Serling Memorial Foundation
+  host: YouTube (The Rod Serling Memorial Foundation)
+  date: '2024-09-14'
+  duration: '1:11:50'
+  rights: licensed
 organizations:
 - Rod Serling Memorial Foundation
-research_confidence: medium
+research_confidence: high
 relevance: related
 last_verified: '2026-12-04'
 locked: true

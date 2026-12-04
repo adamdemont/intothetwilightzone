@@ -4,18 +4,34 @@ subtype: talk
 year: 2024
 creator: Gail Flug
 description: A presentation by Gail Flug on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial
-  festival in Binghamton. The schedule gives only the title.
+  festival in Binghamton. Flug, the foundation's graphic designer and a rock journalist, played clips of hit songs that
+  refer to the series. The foundation streamed it live and keeps the video on its YouTube channel.
 details:
   date: '2024-09-14'
   venue: Binghamton, New York
   event: works/serlingfest-2024-centennial
+  length: 41 min
 sources:
 - title: 'Rod Serling Memorial Foundation: SerlingFest 2024 schedule'
   url: https://rodserling.com/serlingfest-2024-schedule/
   note: The schedule names the day (Saturday); the festival ran September 13-15, 2024, so Saturday was September 14.
+- title: Rod Serling Memorial Foundation newsletter, Fall 2024 (SerlingFest 2024 report)
+  url: https://rodserling.com/wp-content/uploads/2025/08/Serling_Newsletter_fall_2024_Final.pdf
+- title: 'The Rod Serling Memorial Foundation (YouTube): SerlingFest 2024: Rock From the Twilight Zone: Gail Flug'
+  url: https://www.youtube.com/watch?v=EhICIFdjgC4
+media:
+- type: video
+  title: 'SerlingFest 2024: Rock From the Twilight Zone: Gail Flug'
+  url: https://www.youtube.com/watch?v=EhICIFdjgC4
+  embed: true
+  uploader: The Rod Serling Memorial Foundation
+  host: YouTube (The Rod Serling Memorial Foundation)
+  date: '2024-09-14'
+  duration: '40:50'
+  rights: licensed
 organizations:
 - Rod Serling Memorial Foundation
-research_confidence: medium
+research_confidence: high
 relevance: related
 last_verified: '2026-12-04'
 locked: true

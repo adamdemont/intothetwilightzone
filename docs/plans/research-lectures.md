@@ -95,6 +95,16 @@ on every record.
 - **D6. Commercial lesson-plan sites** (Storyboard That) are listed like any other resource; nothing is endorsed.
 - **D7. Recording column** added to the table.
 
+## 9a. Second round (2026-12-04, same window)
+
+Recordings found for talks that had none: the Rod Serling Memorial Foundation's own YouTube streams of seven of the
+eight SerlingFest 2024 talks (now played on their pages) and of the SerlingFest 2025 Saturday programme (on the
+festival's page); the text of Frank Spotnitz's 2025 keynote in the foundation's newsletter; the Antioch seminar's
+file in Serling's Wisconsin papers. Six more talks: Mark Dawidziak's "Mark Twain and Rod Serling" (2017, with the
+Center for Mark Twain Studies' recording), Serling at the University at Buffalo (1974), Joseph Dougherty's and Jonah
+Tulis's SerlingFest 2025 talks, the foundation's 50th-anniversary tribute (2025) and Anne Serling's 2013 library
+reading.
+
 ## 10. Waiting on Adam
 
 - The review rows are in /mnt/project-files/window-2026-12-04/review-items-lectures.csv for the window's workbook.
@@ -111,6 +121,10 @@ Each with the reason it is not done:
 - **The Making of The Twilight Zone (Poughkeepsie Public Library):** the calendar page gives no date or presenter.
 - **UF "Serling @ 100" exhibit and marathon (2024-25)** is already on Events (no talk in it); the Front Row Classics
   Zicree episode (NPR Illinois, 2026) is a podcast interview, for the Podcasts feeds, not a talk.
-- **Joseph Dougherty and Jonah Tulis at SerlingFest 2025:** the Fall 2025 newsletter prints articles by them, but does
-  not say those were their talks' titles; they stay in the festival's own record.
+- **Joseph Dougherty and Jonah Tulis at SerlingFest 2025:** done in the second round (the newsletter's PDF lists them
+  as presentations under those titles).
+- **No Christmas This Year (Tom Elliot, SerlingFest 2024):** the only one of the eight 2024 talks the foundation did
+  not stream; no recording exists online.
+- **Vince Gilligan on Serling at the Paley Center (2025)** is an Events item (a conversation during Pluribus's launch),
+  with no date given in the newsletter.
 - **A Neville Goddard lecture Serling is said to have attended** rests on one oral account; not added.
