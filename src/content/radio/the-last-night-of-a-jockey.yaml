@@ -9,6 +9,12 @@ original_writer: Rod Serling
 adapted_by: Dennis Etchison
 voiced_by:
 - Bruno Kirby
+- Nick Digilio
+- Doug James
+cast_roles:
+  "Bruno Kirby": "Michael Grady"
+  "Nick Digilio": "Special guest star"
+  "Doug James": "Announcer"
 adapts_episode: 1959/the-last-night-of-a-jockey
 ids:
   imdb: tt30643588
@@ -18,7 +24,7 @@ sources:
 - title: 'Old Time Radio Researchers: The Twilight Zone, broadcast log'
   url: https://otrr.org/FILES/Synopsis_txt/T_Series/Twilight_Zone.htm
   publisher: Old Time Radio Researchers
-  note: 'Dated log of the 2003-04 syndicated broadcasts (read 2026-11-23, data/research/radio-2026-11-23/otrr-episode-log.tsv); gives this episode as broadcast on 24 January 2004.'
+  note: 'Dated log of the 2003-04 syndicated broadcasts (read 2026-11-23, data/research/radio-2026-11-23/otrr-episode-log.tsv); names Nick Digilio as special guest star and gives this episode as broadcast on 24 January 2004.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (radio series), episode list (Wikipedia)
@@ -27,6 +33,10 @@ sources:
   note: Read directly on 2026-11-23; season, order in season and star match this record.
 - title: 'The Twilight Zone Vortex: A Dimension of Sound (2017), full episode guide'
   url: https://twilightzonevortex.blogspot.com/2017/03/a-dimension-of-sound.html
+- title: 'IMDb: The Twilight Zone Radio Dramas, “The Last Night of a Jockey” (2004), full cast and crew'
+  url: https://www.imdb.com/title/tt30643588/fullcredits/
+  publisher: IMDb
+  note: 'Read 2026-12-04 in a browser. Cast in IMDb''s credits order, with the parts it names; IMDb is edited by its users. It names only the star and the announcer here.'
 description: 'A full-cast audio remake of “The Last Night of a Jockey” from the original 1959 series (season 5, 1963),
   written for television by Rod Serling. Adapted for radio by Dennis Etchison, starring Bruno Kirby. The story: Grady,
   a disgraced jockey banned from racing for fixing races, sits alone in his shabby room arguing with his own reflection.

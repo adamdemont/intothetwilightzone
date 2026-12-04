@@ -432,6 +432,8 @@ const radio = defineCollection({
     original_writer: z.string().optional(),
     adapted_by: z.string().optional(),
     voiced_by: names,
+    // The part each voice plays, keyed by the name as written in voiced_by (from the cited cast list).
+    cast_roles: z.record(z.string(), z.string()).optional(),
     adapts_episode: z.string().optional(),
     // What a radio drama adapts when it is not a Twilight Zone episode (a play, a short story).
     based_on: z.string().optional(),

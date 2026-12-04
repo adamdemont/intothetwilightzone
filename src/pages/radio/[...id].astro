@@ -27,6 +27,11 @@ const ROLE: Record<string, string> = { wrote: 'Writer', acted: 'Actor', hosted: 
 // An episode page: what it adapts.
 const adapts = isEpisode && (d.adapts_episode || d.based_on_ref) ? await resolveRef((d.adapts_episode ?? d.based_on_ref)!) : undefined;
 const kind = isEpisode ? kindOf(d) : undefined;
+// The announcer is credited on every episode, so a cast counts as more than the star only when it names someone else too.
+const ANNOUNCER = 'Doug James';
+// Special guest stars (local radio hosts named in the 2003-04 broadcast log) are not the play's cast either.
+const isGuest = (x: any, n: string) => x.cast_roles?.[n] === 'Special guest star';
+const hasFullCast = (x: any) => x.voiced_by.filter((n: string) => n !== ANNOUNCER && n !== 'Stacy Keach' && !isGuest(x, n)).length > 1;
 
 // The series page.
 const all = isSeriesPage ? (await getCollection('radio')).filter((r) => !r.data.duplicate_of && r.data.series_title === RADIO_DRAMAS) : [];
@@ -40,12 +45,12 @@ const surname = (n: string) => n.replace(/,?\s+(Jr\.|Sr\.|II|III)$/, '').split('
 const cast = [...castCount.entries()].sort((a, b) => sortKey(surname(a[0])).localeCompare(sortKey(surname(b[0]))) || a[0].localeCompare(b[0]));
 const counts = { adapted: eps.filter((e) => kindOf(e.data) === 'adapted').length, original: eps.filter((e) => kindOf(e.data) === 'original').length, unmade: eps.filter((e) => kindOf(e.data) === 'unmade').length };
 const otherSources = eps.filter((e) => kindOf(e.data) === 'based');
-const fullCast = eps.filter((e) => e.data.voiced_by.length > 1).length;
+const fullCast = eps.filter((e) => hasFullCast(e.data)).length;
 const first = (t?: string) => (t ?? '').split(/(?<=\.)\s/)[0];
 // The series' music and sound record lives in Music (works); the series page links it too (Music plan, step 3).
 const music = isSeriesPage ? await getEntry('works', 'tz-radio-dramas-music-and-sound') : undefined;
 ---
-<RecordPage col="radio" entry={entry} skip={inSeries ? ['season', 'series_title', 'subtype', 'based_on', 'based_on_ref', 'broadcast_date'] : ['subtype', 'serling_role']}>
+<RecordPage col="radio" entry={entry} skip={inSeries ? ['season', 'series_title', 'subtype', 'based_on', 'based_on_ref', 'broadcast_date', ...(isEpisode ? ['voiced_by'] : [])] : ['subtype', 'serling_role']}>
   <Fragment slot="facts">
     {isEpisode && (
       <>
@@ -53,7 +58,8 @@ const music = isSeriesPage ? await getEntry('works', 'tz-radio-dramas-music-and-
         <dt>Adapts</dt><dd>{d.based_on ? (adapts ? <a href={adapts.url}>{d.based_on}</a> : d.based_on) : adapts ? <><a href={adapts.url}>{adapts.title}</a> (television)</> : KIND_TEXT[kind!]}</dd>
         <dt>Narrator</dt><dd><a href={personUrl('Stacy Keach')}>Stacy Keach</a>, in Rod Serling’s role</dd>
         {d.broadcast_date && <><dt>Broadcast</dt><dd>{new Date(`${d.broadcast_date}T12:00:00Z`).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}, in the 2003-04 syndicated run (Old Time Radio Researchers' log)</dd></>}
-        {d.voiced_by.length <= 1 && <><dt>Full cast</dt><dd class="muted">Not yet sourced. The star is listed under Voices.</dd></>}
+        {d.voiced_by.length > 0 && <><dt>Cast</dt><dd>{d.voiced_by.map((n, i) => <>{i > 0 && ', '}<a href={personUrl(n)}>{n}</a>{d.cast_roles?.[n] && <span class="muted"> ({d.cast_roles[n]})</span>}</>)}</dd></>}
+        {!hasFullCast(d) && <><dt>Full cast</dt><dd class="muted">Not yet sourced: the cast lists found so far name only {[ 'the star', d.voiced_by.includes(ANNOUNCER) && 'the announcer', d.voiced_by.some((n) => isGuest(d, n)) && 'the special guest stars'].filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' and $1')}.</dd></>}
         <WhereToListen listen={listen} asin={d.ids?.audible_asin} />
       </>
     )}
@@ -91,7 +97,7 @@ const music = isSeriesPage ? await getEntry('works', 'tz-radio-dramas-music-and-
       </section>
       <section id="cast">
         <h2>Cast</h2>
-        <p class="small muted">Everyone credited on an episode page, by surname, with the number of episodes. Stacy Keach narrates every episode.</p>
+        <p class="small muted">Everyone credited on an episode page, by surname, with the number of episodes. Stacy Keach narrates every episode, and IMDb credits Doug James as the announcer on all of them.</p>
         <p>{cast.map(([n, c], i) => <>{i > 0 && ' · '}<a href={personUrl(n)}>{n}</a>{c > 1 && <span class="muted small"> ({c})</span>}</>)}</p>
       </section>
       <section id="history">
