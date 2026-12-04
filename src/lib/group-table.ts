@@ -580,6 +580,13 @@ export async function groupTables(): Promise<Map<string, Table>> {
     // A row of a show's release table that names a record of its own (`record:`) is that record (Collect second pass,
     // D2): where the record is one release, the record's row stands for it; where it covers several (the Definitive
     // Edition's season boxes), each release keeps its row, linked to the record, and the record adds no row of its own.
+    const relOf = (e: Entry): any => {
+      if (!e.key.includes('#release:')) return undefined;
+      const tail = e.key.split('#release:')[1];
+      const t = tail.replace(/:[^:]*$/, ''), date = tail.slice(t.length + 1);
+      const all = (rec(e)?.data?.releases ?? []).filter((x: any) => x.title === t);
+      return all.find((x: any) => String(x.date ?? '') === date) ?? all[0];
+    };
     const relRecord = (e: Entry): string | undefined => {
       if (!e.key.includes('#release:')) return undefined;
       const t = e.key.split('#release:')[1].replace(/:[^:]*$/, '');
@@ -610,7 +617,9 @@ export async function groupTables(): Promise<Map<string, Table>> {
         : s.slug === 'collectibles' ? (e.group === 'Tower of Terror souvenirs' ? 'Souvenirs' : e.group === 'Sheet music' ? 'Sheet music' : 'Collectibles')
         : SHELF[s.slug] ?? s.title;
       const edition = EDITION_RE.filter(([re]) => re.test(text)).map(([, l]) => l);
-      b.add(e, { v: { cat, fmt: physicalOrDigital(e, s.slug, medium.get(e.key)), edition, maker: d.publisher ?? d.creator ?? list(d.organizations)[0] ?? e.meta?.split(' · ').find((x) => /\b(inc|ltd|llc|toys|entertainment|video|records|press|books|comics|publishing|games)\b/i.test(x) && !/^home video$/i.test(x)), series: e.group && /\(\d{4}\)/.test(e.group) ? e.group : undefined }, o: { year: yearIn(d.year ?? d.published ?? d.cover_date ?? d.volume_released ?? e.meta) } });
+      // A home video row made from a show's `releases:` takes its label from that release, never from the show.
+      const rel = relOf(e1);
+      b.add(e, { v: { cat, fmt: physicalOrDigital(e, s.slug, medium.get(e.key)), edition, maker: rel ? rel.publisher ?? (rr ? R.get(rr)?.data?.publisher : undefined) : d.publisher ?? d.creator ?? list(d.organizations)[0] ?? e.meta?.split(' · ').find((x) => /\b(inc|ltd|llc|toys|entertainment|video|records|press|books|comics|publishing|games)\b/i.test(x) && !/^home video$/i.test(x)), series: e.group && /\(\d{4}\)/.test(e.group) ? e.group : undefined }, o: { year: yearIn(rel ? rel.date ?? (rr ? R.get(rr)?.data?.year : undefined) : d.year ?? d.published ?? d.cover_date ?? d.volume_released ?? e.meta) } });
     }
     finish('collect', 'Collect', 'things to collect', b, [
       { key: 'cat', label: 'Category', filter: true }, { key: 'fmt', label: 'Physical, digital or both', filter: true, narrow: true }, { key: 'edition', label: 'Edition', filter: true, narrow: true },
