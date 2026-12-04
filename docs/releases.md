@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-04 — Collect: who made each release, and more dates
+
+- In the [Collect table](/collect/), home video rows now show the label that released each DVD or Blu-ray (for example
+  Kino Lorber for the Night Gallery Blu-rays and Universal for the DVDs) and that release's own year. Before, some rows
+  named the company that made the show instead.
+- Release years added for the second and third waves of 3 3/4-inch figures, the Kanamit's Cookbook set, the Japanese
+  laserdiscs, the Outer Space Suite LP and three theatrical posters, each with its source.
+- New: Bif Bang Pow!'s "The Invaders" diorama, a 2012 Comic-Con exclusive.
+- A record that called a shop's listing of the Film Score Monthly CD a separate "Music Box Records edition" is now
+  folded into the Film Score Monthly record.
+
+Known not to work yet: the 8-inch single-carded figures, tin totes, most bobble heads and three Sideshow figures still
+have no year, because no source that isn't a shop gives one.
+
 ## 2026-12-04 — Collect, second pass: cleaner table, a short history, radio CD sets
 
 Visitors can now:
