@@ -3,20 +3,38 @@ kind: lecture
 subtype: talk
 year: 2024
 creator: Anne Serling
-description: A presentation by Anne Serling, Mark Olshaker and Mark Dawidziak on the Saturday of SerlingFest 2024, the
-  Rod Serling Memorial Foundation's centennial festival in Binghamton. The schedule gives only the title.
+description: A presentation by Anne Serling, Mark Olshaker and Mark Dawidziak on the Saturday of SerlingFest 2024, the Rod
+  Serling Memorial Foundation's centennial festival in Binghamton. The three talked about Serling the man rather than the
+  writer; Anne Serling said the father at home was very funny, the opposite of his public image. The foundation streamed
+  it live and keeps the video on its YouTube channel.
 details:
   date: '2024-09-14'
   venue: Binghamton, New York
   event: works/serlingfest-2024-centennial
   with: Mark Olshaker; Mark Dawidziak
+  length: 88 min
 sources:
 - title: 'Rod Serling Memorial Foundation: SerlingFest 2024 schedule'
   url: https://rodserling.com/serlingfest-2024-schedule/
   note: The schedule names the day (Saturday); the festival ran September 13-15, 2024, so Saturday was September 14.
+- title: Rod Serling Memorial Foundation newsletter, Fall 2024 (SerlingFest 2024 report)
+  url: https://rodserling.com/wp-content/uploads/2025/08/Serling_Newsletter_fall_2024_Final.pdf
+- title: 'The Rod Serling Memorial Foundation (YouTube): SerlingFest 2024: High Valued: Anne Serling, Mark Olshaker, Mark
+    Dawidziak'
+  url: https://www.youtube.com/watch?v=Zx--8OPR2Vw
+media:
+- type: video
+  title: 'SerlingFest 2024: High Valued: Anne Serling, Mark Olshaker, Mark Dawidziak'
+  url: https://www.youtube.com/watch?v=Zx--8OPR2Vw
+  embed: true
+  uploader: The Rod Serling Memorial Foundation
+  host: YouTube (The Rod Serling Memorial Foundation)
+  date: '2024-09-14'
+  duration: '1:28:10'
+  rights: licensed
 organizations:
 - Rod Serling Memorial Foundation
-research_confidence: medium
+research_confidence: high
 relevance: related
 last_verified: '2026-12-04'
 locked: true

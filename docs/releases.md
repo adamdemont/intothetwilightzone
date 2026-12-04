@@ -17,6 +17,20 @@ known not to work yet.
 Known not to work yet: the 8-inch single-carded figures, tin totes, most bobble heads and three Sideshow figures still
 have no year, because no source that isn't a shop gives one.
 
+## 2026-12-04 — Lectures: SerlingFest talks you can watch, six more talks
+
+Visitors can now:
+- Watch seven SerlingFest 2024 talks on their pages, from the Rod Serling Memorial Foundation's own streams, and the
+  whole SerlingFest 2025 Saturday programme on the festival's page.
+- Read Frank Spotnitz's 2025 SerlingFest keynote through the foundation's newsletter.
+- Find six more talks: Mark Dawidziak on Mark Twain and Rod Serling (2017, with its recording), Serling at the
+  University at Buffalo (1974), two more SerlingFest 2025 talks, the foundation's tribute on the 50th anniversary of
+  Serling's death, and Anne Serling's first library reading from As I Knew Him (2013).
+
+Known not to work yet:
+- Tom Elliot's 2024 talk "No Christmas This Year" was not streamed, and the 2025 stream has no chapters, so a single
+  2025 talk can't be jumped to.
+
 ## 2026-12-04 — Artwork: Night Gallery's paintings, the make-up and design of every production, book cover art
 
 Visitors can now:
