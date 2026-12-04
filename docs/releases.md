@@ -3,6 +3,23 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-04 — Fuller casts for the Twilight Zone radio dramas
+
+Visitors can now:
+- See who plays whom on 87 of the 176 Twilight Zone Radio Dramas episodes (24 before): each episode page has a
+  Cast line with every actor IMDb credits, the part each one plays where IMDb names it, and the announcer, Doug James.
+- See the special guest stars (Chicago radio and TV personalities) named for 29 episodes in the Old Time Radio
+  Researchers' log of the 2003-04 broadcasts.
+- Follow every cast member to their People page; actors already on the site (Jason Alexander, Adam West, Mike Starr
+  and others) are matched by their IMDb id, so their radio parts appear with their television work.
+
+Known not to work yet:
+- 89 episodes still name only the star (plus the announcer, and guest stars where the log has them): IMDb's pages for
+  them list no one else. The BBC Radio 4 Extra listings would fill the episodes the BBC broadcast, but reading
+  bbc.co.uk needs Adam's go-ahead.
+- Two guest stars in the log share a name with someone already on the site (John Williams, Steve Cochran), and two are
+  spelled two ways (Gary/Garry Lee Wright, Dave/David Kaplan), so they are left off until a source settles them.
+
 ## 2026-12-04 — Collect, second pass: cleaner table, a short history, radio CD sets
 
 Visitors can now:
