@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-04 — Lectures: three more talks
+
+Visitors can now:
+- Find Ari Kissiloff's 2009 conference slideshow on Twilight Zone references in popular media, UCLA's 2021 online
+  screening of "It's Mental Work" with a conversation with Anne Serling, and a 2026 Paley Museum curator talk on
+  television's scariest episodes.
+
+Known not to work yet:
+- No recordings of the Ithaca conference or SerlingFest 2026 talks were found online.
+
 ## 2026-12-04 — Lectures: Ithaca 2006 and 2009 talks, SerlingFest 2026 programme
 
 Visitors can now:

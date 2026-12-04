@@ -119,6 +119,14 @@ SerlingFest 2026 schedule (May 2026) gave fourteen sessions, added as listed the
 schedule published in advance may have changed on the day. "Make that Magic Live" was left out: the schedule names its
 presenters only by first name. The 2013 Ithaca programme is still unreadable (the forum that holds it returns an error).
 
+## 9d. Fifth round (2026-12-04, same window)
+
+Looked for recordings of the conference and SerlingFest talks: none found online (the Twilight Zone Podcast's SerlingFest X
+recap is a discussion, not a session recording). Added Ari Kissiloff's 2009 conference slideshow, UCLA's 2021 online
+"It's Mental Work" programme with Anne Serling, and a 2026 Paley curator talk that names the series (tangential).
+J. Michael Straczynski's memory of Serling reviewing his work at a Southwestern College career day (CSUDH, 2024) has no
+date for the career day, so it is not a record.
+
 ## 10. Waiting on Adam
 
 - The review rows are in /mnt/project-files/window-2026-12-04/review-items-lectures.csv for the window's workbook.
