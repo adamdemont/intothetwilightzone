@@ -132,6 +132,10 @@ them.
 
 ## 10. Waiting on Adam
 
+**Answered 2026-12-04:** Adam approved every row of this category in the overnight review sheet
+(adam-review-2026-12-02-0600.xlsx), including every decision listed here and the publishing of every pending
+record. The records are published (decisions dated 2026-12-04). The items below are kept as a record of what was asked.
+
 - **New records stay pending.** The build process will not let Claude write include decisions, so the 10 records
   found tonight show on preview builds only until Adam approves them (review sheet
   /mnt/project-files/overnight-2026-12-02/review-items-scripts.csv): the Yale Beinecke collection, six unproduced

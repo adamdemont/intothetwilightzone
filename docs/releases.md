@@ -3,6 +3,27 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-04 — Adam's overnight review applied: 208 records published, last broken links removed
+
+Visitors can now:
+- Read 171 more short stories: Rod Serling's prose versions of his scripts and his other stories (with the 26 that
+  Walter B. Gibson wrote for him, credited to both), 99 stories written for the official Twilight Zone anthologies, and 8
+  more stories behind Night Gallery and 1985 episodes.
+- Browse 22 more Twilight Zone comics from Australia, the Philippines, South Africa, Mexico and Germany, the 1976
+  mini-comic, Bantam's 1979 Stories from the Twilight Zone and IDW's issue 12, plus two comic parodies on Legacy.
+- See where more scripts are kept: Yale's Television Scripts Collection, six unproduced Twilight Zone scripts in
+  Serling's Wisconsin papers, three school readers that print "The Monsters Are Due on Maple Street", and San Francisco
+  State University's scripts of Serling's "The Sergeant", "The Rank and File" and The Loner.
+- Find Serling's 1974 interview in Marvel's Planet of the Apes magazine on his page and the film's.
+- Follow only working links: 13 radio dramas no longer link to Audible listings that are gone, and five other pages
+  drop a dead link (two AOL article copies, Tor, comicbooks.com, PREVIEWSworld). The Art of George Wilson now cites
+  downthetubes.net and ICv2 instead, and its date is corrected to July 2025.
+
+Known not to work yet:
+- The two AOL article records (George Clayton Johnson's obituary, the 2024 SerlingFest preview) have no link left;
+  no other copy was found.
+- The Los Angeles Times and New York Times articles still need reading in Adam's own browser.
+
 ## 2026-12-02 — Dead links mended after the weekly link check
 
 Visitors can now:
