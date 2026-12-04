@@ -10,6 +10,15 @@ adapted_by: Dennis Etchison
 voiced_by:
 - H. M. Wynant
 - Peggy Webber
+- Steve King
+- Johnnie Putman
+- Doug James
+cast_roles:
+  "H. M. Wynant": "John Holt"
+  "Peggy Webber": "Marie Holt"
+  "Steve King": "Special guest star"
+  "Johnnie Putman": "Special guest star"
+  "Doug James": "Announcer"
 adapts_episode: 1959/the-trade-ins
 ids:
   imdb: tt30784074
@@ -19,7 +28,7 @@ sources:
 - title: 'Old Time Radio Researchers: The Twilight Zone, broadcast log'
   url: https://otrr.org/FILES/Synopsis_txt/T_Series/Twilight_Zone.htm
   publisher: Old Time Radio Researchers
-  note: 'Dated log of the 2003-04 syndicated broadcasts (read 2026-11-23, data/research/radio-2026-11-23/otrr-episode-log.tsv); gives this episode as broadcast on 17 January 2004.'
+  note: 'Dated log of the 2003-04 syndicated broadcasts (read 2026-11-23, data/research/radio-2026-11-23/otrr-episode-log.tsv); names Steve King, Johnnie Putman as special guest stars and gives this episode as broadcast on 17 January 2004.'
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (radio series), episode list (Wikipedia)
@@ -28,6 +37,10 @@ sources:
   note: Read directly on 2026-11-23; season, order in season and star match this record.
 - title: 'The Twilight Zone Vortex: A Dimension of Sound (2017), full episode guide'
   url: https://twilightzonevortex.blogspot.com/2017/03/a-dimension-of-sound.html
+- title: 'IMDb: The Twilight Zone Radio Dramas, “The Trade-Ins” (2004), full cast and crew'
+  url: https://www.imdb.com/title/tt30784074/fullcredits/
+  publisher: IMDb
+  note: 'Read 2026-12-04 in a browser. Cast in IMDb''s credits order, with the parts it names; IMDb is edited by its users. It names more of the cast than the star.'
 description: 'A full-cast audio remake of “The Trade-Ins” from the original 1959 series (season 3, 1962), written for
   television by Rod Serling. Adapted for radio by Dennis Etchison, starring H. M. Wynant and Peggy Webber. The story:
   In the future, an elderly couple visits a company that transfers aging minds into young, healthy bodies. They can only
