@@ -11,13 +11,15 @@ Visitors can now:
   page, each segment now names its painting and links to it.
 - See who made the shows look the way they do: the art directors and set decorators of the 1959 series; the
   production design, make-up effects, matte paintings and titles of the 1983 film; the production design and make-up
-  of the 1985 and 2002 series, the 2002 title designer, and the 2019 production designer. Each shows on its film or
+  of the 1985 and 2002 series, the 2002 title designer, and the 2019 production designer; Night Gallery's art
+  directors, make-up (Bud Westmore), title designer (Wayne Fitzgerald) and gallery sculptors. Each shows on its film or
   series page too.
 - Find the cover artists of nine editions of Serling's story books (Robert Foster, Earl E. Mayan, Romas Kukalis,
   Blossom, Bob Larkin, Joe Gannon, Raymond Hermange), shown on each book's page.
 - Filter the Artwork table by a new Show column (1959, Night Gallery, 1983, 1985, 2002, 2019, Rod Serling, comics,
   magazines, books); cover rows now name their artist, and two artists in one field are listed separately.
-- See the 2024 Serling statue in Recreation Park under Art and illustration (public art).
+- See the 2024 Serling statue in Recreation Park (public art) and the 2009 Twilight Zone postage stamp, designed by
+  Carl T. Herrman, under Art and illustration, and the 2019 Night Gallery art retrospective in Altadena under Events.
 
 Known not to work yet:
 - About 60 Night Gallery paintings have no record: no online source names them (they are in Skelton and Benson's

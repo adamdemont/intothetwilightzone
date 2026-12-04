@@ -396,7 +396,7 @@ export const TAXONOMY = [
     subs: [
       { slug: 'art-illustration', title: 'Art and illustration', groups: ['Public art and memorials', 'Portraits and caricatures', 'Art and illustration'], blurb: 'Public art, portraits and caricatures of Serling, artists and works inspired by the show, and art made for the revival\'s campaigns.' },
       { slug: 'covers', title: 'Cover and comic art', isNew: true, groups: ['Comics', 'Magazines', 'Books'], blurb: 'Covers and interior art for the comics, magazines and books. Each cover also appears on the item it covers.' },
-      { slug: 'night-gallery-paintings', title: 'Night Gallery paintings', isNew: true, groups: ['The paintings', 'Paintings for the syndicated episodes', 'About the paintings'], blurb: 'The paintings Serling introduced each Night Gallery story with, the ones made for the syndicated reruns, and the book about them. Each painting also appears on its episode\'s page.' },
+      { slug: 'night-gallery-paintings', title: 'Night Gallery paintings', isNew: true, groups: ['The paintings', 'Paintings for the syndicated episodes', 'The gallery sculptures', 'About the paintings'], blurb: 'The paintings Serling introduced each Night Gallery story with, the ones made for the syndicated reruns, and the book about them. Each painting also appears on its episode\'s page.' },
       { slug: 'production-design', title: 'Make-up and production design', isNew: true, groups: ['Make-up and effects', 'Production design and art direction', 'Matte paintings'], blurb: 'Make-up and effects, production design and matte paintings for every production, from William Tuttle\'s masks to the 2019 revival.' },
       { slug: 'other-artwork', title: 'Other artwork', blurb: 'Artwork that fits no other group.' },
       { slug: 'title-design', title: 'Title design', blurb: 'The opening title sequences.' },
@@ -777,6 +777,7 @@ const ALIASES = {
   'artwork/exhibitions': ['events', 'exhibitions', 'Art exhibitions'],
   // Artwork plan (2026-12-04, D6): public art such as the Serling statue keeps its Places record and is also listed here.
   'artwork/public-art': ['artwork', 'art-illustration', 'Public art and memorials'],
+  'artwork/portraits': ['artwork', 'art-illustration', 'Portraits and caricatures'],
   'events/broadcasts-marathons': ['events', 'broadcasts-marathons', 'TV marathons'],
 };
 /**
@@ -1180,6 +1181,7 @@ function placeWork(d, st, add, id) {
       else if (/title/.test(st)) add('artwork', 'title-design');
       else if (/book-cover/.test(st)) add('artwork', 'covers', 'Books');
       else if (/cover|comic-art|magazine-illustration/.test(st)) add('artwork', 'covers', /magazine/.test(st) || /magazine|tv guide/i.test(d.title ?? '') ? 'Magazines' : 'Comics');
+      else if (/night-gallery-sculpture/.test(st)) add('artwork', 'night-gallery-paintings', 'The gallery sculptures');
       else if (/night-gallery-painting/.test(st)) add('artwork', 'night-gallery-paintings', d.details?.syndication ? 'Paintings for the syndicated episodes' : 'The paintings');
       else if (/art-book/.test(st) && /night gallery/i.test(d.title ?? '')) add('artwork', 'night-gallery-paintings', 'About the paintings');
       // Artwork plan (2026-12-04, section 3): make-up, production design and matte paintings each have a group.

@@ -48,7 +48,7 @@ the Artwork page); gallery shows (Events > Exhibitions); fan art without a maker
 
 | Shelf | Groups |
 |---|---|
-| Night Gallery paintings | The paintings · Paintings for the syndicated episodes *(new)* · About the paintings |
+| Night Gallery paintings | The paintings · Paintings for the syndicated episodes *(new)* · The gallery sculptures *(new)* · About the paintings |
 | Title design | (A to Z) |
 | Make-up and production design | Make-up and effects · Production design and art direction · Matte paintings *(new groups)* |
 | Cover and comic art | Comics · Magazines · Books *(new)* |

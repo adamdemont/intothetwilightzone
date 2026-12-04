@@ -50880,7 +50880,7 @@
   "sort": "cesare danova"
  },
  "people/charles-aidman": {
-  "connection": "Charles Aidman acted in 2 episodes of the 1959 series (“And When the Sky Was Opened” and “Little Girl Lost”); narrated 80 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”).",
+  "connection": "Charles Aidman acted in 2 episodes of the 1959 series (“And When the Sky Was Opened” and “Little Girl Lost”); narrated 80 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -53604,7 +53604,7 @@
   "sort": "elsa lanchester"
  },
  "people/emily-c-chang": {
-  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
+  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -53940,7 +53940,7 @@
   "sort": "fielder cook"
  },
  "people/forest-whitaker": {
-  "connection": "Forest Whitaker narrated 43 episodes of the 2002 series (including “Evergreen” and “One Night at Mercy”).",
+  "connection": "Forest Whitaker narrated 43 episodes of the 2002 series (including “One Night at Mercy” and “Evergreen”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -57240,7 +57240,7 @@
   "sort": "jean carson"
  },
  "people/jean-de-segonzac": {
-  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Cradle of Darkness” and “Night Route”).",
+  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Night Route” and “Cradle of Darkness”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -66660,7 +66660,7 @@
   "sort": "sandy martin"
  },
  "people/sara-amini": {
-  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
+  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -69168,7 +69168,7 @@
   "sort": "werner klemperer"
  },
  "people/wes-craven": {
-  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
+  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -76427,6 +76427,18 @@
   "subcategory": "In the classroom",
   "sort": "appalachian state university first year seminar  the twilight zone"
  },
+ "works/art-direction-night-gallery": {
+  "connection": "The art directors and set decorators of Night Gallery.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
+  "title": "Art direction and set decoration: Night Gallery",
+  "subcategory": "Artwork",
+  "sort": "art direction and set decoration night gallery"
+ },
  "works/art-direction-the-twilight-zone-1959-mgm": {
   "connection": "The art directors and set decorators of the original series.",
   "tier": "core",
@@ -79235,6 +79247,18 @@
   "subcategory": "Artwork",
   "sort": "makeup effects twilight zone the movie 001983"
  },
+ "works/makeup-night-gallery-bud-westmore": {
+  "connection": "The make-up of Night Gallery.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Credits from a published crew list; each name as the source gives it.",
+  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
+  "title": "Make-up: Night Gallery",
+  "subcategory": "Artwork",
+  "sort": "makeup night gallery"
+ },
  "works/makeup-the-twilight-zone-1985": {
   "connection": "The make-up of the 1985 series.",
   "tier": "core",
@@ -79619,6 +79643,18 @@
   "subcategory": "Artwork",
   "sort": "night cry magazine covers"
  },
+ "works/night-gallery-50th-anniversary-art-retrospective-2019": {
+  "connection": "An exhibition of the original Night Gallery paintings, with Tom Wright.",
+  "tier": "related",
+  "tier_reason": "About Night Gallery's art.",
+  "recommendation": "include",
+  "reason": "Reported by Time Out with venue, organizers and dates.",
+  "source_title": "Time Out Los Angeles - Rod Serling's Night Gallery: A 50th Anniversary Art Retrospective",
+  "source_url": "https://www.timeout.com/los-angeles/art/rod-serlings-night-gallery-a-50th-anniversary-art-retrospective",
+  "title": "Rod Serling's Night Gallery: A 50th Anniversary Art Retrospective (Altadena, 2019)",
+  "subcategory": "Artwork",
+  "sort": "rod serlings night gallery a 000050th anniversary art retrospective altadena 002019"
+ },
  "works/night-gallery-blu-ray-kino-imprint": {
   "connection": "Serling's follow-up anthology series, hosted and largely written by him.",
   "tier": "related",
@@ -79630,6 +79666,18 @@
   "title": "Rod Serling's Night Gallery on Blu-ray (Kino Lorber; Imprint box set)",
   "subcategory": "Other",
   "sort": "rod serlings night gallery on bluray kino lorber imprint box set"
+ },
+ "works/night-gallery-gallery-sculptures": {
+  "connection": "The sculptures made for the Night Gallery set.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Credited in a published crew list.",
+  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
+  "title": "Night Gallery gallery sculptures",
+  "subcategory": "Artwork",
+  "sort": "night gallery gallery sculptures"
  },
  "works/night-gallery-goldenberg-pilot-theme-1969": {
   "connection": "Music for Rod Serling's Night Gallery pilot.",
@@ -80237,8 +80285,8 @@
   "tier_reason": "Tied to Rod Serling, Night Gallery or the show's makers.",
   "recommendation": "include",
   "reason": "Pairs with the Twilight Zone title sequences already on the site.",
-  "source_title": "Reflections on Film and Television - Outre Intro: Rod Serling's Night Gallery",
-  "source_url": "https://reflectionsonfilmandtelevision.blogspot.com/2014/10/outre-intro-rod-serlings-night-gallery.html",
+  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
+  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
   "title": "Night Gallery opening title sequence (seasons 1-2)",
   "subcategory": "Artwork",
   "sort": "night gallery opening title sequence seasons 000001000002"
@@ -84533,8 +84581,8 @@
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "about.usps.com",
-  "source_url": "https://about.usps.com/news/state-releases/ny/2009/ny_2009_0811.htm",
+  "source_title": "USPS Postal Bulletin 22262 - Stamp Announcement 09-39, Early TV Memories (design credits)",
+  "source_url": "https://about.usps.com/postal-bulletin/2009/pb22262/html/info1_011.htm",
   "title": "USPS Early TV Memories – The Twilight Zone stamp",
   "subcategory": "Events and honors",
   "sort": "usps early tv memories  the twilight zone stamp"
