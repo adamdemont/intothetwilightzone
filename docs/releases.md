@@ -18,6 +18,8 @@ Visitors can now:
 - Follow only working links: 13 radio dramas no longer link to Audible listings that are gone, and five other pages
   drop a dead link (two AOL article copies, Tor, comicbooks.com, PREVIEWSworld). The Art of George Wilson now cites
   downthetubes.net and ICv2 instead, and its date is corrected to July 2025.
+- Read archive pages and four review pages without a "Content of" row of raw record codes; the "Part of" line
+  above the title already links those records.
 
 Known not to work yet:
 - The two AOL article records (George Clayton Johnson's obituary, the 2024 SerlingFest preview) have no link left;

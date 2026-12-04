@@ -20,6 +20,7 @@ import { assess, TIER_LABEL } from '../lib/assessments';
 import ThemeList from './ThemeList.astro';
 import { inheritedThemes } from '../lib/themes';
 
+// `content_of` is never a fact row: InCategories already links each of those records in the "Part of" line.
 // `skip` hides more recorded fields from the facts list (a page that shows them its own way); the `facts` slot adds
 // dt/dd pairs to it, and the default slot adds sections after the connection panel.
 interface Props { col: string; entry: any; skip?: string[]; type?: string; context?: string }
@@ -40,7 +41,7 @@ const LABEL: Record<string, string> = {
 };
 const label = (k: string) => LABEL[k] ?? (k.charAt(0).toUpperCase() + k.slice(1)).replace(/_/g, ' ');
 const isDate = (k: string) => /date|published|released|first_episode|born|died/.test(k);
-const facts = Object.entries(d).filter(([k, v]) => !SKIP.has(k) && !skip.includes(k) && !(k === 'content_of' && col === 'essays' && d.kind !== 'review') && v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && v.length === 0) && (typeof v !== 'object' || Array.isArray(v)));
+const facts = Object.entries(d).filter(([k, v]) => !SKIP.has(k) && !skip.includes(k) && k !== 'content_of' && v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && v.length === 0) && (typeof v !== 'object' || Array.isArray(v)));
 
 const refList: string[] = [...(d.episodes ?? []), ...(d.appears_in ?? []), ...(d.reviews ?? []), ...(d.covers ?? []), ...(d.adapts_episode ? [d.adapts_episode] : [])];
 const refs = (await Promise.all([...new Set(refList)].map(async (r) => ({ r, t: await resolveRef(r) }))));
