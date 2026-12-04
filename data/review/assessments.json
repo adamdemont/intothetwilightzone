@@ -57240,7 +57240,7 @@
   "sort": "jean carson"
  },
  "people/jean-de-segonzac": {
-  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Cradle of Darkness” and “Night Route”).",
+  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Night Route” and “Cradle of Darkness”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -69168,7 +69168,7 @@
   "sort": "werner klemperer"
  },
  "people/wes-craven": {
-  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
+  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -77711,6 +77711,18 @@
   "subcategory": "Events and honors",
   "sort": "decades rod white and blue twilight zone marathon 002022"
  },
+ "works/del-ray-artisans-art-inspired-by-the-twilight-zone-2019": {
+  "connection": "A group show of art inspired by the series (Alexandria, Virginia, October 2019).",
+  "tier": "related",
+  "tier_reason": "Tribute art made in response to The Twilight Zone.",
+  "recommendation": "include",
+  "reason": "Patch, the local news site, gives the venue, dates and organizer; no artists are named.",
+  "source_title": "Art Inspired by Twilight Zone Exhibit (Patch, Del Ray)",
+  "source_url": "https://patch.com/virginia/delray/art-inspired-twilight-zone-exhibit",
+  "title": "Art Inspired by The Twilight Zone (Del Ray Artisans, 2019)",
+  "subcategory": "Artwork",
+  "sort": "art inspired by the twilight zone del ray artisans 002019"
+ },
  "works/dell-four-color-1173-twilight-zone-1960": {
   "connection": "The first licensed comic book adaptation of The Twilight Zone.",
   "tier": "core",
@@ -79618,6 +79630,18 @@
   "title": "My Life in the Shadow of The Twilight Zone",
   "subcategory": "Fan communities",
   "sort": "my life in the shadow of the twilight zone"
+ },
+ "works/mystic-museum-hitchcock-twilight-zone-tribute-show-2017": {
+  "connection": "A 2017 Burbank tribute art show to Hitchcock and The Twilight Zone, with dioramas of classic episodes.",
+  "tier": "related",
+  "tier_reason": "Tribute art made in response to The Twilight Zone.",
+  "recommendation": "include",
+  "reason": "Reviewed by Artillery magazine, which describes the works; no artists or dates are named, so none are given.",
+  "source_title": "The Mystic Art Zone (Artillery, 2 March 2017)",
+  "source_url": "https://artillerymag.com/mystic-art-zone/",
+  "title": "Hitchcock and Twilight Zone tribute art show (The Bearded Lady's Mystic Museum, 2017)",
+  "subcategory": "Artwork",
+  "sort": "hitchcock and twilight zone tribute art show the bearded ladys mystic museum 002017"
  },
  "works/natas-president-serling": {
   "connection": "Serling served a term as president of the television academy.",
@@ -84322,6 +84346,18 @@
   "title": "The Twilight Zone: Essential Episodes (55th Anniversary Collection)",
   "subcategory": "Other",
   "sort": "twilight zone essential episodes 000055th anniversary collection"
+ },
+ "works/twilight-zone-exhibition-arsenal-contemporary-night-gallery-2026": {
+  "connection": "A 2026 New York gallery exhibition named for the series and, per its press release, inspired by Serling's show.",
+  "tier": "related",
+  "tier_reason": "Tribute art made in response to The Twilight Zone.",
+  "recommendation": "include",
+  "reason": "The galleries' own press release names the seven artists and dates; closing date conflicts, both given.",
+  "source_title": "Twilight Zone, press release (Night Gallery)",
+  "source_url": "https://nightgallery.ca/exhibitions/twilight-zone/press-release",
+  "title": "Twilight Zone (Arsenal Contemporary and Night Gallery exhibition, 2026)",
+  "subcategory": "Artwork",
+  "sort": "twilight zone arsenal contemporary and night gallery exhibition 002026"
  },
  "works/twilight-zone-fan-favorites-2012": {
   "connection": "A curated sampler of classic episodes.",

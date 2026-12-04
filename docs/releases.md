@@ -12,6 +12,9 @@ Visitors can now:
 - Find the art prints of the paintings Universal sold in 1972 (under Collect, posters and prints).
 - See the ten paintings made for the syndicated Sixth Sense episodes credited to Jaroslav Gebr, and the gallery's
   sculptures credited to Phil Vanderlei, as the sources say.
+- Find three more tribute art shows: Del Ray Artisans' "Art Inspired by The Twilight Zone" (Alexandria, 2019), the
+  Hitchcock and Twilight Zone show at the Mystic Museum (Burbank, 2017), and "Twilight Zone" at Arsenal Contemporary
+  (New York, 2026).
 
 Known not to work yet:
 - There are still no pictures of the artwork itself: every painting, cover and design is under copyright (linked
