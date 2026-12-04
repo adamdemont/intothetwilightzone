@@ -3,6 +3,25 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-04 — Collect, second pass: cleaner table, a short history, radio CD sets
+
+Visitors can now:
+- Read a short history of collecting the show at the top of Collect, from the 1958 board-game offer Serling turned
+  down to Funko's 2024 Pop! figures, with a reminder that nothing here is for sale and a link to My Zone.
+- Trust the Official column for home video: 26 DVDs of other shows that reference The Twilight Zone (ALF, Buffy,
+  Garfield and Friends...) are now "Unofficial and inspired", like the shows themselves.
+- See each release once: a release with a page of its own (the 1983 film's Blu-rays, Fan Favorites, the Complete '80s
+  Series, the 2012 Blu-ray box, the 2019 Season One discs, the Night Gallery Blu-rays) is one row, linked to that page.
+- Read figures, cards, clothing and props as Physical (some said "Both" because their text mentioned an online shop).
+- Find the radio dramas' CD, cassette and download sets under a new "Audio releases" category, the 2009 Twilight
+  Zone postage stamp under Collectibles, and Pollard Banknote's licensed 2019 instant-ticket offer in Play.
+- See all five figures of Bif Bang Pow!'s 2016 Series 4 (Don Carter, Jerry and Willie, Hansen, Alicia, Marsha
+  White), the 2022 diorama editions, the Hallmark ornament's museum record and the 2025 Blu-ray's label.
+
+Known not to work yet:
+- Release years are still missing for some Bif Bang Pow! and Sideshow figures, tin totes and shirts: the pages read
+  give none.
+
 ## 2026-12-04 — Adam's overnight review applied: 208 records published, last broken links removed
 
 Visitors can now:

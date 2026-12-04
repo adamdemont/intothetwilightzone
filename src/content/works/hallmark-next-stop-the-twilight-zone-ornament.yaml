@@ -4,21 +4,24 @@ subtype: ornament
 year: 2009
 creator: Hallmark
 description: >-
-  A 2009 Hallmark Keepsake Christmas ornament with a Twilight Zone theme. An example is held in The Henry Ford museum's
-  ornament collection.
+  A 2009 Hallmark Keepsake Christmas ornament: a battery-operated miniature television whose screen lights up and
+  which plays moments from the show's theme when its button is pressed. Made of plastic and cardboard, designed in
+  Kansas City and made in China. An example is held by The Henry Ford (object 2019.65.6753), in its Party Shop Hallmark
+  Keepsake Ornament Collection.
 details:
   line: Keepsake Ornaments
   series: The Twilight Zone (1959)
   items:
   - '"Next Stop: The Twilight Zone" ornament'
   licensed: true
-  museum_object: The Henry Ford artifact 518331
+  museum_object: The Henry Ford, object ID 2019.65.6753 (artifact page 518331)
+  features: lights up a miniature TV screen and plays moments from the theme (battery-operated)
   other_years: No other TZ-branded Hallmark Keepsake ornaments verified in this pass
 sources:
-- title: thehenryford.org
+- title: 'The Henry Ford: Hallmark "Next Stop: The Twilight Zone" Christmas Ornament, 2009'
   url: https://www.thehenryford.org/collections/explore/artifact/518331
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-04'
 publisher: Hallmark Keepsake
 relevance: core
 media:

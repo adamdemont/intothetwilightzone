@@ -3,18 +3,26 @@ kind: event
 subtype: postage-stamp
 year: 2009
 creator: United States Postal Service
-description: A 44-cent stamp showing Serling in The Twilight Zone, part of a 20-stamp Early TV Memories sheet. The
-  Postal Service unveiled it in his hometown.
+description: A 44-cent stamp showing Serling in The Twilight Zone, part of the 20-stamp Early TV Memories sheet issued
+  on 11 August 2009 (first-day ceremony at the Academy of Television Arts and Sciences, North Hollywood). Art director
+  Carl T. Herrman designed the sheet; Ashton Potter printed about 50 million stamps. The Postal Service also unveiled it
+  in Serling's hometown, Binghamton. The National Postal Museum holds a mint example (2009.2029.541; Scott 4414s).
 details:
   location: USA (Binghamton unveiling at the Broome County Forum, 236 State St)
   dates: Sheet issued 2009; Binghamton unveiling 2009-08-11
   place: locations/broome-county-forum-theatre
 sources:
+- title: 'USPS: "Early TV Memories" Stamps Commemorate Golden Age of Television (national release)'
+  url: https://about.usps.com/news/national-releases/2009/pr09_070.htm
+- title: 'Smithsonian National Postal Museum: 44c The Twilight Zone single (2009.2029.541)'
+  url: https://dashboard.si.edu/object/44c-twilight-zone-single:npm_2009.2029.541
 - title: about.usps.com
   url: https://about.usps.com/news/state-releases/ny/2009/ny_2009_0811.htm
 - title: mysticstamp.com
   url: https://www.mysticstamp.com/4414s-2009-44c-early-tv-memories-the-twilight-zone
 - title: forgottenhollywood.com
   url: https://forgottenhollywood.com/hollywood-history/forgotten-hollywood-twilight-zone-celebrates-50-years.php
+categories:
+- merchandise/collectibles
 research_confidence: high
-last_verified: '2026-11-19'
+last_verified: '2026-12-04'
