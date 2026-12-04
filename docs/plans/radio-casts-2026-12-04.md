@@ -41,7 +41,7 @@ and confidence stays as the record had it.
   against the browser copy by checksum. 17 IMDb ids added.
 - 87 episodes now list more than the star (24 before). 89 still name only the star: IMDb lists only the star and the
   announcer for them (The Jeopardy Room: not even the star; ours comes from Wikipedia).
-- Guest stars from the Old Time Radio Researchers' broadcast log added to 30 episodes as "Special guest star".
+- Guest stars from the Old Time Radio Researchers' broadcast log added to 29 episodes as "Special guest star".
 
 ## Decided here (Adam reviews later), continued
 - Where IMDb and an earlier list spell a name differently, IMDb's spelling (tied to an IMDb profile) is kept: Karen

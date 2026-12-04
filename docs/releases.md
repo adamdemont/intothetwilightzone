@@ -8,7 +8,7 @@ known not to work yet.
 Visitors can now:
 - See who plays whom on 87 of the 176 Twilight Zone Radio Dramas episodes (24 before): each episode page has a
   Cast line with every actor IMDb credits, the part each one plays where IMDb names it, and the announcer, Doug James.
-- See the special guest stars (Chicago radio and TV personalities) named for 30 episodes in the Old Time Radio
+- See the special guest stars (Chicago radio and TV personalities) named for 29 episodes in the Old Time Radio
   Researchers' log of the 2003-04 broadcasts.
 - Follow every cast member to their People page; actors already on the site (Jason Alexander, Adam West, Mike Starr
   and others) are matched by their IMDb id, so their radio parts appear with their television work.
