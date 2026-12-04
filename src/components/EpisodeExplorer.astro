@@ -10,6 +10,7 @@ import type { ExEntry } from '../lib/television';
 import ThemeList from './ThemeList.astro';
 import { THEMES, topThemes } from '../lib/themes';
 import { segmentPodcastCounts } from '../lib/podcast-episodes';
+import { getCollection } from 'astro:content';
 
 // `parent` is the level of the heading the explorer sits under (1 when it follows the page's h1), so the season and
 // entry headings continue the outline without skipping a level.
@@ -17,6 +18,13 @@ interface Props { entries: ExEntry[]; id?: string; noun?: string; groupLabel?: s
 const { entries, id = 'ex', noun = 'episodes', groupLabel = 'Season', parent = 2 } = Astro.props;
 // Podcasts plan, found for later (done 2026-11-24): podcast episodes whose titles name a Night Gallery segment.
 const podCount = entries.some((e) => e.segments.length) ? await segmentPodcastCounts() : new Map<string, number>();
+// Artwork plan (2026-12-04, D3): the Night Gallery painting that introduced a segment, matched by the painting's
+// `details.segment` title (before any bracket) and, where set, its `content_of` episode.
+const paintings = entries.some((e) => e.segments.length)
+  ? (await getCollection('works')).filter((w) => w.data.kind === 'artwork' && /night-gallery-painting/.test(w.data.subtype ?? '') && !w.data.duplicate_of && w.data.details?.segment)
+  : [];
+const paintingFor = (epId: string, title: string) => paintings.find((w) => String(w.data.details!.segment).replace(/\s*\(.*$/, '').toLowerCase() === title.toLowerCase()
+  && (!w.data.content_of.length || w.data.content_of.includes(`films/${epId}`)));
 
 const peopleOf = (e: ExEntry) => [...new Set([...e.writers, ...e.directors, ...e.cast, ...e.segments.flatMap((s) => [...s.writers, ...s.directors, ...s.cast, ...s.source_authors])])];
 const people = [...new Set(entries.flatMap(peopleOf))].sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
@@ -79,6 +87,7 @@ const slug = (g: string) => `${id}-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')
                   <li id={`${e.id}-${i + 1}`}>
                     <strong>{sg.title}</strong>
                     {sg.adapts && <span class="small"> · adapts <a href={sg.adapts.href}>{sg.adapts.title}</a></span>}
+                    {paintingFor(e.id, sg.title) && (() => { const w = paintingFor(e.id, sg.title)!; return <p class="small">Painting: <a href={`/works/${w.id}/`}>{w.data.title.replace(/^Night Gallery painting: /, '')}</a>{w.data.creator && <span class="muted"> by {w.data.creator}</span>}</p>; })()}
                     {sg.summary && <p class="small">{sg.summary}</p>}
                     <ThemeList slugs={sg.themes} as="line" />
                     {sg.source_title && <p class="small">Based on {sg.story ? <a href={sg.story.href}>“{sg.source_title}”</a> : <>“{sg.source_title}”</>}{sg.source_authors.length > 0 && <> by {sg.source_authors.map((n, i) => <>{i > 0 && ', '}<a href={personUrl(n)}>{n}</a></>)}</>}{sg.story?.first && <span class="muted"> (first published in {sg.story.first})</span>}</p>}

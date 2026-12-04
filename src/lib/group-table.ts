@@ -319,19 +319,33 @@ export async function groupTables(): Promise<Map<string, Table>> {
       { key: 'year', label: 'Year', sort: 'date', narrow: true }, off]);
   }
   {
-    // Artwork: kind, artist, year, what it was made for.
+    // Artwork: kind, artist, year, the show it belongs to, what it was made for (Artwork plan, 2026-12-04, section 5).
     const c = get('artwork'); const b = new Builder();
     const SHELF: Record<string, string> = { 'night-gallery-paintings': 'Night Gallery painting', 'title-design': 'Title design', 'other-artwork': 'Other artwork' };
+    const GROUP_KIND: Record<string, string> = { Comics: 'Comic cover', Magazines: 'Magazine cover', Books: 'Book cover', 'About the paintings': 'Book about the paintings', 'Paintings for the syndicated episodes': 'Night Gallery painting', 'Make-up and effects': 'Make-up', 'Production design and art direction': 'Production design', 'Matte paintings': 'Matte painting', 'Public art and memorials': 'Public art', 'Portraits and caricatures': 'Portrait or caricature' };
+    // Which show a piece belongs to: the record's own `details.show`, else what its shelf, group or title says.
+    const SHOWS: [RegExp, string][] = [[/night gallery/i, 'Night Gallery'], [/the movie|\b1983\b/i, 'Twilight Zone: The Movie (1983)'], [/\(1985|1985-|\b1985\b series/i, 'The Twilight Zone (1985)'], [/\(2002|2002-|upn/i, 'The Twilight Zone (2002)'], [/\(2019|2019|2020|season 2 art|cbs all access/i, 'The Twilight Zone (2019)'], [/tuttle|\(1959|1959|season 1 opening|seasons? \d/i, 'The Twilight Zone (1959)']];
+    const showOf = (e: Entry, d: any, slug: string): string | undefined => {
+      if (d.details?.show) return String(d.details.show);
+      if (slug === 'night-gallery-paintings') return 'Night Gallery';
+      if (slug === 'covers') return e.group === 'Magazines' ? (/twilight zone magazine|night cry/i.test(`${e.title} ${d.magazine ?? ''}`) ? 'Twilight Zone Magazine' : 'Magazines') : e.group === 'Books' ? 'Books' : 'Comics';
+      const t = `${e.title} ${d.details?.series ?? ''} ${d.details?.for ?? ''}`;
+      if (/rod serling/i.test(e.title) && !/twilight zone \(|night gallery/i.test(e.title)) return 'Rod Serling';
+      return SHOWS.find(([re]) => re.test(t))?.[1];
+    };
     for (const s of shelvesOf(c)) for (const e of s.entries) {
       const r = rec(e); const d = r?.data ?? {};
-      const kind = s.slug === 'covers' ? (e.group === 'Comics' ? 'Comic cover' : 'Magazine cover') : s.slug === 'production-design' ? (/make-?up|prosthetic|mask/i.test(`${e.title} ${d.subtype ?? ''}`) ? 'Make-up' : 'Production design') : s.slug === 'art-illustration' ? (/illustrat/i.test(`${d.subtype ?? ''} ${e.title}`) ? 'Illustration' : 'Art') : SHELF[s.slug] ?? s.title;
-      const artist = s.slug === 'covers' ? (e.meta?.match(/cover by ([^·]+)/)?.[1]?.split(/,\s*/) ?? []) : list(d.creator);
-      b.add(e, { v: { kind, artist, for: s.slug === 'covers' ? e.title.replace(/^Cover: /, '') : d.details?.for },
-        o: { artist: artist[0] ? sortKey(artist[0]) : undefined, year: yearIn(d.year ?? d.cover_date ?? e.meta) } });
+      const kind = GROUP_KIND[e.group ?? ''] ?? (s.slug === 'covers' ? 'Comic cover' : s.slug === 'production-design' ? 'Make-up' : s.slug === 'art-illustration' ? (/illustrat/i.test(`${d.subtype ?? ''} ${e.title}`) ? 'Illustration' : 'Art') : SHELF[s.slug] ?? s.title);
+      // Cover rows from Comics and Magazines name the artist in their meta; artwork records name them in `creator`.
+      const fromMeta = s.slug === 'covers' ? e.meta?.match(/cover by ([^·]+)/)?.[1]?.split(/,\s*/) : undefined;
+      const artist = (fromMeta?.length ? fromMeta : list(d.creator).flatMap((x) => x.split(/;\s*/))).map((x) => x.trim()).filter(Boolean);
+      const madeFor = d.details?.for ?? d.details?.segment ?? (s.slug === 'covers' && r?.col !== 'works' ? e.title.replace(/^Cover: /, '') : undefined);
+      b.add(e, { v: { kind, artist, show: showOf(e, d, s.slug), for: madeFor },
+        o: { artist: artist[0] ? sortKey(artist[0]) : undefined, year: yearIn(d.year ?? d.cover_date ?? d.opened ?? e.meta) } });
     }
     finish('artwork', 'Artwork', 'works of art', b, [
       { key: 'kind', label: 'Kind', filter: true }, { key: 'artist', label: 'Artist', filter: true, sort: 'text' }, { key: 'year', label: 'Year', sort: 'date', narrow: true },
-      { key: 'for', label: 'Made for' }, off]);
+      { key: 'show', label: 'Show', filter: true }, { key: 'for', label: 'Made for' }, off]);
   }
 
   // ---------- Listen ----------

@@ -3,6 +3,28 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-04 — Artwork: Night Gallery's paintings, the make-up and design of every production, book cover art
+
+Visitors can now:
+- Look up 37 more Night Gallery paintings (46 in all), each credited to Jaroslav Gebr (the pilot) or Tom Wright (the
+  series) as the sources say, including ten painted for the syndicated reruns of The Sixth Sense. On the Night Gallery
+  page, each segment now names its painting and links to it.
+- See who made the shows look the way they do: the art directors and set decorators of the 1959 series; the
+  production design, make-up effects, matte paintings and titles of the 1983 film; the production design and make-up
+  of the 1985 and 2002 series, the 2002 title designer, and the 2019 production designer. Each shows on its film or
+  series page too.
+- Find the cover artists of nine editions of Serling's story books (Robert Foster, Earl E. Mayan, Romas Kukalis,
+  Blossom, Bob Larkin, Joe Gannon, Raymond Hermange), shown on each book's page.
+- Filter the Artwork table by a new Show column (1959, Night Gallery, 1983, 1985, 2002, 2019, Rod Serling, comics,
+  magazines, books); cover rows now name their artist, and two artists in one field are listed separately.
+- See the 2024 Serling statue in Recreation Park under Art and illustration (public art).
+
+Known not to work yet:
+- About 60 Night Gallery paintings have no record: no online source names them (they are in Skelton and Benson's
+  2020 book The Art of Darkness, which is print only).
+- No source read names the sculptor of the Serling statue (only the company, Statues.com), or the designers of the
+  1959 series' openings after season one's UPA sequence.
+
 ## 2026-12-04 — Adam's overnight review applied: 208 records published, last broken links removed
 
 Visitors can now:
