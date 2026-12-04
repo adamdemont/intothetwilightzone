@@ -297,10 +297,13 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
       // Articles plan (2026-12-02, D2): an article or essay stays on its Read table and is also shown on the pages of the
       // people, films and series it is about (its `content_of`; the episodes it discusses already list it under "In print").
       const asArticle = col === 'essays' && !contentOf(col, d) && (d.content_of ?? []).length > 0;
-      const content = contentOf(col, d) ?? (asArticle ? { kind: 'text', label: d.kind === 'article' ? 'Article' : d.kind === 'interview' ? 'Interview' : 'Essay' } : null);
+      // Artwork plan (2026-12-04, D3): artwork is a category and content. A painting, cover or design stays on the Artwork
+      // table and is also shown on the episode, film, series or book its `content_of` names.
+      const asArtwork = col === 'works' && d.kind === 'artwork' && !contentOf(col, d) && (d.content_of ?? []).length > 0;
+      const content = contentOf(col, d) ?? (asArticle ? { kind: 'text', label: d.kind === 'article' ? 'Article' : d.kind === 'interview' ? 'Interview' : 'Essay' } : asArtwork ? { kind: 'image', label: 'Artwork' } : null);
       if (content) {
         const parents: { key: string; title: string; href?: string }[] = [];
-        for (const ref of asArticle ? d.content_of : contentParents(col, d)) {
+        for (const ref of asArticle || asArtwork ? d.content_of : contentParents(col, d)) {
           const pk = resolveParent(ref);
           if (!pk || pk === key || parents.some((x) => x.key === pk)) continue;
           const t = describeKey(pk);
