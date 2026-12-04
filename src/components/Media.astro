@@ -33,7 +33,7 @@ const human = (s?: string) => s?.replace(/-/g, ' ');
                 {m.embed && <MediaEmbed embed={m.embed} title={m.title} uploader={m.uploader} />}
                 {!m.external && m.type === 'audio' && <audio controls preload="none" src={m.href} />}
                 {!m.external && m.type === 'video' && <video controls preload="none" src={m.href} />}
-                {!m.external && m.type === 'image' && <img src={m.href} alt={m.title} loading="lazy" />}
+                {!m.external && m.type === 'image' && /\.(webp|jpe?g|png|gif|svg)$/i.test(m.href) && <img src={m.href} alt={m.title} loading="lazy" />}
                 <p class="small muted">{others.length > 0 && <>Also on: {others.slice(0, 6).map((o, i) => <>{i > 0 && ', '}{o.href ? <a href={o.href}>{o.title}</a> : o.title}</>)}{others.length > 6 && ` and ${others.length - 6} more`}. </>}<a href={mediaTypeHref(m.type, { id: m.id })}>Media Library</a></p>
               </li>
             );
