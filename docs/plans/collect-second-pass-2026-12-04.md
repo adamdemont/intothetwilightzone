@@ -73,4 +73,16 @@ Unlicensed items stay visible and labelled so collectors can tell them apart.
 - Nothing blocking.
 
 ## Found, for later
-- (filled in as the work runs)
+Each item says why it is not done.
+- **Release years still missing** for some Bif Bang Pow! 8-inch singles, bobble heads and tin totes, three Sideshow
+  12-inch figures, and the Trevco and 80sTees shirts: the maker, news and checklist pages read give no date, and shop
+  pages are not used to date things. The Sideshow Invader (2003) and the 2010 Talky Tina and Willie set were dated.
+- **Night Gallery merchandise:** searches found no licensed Night Gallery toy, replica or card set; its home video is
+  complete from the film records.
+- **The 1985 series on VHS or laserdisc:** no release found (the fan wiki and the release pages read list none).
+- **Bif Bang Pow! two-packs and single-carded figures** (for example the Gremlin and Jason Foster two-pack and the
+  Series 1 singles) are separate products with separate records; kept as separate rows.
+- **Twilight Zone: The Movie's first home video date:** Wikipedia's "1983 in home video" says 20 December 1983; KQEK says
+  about a year after the film. Both are on the film page; the earlier date is shown.
+- **The Definitive Edition and Blu-ray season records** now stand behind their season rows instead of adding a row of
+  their own.
