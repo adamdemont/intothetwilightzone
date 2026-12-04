@@ -1266,6 +1266,9 @@ function placeWork(d, st, add, id) {
       // names him. His seminars and classes are "Teaching".
       if (isSerlingName(d.creator)) add('lectures', 'serling-lectures', /seminar|class/.test(st) ? 'Teaching' : 'Speeches and lectures');
       else add('lectures', 'academic');
+      // Lectures plan (2026-12-04, D2): a Serling speech whose text is online also heads Essays, as the printed
+      // speeches in the essays collection do (the Moorpark speech moved here when its two records were merged).
+      if (isSerlingName(d.creator) && /speech|address/.test(st) && d.links?.online) add('reading', 'essays', "Rod Serling's own essays and speeches", '00');
       return;
     case 'legal':
       add('events', 'legal', LEGAL_GROUP(st));

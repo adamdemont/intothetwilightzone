@@ -31023,8 +31023,8 @@
   "connection": "A lecture and interview Serling gave at Elmira College, New York, on 1 May 1975, weeks before his death, recorded by Pacifica Radio.",
   "tier": "core",
   "tier_reason": "Writing about the show.",
-  "recommendation": "include",
-  "reason": "Core piece of writing: a complete record of the franchise should have it.",
+  "recommendation": "exclude",
+  "reason": "Duplicate of works/serling-elmira-college-1975; the other record is kept. This one stays hidden so the importer does not recreate it.",
   "source_title": "Pacifica Radio Archives",
   "source_url": "https://web.archive.org/web/20250125114025/https://pacificaradioarchives.org/node/8692",
   "title": "A Glimpse into the Twilight Zone (Elmira College lecture, 1975)",
@@ -34791,8 +34791,8 @@
   "connection": "Recorded UCLA talk in which Serling urges writers and audiences not to look away from prejudice and cruelty.",
   "tier": "related",
   "tier_reason": "Writing by or about Rod Serling.",
-  "recommendation": "include",
-  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "recommendation": "exclude",
+  "reason": "Duplicate of works/serling-ucla-1966; the other record is kept. This one stays hidden so the importer does not recreate it.",
   "source_title": "Articles (Rod Speaks Out) - Rod Serling Memorial Foundation",
   "source_url": "https://rodserling.com/rod-speaks-out/",
   "title": "Rod Serling: Don't Ignore Evil",
@@ -34899,8 +34899,8 @@
   "connection": "Campus talk in which Serling speaks out against loyalty oaths, the Vietnam War and social injustice.",
   "tier": "related",
   "tier_reason": "Writing by or about Rod Serling.",
-  "recommendation": "include",
-  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "recommendation": "exclude",
+  "reason": "Duplicate of works/serling-moorpark-college-1968; the other record is kept. This one stays hidden so the importer does not recreate it.",
   "source_title": "Articles (Rod Speaks Out) - Rod Serling Memorial Foundation",
   "source_url": "https://rodserling.com/rod-speaks-out/",
   "title": "Rod Serling Rips Loyalty Oaths, the Vietnam War, and Social Inequity",
@@ -35487,8 +35487,8 @@
   "connection": "Serling's lecture at the Library of Congress on 4 October 1968, broadcast by National Educational Radio, on what television and the other mass media demand of a serious writer.",
   "tier": "related",
   "tier_reason": "Writing by or about Rod Serling.",
-  "recommendation": "include",
-  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "recommendation": "exclude",
+  "reason": "Duplicate of works/serling-library-of-congress-lecture-1968; the other record is kept. This one stays hidden so the importer does not recreate it.",
   "source_title": "Unlocking the Airwaves (University of Maryland)",
   "source_url": "https://archive.mith.umd.edu/airwaves/episode/cpb-aacip-500-bz619d02/",
   "title": "The Challenge of the Mass Media to the 20th Century Writer (Library of Congress lecture, 1968)",
@@ -36519,8 +36519,8 @@
   "connection": "Recordings of Serling teaching and discussing television writing with Ithaca College students late in his life.",
   "tier": "related",
   "tier_reason": "Writing by or about Rod Serling.",
-  "recommendation": "include",
-  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "recommendation": "exclude",
+  "reason": "Duplicate of works/ithaca-college-writing-for-television-videos; the other record is kept. This one stays hidden so the importer does not recreate it.",
   "source_title": "Articles (Rod Speaks Out) - Rod Serling Memorial Foundation",
   "source_url": "https://rodserling.com/rod-speaks-out/",
   "title": "Writing for Television Discussions (Ithaca College)",
@@ -50712,7 +50712,7 @@
   "sort": "cameron mitchell"
  },
  "people/carl-amari": {
-  "connection": "Carl Amari performed in 1 Twilight Zone radio drama (“Free Dirt”).",
+  "connection": "Carl Amari performed in 35 Twilight Zone radio dramas (“A Kind of Stopwatch”, “A Nice Place to Visit”, “A Passage for Trumpet” and others).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -51144,7 +51144,7 @@
   "sort": "christian nyby"
  },
  "people/christian-stolte": {
-  "connection": "Christian Stolte performed in 2 Twilight Zone radio dramas (“An Occurrence at Owl Creek Bridge” and “Two Thousand-Twelve”).",
+  "connection": "Christian Stolte performed in 16 Twilight Zone radio dramas (“A Short Drink from a Certain Fountain”, “A World of Difference”, “An Occurrence at Owl Creek Bridge” and others).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -51900,7 +51900,7 @@
   "sort": "danny cooksey"
  },
  "people/danny-goldring": {
-  "connection": "Danny Goldring performed in 2 Twilight Zone radio dramas (“Missing, Presumed Dead” and “The Gift”).",
+  "connection": "Danny Goldring performed in 6 Twilight Zone radio dramas (“An Occurrence at Owl Creek Bridge”, “Missing, Presumed Dead”, “Rest Stop” and others).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -52248,7 +52248,7 @@
   "sort": "david p harmon"
  },
  "people/david-pasquesi": {
-  "connection": "David Pasquesi performed in 2 Twilight Zone radio dramas (“I Sing the Body Electric” and “Nanobots”).",
+  "connection": "David Pasquesi performed in 4 Twilight Zone radio dramas (“I Sing the Body Electric”, “Nanobots”, “Ten Days” and others).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -57396,7 +57396,7 @@
   "sort": "jeff kober"
  },
  "people/jeff-morrow": {
-  "connection": "Jeff Morrow acted in 1 episode of the 1959 series (“Elegy”); performed in 1 Twilight Zone radio drama (“Nothing in the Dark”).",
+  "connection": "Jeff Morrow acted in 1 episode of the 1959 series (“Elegy”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -58104,7 +58104,7 @@
   "sort": "joanne linville"
  },
  "people/jobe-cerny": {
-  "connection": "JoBe Cerny performed in 1 Twilight Zone radio drama (“The New Exhibit”).",
+  "connection": "JoBe Cerny performed in 20 Twilight Zone radio dramas (“A Penny for Your Thoughts”, “...And Cauldron Bubble”, “Execution” and others).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -59304,7 +59304,7 @@
   "sort": "jonathan winters"
  },
  "people/jordan-peele": {
-  "connection": "Jordan Peele wrote 1 episode of the 2019 series (“Downtime”); narrated 20 episodes of the 2019 series (including “The Comedian” and “Nightmare at 30,000 Feet”).",
+  "connection": "Jordan Peele wrote 1 episode of the 2019 series (“Downtime”); narrated 20 episodes of the 2019 series (including “Nightmare at 30,000 Feet” and “The Comedian”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -62640,7 +62640,7 @@
   "sort": "mike nussbaum"
  },
  "people/mike-starr": {
-  "connection": "Mike Starr performed in 11 Twilight Zone radio dramas (“A Most Unusual Camera”, “A Passage for Trumpet”, “A Thing About Machines” and others).",
+  "connection": "Mike Starr performed in 17 Twilight Zone radio dramas (“A Most Unusual Camera”, “A Passage for Trumpet”, “A Thing About Machines” and others).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -63972,7 +63972,7 @@
   "sort": "paul le mat"
  },
  "people/paul-lynch": {
-  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “A Message from Charity” and “Examination Day”).",
+  "connection": "Paul Lynch directed 10 episodes of the 1985 series (including “Examination Day” and “A Message from Charity”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -67176,7 +67176,7 @@
   "sort": "stacey nelkin"
  },
  "people/stacy-keach": {
-  "connection": "Stacy Keach performed in 4 Twilight Zone radio dramas (“The Bard”, “The Encounter”, “The Fever” and others).",
+  "connection": "Stacy Keach performed in 1 Twilight Zone radio drama (“The Bard”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -76307,6 +76307,18 @@
   "subcategory": "Honors and awards",
   "sort": "academy award  best live action short subject 001963 robert enrico la rivire du hibou"
  },
+ "works/achieve-the-core-maple-street-grade7": {
+  "connection": "A free grade 7 English lesson on Serling's teleplay, written for the Anthology Alignment Project to match the Holt Elements of Literature anthology.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core education: a complete record of the franchise should have it.",
+  "source_title": "Achieve the Core: Monsters Are Due on Maple Street",
+  "source_url": "https://achievethecore.org/page/1717/monsters-are-due-on-maple-street",
+  "title": "\"Monsters Are Due on Maple Street\" grade 7 lesson (Achieve the Core)",
+  "subcategory": "In the classroom",
+  "sort": "monsters are due on maple street grade 000007 lesson achieve the core"
+ },
  "works/adg-gallery-800-tribute-to-jaroslav-gebr-2017": {
   "connection": "Gebr painted pilot canvases for Rod Serling's Night Gallery.",
   "tier": "tangential",
@@ -77254,6 +77266,18 @@
   "title": "Calisphere – The Interviews: An Oral History of Television",
   "subcategory": "Links and resources",
   "sort": "calisphere  the interviews an oral history of television"
+ },
+ "works/caruana-great-minds-great-ideas-2021": {
+  "connection": "Jennifer Caruana's talk on Serling's writing and activism in the Great Minds, Great Ideas lecture series on October 21, 2021.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Manlius Library (YouTube): Great Minds, Great Ideas Lecture Series: Jennifer Caruana talks about Rod Serling",
+  "source_url": "https://www.youtube.com/watch?v=xiJuIO8fuGI",
+  "title": "\"The Improbable Made Possible: The Art and Advocacy of Rod Serling\" (Jennifer Caruana, 2021)",
+  "subcategory": "Other",
+  "sort": "improbable made possible the art and advocacy of rod serling jennifer caruana 002021"
  },
  "works/cayuga-productions": {
   "connection": "Serling set up Cayuga Productions to make The Twilight Zone and named it after Cayuga Lake in upstate New York, where his family spent summers.",
@@ -78286,6 +78310,18 @@
   "title": "Another Dimension: A Twilight Zone art show (Gallery 1988)",
   "subcategory": "Artwork",
   "sort": "another dimension a twilight zone art show gallery 001988"
+ },
+ "works/george-clayton-johnson-rod-serling-conference-keynote-2009": {
+  "connection": "Twilight Zone writer George Clayton Johnson gave the keynote at Ithaca College's Rod Serling Conference, \"Celebrating 50 Years of The Twilight Zone\", on October 2-3, 2009.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "TV Obscurities: Rod Serling Conference: Celebrating 50 Years of The Twilight Zone",
+  "source_url": "https://www.tvobscurities.com/2009/09/rod-serling-conference-celebrating-50-years-of-the-twilight-zone/",
+  "title": "George Clayton Johnson keynote, Rod Serling Conference at Ithaca College (2009)",
+  "subcategory": "Other",
+  "sort": "george clayton johnson keynote rod serling conference at ithaca college 002009"
  },
  "works/germany-unwahrscheinliche-geschichten-and-five-dubbing-waves": {
   "connection": "West German television showed one episode in 1961.",
@@ -79475,6 +79511,18 @@
   "subcategory": "Games",
   "sort": "midnight scenes the nanny"
  },
+ "works/mike-lynn-tropes-and-tales-course": {
+  "connection": "A course on The Twilight Zone taught at an Illinois community college by Mike Lynn, a retired advertising executive, as reported by SYFY Wire in May 2026.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core education: a complete record of the franchise should have it.",
+  "source_title": "SYFY Wire: He Retired From Advertising, Then Dedicated His Life to The Twilight Zone (Josh Weiss, 2026-05-01)",
+  "source_url": "https://www.syfy.com/index%2ephp/syfy-wire/former-advertising-executive-mike-lynn-became-twilight-zone-lecturer",
+  "title": "\"The Twilight Zone: Tropes and Tales\" (Mike Lynn, community college course)",
+  "subcategory": "In the classroom",
+  "sort": "twilight zone tropes and tales mike lynn community college course"
+ },
  "works/miniature-partly-colorized-for-its-1984-return": {
   "connection": "When the 'Miniature' lawsuit was finally out of the way, CBS showed the episode again in 1984 as part of a Twilight Zone anniversary special, more than 20 years after it first aired.",
   "tier": "core",
@@ -80531,6 +80579,18 @@
   "subcategory": "Artwork",
   "sort": "time enough at last by phantom city creative bottleneck gallery 002026"
  },
+ "works/phruksachart-nyu-speculative-anti-racisms-2017": {
+  "connection": "A public talk in New York University's Department of Cinema Studies on September 27, 2017.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "NYU Tisch Cinema Studies: Rod Serling's Speculative Anti-racisms",
+  "source_url": "https://tisch.nyu.edu/cinema-studies/events/fall-2017/rod-serling-speculative-anti-racisms",
+  "title": "\"Rod Serling's Speculative Anti-racisms\" (Melissa Phruksachart, NYU, 2017)",
+  "subcategory": "Other",
+  "sort": "rod serlings speculative antiracisms melissa phruksachart nyu 002017"
+ },
  "works/pinball-fx-vr-twilight-zone": {
   "connection": "A VR version of the licensed 1993 Bally Twilight Zone pinball table.",
   "tier": "core",
@@ -80578,6 +80638,18 @@
   "title": "The Twilight Zone: Special Edition (Japanese laserdisc series)",
   "subcategory": "Other",
   "sort": "twilight zone special edition japanese laserdisc series"
+ },
+ "works/pipher-remembering-rod-serling-buffalo-2016": {
+  "connection": "A film show and talk on Serling by collector Mike Pipher of the Rod Serling Archive, given in Buffalo, New York, on September 10, 2016.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Todd Tuckey (YouTube): Remembering Rod Serling of Twilight Zone, Mike Pipher lecture, Sept 10th, 2016",
+  "source_url": "https://www.youtube.com/watch?v=jtsx1ch4dCM",
+  "title": "\"Remembering Rod Serling\" (Mike Pipher, Buffalo, 2016)",
+  "subcategory": "Other",
+  "sort": "remembering rod serling mike pipher buffalo 002016"
  },
  "works/plagiarism-suits-over-static-and-long-distance-call": {
   "connection": "Not long after these two videotaped second-season episodes aired, other writers sued, saying they had written the stories before Beaumont (and, for 'Long Distance Call', Idelson).",
@@ -81527,6 +81599,18 @@
   "subcategory": "Rod Serling's life",
   "sort": "000011th airborne ships out to the pacific 001944"
  },
+ "works/serling-a-most-non-political-speech-1964": {
+  "connection": "A speech Serling wrote for the civil-rights rally at the Los Angeles Memorial Coliseum on May 31, 1964, where Martin Luther King Jr. gave the keynote.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Boing Boing: Dick Van Dyke re-reads the Rod Serling speech he read at a 1964 MLK civil rights rally (2023-01-20)",
+  "source_url": "https://boingboing.net/2023/01/20/dick-van-dyke-re-reads-the-rod-serling-speech-he-read-at-a-1964-mlk-civil-rights-rally.html",
+  "title": "\"A Most Non-Political Speech\" (Rod Serling, 1964)",
+  "subcategory": "Other",
+  "sort": "most nonpolitical speech rod serling 001964"
+ },
  "works/serling-antioch-drama-in-the-mass-media-1962": {
   "connection": "Serling teaching writing during the series' run.",
   "tier": "related",
@@ -81550,6 +81634,18 @@
   "title": "Serling @ 100: The Life & Legacy of Rod Serling (1924–1975)",
   "subcategory": "Conventions",
   "sort": "serling  000100 the life  legacy of rod serling 001924001975"
+ },
+ "works/serling-auburn-university-1973": {
+  "connection": "A talk to Auburn University students in April 1973 on government attempts to control television and the news media.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Tom Johnson: Rod Serling's Message on Government Attempts to Control MSM & Television Programming (Substack, 2026-02-22)",
+  "source_url": "https://twjohnso951.substack.com/p/rod-serlings-message-to-university",
+  "title": "Rod Serling talks to Auburn University students (1973)",
+  "subcategory": "Other",
+  "sort": "rod serling talks to auburn university students 001973"
  },
  "works/serling-begins-teaching-at-ithaca-college-1967": {
   "connection": "A dated milestone in the life of Rod Serling, who created, hosted and largely wrote The Twilight Zone.",
@@ -81911,6 +82007,18 @@
   "subcategory": "Rod Serling's life",
   "sort": "memorial service at cornells sage chapel 001975"
  },
+ "works/serling-missouri-rfk-symposium-1970": {
+  "connection": "Serling was one of the speakers at the RFK Memorial Symposium on the Mass Media, held at the University of Missouri from February 25 to 28, 1970, alongside David Susskind and Pierre Salinger.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "University of Missouri Archives: University Relations audio records (Series 2, RFK Memorial Symposium)",
+  "source_url": "https://muarchives.missouri.edu/uw-rg4-s76.html",
+  "title": "Rod Serling at the RFK Memorial Symposium on the Mass Media, University of Missouri (1970)",
+  "subcategory": "Other",
+  "sort": "rod serling at the rfk memorial symposium on the mass media university of missouri 001970"
+ },
  "works/serling-moorpark-college-1968": {
   "connection": "Serling's politics in his own words, the same convictions behind many episodes.",
   "tier": "related",
@@ -81959,6 +82067,18 @@
   "subcategory": "Production and broadcast history",
   "sort": "serling is recreated on screen in blurryman 002019"
  },
+ "works/serling-san-diego-state-1973": {
+  "connection": "A lecture sponsored by the Cultural Arts Board of San Diego State University in 1973.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "SDSU Special Collections & University Archives: Serling, Rod: Screens and Stages (1973)",
+  "source_url": "https://archives.sdsu.edu/repositories/2/archival_objects/132430",
+  "title": "\"Screens and Stages: Some Off-the-Cuff Observations about Current American Art Forms\": Rod Serling at San Diego State (1973)",
+  "subcategory": "Other",
+  "sort": "screens and stages some offthecuff observations about current american art forms rod serling at san diego state 001973"
+ },
  "works/serling-sells-his-share-of-the-twilight-zone-to-cbs": {
   "connection": "Serling's company, Cayuga Productions, co-owned the series with CBS.",
   "tier": "core",
@@ -81983,6 +82103,30 @@
   "subcategory": "Other",
   "sort": "serling a journey into the twilight zone with tvs first visionary audiobook"
  },
+ "works/serling-sherwood-oaks-experimental-college": {
+  "connection": "Serling was one of the first guest teachers at Sherwood Oaks Experimental College in Hollywood, the film school founded in 1971, according to the Ohioana Library, which says audio recordings of his lectures there survive.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Ohioana Library: \"Rod, White, and Blue\" (2020)",
+  "source_url": "https://www.ohioana.org/rod-white-and-blue/",
+  "title": "Rod Serling, guest teacher at Sherwood Oaks Experimental College (1970s)",
+  "subcategory": "Other",
+  "sort": "rod serling guest teacher at sherwood oaks experimental college 001970s"
+ },
+ "works/serling-syracuse-newhouse-1971": {
+  "connection": "In the fall of 1971 Serling gave a talk to the television and radio department of Syracuse University's Newhouse School on using documentaries for social change, then talked informally with a few students about their film assignment.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Michael J. Nighan, \"Rod and Me\" (Talker of the Town, 2019-01-05)",
+  "source_url": "https://talkerofthetown.com/2019/01/05/rod-and-me/",
+  "title": "Rod Serling at the Newhouse School, Syracuse University (1971)",
+  "subcategory": "Other",
+  "sort": "rod serling at the newhouse school syracuse university 001971"
+ },
  "works/serling-ucla-1966": {
   "connection": "Serling discussing his craft two years after the show ended.",
   "tier": "related",
@@ -82006,6 +82150,42 @@
   "title": "Rod Serling at UCLA (1971)",
   "subcategory": "Rod Serling's lectures",
   "sort": "rod serling at ucla 001971"
+ },
+ "works/serling-university-of-kansas-1971": {
+  "connection": "Serling spoke at the University of Kansas in its spring lecture series.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "University Daily Kansan, 1971-03-26, p. 8: \"Serling Critical of TV Industry\" (KU Libraries, OCR text)",
+  "source_url": "https://digital.lib.ku.edu/islandora/object/ku-udk%3A116985/datastream/OCR/download",
+  "title": "Rod Serling at the University of Kansas (1971)",
+  "subcategory": "Other",
+  "sort": "rod serling at the university of kansas 001971"
+ },
+ "works/serling-university-of-wisconsin-1964": {
+  "connection": "A lecture Serling gave at the University of Wisconsin on February 19, 1964, in the last months of the original series.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Wisconsin Historical Society: Rod Serling Papers, 1943-1971 (finding aid)",
+  "source_url": "https://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives&cc=wiarchives&q1=playhouse+90&rgn=main&view=text&didno=uw-whs-us0043an",
+  "title": "\"The Role of the Creative Writer in TV\": Rod Serling at the University of Wisconsin (1964)",
+  "subcategory": "Other",
+  "sort": "role of the creative writer in tv rod serling at the university of wisconsin 001964"
+ },
+ "works/serling-utica-college-commencement-1973": {
+  "connection": "Serling gave the address at Utica College's 27th commencement in May 1973.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Utica University: Pioneer Past: Utica gets a visit from The Twilight Zone",
+  "source_url": "https://www.utica.edu/college-community/utica-stories/pioneer-past-utica-gets-visit-twilight-zone",
+  "title": "Rod Serling's commencement address at Utica College (1973)",
+  "subcategory": "Other",
+  "sort": "rod serlings commencement address at utica college 001973"
  },
  "works/serling-volunteers-at-wnyc-1946": {
   "connection": "A dated milestone in the life of Rod Serling, who created, hosted and largely wrote The Twilight Zone.",
@@ -82079,6 +82259,18 @@
   "subcategory": "Events and honors",
   "sort": "serlingfest 002019 the tz000060"
  },
+ "works/serlingfest-2024-albarella-serling-unscripted": {
+  "connection": "A presentation by Tony Albarella on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial festival in Binghamton.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2024 schedule",
+  "source_url": "https://rodserling.com/serlingfest-2024-schedule/",
+  "title": "\"Serling Unscripted\" (Tony Albarella, SerlingFest 2024)",
+  "subcategory": "Other",
+  "sort": "serling unscripted tony albarella serlingfest 002024"
+ },
  "works/serlingfest-2024-art-show": {
   "connection": "Local artists' interpretations of The Twilight Zone for Serling's centennial in Binghamton.",
   "tier": "core",
@@ -82090,6 +82282,18 @@
   "title": "SerlingFest 2024 Art Show: \"Twilight Zone - As Seen Through the Eyes of an Artist\"",
   "subcategory": "Artwork",
   "sort": "serlingfest 002024 art show twilight zone  as seen through the eyes of an artist"
+ },
+ "works/serlingfest-2024-benedict-the-twilight-rounds": {
+  "connection": "A presentation by Christopher Benedict on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial festival in Binghamton.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2024 schedule",
+  "source_url": "https://rodserling.com/serlingfest-2024-schedule/",
+  "title": "\"The Twilight Rounds\" (Christopher Benedict, SerlingFest 2024)",
+  "subcategory": "Other",
+  "sort": "twilight rounds christopher benedict serlingfest 002024"
  },
  "works/serlingfest-2024-centennial": {
   "connection": "The festival marking Serling's 100th birthday, with a video marathon and panels, closing with the dedication of his bronze statue in Recreation Park.",
@@ -82103,6 +82307,114 @@
   "subcategory": "Events and honors",
   "sort": "serlingfest 002024 serling centennial"
  },
+ "works/serlingfest-2024-dawidziak-rod-in-ohio": {
+  "connection": "A presentation by Mark Dawidziak on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial festival in Binghamton.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2024 schedule",
+  "source_url": "https://rodserling.com/serlingfest-2024-schedule/",
+  "title": "\"Rod in Ohio\" (Mark Dawidziak, SerlingFest 2024)",
+  "subcategory": "Other",
+  "sort": "rod in ohio mark dawidziak serlingfest 002024"
+ },
+ "works/serlingfest-2024-elliot-no-christmas-this-year": {
+  "connection": "A presentation by Tom Elliot on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial festival in Binghamton.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2024 schedule",
+  "source_url": "https://rodserling.com/serlingfest-2024-schedule/",
+  "title": "\"No Christmas This Year\" (Tom Elliot, SerlingFest 2024)",
+  "subcategory": "Other",
+  "sort": "no christmas this year tom elliot serlingfest 002024"
+ },
+ "works/serlingfest-2024-flug-rock-from-the-twilight-zone": {
+  "connection": "A presentation by Gail Flug on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial festival in Binghamton.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2024 schedule",
+  "source_url": "https://rodserling.com/serlingfest-2024-schedule/",
+  "title": "\"Rock From the Twilight Zone\" (Gail Flug, SerlingFest 2024)",
+  "subcategory": "Other",
+  "sort": "rock from the twilight zone gail flug serlingfest 002024"
+ },
+ "works/serlingfest-2024-high-values-highly-valued": {
+  "connection": "A presentation by Anne Serling, Mark Olshaker and Mark Dawidziak on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial festival in Binghamton.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2024 schedule",
+  "source_url": "https://rodserling.com/serlingfest-2024-schedule/",
+  "title": "\"High Values, Highly Valued\" (Anne Serling, Mark Olshaker and Mark Dawidziak, SerlingFest 2024)",
+  "subcategory": "Other",
+  "sort": "high values highly valued anne serling mark olshaker and mark dawidziak serlingfest 002024"
+ },
+ "works/serlingfest-2024-odes-for-episodes": {
+  "connection": "A presentation by Chad Boykin and Rikki Santer on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial festival in Binghamton.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2024 schedule",
+  "source_url": "https://rodserling.com/serlingfest-2024-schedule/",
+  "title": "\"Odes for Episodes: Two Poets Inspired by The Twilight Zone\" (Chad Boykin and Rikki Santer, SerlingFest 2024)",
+  "subcategory": "Other",
+  "sort": "odes for episodes two poets inspired by the twilight zone chad boykin and rikki santer serlingfest 002024"
+ },
+ "works/serlingfest-2024-skelton-benson-an-after-hours-tour": {
+  "connection": "A presentation by Scott Skelton and Jim Benson on the Saturday of SerlingFest 2024, the Rod Serling Memorial Foundation's centennial festival in Binghamton.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest 2024 schedule",
+  "source_url": "https://rodserling.com/serlingfest-2024-schedule/",
+  "title": "\"An After-Hours Tour\" (Scott Skelton and Jim Benson, SerlingFest 2024)",
+  "subcategory": "Other",
+  "sort": "afterhours tour scott skelton and jim benson serlingfest 002024"
+ },
+ "works/serlingfest-2025-albarella-a-deep-dive-in-the-archive": {
+  "connection": "A SerlingFest 2025 presentation of unreleased audio from Serling's career: his college radio work, a 1949 award acceptance, narration sessions for an underwater documentary series and a 1958 interview show recorded in a back yard.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest synopses (PDF, posted September 2025)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2025/09/SerlingFest-Synopses.pdf",
+  "title": "\"A Deep Dive in the Archive\" (Tony Albarella, SerlingFest 2025)",
+  "subcategory": "Other",
+  "sort": "deep dive in the archive tony albarella serlingfest 002025"
+ },
+ "works/serlingfest-2025-anne-serling-as-i-knew-him": {
+  "connection": "A SerlingFest 2025 presentation in which Anne Serling showed family photographs, home movies and letters and read from her memoir to portray her father's playful side and his working life.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest synopses (PDF, posted September 2025)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2025/09/SerlingFest-Synopses.pdf",
+  "title": "\"As I Knew Him: My Dad, Rod Serling\" (Anne Serling, SerlingFest 2025)",
+  "subcategory": "Other",
+  "sort": "as i knew him my dad rod serling anne serling serlingfest 002025"
+ },
+ "works/serlingfest-2025-boyle-johnston-the-wrong-end-of-a-banana": {
+  "connection": "A SerlingFest 2025 talk on outsiders and \"otherness\" in Serling's writing, drawing on his unproduced Planet of the Apes script, a college essay on war and other lesser-known work.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest synopses (PDF, posted September 2025)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2025/09/SerlingFest-Synopses.pdf",
+  "title": "\"The Wrong End of a Banana\" (Amy Boyle Johnston, SerlingFest 2025)",
+  "subcategory": "Other",
+  "sort": "wrong end of a banana amy boyle johnston serlingfest 002025"
+ },
  "works/serlingfest-2025-in-his-own-words": {
   "connection": "The 2025 edition of the main annual Serling festival.",
   "tier": "related",
@@ -82114,6 +82426,30 @@
   "title": "SerlingFest 2025: In His Own Words",
   "subcategory": "Anniversaries and festivals",
   "sort": "serlingfest 002025 in his own words"
+ },
+ "works/serlingfest-2025-parisi-the-enduring-impact-of-rod-serling": {
+  "connection": "A SerlingFest 2025 talk by the foundation's president surveying Serling's influence, with recent references to him and The Twilight Zone in books, television, films and music.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest synopses (PDF, posted September 2025)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2025/09/SerlingFest-Synopses.pdf",
+  "title": "\"The Enduring Impact of Rod Serling\" (Nicholas Parisi, SerlingFest 2025)",
+  "subcategory": "Other",
+  "sort": "enduring impact of rod serling nicholas parisi serlingfest 002025"
+ },
+ "works/serlingfest-2025-the-loner-at-60": {
+  "connection": "A SerlingFest 2025 programme on The Loner (1965-66), Serling's Western and his only series built on a recurring character, sixty years on: the pilot, a promotional film made for the sponsors, interview audio with executive producer William Self, and excerpts from Serling's dictated pilot script.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Rod Serling Memorial Foundation: SerlingFest synopses (PDF, posted September 2025)",
+  "source_url": "https://rodserling.com/wp-content/uploads/2025/09/SerlingFest-Synopses.pdf",
+  "title": "\"The Loner at 60\" (Paul Gallagher and Tony Albarella, SerlingFest 2025)",
+  "subcategory": "Other",
+  "sort": "loner at 000060 paul gallagher and tony albarella serlingfest 002025"
  },
  "works/serlingfest-2026": {
   "connection": "The foundation's 2026 festival.",
@@ -82534,6 +82870,18 @@
   "title": "Stories Untold",
   "subcategory": "Games",
   "sort": "stories untold"
+ },
+ "works/storyboard-that-maple-street-lesson-plans": {
+  "connection": "Lesson plans by Rebecca Ray on the storyboard-making site Storyboard That, for middle and high school English: a plot diagram, themes, a character map of the Maple Street mob, conflict, literary elements and a modern-day retelling.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core education: a complete record of the franchise should have it.",
+  "source_title": "Storyboard That: The Monsters Are Due on Maple Street lesson plans",
+  "source_url": "https://www.storyboardthat.com/lesson-plans/twilight-zone-the-monsters-are-due-on-maple-street",
+  "title": "\"The Monsters Are Due on Maple Street\" lesson plans (Storyboard That)",
+  "subcategory": "In the classroom",
+  "sort": "monsters are due on maple street lesson plans storyboard that"
  },
  "works/strand-magazine-twilight-zone-gift-set-mug": {
   "connection": "Built around a newly published Serling story and Twilight Zone branding.",
@@ -84731,6 +85079,18 @@
   "subcategory": "Links and resources",
   "sort": "rod serling papers wisconsin center for film and theater research"
  },
+ "works/westport-library-schumer-conversations-2024": {
+  "connection": "Two evening conversations in the Westport Library's Serling centennial symposium: Arlen Schumer with Nick Parisi about Parisi's books on Serling (September 27, 2024) and with Mark Dawidziak about his book Everything I Need to Know I Learned in the Twilight Zone (September 28).",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "06880 (Dan Woog): Rod Serling Festival: Library enters new dimension of sight and sound (2024-09-08)",
+  "source_url": "https://06880danwoog.com/2024/09/08/rod-serling-festival-library-enters-new-dimension-of-sight-and-sound/",
+  "title": "Arlen Schumer in conversation with Nick Parisi and Mark Dawidziak, Westport Library (2024)",
+  "subcategory": "Other",
+  "sort": "arlen schumer in conversation with nick parisi and mark dawidziak westport library 002024"
+ },
  "works/westport-library-twilight-zone-symposium-2024": {
   "connection": "A four-day centennial program in the Connecticut town where Serling lived.",
   "tier": "related",
@@ -84994,5 +85354,17 @@
   "title": "The Twilight Zone print by Zeb Love (1xRUN)",
   "subcategory": "Artwork",
   "sort": "twilight zone print by zeb love 000001xrun"
+ },
+ "works/zicree-rod-serling-conference-keynote-2006": {
+  "connection": "Marc Scott Zicree, author of The Twilight Zone Companion, gave the keynote address on Rod Serling at the first Rod Serling conference at Ithaca College in April 2006, on the evening before the panels, as he wrote on his blog.",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Marc Scott Zicree: Zicree gives keynote address at Serling symposium (blog, 2006-04-27)",
+  "source_url": "https://zicree.blogspot.com/2006/04/zicree-gives-keynote-address-at.html",
+  "title": "Marc Scott Zicree keynote, Rod Serling Conference at Ithaca College (2006)",
+  "subcategory": "Other",
+  "sort": "marc scott zicree keynote rod serling conference at ithaca college 002006"
  }
 }

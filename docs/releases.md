@@ -27,6 +27,29 @@ Known not to work yet:
 - No source read names the sculptor of the Serling statue (only the company, Statues.com), or the designers of the
   1959 series' openings after season one's UPA sequence.
 
+## 2026-12-04 — Lectures: 31 more talks, nothing listed twice, and a Recording filter
+
+Visitors can now:
+- Find nine more of Rod Serling's own talks: the University of Wisconsin (1964), the speech he wrote for the 1964
+  civil-rights rally at the Los Angeles Coliseum (with Dick Van Dyke's 2023 reading of it), the University of
+  Missouri's RFK symposium (1970), the University of Kansas and Syracuse (1971), San Diego State, Auburn and the Utica
+  College commencement (1973), and his guest teaching at Sherwood Oaks Experimental College. Each names the archive
+  that keeps the recording.
+- Browse 19 more talks about the show: 13 SerlingFest presentations from 2024 and 2025, the 2006 and 2009 Ithaca
+  conference keynotes (Marc Scott Zicree, George Clayton Johnson), an NYU cinema-studies talk, a library lecture and
+  the Westport Library conversations with players, and a collector's film-show lecture.
+- Use three more classroom resources: Achieve the Core's grade 7 lesson and Storyboard That's lesson plans on "The
+  Monsters Are Due on Maple Street", and a community-college course on the show.
+- See each of five Serling talks once: the Library of Congress, Moorpark, UCLA 1966, Elmira and Ithaca "Writing for
+  Television" talks were listed twice (as a talk and as a text); the old text pages now forward to the talk.
+- Filter the Lectures table by Recording (Video, Audio, Transcript, Archive only, None known), and filter shared
+  talks by any of their speakers.
+
+Known not to work yet:
+- Serling's speaking-engagement files for 1960-1971 (Wisconsin Historical Society) are not online, so many campus
+  talks are still unknown; a USC address dated 17 March 1970 has only one source and is not listed.
+- SerlingFest 2024 talks have only their titles; no recordings are online.
+
 ## 2026-12-04 — Fuller casts for the Twilight Zone radio dramas
 
 Visitors can now:
