@@ -3,19 +3,22 @@ kind: lecture
 subtype: lecture
 year: 1968
 creator: Rod Serling
-description: Serling lectured at the Library of Congress on television as a medium for the literary artist. Michigan
-  public station WUOM and the Library distributed it as programme 5 of the radio series "Library of Congress Lectures
-  II," dated October 4, 1968. The American Archive of Public Broadcasting holds two copies (29:00 and 25:44). Mark
-  Olshaker presented this speech at SerlingFest 2025.
+description: Serling lectured at the Library of Congress on television as a medium for the literary artist. Michigan public
+  station WUOM and the Library distributed it as programme 5 of the radio series "Library of Congress Lectures II," dated
+  October 4, 1968. The American Archive of Public Broadcasting holds two copies (29:00 and 25:44). Mark Olshaker presented
+  this speech at SerlingFest 2025.
 details:
   date: 1968-10-04 (broadcast)
   venue: Library of Congress, Washington, D.C.
   producer: WUOM (Ann Arbor) and Library of Congress
+  also_known_as: The Challenge of the Mass Media to the 20th Century Writer (Library of Congress lecture, 1968)
 sources:
 - title: 'American Archive of Public Broadcasting: Library of Congress lectures II, episode 5 of 9'
   url: https://americanarchive.org/catalog/cpb-aacip-500-tb0xv19x
 - title: 'Unlocking the Airwaves (MITH): programme record'
   url: https://archive.mith.umd.edu/airwaves/episode/cpb-aacip-500-tb0xv19x
+- title: Unlocking the Airwaves (University of Maryland)
+  url: https://archive.mith.umd.edu/airwaves/episode/cpb-aacip-500-bz619d02/
 media:
 - type: audio
   title: Library of Congress Lectures II, programme 5 (Serling) - copy 1
@@ -31,7 +34,18 @@ media:
   date: '1968-10-04'
   duration: '25:44'
   rights: unknown
+- type: audio
+  title: 'Rod Serling: The Challenge of the Mass Media to the 20th Century Writer (1968)'
+  url: https://archive.org/details/rod-serling-1968-lecture-library-of-congress
+  host: Internet Archive (community upload, opensource_audio)
+  date: '1968-10-04'
+  rights: link-only
+  note: An individual's upload, which says it was sourced from the American Archive of Public Broadcasting. Prefer the UMD/AAPB
+    copies above; this is listed only as a fallback.
 research_confidence: high
 relevance: related
-last_verified: '2026-11-20'
+last_verified: '2026-12-04'
 locked: true
+organizations:
+- Library of Congress
+- University of Maryland

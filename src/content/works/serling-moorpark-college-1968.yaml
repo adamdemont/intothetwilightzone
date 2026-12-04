@@ -3,16 +3,19 @@ kind: lecture
 subtype: speech
 year: 1968
 creator: Rod Serling
-description: 'On December 3, 1968, Serling refused to sign California''s loyalty oath for paid speakers, waived
-  his fee, and spoke to Moorpark College students about the generation gap, the Vietnam War, civil rights and campus
-  protest. He ended: "If you want to prove that God is not dead... first prove that man is alive." The campus magazine
-  QUEST printed the speech the next day.'
+description: 'On December 3, 1968, Serling refused to sign California''s loyalty oath for paid speakers, waived his fee,
+  and spoke to Moorpark College students about the generation gap, the Vietnam War, civil rights and campus protest. He
+  ended: "If you want to prove that God is not dead... first prove that man is alive." The campus magazine QUEST printed
+  the speech the next day.'
 details:
   date: '1968-12-03'
   location: locations/moorpark-college
+  also_known_as: Rod Serling Rips Loyalty Oaths, the Vietnam War, and Social Inequity
 sources:
 - title: Rod Serling Rips Loyalty Oaths, the Vietnam War, and Social Inequity (RSMF)
   url: https://rodserling.com/rod-serling-rips-loyalty-oaths-the-vietnam-war-and-social-inequity/
+- title: Articles (Rod Speaks Out) - Rod Serling Memorial Foundation
+  url: https://rodserling.com/rod-speaks-out/
 media:
 - type: transcript
   title: QUEST transcript (1968-12-04), reprinted by RSMF
@@ -22,5 +25,7 @@ media:
   rights: link-only
 research_confidence: high
 relevance: related
-last_verified: '2026-11-20'
+last_verified: '2026-12-04'
 locked: true
+links:
+  online: https://rodserling.com/rod-serling-rips-loyalty-oaths-the-vietnam-war-and-social-inequity/
