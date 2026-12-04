@@ -57240,7 +57240,7 @@
   "sort": "jean carson"
  },
  "people/jean-de-segonzac": {
-  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Night Route” and “Cradle of Darkness”).",
+  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Cradle of Darkness” and “Night Route”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -59304,7 +59304,7 @@
   "sort": "jonathan winters"
  },
  "people/jordan-peele": {
-  "connection": "Jordan Peele wrote 1 episode of the 2019 series (“Downtime”); narrated 20 episodes of the 2019 series (including “The Comedian” and “Nightmare at 30,000 Feet”).",
+  "connection": "Jordan Peele wrote 1 episode of the 2019 series (“Downtime”); narrated 20 episodes of the 2019 series (including “Nightmare at 30,000 Feet” and “The Comedian”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -69168,7 +69168,7 @@
   "sort": "werner klemperer"
  },
  "people/wes-craven": {
-  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “A Little Peace and Quiet” and “Shatterday”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
+  "connection": "Wes Craven directed 7 episodes of the 1985 series (including “Shatterday” and “A Little Peace and Quiet”); acted in 1 episode of the 1985 series (“Children's Zoo”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -76391,6 +76391,18 @@
   "subcategory": "Games",
   "sort": "night springs showwithinagame  alan wake ii night springs"
  },
+ "works/albarella-boyle-johnston-untilled-serling-2008": {
+  "connection": "A presentation at Ithaca College's conference \"The Life and Legacy of Rod Serling\" on March 28, 2008, on Serling's attempts to dramatize the Emmett Till story.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Ithaca College Intercom: The Life and Legacy of Rod Serling (2008-03-06)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20080306095954852.html",
+  "title": "\"Untilled Serling: Rod Serling's Attempts to Dramatize the Emmett Till Story\" (Tony Albarella and Amy Boyle Johnston, 2008)",
+  "subcategory": "Other",
+  "sort": "untilled serling rod serlings attempts to dramatize the emmett till story tony albarella and amy boyle johnston 002008"
+ },
  "works/american-legends-life-of-rod-serling-audiobook": {
   "connection": "A short biographical audiobook on Rod Serling from Charles River Editors' American Legends line, narrated by Kenneth Ray; the text dates from 2016 and the audio from 2017.",
   "tier": "related",
@@ -77219,6 +77231,66 @@
   "subcategory": "In the classroom",
   "sort": "bridgewater state university anthropology course on the twilight zone"
  },
+ "works/bundy-legacy-2023-gallagher-the-loner": {
+  "connection": "A presentation by Paul D. Gallagher at the Rod Serling Legacy Conference, run by the Rod Serling Archive at the Bundy Museum of History & Art in Binghamton, at 3:45 p.m. on September 2, 2023.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Bundy Museum: Rod Serling Legacy Conference 2023 (schedule)",
+  "source_url": "https://www.bundymuseum.org/rod-serling-legacy-conference-2023",
+  "title": "\"The Loner\" (Paul D. Gallagher, Rod Serling Legacy Conference, 2023)",
+  "subcategory": "Other",
+  "sort": "loner paul d gallagher rod serling legacy conference 002023"
+ },
+ "works/bundy-legacy-2023-gallagher-the-night-gallery": {
+  "connection": "A presentation by Paul D. Gallagher at the Rod Serling Legacy Conference, run by the Rod Serling Archive at the Bundy Museum of History & Art in Binghamton, at 5 p.m. on September 1, 2023.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Bundy Museum: Rod Serling Legacy Conference 2023 (schedule)",
+  "source_url": "https://www.bundymuseum.org/rod-serling-legacy-conference-2023",
+  "title": "\"The Night Gallery\" (Paul D. Gallagher, Rod Serling Legacy Conference, 2023)",
+  "subcategory": "Other",
+  "sort": "night gallery paul d gallagher rod serling legacy conference 002023"
+ },
+ "works/bundy-legacy-2023-holmes-old-time-radio": {
+  "connection": "A presentation by Johnny Holmes with Helen Holmes at the Rod Serling Legacy Conference, run by the Rod Serling Archive at the Bundy Museum of History & Art in Binghamton, at 2 p.m. on September 2, 2023.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Bundy Museum: Rod Serling Legacy Conference 2023 (schedule)",
+  "source_url": "https://www.bundymuseum.org/rod-serling-legacy-conference-2023",
+  "title": "\"Old Time Radio\" (Johnny and Helen Holmes, Rod Serling Legacy Conference, 2023)",
+  "subcategory": "Other",
+  "sort": "old time radio johnny and helen holmes rod serling legacy conference 002023"
+ },
+ "works/bundy-legacy-2023-pipher-vintage-serling": {
+  "connection": "A presentation by Mike Pipher at the Rod Serling Legacy Conference, run by the Rod Serling Archive at the Bundy Museum of History & Art in Binghamton, at 11 a.m. on September 2, 2023.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Bundy Museum: Rod Serling Legacy Conference 2023 (schedule)",
+  "source_url": "https://www.bundymuseum.org/rod-serling-legacy-conference-2023",
+  "title": "\"Vintage Serling\" (Mike Pipher, Rod Serling Legacy Conference, 2023)",
+  "subcategory": "Other",
+  "sort": "vintage serling mike pipher rod serling legacy conference 002023"
+ },
+ "works/bundy-legacy-2023-russo-why-the-twilight-zone": {
+  "connection": "A presentation by Drew Russo at the Rod Serling Legacy Conference, run by the Rod Serling Archive at the Bundy Museum of History & Art in Binghamton, at 7 p.m. on September 1, 2023.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Bundy Museum: Rod Serling Legacy Conference 2023 (schedule)",
+  "source_url": "https://www.bundymuseum.org/rod-serling-legacy-conference-2023",
+  "title": "\"Why The Twilight Zone?\" (Drew Russo, Rod Serling Legacy Conference, 2023)",
+  "subcategory": "Other",
+  "sort": "why the twilight zone drew russo rod serling legacy conference 002023"
+ },
  "works/bundy-museum-in-the-zone": {
   "connection": "A permanent hands-on exhibit in Serling's hometown, with props, a Talky Tina model, board games, radio scripts, Serling's yearbooks and handwritten notes, plus stations for watching episodes and taking a quiz.",
   "tier": "tangential",
@@ -77734,6 +77806,18 @@
   "title": "Decades' \"Rod, White and Blue\" Twilight Zone marathon (2022)",
   "subcategory": "Events and honors",
   "sort": "decades rod white and blue twilight zone marathon 002022"
+ },
+ "works/delia-rod-serling-conference-keynote-2011": {
+  "connection": "The keynote of Ithaca College's 2011 Rod Serling Conference, given on the evening of September 9, 2011, by Bill D'Elia, a 1969 Ithaca graduate and former student of Serling's who became a television director and executive producer.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference (2011-09-06)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20110823220016979.html",
+  "title": "\"From Rod Serling to David E. Kelley, A Personal Journey in Television Storytelling\" (Bill D'Elia, 2011)",
+  "subcategory": "Other",
+  "sort": "from rod serling to david e kelley a personal journey in television storytelling bill delia 002011"
  },
  "works/dell-four-color-1173-twilight-zone-1960": {
   "connection": "The first licensed comic book adaptation of The Twilight Zone.",
@@ -79234,6 +79318,18 @@
   "title": "Eye of the Beholder Pin Set (Twilight Zone-inspired)",
   "subcategory": "Collectibles",
   "sort": "eye of the beholder pin set twilight zoneinspired"
+ },
+ "works/madigan-five-characters-in-search-of-an-exit-2011": {
+  "connection": "A paper by Tim Madigan at Ithaca College's 2011 Rod Serling Conference, named for the episode \"Five Characters in Search of an Exit\".",
+  "tier": "core",
+  "tier_reason": "Part of The Twilight Zone itself, or wholly about it.",
+  "recommendation": "include",
+  "reason": "Core lecture: a complete record of the franchise should have it.",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference (2011-09-06)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20110823220016979.html",
+  "title": "\"Five Characters in Search of an Exit\" (Tim Madigan, Rod Serling Conference, 2011)",
+  "subcategory": "Other",
+  "sort": "five characters in search of an exit tim madigan rod serling conference 002011"
  },
  "works/madigan-serling-100th-birthday-2024": {
   "connection": "A centennial talk about the show and its creator.",
@@ -81299,6 +81395,18 @@
   "subcategory": "Conventions",
   "sort": "submitted for your approval the cultural and creative influences of rod serling rod serling conference 002006"
  },
+ "works/rod-serling-conference-2008-ithaca": {
+  "connection": "A two-day conference at Ithaca College on March 28 and 29, 2008, sponsored by the Park School of Communications.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Ithaca College Intercom: The Life and Legacy of Rod Serling (2008-03-06)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20080306095954852.html",
+  "title": "The Life and Legacy of Rod Serling (Rod Serling Conference, 2008)",
+  "subcategory": "Conventions",
+  "sort": "life and legacy of rod serling rod serling conference 002008"
+ },
  "works/rod-serling-conference-2009-ithaca": {
   "connection": "An interdisciplinary academic conference on Serling's work, held for the series' 50th anniversary.",
   "tier": "related",
@@ -81312,12 +81420,12 @@
   "sort": "rod serling conference celebrating 000050 years of the twilight zone 002009"
  },
  "works/rod-serling-conference-2011-ithaca": {
-  "connection": "A later edition of Ithaca College's recurring Serling conference, announced through the college's Intercom bulletin and written up by attendees in October 2011.",
+  "connection": "The 2011 edition of Ithaca College's Serling conference, on September 9 and 10, 2011.",
   "tier": "related",
   "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
   "recommendation": "include",
   "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
-  "source_title": "web2.ithaca.edu",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference (2011-09-06)",
   "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20110823220016979.html",
   "title": "Rod Serling Conference (2011)",
   "subcategory": "Conventions",
@@ -85426,6 +85534,18 @@
   "title": "Yellow Springs Film Festival 2025 – Rod Serling marker dedication",
   "subcategory": "Events and honors",
   "sort": "yellow springs film festival 002025  rod serling marker dedication"
+ },
+ "works/zarzynski-lone-survivor-2011": {
+  "connection": "Underwater archaeologist Joseph W. Zarzynski presented on the Night Gallery segment \"Lone Survivor\" at Ithaca College's 2011 Rod Serling Conference.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A documented, direct link to the show or to Rod Serling; it adds context a fan would expect.",
+  "source_title": "Ithaca College Intercom: Rod Serling Conference (2011-09-06)",
+  "source_url": "https://web2.ithaca.edu/intercom-archive/article.php/20110823220016979.html",
+  "title": "Joseph W. Zarzynski on Night Gallery's \"Lone Survivor\" (Rod Serling Conference, 2011)",
+  "subcategory": "Other",
+  "sort": "joseph w zarzynski on night gallerys lone survivor rod serling conference 002011"
  },
  "works/zeb-love-twilight-zone-print-1xrun": {
   "connection": "An art print in tribute to the original series.",
