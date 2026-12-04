@@ -3,14 +3,15 @@ kind: lecture
 subtype: lecture
 year: 1975
 creator: Rod Serling
-description: 'Recorded on May 1, 1975, at Elmira College, New York, weeks before Serling''s death: a 72-minute lecture
-  on commercial broadcasting and American society, followed by an interview about his writing career. Pacifica Radio
-  Archives holds the reel (item SZ0066); it has not been digitised, but the archive sells transfer copies.'
+description: 'Recorded on May 1, 1975, at Elmira College, New York, weeks before Serling''s death: a 72-minute lecture on
+  commercial broadcasting and American society, followed by an interview about his writing career. Pacifica Radio Archives
+  holds the reel (item SZ0066); it has not been digitised, but the archive sells transfer copies.'
 details:
   date: '1975-05-01'
   location: locations/elmira-college
   length: 72 min
   archive_id: Pacifica SZ0066
+  also_known_as: A Glimpse into the Twilight Zone (Elmira College lecture, 1975)
 sources:
 - title: 'Pacifica Radio Archives: A Glimpse into the Twilight Zone / Rod Serling (SZ0066)'
   url: https://web.archive.org/web/20250125114025/https://pacificaradioarchives.org/node/8692
@@ -25,5 +26,8 @@ media:
   note: Reel tape, not digitised; copies by request.
 research_confidence: high
 relevance: related
-last_verified: '2026-11-20'
+last_verified: '2026-12-04'
 locked: true
+organizations:
+- Elmira College
+- Pacifica Radio Archives

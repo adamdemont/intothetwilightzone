@@ -392,12 +392,19 @@ export async function groupTables(): Promise<Map<string, Table>> {
     for (const s of shelvesOf(c)) for (const e of s.entries) {
       const r = rec(e); const d = r?.data ?? {};
       const kind = s.slug === 'academic' ? 'Talk about the show' : s.slug === 'classroom' ? (e.group === 'University and adult courses' ? 'University course' : 'School lesson') : e.group === 'Teaching' ? "Serling's teaching" : /speech|address|commencement/i.test(`${e.title} ${d.subtype ?? ''}`) ? 'Serling speech' : 'Serling lecture';
-      const speaker = r?.col === 'essays' ? d.authors : list(d.creator);
-      b.add(e, { v: { kind, speaker, where: d.details?.venue ?? d.details?.institution ?? d.publisher ?? d.published_in },
+      // Lectures plan (2026-12-04): a shared talk lists every speaker (`details.with`), so each one filters to it.
+      const speaker = r?.col === 'essays' ? d.authors : [...list(d.creator), ...String(d.details?.with ?? '').split(';').map((x) => x.trim()).filter(Boolean)];
+      // Lectures plan (2026-12-04, D7): whether a reader can play or read the talk, from its media.
+      const media: any[] = d.media ?? [];
+      const archived = (m: any) => /catalogue|finding aid|not digiti|on.site|not online/i.test(`${m.title} ${m.note ?? ''}`);
+      const recording = media.some((m) => m.type === 'video') ? 'Video' : media.some((m) => m.type === 'audio' && !archived(m)) ? 'Audio'
+        : media.some((m) => m.type === 'transcript') || d.links?.online ? 'Transcript' : media.some(archived) ? 'Archive only' : 'None known';
+      const place = R.get(String(d.details?.location ?? ''))?.data?.name;
+      b.add(e, { v: { kind, speaker, where: d.details?.venue ?? place ?? d.details?.institution ?? d.publisher ?? d.published_in, recording },
         o: { date: iso(d.details?.date ?? d.year ?? d.published ?? e.meta) } });
     }
     finish('lectures', 'Lectures', 'lectures and lessons', b, [
-      { key: 'kind', label: 'Kind', filter: true }, { key: 'speaker', label: 'Speaker', filter: true }, { key: 'where', label: 'Where', filter: true }, { key: 'date', label: 'Date', sort: 'date', narrow: true }], { actions: HEARD });
+      { key: 'kind', label: 'Kind', filter: true }, { key: 'speaker', label: 'Speaker', filter: true }, { key: 'where', label: 'Where', filter: true }, { key: 'recording', label: 'Recording', filter: true, narrow: true }, { key: 'date', label: 'Date', sort: 'date', narrow: true }], { actions: HEARD });
   }
 
   // ---------- Read: one table per format ----------
@@ -475,7 +482,9 @@ export async function groupTables(): Promise<Map<string, Table>> {
       if (!out.size && /Twilight Zone/i.test(t)) out.add('The Twilight Zone');
       return [...out];
     };
-    const b = readRows('essays', (e, d) => ({ v: { author: d.authors, pub: d.published_in, kind: KIND[d.kind], about: about(e, d), own: list(d.authors).some((a) => /rod serling/i.test(a)) ? 'Rod Serling' : 'Others' }, o: { author: by(d.authors), year: yearIn(d.published ?? e.meta) } }));
+    // Lectures plan (2026-12-04, D2): a Serling speech kept as a talk record (works) names him as `creator`, not `authors`.
+    const authorsOf = (d: any): string[] => (d.authors?.length ? d.authors : list(d.creator));
+    const b = readRows('essays', (e, d) => ({ v: { author: authorsOf(d), pub: d.published_in ?? d.details?.venue, kind: d.authors?.length ? KIND[d.kind] : 'Speech', about: about(e, d), own: authorsOf(d).some((a) => /rod serling/i.test(a)) ? 'Rod Serling' : 'Others' }, o: { author: by(authorsOf(d)), year: yearIn(d.published ?? d.details?.date ?? d.year ?? e.meta) } }));
     finish('reading/essays', READ_LABEL.essays, 'essays', b, [
       { key: 'author', label: 'Author', filter: true, sort: 'text' }, { key: 'pub', label: 'Published in', filter: true }, { key: 'year', label: 'Year', sort: 'date', narrow: true },
       { key: 'kind', label: 'Kind', filter: true, narrow: true }, { key: 'about', label: 'About', filter: true, narrow: true },
