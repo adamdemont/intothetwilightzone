@@ -19,6 +19,7 @@ Visitors can now:
 Known not to work yet:
 - There are still no pictures of the artwork itself: every painting, cover and design is under copyright (linked
   only), and photos of the 2024 statue are copies of a copyrighted sculpture under US law.
+
 ## 2026-12-04 — Lectures: SerlingFest talks you can watch, six more talks
 
 Visitors can now:
