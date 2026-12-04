@@ -3,11 +3,10 @@ kind: lecture
 subtype: seminar
 year: 1962
 creator: Rod Serling
-description: 'After the third season, Serling spent about five months as writer-in-residence at his alma mater,
-  Antioch College in Yellow Springs, Ohio. He taught a daytime writing class and an evening seminar for about 20
-  working writers, "Drama in the Mass Media." Journalist Jeanne Marshall''s 23 pages of typed notes survive, including
-  his advice to writers: grab the audience at once, have a point of view, research the background, and keep sentimentality
-  out.'
+description: 'After the third season, Serling spent about five months as writer-in-residence at his alma mater, Antioch
+  College in Yellow Springs, Ohio. He taught a daytime writing class and an evening seminar for about 20 working writers,
+  "Drama in the Mass Media." Journalist Jeanne Marshall''s 23 pages of typed notes survive, including his advice to writers:
+  grab the audience at once, have a point of view, research the background, and keep sentimentality out.'
 details:
   dates: 1962-1963
   location: Antioch College, Yellow Springs, Ohio
@@ -16,13 +15,23 @@ sources:
   url: https://rodserling.com/rod-serling-teaches-writing/
 - title: 'Yellow Springs News: Rod Serling at Antioch College (2010)'
   url: https://ysnews.com/news/2010/08/rod-serling-at-antioch-college
+- title: 'Wisconsin Historical Society: Rod Serling Papers, 1943-1971 (finding aid)'
+  url: https://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives&cc=wiarchives&q1=playhouse+90&rgn=main&view=text&didno=uw-whs-us0043an
 media:
 - type: document
   title: Jeanne Marshall's seminar notes (23 scanned pages)
   url: https://rodserling.com/rod-serling-teaches-writing/
   host: Rod Serling Memorial Foundation
   rights: link-only
+- type: document
+  title: Antioch College file, 1961-1963 (Box 1, Folder 4), Rod Serling Papers
+  url: https://digicoll.library.wisc.edu/cgi/f/findaid/findaid-idx?c=wiarchives&cc=wiarchives&q1=playhouse+90&rgn=main&view=text&didno=uw-whs-us0043an
+  host: Wisconsin Historical Society
+  date: 1961-1963
+  rights: link-only
+  note: 'Finding aid entry: papers from his time as writer in residence, including his critiques of students'' papers. Not
+    online.'
 research_confidence: high
 relevance: related
-last_verified: '2026-11-20'
+last_verified: '2026-12-04'
 locked: true
