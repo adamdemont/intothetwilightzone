@@ -3,8 +3,10 @@ kind: soundtrack
 creator: Jerry Goldsmith
 publisher: Music Box Records
 description: >-
-  A CD edition of Jerry Goldsmith's Twilight Zone: The Movie score from the French specialist label Music Box Records,
-  keeping the score in print after the FSM edition sold out.
+  Not a separate edition. The Music Box Records page this record was built from lists Film Score Monthly's CD (FSM
+  Vol. 12 No. 7), which Music Box sells; no Music Box Records pressing of the score was found (checked 2026-12-04).
+  Folded into the FSM expanded edition record.
+duplicate_of: works/twilight-zone-the-movie-fsm-expanded
 subtype: score-release
 details:
   people:
@@ -21,4 +23,4 @@ media:
   host: Music Box Records (label)
   rights: link-only
   subtype: listing
-last_verified: '2026-11-20'
+last_verified: '2026-12-04'
