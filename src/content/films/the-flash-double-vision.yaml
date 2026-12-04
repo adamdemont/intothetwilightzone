@@ -13,8 +13,10 @@ releases:
 - date: 2006-01
   format: DVD
   title: 'The Flash: the complete series'
-  note: The series ran one season, and Wikipedia says "the entire series was released on DVD in January 2006" (title
-    and label not given). On Blu-ray in June 2024.
+  publisher: Warner Home Video
+  note: The series ran one season, and Wikipedia says "the entire series was released on DVD in January 2006". DVDCompare names Warner Home Video for the Region 1 set. On Blu-ray in June 2024.
   sources:
   - title: 'Wikipedia: The Flash (1990 TV series)'
     url: https://en.wikipedia.org/wiki/The_Flash_(1990_TV_series)
+  - title: 'DVDCompare: The Flash: The Complete Series'
+    url: https://www.dvdcompare.net/comparisons/film.php?fid=8933

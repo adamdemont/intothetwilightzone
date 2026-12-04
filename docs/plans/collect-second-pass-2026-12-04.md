@@ -79,10 +79,29 @@ Each item says why it is not done.
   pages are not used to date things. The Sideshow Invader (2003) and the 2010 Talky Tina and Willie set were dated.
 - **Night Gallery merchandise:** searches found no licensed Night Gallery toy, replica or card set; its home video is
   complete from the film records.
-- **The 1985 series on VHS or laserdisc:** no release found (the fan wiki and the release pages read list none).
+- **The 1985 series on VHS or laserdisc:** no US release found. Round two: Pioneer's Japanese laserdiscs of the 1985
+  series were already a record and are now dated (vol. 10, 25 June 1990, Laserdisc Database).
 - **Bif Bang Pow! two-packs and single-carded figures** (for example the Gremlin and Jason Foster two-pack and the
   Series 1 singles) are separate products with separate records; kept as separate rows.
 - **Twilight Zone: The Movie's first home video date:** Wikipedia's "1983 in home video" says 20 December 1983; KQEK says
   about a year after the film. Both are on the film page; the earlier date is shown.
 - **The Definitive Edition and Blu-ray season records** now stand behind their season rows instead of adding a row of
   their own.
+
+### Round two (2026-12-04, 21:15 to 22:00 UTC, same window, PR after #175)
+- **Home video makers:** a row made from a show's `releases:` now takes its label and date from that release, not from
+  the show (the table had shown production companies such as NBC or ITC as makers). Sourced labels added for seven
+  other shows' DVDs (DVDCompare, DVD Talk, British Comedy Guide, Wikipedia). Left without a label, with the reason:
+  Flikken Maastricht season 1 and Hot Metal series 2 (no source names one).
+- **Dated:** 3 3/4-inch Series 2 and 3 (2015), Kanamit's Cookbook set (SDCC 2012), Outer Space Suite LP (1983),
+  Japanese laserdiscs (1990, 1998), Treasures of the Twilight Zone (1998), Kino's Night Gallery Blu-rays (2021) and the
+  three theatrical posters (their films' release dates).
+- **Fixed:** the Series 2 figure list (six figures, not three); "Music Box Records edition" was the Film Score Monthly
+  CD sold by Music Box, so it is folded into the FSM record (duplicate_of, not deleted).
+- **New:** Bif Bang Pow!'s "The Invaders" diorama (SDCC 2012), approved by Claude (D4).
+- **Still undated, with the reason:** the 8-inch single-carded Series 1 to 5 figures, the tin totes, the bobble heads
+  and the Bob Wilson / Don Carter set (Entertainment Earth's product and news pages carry no dates and only shops list
+  them); the Sideshow Kanamit, Gremlin and Eye of the Beholder figures (Toymania says only that they came before the
+  2003 Invader). The colour SDCC bobble heads cite a Dread Central SDCC 2012 report that does not mention them, so no
+  year is taken from it.
+
