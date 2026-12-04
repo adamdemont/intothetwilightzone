@@ -50160,7 +50160,7 @@
   "sort": "brad davis"
  },
  "people/brad-turner": {
-  "connection": "Brad Turner directed 1 episode of the 1985 series (“Acts of Terror”); directed 4 episodes of the 2002 series (including “Azoth the Avenger Is a Friend of Mine” and “The Pool Guy”).",
+  "connection": "Brad Turner directed 1 episode of the 1985 series (“Acts of Terror”); directed 4 episodes of the 2002 series (including “The Pool Guy” and “Azoth the Avenger Is a Friend of Mine”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -53604,7 +53604,7 @@
   "sort": "elsa lanchester"
  },
  "people/emily-c-chang": {
-  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
+  "connection": "Emily C. Chang wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -57240,7 +57240,7 @@
   "sort": "jean carson"
  },
  "people/jean-de-segonzac": {
-  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Night Route” and “Cradle of Darkness”).",
+  "connection": "Jean de Segonzac directed 2 episodes of the 2002 series (“Cradle of Darkness” and “Night Route”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -66660,7 +66660,7 @@
   "sort": "sandy martin"
  },
  "people/sara-amini": {
-  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Ovation” and “Meet in the Middle”).",
+  "connection": "Sara Amini wrote 2 episodes of the 2019 series (“Meet in the Middle” and “Ovation”).",
   "tier": "core",
   "tier_reason": "Has screen, radio or production credits on the franchise.",
   "recommendation": "include",
@@ -79703,6 +79703,18 @@
   "subcategory": "Artwork",
   "sort": "rod serlings night gallery a 000050th anniversary art retrospective altadena 002019"
  },
+ "works/night-gallery-art-prints-universal-1972": {
+  "connection": "Universal's own 1972 prints of twelve Night Gallery paintings.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Contents from a collector's account, sizes and artist from auction records.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery art prints (Universal Studios, 1972)",
+  "subcategory": "Artwork",
+  "sort": "night gallery art prints universal studios 001972"
+ },
  "works/night-gallery-blu-ray-kino-imprint": {
   "connection": "Serling's follow-up anthology series, hosted and largely written by him.",
   "tier": "related",
@@ -79721,8 +79733,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Credited in a published crew list.",
-  "source_title": "Sci-Fi-Movies - Night Gallery (1969) full credits",
-  "source_url": "https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/",
+  "source_title": "Psycho Drive-In (Fred L. Taulbee Jr.) - 13 Days of Halloween Day 6: Rod Serling's Night Gallery - The Art of Darkness (24 October 2021)",
+  "source_url": "https://psychodrivein.com/13-days-of-halloween-day-6-rod-serlings-night-gallery-the-art-of-darkness/",
   "title": "Night Gallery gallery sculptures",
   "subcategory": "Artwork",
   "sort": "night gallery gallery sculptures"
@@ -79817,8 +79829,8 @@
   "tier_reason": "Tied to Rod Serling, Night Gallery or the show's makers.",
   "recommendation": "include",
   "reason": "A rediscovered pilot original with a good story.",
-  "source_title": "SYFY Wire - 'Night Gallery: The Art of Darkness' offers a private showing",
-  "source_url": "https://www.syfy.com/syfy-wire/night-gallery-the-art-of-darkness-rod-serling-exclusive",
+  "source_title": "Psycho Drive-In (Fred L. Taulbee Jr.) - 13 Days of Halloween Day 6: Rod Serling's Night Gallery - The Art of Darkness (24 October 2021)",
+  "source_url": "https://psychodrivein.com/13-days-of-halloween-day-6-rod-serlings-night-gallery-the-art-of-darkness/",
   "title": "Night Gallery pilot portrait for \"Eyes\" (Joan Crawford)",
   "subcategory": "Artwork",
   "sort": "night gallery pilot portrait for eyes joan crawford"
@@ -79834,6 +79846,30 @@
   "title": "Night Gallery painting: \"Finnegan's Flight\"",
   "subcategory": "Artwork",
   "sort": "night gallery painting finnegans flight"
+ },
+ "works/night-gallery-painting-fright-night-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"Fright Night\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"Fright Night\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting fright night"
+ },
+ "works/night-gallery-painting-house-with-ghost-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"House – with Ghost\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"House – with Ghost\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting house  with ghost"
  },
  "works/night-gallery-painting-ill-never-leave-you-ever-1972": {
   "connection": "The painting that introduced the Night Gallery segment \"I'll Never Leave You – Ever\".",
@@ -79907,6 +79943,18 @@
   "subcategory": "Artwork",
   "sort": "night gallery painting pamelas voice"
  },
+ "works/night-gallery-painting-phantom-of-what-opera-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"Phantom of What Opera?\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"Phantom of What Opera?\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting phantom of what opera"
+ },
  "works/night-gallery-painting-pickmans-model-1971": {
   "connection": "Gallery painting for a Night Gallery segment hosted by Rod Serling.",
   "tier": "related",
@@ -79942,6 +79990,30 @@
   "title": "Night Gallery painting: \"Room with a View\"",
   "subcategory": "Artwork",
   "sort": "night gallery painting room with a view"
+ },
+ "works/night-gallery-painting-shell-be-company-for-you-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"She'll Be Company for You\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"She'll Be Company for You\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting shell be company for you"
+ },
+ "works/night-gallery-painting-spectre-in-tap-shoes-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"Spectre in Tap-Shoes\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"Spectre in Tap-Shoes\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting spectre in tapshoes"
  },
  "works/night-gallery-painting-the-boy-who-predicted-earthquakes-1971": {
   "connection": "The painting that introduced the Night Gallery segment \"The Boy Who Predicted Earthquakes\".",
@@ -79990,6 +80062,30 @@
   "title": "Night Gallery painting: \"The Dead Man\"",
   "subcategory": "Artwork",
   "sort": "night gallery painting the dead man"
+ },
+ "works/night-gallery-painting-the-dear-departed-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Dear Departed\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"The Dear Departed\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the dear departed"
+ },
+ "works/night-gallery-painting-the-devil-is-not-mocked-1971": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Devil Is Not Mocked\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"The Devil Is Not Mocked\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the devil is not mocked"
  },
  "works/night-gallery-painting-the-doll-1971": {
   "connection": "The painting that introduced the Night Gallery segment \"The Doll\".",
@@ -80081,8 +80177,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
   "recommendation": "include",
   "reason": "Made for the series and named by title in the source; artist as the sources state.",
-  "source_title": "TV Time Machine - The paintings of Night Gallery: interview with artist Tom Wright",
-  "source_url": "https://www.tvtimemachine.imdickenshesfenster.com/radio_show_wrightpics.htm",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery painting: \"The Late Mr. Peddington\"",
   "subcategory": "Artwork",
   "sort": "night gallery painting the late mr peddington"
@@ -80111,6 +80207,18 @@
   "subcategory": "Artwork",
   "sort": "night gallery painting the nature of the enemy"
  },
+ "works/night-gallery-painting-the-return-of-the-sorcerer-alternate-tom-wright": {
+  "connection": "A Tom Wright Night Gallery painting issued as a 1972 Universal art print.",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series.",
+  "recommendation": "include",
+  "reason": "Named and attributed by the source.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"The Return of the Sorcerer\" (alternate version, Tom Wright)",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the return of the sorcerer alternate version tom wright"
+ },
  "works/night-gallery-painting-the-sin-eater-1972": {
   "connection": "A Night Gallery painting by Tom Wright, probably for \"The Sins of the Fathers\".",
   "tier": "related",
@@ -80122,6 +80230,18 @@
   "title": "Night Gallery painting: \"The Sin Eater\"",
   "subcategory": "Artwork",
   "sort": "night gallery painting the sin eater"
+ },
+ "works/night-gallery-painting-the-tune-in-dans-caf-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"The Tune in Dan's Café\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"The Tune in Dan's Café\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting the tune in dans caf"
  },
  "works/night-gallery-painting-theyre-tearing-down-tim-rileys-bar-1971": {
   "connection": "The painting that introduced the Night Gallery segment \"They're Tearing Down Tim Riley's Bar\".",
@@ -80146,6 +80266,18 @@
   "title": "Night Gallery painting: \"Witches' Feast\"",
   "subcategory": "Artwork",
   "sort": "night gallery painting witches feast"
+ },
+ "works/night-gallery-painting-you-can-come-up-now-mrs-millikan-1972": {
+  "connection": "The painting that introduced the Night Gallery segment \"You Can Come Up Now, Mrs. Millikan\".",
+  "tier": "related",
+  "tier_reason": "Night Gallery is Rod Serling's series; anything he touched is in scope.",
+  "recommendation": "include",
+  "reason": "Made for the series and named by title in the source; artist as the sources state.",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
+  "title": "Night Gallery painting: \"You Can Come Up Now, Mrs. Millikan\"",
+  "subcategory": "Artwork",
+  "sort": "night gallery painting you can come up now mrs millikan"
  },
  "works/night-gallery-painting-you-cant-get-help-like-that-anymore-1972": {
   "connection": "Painting introduced on camera by Rod Serling for a Night Gallery segment he wrote (aired Feb. 23, 1972).",
@@ -80213,8 +80345,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"Can a Dead Man Strike from the Grave?\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting can a dead man strike from the grave"
@@ -80225,8 +80357,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"End Credits\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting end credits"
@@ -80237,8 +80369,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"Five Widows Weeping\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting five widows weeping"
@@ -80249,8 +80381,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"Gallows in the Wind\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting gallows in the wind"
@@ -80261,8 +80393,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"I Did Not Mean to Slay Thee\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting i did not mean to slay thee"
@@ -80273,8 +80405,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"Lady, Lady, Take My Life\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting lady lady take my life"
@@ -80285,8 +80417,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"The House That Cried Murder\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting the house that cried murder"
@@ -80297,8 +80429,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"The Man Who Died at Three and Nine\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting the man who died at three and nine"
@@ -80309,8 +80441,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"The Shadow in the Well\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting the shadow in the well"
@@ -80321,8 +80453,8 @@
   "tier_reason": "Night Gallery is Rod Serling's series.",
   "recommendation": "include",
   "reason": "Listed by the series' fan reference site; the commission is documented by Wikipedia.",
-  "source_title": "nightgallery.net - The Paintings (numbered list of the original paintings and the syndication paintings)",
-  "source_url": "https://www.nightgallery.net/the-paintings",
+  "source_title": "Argosy Bookshop blog (Gavin Elster) - Night Gallery Paintings by Tom Wright (27 December 2006)",
+  "source_url": "https://popsleibold.blogspot.com/2006/12/night-gallery-paintings-by-tom-wright.html",
   "title": "Night Gallery syndication painting: \"Through a Flame Darkly\"",
   "subcategory": "Artwork",
   "sort": "night gallery syndication painting through a flame darkly"
