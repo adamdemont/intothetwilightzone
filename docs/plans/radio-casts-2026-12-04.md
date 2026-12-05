@@ -54,6 +54,16 @@ and confidence stays as the record had it.
 - Guest stars left off: John Williams and Steve Cochran share names with people already on the site; Gary/Garry Lee
   Wright and Dave/David Kaplan are spelled two ways in the log.
 
+## Step 2: BBC listings (Adam said yes on the card, 2026-12-05 03:59 UTC)
+- The BBC broadcast 33 episodes (Radio 7 series 2, Radio 4 Extra series 3 and 4, and Night of the Meek; brand page
+  b00h4qxs). Read in the browser pane 2026-12-05. Series 2 pages mostly name only the star.
+- New cast names on 9 episodes; 93 of 176 now list more than the star. The six records that cited a CloudFront copy of
+  the BBC pages now cite bbc.co.uk itself.
+- The Howling Man: the BBC says it "stars Christian Stolte"; IMDb and Wikipedia give Fred Willard. Willard stays the
+  star, Stolte is added to the cast.
+- The BBC prints "Roz Alexander" in A Piano in the House but "Roslyn Alexander" in Nothing in the Dark; each is kept as
+  printed (IMDb also has two profiles).
+
 ## Found, for later
 - IMDb has three separate "Patrick Francis" profiles on these episodes (plus Patrick Cerny credited once as "Patrick
   Francis Cerny"); the site shows them as one Patrick Francis page. Needs a source that tells them apart.

@@ -145,6 +145,18 @@ Known not to work yet:
   talks are still unknown; a USC address dated 17 March 1970 has only one source and is not listed.
 - SerlingFest 2024 talks have only their titles; no recordings are online.
 
+## 2026-12-05 — More radio drama casts from the BBC listings
+
+Visitors can now:
+- See fuller casts on 9 more Twilight Zone Radio Dramas episodes (The Last Flight, To Serve Man, The New Exhibit, The
+  Grave, A Piano in the House and others), from the BBC Radio 4 Extra listings: 93 of 176 episodes now list more than
+  the star.
+- Follow the BBC citations straight to bbc.co.uk instead of a copy.
+
+Known not to work yet:
+- 83 episodes still name only the star: neither IMDb nor the BBC lists anyone else for them, and the BBC broadcast only
+  33 episodes.
+
 ## 2026-12-04 — Fuller casts for the Twilight Zone radio dramas
 
 Visitors can now:
