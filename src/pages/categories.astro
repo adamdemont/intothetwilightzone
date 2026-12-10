@@ -1,17 +1,25 @@
 ---
-// The whole site on one page (the explore framework, 2026-11-28): the seven groups in Adam's order, the categories of
-// Discover, View, Listen and Read (each a toggle on its group page), and the one table of Play, Collect and Legacy.
+// The site map (renamed from "Everything A to Z", 2026-12-10, docs/plans/reorganize-2026-12-10.md): the seven groups in
+// menu order with each table and its count, then the guides, the reference pages and the pages about the site, so
+// every kind of page can be reached from here. The links come from the menu model and site-links.ts, so they agree.
 import Base from '../layouts/Base.astro';
 import { navModel } from '../lib/nav';
 import { groupTables } from '../lib/group-table';
+import { FOOTER_COLUMNS, FOOTER_LINKS } from '../lib/site-links';
 const verbs = await navModel();
 const tables = await groupTables();
 const fmt = (n: number) => n.toLocaleString('en-US');
+const count = (title: string, n: number) => title === 'Sources' ? tables.get('sources/feeds')?.rows.length ?? n : n;
+const BLURB: Record<string, string> = {
+  'Start here': 'Ways in for newcomers and returning fans: viewing paths, finders and games.',
+  Reference: 'The hubs and indexes that cut across every group.',
+  'This site': 'Who makes the site, how it works, and how to take part.',
+};
 ---
-<Base title="Everything A to Z" description="Every group and category on IntoTheTwilightZone.com, with counts.">
+<Base title="Site map" description="Every part of IntoTheTwilightZone.com on one page: the seven groups and their tables with counts, the guides, the reference pages and the pages about the site.">
   <p class="breadcrumb" data-pagefind-ignore><a href="/">Home</a></p>
-  <h1>Everything on the site</h1>
-  <p class="lead">Seven groups. Discover, View, Listen and Read each hold a table per category; Play, Collect and Legacy are one table each.</p>
+  <h1>Site map</h1>
+  <p class="lead">Everything on the site, in the order of the menu. Discover, View, Listen and Read hold a table per category; Play, Collect and Legacy are one table each.</p>
   <p class="small muted">Reviews, interviews, clips, documents and other media appear on the pages they belong to, and all together in the <a href="/media/">Media Library</a>.</p>
   <div class="cat-index">
     {verbs.map((v) => (
@@ -19,10 +27,17 @@ const fmt = (n: number) => n.toLocaleString('en-US');
         <h2><a href={v.href}>{v.title}</a></h2>
         <p class="small muted">{v.blurb}</p>
         {v.cols.length > 0 ? (
-          <ul class="plain">{v.cols.map((c) => <li><a href={c.href}>{c.title}</a> <span class="count-pill">{fmt(c.n)}</span></li>)}</ul>
+          <ul class="plain">{v.cols.map((c) => <li><a href={c.href}>{c.title}</a> <span class="count-pill">{fmt(count(c.title, c.n))}</span></li>)}</ul>
         ) : (
           <p><a href={v.href}>One table of {fmt(tables.get(v.slug)?.rows.length ?? v.n)} entries</a></p>
         )}
+      </section>
+    ))}
+    {FOOTER_COLUMNS.map((col) => (
+      <section>
+        <h2>{col.title}</h2>
+        <p class="small muted">{BLURB[col.title]}</p>
+        <ul class="plain">{[...col.links, ...(col.title === 'This site' ? FOOTER_LINKS : [])].map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
       </section>
     ))}
   </div>

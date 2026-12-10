@@ -908,3 +908,19 @@ th.n { white-space: nowrap; }
 /* More to explore (record pages, src/components/MoreToExplore.astro) */
 .more-explore li { margin: 0 0 var(--space-2); }
 .more-explore .mte-more summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+
+/* Quick search under the header (2026-12-10, src/layouts/Base.astro). */
+.quick-search { border-top: 1px solid var(--line); background: var(--bg); padding: var(--space-4) 0; max-height: calc(100vh - 120px); overflow-y: auto; }
+.quick-search form { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); align-items: center; }
+.quick-search input { flex: 1 1 220px; min-width: 0; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line-strong); border-radius: 999px; padding: 10px 18px; }
+.quick-search input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.quick-search [role="status"] { flex-basis: 100%; margin: 0; }
+.quick-search [role="status"]:empty { display: none; }
+.qs-results { flex-basis: 100%; list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+.qs-results:empty { display: none; }
+.qs-results a { display: grid; gap: 2px; padding: var(--space-2) var(--space-3); border: 1px solid var(--line); border-radius: var(--radius-md); text-decoration: none; color: var(--text); background: var(--surface); }
+.qs-results a:hover, .qs-results a:focus-visible { border-color: var(--line-strong); background: var(--surface-2); }
+.qs-results a strong { color: var(--link); }
+.qs-results mark { background: none; color: inherit; font-weight: 600; text-decoration: underline; }
+.ep-pager { align-items: baseline; margin-bottom: var(--space-4); font-size: var(--step--1); }
+@media (max-width: 520px) { .ep-pager > .muted { order: -1; flex-basis: 100%; } }

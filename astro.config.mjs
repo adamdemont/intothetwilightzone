@@ -4,6 +4,7 @@ import externalLinks from './integrations/external-links.mjs';
 import pageContents from './integrations/page-contents.mjs';
 import recordIndex from './integrations/record-index.mjs';
 import sitemap from './integrations/sitemap.mjs';
+import breadcrumbLd from './integrations/breadcrumb-ld.mjs';
 import { readFileSync, readdirSync } from 'node:fs';
 import { parse } from 'yaml';
 import { buildShowIndex, isEntryOnly } from './src/lib/tv-shows.mjs';
@@ -23,6 +24,9 @@ const redirects = {
   '/television/2019-series': '/series/2019/',
   '/blog': '/',
   '/contact': '/about/#contact',
+  // 2026-12-10 reorganization (docs/plans/reorganize-2026-12-10.md); public/_redirects sends the same with a status.
+  '/paths': '/start/#paths',
+  '/discover/sources/posts': '/discover/sources/',
 };
 {
   // An episode, segment or sketch of another show is an entry on its show's page (decision 0002); a show that has a
@@ -45,5 +49,5 @@ export default defineConfig({
   site: 'https://intothetwilightzone.com',
   trailingSlash: 'ignore',
   redirects,
-  integrations: [unlinkHidden(), externalLinks(), pageContents(), recordIndex(), sitemap()],
+  integrations: [unlinkHidden(), breadcrumbLd(), externalLinks(), pageContents(), recordIndex(), sitemap()],
 });

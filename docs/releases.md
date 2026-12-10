@@ -3,6 +3,24 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-10 — Easier to find your way around
+
+Visitors can now:
+- Search from any page: the Search button in the header opens a box with the top results as you type, and Enter
+  opens the full [search](/search/) with its filters.
+- Begin in one place: [Start here](/start/) now holds every viewing path (the old /paths/ page sends you there), Rod
+  Serling in brief, and a card for every guide and game.
+- See the whole site on the [Site map](/categories/) (formerly "Everything A to Z"), with the guides and the pages
+  about the site.
+- Open [Discover](/discover/) on People first, then Characters, Places, Events, Organizations and Sources.
+- Move to the next or previous episode from the top of every episode page, with "Episode N of M".
+- Use a shorter header bar and a footer where no link appears twice.
+
+Known not to work yet:
+- Sources > Posts (other sites' posts) is a draft and not shown; the feeds are still read every 6 hours.
+- 1,643 record pages have under 80 words (mostly people with a single credit); filling them needs research.
+- Nine website records (TV Tropes, The Twilight Zone Vortex and others) have pages that nothing links to yet.
+
 ## 2026-12-04 — Lectures: three more talks
 
 Visitors can now:

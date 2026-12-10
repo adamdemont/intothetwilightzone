@@ -24,11 +24,12 @@ export async function getStaticPaths() {
   const eps = await allEpisodes();
   return eps.map((e, i) => ({
     params: { id: e.id },
-    props: { e, prev: eps[i - 1]?.data.series === e.data.series ? eps[i - 1] : undefined, next: eps[i + 1]?.data.series === e.data.series ? eps[i + 1] : undefined },
+    props: { e, prev: eps[i - 1]?.data.series === e.data.series ? eps[i - 1] : undefined, next: eps[i + 1]?.data.series === e.data.series ? eps[i + 1] : undefined,
+      pos: eps.filter((x, j) => j <= i && x.data.series === e.data.series).length, of: eps.filter((x) => x.data.series === e.data.series).length },
   }));
 }
-interface Props { e: Episode; prev?: Episode; next?: Episode }
-const { e, prev, next } = Astro.props;
+interface Props { e: Episode; prev?: Episode; next?: Episode; pos: number; of: number }
+const { e, prev, next, pos, of } = Astro.props;
 const d = e.data;
 // The series record can be hidden by review while this episode is included.
 const series = (await getCollection('series')).find((s) => s.id === d.series);
@@ -92,6 +93,12 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
 <Base title={`${d.title} (${d.series})`} description={description} jsonld={jsonld}>
   <InCategories recKey={`episodes/${e.id}`} via={['The Twilight Zone', '/series/twilight-zone/']} extra={[[`${d.series} series`, `/series/${d.series}/`], [`Season ${d.season}`, `/series/${d.series}/#season-${d.season}`]]} />
   <RecordHeader type="Episode" context={`${seriesTitle} (${d.series}) · Season ${d.season}, episode ${d.episode}`} contextMeta="series" title={d.title} recKey={`episodes/${e.id}`} />
+  {/* 2026-12-10: next and previous at the top too, so a visitor watching in order never scrolls to move on. */}
+  <nav class="pager top ep-pager" aria-label="Previous and next episode" data-pagefind-ignore>
+    <span>{prev && <a href={`/episodes/${prev.id}/`} rel="prev">← {prev.data.title}</a>}</span>
+    <span class="small muted">Episode {pos} of {of} in the {d.series} series</span>
+    <span>{next && <a href={`/episodes/${next.id}/`} rel="next">{next.data.title} →</a>}</span>
+  </nav>
   {d.aka.length > 0 && <p class="muted">Also known as {d.aka.join(', ')}</p>}
   <div hidden data-pagefind-ignore><span data-pagefind-filter="Series">{d.series} series</span>{d.air_date && <span data-pagefind-filter="Decade">{d.air_date.slice(0, 3)}0s</span>}{[...d.writers, ...d.source_authors].map((n) => <span data-pagefind-filter="Writer">{n}</span>)}{themes.map((t) => <span data-pagefind-filter="Theme">{THEME.get(t)!.label}</span>)}</div>
   <EpisodeActions id={e.id} />

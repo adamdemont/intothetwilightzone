@@ -10,6 +10,7 @@ import SourcesPanel from './SourcesPanel.astro';
 import { catalog } from '../lib/catalog';
 import { groupTables } from '../lib/group-table';
 import { VERBS, togglesOf, catHref, CATEGORY } from '../lib/taxonomy.mjs';
+import { SOURCES_POSTS_PUBLISHED } from '../lib/site-links';
 interface Props { group: string; toggle?: string; view?: 'feeds' | 'posts' }
 const { group } = Astro.props;
 const v = VERBS.find((x) => x.slug === group)!;
@@ -25,7 +26,7 @@ const nOf = (t: [string, string, string]) => tables.get(t[0] === 'sources' ? 'so
 const cats = await catalog();
 const two = (s?: string) => (s ? (s.replace(/<[^>]+>/g, '').match(/^(.*?[.!?])(\s+.*?[.!?])?(?=\s|$)/)?.[0] ?? s) : '');
 const readSub = cat === 'reading' ? CATEGORY.reading.subs.find((x: any) => x.slug === sub) : undefined;
-const SOURCES_INTRO = 'Every website, blog, podcast, database and archive this site cites, with its feed where it has one. Download the feeds for your own reader, or read the latest posts from all of them in one place.';
+const SOURCES_INTRO = SOURCES_POSTS_PUBLISHED ? 'Every website, blog, podcast, database and archive this site cites, with its feed where it has one. Download the feeds for your own reader, or read the latest posts from all of them in one place.' : 'Every website, blog, podcast, database and archive this site cites, with its feed where it has one. Download the feeds for your own reader.';
 const charSub = cat === 'characters' ? CATEGORY.people.subs.find((x: any) => x.slug === 'characters') : undefined;
 const intro = charSub ? two(charSub.intro) : cat === 'sources' ? SOURCES_INTRO : cat === 'reading' ? two(readSub?.intro ?? readSub?.blurb) : two(cats.get(cat)?.intro?.[0] ?? cats.get(cat)?.description);
 const description = charSub ? charSub.blurb : cat === 'sources' ? SOURCES_INTRO : cat === 'reading' ? (readSub?.blurb ?? v.blurb) : (cats.get(cat)?.description ?? v.blurb);

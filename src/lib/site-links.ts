@@ -6,25 +6,26 @@ export const BRAND_TAGLINE = 'A fan-made living history';
 
 /** The small bar above the main navigation. */
 export const UTILITY_LINKS: [string, string][] = [
+  // Reorganized 2026-12-10 (docs/plans/reorganize-2026-12-10.md): the guide for newcomers, the two hubs, then the
+  // reference pages. The site map moved to the footer.
   ['Start here', '/start/'],
-  ['Media Library', '/media/'],
-  ['Timeline', '/timeline/'],
   ['Rod Serling', '/rod-serling/'],
   ['Night Gallery', '/night-gallery/'],
-  ['Everything A to Z', '/categories/'],
+  ['Timeline', '/timeline/'],
+  ['Media Library', '/media/'],
   ['Community', '/community/'],
 ];
 
 /** Footer columns: heading, then links. */
 export const FOOTER_COLUMNS: { title: string; links: [string, string][] }[] = [
-  { title: 'Explore', links: [['Start here', '/start/'], ['Viewing paths', '/paths/'], ['Episode finder', '/finder/'], ['Themes', '/themes/'], ['Episode of the day', '/today/'], ['Map', '/map/'], ['Six degrees', '/degrees/']] },
-  { title: 'Reference', links: [['Media Library', '/media/'], ['Timeline', '/timeline/'], ['Rod Serling', '/rod-serling/'], ['Night Gallery', '/night-gallery/'], ['Everything A to Z', '/categories/'], ['Search', '/search/']] },
-  { title: 'This site', links: [['About', '/about/'], ['Sources and policy', '/policy/'], ['Contribute', '/contribute/'], ['Support hosting', '/support/'], ['My Zone', '/my-zone/']] },
+  // 2026-12-10: every guide and game in one column, the reference pages in the next, the site itself last; no link twice.
+  { title: 'Start here', links: [['New to the Zone?', '/start/'], ['Viewing paths', '/start/#paths'], ['Episode finder', '/finder/'], ['Themes', '/themes/'], ['Episode of the day', '/today/'], ['Map', '/map/'], ['Six degrees', '/degrees/'], ['Trivia quiz', '/quiz/']] },
+  { title: 'Reference', links: [['Rod Serling', '/rod-serling/'], ['Night Gallery', '/night-gallery/'], ['Timeline', '/timeline/'], ['Media Library', '/media/'], ['Site map', '/categories/'], ['Search', '/search/']] },
+  { title: 'This site', links: [['About', '/about/'], ['Sources and policy', '/policy/'], ['Contribute', '/contribute/'], ['Community', '/community/'], ['Support hosting', '/support/'], ['My Zone', '/my-zone/']] },
 ];
 
-/** Extra footer links (terms, privacy, community rules...). The accounts work adds its pages here. */
+/** Extra footer links (terms, privacy, image credits). The accounts work adds its pages here. */
 export const FOOTER_LINKS: [string, string][] = [
-  ['Community', '/community/'],
   ['Terms of use', '/terms/'],
   ['Privacy', '/privacy/'],
   ['Copyright', '/copyright/'],
@@ -36,3 +37,12 @@ export const FOOTER_LINKS: [string, string][] = [
  * (2026-11-26) and gave his page (2026-11-28). Set to null to hide the button on /support/ again.
  */
 export const DONATE: { url: string; label: string } | null = { url: 'https://ko-fi.com/intothetwilightzone', label: 'Ko-fi' };
+
+/**
+ * Discover > Sources > Posts, the reader of other sites' posts, is a draft (Adam, 2026-12-10: "If any blog posts were
+ * created, make them drafts for now"). Its page is src/pages/discover/sources/_posts.astro (the underscore keeps Astro
+ * from building it) and its address redirects to Sources (302). The feed job keeps collecting posts. To publish it
+ * again: set this to true, rename the page back to posts.astro, and drop its two lines from public/_redirects and
+ * astro.config.mjs.
+ */
+export const SOURCES_POSTS_PUBLISHED = false;

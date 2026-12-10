@@ -15,7 +15,7 @@ const path = require('path');
 const base = process.argv[2] ?? 'http://localhost:4321';
 const PAGES = [
   '/', '/start/', '/view/', '/view/movies/', '/view/stage/', '/view/artwork/', '/listen/', '/listen/music/', '/listen/radio/', '/listen/podcasts/', '/listen/lectures/',
-  '/read/', '/read/books/', '/read/comics/', '/read/magazines/', '/magazines/rod-serlings-the-twilight-zone-magazine/', '/magazines/the-twilight-zone-magazine-14/', '/read/short-stories/', '/discover/', '/discover/people/', '/discover/characters/', '/discover/places/', '/discover/events/', '/discover/sources/', '/discover/sources/posts/',
+  '/read/', '/read/books/', '/read/comics/', '/read/magazines/', '/magazines/rod-serlings-the-twilight-zone-magazine/', '/magazines/the-twilight-zone-magazine-14/', '/read/short-stories/', '/discover/', '/discover/people/', '/discover/characters/', '/discover/places/', '/discover/events/', '/discover/sources/', '/discover/organizations/',
   '/legacy/', '/play/', '/collect/', '/quiz/',
   '/series/twilight-zone/', '/films/the-outer-limits-1963/', '/television/american-dad/', '/films/robot-chicken/', '/series/1959/', '/episodes/1959/time-enough-at-last/', '/people/rod-serling/',
   '/films/duel-1971/', '/songs/iron-maiden-twilight-zone/', '/radio/a-stop-at-willoughby/', '/radio/twilight-zone-radio-dramas-series/', '/films/the-twilight-zone-stage-play/', '/books/more-stories-from-the-twilight-zone/', '/books/to-serve-man-knight-story/',

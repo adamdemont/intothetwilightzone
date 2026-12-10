@@ -16,7 +16,8 @@ to every change, by every person or Claude thread. They come from how Adam's Sey
 - **Media and content are never categories.** Reviews, interviews, ads, archival holdings, quotes, links,
   documents and clips attach to the records they are about and are gathered in the Media Library (/media/).
 - **Directories:** People, Characters, Organizations, Places. **Navigation:** Adam's menu sheet, seven groups in
-  this order: Meet, View, Listen, Read, Play, Collect, Legacy (decision 0015; docs/INFORMATION_ARCHITECTURE.md is the spec).
+  this order: Discover (Meet until 2026-11-28), View, Listen, Read, Play, Collect, Legacy (decisions 0015, 0018 and 0022;
+  docs/INFORMATION_ARCHITECTURE.md is the spec).
 - **Official vs unofficial:** each category shows official items and "unofficial and inspired" ones on
   separate shelves (`isOfficial()` in src/lib/taxonomy.mjs; a record's `official:` overrides).
 - **A to Z everywhere**, ignoring a leading The, A or An. Chronological only where order is the point.

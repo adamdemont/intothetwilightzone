@@ -2,9 +2,10 @@
 // rows. Filter values are indexes into `options`, to keep the files small; other cells are sent as they are.
 import type { APIRoute } from 'astro';
 import { groupTables } from '../../lib/group-table';
+import { SOURCES_POSTS_PUBLISHED } from '../../lib/site-links';
 
 export async function getStaticPaths() {
-  return [...(await groupTables()).values()].map((t) => ({ params: { group: t.file.slice(8, -5) }, props: { key: t.key } }));
+  return [...(await groupTables()).values()].filter((t) => SOURCES_POSTS_PUBLISHED || t.key !== 'sources/posts').map((t) => ({ params: { group: t.file.slice(8, -5) }, props: { key: t.key } }));
 }
 
 export const GET: APIRoute = async ({ props }) => {
