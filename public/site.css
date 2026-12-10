@@ -11,12 +11,14 @@
      --step-3  h2, and big figures (counts, statistics)
      --step-2  h2 of a panel or box (Sources, a connection box, a site-map group); always above h3
      --step-1  h3, the lead paragraph, card titles
-     --step-0  body text, form fields, table text (16 px on phones, 17 px on desktop)
+     --step-0  body text, form fields, table text (16 px on phones up to 640 px wide, 17 px wider)
      --step--1 secondary text (.small, captions, labels, buttons, filter names)
      --step--2 tags, counts in pills, table headings, eyebrows */
 
 /* ---------- 1. Fonts and base ---------- */
-@font-face { font-family: 'Jost'; src: url('/fonts/jost-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+/* Jost, the text face, is preloaded and shown only if it arrives in time (font-display: optional), so body text never
+   re-wraps and jumps while a page loads on a slow phone; the next page uses it from the cache (decision 0023). */
+@font-face { font-family: 'Jost'; src: url('/fonts/jost-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: optional; }
 /* The default theme's faces: Linden Hill (in the manner of Bernhard Modern) for titles and the brand, Lexend Giga (in
    the manner of Venus Extended) for labels. Adam named Bernhard Modern and Venus Extended (2026-11-26); both are sold
    under commercial licences, so these SIL Open Font License faces stand in for them (decision 0014). */
@@ -557,6 +559,8 @@ table.gt td:first-child > a { font-weight: 500; }
   .footer-brand { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
+  /* Body text is 16 px on phones and 17 px wider (decision 0023): one step, never a fraction in between. */
+  :root { --step-0: 1rem; }
   main.wrap { padding-top: var(--space-3); }
   .brand-mark { font-size: 1.2rem; }
   .brand-sub { display: none; }

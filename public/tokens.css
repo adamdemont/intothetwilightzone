@@ -5,7 +5,7 @@
   --font-mono: 'Courier Prime', 'Courier New', Courier, monospace;
   --step--2: 0.75rem;
   --step--1: 0.875rem;
-  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --step-0: 1.0625rem;
   --step-1: 1.25rem;
   --step-2: 1.5rem;
   --step-3: clamp(1.75rem, 1.5rem + 1.2vw, 2.1rem);

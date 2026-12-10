@@ -18,3 +18,8 @@ home title, page h1, h2 and big figures, boxed h2, h3 and lead, body, secondary,
 phones and 17 px on desktop everywhere. Step-3 starts at 28 px so an h2 always stands above a boxed h2 on phones. After:
 1440 px uses 12, 14, 17, 20, 24, 33.6, 48 and 70.4 (home only); 320 px uses 12, 14, 16, 20, 24, 28, 32 and 39 (home
 only). The one exception is the Lexend Giga label face, which drops to 0.7rem on phones because it is so wide.
+
+Body text is exactly 16 px up to 640 px wide and 17 px wider (`--step-0` is reset in the phone media query), never a
+fraction in between. The text face, Jost, is preloaded and set to `font-display: optional`: on a slow first visit the
+size-matched fallback stays for that page instead of re-wrapping when Jost arrives, which had made Collect's long
+introduction jump (layout shift 0.13, over the 0.1 limit) once the smaller titles moved it into view.
