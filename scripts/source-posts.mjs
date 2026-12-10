@@ -5,11 +5,18 @@
 //
 //   node scripts/source-posts.mjs            read the feeds and print a report (nothing is written)
 //   node scripts/source-posts.mjs --write    also merge the posts into data/sources/posts.json
+//   add --backfill                            also walk back through each feed's archive pages (see below)
 //
 // Which posts are kept: every post from a site about the show (about_show: true) or from a site's own Twilight Zone
 // tag feed (tz_feed); from any other site, only posts whose headline or categories name The Twilight Zone, Rod
 // Serling or Night Gallery. Podcasts are read by scripts/podcast-feeds.mjs (their episodes join Posts at build).
 // Nothing is ever dropped (Adam, 2026-11-28: no age limit): a post stays when its feed stops listing it.
+// Archives (Adam's review, 2026-12-10: "no limit to the number of posts that each feed should go back"): a feed lists
+// only its newest posts, so with --backfill the script also reads the older pages of feeds that can be paged, which
+// are WordPress (?paged=2, 3...) and Blogger (?start-index=). Only feeds whose every post is kept (a site's Twilight
+// Zone tag feed, or a site about the show) are walked. It reads up to ARCHIVE_PAGES older pages per feed per run and
+// remembers where it stopped (feeds[host].archive), so the whole archive arrives over a few runs; a feed whose
+// archive has been read to the end is marked "done". Other feeds can't be paged by any standard.
 // Runs every 6 hours on GitHub (.github/workflows/source-posts.yml); the cloud sandbox cannot reach the feeds.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -57,6 +64,18 @@ export function parseItems(xml) {
   }).filter((p) => p.u);
 }
 
+const ARCHIVE_PAGES = 25;
+const backfill = process.argv.includes('--backfill');
+/** The address of a feed's n-th page (n >= 2), or undefined when the feed can't be paged. */
+export function pageUrl(url, xml, n) {
+  const u = new URL(url);
+  if (/<generator>[^<]*wordpress\.org/i.test(xml)) { u.searchParams.set('paged', String(n)); return u.href; }
+  if (/blogger\.com|<generator[^>]*>Blogger</i.test(xml) && /\/feeds\//.test(u.pathname)) {
+    u.searchParams.set('max-results', '25'); u.searchParams.set('start-index', String(1 + 25 * (n - 1))); return u.href;
+  }
+  return undefined;
+}
+
 async function get(url) {
   const res = await fetch(url, { headers: { 'user-agent': UA, accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*' }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -78,7 +97,25 @@ async function main() {
       const url = s.tz_feed || s.feed;
       const every = Boolean(s.tz_feed || s.about_show);
       try {
-        const items = parseItems(await get(url));
+        const xml = await get(url);
+        const items = parseItems(xml);
+        // Older pages of the archive (--backfill), from where the last run stopped.
+        const arch = feeds[host]?.archive;
+        let archive = arch;
+        if (backfill && every && arch !== 'done') {
+          let n = typeof arch === 'number' ? arch : 2;
+          for (let i = 0; i < ARCHIVE_PAGES; i++, n++) {
+            const pu = pageUrl(url, xml, n);
+            if (!pu) { archive = 'done'; break; }
+            let older;
+            // A page that fails (a timeout, a 404 past the end) ends this run's walk; a 404 ends the archive.
+            try { older = parseItems(await get(pu)); } catch (e) { if (/HTTP 404|HTTP 410/.test(String(e.message))) archive = 'done'; break; }
+            // An empty page, or one that repeats the first page (a site that ignores the page number), ends the archive.
+            if (!older.length || older.every((p) => items.some((q) => q.g === p.g))) { archive = 'done'; break; }
+            items.push(...older);
+            archive = n + 1;
+          }
+        }
         let added = 0;
         for (const p of items) {
           if (!every && !TZ.test(`${p.t} ${p.c.join(' ')}`)) continue;
@@ -91,7 +128,7 @@ async function main() {
           if (!was) added++;
           byKey.set(key, { ...was, ...row });
         }
-        feeds[host] = { url, status: 'ok', last_read: today, items: items.length };
+        feeds[host] = { url, status: 'ok', last_read: today, items: items.length, ...(archive !== undefined ? { archive } : {}) };
         report.push(`${host}: ${items.length} items, ${added} new`);
       } catch (e) {
         // A feed that fails keeps its posts; it is marked with the error and the day it was last read well.
