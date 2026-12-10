@@ -26,7 +26,6 @@ const redirects = {
   '/contact': '/about/#contact',
   // 2026-12-10 reorganization (docs/plans/reorganize-2026-12-10.md); public/_redirects sends the same with a status.
   '/paths': '/start/#paths',
-  '/discover/sources/posts': '/discover/sources/',
 };
 {
   // An episode, segment or sketch of another show is an entry on its show's page (decision 0002); a show that has a

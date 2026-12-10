@@ -30,7 +30,7 @@ button { font: inherit; }
 .track { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 6px 0 14px; }
 .track button, button.mini, label.mini {
   display: inline-flex; align-items: center; gap: 6px; background: var(--surface); color: var(--text); border: 1px solid var(--line-strong);
-  border-radius: 999px; padding: 5px 14px; cursor: pointer; font-size: .9rem; min-height: 36px;
+  border-radius: 999px; padding: 5px 14px; cursor: pointer; font-size: var(--step--1); min-height: 36px;
 }
 .track button:hover, button.mini:hover, label.mini:hover { border-color: var(--accent); }
 .tick { width: 14px; height: 14px; border: 1.5px solid var(--muted); border-radius: 3px; display: inline-block; flex: none; }
@@ -41,7 +41,7 @@ label.mini input[type=file] { position: absolute; width: 1px; height: 1px; opaci
 label.mini:focus-within { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 .seen-mark { display: none; }
 .is-watched > .seen-mark, .is-watched .step-head .seen-mark { display: inline-block; }
-.is-watched > .seen-mark::after { content: 'watched'; margin-left: 8px; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-2); border: 1px solid var(--brass-soft); border-radius: 999px; padding: 0 8px; }
+.is-watched > .seen-mark::after { content: 'watched'; margin-left: 8px; font-size: var(--step--2); text-transform: uppercase; letter-spacing: .06em; color: var(--accent-2); border: 1px solid var(--brass-soft); border-radius: 999px; padding: 0 8px; }
 .on-paths { margin-top: -6px; }
 
 /* Spoilers */
@@ -55,13 +55,13 @@ details.spoiler p { margin: 8px 0 4px; }
 /* Paths */
 .path-steps { padding-left: 1.6rem; }
 .path-steps > li { padding: 12px 0; border-bottom: 1px solid var(--line); }
-.path-steps > li::marker { font-family: var(--serif); color: var(--accent-2); font-size: 1.2rem; }
+.path-steps > li::marker { font-family: var(--serif); color: var(--accent-2); font-size: var(--step-1); }
 .path-steps.compact > li { padding: 8px 0; }
 .path-steps p { margin: 4px 0 0; max-width: 50em; }
 .step-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
-.step-title { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; }
+.step-title { font-family: var(--serif); font-size: var(--step-1); font-weight: 600; }
 .step-head .mini { margin-left: auto; }
-.countdown > li::marker { font-size: 1.5rem; }
+.countdown > li::marker { font-size: var(--step-2); }
 .path-progress { color: var(--accent-2); }
 .card .path-progress { margin-top: 8px; color: var(--accent-2); }
 
@@ -73,7 +73,7 @@ details.spoiler p { margin: 8px 0 4px; }
 .today { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; margin: 16px 0 8px; }
 .today > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--space-4) var(--space-5); }
 .today-eotd { border-left: 3px solid var(--accent-2) !important; }
-.today h3 { margin: 4px 0 6px; font-size: var(--step-2); }
+.today h3 { margin: 4px 0 6px; }
 .today h3 a { color: var(--text); text-decoration: none; }
 .today h3 a:hover { color: var(--brass); }
 .otd-list li { border-bottom: 1px solid var(--line); }
@@ -83,24 +83,24 @@ details.spoiler p { margin: 8px 0 4px; }
 .date-pick { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin: 12px 0; }
 
 /* Forms: finder, six degrees, date picker */
-.finder label, .date-pick label { display: flex; flex-direction: column; gap: 4px; font-size: .88rem; color: var(--muted); }
+.finder label, .date-pick label { display: flex; flex-direction: column; gap: 4px; font-size: var(--step--1); color: var(--muted); }
 .finder input, .finder select, .date-pick input {
-  font: inherit; font-size: 1rem; color: var(--text); background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; min-height: 42px; width: 100%;
+  font: inherit; font-size: var(--step-0); color: var(--text); background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; min-height: 42px; width: 100%;
 }
 .finder input:focus, .finder select:focus { border-color: var(--accent); }
 .finder-row { margin: 10px 0; }
 .finder-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px 14px; }
 .theme-chips { border: 1px solid var(--line); border-radius: 10px; margin: 14px 0 8px; padding: 8px 12px 12px; max-height: 220px; overflow-y: auto; }
-.theme-chips legend { padding: 0 6px; color: var(--muted); font-size: .9rem; }
-.chip { display: inline-flex !important; flex-direction: row !important; align-items: center; gap: 4px !important; margin: 3px 6px 3px 0; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--text) !important; cursor: pointer; font-size: .85rem; }
+.theme-chips legend { padding: 0 6px; color: var(--muted); font-size: var(--step--1); }
+.chip { display: inline-flex !important; flex-direction: row !important; align-items: center; gap: 4px !important; margin: 3px 6px 3px 0; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--text) !important; cursor: pointer; font-size: var(--step--1); }
 .chip input { width: auto !important; min-height: 0 !important; margin: 0; accent-color: var(--accent-2); }
 .chip:has(input:checked) { border-color: var(--accent-2); color: var(--accent-2) !important; }
-.finder-count { font-family: var(--serif); font-size: 1.2rem; color: var(--accent-2); margin: 14px 0 4px; }
+.finder-count { font-family: var(--serif); font-size: var(--step-1); color: var(--accent-2); margin: 14px 0 4px; }
 .finder-results li { padding: 10px 0; }
 
 /* Six degrees */
-.deg-n { font-family: var(--serif); font-size: 1.3rem; }
-.deg-n strong { color: var(--accent-2); font-size: 2rem; }
+.deg-n { font-family: var(--serif); font-size: var(--step-1); }
+.deg-n strong { color: var(--accent-2); font-size: var(--step-3); }
 .deg-chain { list-style: none; padding: 0 0 0 14px; border-left: 2px solid var(--accent-2); }
 .deg-chain li { padding: 6px 0 6px 10px; position: relative; }
 .deg-chain li::before { content: ''; position: absolute; left: -21px; top: 14px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent-2); }
@@ -108,7 +108,7 @@ details.spoiler p { margin: 8px 0 4px; }
 /* Map */
 .tzmap { height: min(70vh, 560px); border: 1px solid var(--line); border-radius: 10px; margin: 10px 0 6px; background: var(--surface-2); }
 .map-filter { border: 0; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }
-.map-filter legend { color: var(--muted); font-size: .9rem; margin-bottom: 4px; }
+.map-filter legend { color: var(--muted); font-size: var(--step--1); margin-bottom: 4px; }
 .map-filter label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
 .swatch { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--bg-2); color: var(--text); }

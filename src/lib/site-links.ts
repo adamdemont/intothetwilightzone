@@ -39,10 +39,9 @@ export const FOOTER_LINKS: [string, string][] = [
 export const DONATE: { url: string; label: string } | null = { url: 'https://ko-fi.com/intothetwilightzone', label: 'Ko-fi' };
 
 /**
- * Discover > Sources > Posts, the reader of other sites' posts, is a draft (Adam, 2026-12-10: "If any blog posts were
- * created, make them drafts for now"). Its page is src/pages/discover/sources/_posts.astro (the underscore keeps Astro
- * from building it) and its address redirects to Sources (302). The feed job keeps collecting posts. To publish it
- * again: set this to true, rename the page back to posts.astro, and drop its two lines from public/_redirects and
- * astro.config.mjs.
+ * Discover > Sources > Posts, the reader of every feed's posts. A draft for a few hours on 2026-12-10, published again
+ * the same day (Adam's review: "Sources should have toggles for Feeds and Posts"). To hide it again: set this to false,
+ * rename src/pages/discover/sources/posts.astro to _posts.astro (Astro skips files starting with _), and send its
+ * address to /discover/sources/ with a 302 in public/_redirects and astro.config.mjs.
  */
-export const SOURCES_POSTS_PUBLISHED = false;
+export const SOURCES_POSTS_PUBLISHED = true;
