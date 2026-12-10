@@ -3,6 +3,19 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-10 — Write to the site
+
+Visitors can now:
+- Find the site's email addresses under [About › Contact and corrections](/about/#contact), linked as "Contact" in the
+  footer of every page: help@intothetwilightzone.com for questions, sign-in trouble and feedback,
+  privacy@intothetwilightzone.com for privacy and legal requests, and dmca@intothetwilightzone.com for copyright.
+- See privacy@ in the [privacy notice](/privacy/#contact) and the [terms of use](/terms/#contact), and help@ under
+  the sign-in buttons on [Your account](/account/).
+- Reply to a sign-in email and reach a person (replies go to help@).
+
+Known not to work yet:
+- Sign-in emails still go out through Resend; moving them to Cloudflare Email Sending is waiting on Adam.
+
 ## 2026-12-10 — Easier to find your way around
 
 Visitors can now:

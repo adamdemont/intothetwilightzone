@@ -3,7 +3,7 @@
 // missing switch the matching feature off rather than breaking the site.
 
 export interface SendEmailBinding {
-  send(message: { from: string | { email: string; name?: string }; to: string; subject: string; text: string; html?: string }): Promise<unknown>;
+  send(message: { from: string | { email: string; name?: string }; to: string; subject: string; text: string; html?: string; replyTo?: string }): Promise<unknown>;
 }
 
 export interface Env {
@@ -24,6 +24,8 @@ export interface Env {
   /** Email sign-in links: either the EMAIL binding (Cloudflare Email Service) or a Resend API key. */
   RESEND_API_KEY?: string;
   EMAIL_FROM?: string;
+  /** Where replies to the site's emails go. Defaults to HELP_EMAIL (the help@ shared mailbox). */
+  EMAIL_REPLY_TO?: string;
   /** Secret used to hash IP addresses for rate limits (never stored in the clear). */
   AUTH_SECRET?: string;
   /** Comma-separated emails that become admins when they verify them. */
@@ -41,6 +43,8 @@ export interface Env {
 }
 
 export const SITE_NAME = 'IntoTheTwilightZone.com';
+/** The help@ shared mailbox (src/lib/site-email.ts holds the same address for pages; change both together). */
+export const HELP_EMAIL = 'help@intothetwilightzone.com';
 
 export function features(env: Env) {
   return {
