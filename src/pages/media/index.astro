@@ -15,7 +15,6 @@ const slugs = Object.fromEntries(MEDIA_TYPES.map((t) => [t.key, t.slug]));
 const recent = items.filter((i) => i.date).sort((a, b) => b.date!.localeCompare(a.date!)).slice(0, 12);
 ---
 <Base title="Media Library" description="Every video, recording, image, document, review, interview, quote and advertisement on IntoTheTwilightZone.com, with every page it appears on.">
-  <p class="breadcrumb" data-pagefind-ignore><a href="/">Home</a></p>
   <h1>Media Library</h1>
   <p class="lead">{items.length.toLocaleString('en-US')} items of media and content. Each one belongs to the pages it is about and appears there. The library gathers them by kind, so you can browse, sort and filter them and see exactly where each one appears.</p>
   <div class="grid media-type-grid">

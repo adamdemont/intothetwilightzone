@@ -15,7 +15,7 @@ const all = await mediaLibrary();
 const others = MEDIA_TYPES.filter((x) => x.key !== t.key && all.some((i) => i.type === x.key));
 ---
 <Base title={`${t.label} in the Media Library`} description={`${t.label} in the IntoTheTwilightZone.com Media Library: ${items.length} items (${t.what.toLowerCase()}), each with every page it appears on.`}>
-  <p class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> / <a href="/media/">Media Library</a></p>
+  <p class="breadcrumb" data-pagefind-ignore><a href="/media/">Media Library</a></p>
   <h1>{t.label}</h1>
   <p class="lead">{items.length.toLocaleString('en-US')} {items.length === 1 ? 'item' : 'items'}: {t.what.charAt(0).toLowerCase() + t.what.slice(1)}. Sort by any column, or filter by where they appear and by rights.</p>
   <MediaTable items={items} />

@@ -27,7 +27,6 @@ const SPLIT = 'Each category shows official items (made, licensed or published b
 <Base title={v.title} description={`${v.title}: ${v.blurb}`}>
   <header class="verb-head has-art">
     <div>
-    <p class="breadcrumb" data-pagefind-ignore><a href="/">Home</a></p>
     <p class="kicker">{nShown.toLocaleString('en-US')} entries{!hasTable && <> · {(() => { const k = v.cols.filter((c) => !c.live).length; return `${k} ${k === 1 ? 'category' : 'categories'}`; })()}</>}</p>
     <h1>{v.title}</h1>
     <p class="lead">{v.blurb}</p>
