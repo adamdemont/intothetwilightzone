@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { HELP_EMAIL } from '../../lib/site-email';
 ---
 <Base title="Your account" description="Sign in to IntoTheTwilightZone.com to keep favorites and watch, listen and read-later lists on every device, join the forums and share your own work." noindex>
   <div class="acct" id="acct" data-pagefind-ignore>
@@ -38,6 +39,7 @@ import Base from '../../layouts/Base.astro';
             <a class="btn" href="/api/auth/microsoft/start">Continue with Microsoft</a>
           </div>
           <p class="form-error" id="login-error" hidden tabindex="-1" role="alert"></p>
+          <p class="small muted">Trouble signing in? Email <a href={`mailto:${HELP_EMAIL}`}>{HELP_EMAIL}</a>.</p>
         </div>
         <div class="panel">
           <h2>Create an account</h2>

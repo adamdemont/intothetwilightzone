@@ -75,6 +75,11 @@ come across exactly:
 | SRV | `_autodiscover._tcp` | `0 0 443 cpanelemaildiscovery.cpanel.net` | DNS only |
 | TXT | `default._domainkey` | the `v=DKIM1; ...` key from Bluehost | DNS only |
 
+The mailboxes (Microsoft 365 shared mailboxes, 2026-12-10, decision 0024): admin@ (accounts, billing,
+registrars, Cloudflare; also gets ittz@, dmca@ and the ITTZ.* aliases), privacy@ (privacy and legal) and help@
+(support and feedback). The site shows help@, privacy@ and dmca@ from `src/lib/site-email.ts`, never admin@. Never
+turn on Cloudflare Email Routing: it takes over the MX records from Microsoft 365.
+
 Plus every record added at Bluehost after 2026-11-20 (for example sign-in email records from
 docs/ACCOUNTS_SETUP.md). Compare Cloudflare's import with a fresh Bluehost zone export before step 2.
 

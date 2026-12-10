@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-const updated = '21 November 2026';
+import { PRIVACY_EMAIL } from '../lib/site-email';
+const updated = '10 December 2026';
 ---
 <Base title="Privacy notice" description="What IntoTheTwilightZone.com collects, why, how long it keeps it, and how to download or delete your data.">
   <article class="legal">
@@ -62,10 +63,13 @@ const updated = '21 November 2026';
       <li><strong>Correct it</strong> by editing your profile, posts and lists.</li>
       <li><strong>Delete your account</strong> from the same page. Your profile, lists, passkeys, sign-ins and uploads are deleted immediately. Your forum posts are deleted too, unless you choose to keep them under "Deleted member".</li>
     </ul>
-    <p>Depending on where you live (for example under the UK or EU GDPR, or California law), you may have further rights; the tools above cover access, correction, deletion and portability. For anything else, use the <a href="/about/#contact">contact details on the About page</a>.</p>
+    <p>Depending on where you live (for example under the UK or EU GDPR, or California law), you may have further rights; the tools above cover access, correction, deletion and portability. For anything else, or if you can't sign in to use them, email <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>.</p>
 
     <h2>Children</h2>
-    <p>Accounts are for people aged 13 or older. If you believe a child under 13 has made an account, tell us and we'll delete it.</p>
+    <p>Accounts are for people aged 13 or older. If you believe a child under 13 has made an account, email <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a> and we'll delete it.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Questions about this notice or about your data go to <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>. The reply comes from that address.</p>
 
     <h2>Changes</h2>
     <p>If this notice changes in a way that matters, we'll say so on the site before the change applies. The date at the top shows the last update.</p>

@@ -29,6 +29,7 @@ export const FOOTER_LINKS: [string, string][] = [
   ['Terms of use', '/terms/'],
   ['Privacy', '/privacy/'],
   ['Copyright', '/copyright/'],
+  ['Contact', '/about/#contact'],
   ['Image credits', '/credits/images/'],
 ];
 

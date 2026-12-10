@@ -5,7 +5,7 @@ import {
   verifyAuthenticationResponse,
   verifyRegistrationResponse,
 } from '@simplewebauthn/server';
-import { SITE_NAME, features, type Env } from './env';
+import { SITE_NAME, HELP_EMAIL, features, type Env } from './env';
 import { HttpError, b64url, fromB64url, newId, now, randomToken, readJson, sha256, str } from './http';
 import { ipKey, rateLimit, verifyTurnstile } from './guard';
 import { type Ctx, type User, putChallenge, requireUser, startSession, takeChallenge } from './session';
@@ -165,7 +165,7 @@ export async function passkeyLoginVerify(ctx: Ctx) {
   await env.DB!.prepare('UPDATE passkeys SET counter = ?1, last_used_at = ?2 WHERE id = ?3').bind(v.authenticationInfo.newCounter, now(), pk.id).run();
   const user = await env.DB!.prepare('SELECT * FROM users WHERE id = ?1').bind(pk.user_id).first<User>();
   if (!user) throw new HttpError(400, 'passkey_unknown');
-  if (user.status === 'suspended') throw new HttpError(403, 'suspended', 'This account is suspended. If you think that is a mistake, use the contact details on the About page.');
+  if (user.status === 'suspended') throw new HttpError(403, 'suspended', `This account is suspended. If you think that is a mistake, email ${HELP_EMAIL}.`);
   await startSession(ctx, user);
   return { ok: true };
 }

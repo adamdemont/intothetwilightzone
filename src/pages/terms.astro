@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-const updated = '21 November 2026';
+import { HELP_EMAIL, PRIVACY_EMAIL } from '../lib/site-email';
+const updated = '10 December 2026';
 ---
 <Base title="Terms of use" description="The rules for using IntoTheTwilightZone.com, its member accounts, forums and fan contributions.">
   <article class="legal">
@@ -32,7 +33,7 @@ const updated = '21 November 2026';
     </ul>
 
     <h2>Moderation</h2>
-    <p>Moderators can hide posts, close or move topics, reject or remove contributions and suspend accounts that break these terms or the guidelines. Serious or repeated problems lead to suspension. If you think a decision was wrong, use the <a href="/about/#contact">contact details on the About page</a>.</p>
+    <p>Moderators can hide posts, close or move topics, reject or remove contributions and suspend accounts that break these terms or the guidelines. Serious or repeated problems lead to suspension. If you think a decision was wrong, email <a href={`mailto:${HELP_EMAIL}`}>{HELP_EMAIL}</a> and say which post, contribution or account it was.</p>
 
     <h2>Copyright complaints</h2>
     <p>If you believe something on the site infringes your copyright, please follow the steps on the <a href="/copyright/">copyright page</a>. Material under question is taken down while a notice is reviewed. Accounts that repeatedly infringe are closed.</p>
@@ -40,6 +41,9 @@ const updated = '21 November 2026';
     <h2>No guarantees</h2>
     <p>The site is run by fans, for fans, and is provided as it is. We work hard to get facts right and to source them, but we can't promise the site is error-free or always available. Member posts and contributions are the views of their authors, not of the site. Links to other sites are for convenience; we don't control them.</p>
     <p>To the extent the law allows, the site and its editor are not liable for any loss arising from using it. Nothing in these terms limits rights you have under the law where you live that can't be limited.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Questions about these terms and other legal requests go to <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>. For help with your account or the site, email <a href={`mailto:${HELP_EMAIL}`}>{HELP_EMAIL}</a>. Copyright notices have their own <a href="/copyright/">page</a>.</p>
 
     <h2>Changes</h2>
     <p>We may update these terms as the site grows. If a change matters, we'll say so on the site before it applies. Continuing to use your account after that means you accept the new terms; if you don't, you can delete your account.</p>

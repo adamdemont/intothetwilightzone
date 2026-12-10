@@ -90,8 +90,11 @@ settings only reach new deployments.
   The code also accepts a Cloudflare Email Service `send_email` binding named `EMAIL` in place of Resend,
   where Cloudflare offers that binding to the project.
   Optionally add `ADMIN_EMAILS` (your address) so confirming that email makes you admin.
+  Replies to these emails go to help@intothetwilightzone.com (the help@ shared mailbox); set text variable
+  `EMAIL_REPLY_TO` only to send them somewhere else. Never turn on Cloudflare Email **Routing** for this domain: it
+  replaces the Microsoft 365 MX records and incoming mail would stop reaching Exchange.
 - **Vote alert emails**: once email sending works (either way above), add text variable `VOTE_ALERT_EMAIL` with
-  the address that should hear when fans vote a record below zero (if it's not set, the first address in
+  the address (admin@intothetwilightzone.com suits) that should hear when fans vote a record below zero (if it's not set, the first address in
   `ADMIN_EMAILS` is used). Without it, the alerts are on Moderation → **Votes below zero** only.
 - **Google sign-in**: Google Cloud console → APIs & Services → Credentials → Create OAuth client ID (Web
   application). Authorised JavaScript origin: `https://intothetwilightzone.com`. Authorised redirect URI:

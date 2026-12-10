@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { DMCA_EMAIL } from '../lib/site-email';
 ---
 <Base title="Copyright and takedown requests" description="How IntoTheTwilightZone.com handles copyright: what the site hosts, and how rights holders can ask for material to be removed.">
   <article class="legal acct">
@@ -20,10 +21,10 @@ import Base from '../layouts/Base.astro';
       <li>A statement that the notice is accurate and, under penalty of perjury, that you are the owner or authorised to act for the owner.</li>
       <li>Your signature (typing your full name counts).</li>
     </ol>
-    <p>Material named in a complete notice is taken down while the notice is reviewed. Member uploads are removed and the member is told; members who repeatedly upload infringing material lose their accounts. If you're a member and think your contribution was removed by mistake, contact us through the <a href="/about/#contact">About page</a>.</p>
+    <p>Material named in a complete notice is taken down while the notice is reviewed. Member uploads are removed and the member is told; members who repeatedly upload infringing material lose their accounts. If you're a member and think your contribution was removed by mistake, email <a href={`mailto:${DMCA_EMAIL}`}>{DMCA_EMAIL}</a> and say which contribution it was.</p>
 
     <h2 id="agent">Designated agent</h2>
-    <p>IntoTheTwilightZone.com has a designated agent for notices of claimed infringement registered with the U.S. Copyright Office under the Digital Millennium Copyright Act (17 U.S.C. § 512(c)(2)), effective November 25, 2026. The agent's full contact details are listed in the Copyright Office's <a href="https://dmca.copyright.gov/osp/">DMCA Designated Agent Directory</a>: search for <strong>intothetwilightzone.com</strong>. You can email the designated agent at <a href="mailto:dmca@intothetwilightzone.com">dmca@intothetwilightzone.com</a>, or use the form below, which goes straight to the site's moderation queue that the agent reviews.</p>
+    <p>IntoTheTwilightZone.com has a designated agent for notices of claimed infringement registered with the U.S. Copyright Office under the Digital Millennium Copyright Act (17 U.S.C. § 512(c)(2)), effective November 25, 2026. The agent's full contact details are listed in the Copyright Office's <a href="https://dmca.copyright.gov/osp/">DMCA Designated Agent Directory</a>: search for <strong>intothetwilightzone.com</strong>. You can email the designated agent at <a href={`mailto:${DMCA_EMAIL}`}>{DMCA_EMAIL}</a>, or use the form below, which goes straight to the site's moderation queue that the agent reviews.</p>
 
     <h2 id="notice">Send a notice</h2>
     <form id="f" class="stack narrow" novalidate data-pagefind-ignore>
@@ -40,7 +41,7 @@ import Base from '../layouts/Base.astro';
       <p class="form-error" data-error hidden tabindex="-1" role="alert"></p>
     </form>
     <div id="thanks" class="notice" hidden role="status">Thank you. Your notice has been received and will be reviewed. We'll reply to the email address you gave.</div>
-    <p class="small muted" id="off" hidden>The notice form isn't switched on for this version of the site. Please use the <a href="/about/#contact">contact details on the About page</a>.</p>
+    <p class="small muted" id="off" hidden>The notice form isn't switched on for this version of the site. Please email the designated agent at <a href={`mailto:${DMCA_EMAIL}`}>{DMCA_EMAIL}</a> instead.</p>
   </article>
   <script>
     import { api, me, turnstile, resetTurnstile, showError, clearError, busy, formData } from '../lib/account/client';
