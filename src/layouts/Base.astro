@@ -8,7 +8,16 @@ interface Props {
 }
 import { reviewMode } from '../lib/review';
 const preview = reviewMode() !== 'public';
-const { title, description = 'An independent, non-commercial living history of The Twilight Zone: every series, episode, person, and the films, songs and stories it inspired.', jsonld, noindex } = Astro.props;
+const { title, description: rawDescription = 'An independent, non-commercial living history of The Twilight Zone: every series, episode, person, and the films, songs and stories it inspired.', jsonld, noindex } = Astro.props;
+// Search-result descriptions (2026-12-10 content check, docs/plans/reorganize-2026-12-10.md): a record page's
+// description names the record, so sibling records that open with the same words (two stories in one book, two issues
+// of one comic) no longer share one; and every description ends on a whole word within 160 characters.
+const RECORD_SEGS = new Set(['people', 'characters', 'works', 'films', 'books', 'essays', 'organizations', 'episodes', 'comics', 'songs', 'radio', 'places', 'magazines', 'television', 'podcasts', 'quotes', 'archives']);
+const segs = Astro.url.pathname.split('/').filter(Boolean);
+const recName = title.replace(/ · .*$/, '').replace(/\s*\(.*$/, '').replace(/:.*$/, '').trim();
+const named = RECORD_SEGS.has(segs[0] ?? '') && segs.length > 1 && recName && !rawDescription.toLowerCase().includes(recName.toLowerCase()) ? `${recName}: ${rawDescription}` : rawDescription;
+const flat = named.replace(/\s+/g, ' ').trim();
+const description = flat.length <= 160 ? flat : `${flat.slice(0, 158).replace(/\s+\S*$/, '').replace(/[\s,;:.]+$/, '')}…`;
 const fullTitle = title === 'Home' ? 'IntoTheTwilightZone.com' : `${title} · IntoTheTwilightZone.com`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Navigation (Adam, 2026-11-21; his menu sheet since 2026-11-27, decision 0015). The main bar is the seven groups, each opening a panel of its categories
@@ -147,11 +156,20 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
             <li><label class="theme-pick">Theme <select data-theme-pick>{THEMES.map(([v, l]) => <option value={v}>{l}</option>)}</select></label></li>
           </ul>
         </nav>
-        <a class="icon-btn header-search" href="/search/" aria-label="Search the site">
+        <a class="icon-btn header-search" href="/search/" aria-label="Search the site" aria-controls="quick-search" aria-expanded="false">
           <Icon name="magnifying-glass" />
           <span class="label">Search</span>
         </a>
         <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="verbs-bar"><Icon name="bars" /><span class="menu-word">Menu</span></button>
+      </div>
+      <div class="quick-search" id="quick-search" hidden data-pagefind-ignore>
+        <form class="wrap" action="/search/" method="get" role="search" aria-label="Search the site">
+          <label class="visually-hidden" for="qs-input">Search every page</label>
+          <input id="qs-input" name="q" type="search" placeholder="Search episodes, people, films, songs..." autocomplete="off" aria-describedby="qs-status" />
+          <button class="btn" type="submit">All results</button>
+          <p id="qs-status" class="small muted" role="status"></p>
+          <ul class="qs-results" id="qs-results"></ul>
+        </form>
       </div>
     </header>
     <script is:inline>
@@ -172,6 +190,31 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
           if (bar.classList.contains('open') && !bar.contains(to) && to !== t) setOpen(false);
         });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { ds.forEach((d) => (d.open = false)); if (bar.classList.contains('open')) { setOpen(false); t.focus(); } } });
+        // Quick search (2026-12-10): the header's Search button opens a box under the header with the top results
+        // from every page (Pagefind, the same index as /search/); Enter or "All results" opens /search/ with its filters.
+        // Without JavaScript the button is a plain link to /search/.
+        const qsBtn = document.querySelector('.header-search'), qs = document.getElementById('quick-search');
+        if (qsBtn && qs && !location.pathname.startsWith('/search')) {
+          const input = qs.querySelector('input'), list = qs.querySelector('#qs-results'), status = qs.querySelector('#qs-status');
+          let pf, n = 0, timer = 0;
+          const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+          const show = (open) => { qs.hidden = !open; qsBtn.setAttribute('aria-expanded', String(open)); if (open) { input.focus(); pf ??= import('/pagefind/pagefind.js').then((m) => (m.init?.(), m)).catch(() => null); } };
+          qsBtn.addEventListener('click', (e) => { e.preventDefault(); show(qs.hidden); });
+          const run = async () => {
+            const q = input.value.trim(), me = ++n;
+            if (q.length < 2) { list.innerHTML = ''; status.textContent = ''; return; }
+            const m = await pf;
+            if (!m) { status.textContent = 'Press Enter to search.'; return; }
+            const r = await m.search(q);
+            const top = await Promise.all(r.results.slice(0, 8).map((x) => x.data()));
+            if (me !== n) return;
+            status.textContent = r.results.length ? `${r.results.length.toLocaleString('en-US')} pages match. The top ${top.length}:` : 'Nothing matches. Try fewer words.';
+            list.innerHTML = top.map((d) => `<li><a href="${esc(d.url)}"><strong>${esc(d.meta?.title ?? d.url)}</strong>${d.filters?.Type?.[0] ? ` <span class="small muted">${esc(d.filters.Type[0])}</span>` : ''}<span class="small">${d.excerpt ?? ''}</span></a></li>`).join('');
+          };
+          input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 180); });
+          document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !qs.hidden) { show(false); qsBtn.focus(); } });
+          document.addEventListener('click', (e) => { if (!qs.hidden && !e.target.closest('#quick-search, .header-search')) show(false); });
+        }
         // Theme menu: remembers the choice in this browser.
         const root = document.documentElement;
         const picks = document.querySelectorAll('[data-theme-pick]');

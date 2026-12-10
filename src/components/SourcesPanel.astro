@@ -5,6 +5,7 @@
 // headline, source, author, date and type only, each linking to the original (scripts/source-posts.mjs, every 6 hours).
 import GroupTable from './GroupTable.astro';
 import { groupTables } from '../lib/group-table';
+import { SOURCES_POSTS_PUBLISHED } from '../lib/site-links';
 interface Props { intro: string; view?: 'feeds' | 'posts' }
 const { intro } = Astro.props;
 const view = Astro.props.view ?? 'feeds';
@@ -12,10 +13,10 @@ const tables = await groupTables();
 const nFeeds = tables.get('sources/feeds')!.rows.filter((r) => r.l.feed).length;
 const fmt = (n: number) => n.toLocaleString('en-US');
 ---
-<nav class="sub-toggles" aria-label="Sources: feeds or posts">
+{SOURCES_POSTS_PUBLISHED && <nav class="sub-toggles" aria-label="Sources: feeds or posts">
   <a href="/discover/sources/" aria-current={view === 'feeds' ? 'page' : undefined}>Feeds</a>
   <a href="/discover/sources/posts/" aria-current={view === 'posts' ? 'page' : undefined}>Posts</a>
-</nav>
+</nav>}
 {view === 'feeds' ? (
   <GroupTable table="sources/feeds" heading="Feeds">
     <p class="toggle-intro">{intro}</p>

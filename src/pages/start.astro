@@ -6,9 +6,12 @@ const eps = await allEpisodes();
 const counts = Object.fromEntries(Object.keys(SERIES_LABEL).map((s) => [s, eps.filter((e) => e.data.series === s).length]));
 const first = fanPaths().find((p) => p.slug === 'first-ten')!;
 const firstSteps = await resolvePath(first);
-const others = await Promise.all(fanPaths().filter((p) => p.slug !== 'first-ten').map(async (p) => ({ p, n: (await resolvePath(p)).length })));
+const others = await Promise.all(fanPaths().filter((p) => p.slug !== 'first-ten').map(async (p) => { const steps = await resolvePath(p); return { p, n: steps.length, steps }; }));
 ---
-<Base title="Start here" description="New to The Twilight Zone? What the show is, which series to start with, the first ten episodes to watch, and how to use this site.">
+<!-- 2026-12-10 (docs/plans/reorganize-2026-12-10.md): the one place to begin. The viewing paths index (/paths/) merged
+     in here (its address redirects to #paths), with Rod Serling in brief and every guide and game on the site. -->
+<Base title="Start here" description="New to The Twilight Zone? What the show is, who Rod Serling was, which series to start with, the first ten episodes to watch, every viewing path, and how to use this site.">
+  <p class="breadcrumb" data-pagefind-ignore><a href="/">Home</a></p>
   <section class="hero">
     <p class="kicker">New to the Zone?</p>
     <h1>Start here</h1>
@@ -37,7 +40,19 @@ const others = await Promise.all(fanPaths().filter((p) => p.slug !== 'first-ten'
   </div>
   <p class="small muted">There is also Rod Serling's second anthology, <a href="/night-gallery/">Night Gallery</a> (1970 to 1973), a 1983 <a href="/view/movies/">feature film</a>, radio dramas and podcasts.</p>
 
-  <h2>Your first ten episodes</h2>
+  <h2>Rod Serling in brief</h2>
+  <p>
+    Rod Serling (1924 to 1975) created The Twilight Zone, hosted and narrated it, and wrote most of the first series.
+    Before it he was one of the most celebrated dramatists of live television, famous from 1955 for <em>Patterns</em>,
+    then <em>Requiem for a Heavyweight</em> and <em>The Comedian</em>. His fights with sponsors and censors pushed him
+    toward fantasy, where he found he could say what he wanted. Afterwards he wrote <em>Seven Days in May</em> and
+    <em>Planet of the Apes</em>, hosted <a href="/night-gallery/">Night Gallery</a>, and taught writing at Ithaca College.
+    He won six Emmys and wrote well over 200 produced scripts.
+  </p>
+  <p><a href="/rod-serling/">His life and work, with sources</a> · <a href="/people/rod-serling/">Every credit</a></p>
+
+  <section id="paths" aria-labelledby="paths-h">
+  <h2 id="paths-h">Your first ten episodes</h2>
   <p>{first.short} <a href={`/paths/${first.slug}/`}>See the full path with notes</a> · <span class="path-progress small" data-progress={firstSteps.map((s) => `episodes/${s.e.id}`).join(' ')}></span></p>
   <ol class="path-steps compact">
     {firstSteps.map((s) => (
@@ -45,10 +60,19 @@ const others = await Promise.all(fanPaths().filter((p) => p.slug !== 'first-ten'
     ))}
   </ol>
 
-  <h2>Then pick a path</h2>
-  <ul class="plain">
-    {others.map(({ p, n }) => <li><a href={`/paths/${p.slug}/`}><strong>{p.title}</strong></a> <span class="muted small">({n} episodes)</span><br /><span class="small">{p.short}</span></li>)}
-  </ul>
+  <h2>Then pick a viewing path</h2>
+  <p class="small muted">Hand-picked routes through more than three hundred episodes. Each says why an episode is on it without giving the ending away, and tracks what you have watched in this browser. Picks and rankings are this site's editorial opinion; <a href="/contribute/">suggest a path</a>.</p>
+  <div class="grid">
+    {others.map(({ p, n, steps }) => (
+      <a class="card" href={`/paths/${p.slug}/`}>
+        <span class="count">{n}</span>
+        <h3>{p.title}</h3>
+        <p>{p.short}</p>
+        <p class="small path-progress" data-progress={steps.map((s) => `episodes/${s.e.id}`).join(' ')}></p>
+      </a>
+    ))}
+  </div>
+  </section>
 
   <h2>Ways to explore</h2>
   <div class="grid">
@@ -58,6 +82,10 @@ const others = await Promise.all(fanPaths().filter((p) => p.slug !== 'first-ten'
     <a class="card" href="/map/"><h3>Map</h3><p>Filming locations, backlots, Serling's places, attractions and museums.</p></a>
     <a class="card" href="/timeline/"><h3>Timeline</h3><p>The franchise year by year, from 1959 to today.</p></a>
     <a class="card" href="/degrees/"><h3>Six degrees</h3><p>How any two people in the Zone are connected through the episodes they made.</p></a>
+    <a class="card" href="/themes/"><h3>Themes</h3><p>What the stories are about, from aging to time travel, with every episode on each theme.</p></a>
+    <a class="card" href="/quiz/"><h3>Trivia quiz</h3><p>Ten questions a round, drawn from the episode pages.</p></a>
+    <a class="card" href="/media/"><h3>Media Library</h3><p>Every clip, picture, review, interview and document on the site, in one table.</p></a>
+    <a class="card" href="/categories/"><h3>Site map</h3><p>Every part of the site on one page, with counts.</p></a>
   </div>
 
   <h2>Where to watch</h2>

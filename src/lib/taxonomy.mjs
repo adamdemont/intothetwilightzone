@@ -515,7 +515,7 @@ const byTitle = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title));
 // The menu is Adam's sheet (2026-11-27, decision 0015): seven groups in this order, each listing its categories in
 // the order he numbered them (`order`); a category it leaves out follows A to Z.
 export const VERBS = [
-  { slug: 'discover', title: 'Discover', blurb: 'The organizations and people behind it, its characters and fans, the places real and imagined, its events and history, and every source this site draws on.', order: ['organizations', 'people', 'places', 'events'] },
+  { slug: 'discover', title: 'Discover', blurb: 'The people behind it and its fans, its characters, the places real and imagined, its events and history, the organizations that made it, and every source this site draws on.', order: ['people', 'places', 'events', 'organizations'] }, // 2026-12-10: in the order visitors look things up (docs/plans/reorganize-2026-12-10.md); Characters follow People, Sources stay last
   { slug: 'view', title: 'View', blurb: 'TV series and episodes, movies, documentaries, the stage, and the art and design.', order: ['series', 'movies', 'stage', 'artwork'] },
   { slug: 'listen', title: 'Listen', blurb: 'Songs, soundtracks and the theme, radio dramas, podcasts and lectures.', order: ['music', 'radio', 'podcasts', 'lectures'] },
   { slug: 'read', title: 'Read', blurb: 'Articles, books, comics, essays, magazines, scripts and short stories about the show, from it, and behind it.' },

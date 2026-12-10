@@ -15,7 +15,7 @@ const TRY = ['Time Enough at Last', 'Rod Serling', 'Night Gallery', 'Talky Tina'
     <h2>Try a search</h2>
     <ul class="chips">{TRY.map((t) => <li><a href={`/search/?q=${encodeURIComponent(t)}`} data-q={t}>{t}</a></li>)}</ul>
     <h2>Or browse</h2>
-    <ul class="chips">{verbs.map((v) => <li><a href={v.href}>{v.title} <span class="n">{v.n.toLocaleString('en-US')}</span></a></li>)}<li><a href="/categories/">Everything A to Z</a></li><li><a href="/media/">Media Library</a></li></ul>
+    <ul class="chips">{verbs.map((v) => <li><a href={v.href}>{v.title} <span class="n">{v.n.toLocaleString('en-US')}</span></a></li>)}<li><a href="/categories/">Site map</a></li><li><a href="/media/">Media Library</a></li></ul>
   </div>
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>

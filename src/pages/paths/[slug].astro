@@ -25,7 +25,7 @@ const jsonld = {
 const shown = p.ranked ? [...steps].reverse() : steps;
 ---
 <Base title={p.title} description={p.short} jsonld={jsonld}>
-  <p class="breadcrumb"><a href="/start/">Start here</a> / <a href="/paths/">Viewing paths</a></p>
+  <p class="breadcrumb"><a href="/start/">Start here</a> / <a href="/start/#paths">Viewing paths</a></p>
   <h1>{p.title}</h1>
   <p class="lead">{p.intro}</p>
   <p class="path-meta small"><span class="path-progress" data-progress={keys.join(' ')}></span> · Tap <strong>Watched</strong> on each one as you go; your progress stays in this browser. <a href="/my-zone/">My Zone</a></p>

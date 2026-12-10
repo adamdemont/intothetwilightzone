@@ -28,7 +28,7 @@ const photos = [...allImages()].filter((i) => i.role === 'portrait' || i.role ==
 
 const FEATURES: [string, string, string, string][] = [
   ['/start/', 'New here', 'Start here', 'What the show is, which series to begin with, and the first ten episodes to watch.'],
-  ['/paths/', 'Guided', 'Viewing paths', 'The essentials, the great twist endings, Serling at his most personal, the best of the revivals.'],
+  ['/start/#paths', 'Guided', 'Viewing paths', 'The essentials, the great twist endings, Serling at his most personal, the best of the revivals.'],
   ['/finder/', 'Tool', 'Episode finder', 'Every episode, filtered by series, decade, writer, director, actor and theme at once.'],
   ['/timeline/', 'History', 'Timeline', 'The franchise year by year: broadcasts, films, books, trials, revivals and anniversaries.'],
   ['/map/', 'Places', 'Map', 'Filming locations, the MGM backlot, Serling’s Binghamton, memorials and the parks.'],
@@ -60,7 +60,7 @@ const jsonld = {
       </form>
       <nav class="fan-ctas" aria-label="Ways in" data-pagefind-ignore>
         <a class="cta primary" href="/start/">New to the Zone? Start here</a>
-        <a class="cta" href="/paths/">Viewing paths</a>
+        <a class="cta" href="/start/#paths">Viewing paths</a>
         <a class="cta" href="/finder/">Episode finder</a>
       </nav>
       <ul class="hero-stats" aria-label="What's here">
