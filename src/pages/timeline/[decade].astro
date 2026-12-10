@@ -15,7 +15,7 @@ const items = (await timelineItems()).filter((i) => decadeSlug(i.year) === decad
 const label = decadeLabel(decade);
 ---
 <Base title={`Timeline: ${label.replace(/^The /, '')}`} description={`${label.replace(/^The /, 'The ')} in The Twilight Zone's history: ${items.length} dated entries, from broadcasts and films to books, songs, births and deaths.`}>
-  <p class="breadcrumb" data-pagefind-ignore><a href="/">Home</a> / <a href="/timeline/">Timeline</a></p>
+  <p class="breadcrumb" data-pagefind-ignore><a href="/timeline/">Timeline</a></p>
   <h1>Timeline: {label.replace(/^The /, 'the ')}</h1>
   <p class="lead">{items.length.toLocaleString('en-US')} dated entries. Untick a kind to hide it.</p>
   <nav class="pager top" aria-label="Decades" data-pagefind-ignore>

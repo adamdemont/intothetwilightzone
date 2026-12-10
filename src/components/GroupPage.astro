@@ -35,7 +35,6 @@ const title = bare ? v.title : posts ? 'Posts from every source' : label;
 ---
 <Base title={title} description={bare ? `${v.title}: ${v.blurb}` : posts ? 'The newest posts from every website, blog and podcast this site cites, newest first, each linking to the original.' : description}>
   <header class="verb-head">
-    <p class="breadcrumb" data-pagefind-ignore><a href="/">Home</a></p>
     <h1>{v.title}</h1>
     <p class="lead">{v.blurb}</p>
   </header>

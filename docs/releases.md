@@ -15,6 +15,18 @@ Visitors can now:
 
 Known not to work yet:
 - Sign-in emails still go out through Resend; moving them to Cloudflare Email Sending is waiting on Adam.
+## 2026-12-10 — Adam's review applied: Posts back, one type scale, shorter breadcrumbs
+
+Visitors can now:
+- Read every post from every feed again under [Sources › Posts](/discover/sources/posts/), beside Feeds. The feeds are
+  now also read back through their archive pages, 25 older pages a run, so older posts keep arriving.
+- Read pages whose sizes follow one scale: every page title, heading, lead, body and label is the same size on every
+  page (decision 0023).
+- Follow breadcrumb trails that start at the section (Television / 1959 series / Season 2); the logo goes home.
+
+Known not to work yet:
+- Only WordPress and Blogger feeds can be read back through their archives; other feeds give their newest posts only.
+- The site's own blog does not exist yet; its feed joins Sources once it does.
 
 ## 2026-12-10 — Easier to find your way around
 

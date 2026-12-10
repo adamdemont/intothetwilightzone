@@ -34,7 +34,8 @@ jobs:
       - name: Read the podcast feeds
         run: node scripts/podcast-feeds.mjs --write
       - name: Read the other feeds
-        run: node scripts/source-posts.mjs --write
+        # --backfill: also walk back through each Twilight Zone feed's older pages, 25 a run (Adam, 2026-12-10).
+        run: node scripts/source-posts.mjs --write --backfill
       - name: Nothing to publish?
         id: diff
         run: |
