@@ -9,12 +9,12 @@ const places = await placesOf(recKey);
 const parents = (await parentsOfContent(recKey)) ?? [];
 const [first, ...rest] = places;
 ---
-<p class="breadcrumb" data-pagefind-ignore>
-  <a href="/">Home</a>
-  {first && <> / <a href={first.catHref}>{first.catTitle}</a> / <a href={via?.[1] ?? first.href}>{via?.[0] ?? first.subTitle}</a></>}
-  {!first && parents[0]?.href && <> / <a href={parents[0].href}>{parents[0].title}</a></>}
-  {extra.map(([label, href]) => <> / <a href={href}>{label}</a></>)}
-</p>
+{/* No "Home" step (Adam's review, 2026-12-10): the logo is the home link, and on phones the trail keeps its useful part. */}
+{(first || parents[0]?.href || extra.length > 0) && <p class="breadcrumb" data-pagefind-ignore>
+  {first && <><a href={first.catHref}>{first.catTitle}</a> / <a href={via?.[1] ?? first.href}>{via?.[0] ?? first.subTitle}</a></>}
+  {!first && parents[0]?.href && <a href={parents[0].href}>{parents[0].title}</a>}
+  {extra.map(([label, href], i) => <>{(i > 0 || first || parents[0]?.href) && ' / '}<a href={href}>{label}</a></>)}
+</p>}
 {parents.length > 0 && (
   <p class="also-in small" data-pagefind-ignore>Part of: {parents.map((p, i) => <>{i > 0 && ' · '}{p.href ? <a href={p.href}>{p.title}</a> : p.title}</>)}</p>
 )}
