@@ -737,7 +737,7 @@ export async function groupTables(): Promise<Map<string, Table>> {
     const page = new Map<string, string>();
     for (const r of R.values()) if (r.col === 'organizations') { const h = r.data.website && hostOf(r.data.website); if (h && !page.has(h)) page.set(h, `/organizations/${r.id}/`); }
     for (const e of get('homages').subs.find((x) => x.slug === 'websites')?.entries ?? []) {
-      const w = rec(e)?.data; const h = hostOf(w?.links?.website ?? w?.links?.url ?? '');
+      const w = rec(e)?.data; const h = hostOf(w?.links?.website ?? w?.links?.url ?? w?.links?.official ?? '');
       if (h && e.href && !page.has(h)) page.set(h, e.href);
     }
     const pod = await podcastIndex();

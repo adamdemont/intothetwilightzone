@@ -71,7 +71,7 @@ const jsonld = LD_TYPE[col] ? Object.fromEntries(Object.entries({
   url: new URL(Astro.url.pathname, 'https://intothetwilightzone.com').href,
 }).filter(([, v]) => v !== undefined && v !== '')) : undefined;
 ---
-<Base title={docTitle} description={text ? text.slice(0, 155) : `${title}: its connection to The Twilight Zone.`} jsonld={jsonld}>
+<Base title={docTitle} description={text ? text : col === 'quotes' && d.text ? `${d.person ? `${d.person}: ` : ''}“${d.text}”` : `${title}: its connection to The Twilight Zone.`} jsonld={jsonld}>
   <InCategories recKey={key} />
   <RecordHeader type={type ?? recordType(col, d)} context={context ?? recordContext(col, d, { firstRef })} title={title} recKey={key} />
   {(() => { const t = trackFor(col, d.kind); return (t.seen || t.own) && <TrackButtons recKey={key} seen={t.seen} own={t.own} />; })()}
