@@ -3,6 +3,14 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-11 — Fuller people pages, batch 2
+
+Visitors can now:
+- Read a full biography and a dated timeline on 42 more people pages: Martin Balsam, Richard L. Bare, John Brahm, Charles Bronson, Carol Burnett, Art Carney, Gladys Cooper, Robert Cummings, Richard Donner, Robert Duvall, Peter Falk, Anne Francis, Mariette Hartley, Dennis Hopper, Lamont Johnson, Buster Keaton, Buzz Kulik, Cloris Leachman, John Lithgow, Lee Marvin, Kevin McCarthy, Roddy McDowall, Elizabeth Montgomery, Bill Mumy, Julie Newmar, Leonard Nimoy, Robert Redford, Burt Reynolds, Don Rickles, Mickey Rooney, Telly Savalas, William Shatner, James Sheldon, Henry Slesar, Inger Stevens, Dean Stockwell, George Takei, Rod Taylor, Jack Warden, Fritz Weaver, Jonathan Winters, Ed Wynn.
+  Every fact is in a source listed on the page, read 2026-12-11.
+
+Known not to work yet:
+- Many supporting players and crew pages are still short; later batches follow.
 ## 2026-12-11 — Fuller people pages, batch 1
 
 Visitors can now:

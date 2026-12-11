@@ -29,18 +29,36 @@ tz_credits:
   work: I Sing the Body Electric
   role: director
   ref: 1959/i-sing-the-body-electric
-born: '1920'
-died: '2016'
-bio: >-
-  Television director James Sheldon directed six episodes of the original series, among them It's a Good
-  Life, with Billy Mumy as the all-powerful Anthony, as well as Long Distance Call, Still Valley and I
-  Sing the Body Electric. One of the busiest directors in American television, he directed hundreds of
-  episodes of network series from the 1950s into the 1980s, including M*A*S*H.
 links:
   wikipedia: https://en.wikipedia.org/wiki/James_Sheldon
 ids:
   wikidata: Q56441424
   imdb: nm0791027
+born: "1920-11-12"
+died: "2016-03-12"
+born_place: "Manhattan, New York"
+died_place: "Manhattan, New York"
+bio: >-
+  James Sheldon directed six episodes of the original Twilight Zone: The Whole Truth, A Penny for Your
+  Thoughts and Long Distance Call (all 1961), It's a Good Life (1961), with Bill Mumy as the six-year-old who
+  holds a town in terror, Still Valley (1961) and Ray Bradbury's I Sing the Body Electric (1962). Born Leonard
+  James Schleifer in Manhattan, he studied at the University of North Carolina and directed television for
+  more than three decades, from 1952 to 1986. His long list of series includes Naked City, Route 66, The
+  Fugitive, The Man from U.N.C.L.E., The Donna Reed Show, My Three Sons, That Girl, The Virginian, Room 222,
+  Love, American Style, The Waltons, M*A*S*H, The Love Boat, The Dukes of Hazzard and Sledge Hammer!
+timeline:
+- date: "1920-11-12"
+  text: "Born Leonard James Schleifer in Manhattan, New York."
+- date: "1952"
+  text: "Begins directing television."
+- date: "1961-11-03"
+  text: "It's a Good Life airs."
+- date: "1962-05-18"
+  text: "I Sing the Body Electric, the series' 100th episode, airs."
+- date: "1986"
+  text: "Ends a directing career of more than thirty years."
+- date: "2016-03-12"
+  text: "Dies at home in Manhattan, aged 95."
 sources:
 - title: James Sheldon - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Sheldon
@@ -50,7 +68,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q56441424
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'James Sheldon interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/james-sheldon

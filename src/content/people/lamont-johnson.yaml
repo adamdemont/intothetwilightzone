@@ -33,21 +33,44 @@ tz_credits:
   work: Passage on the Lady Anne
   role: director
   ref: 1959/passage-on-the-lady-anne
-born: '1922'
-died: '2010'
 born_place: "Stockton, California"
 died_place: "Monterey, California"
-bio: >-
-  Former actor Lamont Johnson directed eight episodes in the original series' third and fourth seasons,
-  including Nothing in the Dark with a young Robert Redford, the nostalgic Kick the Can, the claustrophobic
-  Five Characters in Search of an Exit and the bomb-shelter drama The Shelter. He went on to a distinguished
-  directing career, chiefly in television films, winning Emmys and earning acclaim for The Execution of
-  Private Slovik.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Lamont_Johnson
 ids:
   wikidata: Q489540
   imdb: nm0425593
+born: "1922-09-30"
+died: "2010-10-24"
+bio: >-
+  Lamont Johnson directed eight episodes of the original Twilight Zone between 1961 and 1963: The Shelter,
+  Five Characters in Search of an Exit, Nothing in the Dark, One More Pallbearer, Kick the Can, Four O'Clock,
+  Hocus-Pocus and Frisby and Passage on the Lady Anne. Born Ernest Lamont Johnson Jr. in Stockton, California,
+  he began in radio at 16, worked as a newscaster and disc jockey, played Tarzan in a 1951 syndicated series
+  and was one of the radio voices of Archie Goodwin in The New Adventures of Nero Wolfe. He directed his first
+  play in 1948 and moved into television directing, then into the made-for-television films that won him his
+  reputation: My Sweet Charlie (1970), That Certain Summer (1972), The Execution of Private Slovik (1974),
+  Wallenberg: A Hero's Story (1985) and Lincoln (1988). He won two Emmys, for Wallenberg and Lincoln, from
+  nine nominations, and five Directors Guild awards.
+timeline:
+- date: "1922-09-30"
+  text: "Born Ernest Lamont Johnson Jr. in Stockton, California."
+- date: "1948"
+  text: "Directs his first play, Yes Is for a Very Young Man."
+- date: "1951"
+  text: "Plays Tarzan in a syndicated radio series."
+- date: "1961-09-29"
+  text: "The Shelter, his first Twilight Zone episode, airs."
+- date: "1963-05-09"
+  text: "Passage on the Lady Anne, his eighth, airs."
+- date: "1972"
+  text: "Directs That Certain Summer."
+- date: "1985"
+  text: "Emmy for Wallenberg: A Hero's Story."
+- date: "1988"
+  text: "Emmy for Lincoln."
+- date: "2010-10-24"
+  text: "Dies in Monterey, California, aged 88."
 sources:
 - title: Lamont Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/Lamont_Johnson
@@ -57,7 +80,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q489540
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Lamont Johnson interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/lamont-johnson

@@ -8,12 +8,40 @@ tz_credits:
   ref: 1959/two
 born: '1921-11-03'
 died: '2003-08-30'
+born_place: "Ehrenfeld, Pennsylvania"
+died_place: "Los Angeles, California"
 bio: >-
-  Charles Bronson was a former coal miner who rose through Westerns and war films such as The Magnificent
-  Seven and The Great Escape to become a global action star with Death Wish. He co-starred with Elizabeth
-  Montgomery in the nearly dialogue-free "Two", as an enemy soldier who meets a woman from the opposing
-  side in a deserted post-war town.
+  Charles Bronson played the Man opposite Elizabeth Montgomery in Two (1961), the episode that opened the
+  original Twilight Zone's third season: years after a war has emptied a town, a ragged woman and a soldier
+  from the opposing army meet among the ruins, wary and armed, and must decide whether old loyalties still
+  matter now that almost no one is left. Born Charles Dennis Buchinsky in Ehrenfeld, Pennsylvania, he grew up
+  poor in a coal-mining town and went into the mines in 1933. In World War II he was a B-29 aerial gunner with
+  the 61st Bombardment Squadron on Guam, flying 25 missions, and received the Purple Heart. He took the name
+  Bronson in 1954. His films include The Magnificent Seven (1960), The Great Escape (1963), The Dirty Dozen
+  (1967), Once Upon a Time in the West (1968) and Death Wish (1974), and in 1972 he shared a Golden Globe as
+  World Film Favorite with Sean Connery.
+timeline:
+- date: "1921-11-03"
+  text: "Born Charles Dennis Buchinsky in Ehrenfeld, Pennsylvania."
+- date: "1933"
+  text: "Starts work in the coal mines."
+- date: "1943"
+  text: "Enlists in the US Army Air Forces; flies 25 missions as a B-29 gunner in 1945."
+- date: "1954"
+  text: "Changes his name to Bronson."
+- date: "1960"
+  text: "Appears in The Magnificent Seven."
+- date: "1961-09-15"
+  text: "Two airs."
+- date: "1974"
+  text: "Stars in Death Wish."
+- date: "2003-08-30"
+  text: "Dies in Los Angeles, aged 81."
 sources:
 - title: Two (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Two_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+- title: "Charles Bronson"
+  url: https://en.wikipedia.org/wiki/Charles_Bronson
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth name, birth and death, mining, war service, name change, films, Golden Globe and his Twilight Zone episode. The episode story comes from this site's episode record."
+last_verified: '2026-12-11'

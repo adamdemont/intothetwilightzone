@@ -14,16 +14,36 @@ born: '1934-10-18'
 died: '1970-04-30'
 born_place: "Stockholm, Sweden"
 died_place: "Los Angeles, California"
-bio: >-
-  Swedish-born Inger Stevens starred in films such as The World, the Flesh and the Devil and won a Golden
-  Globe for the sitcom The Farmer's Daughter. She headlined two first- and second-season Twilight Zone
-  episodes: the cross-country driver stalked by a hitchhiker in "The Hitch-Hiker" and the daughter who
-  discovers what she really is in "The Lateness of the Hour".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Inger_Stevens
 ids:
   wikidata: Q434453
   imdb: nm0828447
+bio: >-
+  Inger Stevens starred in two first- and second-season episodes of the original Twilight Zone: as Nan Adams
+  in The Hitch-Hiker (1960), a woman driving alone across the country who keeps seeing the same drab man
+  thumbing a ride ahead of her, and as Jana in The Lateness of the Hour (1960), who demands that her inventor
+  father get rid of the robot servants that run their secluded house. Born Ingrid Stensland in Stockholm, she
+  moved to the United States in 1944 to live with her father in New York. Her films include Man on Fire
+  (1957), Cry Terror! and The Buccaneer (1958), The World, the Flesh and the Devil (1959), A Guide for the
+  Married Man (1967) and, in 1968, Firecreek, Madigan, 5 Card Stud and Hang 'Em High. She won a Golden Globe
+  for the title role of the television series The Farmer's Daughter (1963 to 1966). She died in Los Angeles in
+  1970, aged 35.
+timeline:
+- date: "1934-10-18"
+  text: "Born Ingrid Stensland in Stockholm, Sweden."
+- date: "1944"
+  text: "Moves to the United States."
+- date: "1957"
+  text: "Film debut in Man on Fire."
+- date: "1960-01-22"
+  text: "The Hitch-Hiker airs."
+- date: "1960-12-02"
+  text: "The Lateness of the Hour airs."
+- date: "1963"
+  text: "The Farmer's Daughter begins; she wins a Golden Globe for it."
+- date: "1970-04-30"
+  text: "Dies in Los Angeles, aged 35."
 sources:
 - title: Inger Stevens - Wikipedia
   url: https://en.wikipedia.org/wiki/Inger_Stevens
@@ -31,4 +51,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q434453
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

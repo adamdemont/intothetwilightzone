@@ -8,14 +8,40 @@ tz_credits:
   ref: 1959/king-nine-will-not-return
 born: '1910-06-09'
 died: '1990-12-02'
+born_place: "Joplin, Missouri"
 bio: >-
-  Robert Cummings starred in Hitchcock's Saboteur and Dial M for Murder and won an Emmy for the original
-  Twelve Angry Men, later headlining The Bob Cummings Show. He opened the second season almost single-handedly
-  in "King Nine Will Not Return", as a WWII bomber pilot who wakes beside his crashed plane in the desert
-  with no crew in sight.
+  Robert Cummings starred as Captain James Embry in King Nine Will Not Return (1960), which opened the
+  original Twilight Zone's second season, written by Rod Serling and directed by Buzz Kulik: Embry wakes
+  beside his crashed B-25 bomber in an African desert, his crew vanished, and as he searches the sand he
+  begins to see and hear things that should not be there. Cummings was himself a pilot from his teens in
+  Joplin, Missouri, held flight instructor certificate No. 1 when the government began licensing instructors,
+  and taught flying for the US Army Air Forces in World War II. Early on he invented an English stage persona,
+  'Blade Stanhope Conway', to catch the eye of New York producers. His films include Kings Row and Hitchcock's
+  Saboteur (both 1942) and Dial M for Murder (1954), and he won an Emmy as Juror Number Eight in Studio One's
+  live Twelve Angry Men (1954). He then starred as a photographer and former wartime pilot in The Bob Cummings
+  Show (1955 to 1959).
+timeline:
+- date: "1910-06-09"
+  text: "Born in Joplin, Missouri."
+- date: "1927-03-03"
+  text: "Makes his first solo flight."
+- date: "1942"
+  text: "Appears in Kings Row and Saboteur."
+- date: "1954"
+  text: "Plays Juror Number Eight in Studio One's Twelve Angry Men, winning an Emmy; appears in Dial M for Murder."
+- date: "1955"
+  text: "The Bob Cummings Show begins on NBC."
+- date: "1960-09-30"
+  text: "King Nine Will Not Return opens the second season."
+- date: "1990-12-02"
+  text: "Dies in Woodland Hills, California, aged 80."
 sources:
 - title: Captain James Embry - The Twilight Zone (TVmaze)
   url: https://www.tvmaze.com/characters/258562/the-twilight-zone-captain-james-embry
 - title: King Nine Will Not Return - Wikipedia
   url: https://en.wikipedia.org/wiki/King_Nine_Will_Not_Return
-last_verified: '2026-11-19'
+- title: "Robert Cummings"
+  url: https://en.wikipedia.org/wiki/Robert_Cummings
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: full name, birth and death, aviation, early career, films, Emmy, TV series and his Twilight Zone episode. The episode story comes from this site's episode record."
+last_verified: '2026-12-11'

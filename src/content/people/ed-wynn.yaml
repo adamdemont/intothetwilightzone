@@ -14,16 +14,41 @@ born: '1886-11-09'
 died: '1966-06-19'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Beverly Hills, California"
-bio: >-
-  Ed Wynn was a vaudeville and Ziegfeld Follies comic who hosted an early Emmy-winning TV variety show
-  before reinventing himself as a dramatic actor late in life. He starred in "One for the Angels", the
-  second Twilight Zone episode broadcast, as a pitchman who bargains with Death, and returned years later
-  in "Ninety Years Without Slumbering".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ed_Wynn
 ids:
   wikidata: Q259537
   imdb: nm0943956
+bio: >-
+  Rod Serling wrote One for the Angels (1959), the original Twilight Zone's second episode, especially for Ed
+  Wynn, who plays Lou Bookman, an aging sidewalk pitchman told by a polite visitor that his time is up at
+  midnight, who bargains for the chance to make one last great pitch. Wynn came back in Ninety Years Without
+  Slumbering (1963) as Sam Forstmann, an old man convinced he will die if his grandfather clock ever stops.
+  Their partnership went back to 1956, when Wynn appeared in the Playhouse 90 broadcast of Serling's Requiem
+  for a Heavyweight. Born Isaiah Edwin Leopold in Philadelphia, he went into vaudeville in 1903, became a star
+  of the Ziegfeld Follies from 1914 and in the early 1930s was radio's Fire Chief for Texaco. His CBS variety
+  series The Ed Wynn Show (1949 to 1950) won a Peabody Award and an Emmy. In later years he earned an Academy
+  Award nomination for The Diary of Anne Frank (1959) and played Uncle Albert in Mary Poppins (1964). His son
+  was the actor Keenan Wynn.
+timeline:
+- date: "1886-11-09"
+  text: "Born Isaiah Edwin Leopold in Philadelphia, Pennsylvania."
+- date: "1903"
+  text: "Begins in vaudeville."
+- date: "1914"
+  text: "Becomes a star of the Ziegfeld Follies."
+- date: "1949"
+  text: "The Ed Wynn Show begins on CBS."
+- date: "1956"
+  text: "Appears in Rod Serling's Requiem for a Heavyweight on Playhouse 90."
+- date: "1959-10-09"
+  text: "One for the Angels, written for him, airs."
+- date: "1963-12-20"
+  text: "Ninety Years Without Slumbering airs."
+- date: "1964"
+  text: "Plays Uncle Albert in Mary Poppins."
+- date: "1966-06-19"
+  text: "Dies in Beverly Hills, California, aged 79."
 sources:
 - title: Ed Wynn - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Wynn
@@ -31,4 +56,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q259537
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -33,20 +33,36 @@ tz_credits:
   work: What's in the Box
   role: director
   ref: 1959/whats-in-the-box
-born: '1913'
-died: '2015'
 born_place: "Modesto, California"
 died_place: "Newport Beach, California"
-bio: >-
-  Richard L. Bare directed seven original-series episodes, among them the classics To Serve Man, The Purple
-  Testament, Third from the Sun and the William Shatner fortune-teller story Nick of Time. He later directed
-  nearly the entire run of Green Acres and wrote a well-known guide to directing, The Film Director, living
-  to the age of 101.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Richard_L._Bare
 ids:
   wikidata: Q3430944
   imdb: nm0054374
+born: "1913-08-12"
+died: "2015-03-28"
+bio: >-
+  Richard L. Bare directed seven episodes of the original Twilight Zone, among them To Serve Man (1962). The
+  others were Third from the Sun and The Purple Testament (1960), Nick of Time (1960), with William Shatner as
+  a newlywed fixated on a diner's fortune-telling machine, The Prime Mover (1961), The Fugitive (1962) and
+  What's in the Box (1964). He took lessons at the New York Institute of Photography and studied at the USC
+  film school, where a class project he wrote and filmed became the pilot for the long-running Joe McDoakes
+  comedy shorts starring George O'Hanlon; he went on to teach at USC. In television he directed almost every
+  episode of CBS's Green Acres, and in 1971 he published The Film Director: A Practical Guide to Motion
+  Picture and Television Techniques, a handbook for new filmmakers. He died at home in Newport Beach,
+  California, aged 101.
+timeline:
+- date: "1913-08-12"
+  text: "Born in California."
+- date: "1960-01-08"
+  text: "Third from the Sun, his first Twilight Zone episode, airs."
+- date: "1962-03-02"
+  text: "To Serve Man airs."
+- date: "1971"
+  text: "Publishes The Film Director."
+- date: "2015-03-28"
+  text: "Dies at home in Newport Beach, California, aged 101."
 sources:
 - title: Richard L. Bare - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_L._Bare
@@ -56,4 +72,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q3430944
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

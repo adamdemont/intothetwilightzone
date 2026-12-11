@@ -9,14 +9,42 @@ tz_credits:
   ref: 1959/nothing-in-the-dark
 born: '1936-08-18'
 died: '2025-09-16'
+born_place: "Santa Monica, California"
+died_place: "Sundance, Utah"
 bio: >-
-  Robert Redford was one of Hollywood's biggest stars of the 1970s, an Oscar-winning director for Ordinary
-  People and the founder of the Sundance Institute and festival. Early in his career he played a gentle,
-  handsome Death in "Nothing in the Dark", the wounded policeman an old woman must decide whether to let
-  into her home.
+  Robert Redford was 25 and still early in a television career of anthology dramas when he played the wounded
+  young policeman at the door in the original Twilight Zone's Nothing in the Dark (1962), opposite Gladys
+  Cooper as an old woman who has shut herself away for years in terror of Death. Born Charles Robert Redford
+  Jr. in Santa Monica, he studied painting at the Pratt Institute and acting at the American Academy of
+  Dramatic Arts, made his Broadway debut in Tall Story (1959) and starred in Barefoot in the Park (1963). His
+  films as a star include Butch Cassidy and the Sundance Kid (1969), The Candidate, The Sting, The Way We
+  Were, Three Days of the Condor and All the President's Men, and won the Academy Award for Best Director for
+  his first film as director, Ordinary People (1980). He went on to direct A River Runs Through It and Quiz
+  Show, and co-founded the Sundance Institute and the Sundance Film Festival. He received an honorary Academy
+  Award (2002), Kennedy Center Honors (2005) and the Presidential Medal of Freedom (2016), and died at
+  Sundance, Utah, in 2025.
+timeline:
+- date: "1936-08-18"
+  text: "Born Charles Robert Redford Jr. in Santa Monica, California."
+- date: "1959"
+  text: "Broadway debut in Tall Story."
+- date: "1962-01-05"
+  text: "Nothing in the Dark airs."
+- date: "1969"
+  text: "Stars in Butch Cassidy and the Sundance Kid."
+- date: "1980"
+  text: "Directs Ordinary People and wins the Academy Award for Best Director."
+- date: "2016"
+  text: "Receives the Presidential Medal of Freedom."
+- date: "2025-09-16"
+  text: "Dies in Sundance, Utah, aged 89."
 sources:
 - title: Nothing in the Dark - Wikipedia
   url: https://en.wikipedia.org/wiki/Nothing_in_the_Dark
 - title: 'The Twilight Zone: Harold Beldon (TVmaze)'
   url: https://www.tvmaze.com/characters/345648/the-twilight-zone-harold-beldon
-last_verified: '2026-11-19'
+- title: "Robert Redford"
+  url: https://en.wikipedia.org/wiki/Robert_Redford
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, training, stage and film career, directing, Sundance and honours. His Twilight Zone role and the episode's story come from this site's episode record."
+last_verified: '2026-12-11'

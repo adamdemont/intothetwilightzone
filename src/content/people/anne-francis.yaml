@@ -14,15 +14,35 @@ born: '1930-09-16'
 died: '2011-01-02'
 born_place: "Ossining, New York"
 died_place: "Santa Barbara, California"
-bio: >-
-  Anne Francis rose to fame as Altaira in Forbidden Planet and later won a Golden Globe as TV's private
-  eye Honey West. In The Twilight Zone she played a department-store shopper who learns an uncanny truth
-  in "The After Hours" and the lovesick mountain girl turned witch in the hour-long "Jess-Belle".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Anne_Francis
 ids:
   wikidata: Q235467
   imdb: nm0004282
+bio: >-
+  Anne Francis starred in two original Twilight Zone episodes. In The After Hours (1960) she is Marsha White,
+  who rides a department store elevator to an empty ninth floor to buy a gold thimble and finds the saleswoman
+  seems to know a great deal about her; in Earl Hamner's Jess-Belle (1963) she is the title character, a Blue
+  Ridge girl who turns to the local witch for a love charm with a price she did not foresee. Born in Ossining,
+  New York, she worked as a model from the age of five during the Depression and made her Broadway debut at
+  eleven. Her films include Bad Day at Black Rock and Blackboard Jungle (both 1955) and Forbidden Planet
+  (1956), as Altaira, her best-known film role. On television she starred as the private detective Honey West
+  (1965 to 1966), which brought her a Golden Globe and an Emmy nomination.
+timeline:
+- date: "1930-09-16"
+  text: "Born in Ossining, New York."
+- date: "1955"
+  text: "Bad Day at Black Rock and Blackboard Jungle are released."
+- date: "1956"
+  text: "Plays Altaira in Forbidden Planet."
+- date: "1960-06-10"
+  text: "The After Hours airs."
+- date: "1963-02-14"
+  text: "Jess-Belle airs."
+- date: "1965"
+  text: "Honey West begins on ABC."
+- date: "2011-01-02"
+  text: "Dies in Santa Barbara, California, aged 80."
 sources:
 - title: Anne Francis - Wikipedia
   url: https://en.wikipedia.org/wiki/Anne_Francis
@@ -30,4 +50,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q235467
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -8,13 +8,39 @@ tz_credits:
   ref: 1959/once-upon-a-time
 born: '1895-10-04'
 died: '1966-02-01'
+born_place: "Piqua, Kansas"
+died_place: "Woodland Hills, Los Angeles, California"
 bio: >-
-  Buster Keaton was one of the great silent-film comedians, the stone-faced star and director of The General
-  and Sherlock Jr. Rod Serling paid tribute to him with "Once Upon a Time", partly shot as a silent comedy,
-  in which Keaton plays an 1890 janitor who travels to 1962 via a time helmet.
+  Buster Keaton, the silent-film comedian, starred in the original Twilight Zone's Once Upon a Time (1961) as
+  Woodrow Mulligan, a cranky janitor of 1890 who tries his employer's experimental time helmet and lands in
+  bewildering 1962. Fittingly, the episode tells much of his story as a silent comedy, with sound sequences
+  for the present. Born Joseph Frank Keaton in Piqua, Kansas, he was performing in vaudeville with his parents
+  as The Three Keatons by the age of three. His silent features include Sherlock Jr. (1924), The General
+  (1926) and Steamboat Bill, Jr. (1928). He signed with MGM in 1928 and was let go in 1933, later returning
+  there as a gag writer on the Marx Brothers' At the Circus, Go West and The Big Store. He received an
+  honorary Academy Award at the ceremony in April 1960, the year before his Twilight Zone episode.
+timeline:
+- date: "1895-10-04"
+  text: "Born Joseph Frank Keaton in Piqua, Kansas."
+- date: "1899"
+  text: "First stage appearance with his parents, as The Three Keatons."
+- date: "1926"
+  text: "Releases The General."
+- date: "1928"
+  text: "Signs with MGM."
+- date: "1960-04"
+  text: "Receives an honorary Academy Award."
+- date: "1961-12-15"
+  text: "Once Upon a Time airs."
+- date: "1966-02-01"
+  text: "Dies in Woodland Hills, Los Angeles, aged 70."
 sources:
 - title: Once Upon a Time (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Once_Upon_a_Time_(The_Twilight_Zone)
 - title: 'The Twilight Zone: Woodrow Mulligan (TVmaze)'
   url: https://www.tvmaze.com/characters/1274339/the-twilight-zone-woodrow-mulligan
-last_verified: '2026-11-19'
+- title: "Buster Keaton"
+  url: https://en.wikipedia.org/wiki/Buster_Keaton
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: full name, birth and death, vaudeville, silent films, MGM, honorary Oscar and his Twilight Zone episode."
+last_verified: '2026-12-11'

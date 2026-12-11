@@ -12,14 +12,38 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1914-02-15'
 died: '2010-09-11'
+born_place: "Seattle, Washington"
 bio: >-
-  Kevin McCarthy was an Oscar-nominated actor best remembered as the hero of Invasion of the Body Snatchers
-  (1956). He played an ageless history professor hiding his immortality in "Long Live Walter Jameson",
-  and later returned to the franchise as the sinister Uncle Walt in Joe Dante's segment of Twilight Zone:
-  The Movie.
+  Kevin McCarthy played the title role in the original Twilight Zone's Long Live Walter Jameson (1960), a
+  history professor whose lectures on the Civil War are uncannily vivid and who, his fiancée's father notices,
+  has not aged a day in all the years he has known him. Twenty-three years later Joe Dante cast him as Uncle
+  Walt in his It's a Good Life segment of Twilight Zone: The Movie (1983). Born in Seattle, the brother of the
+  author Mary McCarthy, he studied at the University of Minnesota. He was nominated for the Academy Award for
+  playing Biff Loman in Death of a Salesman (1951), and played the lead, Dr. Miles Bennell, in Invasion of the
+  Body Snatchers (1956), with a cameo in the 1978 remake. Dante cast him often, notably as the villain Victor
+  Scrimshaw in Innerspace (1987), and in Matinee and Looney Tunes: Back in Action.
+timeline:
+- date: "1914-02-15"
+  text: "Born in Seattle, Washington."
+- date: "1951"
+  text: "Academy Award nomination for Death of a Salesman."
+- date: "1956"
+  text: "Stars in Invasion of the Body Snatchers."
+- date: "1960-03-18"
+  text: "Long Live Walter Jameson airs."
+- date: "1983"
+  text: "Plays Uncle Walt in Twilight Zone: The Movie."
+- date: "1987"
+  text: "Plays Victor Scrimshaw in Joe Dante's Innerspace."
+- date: "2010-09-11"
+  text: "Dies on Cape Cod, Massachusetts, aged 96."
 sources:
 - title: Long Live Walter Jameson - TVmaze
   url: https://www.tvmaze.com/episodes/69488/the-twilight-zone-1x24-long-live-walter-jameson
 - title: Long Live Walter Jameson - Wikipedia
   url: https://en.wikipedia.org/wiki/Long_Live_Walter_Jameson
-last_verified: '2026-11-19'
+- title: "Kevin McCarthy (actor)"
+  url: https://en.wikipedia.org/wiki/Kevin_McCarthy_(actor)
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, family, education, films, work with Joe Dante and both Twilight Zone roles. The episode story comes from this site's episode record."
+last_verified: '2026-12-11'

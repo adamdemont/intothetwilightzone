@@ -22,15 +22,43 @@ born: '1919-11-04'
 died: '1996-02-13'
 born_place: "The Bronx, New York"
 died_place: "Rome, Italy"
-bio: >-
-  Martin Balsam was an Oscar- and Tony-winning character actor known for 12 Angry Men, Psycho and A Thousand
-  Clowns. He is one of the few actors to appear in both the original Twilight Zone and its 1980s revival,
-  playing a loyal agent and a wax-museum guard in the 1960s and returning in two revival segments in 1986.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martin_Balsam
 ids:
   wikidata: Q312107
   imdb: nm0000842
+bio: >-
+  Martin Balsam's ties to The Twilight Zone run from before the series began to its first revival. He acted in
+  The Time Element (1958), Rod Serling's Desilu Playhouse play widely treated as the series' unofficial pilot;
+  in the original series he was Danny Weiss, the loyal agent of a faded film star who lives inside her old
+  movies, in The Sixteen-Millimeter Shrine (1959), and Martin Senescu, a wax-museum guide who takes its
+  murderers' row home to his basement, in The New Exhibit (1963); and in the 1985 revival he played Rockne
+  O'Bannon in Personal Demons and Professor Donald Knowles in Voices in the Earth. Born in the Bronx, he was a
+  radio operator on a B-24 bomber in the China-Burma-India theater in World War II, and in 1948 was chosen by
+  Elia Kazan for the new Actors Studio. He played Juror No. 1 in 12 Angry Men (1957) and the detective
+  Arbogast in Psycho (1960), won the Academy Award for Best Supporting Actor for A Thousand Clowns (1965) and
+  a 1968 Tony Award, and later played Murray Klein in Archie Bunker's Place. He died in Rome in 1996.
+timeline:
+- date: "1919-11-04"
+  text: "Born in the Bronx, New York."
+- date: "1941"
+  text: "Joins the US Army Air Forces (to 1945)."
+- date: "1948"
+  text: "Joins the Actors Studio."
+- date: "1957"
+  text: "Plays Juror No. 1 in 12 Angry Men."
+- date: "1958"
+  text: "Acts in The Time Element."
+- date: "1959-10-23"
+  text: "The Sixteen-Millimeter Shrine airs."
+- date: "1965"
+  text: "A Thousand Clowns; his performance wins the Academy Award for Best Supporting Actor."
+- date: "1968"
+  text: "Wins a Tony Award for You Know I Can't Hear You When the Water's Running."
+- date: "1986"
+  text: "Appears in the CBS revival (Personal Demons)."
+- date: "1996-02-13"
+  text: "Dies in Rome, aged 76."
 sources:
 - title: Martin Balsam - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Balsam
@@ -38,4 +66,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q312107
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -37,20 +37,42 @@ tz_credits:
   work: On Thursday We Leave for Home
   role: director
   ref: 1959/on-thursday-we-leave-for-home
-born: '1922'
-died: '1999'
 born_place: "Kearny, New Jersey"
 died_place: "Los Angeles, California"
-bio: >-
-  Buzz Kulik directed nine original-series episodes, including King Nine Will Not Return, which opened
-  the second season, the two-hander A Game of Pool, and the hour-long Jess-Belle and On Thursday We Leave
-  for Home. A veteran of live television, he became one of the leading directors of TV movies, best remembered
-  for Brian's Song (1971).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Buzz_Kulik
 ids:
   wikidata: Q1018355
   imdb: nm0474539
+born: "1922-07-23"
+died: "1999-01-13"
+bio: >-
+  Buzz Kulik directed about a dozen episodes of the original Twilight Zone, by Wikipedia's count, including
+  King Nine Will Not Return (1960), which opened the second season, The Trouble with Templeton, Static, A
+  Hundred Yards Over the Rim, The Mind and the Matter, A Game of Pool, A Quality of Mercy, Jess-Belle and On
+  Thursday We Leave for Home. Born Seymour Kulik in Kearny, New Jersey, he left the army as a first lieutenant
+  after World War II, started in the mail room of the J. Walter Thompson agency in New York and answered a
+  call for television directors, beginning with cameras at Yankee Stadium and moving on to live drama
+  including Playhouse 90 and Lux Video Theatre. In Los Angeles from 1953 he directed Perry Mason, Gunsmoke,
+  Have Gun Will Travel, Rawhide and the pilot of The Defenders. He went on to Brian's Song (1971), which
+  brought him a Directors Guild award, Vanished (1971), described as the first television miniseries, From
+  Here to Eternity (1979), Kane & Abel (1985) and A Storm in Summer (1970), from a Rod Serling teleplay, with
+  Peter Ustinov.
+timeline:
+- date: "1922-07-23"
+  text: "Born Seymour Kulik in Kearny, New Jersey."
+- date: "1953"
+  text: "Moves to Los Angeles to direct filmed television."
+- date: "1960-09-30"
+  text: "King Nine Will Not Return opens the second season."
+- date: "1963-05-02"
+  text: "On Thursday We Leave for Home airs."
+- date: "1970"
+  text: "Directs Rod Serling's A Storm in Summer."
+- date: "1971"
+  text: "Directs Brian's Song."
+- date: "1999-01-13"
+  text: "Dies in Los Angeles, aged 76."
 sources:
 - title: Buzz Kulik - Wikipedia
   url: https://en.wikipedia.org/wiki/Buzz_Kulik
@@ -58,4 +80,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1018355
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

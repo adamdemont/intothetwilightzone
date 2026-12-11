@@ -11,18 +11,41 @@ tz_credits:
   role: Bob Wilson
   ref: 1959/nightmare-at-20-000-feet
 born: '1931-03-22'
-born_place: "Notre-Dame-de-Grâce, Canada"
-bio: >-
-  William Shatner is the Canadian actor forever linked to Captain James T. Kirk of Star Trek, who later
-  won an Emmy as Denny Crane on Boston Legal and in 2021 became the oldest person to fly to space. His
-  two Twilight Zone leads bookend his rise: a superstitious newlywed hooked on a fortune-telling machine
-  in "Nick of Time" and the panicked airline passenger who sees a gremlin on the wing in "Nightmare at
-  20,000 Feet".
 links:
   wikipedia: https://en.wikipedia.org/wiki/William_Shatner
 ids:
   wikidata: Q16297
   imdb: nm0000638
+born_place: "Montreal, Quebec, Canada"
+bio: >-
+  William Shatner starred in two original Twilight Zone episodes, three years apart. In Nick of Time (1960) he
+  is Don Carter, a newlywed stranded in a small Ohio town who grows fixated on a diner's fortune-telling
+  machine; in Nightmare at 20,000 Feet (1963) he is Bob Wilson, flying home after a breakdown, who sees a
+  creature on the airliner's wing that no one else can. Twilight Zone: The Movie (1983) ended with a remake of
+  that episode. Born in Montreal, he graduated in commerce from McGill University in 1952, worked in Canadian
+  repertory and at the Stratford Festival, moved to New York in 1954 and made his Broadway debut in
+  Tamburlaine (1956). He played Captain James T. Kirk in Star Trek from 1966 to 1969 and in the films that
+  followed, then starred in T. J. Hooker, hosted Rescue 911 and won two Emmys and a Golden Globe as Denny
+  Crane in The Practice and Boston Legal. He has also written novels and memoirs and recorded albums from The
+  Transformed Man (1968) on. On October 13, 2021, aged 90, he flew into space aboard Blue Origin's NS-18, at
+  the time the oldest person to do so.
+timeline:
+- date: "1931-03-22"
+  text: "Born in the Notre-Dame-de-Grâce district of Montreal, Canada."
+- date: "1952"
+  text: "Graduates from McGill University."
+- date: "1956"
+  text: "Broadway debut in Tamburlaine."
+- date: "1960-11-18"
+  text: "Nick of Time airs."
+- date: "1963-10-11"
+  text: "Nightmare at 20,000 Feet airs."
+- date: "1966"
+  text: "Star Trek begins; he plays Captain Kirk to 1969."
+- date: "2004"
+  text: "Wins the first of two Emmys as Denny Crane."
+- date: "2021-10-13"
+  text: "Flies into space aboard Blue Origin's NS-18, aged 90."
 sources:
 - title: William Shatner - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Shatner
@@ -30,7 +53,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q16297
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'William Shatner interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/william-shatner

@@ -24,16 +24,38 @@ tz_credits:
   ref: 2002/its-still-a-good-life
 born: '1954-02-01'
 born_place: "San Gabriel, California"
-bio: >-
-  Bill Mumy began acting as a child and went on to star as Will Robinson in Lost in Space and Lennier
-  in Babylon 5, as well as working as a musician and writer. He is the franchise's most-revisited actor:
-  three original episodes including the terrifying child Anthony Fremont in "It's a Good Life", a cameo
-  in Twilight Zone: The Movie, and a return as the adult Anthony in the 2003 sequel.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Bill_Mumy
 ids:
   wikidata: Q748584
   imdb: nm0612621
+bio: >-
+  As a child Bill Mumy made three original-series episodes: Long Distance Call (1961), as Billy Bayles, who
+  talks to his dead grandmother on a toy telephone; It's a Good Life (1961), as Anthony Fremont, the six-year-
+  old with limitless mental powers who holds his town in terror; and In Praise of Pip (1963), as the young
+  Pip, a vision of Jack Klugman's dying son. He had a part as Tim in Joe Dante's It's a Good Life segment of
+  Twilight Zone: The Movie (1983), and in 2003 played Anthony Fremont again, grown up, in It's Still a Good
+  Life for the UPN revival. Born in San Gabriel, California, he began acting at seven, played Will Robinson in
+  Lost in Space (1965 to 1968) and Lennier through all five seasons of Babylon 5 (1994 to 1998). With Robert
+  Haimer he formed the musical duo Barnes and Barnes, known for Fish Heads, and he has written comics, co-
+  creating Comet Man with Miguel Ferrer.
+timeline:
+- date: "1954-02-01"
+  text: "Born Charles William Mumy Jr. in San Gabriel, California."
+- date: "1961-03-31"
+  text: "Long Distance Call airs."
+- date: "1961-11-03"
+  text: "It's a Good Life airs, with him as Anthony Fremont."
+- date: "1963-09-27"
+  text: "In Praise of Pip airs."
+- date: "1965"
+  text: "Lost in Space begins (to 1968)."
+- date: "1983"
+  text: "Plays Tim in Twilight Zone: The Movie."
+- date: "1994"
+  text: "Joins Babylon 5 as Lennier."
+- date: "2003-02-19"
+  text: "Plays the adult Anthony Fremont in It's Still a Good Life."
 sources:
 - title: Bill Mumy - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Mumy
@@ -41,7 +63,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q748584
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Bill Mumy interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/bill-mumy

@@ -8,13 +8,41 @@ tz_credits:
   ref: 1959/the-bard
 born: '1936-02-11'
 died: '2018-09-06'
+born_place: "Lansing, Michigan"
+died_place: "Jupiter, Florida"
 bio: >-
-  Burt Reynolds became the top box-office star of the late 1970s with Deliverance and Smokey and the Bandit,
-  and earned an Oscar nomination for Boogie Nights. Before stardom he lampooned Marlon Brando-style Method
-  actors as the brooding Rocky Rhodes in "The Bard", the last of the hour-long episodes.
+  Burt Reynolds played Rocky Rhodes in The Bard (1963), from the original Twilight Zone's hour-long fourth
+  season: a hack writer conjures William Shakespeare to ghostwrite a television pilot, and Reynolds's method
+  actor, a send-up of his look-alike Marlon Brando, is one of those who get their hands on the script. Born in
+  Lansing, Michigan, he played college football at Florida State until a knee injury ended his career. He
+  worked through 1960s television in Riverboat, Gunsmoke (as Quint Asper), Hawk and Dan August before his
+  breakthrough in Deliverance (1972). Smokey and the Bandit (1977) followed, and from 1978 to 1982 he was
+  voted the world's most bankable film star. He won an Emmy for Evening Shade (1990 to 1994) and an Academy
+  Award nomination for Boogie Nights (1997). He died in Jupiter, Florida, in 2018.
+timeline:
+- date: "1936-02-11"
+  text: "Born in Lansing, Michigan."
+- date: "1959"
+  text: "Co-stars in Riverboat."
+- date: "1962"
+  text: "Joins Gunsmoke as Quint Asper (to 1965)."
+- date: "1963-05-23"
+  text: "The Bard airs."
+- date: "1972"
+  text: "Breakthrough in Deliverance."
+- date: "1977"
+  text: "Stars in Smokey and the Bandit."
+- date: "1997"
+  text: "Academy Award nomination for Boogie Nights."
+- date: "2018-09-06"
+  text: "Dies in Jupiter, Florida, aged 82."
 sources:
 - title: The Bard (The Twilight Zone) - Wikipedia
   url: https://wikipedia.com/wiki/The_Bard_(The_Twilight_Zone)
 - title: 'The Twilight Zone: Rocky Rhodes (TVmaze)'
   url: https://www.tvmaze.com/characters/1000413/the-twilight-zone-rocky-rhodes
-last_verified: '2026-11-19'
+- title: "Burt Reynolds"
+  url: https://en.wikipedia.org/wiki/Burt_Reynolds
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, football, TV and film career, awards and his Twilight Zone send-up of Brando. The episode story comes from this site's episode record."
+last_verified: '2026-12-11'

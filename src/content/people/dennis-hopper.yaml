@@ -9,13 +9,39 @@ tz_credits:
   ref: 1959/hes-alive
 born: '1936-05-17'
 died: '2010-05-29'
+born_place: "Dodge City, Kansas"
+died_place: "Los Angeles, California"
 bio: >-
-  Dennis Hopper was a Rebel Without a Cause co-star who directed the counterculture landmark Easy Rider
-  and later played memorable villains in Blue Velvet and Speed. In Rod Serling's anti-fascist hour "He's
-  Alive", he plays a small-time neo-Nazi rabble-rouser coached by the shadowy ghost of Hitler.
+  Dennis Hopper played Peter Vollmer in He's Alive (1963), from the original Twilight Zone's hour-long fourth
+  season: a young neo-Nazi speaker jeered on New York street corners who is coached by a shadowy mentor until
+  his rhetoric grows ever more effective and dangerous. Born in Dodge City, Kansas, he appeared as a young man
+  in Rebel Without a Cause (1955) and Giant (1956), and in more than 140 television episodes. He directed, co-
+  wrote and co-starred in Easy Rider (1969), which won the prize for best first work at Cannes and an Academy
+  Award nomination for its screenplay. His later films include Apocalypse Now (1979), Blue Velvet (1986),
+  Hoosiers (1986), which brought him an Academy Award nomination, and Speed (1994). He was also a serious
+  photographer, making some 18,000 images between 1960 and 1967, as well as a painter, sculptor and collector.
+timeline:
+- date: "1936-05-17"
+  text: "Born Dennis Lee Hopper in Dodge City, Kansas."
+- date: "1955"
+  text: "Appears in Rebel Without a Cause."
+- date: "1961"
+  text: "Takes up photography."
+- date: "1963-01-24"
+  text: "He's Alive airs."
+- date: "1969"
+  text: "Directs and stars in Easy Rider."
+- date: "1986"
+  text: "Blue Velvet and Hoosiers are released."
+- date: "2010-05-29"
+  text: "Dies at home in Venice, Los Angeles, aged 74."
 sources:
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: 'The Twilight Zone: Peter Vollmer (TVmaze)'
   url: https://www.tvmaze.com/characters/1317972/the-twilight-zone-peter-vollmer
-last_verified: '2026-11-19'
+- title: "Dennis Hopper"
+  url: https://en.wikipedia.org/wiki/Dennis_Hopper
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, films, Easy Rider, photography and art. His Twilight Zone role and the episode story come from this site's episode record."
+last_verified: '2026-12-11'
