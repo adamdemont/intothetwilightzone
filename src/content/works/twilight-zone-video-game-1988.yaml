@@ -36,7 +36,11 @@ details:
     First Row did publish other 1988 titles on Atari ST (e.g. Prime Time), so an ST port is plausible but unproven
 ids:
   mobygames: '4095'
+  imdb: tt8046616
 sources:
+- title: 'IMDbPro: The Twilight Zone (1988 video game), tt8046616'
+  url: https://pro.imdb.com/title/tt8046616
+  note: IMDb id from Adam's notes (2026-12-11), confirmed 2026-12-11.
 - title: archive.org
   url: https://archive.org/details/msdos_Twilight_Zone_1988
 - title: MobyGames

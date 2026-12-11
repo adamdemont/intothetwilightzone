@@ -3,6 +3,21 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-11 — From Adam's found notes
+
+Visitors can now:
+- Read about [The Twilight Zone Screen Saver](/works/twilight-zone-screen-saver-sound-source/), Sound Source
+  Interactive's licensed Windows screen saver (about 1994), under Collect.
+- Find the [PowerPop](/works/powerpop-blog-twilight-zone-episodes/) blog's episode-by-episode posts among the fan
+  sites, and the [Twilight-Tober Zone](/podcasts/twilight-tober-zone/) October video series among the podcasts.
+- See the full credited cast of [Where Is Everybody?](/episodes/1959/where-is-everybody/), and Desi Arnaz as host,
+  Gene Coogan in the cast and the camera, story and music credits on [The Time Element](/films/the-time-element/).
+- Follow IMDb links from the 1988 Twilight Zone computer game and The Twilight Zone VR.
+
+Known not to work yet:
+- The screen saver's exact release date and the Twilight-Tober Zone host's full name are not yet sourced.
+- The Time Element's crew (Nick Musuraca, Dorothy Hechtlinger, Johnny Green) is named in its summary but has no
+  People pages of its own.
 ## 2026-12-10 — Write to the site
 
 Visitors can now:
