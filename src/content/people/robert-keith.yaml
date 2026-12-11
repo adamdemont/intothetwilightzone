@@ -8,12 +8,33 @@ tz_credits:
   ref: 1959/the-masks
 born: '1898-02-10'
 died: '1966-12-22'
+born_place: "Fowler, Indiana"
+died_place: "Los Angeles, California"
 bio: >-
-  Robert Keith was a Broadway actor and playwright who became a busy film character actor in the 1950s,
-  in pictures such as The Wild One and Guys and Dolls; he was the father of actor Brian Keith. He starred
-  in "The Masks" as a dying millionaire who forces his greedy heirs to wear grotesque Mardi Gras masks
-  until midnight.
+  Robert Keith, born Rolland Keith Richey in Fowler, Indiana, was the father of the actor Brian Keith. In the
+  1950s he played Police Chief Harry Bleeker in The Wild One (1953), Gregory Tuttle in Young at Heart (1954),
+  Lieutenant Brannigan in Guys and Dolls (1955) and Jasper Hadley in Written on the Wind (1956). His last
+  screen role was on The Twilight Zone: the dying New Orleans millionaire Jason Foster in Rod Serling's "The
+  Masks" (1964), directed by Ida Lupino, who on Mardi Gras night makes his greedy heirs wear grotesque masks
+  until midnight as a condition of inheriting his fortune. He died in Los Angeles in 1966.
+timeline:
+- date: "1953"
+  text: "The Wild One"
+- date: "1954"
+  text: "Young at Heart"
+- date: "1955"
+  text: "Guys and Dolls"
+- date: "1956"
+  text: "Written on the Wind"
+- date: "1964-03-20"
+  text: "\"The Masks\" airs, his last screen role"
+- date: "1966-12-22"
+  text: "Dies in Los Angeles"
 sources:
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+- title: "Robert Keith (actor)"
+  url: https://en.wikipedia.org/wiki/Robert_Keith_(actor)
+  publisher: "Wikipedia"
+  note: "Birth name, films, son, last role. Episode details from our episode record."
+last_verified: '2026-12-11'

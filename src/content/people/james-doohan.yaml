@@ -3,16 +3,29 @@ roles:
 - actor
 born: '1920-03-03'
 died: '2005-07-20'
-born_place: "Vancouver, Canada"
 died_place: "Redmond, Washington"
-bio: >-
-  James Doohan appeared in "Valley of the Shadow" (1963), the hour-long fourth-season episode about a town guarding
-  advanced alien technology, three years before he became Montgomery "Scotty" Scott, the chief engineer of Star
-  Trek. The Canadian actor, who was wounded on D-Day, played Scotty in the original series and seven feature films.
 relevance: core
 ids:
   wikidata: Q318412
   imdb: nm0001150
+born_place: "Vancouver, British Columbia, Canada"
+bio: >-
+  James Doohan, born in Vancouver, British Columbia, enlisted in the Canadian Army in 1939 and landed with the
+  second wave at Juno Beach on D-Day, where he was wounded that night by fire from a Canadian sentry. On The
+  Twilight Zone he played Johnson in Charles Beaumont's "Valley of the Shadow" (1963), about a reporter who
+  wanders into a quiet town that hides advanced scientific secrets. He became famous as Montgomery "Scotty"
+  Scott, the Enterprise's chief engineer, in the original Star Trek and its films, and returned to the role in
+  Star Trek: The Animated Series, where he also voiced most of the guest male characters. He died at his home
+  in Redmond, Washington, in 2005.
+timeline:
+- date: "1939"
+  text: "Enlists in the Canadian Army"
+- date: "1944"
+  text: "Lands at Juno Beach on D-Day"
+- date: "1963-01-17"
+  text: "\"Valley of the Shadow\" airs, with Doohan as Johnson"
+- date: "2005-07-20"
+  text: "Dies in Redmond, Washington"
 sources:
 - title: James Doohan - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Doohan
@@ -23,6 +36,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

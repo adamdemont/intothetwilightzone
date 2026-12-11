@@ -5,15 +5,38 @@ roles:
 born: '1922-09-15'
 died: '2011-05-03'
 born_place: "Los Angeles, California"
-died_place: "Beverly Hills, California"
-bio: >-
-  Jackie Cooper played Jonathan West, a struggling Irish ventriloquist whose dummy Caesar talks him into crime,
-  in "Caesar and Me" (1964). He was an Oscar-nominated child star at nine for Skippy (1931), later a television
-  producer and Emmy-winning director, and played Perry White in the Superman films of 1978 to 1987.
 relevance: core
 ids:
   wikidata: Q372073
   imdb: nm0178114
+died_place: "Santa Monica, California"
+bio: >-
+  Jackie Cooper, born John Cooper Jr. in Los Angeles, was a member of the Our Gang ensemble from 1929 to 1931.
+  At nine he was nominated for the Academy Award for Best Actor for Skippy (1931), the youngest nominee
+  in that category, and he appeared opposite Wallace Beery in The Champ (1931). He served in the Navy in the
+  Second World War and stayed in the reserves until 1982, retiring as a captain. On television he starred in
+  The People's Choice (1955 to 1958) and Hennesey (1959 to 1962). On The Twilight Zone he played Jonathan West
+  in "Caesar and Me" (1964), written by Adele T. Strassfield, an out-of-work ventriloquist whose wisecracking
+  dummy pushes him into petty crime. From 1964 to 1969 he ran program development at Screen Gems; as a
+  director he won two Emmys, for episodes of M*A*S*H and The White Shadow. He played the editor Perry White in
+  the Superman films from 1978. He died in Santa Monica in 2011.
+timeline:
+- date: "1929"
+  text: "Joins Our Gang (to 1931)"
+- date: "1931"
+  text: "Skippy; Academy Award nomination at nine"
+- date: "1955"
+  text: "The People's Choice (to 1958)"
+- date: "1959"
+  text: "Hennesey (to 1962)"
+- date: "1964"
+  text: "Vice president of program development at Screen Gems (to 1969)"
+- date: "1964-04-10"
+  text: "\"Caesar and Me\" airs, with Cooper as Jonathan West"
+- date: "1978"
+  text: "Perry White in Superman"
+- date: "2011-05-03"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Jackie Cooper - Wikipedia
   url: https://en.wikipedia.org/wiki/Jackie_Cooper
@@ -24,7 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

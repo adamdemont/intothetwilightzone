@@ -5,15 +5,37 @@ born: '1914-08-31'
 died: '1984-09-17'
 born_place: "Zanesville, Ohio"
 died_place: "Los Angeles, California"
-bio: >-
-  Richard Basehart starred as Colonel Adam Cook, the astronaut stranded on an alien world who meets its sole survivor,
-  Eve, in "Probe 7, Over and Out" (1963). He starred in Fellini's La Strada (1954) and Il Bidone, played Admiral
-  Nelson on Voyage to the Bottom of the Sea, and was a sought-after narrator, including for the opening of Knight
-  Rider.
 relevance: core
 ids:
   wikidata: Q963593
   imdb: nm0000865
+bio: >-
+  Richard Basehart, born John Richard Basehart in Zanesville, Ohio, worked as a reporter on his father's
+  newspaper and as a radio announcer before acting. His lead in John Patrick's The Hasty Heart on Broadway won
+  the 1945 New York Drama Critics' Circle award for most promising young actor. He played the killer in the
+  film noir He Walked by Night (1948), won the National Board of Review's best actor award for Fourteen Hours
+  (1951), played the Fool in Federico Fellini's La Strada (1954) and Ishmael in Moby Dick (1956). On The
+  Twilight Zone he played Colonel Adam Cook in Rod Serling's "Probe 7, Over and Out" (1963), a pilot stranded
+  on an unknown planet as his home world nears war, who meets a native woman with whom he shares no language.
+  He starred as Admiral Nelson in Voyage to the Bottom of the Sea (1964 to 1968) and later narrated the
+  opening of Knight Rider. He died in Los Angeles in 1984.
+timeline:
+- date: "1945"
+  text: "New York Drama Critics' Circle award for The Hasty Heart"
+- date: "1948"
+  text: "He Walked by Night"
+- date: "1951"
+  text: "Fourteen Hours"
+- date: "1954"
+  text: "La Strada"
+- date: "1956"
+  text: "Ishmael in Moby Dick"
+- date: "1963-11-29"
+  text: "\"Probe 7, Over and Out\" airs, with Basehart as Colonel Cook"
+- date: "1964"
+  text: "Voyage to the Bottom of the Sea (to 1968)"
+- date: "1984-09-17"
+  text: "Dies in Los Angeles"
 sources:
 - title: Richard Basehart - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Basehart
@@ -24,7 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

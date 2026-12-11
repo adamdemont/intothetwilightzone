@@ -3,16 +3,38 @@ roles:
 - actor
 born: '1922-02-06'
 died: '2015-06-25'
-born_place: "Paddington, United Kingdom"
 died_place: "Rancho Mirage, California"
-bio: >-
-  Patrick Macnee played the first officer of the doomed freighter Queen of Glasgow in the first-season episode "Judgment
-  Night" (1959), and later appeared in the Night Gallery segment "Logoda's Heads" (1971) as a colonial officer in
-  Africa. He is best known as the urbane John Steed in the British series The Avengers.
 relevance: core
 ids:
   wikidata: Q436719
   imdb: nm0001495
+born_place: "Paddington, London, England"
+bio: >-
+  Patrick Macnee, born in Paddington, London, joined the Royal Navy as an ordinary seaman in 1942 and left in
+  1946 as a lieutenant. On The Twilight Zone he played the first officer of a British freighter crossing the
+  Atlantic in 1942 in Rod Serling's "Judgment Night" (1959), in which a German-born passenger who cannot
+  remember boarding senses that the ship is in danger. He appeared in the Night Gallery segment "Logoda's
+  Heads" (1971), about a colonial officer in Africa who faces a witch doctor's shrunken heads. He played John
+  Steed in The Avengers (1961 to 1969) and The New Avengers (1976 to 1977), and in films played Dr. Waggner in
+  The Howling (1981), Sir Denis Eton-Hogg in This Is Spinal Tap (1984) and Sir Godfrey Tibbett in the James
+  Bond film A View to a Kill (1985). He died in Rancho Mirage, California, in 2015.
+timeline:
+- date: "1942"
+  text: "Joins the Royal Navy (to 1946)"
+- date: "1959-12-04"
+  text: "\"Judgment Night\" airs"
+- date: "1961"
+  text: "The Avengers begins (to 1969)"
+- date: "1971-12-29"
+  text: "\"Logoda's Heads\" on Night Gallery"
+- date: "1976"
+  text: "The New Avengers (to 1977)"
+- date: "1984"
+  text: "This Is Spinal Tap"
+- date: "1985"
+  text: "A View to a Kill"
+- date: "2015-06-25"
+  text: "Dies in Rancho Mirage, California"
 sources:
 - title: Patrick Macnee - Wikipedia
   url: https://en.wikipedia.org/wiki/Patrick_Macnee
@@ -25,6 +47,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

@@ -8,12 +8,42 @@ tz_credits:
   ref: 1985/the-curious-case-of-edgar-witherspoon
 born: '1915-04-10'
 died: '2011-12-07'
+born_place: "Detroit, Michigan"
+died_place: "Los Angeles, California"
 bio: >-
-  Harry Morgan was a veteran character actor best known as Officer Bill Gannon on Dragnet and Colonel
-  Sherman Potter on M*A*S*H, for which he won an Emmy. In the 1986 segment "The Curious Case of Edgar
-  Witherspoon" he plays an eccentric old man whose bizarre contraption, he insists, is all that keeps
-  the world from falling apart.
+  Harry Morgan, born Harry Bratsberg in Detroit, played Art Croft opposite Henry Fonda in The Ox-Bow Incident
+  (1943), appeared in High Noon (1952) and played Judge Coffey in Inherit the Wind (1960). On television he
+  was Pete Porter in December Bride (1954 to 1959) and its spin-off Pete and Gladys, Officer Bill Gannon in
+  the revived Dragnet (1967 to 1970), and Colonel Sherman T. Potter in M*A*S*H (1975 to 1983), winning an Emmy
+  in 1980. He also directed episodes of The Alfred Hitchcock Hour, Hec Ramsey and Adam-12. On Rod Serling's
+  Night Gallery he appeared with Kim Hunter in "The Late Mr. Peddington" (1972), and on the 1985 Twilight Zone
+  he played the title role in "The Curious Case of Edgar Witherspoon" (1988), the opening episode of its
+  syndicated season, an old man whose apartment is crammed with a contraption of junk that he insists holds
+  the whole world together. He died in Los Angeles in 2011.
+timeline:
+- date: "1943"
+  text: "The Ox-Bow Incident"
+- date: "1952"
+  text: "High Noon"
+- date: "1954"
+  text: "December Bride (to 1959)"
+- date: "1967"
+  text: "Dragnet (to 1970)"
+- date: "1972-01-12"
+  text: "\"The Late Mr. Peddington\" on Night Gallery"
+- date: "1975"
+  text: "Joins M*A*S*H as Colonel Potter (to 1983)"
+- date: "1980"
+  text: "Emmy for M*A*S*H"
+- date: "1988-09-24"
+  text: "\"The Curious Case of Edgar Witherspoon\" airs"
+- date: "2011-12-07"
+  text: "Dies in Los Angeles"
 sources:
 - title: The Twilight Zone (1985) - Episode List (TVmaze)
   url: https://www.tvmaze.com/shows/3289/the-twilight-zone/episodes
-last_verified: '2026-11-19'
+- title: "Harry Morgan"
+  url: https://en.wikipedia.org/wiki/Harry_Morgan
+  publisher: "Wikipedia"
+  note: "Birth name, films, television, Emmy, directing, Twilight Zone role. Night Gallery from our record."
+last_verified: '2026-12-11'

@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-11 — Fuller people pages, batch 6
+
+Visitors can now:
+- Read a full biography and a dated timeline on 15 more people pages, guest stars from all four series: Eddie Albert, Jason Alexander, Richard Basehart, Jack Carson, Jackie Cooper, Colleen Dewhurst, James Doohan, Sterling Holloway, Dean Jagger, Robert Keith, Piper Laurie, Patrick Macnee, Harry Morgan, Janice Rule, Steven Yeun.
+  Every fact is in a source listed on the page, read 2026-12-11.
+
+Known not to work yet:
+- 1,557 of the 1,838 people pages are still under 80 words.
+
 ## 2026-12-11 — Fuller people pages, batch 5
 
 Visitors can now:

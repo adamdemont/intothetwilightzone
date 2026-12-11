@@ -6,15 +6,38 @@ born: '1905-01-14'
 died: '1992-11-22'
 born_place: "Cedartown, Georgia"
 died_place: "Los Angeles, California"
-bio: >-
-  Sterling Holloway played the television repairman whose set begins showing a bickering couple their own past and
-  future in "What's in the Box" (1964). His reedy, unmistakable voice made him one of Disney's most important voice
-  actors: the adult Flower in Bambi, the Cheshire Cat in Alice in Wonderland, Kaa in The Jungle Book, and the original
-  Winnie the Pooh.
 relevance: core
 ids:
   wikidata: Q725507
   imdb: nm0001359
+bio: >-
+  Sterling Holloway, born in Cedartown, Georgia, appeared in Rodgers and Hart's revue the Garrick Gaieties in
+  the mid-1920s. He enlisted in the Army in 1942, at 37, and worked in Special Services, and in 1945 played a
+  medic in A Walk in the Sun. For Disney he voiced Mr. Stork in Dumbo (1941), the Cheshire Cat in Alice in
+  Wonderland (1951), Winnie the Pooh from 1966 to 1977, Kaa in The Jungle Book (1967) and Roquefort in The
+  Aristocats (1970). In 1991 he was the first person named a Disney Legend for voice work. He played Waldo
+  Binny on The Life of Riley (1953 to 1956), and on The Twilight Zone he was the television repairman in
+  "What's in the Box" (1964), whose repair job leaves a cab driver's set showing scenes from his own life. He
+  died in Los Angeles in 1992.
+timeline:
+- date: "1941"
+  text: "Voices Mr. Stork in Dumbo"
+- date: "1942"
+  text: "Enlists in the Army"
+- date: "1951"
+  text: "Voices the Cheshire Cat in Alice in Wonderland"
+- date: "1953"
+  text: "The Life of Riley (to 1956)"
+- date: "1964-03-13"
+  text: "\"What's in the Box\" airs, with Holloway as the TV repairman"
+- date: "1966"
+  text: "First voices Winnie the Pooh"
+- date: "1967"
+  text: "Voices Kaa in The Jungle Book"
+- date: "1991"
+  text: "Named a Disney Legend"
+- date: "1992-11-22"
+  text: "Dies in Los Angeles"
 sources:
 - title: Sterling Holloway - Wikipedia
   url: https://en.wikipedia.org/wiki/Sterling_Holloway
@@ -25,7 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1905-01-04 to 1905-01-14: Wikidata and the Wikipedia article (revision 1385346521) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/voice-actors

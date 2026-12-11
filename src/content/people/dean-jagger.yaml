@@ -5,14 +5,36 @@ born: '1903-11-07'
 died: '1991-02-05'
 born_place: "Columbus Grove, Ohio"
 died_place: "Santa Monica, California"
-bio: >-
-  Dean Jagger played Ed Lindsay, an aging bachelor whose old radio picks up programs from his youth and offers him
-  a second chance at love, in Charles Beaumont's "Static" (1961). He won the Academy Award for Twelve O'Clock High
-  (1949) and appeared in White Christmas and Elmer Gantry.
 relevance: core
 ids:
   wikidata: Q471309
   imdb: nm0415591
+bio: >-
+  Dean Jagger was born in Ohio, in Columbus Grove or Lima according to different sources. He played the title
+  role in Brigham Young (1940) and won the Academy Award for Best Supporting Actor as Major Stovall in Twelve
+  O'Clock High (1949). His later films include White Christmas (1954), as Major General Waverly, Bad Day at
+  Black Rock (1955) and Elmer Gantry (1960). On The Twilight Zone he played Ed Lindsay in Charles Beaumont's
+  "Static" (1961), a grouchy boarding-house bachelor who hates television and digs out his old radio, which
+  begins playing programs from decades earlier that only he can hear. He played the principal Albert Vane in
+  Mr. Novak (1963 to 1965), earning two Emmy nominations, and won a Daytime Emmy in 1980 for This Is the Life.
+  He died in Santa Monica in 1991.
+timeline:
+- date: "1940"
+  text: "Brigham Young"
+- date: "1950"
+  text: "Academy Award for Twelve O'Clock High (1949)"
+- date: "1954"
+  text: "White Christmas"
+- date: "1955"
+  text: "Bad Day at Black Rock"
+- date: "1961-03-10"
+  text: "\"Static\" airs, with Jagger as Ed Lindsay"
+- date: "1963"
+  text: "Mr. Novak (to 1965)"
+- date: "1980"
+  text: "Daytime Emmy for This Is the Life"
+- date: "1991-02-05"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Dean Jagger - Wikipedia
   url: https://en.wikipedia.org/wiki/Dean_Jagger
@@ -23,6 +45,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

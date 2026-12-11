@@ -7,13 +7,37 @@ tz_credits:
   role: A. Traveler
   ref: 2019/a-traveler
 born: '1983-12-21'
+born_place: "Seoul, South Korea"
 bio: >-
-  Korean-American actor Steven Yeun became famous as Glenn on The Walking Dead, earned an Oscar nomination
-  for Minari and won an Emmy for Beef. In "A Traveler" he plays a mysterious, charming stranger who appears
-  in an Alaskan police station's holding cell on Christmas Eve.
+  Steven Yeun was born Sang-yeop Yeun in Seoul. He performed with the Second City in Chicago before moving to
+  Los Angeles in 2009, and played Glenn Rhee on The Walking Dead from 2010 to 2016. On Jordan Peele's 2019
+  Twilight Zone he played the title role in "A Traveler" (2019), a charming stranger calling himself an
+  extreme tourist who turns up inside a locked holding cell at a remote Alaskan police station on Christmas
+  Eve. He played Ben in Lee Chang-dong's Burning (2018); his role in Minari (2020) made him the first East
+  Asian American nominated for the Academy Award for Best Actor; he played Jupe in Peele's Nope (2022); and he
+  won a Primetime Emmy as Danny Cho in Beef (2023).
+timeline:
+- date: "2009"
+  text: "Moves to Los Angeles after the Second City"
+- date: "2010"
+  text: "The Walking Dead (to 2016)"
+- date: "2018"
+  text: "Burning"
+- date: "2019-04-18"
+  text: "\"A Traveler\" is released, with Yeun in the title role"
+- date: "2020"
+  text: "Minari; Academy Award nomination"
+- date: "2022"
+  text: "Nope"
+- date: "2023"
+  text: "Beef; Primetime Emmy"
 sources:
 - title: A Traveler - The Twilight Zone 1x04 (TVmaze)
   url: https://www.tvmaze.com/episodes/1619962/the-twilight-zone-1x04-a-traveler
 - title: Steven Yeun - TVmaze
   url: https://www.tvmaze.com/people/10258/steven-yeun
-last_verified: '2026-11-19'
+- title: "Steven Yeun"
+  url: https://en.wikipedia.org/wiki/Steven_Yeun
+  publisher: "Wikipedia"
+  note: "Career facts only (living person)."
+last_verified: '2026-12-11'

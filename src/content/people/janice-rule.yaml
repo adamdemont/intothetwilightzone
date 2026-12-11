@@ -5,14 +5,34 @@ born: '1931-08-15'
 died: '2003-10-17'
 born_place: "Norwood, Ohio"
 died_place: "New York City, New York"
-bio: >-
-  Janice Rule starred as the schoolteacher Helen Foley, visited by a solemn little girl who is her own younger self,
-  in "Nightmare as a Child" (1960); Rod Serling named the character after his own beloved high-school teacher. Rule
-  appeared in The Chase, The Swimmer and Robert Altman's 3 Women, and in later life became a practicing psychoanalyst.
 relevance: core
 ids:
   wikidata: Q943642
   imdb: nm0750023
+bio: >-
+  Janice Rule, born Mary Janice Rule in Norwood, Ohio, played Madge Owens in the original 1953 Broadway
+  production of William Inge's Picnic. On The Twilight Zone she played the schoolteacher Helen Foley in Rod
+  Serling's "Nightmare as a Child" (1960), who finds a serious little girl waiting in her apartment building
+  who seems to know her strangely well, on the same day a man from her past appears. Her films include Bell,
+  Book and Candle (1958), as the fiancée who loses James Stewart's character to Kim Novak's witch, The Chase
+  (1966) and Robert Altman's 3 Women (1977). She began training in psychoanalysis in 1973, earned a doctorate
+  from the Southern California Psychoanalytic Institute in 1983, and practiced psychotherapy in New York and
+  Los Angeles, often with actors, acting only occasionally afterward. She died in New York City in 2003.
+timeline:
+- date: "1953"
+  text: "Madge Owens in Picnic on Broadway"
+- date: "1958"
+  text: "Bell, Book and Candle"
+- date: "1960-04-29"
+  text: "\"Nightmare as a Child\" airs, with Rule as Helen Foley"
+- date: "1966"
+  text: "The Chase"
+- date: "1977"
+  text: "3 Women"
+- date: "1983"
+  text: "Doctorate in psychoanalysis"
+- date: "2003-10-17"
+  text: "Dies in New York City"
 sources:
 - title: Janice Rule - Wikipedia
   url: https://en.wikipedia.org/wiki/Janice_Rule
@@ -23,6 +43,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
