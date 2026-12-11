@@ -7,13 +7,41 @@ tz_credits:
   role: Peter
   ref: 1985/dealers-choice
 born: '1937-06-01'
+born_place: "Memphis, Tennessee"
 bio: >-
-  Morgan Freeman spent years on stage and on The Electric Company before late-blooming film stardom brought
-  five Oscar nominations and a win for Million Dollar Baby. Shortly before his breakthrough he played
-  one of four friends whose weekly poker game is joined by the Devil in the 1985 segment "Dealer's Choice".
+  Morgan Freeman was born in Memphis, Tennessee, and served in the Air Force from 1955 to 1959 as a radar
+  repairman. He made his Broadway debut in the 1968 all-Black company of Hello, Dolly!, starred on the PBS
+  children's series The Electric Company from 1971 to 1975, and won an Obie as Hoke Colburn in the stage play
+  Driving Miss Daisy. On the 1985 Twilight Zone he was one of the friends at a regular poker night in
+  "Dealer's Choice" (1985), written by Donald Todd and directed by Wes Craven, whose players come to suspect
+  that the affable newcomer at the table is the Devil. His film career followed: Oscar nominations for Street
+  Smart (1987), Driving Miss Daisy (1989), The Shawshank Redemption (1994) and Invictus (2009), roles in Glory
+  (1989) and Seven (1995), and the Academy Award for Best Supporting Actor for Million Dollar Baby (2004).
+  With Lori McCreary he founded Revelations Entertainment.
+timeline:
+- date: "1955"
+  text: "Air Force service (to 1959)"
+- date: "1968"
+  text: "Broadway debut in Hello, Dolly!"
+- date: "1971"
+  text: "The Electric Company (to 1975)"
+- date: "1985-11-15"
+  text: "\"Dealer's Choice\" airs"
+- date: "1987"
+  text: "Street Smart; first Academy Award nomination"
+- date: "1989"
+  text: "Driving Miss Daisy and Glory"
+- date: "1994"
+  text: "The Shawshank Redemption"
+- date: "2005"
+  text: "Academy Award for Million Dollar Baby (2004)"
 sources:
 - title: Dealer's Choice - The Twilight Zone 1x20 (TVmaze)
   url: https://www.tvmaze.com/episodes/220646/the-twilight-zone-1x20-dealers-choice
 - title: Morgan Freeman's Role In The Twilight Zone You May Have Forgotten About - /Film
   url: https://www.slashfilm.com/1503404/morgan-freeman-forgotten-the-twilight-zone-role
-last_verified: '2026-11-19'
+- title: "Morgan Freeman"
+  url: https://en.wikipedia.org/wiki/Morgan_Freeman
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). The Twilight Zone episode is from our episode record; Wikipedia does not mention it."
+last_verified: '2026-12-11'

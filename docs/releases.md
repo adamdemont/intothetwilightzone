@@ -3,17 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
-## 2026-12-11 — Fuller people pages, batch 5, and tidier action buttons
+## 2026-12-11 — Fuller people pages, batch 5
 
 Visitors can now:
-- Read a full biography and a dated timeline on 29 more people pages, mostly the original series' directors and
-  guest actors: James Best, Abner Biberman, Neville Brand, Patricia Breslin, Robert Butler, Wally Cox, Ivan Dixon, John Fiedler, Thomas Gomez, James Gregory, John Larch, Richard Long, Joe Mantell, Paul Mazursky, John McGiver, Peter Medak, Martin Milner, Joseph M. Newman, Jeanette Nolan, J. Pat O'Malley, Simon Oakland, Susan Oliver, Barney Phillips, John Rich, Stuart Rosenberg, Vladimir Sokoloff, Robert Stevens, Jesse White, Estelle Winwood. Every fact is in a source listed on the page, read 2026-12-11.
+- Read a full biography and a dated timeline on 43 more people pages, mostly the original series' directors
+  and guest stars: Dana Andrews, James Best, Abner Biberman, Neville Brand, Patricia Breslin, Robert Butler, Lee Van Cleef, Wally Cox, William Demarest, Ivan Dixon, John Fiedler, Morgan Freeman, William Friedkin, Thomas Gomez, James Gregory, Cedric Hardwicke, Danny Kaye, John Larch, Janet Leigh, Richard Long, Joe Mantell, Paul Mazursky, John McGiver, Peter Medak, Martin Milner, Helen Mirren, Joseph M. Newman, Jeanette Nolan, J. Pat O'Malley, Simon Oakland, Susan Oliver, Barney Phillips, Donald Pleasence, Sydney Pollack, John Rich, Stuart Rosenberg, Vladimir Sokoloff, Robert Stevens, Franchot Tone, Dennis Weaver, Jesse White, Estelle Winwood, Gig Young. Every fact is in a source listed on the page, read 2026-12-11.
 - See Kim Hunter's Night Gallery role on her page, and timelines on eight earlier pages in date order.
-- See the Favorite and Later buttons line up under a record's title while the thumbs-up counts load, on phones and
-  on wide screens, instead of sitting behind an empty gap.
 
 Known not to work yet:
-- About 280 original-series cast and crew pages are still short.
+- About 270 original-series cast and crew pages are still short.
+- On record pages, while the thumbs-up counts load, Favorite and Later sit after an empty space; moving that space
+  made the page jump on load, so it stays for now.
 ## 2026-12-11 — Fuller people pages, batch 4
 
 Visitors can now:

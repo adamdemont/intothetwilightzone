@@ -5,15 +5,43 @@ born_place: "Joplin, Missouri"
 died_place: "Ridgway, Colorado"
 roles:
 - actor
-bio: >-
-  Dennis Weaver starred in "Shadow Play" (1961) as Adam Grant, a condemned man who insists his death sentence is
-  a recurring nightmare and that everyone around him exists only in his dream. Ten years later he played the hunted
-  motorist in Duel, Steven Spielberg's TV film of Richard Matheson's script. He won an Emmy as Chester on Gunsmoke
-  and later starred as McCloud.
 relevance: core
 ids:
   wikidata: Q365550
   imdb: nm0915840
+bio: >-
+  Dennis Weaver, born in Joplin, Missouri, finished sixth in the 1948 U.S. Olympic decathlon trials before
+  acting. He played Chester Goode, Marshal Matt Dillon's deputy, in 290 episodes of Gunsmoke (1955 to 1964),
+  winning a 1959 Emmy, and the night manager of the Mirador Motel in Orson Welles's Touch of Evil (1958). On
+  The Twilight Zone he played Adam Grant in Charles Beaumont's "Shadow Play" (1961), a condemned man who
+  insists that his trial and execution are a recurring nightmare and that everyone around him exists only in
+  his dream. Steven Spielberg cast him, on the strength of Touch of Evil, as the driver David Mann in the
+  television film Duel (1971). He starred in Gentle Ben (1967 to 1969) and as Sam McCloud in McCloud (from
+  1970), and was president of the Screen Actors Guild from 1973 to 1975. Later he lived in an Earthship home
+  in Ridgway, Colorado, and founded the Institute of Ecolonomics (1993). He died in Ridgway in 2006.
+timeline:
+- date: "1948"
+  text: "Sixth in the U.S. Olympic decathlon trials"
+- date: "1955"
+  text: "Gunsmoke begins (Weaver to 1964)"
+- date: "1958"
+  text: "Touch of Evil"
+- date: "1959"
+  text: "Emmy for Gunsmoke"
+- date: "1961-05-05"
+  text: "\"Shadow Play\" airs, with Weaver as Adam Grant"
+- date: "1967"
+  text: "Gentle Ben (to 1969)"
+- date: "1970"
+  text: "McCloud begins"
+- date: "1971"
+  text: "Duel"
+- date: "1973"
+  text: "President of the Screen Actors Guild (to 1975)"
+- date: "1993"
+  text: "Founds the Institute of Ecolonomics"
+- date: "2006-02-24"
+  text: "Dies in Ridgway, Colorado"
 sources:
 - title: Dennis Weaver - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Weaver
@@ -24,6 +52,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

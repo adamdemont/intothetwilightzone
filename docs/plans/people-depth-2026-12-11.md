@@ -40,8 +40,6 @@ Off limits: accounts, DNS, hosting, sign-in providers, Ko-fi, anything that cost
 - Claims on the old short bios that the fetched source did not support were left out, not kept; each is a row in
   the workbook so a source can be found later.
 - Episode titles, air dates and plot summaries come from our own episode records, which carry their own sources.
-- Record pages: the space held for the thumbs-up counts now sits after Favorite and Later instead of before them
-  (public/site.css), so the buttons line up with the title while the counts load.
 
 ## Waiting on Adam
 
@@ -51,4 +49,7 @@ Off limits: accounts, DNS, hosting, sign-in providers, Ko-fi, anything that cost
 
 - Philip DeGuere has no Wikipedia article; his page needs an obituary as its source.
 - George T. Clemens, Bert Granet and Herbert Hirschman stay short for want of sources.
-- About 280 original-series cast and crew pages and about 1,000 other people pages are still under 80 words.
+- Record pages: while the thumbs-up counts load, Favorite and Later sit after an empty space held for the counts.
+  Moving the space to the end of the row failed the layout-shift check (0.11 and 0.14 on two pages), so it was
+  left as it was.
+- About 270 original-series cast and crew pages and about 1,000 other people pages are still under 80 words.

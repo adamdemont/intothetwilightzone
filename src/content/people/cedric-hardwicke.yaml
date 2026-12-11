@@ -1,18 +1,40 @@
 name: Cedric Hardwicke
 born: '1893-02-19'
 died: '1964-08-06'
-born_place: "Worcestershire, United Kingdom"
 died_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Sir Cedric Hardwicke played the cranky inventor Simon Polk, tormenting his niece from beyond the grave through
-  a robot, in "Uncle Simon" (1963), one of his last roles. A knighted English stage actor, he appeared in The Hunchback
-  of Notre Dame (1939), Suspicion and The Ten Commandments.
 relevance: core
 ids:
   wikidata: Q527735
   imdb: nm0362567
+born_place: "Lye, Worcestershire, England"
+bio: >-
+  Cedric Hardwicke, born in Lye, near Stourbridge in Worcestershire, trained at the Royal Academy of Dramatic
+  Art and served with the London Scottish from 1914 to 1921, as an officer in the Judge Advocate's branch in
+  France. He acted in Bernard Shaw's Caesar and Cleopatra, Pygmalion, The Apple Cart, Candida, Too True to Be
+  Good and Don Juan in Hell, and was knighted in 1934. In films he played the Bishop in Les Misérables (1935),
+  Frollo in The Hunchback of Notre Dame (1939), General McLaidlaw in Suspicion (1941) and the Pharaoh Sethi in
+  The Ten Commandments (1956). On The Twilight Zone he played the title role in Rod Serling's "Uncle Simon"
+  (1963), the cruel, domineering inventor whose niece has spent twenty-five years caring for him in hopes of
+  inheriting his fortune. He died in New York City in 1964.
+timeline:
+- date: "1914"
+  text: "Joins the London Scottish (serves to 1921)"
+- date: "1934"
+  text: "Knighted"
+- date: "1935"
+  text: "Les Misérables"
+- date: "1939"
+  text: "Frollo in The Hunchback of Notre Dame"
+- date: "1941"
+  text: "Suspicion"
+- date: "1956"
+  text: "Sethi in The Ten Commandments"
+- date: "1963-11-15"
+  text: "\"Uncle Simon\" airs"
+- date: "1964-08-06"
+  text: "Dies in New York City"
 sources:
 - title: Cedric Hardwicke - Wikipedia
   url: https://en.wikipedia.org/wiki/Cedric_Hardwicke
@@ -21,6 +43,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

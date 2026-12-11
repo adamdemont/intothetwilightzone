@@ -10,13 +10,35 @@ born: '1935-08-29'
 died: '2023-08-07'
 born_place: "Chicago, Illinois"
 died_place: "Bel Air, California"
-bio: >-
-  Oscar-winning director William Friedkin directed one segment of the 1985 revival, Nightcrawlers, a tense
-  story of a Vietnam veteran in a roadside diner whose memories take physical shape. It was a rare television
-  assignment for the director of The French Connection and The Exorcist.
 ids:
   wikidata: Q51582
   imdb: nm0001243
+bio: >-
+  William Friedkin, born in Chicago, began with documentaries; The People vs. Paul Crump (1962) won an award
+  at the San Francisco International Film Festival and helped commute Crump's death sentence. He directed the
+  Alfred Hitchcock Hour episode "Off Season" (1965), then The French Connection (1971), which won five Academy
+  Awards including Best Picture and Best Director, and The Exorcist (1973), nominated for ten. Later films
+  include Sorcerer (1977), To Live and Die in L.A. (1985), Bug (2006) and Killer Joe (2011). For the 1985
+  Twilight Zone he directed "Nightcrawlers" (1985), from Philip DeGuere's script, in which a jittery Vietnam
+  veteran warns the people in a roadside diner that something born of his war is following him. He died at his
+  home in Bel Air, Los Angeles, in 2023.
+timeline:
+- date: "1962"
+  text: "The People vs. Paul Crump"
+- date: "1965"
+  text: "Directs \"Off Season\" for The Alfred Hitchcock Hour"
+- date: "1971"
+  text: "The French Connection; Academy Award for Best Director"
+- date: "1973"
+  text: "The Exorcist"
+- date: "1977"
+  text: "Sorcerer"
+- date: "1985"
+  text: "To Live and Die in L.A."
+- date: "1985-10-18"
+  text: "\"Nightcrawlers\" airs"
+- date: "2023-08-07"
+  text: "Dies in Los Angeles"
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -26,4 +48,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q51582
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1919-10-05'
 died: '1995-02-02'
-born_place: "Worksop, United Kingdom"
 died_place: "Saint-Paul-de-Vence, France"
-bio: >-
-  Donald Pleasence starred as Professor Ellis Fowler, an elderly boarding-school teacher forced into retirement
-  who is visited on Christmas Eve by the ghosts of former students, in "The Changing of the Guard" (1962). The English
-  actor played the forger Colin Blythe in The Great Escape, the Bond villain Blofeld in You Only Live Twice, and
-  Dr. Sam Loomis in John Carpenter's Halloween and its sequels.
 relevance: core
 ids:
   wikidata: Q314914
   imdb: nm0000587
+born_place: "Worksop, Nottinghamshire, England"
+bio: >-
+  Donald Pleasence, born in Worksop, Nottinghamshire, served in the Royal Air Force from 1940 to 1946 as a
+  wireless operator with Bomber Command; his Lancaster was shot down over France in August 1944 and he was
+  held at Stalag Luft I. He played the tramp in Harold Pinter's The Caretaker in 1960, earning a Tony
+  nomination on Broadway, and in films was Colin Blythe, the forger, in The Great Escape (1963), Dr. Michaels
+  in Fantastic Voyage (1966), Blofeld in You Only Live Twice (1967), SEN 5241 in THX 1138 (1971) and Dr. Sam
+  Loomis in Halloween (1978). On The Twilight Zone he played Professor Ellis Fowler in Rod Serling's "The
+  Changing of the Guard" (1962), an elderly teacher at a New England boys' school who is told just before
+  Christmas that he is being retired. He was made an OBE in 1994 and died at his home in Saint-Paul-de-Vence,
+  France, in 1995.
+timeline:
+- date: "1944"
+  text: "Shot down over France; held at Stalag Luft I"
+- date: "1960"
+  text: "The Caretaker"
+- date: "1962-06-01"
+  text: "\"The Changing of the Guard\" airs, with Pleasence as Professor Fowler"
+- date: "1963"
+  text: "The Great Escape"
+- date: "1967"
+  text: "Blofeld in You Only Live Twice"
+- date: "1978"
+  text: "Dr. Loomis in Halloween"
+- date: "1994"
+  text: "Appointed OBE"
+- date: "1995-02-02"
+  text: "Dies in Saint-Paul-de-Vence, France"
 sources:
 - title: Donald Pleasence - Wikipedia
   url: https://en.wikipedia.org/wiki/Donald_Pleasence
@@ -24,6 +46,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

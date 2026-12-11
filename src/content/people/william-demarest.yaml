@@ -5,14 +5,35 @@ born_place: "Saint Paul, Minnesota"
 died_place: "Palm Springs, California"
 roles:
 - actor
-bio: >-
-  William Demarest starred as Joe Britt, the cab driver whose TV set starts showing his past and his murder, in
-  "What's in the Box" (1964). A veteran of Preston Sturges comedies, he was nominated for an Oscar for The Jolson
-  Story and played Uncle Charley on My Three Sons.
 relevance: core
 ids:
   wikidata: Q1395104
   imdb: nm0218131
+bio: >-
+  William Demarest, born Carl William Demarest in Saint Paul, Minnesota, spent about two decades in
+  vaudeville, first with his older brothers and then with his wife, Estelle Collette, and served in the Army
+  in the First World War. He had an uncredited part in The Jazz Singer (1927) and in Preston Sturges's
+  comedies played Mr. Jonas in Sullivan's Travels (1941), Constable Kockenlocker in The Miracle of Morgan's
+  Creek and Sergeant Heffelfinger in Hail the Conquering Hero (both 1944). He was nominated for the Academy
+  Award for Best Supporting Actor for The Jolson Story (1946). On The Twilight Zone he played the cab driver
+  Joe Britt in Martin M. Goldsmith's "What's in the Box" (1964), a henpecked husband whose television starts
+  showing scenes from his own life, opposite Joan Blondell as his wife. From 1965 to 1972 he was Uncle Charley
+  on My Three Sons, earning an Emmy nomination. He died at home in Palm Springs in 1983.
+timeline:
+- date: "1927"
+  text: "Uncredited part in The Jazz Singer"
+- date: "1941"
+  text: "Sullivan's Travels"
+- date: "1944"
+  text: "The Miracle of Morgan's Creek and Hail the Conquering Hero"
+- date: "1946"
+  text: "The Jolson Story; Academy Award nomination"
+- date: "1964-03-13"
+  text: "\"What's in the Box\" airs, with Demarest as Joe Britt"
+- date: "1965"
+  text: "Joins My Three Sons as Uncle Charley (to 1972)"
+- date: "1983-12-28"
+  text: "Dies in Palm Springs, California"
 sources:
 - title: William Demarest - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Demarest
@@ -21,6 +42,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

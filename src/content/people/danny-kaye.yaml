@@ -8,12 +8,39 @@ tz_credits:
   ref: 1985/paladin-of-the-lost-hour
 born: '1911-01-18'
 died: '1987-03-03'
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 bio: >-
-  Danny Kaye was a beloved comic star of films such as The Secret Life of Walter Mitty and White Christmas
-  and a longtime UNICEF ambassador. In one of his final screen roles he played Gaspar, an elderly man
-  guarding a watch that holds the world's last hour, in Harlan Ellison's "Paladin of the Lost Hour", often
-  cited as a high point of the 1985 revival.
+  Danny Kaye, born David Daniel Kaminsky in Brooklyn, learned his trade as a teenage tummler, or master of
+  ceremonies, in the Borscht Belt resorts of the Catskills. He played Russell Paxton in Lady in the Dark on
+  Broadway (1941), then starred in The Secret Life of Walter Mitty (1947), Hans Christian Andersen (1952),
+  White Christmas (1954) and The Court Jester. His variety series The Danny Kaye Show (1963 to 1967) won four
+  Emmys and a Peabody. In 1954 he became UNICEF's first ambassador-at-large, and the Academy gave him an
+  honorary award in 1955 and the Jean Hersholt Humanitarian Award in 1982. On the 1985 Twilight Zone he played
+  Gaspar, the old man mugged in a cemetery who guards an extraordinary pocket watch, in Harlan Ellison's
+  "Paladin of the Lost Hour" (1985). He died in Los Angeles in 1987.
+timeline:
+- date: "1941"
+  text: "Lady in the Dark on Broadway"
+- date: "1947"
+  text: "The Secret Life of Walter Mitty"
+- date: "1954"
+  text: "White Christmas; becomes UNICEF's first ambassador-at-large"
+- date: "1955"
+  text: "Honorary Academy Award"
+- date: "1963"
+  text: "The Danny Kaye Show (to 1967)"
+- date: "1982"
+  text: "Jean Hersholt Humanitarian Award"
+- date: "1985-11-08"
+  text: "\"Paladin of the Lost Hour\" airs, with Kaye as Gaspar"
+- date: "1987-03-03"
+  text: "Dies in Los Angeles"
 sources:
 - title: Paladin of the Lost Hour - The Twilight Zone 1x17 (TVmaze)
   url: https://www.tvmaze.com/episodes/220643/the-twilight-zone-1x17-paladin-of-the-lost-hour
-last_verified: '2026-11-19'
+- title: "Danny Kaye"
+  url: https://en.wikipedia.org/wiki/Danny_Kaye
+  publisher: "Wikipedia"
+  note: "Birth name, career, UNICEF, awards. Wikipedia names a 1986 Cosby Show episode as his final role. Gaspar from our episode record."
+last_verified: '2026-12-11'
