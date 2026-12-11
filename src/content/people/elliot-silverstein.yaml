@@ -22,16 +22,38 @@ born: '1927-08-03'
 died: '2023-11-24'
 born_place: "Boston, Massachusetts"
 died_place: "Los Angeles, California"
-bio: >-
-  Elliot Silverstein directed four original-series episodes, including The Obsolete Man, with Burgess
-  Meredith as a librarian condemned by a totalitarian state, the Civil War ghost story The Passersby and
-  The Trade-Ins. His feature debut, the comic western Cat Ballou (1965), won Lee Marvin an Oscar, and
-  he went on to direct A Man Called Horse (1970).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Elliot_Silverstein
 ids:
   wikidata: Q289055
   imdb: nm0799033
+bio: >-
+  Elliot Silverstein directed four episodes of the original Twilight Zone: The Obsolete Man (1961), with
+  Burgess Meredith as a librarian condemned by a totalitarian state; The Passersby (1961), set on a road after
+  the Civil War; The Trade-Ins (1962), about an elderly couple tempted by the chance of new young bodies; and
+  Spur of the Moment (1964). Born in Boston, he studied biology at Boston College before switching to drama,
+  and directed early television including Omnibus, Suspicion, Route 66 and Naked City. His first feature, the
+  Western Cat Ballou (1965), won Lee Marvin the Academy Award for Best Actor and brought Silverstein a
+  Directors Guild nomination; his later films include A Man Called Horse (1970) and The Car (1977). He chaired
+  the 1963 Directors Guild committee that won directors the 'Bill of Creative Rights' in 1964, and the guild
+  gave him its Robert B. Aldrich Award (1985) and honorary life membership (1990).
+timeline:
+- date: "1927-08-03"
+  text: "Born in Boston, Massachusetts."
+- date: "1954"
+  text: "Begins directing for Omnibus."
+- date: "1961-06-02"
+  text: "The Obsolete Man airs."
+- date: "1964-02-21"
+  text: "Spur of the Moment, his last Twilight Zone episode, airs."
+- date: "1964"
+  text: "The Directors Guild contract adds the Bill of Creative Rights his committee sought."
+- date: "1965"
+  text: "Directs Cat Ballou."
+- date: "1970"
+  text: "Directs A Man Called Horse."
+- date: "2023-11-24"
+  text: "Dies in Los Angeles, aged 96."
 sources:
 - title: Elliot Silverstein - Wikipedia
   url: https://en.wikipedia.org/wiki/Elliot_Silverstein
@@ -41,4 +63,8 @@ sources:
   url: https://www.wikidata.org/wiki/Q289055
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+- title: "Lee Marvin"
+  url: https://en.wikipedia.org/wiki/Lee_Marvin
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: Marvin's Academy Award for Cat Ballou."
+last_verified: '2026-12-11'

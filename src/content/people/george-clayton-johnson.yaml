@@ -38,17 +38,37 @@ born: '1929-07-10'
 died: '2015-12-25'
 born_place: "Cheyenne, Wyoming"
 died_place: "North Hills, California"
-bio: >-
-  George Clayton Johnson was part of the Beaumont–Matheson circle and contributed some of The Twilight
-  Zone's gentlest and most humane stories, including A Game of Pool, Nothing in the Dark and Kick the
-  Can, the last of which was remade for Twilight Zone: The Movie. He also supplied the stories for The
-  Four of Us Are Dying and Execution. Elsewhere he co-wrote the novel Logan's Run with William F. Nolan,
-  wrote the story behind Ocean's 11, and scripted The Man Trap, the first Star Trek episode ever broadcast.
 links:
   wikipedia: https://en.wikipedia.org/wiki/George_Clayton_Johnson
 ids:
   wikidata: Q325422
   imdb: nm0425138
+bio: >-
+  George Clayton Johnson was part of the Beaumont–Matheson circle and contributed some of The Twilight Zone's
+  gentlest and most humane stories. He wrote the teleplays for A Penny for Your Thoughts (1961), A Game of
+  Pool (1961), Nothing in the Dark (1962) and Kick the Can (1962), the last of which was remade for Twilight
+  Zone: The Movie (1983) with a screenplay he co-wrote, and he supplied the stories for The Four of Us Are
+  Dying and Execution (both 1960) and, as Johnson Smith, Ninety Years Without Slumbering (1963). Born in
+  Cheyenne, Wyoming, he left school in the eighth grade, served briefly in the army as a telegraph operator
+  and draftsman, and drifted across the country working as a draftsman. He wrote the story behind Ocean's 11
+  (1960), later remade in 2001, scripted The Man Trap, the first Star Trek episode ever broadcast, and co-
+  wrote the novel Logan's Run (1967) with William F. Nolan. He died at a veterans' medical center in North
+  Hills, California, on Christmas Day 2015.
+timeline:
+- date: "1929-07-10"
+  text: "Born in Cheyenne, Wyoming."
+- date: "1957"
+  text: "His story for Ocean's 11 is optioned by Peter Lawford."
+- date: "1960"
+  text: "Ocean's 11 is released; The Four of Us Are Dying airs from his story."
+- date: "1961"
+  text: "Writes A Penny for Your Thoughts and A Game of Pool."
+- date: "1962"
+  text: "Writes Nothing in the Dark and Kick the Can."
+- date: "1967"
+  text: "Publishes Logan's Run, with William F. Nolan."
+- date: "2015-12-25"
+  text: "Dies in North Hills, California, aged 86."
 sources:
 - title: George Clayton Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Clayton_Johnson
@@ -60,7 +80,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q325422
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'George Clayton Johnson interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/george-clayton-johnson

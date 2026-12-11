@@ -18,16 +18,38 @@ born: '1927-03-11'
 died: '1990-04-22'
 born_place: "Brooklyn, New York"
 died_place: "Spokane, Washington"
-bio: >-
-  Albert Salmi was an Actors Studio-trained performer who made his name on Broadway in Bus Stop and became
-  a familiar face in TV Westerns. He appeared in three Twilight Zone episodes, as a time-displaced outlaw
-  in "Execution", a battle-hardened sergeant in "A Quality of Mercy" and the Devil's client Feathersmith
-  in "Of Late I Think of Cliffordville".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Albert_Salmi
 ids:
   wikidata: Q1382927
   imdb: nm0758692
+bio: >-
+  Albert Salmi starred in three original Twilight Zone episodes. In Execution (1960) he is Joe Caswell, a
+  cowboy killer of 1880 who vanishes from the noose and reappears in a 20th-century laboratory; in A Quality
+  of Mercy (1961) he is Sgt. Causarano, in a platoon ordered to storm a cave in the last days of the Pacific
+  war; and in Of Late I Think of Cliffordville (1963) he is William J. Feathersmith, a ruthless, bored tycoon
+  who bargains with the devil to go back to his hometown in 1910 and build his fortune again. Born in
+  Brooklyn, he served in the US Army, studied with Lee Strasberg at the Actors Studio and starred as Bo Decker
+  in the Broadway production of Bus Stop (1955). His films include The Brothers Karamazov (1958) and The
+  Unforgiven (1960), and he played Yadkin in Daniel Boone (1964 to 1965) among many television Westerns. He
+  died in Spokane, Washington, in 1990.
+timeline:
+- date: "1927-03-11"
+  text: "Born in Brooklyn, New York."
+- date: "1955"
+  text: "Stars as Bo Decker in Bus Stop on Broadway."
+- date: "1958"
+  text: "Plays Smerdjakov in The Brothers Karamazov."
+- date: "1960-04-01"
+  text: "Execution airs."
+- date: "1961-12-29"
+  text: "A Quality of Mercy airs."
+- date: "1963-04-11"
+  text: "Of Late I Think of Cliffordville airs."
+- date: "1964"
+  text: "Plays Yadkin in Daniel Boone."
+- date: "1990-04-22"
+  text: "Dies in Spokane, Washington, aged 63."
 sources:
 - title: Albert Salmi - Wikipedia
   url: https://en.wikipedia.org/wiki/Albert_Salmi
@@ -35,4 +57,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1382927
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

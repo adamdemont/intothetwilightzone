@@ -66,17 +66,37 @@ born: '1911-06-29'
 died: '1975-12-24'
 born_place: "New York City, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Bernard Herrmann wrote the eerie, little-remembered theme used during The Twilight Zone's first season and composed
-  original scores for episodes including Where Is Everybody?, Walking Distance, The Lonely, Eye of the Beholder,
-  Little Girl Lost and Living Doll; his cues were reused throughout the run from the CBS music library. He was already
-  a celebrated film composer, from Citizen Kane through nine Hitchcock films including Vertigo and Psycho, and his
-  last score was Taxi Driver.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Bernard_Herrmann
 ids:
   wikidata: Q296804
   imdb: nm0002136
+bio: >-
+  Bernard Herrmann wrote the eerie, little-remembered main and end title theme used during The Twilight Zone's
+  first season (1959 to 1960) and composed original scores for episodes including Where Is Everybody? (the
+  first episode), Walking Distance, The Lonely, Eye of the Beholder, Little Girl Lost and Living Doll; his
+  cues were reused throughout the run from the CBS music library. Born Maximillian Herman in New York City, he
+  studied at New York University and Juilliard and became chief conductor of the CBS Symphony Orchestra,
+  writing and conducting music for Orson Welles's Mercury Theatre on the Air, including the 1938 War of the
+  Worlds broadcast. His first film score was Citizen Kane (1941), and the same year he won the Academy Award
+  for The Devil and Daniel Webster. He scored The Day the Earth Stood Still (1951) and nine Hitchcock films
+  including Vertigo, North by Northwest and Psycho, and his last score, Taxi Driver, was recorded shortly
+  before his death on Christmas Eve 1975 and won a BAFTA.
+timeline:
+- date: "1911-06-29"
+  text: "Born Maximillian Herman in New York City."
+- date: "1938-10-30"
+  text: "Conducts the music for the Mercury Theatre's War of the Worlds broadcast."
+- date: "1941"
+  text: "Scores Citizen Kane; wins the Academy Award for The Devil and Daniel Webster."
+- date: "1958"
+  text: "Scores Vertigo."
+- date: "1959-10-02"
+  text: "Where Is Everybody?, with his score and first-season theme, opens The Twilight Zone."
+- date: "1960"
+  text: "Scores Psycho."
+- date: "1975-12-24"
+  text: "Dies in Los Angeles, aged 64, shortly after recording Taxi Driver."
 sources:
 - title: Bernard Herrmann - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_Herrmann
@@ -99,7 +119,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q296804
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: medium
 media:

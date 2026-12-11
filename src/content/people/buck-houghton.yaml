@@ -8,17 +8,38 @@ tz_credits:
 born: '1915-05-04'
 died: '1999-05-14'
 born_place: "Denver, Colorado"
-bio: >-
-  Buck Houghton produced the first three seasons of The Twilight Zone, the half-hour years that established
-  the show's look and tone, and is widely credited as Serling's indispensable partner in running the production
-  day to day. A studio veteran who had worked under David O. Selznick and at Paramount, MGM and RKO, he
-  left when CBS moved the series to an hour-long format for its fourth season. He later produced The Richard
-  Boone Show and wrote the guide What a Producer Does (1992).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Buck_Houghton
 ids:
   wikidata: Q2927449
   imdb: nm0396443
+bio: >-
+  Buck Houghton produced the first three seasons of The Twilight Zone, the half-hour years that established
+  the show's look and tone, and is widely credited as Serling's indispensable partner in running the
+  production day to day. CBS executive Bill Self hired him to produce the first 39 episodes, and he stayed
+  until the network moved the series to an hour-long format for its fourth season. Born in Denver and raised
+  in Los Angeles, he studied economics and English at UCLA, then worked as a reader and story editor for David
+  O. Selznick, in casting and budgets at Paramount, on Office of War Information films during World War II,
+  and as a story editor at MGM and an assistant at RKO. Early television brought China Smith, Meet McGraw,
+  Yancy Derringer and Man with a Camera. After the Zone he produced The Richard Boone Show (1963 to 1964),
+  made with Clifford Odets and nominated for the Emmy for outstanding dramatic series, and later The High
+  Chaparral, Harry O and Hawaii Five-O, and the Zoetrope film The Escape Artist. He set down what he learned
+  in What a Producer Does (1992).
+timeline:
+- date: "1915-05-04"
+  text: "Born Archible Ernest Houghton in Denver, Colorado."
+- date: "1933"
+  text: "Graduates from Los Angeles High School; goes on to UCLA."
+- date: "1959"
+  text: "Hired by CBS to produce The Twilight Zone."
+- date: "1962"
+  text: "Leaves the series when CBS orders an hour-long fourth season."
+- date: "1963"
+  text: "Produces The Richard Boone Show (Emmy nomination 1964)."
+- date: "1992"
+  text: "Publishes What a Producer Does."
+- date: "1999-05-14"
+  text: "Dies in Los Angeles, aged 84."
 sources:
 - title: Buck Houghton - Wikipedia
   url: https://en.wikipedia.org/wiki/Buck_Houghton
@@ -26,7 +47,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q2927449
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Buck Houghton: mentions and clips, The Interviews'
   url: https://interviews.televisionacademy.com/people/buck-houghton

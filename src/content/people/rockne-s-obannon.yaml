@@ -35,14 +35,31 @@ tz_credits:
   ref: 1985/the-storyteller
 born: '1955'
 born_place: "Los Angeles, California"
-bio: >-
-  Rockne S. O'Bannon made his first professional sale to the 1985 revival with Wordplay, a story of a
-  man whose language suddenly stops making sense, and went on to write segments including The Shadow Man,
-  Personal Demons and remakes of Night of the Meek and The After Hours. He later created or co-created
-  Alien Nation on TV, seaQuest DSV and Farscape.
 ids:
   wikidata: Q712864
   imdb: nm0639328
+bio: >-
+  Rockne S. O'Bannon broke into television by selling spec scripts in 1985 to NBC's Amazing Stories and to the
+  CBS revival of The Twilight Zone, whose producers then hired him as story editor (1985 to 1986, 18 episodes)
+  and story consultant (1986 to 1987). His first original episode was Wordplay (1985), with Robert Klein as a
+  man whose language suddenly stops making sense, and Wikipedia credits him with more original episodes of the
+  revival than any other writer. His other episodes include The Shadow Man, The Misfortune Cookie, A Matter of
+  Minutes, Personal Demons, The Storyteller, which was nominated for a Writers Guild award, and new versions
+  of Night of the Meek and The After Hours. Born in Los Angeles, he went on to write the 1988 film Alien
+  Nation and to create seaQuest DSV (1993 to 1996), Farscape (1999 to 2003) and Defiance (2013 to 2015).
+timeline:
+- date: "1985"
+  text: "Sells spec scripts to Amazing Stories and The Twilight Zone; hired as story editor."
+- date: "1985-10-04"
+  text: "Wordplay, his first original episode, airs."
+- date: "1986-10-11"
+  text: "The Storyteller airs; it is nominated for a Writers Guild award."
+- date: "1988"
+  text: "Writes the film Alien Nation."
+- date: "1993"
+  text: "Creates seaQuest DSV."
+- date: "1999"
+  text: "Creates Farscape."
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -52,4 +69,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q712864
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

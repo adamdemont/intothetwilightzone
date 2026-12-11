@@ -5,15 +5,29 @@ born: '1928-07-13'
 died: '1978-06-29'
 born_place: "Waterbury, Connecticut"
 died_place: "Scottsdale, Arizona"
-bio: >-
-  Bob Crane, then a popular Los Angeles radio host, appeared in "Static" (1961), the story of an old radio that
-  plays broadcasts from the past, and later played Ralph Ashton in Night Gallery's comic ghost story "House – with
-  Ghost" (1971). He starred as Colonel Robert Hogan in Hogan's Heroes; his unsolved 1978 murder was dramatized in
-  Auto Focus.
 relevance: core
 ids:
   wikidata: Q138053
   imdb: nm0186314
+bio: >-
+  Bob Crane made an uncredited appearance as a disc jockey in Static (1961), from the original Twilight Zone's
+  second season: a grouchy bachelor in a boarding house digs his old radio out of the basement, and it begins
+  playing programs from decades earlier that only he can hear. Born Robert Edward Crane in Waterbury,
+  Connecticut, he started at WICC in Bridgeport and in 1956 was hired by CBS Radio to host the morning show at
+  KNX. He moved into acting as Dr. Dave Kelsey on The Donna Reed Show, then starred as Col. Robert Hogan in
+  Hogan's Heroes on CBS (1965 to 1971), earning Emmy nominations in 1966 and 1967. He died in Scottsdale,
+  Arizona, in 1978, in a homicide that remains officially unsolved.
+timeline:
+- date: "1928-07-13"
+  text: "Born Robert Edward Crane in Waterbury, Connecticut."
+- date: "1956"
+  text: "Hired by CBS Radio to host the morning show at KNX in Los Angeles."
+- date: "1961-03-10"
+  text: "Static airs, with him uncredited as a disc jockey."
+- date: "1965"
+  text: "Hogan's Heroes begins on CBS (to 1971)."
+- date: "1978-06-29"
+  text: "Dies in Scottsdale, Arizona, aged 49."
 sources:
 - title: Bob Crane - Wikipedia
   url: https://en.wikipedia.org/wiki/Bob_Crane
@@ -26,6 +40,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

@@ -44,20 +44,45 @@ tz_credits:
 born: '1926-02-20'
 died: '2013-06-23'
 born_place: "Allendale, New Jersey"
-died_place: "Los Angeles, California"
-bio: >-
-  Richard Matheson wrote 16 episodes of the original Twilight Zone, among them Nightmare at 20,000 Feet,
-  Steel, Little Girl Lost and The Invaders, and he wrote or co-wrote the screenplays for the Kick the
-  Can, It's a Good Life and Nightmare at 20,000 Feet segments of Twilight Zone: The Movie. He later expanded
-  a Serling outline into The Theatre for the 1994 TV film Rod Serling's Lost Classics, and his story Button,
-  Button became an episode of the 1985 revival under his pseudonym Logan Swanson. Outside the Zone he
-  was one of the most influential fantasy and horror writers of his century, author of I Am Legend, The
-  Shrinking Man and Hell House and the writer of Spielberg's Duel.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Richard_Matheson
 ids:
   wikidata: Q325130
   imdb: nm0558577
+died_place: "Calabasas, California"
+bio: >-
+  Richard Matheson wrote 16 episodes of the original Twilight Zone between 1959 and 1964, among them The Last
+  Flight, Third from the Sun, Nick of Time, The Invaders, Little Girl Lost, Steel and Nightmare at 20,000
+  Feet, and he wrote or co-wrote the screenplays for the Kick the Can, It's a Good Life and Nightmare at
+  20,000 Feet segments of Twilight Zone: The Movie (1983). He later expanded a Serling outline into The
+  Theatre for the 1994 TV film Rod Serling's Lost Classics, and his story Button, Button became an episode of
+  the 1985 revival under his pseudonym Logan Swanson. Born in Allendale, New Jersey, he served with the army
+  in Europe in World War II, studied journalism at the University of Missouri on the GI Bill and published his
+  first story, Born of Man and Woman, in 1950. His novels include I Am Legend (1954), The Shrinking Man
+  (1956), Hell House (1971), Bid Time Return (1975), filmed as Somewhere in Time, and What Dreams May Come
+  (1978). He wrote Roger Corman's Poe films from House of Usher (1960), Star Trek's The Enemy Within (1966)
+  and Spielberg's Duel (1971), and received the World Fantasy and Bram Stoker lifetime achievement awards.
+timeline:
+- date: "1926-02-20"
+  text: "Born Richard Burton Matheson in Allendale, New Jersey."
+- date: "1949"
+  text: "Graduates from the University of Missouri School of Journalism."
+- date: "1950"
+  text: "Publishes his first story, Born of Man and Woman."
+- date: "1954"
+  text: "Publishes I Am Legend."
+- date: "1960-02-05"
+  text: "The Last Flight, his first Twilight Zone teleplay, airs."
+- date: "1963-10-11"
+  text: "Nightmare at 20,000 Feet airs."
+- date: "1971"
+  text: "Writes Duel for Steven Spielberg."
+- date: "1983"
+  text: "Co-writes three segments of Twilight Zone: The Movie."
+- date: "1984"
+  text: "Receives the World Fantasy Award for Life Achievement."
+- date: "2013-06-23"
+  text: "Dies in Calabasas, California, aged 87."
 sources:
 - title: Richard Matheson - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Matheson
@@ -67,7 +92,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q325130
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Richard Matheson interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/richard-matheson

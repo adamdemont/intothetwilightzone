@@ -25,16 +25,35 @@ tz_credits:
 born: '1917-11-26'
 died: '2012-12-12'
 born_place: "Detroit, Michigan"
-died_place: "Los Angeles, California"
-bio: >-
-  Don Medford directed five original-series episodes, including A Passage for Trumpet, The Man in the
-  Bottle, Deaths-Head Revisited, The Mirror and the hour-long Death Ship. He later directed the celebrated
-  two-part finale of The Fugitive and other dramas and westerns.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Don_Medford
 ids:
   wikidata: Q3035858
   imdb: nm0575546
+died_place: "West Hills, Los Angeles, California"
+bio: >-
+  Don Medford directed five episodes of the original Twilight Zone: A Passage for Trumpet (1960), with Jack
+  Klugman; The Man in the Bottle (1960); The Mirror (1961), with Peter Falk; Deaths-Head Revisited (1961), in
+  which a former SS officer returns to tour the ruins of Dachau; and Death Ship (1963), from Richard
+  Matheson's script, in the hour-long fourth season. Born Donald Muller in Detroit, he directed more than 75
+  series episodes between 1951 and 1989, among them the two-part finale of The Fugitive, 26 episodes of
+  Dynasty and the last episode of The Colbys. His feature films include To Trap a Spy (1964), The Organization
+  (1971) and the violent Western The Hunting Party (1971).
+timeline:
+- date: "1917-11-26"
+  text: "Born Donald Muller in Detroit, Michigan."
+- date: "1951"
+  text: "Begins directing television."
+- date: "1960-05-20"
+  text: "A Passage for Trumpet, his first Twilight Zone episode, airs."
+- date: "1961-11-10"
+  text: "Deaths-Head Revisited airs."
+- date: "1963-02-07"
+  text: "Death Ship airs."
+- date: "1971"
+  text: "Directs The Organization and The Hunting Party."
+- date: "2012-12-12"
+  text: "Dies in West Hills, Los Angeles, aged 95."
 sources:
 - title: Don Medford - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Medford
@@ -44,4 +63,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q3035858
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

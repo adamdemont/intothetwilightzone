@@ -41,18 +41,38 @@ born: '1929-01-02'
 died: '1967-02-21'
 born_place: "Chicago, Illinois"
 died_place: "Woodland Hills, California"
-bio: >-
-  Born Charles Leroy Nutt, Charles Beaumont was a central figure in the circle of Southern California
-  writers who supplied The Twilight Zone with many of its best scripts, receiving credit on about two
-  dozen episodes including The Howling Man, Shadow Play and Number 12 Looks Just Like You. From around
-  1963 a mysterious degenerative brain illness left him unable to work, and friends such as Jerry Sohl
-  and OCee Ritch quietly ghostwrote scripts that went out under his name. He also wrote the films 7 Faces
-  of Dr. Lao and The Masque of the Red Death, and died at just 38.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Charles_Beaumont
 ids:
   wikidata: Q2958511
   imdb: nm0064579
+bio: >-
+  Born Charles Leroy Nutt, Charles Beaumont was a central figure in the circle of Southern California writers
+  who supplied The Twilight Zone with many of its best scripts, receiving credit on about two dozen episodes
+  including Perchance to Dream, A Nice Place to Visit, The Howling Man, Shadow Play, Static, Miniature,
+  Printer's Devil, Living Doll and Number 12 Looks Just Like You. From around 1963 a mysterious degenerative
+  brain illness left him unable to work, and friends such as Jerry Sohl, William F. Nolan and OCee Ritch
+  quietly ghostwrote scripts that went out under his name. Born in Chicago, he had spinal meningitis at 12,
+  left high school a semester short of graduating to join the army, and studied acting on the GI Bill. His
+  story Black Country (1954) was the first short fiction Playboy ever published, and his collections include
+  The Hunger (1957), Yonder (1958) and Night Ride and Other Journeys (1960). He adapted his own novel The
+  Intruder (1959) for the 1962 film and wrote 7 Faces of Dr. Lao and The Masque of the Red Death (both 1964).
+  He died in 1967, aged just 38.
+timeline:
+- date: "1929-01-02"
+  text: "Born Charles Leroy Nutt in Chicago, Illinois."
+- date: "1954-09"
+  text: "Black Country becomes the first short story published in Playboy."
+- date: "1957"
+  text: "Publishes his first collection, The Hunger and Other Stories."
+- date: "1959"
+  text: "Publishes the novel The Intruder; Perchance to Dream airs as his first Twilight Zone episode."
+- date: "1963"
+  text: "Begins to suffer the brain illness that ends his career; friends ghostwrite under his name."
+- date: "1964"
+  text: "7 Faces of Dr. Lao and The Masque of the Red Death are released."
+- date: "1967-02-21"
+  text: "Dies in Woodland Hills, California, aged 38."
 sources:
 - title: Charles Beaumont - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Beaumont
@@ -60,7 +80,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q2958511
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Charles Beaumont: The Short Life of Twilight Zone''s Magic Man (2010)'
   url: https://www.imdb.com/title/tt1531642

@@ -5,15 +5,35 @@ born: '1928-07-05'
 died: '1982-04-03'
 born_place: "Depoy, Kentucky"
 died_place: "Los Angeles, California"
-bio: >-
-  Warren Oates appeared twice in the original series: as the jeep driver who takes Lieutenant Fitzgerald on his
-  last trip in "The Purple Testament" (1960), and as Corporal Langsford, one of three National Guardsmen who slip
-  back to Custer's last stand, in "The 7th Is Made Up of Phantoms" (1963). A favourite of Sam Peckinpah and Monte
-  Hellman, he starred in The Wild Bunch, Two-Lane Blacktop and Bring Me the Head of Alfredo Garcia.
 relevance: core
 ids:
   wikidata: Q709133
   imdb: nm0643105
+bio: >-
+  Warren Oates starred with Randy Boone and Ron Foster in The 7th Is Made Up of Phantoms (1963), from the
+  original Twilight Zone's last season: three National Guardsmen on tank manoeuvres near the Little Bighorn
+  battlefield in 1964 begin hearing war cries and finding relics, and seem to be slipping back toward the day
+  of Custer's last stand. Born in Depoy, Kentucky, he served in the Marine Corps air wing as an aircraft
+  mechanic (1946 to 1948) and found theatre at the University of Louisville. He began in 1950s television
+  Westerns such as Wagon Train, Rawhide and Gunsmoke, and worked repeatedly with Sam Peckinpah, in Ride the
+  High Country (1962), The Wild Bunch (1969) and, in the lead, Bring Me the Head of Alfredo Garcia (1974). His
+  other films include In the Heat of the Night (1967), Two-Lane Blacktop (1971) and Stripes (1981), as Sgt.
+  Hulka.
+timeline:
+- date: "1928-07-05"
+  text: "Born in Depoy, Kentucky."
+- date: "1946"
+  text: "Enlists in the US Marine Corps (to 1948)."
+- date: "1962"
+  text: "First film with Sam Peckinpah, Ride the High Country."
+- date: "1963-12-06"
+  text: "The 7th Is Made Up of Phantoms airs."
+- date: "1969"
+  text: "Plays Lyle Gorch in The Wild Bunch."
+- date: "1974"
+  text: "Leads Bring Me the Head of Alfredo Garcia."
+- date: "1982-04-03"
+  text: "Dies in Los Angeles, aged 53."
 sources:
 - title: Warren Oates - Wikipedia
   url: https://en.wikipedia.org/wiki/Warren_Oates
@@ -24,7 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:
