@@ -14,16 +14,38 @@ born: '1920-09-18'
 died: '2006-07-19'
 born_place: "Newark, New Jersey"
 died_place: "New York City, New York"
-bio: >-
-  Jack Warden was a gravel-voiced character actor whose breakout came as Juror No. 7 in 12 Angry Men and
-  who later earned two Oscar nominations. He starred twice in the first season of The Twilight Zone: as
-  the convict exiled to an asteroid with a robot companion in "The Lonely" and as the manager of a robot
-  pitcher in "The Mighty Casey".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jack_Warden
 ids:
   wikidata: Q373968
   imdb: nm0912001
+bio: >-
+  Jack Warden starred in two first-season episodes of the original Twilight Zone: The Lonely (1959), as James
+  A. Corry, a convict serving a solitary sentence on a barren asteroid who is left a crate holding a companion
+  he never expected, and the baseball comedy The Mighty Casey (1960), as Mouth McGarry, manager of the hapless
+  Hoboken Zephyrs, who sees a pennant in a pitcher with an unbeatable arm and no emotions. Born John Warden
+  Lebzelter Jr. in Newark, New Jersey, he boxed as 'Johnny Costello', served in the US Navy's Yangtze Patrol
+  in China, then in the Merchant Marine, and in World War II was a paratrooper with the 101st Airborne
+  Division. He played Juror No. 7 in 12 Angry Men (1957), won an Emmy as George Halas in Brian's Song (1971),
+  and was nominated for Academy Awards for Shampoo (1975) and Heaven Can Wait (1978). He later starred in
+  Crazy Like a Fox (1984 to 1986).
+timeline:
+- date: "1920-09-18"
+  text: "Born John Warden Lebzelter Jr. in Newark, New Jersey."
+- date: "1938"
+  text: "Joins the US Navy and serves with the Yangtze Patrol."
+- date: "1942"
+  text: "Enlists in the US Army; serves as a paratrooper with the 101st Airborne."
+- date: "1957"
+  text: "Plays Juror No. 7 in 12 Angry Men."
+- date: "1959-11-13"
+  text: "The Lonely airs."
+- date: "1960-06-17"
+  text: "The Mighty Casey airs."
+- date: "1971"
+  text: "Plays George Halas in Brian's Song, winning an Emmy."
+- date: "2006-07-19"
+  text: "Dies in New York City, aged 85."
 sources:
 - title: Jack Warden - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Warden
@@ -31,4 +53,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q373968
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

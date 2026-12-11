@@ -5,15 +5,32 @@ born: '1926-05-08'
 died: '2017-04-06'
 born_place: "Queens, New York"
 died_place: "Beverly Hills, California"
-bio: >-
-  Don Rickles played one of the boorish barroom bettors who mock Burgess Meredith's meek vacuum-cleaner salesman
-  in "Mr. Dingle, the Strong" (1961), before aliens hand Dingle superhuman strength. The insult comic of Las Vegas
-  and the Tonight Show, he also acted in Run Silent, Run Deep, Kelly's Heroes and Casino, and voiced Mr. Potato
-  Head in the Toy Story films.
 relevance: core
 ids:
   wikidata: Q269890
   imdb: nm0725543
+bio: >-
+  Don Rickles played one of the boorish bar regulars who bet on and mock Burgess Meredith's meek vacuum-
+  cleaner salesman in the original Twilight Zone's Mr. Dingle, the Strong (1961), before a pair of two-headed
+  Martian observers hand Dingle enormous strength to see what an ordinary man will do with it. Born in Queens,
+  New York, he served in the US Navy in World War II aboard the USS Cyrene and then studied at the American
+  Academy of Dramatic Arts, hoping to be a dramatic actor. Instead his replies to hecklers made him an insult
+  comic, nicknamed 'Mr. Warmth', a Las Vegas headliner and a guest on Johnny Carson's Tonight Show more than
+  100 times from 1965. He acted in Kelly's Heroes (1970) and Casino (1995), voiced Mr. Potato Head in the Toy
+  Story films, and won an Emmy for the documentary Mr. Warmth: The Don Rickles Project.
+timeline:
+- date: "1926-05-08"
+  text: "Born in Queens, New York."
+- date: "1944"
+  text: "Enlists in the US Navy (to 1946)."
+- date: "1961-03-03"
+  text: "Mr. Dingle, the Strong airs."
+- date: "1965"
+  text: "First of more than 100 appearances on The Tonight Show Starring Johnny Carson."
+- date: "1995"
+  text: "Voices Mr. Potato Head in Toy Story."
+- date: "2017-04-06"
+  text: "Dies at home in Los Angeles, aged 90."
 sources:
 - title: Don Rickles - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Rickles
@@ -24,7 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

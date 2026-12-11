@@ -16,18 +16,44 @@ tz_credits:
   ref: 1959/night-call
 born: '1888-12-18'
 died: '1971-11-17'
-born_place: "Hither Green, United Kingdom"
-died_place: "Henley-on-Thames, United Kingdom"
-bio: >-
-  Dame Gladys Cooper was a leading London stage star and theatre manager who later became a three-time
-  Oscar-nominated Hollywood character actress. She appeared in three Twilight Zone episodes, including
-  the frail recluse who fears Death in "Nothing in the Dark" and the lonely widow plagued by phone calls
-  in "Night Call".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Gladys_Cooper
 ids:
   wikidata: Q235299
   imdb: nm0178066
+born_place: "Hither Green, London, England"
+died_place: "Henley-on-Thames, England"
+bio: >-
+  Dame Gladys Cooper starred in three original Twilight Zone episodes in her seventies, each as a woman facing
+  the end of life. In Nothing in the Dark (1962) she is Wanda Dunn, who has barricaded herself in a basement
+  apartment for years, convinced that Death will take her at the touch of a stranger; in Passage on the Lady
+  Anne (1963) she is Millie McKenzie, one of the elderly passengers on an old liner's final voyage; and in
+  Night Call (1964) she is Elva Keene, an invalid living alone who receives late-night calls traced to a
+  fallen line. Born in Hither Green, London, she made her stage debut in 1905, became a chorus girl at the
+  Gaiety Theatre in 1907 and a popular photographic model, and from 1917 co-managed London's Playhouse
+  Theatre, later running it alone. She moved to Hollywood in 1940, appeared in Rebecca, and was nominated for
+  the Academy Award for Best Supporting Actress three times, for Now, Voyager (1942), The Song of Bernadette
+  (1943) and My Fair Lady (1964), as Mrs. Higgins. She was made a Dame Commander of the Order of the British
+  Empire in 1967.
+timeline:
+- date: "1888-12-18"
+  text: "Born in Hither Green, London."
+- date: "1905"
+  text: "Stage debut, touring in Bluebell in Fairyland."
+- date: "1917"
+  text: "Becomes co-manager of the Playhouse Theatre, London."
+- date: "1940"
+  text: "Moves to Hollywood; appears in Rebecca."
+- date: "1962-01-05"
+  text: "Nothing in the Dark airs."
+- date: "1963-05-09"
+  text: "Passage on the Lady Anne airs."
+- date: "1964-02-07"
+  text: "Night Call airs."
+- date: "1967"
+  text: "Made a Dame Commander of the Order of the British Empire."
+- date: "1971-11-17"
+  text: "Dies in Henley-on-Thames, aged 82."
 sources:
 - title: Gladys Cooper - Wikipedia
   url: https://en.wikipedia.org/wiki/Gladys_Cooper
@@ -35,4 +61,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q235299
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

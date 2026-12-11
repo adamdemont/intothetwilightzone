@@ -8,11 +8,39 @@ tz_credits:
   ref: 1959/a-game-of-pool
 born: '1925-11-11'
 died: '2013-04-11'
+born_place: "Dayton, Ohio"
+died_place: "Montecito, California"
 bio: >-
-  Jonathan Winters was an improvisational comedy genius whose characters influenced generations of comics,
-  from his TV specials to Mork & Mindy. In a rare straight dramatic role he played the legendary dead
-  pool champion James Howard 'Fats' Brown opposite Jack Klugman in "A Game of Pool".
+  Jonathan Winters, the comedian, took a dramatic role in the original Twilight Zone's A Game of Pool (October
+  13, 1961), as James Howard 'Fats' Brown, the late pool champion who returns to accept a challenge from Jack
+  Klugman's hustler, with very high stakes. Born in Dayton, Ohio, he joined the US Marine Corps at 17 and
+  served two and a half years in the Pacific in World War II, then attended Kenyon College and studied
+  cartooning at the Dayton Art Institute. His 1956 television show was the setting for the first public demonstration
+  of colour videotape. He recorded comedy albums for Verve from 1960, played Lennie Pike in It's a Mad, Mad,
+  Mad, Mad World (1963), and was Mearth in the last season of Mork & Mindy (1981). He won an Emmy for Davis
+  Rules (1991), two Grammys, and in 1999 was the second winner of the Mark Twain Prize for American Humor.
+timeline:
+- date: "1925-11-11"
+  text: "Born Jonathan Harshman Winters III in Dayton, Ohio."
+- date: "1943"
+  text: "Joins the US Marine Corps (to 1946)."
+- date: "1956"
+  text: "The Jonathan Winters Show carries the first public demonstration of colour videotape."
+- date: "1961-10-13"
+  text: "A Game of Pool airs."
+- date: "1963"
+  text: "Plays Lennie Pike in It's a Mad, Mad, Mad, Mad World."
+- date: "1991"
+  text: "Wins an Emmy for Davis Rules."
+- date: "1999"
+  text: "Receives the Mark Twain Prize for American Humor."
+- date: "2013-04-11"
+  text: "Dies in Montecito, California, aged 87."
 sources:
 - title: A Game of Pool - TVmaze
   url: https://www.tvmaze.com/episodes/220726/the-twilight-zone-3x20-a-game-of-pool
-last_verified: '2026-11-19'
+- title: "Jonathan Winters"
+  url: https://en.wikipedia.org/wiki/Jonathan_Winters
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, Marine service, education, career, awards and his Twilight Zone role. The episode story comes from this site's episode record."
+last_verified: '2026-12-11'

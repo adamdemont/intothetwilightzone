@@ -18,15 +18,37 @@ born: '1926-01-19'
 died: '2016-11-26'
 born_place: "Pittsburgh, Pennsylvania"
 died_place: "Manhattan, New York"
-bio: >-
-  Fritz Weaver was a Tony-winning stage actor with a long run of screen roles, from Fail-Safe to the miniseries
-  Holocaust. He played a scientist fleeing nuclear war in "Third from the Sun" and the totalitarian Chancellor
-  in "The Obsolete Man", then returned to the franchise in the 1985 revival's "The Star".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Fritz_Weaver
 ids:
   wikidata: Q1363890
   imdb: nm0915851
+bio: >-
+  Fritz Weaver played two men of power in the original Twilight Zone, less than a year and a half apart. In Third from the
+  Sun (1960) he is William Sturka, a weapons scientist who, with a war of total destruction days away, plots
+  to steal an experimental spacecraft and flee with his family to another world; in The Obsolete Man (1961) he
+  is the Chancellor of a totalitarian state who sentences Burgess Meredith's librarian to death. A quarter
+  century later he played Father Matthew Karsighan in The Star (1985), from Arthur C. Clarke's story, in the
+  CBS revival. Born in Pittsburgh, he won the Tony Award for Best Actor in a Play for Child's Play (1970). His
+  films include Fail-Safe (1964), Marathon Man (1976) and Creepshow (1982), and he was nominated for an Emmy
+  for the miniseries Holocaust (1978).
+timeline:
+- date: "1926-01-19"
+  text: "Born in Pittsburgh, Pennsylvania."
+- date: "1960-01-08"
+  text: "Third from the Sun airs."
+- date: "1961-06-02"
+  text: "The Obsolete Man airs."
+- date: "1964"
+  text: "Plays Colonel Cascio in Fail-Safe."
+- date: "1970"
+  text: "Wins the Tony Award for Child's Play."
+- date: "1978"
+  text: "Emmy nomination for Holocaust."
+- date: "1985-12-20"
+  text: "The Star airs in the CBS revival."
+- date: "2016-11-26"
+  text: "Dies in New York City, aged 90."
 sources:
 - title: Fritz Weaver - Wikipedia
   url: https://en.wikipedia.org/wiki/Fritz_Weaver
@@ -34,4 +56,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1363890
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

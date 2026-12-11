@@ -8,11 +8,41 @@ tz_credits:
   ref: 1959/the-mirror
 born: '1927-09-16'
 died: '2011-06-23'
+born_place: "Manhattan, New York"
+died_place: "Beverly Hills, California"
 bio: >-
-  Peter Falk earned two Oscar nominations early in his career and then won multiple Emmys as the rumpled
-  detective Columbo. In "The Mirror" he plays Ramos Clemente, a Castro-like revolutionary leader who seizes
-  power and becomes consumed by paranoia over a mirror said to reveal his assassins.
+  Peter Falk played Ramos Clemente in The Mirror (1961), an original Twilight Zone episode in the third
+  season: a victorious revolutionary who takes over the palace of the dictator he has overthrown and is left a
+  mirror said to show the faces of would-be assassins, until, drunk with power, he sees enemies everywhere.
+  Born in Manhattan, he lost his right eye to cancer at the age of three and wore an artificial eye for most
+  of his life. He took a master's in public administration at Syracuse University in 1953 and worked as a
+  management analyst for the Connecticut State Budget Bureau before leaving in 1956 to act. He was nominated
+  for Academy Awards for Murder, Inc. (1960) and Pocketful of Miracles (1961), and became famous as the
+  detective Columbo, on NBC from 1968 to 1978 and on ABC from 1989 to 2003, winning four Emmys for the role.
+  He was also the grandfather who reads the story in The Princess Bride (1987) and played himself in Wim
+  Wenders's Wings of Desire (1987). In 2000 he starred in a new production of Rod Serling's A Storm in Summer.
+timeline:
+- date: "1927-09-16"
+  text: "Born in Manhattan, New York."
+- date: "1953"
+  text: "Master of Public Administration from Syracuse University."
+- date: "1956"
+  text: "Leaves the Connecticut State Budget Bureau to act."
+- date: "1960"
+  text: "Academy Award nomination for Murder, Inc."
+- date: "1961-10-20"
+  text: "The Mirror airs."
+- date: "1968"
+  text: "First appears as Columbo."
+- date: "2000"
+  text: "Stars in A Storm in Summer, from Rod Serling's teleplay."
+- date: "2011-06-23"
+  text: "Dies at home in Beverly Hills, California, aged 83."
 sources:
 - title: The Mirror (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Mirror_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+- title: "Peter Falk"
+  url: https://en.wikipedia.org/wiki/Peter_Falk
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, eye, education, early job, Oscar nominations, Columbo, later films and his Twilight Zone role. The 2000 A Storm in Summer credit comes from this site's film record."
+last_verified: '2026-12-11'

@@ -8,11 +8,40 @@ tz_credits:
   ref: 1959/living-doll
 born: '1922-01-21'
 died: '1994-01-22'
+born_place: "Garden City, New York"
+died_place: "Los Angeles, California"
 bio: >-
-  Telly Savalas was an Oscar-nominated film heavy (Birdman of Alcatraz) who became an icon as the lollipop-sucking
-  detective Kojak. In "Living Doll" he plays a resentful stepfather at war with his stepdaughter's talking
-  doll, Talky Tina, who announces that she doesn't like him.
+  Telly Savalas played Erich Streator in the original Twilight Zone's Living Doll (1963): a stepfather who
+  resents his stepdaughter's new talking doll, Talky Tina, until the doll starts speaking to him with menace.
+  Born Aristotelis Savalas in Garden City, New York, he served in the US Army from 1941 to 1943, took a
+  psychology degree from Columbia in 1946 and spent years in broadcasting, hosting a Voice of America series
+  for the State Department and rising to senior director of news special events at ABC, before his first
+  acting role in 1958. He was nominated for the Academy Award for Birdman of Alcatraz (1962), played Archer
+  Maggott in The Dirty Dozen (1967) and Blofeld in On Her Majesty's Secret Service (1969), and starred as Lt.
+  Theo Kojak in Kojak (1973 to 1978), winning an Emmy and two Golden Globes. His spoken version of the song If
+  reached number one in Britain in 1975.
+timeline:
+- date: "1922-01-21"
+  text: "Born Aristotelis Savalas in Garden City, New York."
+- date: "1946"
+  text: "Graduates in psychology from Columbia University."
+- date: "1958"
+  text: "First acting role, on Armstrong Circle Theatre."
+- date: "1962"
+  text: "Academy Award nomination for Birdman of Alcatraz."
+- date: "1963-11-01"
+  text: "Living Doll airs."
+- date: "1973"
+  text: "Kojak begins (to 1978)."
+- date: "1975"
+  text: "His recording of If tops the UK chart."
+- date: "1994-01-22"
+  text: "Dies in Los Angeles, aged 72."
 sources:
 - title: Living Doll (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Living_Doll_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+- title: "Telly Savalas"
+  url: https://en.wikipedia.org/wiki/Telly_Savalas
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, army service, education, broadcasting career, film and TV roles, music and his Twilight Zone role. The episode story comes from this site's episode record."
+last_verified: '2026-12-11'

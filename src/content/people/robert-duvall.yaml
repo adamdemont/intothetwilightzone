@@ -8,11 +8,35 @@ tz_credits:
   ref: 1959/miniature
 born: '1931-01-05'
 died: '2026-02-15'
+born_place: "San Diego, California"
+died_place: "Middleburg, Virginia"
 bio: >-
-  Robert Duvall was among the most respected American actors of his era, from Tom Hagen in The Godfather
-  to his Oscar-winning country singer in Tender Mercies; his death at 95 was announced in February 2026.
-  In "Miniature" he plays a shy, sheltered man who falls in love with a tiny woman living in a museum
-  dollhouse, an hour-long episode later colorized.
+  Robert Duvall played Charley Parkes in Miniature (1963), an original Twilight Zone episode from its hour-
+  long fourth season: a shy misfit who becomes captivated by a museum dollhouse and insists the tiny woman
+  inside is alive, while his family fears for his sanity. Born in San Diego, he took a drama degree at
+  Principia College in 1953, served in the US Army, and trained under Sanford Meisner at the Neighborhood
+  Playhouse in New York on the GI Bill. He began on television in 1959 and made his film debut as Boo Radley
+  in To Kill a Mockingbird (1962). He was Tom Hagen in The Godfather (1972) and Lt. Col. Kilgore in Apocalypse
+  Now (1979), both bringing Academy Award nominations, won the Academy Award for Best Actor for Tender Mercies
+  (1983), played Gus McCrae in Lonesome Dove (1989), and wrote, directed and starred in The Apostle (1997). He
+  died at his farm in Middleburg, Virginia, in February 2026, aged 95.
+timeline:
+- date: "1931-01-05"
+  text: "Born in San Diego, California."
+- date: "1953"
+  text: "Graduates in drama from Principia College; enters the US Army."
+- date: "1959"
+  text: "First television appearance, on Armstrong Circle Theater."
+- date: "1962"
+  text: "Film debut as Boo Radley in To Kill a Mockingbird."
+- date: "1963-02-21"
+  text: "Miniature airs."
+- date: "1972"
+  text: "Plays Tom Hagen in The Godfather."
+- date: "1983"
+  text: "Tender Mercies; his performance wins the Academy Award for Best Actor."
+- date: "2026-02-15"
+  text: "Dies at his farm in Middleburg, Virginia, aged 95."
 sources:
 - title: Miniature (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Miniature_(The_Twilight_Zone)
@@ -23,4 +47,8 @@ sources:
     https://www.pbs.org/newshour/arts/robert-duvall-oscar-winning-actor-and-godfather-mainstay-dies-at-95
 - title: Robert Duvall, Legendary Star Of The Godfather And Apocalypse Now, Dead At 95 - SlashFilm
   url: https://www.slashfilm.com/2102428/robert-duvall-godfather-apocalypse-now-dead-obituary
-last_verified: '2026-11-19'
+- title: "Robert Duvall"
+  url: https://en.wikipedia.org/wiki/Robert_Duvall
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, army service, education, training, career and awards. His Twilight Zone role and the episode story come from this site's episode record."
+last_verified: '2026-12-11'

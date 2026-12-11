@@ -8,11 +8,32 @@ tz_credits:
   ref: 1959/two
 born: '1933-04-15'
 died: '1995-05-18'
+born_place: "Los Angeles, California"
+died_place: "Beverly Hills, California"
 bio: >-
-  Elizabeth Montgomery, daughter of actor Robert Montgomery, became a television icon as the witch Samantha
-  on Bewitched and earned nine Emmy nominations. In "Two", which opened the third season, she plays a
-  ragged soldier of the other side who speaks only a single word in the entire episode.
+  Elizabeth Montgomery played the Woman in Two (1961), the episode that opened the original Twilight Zone's
+  third season: years after a war has emptied a town, a ragged woman and a soldier from the other side meet
+  among the ruins and must decide whether the old loyalties still matter. Born in Los Angeles, the daughter of
+  the actor and director Robert Montgomery, she studied for three years at the American Academy of Dramatic
+  Arts in New York. She is best known as Samantha Stephens in ABC's Bewitched (1964 to 1972, 254 episodes),
+  which brought her five Emmy and four Golden Globe nominations, and later earned another Emmy nomination
+  playing the title role in the television film The Legend of Lizzie Borden (1975).
+timeline:
+- date: "1933-04-15"
+  text: "Born in Los Angeles, California."
+- date: "1961-09-15"
+  text: "Two airs, opening the third season."
+- date: "1964"
+  text: "Bewitched begins; she plays Samantha Stephens to 1972."
+- date: "1975"
+  text: "Plays Lizzie Borden in The Legend of Lizzie Borden."
+- date: "1995-05-18"
+  text: "Dies in Beverly Hills, California, aged 62."
 sources:
 - title: Two (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Two_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+- title: "Elizabeth Montgomery"
+  url: https://en.wikipedia.org/wiki/Elizabeth_Montgomery
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: birth and death, parents, training, Bewitched, Lizzie Borden and her Twilight Zone role. The episode story comes from this site's episode record."
+last_verified: '2026-12-11'

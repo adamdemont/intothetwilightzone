@@ -14,16 +14,39 @@ born: '1924-02-19'
 died: '1987-08-29'
 born_place: "New York City, New York"
 died_place: "Tucson, Arizona"
-bio: >-
-  Lee Marvin was a WWII Marine veteran who became Hollywood's definitive tough guy, winning the Best Actor
-  Oscar for Cat Ballou and starring in M Squad on TV. He made two memorable Twilight Zone appearances:
-  a bounty hunter dared to visit an outlaw's grave in "The Grave" and a former boxer who climbs into the
-  ring against a robot in "Steel".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Lee_Marvin
 ids:
   wikidata: Q76895
   imdb: nm0001511
+bio: >-
+  Lee Marvin made two appearances in the original Twilight Zone. In The Grave (1961) he is Conny Miller, a
+  hired gunman who arrives too late to catch an outlaw and takes a dare to visit the dead man's grave at
+  midnight; in Steel (1963), from Richard Matheson's story, he is Steel Kelly, a washed-up boxer in a future
+  where only robots may fight in the ring. Born in New York City, Marvin enlisted in the US Marine Corps in
+  1942 and was badly wounded on June 18, 1944, at the Battle of Saipan, earning the Purple Heart. He played
+  the Chicago detective Frank Ballinger in M Squad (1957 to 1960), won the Academy Award for Best Actor for
+  his dual role in Cat Ballou (1965), led The Dirty Dozen (1967) as Major John Reisman and had a hit record
+  with Wand'rin' Star from Paint Your Wagon (1969). His name is also attached to Marvin v. Marvin (1976), the
+  California palimony case. He died in Tucson in 1987 and is buried with full military honours at Arlington
+  National Cemetery.
+timeline:
+- date: "1924-02-19"
+  text: "Born in New York City."
+- date: "1942-08-12"
+  text: "Enlists in the US Marine Corps."
+- date: "1944-06-18"
+  text: "Wounded at the Battle of Saipan; awarded the Purple Heart."
+- date: "1957"
+  text: "M Squad begins (to 1960)."
+- date: "1961-10-27"
+  text: "The Grave airs."
+- date: "1963-10-04"
+  text: "Steel airs."
+- date: "1965"
+  text: "Cat Ballou; his performance wins the Academy Award for Best Actor."
+- date: "1987-08-29"
+  text: "Dies in Tucson, Arizona, aged 63; buried at Arlington National Cemetery."
 sources:
 - title: Lee Marvin - Wikipedia
   url: https://en.wikipedia.org/wiki/Lee_Marvin
@@ -33,4 +56,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q76895
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

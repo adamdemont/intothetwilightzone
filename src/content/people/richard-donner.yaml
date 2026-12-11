@@ -33,16 +33,37 @@ born: '1930-04-24'
 died: '2021-07-05'
 born_place: "The Bronx, New York"
 died_place: "West Hollywood, California"
-bio: >-
-  Richard Donner directed six episodes in the original series' fifth season, most famously Nightmare at
-  20,000 Feet, with William Shatner as the airline passenger who sees a gremlin on the wing; others include
-  The Brain Center at Whipple's and Come Wander with Me. He went on to become a major Hollywood director
-  with The Omen, Superman (1978), The Goonies and the Lethal Weapon films.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Richard_Donner
 ids:
   wikidata: Q262130
   imdb: nm0001149
+bio: >-
+  Richard Donner directed six episodes of the original Twilight Zone in its final season, beginning with
+  Nightmare at 20,000 Feet (1963), starring William Shatner. His others were From Agnes, With Love, Sounds and
+  Silences, The Jeopardy Room, The Brain Center at Whipple's and Come Wander with Me (all 1964). Born Richard
+  Donald Schwartzberg in the Bronx, he served in the US Navy as an aerial photographer, came to Los Angeles to
+  act as Richard Donner and began directing television in 1957, working on The Rifleman, The Man from
+  U.N.C.L.E. and The Fugitive. His films include The Omen (1976), Superman (1978), The Goonies (1985) and the
+  four Lethal Weapon films (1987 to 1998), and with his wife, the producer Lauren Shuler Donner, ran The
+  Donners' Company. The couple received a joint star on the Hollywood Walk of Fame in 2008.
+timeline:
+- date: "1930-04-24"
+  text: "Born Richard Donald Schwartzberg in the Bronx, New York."
+- date: "1957"
+  text: "Begins directing television."
+- date: "1963-10-11"
+  text: "Nightmare at 20,000 Feet airs."
+- date: "1964-05-22"
+  text: "Come Wander with Me, his last Twilight Zone episode, airs."
+- date: "1976"
+  text: "Directs The Omen."
+- date: "1978"
+  text: "Directs Superman."
+- date: "1987"
+  text: "Directs Lethal Weapon."
+- date: "2021-07-05"
+  text: "Dies at home in West Hollywood, California, aged 91."
 sources:
 - title: Richard Donner - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Donner
@@ -50,7 +71,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q262130
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Richard Donner interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/richard-donner

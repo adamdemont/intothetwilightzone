@@ -41,16 +41,39 @@ born: '1893-08-17'
 died: '1982-10-12'
 born_place: "Hamburg, Germany"
 died_place: "Malibu, California"
-bio: >-
-  German émigré John Brahm directed twelve episodes of the original Twilight Zone, more than any other
-  director, bringing the moody atmosphere of his 1940s Fox thrillers The Lodger and Hangover Square to
-  television. His episodes include Time Enough at Last, Judgment Night, Mirror Image, Shadow Play and
-  The Four of Us Are Dying. He also directed many episodes of Alfred Hitchcock Presents and Thriller.
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Brahm
 ids:
   wikidata: Q76396
   imdb: nm0103975
+bio: >-
+  John Brahm directed twelve episodes of the original Twilight Zone: Time Enough at Last (1959), Judgment
+  Night, The Four of Us Are Dying, Mirror Image, A Nice Place to Visit, Mr. Dingle, the Strong, Shadow Play,
+  Person or Persons Unknown, Young Man's Fancy, The New Exhibit, You Drive and Queen of the Nile (1964). Born
+  Hans Brahm in Hamburg, the son of the actor Ludwig Brahm, he began on the stage, served as an infantryman in
+  the German army on the Western and Russian fronts in World War I, and became a resident director at the
+  Deutsches Theater and the Lessing Theater in Berlin. He left Germany after the Nazis came to power, worked
+  in England and moved to the United States in 1937. In Hollywood he directed The Undying Monster (1942), The
+  Lodger (1944), Hangover Square (1945) and The Locket (1946). From the 1950s he worked mainly in television,
+  directing, by Andrew Sarris's count, about 150 television films, among them many episodes of Alfred
+  Hitchcock Presents.
+timeline:
+- date: "1893-08-17"
+  text: "Born Hans Brahm in Hamburg, Germany."
+- date: "1937"
+  text: "Moves to the United States after working in England."
+- date: "1944"
+  text: "Directs The Lodger."
+- date: "1945"
+  text: "Directs Hangover Square."
+- date: "1959-11-20"
+  text: "Time Enough at Last, his first Twilight Zone episode, airs."
+- date: "1964-03-06"
+  text: "Queen of the Nile, his last, airs."
+- date: "1967"
+  text: "Hot Rods to Hell, his last feature film."
+- date: "1982-10-12"
+  text: "Dies in Malibu, California, aged 89."
 sources:
 - title: John Brahm - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Brahm
@@ -58,4 +81,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q76396
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
