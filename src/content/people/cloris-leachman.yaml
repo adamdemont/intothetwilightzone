@@ -14,16 +14,35 @@ born: '1926-04-30'
 died: '2021-01-27'
 born_place: "Des Moines, Iowa"
 died_place: "Encinitas, California"
-bio: >-
-  Cloris Leachman won an Academy Award for The Last Picture Show and a record eight Primetime Emmys, many
-  for playing Phyllis Lindstrom. She played the terrified mother of omnipotent child Anthony Fremont in
-  "It's a Good Life" and reprised the role four decades later opposite Bill Mumy in the 2003 sequel "It's
-  Still a Good Life".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Cloris_Leachman
 ids:
   wikidata: Q230131
   imdb: nm0001458
+bio: >-
+  Cloris Leachman played Agnes Fremont, mother of Anthony, the six-year-old with limitless powers who rules his Ohio
+  town by fear, in the original Twilight Zone's It's a Good Life (aired November 3, 1961), and came back four
+  decades later for the sequel It's Still a Good Life (2003) in the UPN revival, in which the grown Anthony
+  still rules Peaksville and his own daughter may share his gifts. Born in Des Moines, Iowa, she studied at
+  Northwestern University, competed in the 1946 Miss America pageant as Miss Chicago, studied with Elia Kazan
+  at the Actors Studio and made her professional debut in 1948. She won the Academy Award and the BAFTA for
+  The Last Picture Show (1971), and on television won eight Primetime Emmys from 22 nominations, plus a
+  Daytime Emmy, tying Julia Louis-Dreyfus for the most acting Emmys won by any performer.
+timeline:
+- date: "1926-04-30"
+  text: "Born in Des Moines, Iowa."
+- date: "1946"
+  text: "Competes in the Miss America pageant as Miss Chicago."
+- date: "1948"
+  text: "Professional acting debut."
+- date: "1961-11-03"
+  text: "It's a Good Life airs."
+- date: "1971"
+  text: "The Last Picture Show is released; her performance wins the Academy Award for Best Supporting Actress."
+- date: "2003-02-19"
+  text: "Returns for It's Still a Good Life."
+- date: "2021-01-27"
+  text: "Dies at home in Encinitas, California, aged 94."
 sources:
 - title: Cloris Leachman - Wikipedia
   url: https://en.wikipedia.org/wiki/Cloris_Leachman
@@ -31,4 +50,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q230131
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

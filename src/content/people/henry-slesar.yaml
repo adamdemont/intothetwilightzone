@@ -18,16 +18,41 @@ born: '1927-06-12'
 died: '2002-04-02'
 born_place: "Brooklyn, New York"
 died_place: "New York City, New York"
-bio: >-
-  Prolific mystery and suspense writer Henry Slesar supplied the source stories for two fifth-season Twilight
-  Zone episodes, The Old Man in the Cave and The Self-Improvement of Salvadore Ross, both scripted by
-  others. His tale Examination Day was adapted for the 1985 revival by Philip DeGuere. He was a mainstay
-  of Alfred Hitchcock Presents and won an Emmy as head writer of the soap opera The Edge of Night.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Henry_Slesar
 ids:
   wikidata: Q94280
   imdb: nm0805748
+bio: >-
+  Henry Slesar's stories were adapted twice for the original Twilight Zone's fifth season: his 1962 story The
+  Old Man became Rod Serling's teleplay The Old Man in the Cave (November 8, 1963), and Jerry McNeely adapted
+  The Self-Improvement of Salvadore Ross (January 17, 1964). The 1985 revival adapted his Examination Day,
+  scripted by Philip DeGuere. Born in Brooklyn, he started as an advertising copywriter at 17, spent about
+  twenty years in the business with Young & Rubicam, and has been credited, though the claim is unproven, with
+  coining the phrase 'coffee break'. From his first story, The Brat (1955), he wrote hundreds of short
+  stories, more than forty in 1957 alone, and his first novel, The Gray Flannel Shroud (1958), won the Edgar
+  Award for best first novel. He wrote many teleplays for Alfred Hitchcock Presents, mostly from his own
+  stories, and as head writer of the CBS soap opera The Edge of Night from 1968 to 1984 won a 1974 Emmy; TV
+  Guide called him 'the writer with the largest audience in America'.
+timeline:
+- date: "1927-06-12"
+  text: "Born in Brooklyn, New York."
+- date: "1955"
+  text: "Publishes his first short story, The Brat."
+- date: "1960"
+  text: "Wins the Edgar Award for best first novel for The Gray Flannel Shroud."
+- date: "1963-11-08"
+  text: "The Old Man in the Cave, from his story, airs."
+- date: "1964-01-17"
+  text: "The Self-Improvement of Salvadore Ross airs."
+- date: "1968"
+  text: "Becomes head writer of The Edge of Night (to 1984)."
+- date: "1974"
+  text: "Wins an Emmy for The Edge of Night."
+- date: "1985"
+  text: "The CBS revival adapts his story Examination Day."
+- date: "2002-04-02"
+  text: "Dies in New York City, aged 74."
 sources:
 - title: Henry Slesar - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Slesar
@@ -35,4 +60,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q94280
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
