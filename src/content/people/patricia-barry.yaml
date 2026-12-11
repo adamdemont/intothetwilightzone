@@ -16,12 +16,45 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1922-11-16'
 died: '2016-10-11'
+born_place: "Davenport, Iowa"
+died_place: "Los Angeles, California"
 bio: >-
-  Patricia Barry was a prolific television actress of the 1950s through the 1990s, with long runs on soaps
-  including Days of Our Lives and Guiding Light. She appeared in two original episodes, as a desirable
-  office worker in "I Dream of Genie" and the indifferent object of a love potion in "The Chaser", and
-  was one of several original-series veterans cast in Twilight Zone: The Movie.
+  Patricia Barry was born Patricia Allen White in Davenport, Iowa, and trained in the drama department of
+  Stephens College in Missouri, then run by the Broadway actress Maude Adams. She began in Hollywood in 1946
+  with five Warner Bros. releases, among them The Beast with Five Fingers, and in the late 1950s earned three
+  Emmy nominations for television dramas on Matinee Theater, Startime and Playhouse 90. On The Twilight Zone
+  she played Leila in Robert Presnell Jr.'s "The Chaser" (1960) and Ann in John Furia Jr.'s "I Dream of Genie"
+  (1963), and she played the mother in the "It's a Good Life" segment of Twilight Zone: The Movie (1983). Her
+  daytime work included Addie Horton on Days of Our Lives (1971 to 1974), Sally Gleason on Guiding Light (1985
+  to 1987), Isabelle Alden on Loving (1992 to 1994) and Peg English on All My Children, from 1981 to 2005. She
+  was a charter member and past president of Women in Film and the founding president of the American Film
+  Institute Associates. She died at home in Los Angeles in October 2016, aged 93.
+timeline:
+- date: "1922-11-16"
+  text: "Born Patricia Allen White in Davenport, Iowa"
+- date: "1946"
+  text: "First Warner Bros. films, including The Beast with Five Fingers"
+- date: "1960-05-13"
+  text: "\"The Chaser\" airs, with Barry as Leila"
+- date: "1963-03-21"
+  text: "\"I Dream of Genie\" airs, with Barry as Ann"
+- date: "1971"
+  text: "Days of Our Lives, as Addie Horton (to 1974)"
+- date: "1981"
+  text: "All My Children, as Peg English (to 2005)"
+- date: "1983"
+  text: "Twilight Zone: The Movie"
+- date: "1985"
+  text: "Guiding Light (to 1987)"
+- date: "2005-02-28"
+  text: "Last broadcast acting appearance"
+- date: "2016-10-11"
+  text: "Dies in Los Angeles"
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
-last_verified: '2026-11-19'
+- title: "Patricia Barry"
+  url: https://en.wikipedia.org/wiki/Patricia_Barry
+  publisher: "Wikipedia"
+  note: "Life and career. Episode and film roles from our records."
+last_verified: '2026-12-11'

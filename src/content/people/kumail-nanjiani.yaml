@@ -7,11 +7,32 @@ tz_credits:
   role: Samir Wassan
   ref: 2019/the-comedian
 born: '1978-02-21'
+born_place: "Karachi, Pakistan"
 bio: >-
-  Pakistani-American comedian and actor Kumail Nanjiani broke out on Silicon Valley and earned an Oscar
-  nomination for co-writing The Big Sick. He starred in the 2019 revival's premiere, "The Comedian", as
-  a struggling stand-up who finds success by making the people in his act vanish from existence.
+  Kumail Nanjiani was born in Karachi, Pakistan, and graduated from Grinnell College in 2001 with degrees in
+  computer science and philosophy. He began doing stand-up at open-mic nights in Chicago, and played Dinesh
+  Chugtai on HBO's Silicon Valley (2014 to 2019). He co-wrote The Big Sick (2017) with his wife, Emily V.
+  Gordon, and starred in it; the screenplay was nominated for the Academy Award. He opened Jordan Peele's 2019
+  Twilight Zone as Samir Wassan in "The Comedian" (2019), written by Alex Rubens, a struggling stand-up comic
+  told by a legendary performer to put his own life into the act, after which every joke seems to cost him
+  something real. The role brought him an Emmy nomination for outstanding guest actor. He later played Kingo
+  in Marvel's Eternals (2021).
+timeline:
+- date: "2001"
+  text: "Graduates from Grinnell College"
+- date: "2014"
+  text: "Silicon Valley (to 2019)"
+- date: "2017"
+  text: "The Big Sick; Academy Award nomination for its screenplay"
+- date: "2019-04-01"
+  text: "\"The Comedian\", the 2019 series premiere, is released"
+- date: "2021"
+  text: "Eternals"
 sources:
 - title: Samir Wassan - The Twilight Zone (TVmaze)
   url: https://www.tvmaze.com/characters/614437/the-twilight-zone-samir-wassan
-last_verified: '2026-11-19'
+- title: "Kumail Nanjiani"
+  url: https://en.wikipedia.org/wiki/Kumail_Nanjiani
+  publisher: "Wikipedia"
+  note: "Career facts only (living person)."
+last_verified: '2026-12-11'

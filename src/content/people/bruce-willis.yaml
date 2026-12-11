@@ -7,13 +7,35 @@ tz_credits:
   role: Peter Jay Novins
   ref: 1985/shatterday
 born: '1955-03-19'
+born_place: "Idar-Oberstein, West Germany"
 bio: >-
-  Bruce Willis was a rising star on Moonlighting when he took the lead in the revival's premiere, then
-  became one of the biggest action stars in the world with Die Hard; he retired from acting in 2022 after
-  an aphasia diagnosis, later identified as frontotemporal dementia. In "Shatterday", adapted from Harlan
-  Ellison's story, he plays a man who dials his own phone number and reaches a double who begins taking
-  over his life.
+  Bruce Willis was born Walter Bruce Willis in Idar-Oberstein, West Germany. Before acting he worked as a
+  security guard, a private investigator, an NBC page on Saturday Night Live and a bartender in Manhattan. His
+  Twilight Zone role came at the start of the 1985 series: he played Peter Jay Novins in "Shatterday" (1985),
+  the first segment of the revival's first episode, adapted by Alan Brennert from Harlan Ellison's story and
+  directed by Wes Craven, a segment Wikipedia describes as nearly a one-man show for him. At the time he was starring as David Addison in Moonlighting (1985 to 1989), which won him an Emmy and a Golden Globe. He
+  became an action star as John McClane in Die Hard (1988), and his films include Pulp Fiction (1994), 12
+  Monkeys (1995), Armageddon (1998) and The Sixth Sense (1999).
+timeline:
+- date: "1985"
+  text: "Moonlighting begins (to 1989)"
+- date: "1985-09-27"
+  text: "\"Shatterday\" airs, with Willis as Peter Jay Novins"
+- date: "1988"
+  text: "Die Hard"
+- date: "1994"
+  text: "Pulp Fiction"
+- date: "1999"
+  text: "The Sixth Sense"
 sources:
 - title: Shatterday - The Twilight Zone 1x01 (TVmaze)
   url: https://www.tvmaze.com/episodes/220627/the-twilight-zone-1x01-shatterday
-last_verified: '2026-11-19'
+- title: "Bruce Willis"
+  url: https://en.wikipedia.org/wiki/Bruce_Willis
+  publisher: "Wikipedia"
+  note: "Career facts only (living person)."
+- title: "Shatterday"
+  url: https://en.wikipedia.org/wiki/Shatterday
+  publisher: "Wikipedia"
+  note: "Role, air date, adaptation, director, 'nearly a one-man show'."
+last_verified: '2026-12-11'

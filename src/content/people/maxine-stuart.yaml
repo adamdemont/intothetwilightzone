@@ -8,15 +8,45 @@ tz_credits:
   ref: 1959/eye-of-the-beholder
 born: '1918-06-28'
 died: '2013-06-06'
+born_place: "Deal, New Jersey"
+died_place: "Beverly Hills, California"
 bio: >-
-  Maxine Stuart was a stage, radio and television actress with a career spanning seven decades, later
-  known for roles on The Wonder Years and Days of Our Lives. She gave voice and body to the bandaged Janet
-  Tyler in "Eye of the Beholder", performing the role entirely with her face hidden before Donna Douglas
-  appears in the unmasking.
+  Maxine Stuart was born Maxine Shlivek in Deal, New Jersey. She began on Broadway, appearing in Western
+  Waters (1937), Sunup to Sundown (1938), Nine Girls (1943) and At War with the Army (1949), among others. On
+  The Twilight Zone she played Janet Tyler under the bandages in Rod Serling's "Eye of the Beholder" (1960),
+  the woman awaiting the result of her latest treatment to correct her face; Donna Douglas played Janet once
+  the bandages come off. Her films included Days of Wine and Roses (1962), as Dottie, The Prisoner of Second
+  Avenue (1975) and Private Benjamin (1980), as Aunt Betty. On television she played Mrs. Hewitt on Peyton
+  Place, Ms. Langley on Trapper John, M.D., Mrs. Carples in a 1989 episode of The Wonder Years and Margaret
+  Anderson on The Young and the Restless (1993 to 1996). She died at her home in Beverly Hills in June 2013,
+  aged 94.
+timeline:
+- date: "1918-06-28"
+  text: "Born Maxine Shlivek in Deal, New Jersey"
+- date: "1937"
+  text: "Western Waters on Broadway"
+- date: "1943"
+  text: "Nine Girls on Broadway"
+- date: "1960-11-11"
+  text: "\"Eye of the Beholder\" airs, with Stuart as Janet Tyler under the bandages"
+- date: "1962"
+  text: "Days of Wine and Roses"
+- date: "1975"
+  text: "The Prisoner of Second Avenue"
+- date: "1980"
+  text: "Private Benjamin"
+- date: "1993"
+  text: "The Young and the Restless (to 1996)"
+- date: "2013-06-06"
+  text: "Dies in Beverly Hills, California"
 sources:
 - title: Eye of the Beholder (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Eye_of_the_Beholder_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+- title: "Maxine Stuart"
+  url: https://en.wikipedia.org/wiki/Maxine_Stuart
+  publisher: "Wikipedia"
+  note: "Life and career. Episode details from our episode record."
+last_verified: '2026-12-11'
 media:
 - title: 'Maxine Stuart interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/maxine-stuart

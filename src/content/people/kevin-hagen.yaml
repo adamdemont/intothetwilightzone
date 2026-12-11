@@ -14,15 +14,42 @@ born: '1928-04-03'
 died: '2005-07-09'
 born_place: "Chicago, Illinois"
 died_place: "Grants Pass, Oregon"
-bio: >-
-  Kevin Hagen appeared twice in the original series: as one of the three astronauts stranded on a strangely Earth-like
-  asteroid in "Elegy" (1960), and as Pete Radcliff, the coworker who is blamed for Edward Andrews's hit-and-run
-  in "You Drive" (1964). A prolific television character actor, he played Inspector Kobick on Land of the Giants.
-  He is best remembered as the kindly Doc Baker on Little House on the Prairie (1974-83).
 relevance: core
 ids:
   wikidata: Q740933
   imdb: nm0353419
+bio: >-
+  Kevin Hagen was born in Chicago to professional ballroom dancers and went to high school in Portland,
+  Oregon, before studying at Oregon State University and the University of Southern California. His first
+  regular series role was John Colton, the New Orleans city administrator, on the CBS Western Yancy Derringer
+  (1958). On The Twilight Zone he played Captain James Webber in Charles Beaumont's "Elegy" (1960), one of
+  three astronauts who land on an asteroid where everyone is frozen in place, and Pete Radcliff in Earl Hamner
+  Jr.'s "You Drive" (1964). His films included Pork Chop Hill (1959), Shenandoah (1965) and The Learning Tree
+  (1969), and on television he made five appearances on Bonanza, played Inspector Kobick on Land of the Giants
+  (1968 to 1970) and, in his most famous role, Hiram "Doc" Baker on NBC's Little House on the Prairie from
+  1974 to 1984, in 113 episodes and three television films. His final film was The Ambulance (1990). He died
+  at his home in Grants Pass, Oregon, in July 2005, aged 77.
+timeline:
+- date: "1928-04-03"
+  text: "Born in Chicago, Illinois"
+- date: "1958"
+  text: "Yancy Derringer, his first regular series role"
+- date: "1959"
+  text: "Pork Chop Hill"
+- date: "1960-02-19"
+  text: "\"Elegy\" airs, with Hagen as Captain James Webber"
+- date: "1964-01-03"
+  text: "\"You Drive\" airs, with Hagen as Pete Radcliff"
+- date: "1965"
+  text: "Shenandoah"
+- date: "1968"
+  text: "Land of the Giants (to 1970)"
+- date: "1974"
+  text: "Little House on the Prairie begins (to 1984), as Doc Baker"
+- date: "1990"
+  text: "The Ambulance, his final film"
+- date: "2005-07-09"
+  text: "Dies in Grants Pass, Oregon"
 sources:
 - title: Kevin Hagen - Wikipedia
   url: https://en.wikipedia.org/wiki/Kevin_Hagen
@@ -37,7 +64,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

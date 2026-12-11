@@ -9,13 +9,35 @@ tz_credits:
   work: You Might Also Like
   role: writer/director
   ref: 2019/you-might-also-like
-bio: >-
-  Osgood Perkins, son of Psycho star Anthony Perkins and a horror filmmaker in his own right, wrote and
-  directed the 2019 revival's series finale, You Might Also Like. His films include The Blackcoat's Daughter
-  and Longlegs.
 ids:
   wikidata: Q1379066
   imdb: nm0674020
+bio: >-
+  Osgood Perkins was born in Manhattan, the son of the actor Anthony Perkins and the actress Berry Berenson.
+  His first role was the young Norman Bates, the character his father made famous, in Psycho II (1983), and he
+  later played David Kidney in Legally Blonde (2001). He turned to writing and directing with The Blackcoat's
+  Daughter (2015) and I Am the Pretty Thing That Lives in the House (2016), followed by Gretel & Hansel
+  (2020), Longlegs (2024), The Monkey (2025) and Keeper (2025). For the second season of Jordan Peele's
+  Twilight Zone he wrote and directed "You Might Also Like" (2020), the season's final episode, with Gretchen
+  Mol and George Takei, set in a pastel world of perfect consumer comfort where a suburban woman keeps losing
+  stretches of time while she and her neighbors eagerly await a mysterious product called the Egg.
+timeline:
+- date: "1983"
+  text: "Psycho II, as the young Norman Bates"
+- date: "2001"
+  text: "Legally Blonde"
+- date: "2015"
+  text: "The Blackcoat's Daughter"
+- date: "2016"
+  text: "I Am the Pretty Thing That Lives in the House"
+- date: "2020"
+  text: "Gretel & Hansel"
+- date: "2020-06-25"
+  text: "\"You Might Also Like\" is released"
+- date: "2024"
+  text: "Longlegs"
+- date: "2025"
+  text: "The Monkey; Keeper"
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
@@ -25,4 +47,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1379066
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -3,15 +3,33 @@ born: '1938-08-29'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Elliott Gould starred in "The Misfortune Cookie," a 1985 revival segment from a Charles E. Fritch story, as a
-  cruel food critic whose fortune cookies start coming true. He was nominated for an Academy Award for Bob & Carol
-  & Ted & Alice and became a counterculture star as Trapper John in Robert Altman's M*A*S*H and Philip Marlowe in
-  The Long Goodbye. Later audiences know him as Jack Geller on Friends and Reuben Tishkoff in the Ocean's films.
 relevance: core
 ids:
   wikidata: Q314805
   imdb: nm0001285
+bio: >-
+  Elliott Gould was born Elliott Goldstein in Bensonhurst, Brooklyn. He starred on Broadway in I Can Get It
+  for You Wholesale (1962). He was nominated for the Academy Award for Best Supporting Actor as Ted in Bob &
+  Carol & Ted & Alice (1969), and played Trapper John in M*A*S*H (1970) and Philip Marlowe in The Long Goodbye
+  (1973). On the 1985 Twilight Zone he appeared in "The Misfortune Cookie" (1986), from Rockne S. O'Bannon's
+  teleplay, about a spiteful restaurant critic who savages a Chinese restaurant and then finds that the
+  fortunes in its cookies have a way of coming true. Later he played Jack Geller, father of Monica and Ross,
+  on Friends from 1994, and Reuben Tishkoff in Ocean's Eleven (2001).
+timeline:
+- date: "1962"
+  text: "I Can Get It for You Wholesale on Broadway"
+- date: "1969"
+  text: "Bob & Carol & Ted & Alice; Academy Award nomination"
+- date: "1970"
+  text: "M*A*S*H"
+- date: "1973"
+  text: "The Long Goodbye"
+- date: "1986-01-03"
+  text: "\"The Misfortune Cookie\" airs"
+- date: "1994"
+  text: "First appears as Jack Geller on Friends"
+- date: "2001"
+  text: "Ocean's Eleven"
 sources:
 - title: Elliott Gould - Wikipedia
   url: https://en.wikipedia.org/wiki/Elliott_Gould
@@ -20,6 +38,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

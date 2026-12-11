@@ -14,16 +14,40 @@ born: '1913-11-06'
 died: '1994-05-24'
 born_place: "New York City, New York"
 died_place: "Sherman Oaks, California"
-bio: >-
-  Novelist and screenwriter Martin M. Goldsmith wrote two fifth-season Twilight Zone episodes in 1964,
-  What's in the Box and The Encounter; the latter, about a Japanese-American gardener and a WWII veteran,
-  was long kept out of syndication because of its racial content. He is best remembered for the noir Detour
-  (1945), adapted from his own novel, and for an Oscar nomination for The Narrow Margin.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martin_Goldsmith_(screenwriter)
 ids:
   wikidata: Q6775545
   imdb: nm0326107
+bio: >-
+  Martin M. Goldsmith was a novelist and screenwriter. He published the novels Double Jeopardy (1938), Detour
+  (1939) and Shadows at Noon (1943), and adapted Detour himself for the 1945 film. His other screenplays
+  included Blind Spot (1947), Shakedown (1950), Mission Over Korea (1953), Fort Massacre (1958) and Cast a
+  Long Shadow (1959), and The Narrow Margin (1952) brought him an Academy Award nomination. In 1964 he wrote
+  for The Twilight Zone, and our episode records credit him with two fifth-season scripts: "What's in the Box"
+  (1964), with Joan Blondell and William Demarest, in which a bickering cab driver's television starts showing
+  scenes from his own life, including events that have not happened yet, and "The Encounter" (1964), with
+  Neville Brand and George Takei, in which a World War II veteran and a young Japanese-American gardener are
+  drawn into tension and guilt by a samurai sword brought home from the war.
+timeline:
+- date: "1913-11-06"
+  text: "Born"
+- date: "1938"
+  text: "Double Jeopardy, his first novel"
+- date: "1939"
+  text: "Detour, the novel"
+- date: "1945"
+  text: "Detour, the film, from his screenplay"
+- date: "1952"
+  text: "The Narrow Margin; Academy Award nomination"
+- date: "1959"
+  text: "Cast a Long Shadow"
+- date: "1964-03-13"
+  text: "\"What's in the Box\" airs"
+- date: "1964-05-01"
+  text: "\"The Encounter\" airs"
+- date: "1994-05-24"
+  text: "Dies"
 sources:
 - title: Martin Goldsmith (screenwriter) - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Goldsmith_(screenwriter)
@@ -31,4 +55,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q6775545
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

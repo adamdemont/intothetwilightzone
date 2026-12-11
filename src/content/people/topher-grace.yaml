@@ -3,14 +3,36 @@ roles:
 - actor
 born: '1978-07-12'
 born_place: "New York City, New York"
-bio: >-
-  Topher Grace starred in "Try, Try" (2020), a second-season episode of the Jordan Peele revival about a man who
-  has lived the same day repeatedly and uses it to charm a woman (Kylie Bunbury). He became known as Eric Forman
-  on That '70s Show and later appeared in Spider-Man 3, Interstellar and BlacKkKlansman.
 relevance: core
 ids:
   wikidata: Q277978
   imdb: nm0333410
+bio: >-
+  Topher Grace was born in New York City. He played Eric Forman on Fox's That '70s Show from 1998 to 2005, and
+  his film work in those years included Traffic (2000), Mona Lisa Smile (2003) and In Good Company (2004),
+  which with P.S. won him the National Board of Review's 2004 breakthrough award. He went on to play Eddie
+  Brock, who becomes Venom, in Spider-Man 3 (2007), and to appear in Predators (2010), Interstellar (2014) and
+  BlacKkKlansman (2018), in which he played David Duke. From 2021 to 2023 he led the ABC sitcom Home
+  Economics. On the 2019 Twilight Zone revival he starred with Kylie Bunbury in "Try, Try" (2020), a second-
+  season episode in which a woman meets a charming stranger at a museum who seems to know exactly what she
+  will say and do next, because he has lived the same day many times before.
+timeline:
+- date: "1998"
+  text: "That '70s Show begins (to 2005), as Eric Forman"
+- date: "2000"
+  text: "Traffic"
+- date: "2004"
+  text: "In Good Company; National Board of Review breakthrough award"
+- date: "2007"
+  text: "Spider-Man 3, as Eddie Brock"
+- date: "2014"
+  text: "Interstellar"
+- date: "2018"
+  text: "BlacKkKlansman, as David Duke"
+- date: "2020-06-25"
+  text: "\"Try, Try\" is released"
+- date: "2021"
+  text: "Home Economics begins (to 2023)"
 sources:
 - title: Topher Grace - Wikipedia
   url: https://en.wikipedia.org/wiki/Topher_Grace
@@ -21,6 +43,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

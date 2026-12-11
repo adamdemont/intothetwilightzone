@@ -3,6 +3,25 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-11 — Fuller people pages, batch 7
+
+Visitors can now:
+- Read a full biography and a dated timeline on 49 more people pages: cast and writers of the 2019 series, the
+  original series' composers, make-up, casting, writers and guest stars, the radio dramas' host Stacy Keach and
+  Night Gallery's producer Jack Laird: Morena Baccarin, Ike Barinholtz, Barbara Barrie, Patricia Barry, Zazie Beetz,
+  John Cho, Donna Douglas, Jenna Elfman, Taissa Farmiga, Martin M. Goldsmith, Ginnifer Goodwin, Elliott Gould,
+  Harold Gould, Topher Grace, Virginia Gregg, Kevin Hagen, Murray Hamilton, Doug Jones, Stacy Keach, Greg Kinnear,
+  Nancy Kulp, Will Kuluva, Jack Laird, Sanaa Lathan, Frances McDormand, Joel McHale, Ian McShane, Glen Morgan,
+  Tracy Morgan, Kumail Nanjiani, Christian Nyby, Osgood Perkins, Billy Porter, Sue Randall, Seth Rogen,
+  Leonard Rosenman, Adam Scott, Nathan Scott, Rhea Seehorn, Robert F. Simon, Jimmi Simpson, Maxine Stuart,
+  Jacob Tremblay, William J. Tuttle, Nathan Van Cleave, Franz Waxman, Damon Wayans Jr., Bruce Willis, Ethel Winant.
+  Every fact is in a source listed on the page, read 2026-12-11; living people's pages give career facts only.
+- See Academy Award entries on nine earlier timelines under the year of the film, not the ceremony.
+
+Known not to work yet:
+- 1,508 of the 1,838 people pages are still under 80 words.
+- Five birthplace or role conflicts between sources are listed for Adam in the review workbook.
+
 ## 2026-12-11 — Fuller people pages, batch 6
 
 Visitors can now:

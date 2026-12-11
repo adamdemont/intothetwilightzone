@@ -3,14 +3,31 @@ born: '1972-05-12'
 born_place: "Norfolk, Virginia"
 roles:
 - actor
-bio: >-
-  Rhea Seehorn starred as Annie in "Not All Men" (2019), the 2019 revival episode about a meteor shower that appears
-  to drive the men of a town to violence. She is best known as Kim Wexler on Better Call Saul and as the lead of
-  Vince Gilligan's Pluribus.
 relevance: core
 ids:
   wikidata: Q4502477
   imdb: nm0781533
+bio: >-
+  Rhea Seehorn was born in Norfolk, Virginia, and graduated from George Mason University. She played Roxanne
+  Harris on Whitney (2011 to 2013) and Ellen Swatello on Franklin & Bash (2011 to 2014) before her best-known
+  role, Kim Wexler on Better Call Saul (2015 to 2022), which brought her two Primetime Emmy
+  nominations for Outstanding Supporting Actress in a Drama Series and a TCA Award for Individual Achievement
+  in Drama. She co-created, directed and starred in AMC's web series Cooper's Bar (2022 to 2023), which earned
+  her another Emmy nomination, and since 2025 she has played the novelist Carol Sturka in Pluribus, winning a
+  Golden Globe and a Critics' Choice Television Award. On Jordan Peele's 2019 Twilight Zone she starred in
+  "Not All Men" (2019) with Taissa Farmiga and Ike Barinholtz, in which a red meteor shower over a small town
+  seems to turn the men violent and two sisters must survive the night.
+timeline:
+- date: "2011"
+  text: "Whitney and Franklin & Bash"
+- date: "2015"
+  text: "Better Call Saul begins (to 2022), as Kim Wexler"
+- date: "2019-05-09"
+  text: "\"Not All Men\" is released"
+- date: "2022"
+  text: "Cooper's Bar (to 2023), which she co-created"
+- date: "2025-11-07"
+  text: "Pluribus premieres, with Seehorn as Carol Sturka"
 sources:
 - title: Rhea Seehorn - Wikipedia
   url: https://en.wikipedia.org/wiki/Rhea_Seehorn
@@ -19,7 +36,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 2019-series
 categories:

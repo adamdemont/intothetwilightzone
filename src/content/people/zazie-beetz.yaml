@@ -7,11 +7,30 @@ tz_credits:
   role: Sophie Gelson
   ref: 2019/blurryman
 born: '1991-06-01'
+born_place: "Berlin, Germany"
 bio: >-
-  German-American actress Zazie Beetz broke out on Atlanta and played Domino in Deadpool 2. She led the
-  first-season finale "Blurryman", a meta episode about a Twilight Zone writer haunted by a figure in
-  the background of every shot, which ends with an appearance by Rod Serling himself.
+  Zazie Beetz was born in Berlin. She played Van in Atlanta (2016 to 2022), which brought her an Emmy
+  nomination, Domino in Deadpool 2 (2018) and Sophie Dumond in Joker (2019), and later Stagecoach Mary in The
+  Harder They Fall (2021). On Jordan Peele's 2019 Twilight Zone she played Sophie Gelson, the lead of
+  "Blurryman" (2019), a writer on the revival who notices a blurry figure lurking in the background of the
+  show's footage and seemingly following her off the set; the episode, which closed the first season, features
+  Seth Rogen as himself.
+timeline:
+- date: "2016"
+  text: "Atlanta begins (to 2022)"
+- date: "2018"
+  text: "Deadpool 2"
+- date: "2019"
+  text: "Joker"
+- date: "2019-05-30"
+  text: "\"Blurryman\" is released, with Beetz as Sophie Gelson"
+- date: "2021"
+  text: "The Harder They Fall"
 sources:
 - title: Sophie Gelson - The Twilight Zone (TVmaze)
   url: https://www.tvmaze.com/characters/628305/the-twilight-zone-sophie-gelson
-last_verified: '2026-11-19'
+- title: "Zazie Beetz"
+  url: https://en.wikipedia.org/wiki/Zazie_Beetz
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Episode details from our episode record."
+last_verified: '2026-12-11'

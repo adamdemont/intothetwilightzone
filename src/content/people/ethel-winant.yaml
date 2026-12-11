@@ -6,17 +6,35 @@ tz_credits:
 - series: The Twilight Zone (1959)
   work: series
   role: casting (credited 1960-1961)
-died: '2003'
 born: '1922-08-05'
 born_place: "Worcester, Massachusetts"
 died_place: "Los Angeles, California"
-bio: >-
-  Ethel Winant cast the original Twilight Zone during its second season, one of the CBS casting executives credited
-  on the series. She had built her reputation casting live drama for CBS, including Playhouse 90, and became known
-  for bringing stage actors and new faces to television. In 1973 she became the first woman named a vice president
-  at a television network, and she later held senior programming posts at CBS and NBC. She died in 2003.
 ids:
   wikidata: Q52159088
+died: "2003-11-29"
+bio: >-
+  Ethel Winant was born Ethel Wald in Worcester, Massachusetts. She studied at the University of California,
+  Berkeley, and took a master's in theatre at Whittier College, worked as a riveter at Lockheed during World
+  War II, and worked behind the scenes at the Pasadena Playhouse before producing theatre in Los Angeles. In
+  the late 1940s she assisted a Broadway producer on plays including A Streetcar Named Desire. In the 1950s
+  she was a casting director for the live dramas Studio One and Playhouse 90, and in the 1960s and 1970s she
+  cast CBS series including The Twilight Zone, Hawaii Five-O and The Mary Tyler Moore Show; our records credit
+  her casting on The Twilight Zone in 1960 and 1961. In 1973 she became a vice president of CBS, described as
+  the first woman executive in television. She later produced at the Children's Television Workshop, became
+  NBC's vice president of television movies and miniseries, and produced films including George Wallace,
+  earning three Emmy nominations in the 1990s. She was inducted into the Television Hall of Fame in 1999 and
+  died in Los Angeles in November 2003, aged 81.
+timeline:
+- date: "1922-08-05"
+  text: "Born Ethel Wald in Worcester, Massachusetts"
+- date: "1960"
+  text: "Credited for casting on The Twilight Zone (to 1961)"
+- date: "1973"
+  text: "Becomes a vice president of CBS"
+- date: "1999"
+  text: "Inducted into the Television Hall of Fame"
+- date: "2003-11-29"
+  text: "Dies in Los Angeles"
 sources:
 - title: 'Wikipedia: Ethel Winant'
   url: https://en.wikipedia.org/wiki/Ethel_Winant
@@ -42,7 +60,7 @@ media:
   rights: link-only
 research_confidence: medium
 relevance: core
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/directors
 - people/producers

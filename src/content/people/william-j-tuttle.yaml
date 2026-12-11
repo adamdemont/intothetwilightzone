@@ -13,16 +13,41 @@ tz_credits:
 born: '1912-04-13'
 died: '2007-07-27'
 died_place: "Los Angeles, California"
-bio: >-
-  As head of MGM's makeup department, William Tuttle supplied the original Twilight Zone, which filmed on the MGM
-  lot, with many of its most memorable faces, including the pig-snouted doctors and nurses of Eye of the Beholder
-  and the grotesque Mardi Gras masks of The Masks. In 1965 he became the first makeup artist honored with an Academy
-  Award, an honorary Oscar for 7 Faces of Dr. Lao, and he later designed the makeup for Young Frankenstein.
 links:
   wikipedia: https://en.wikipedia.org/wiki/William_J._Tuttle
 ids:
   wikidata: Q1148054
   imdb: nm0878369
+born_place: "Jacksonville, Florida"
+bio: >-
+  William J. Tuttle was born in Jacksonville, Florida, moved to Los Angeles in 1930 and took art classes at
+  the University of Southern California. In 1934 he went to MGM as assistant to the makeup artist Jack Dawn,
+  and he later became head of the studio's makeup department. He supervised makeup on The Wizard of Oz (1939)
+  and Father of the Bride (1950), and his later work included Young Frankenstein and Logan's Run. In 1965 he
+  received a special Academy Award for his makeup for 7 Faces of Dr. Lao, seventeen years before makeup became
+  a regular Oscar category. He made many contributions to The Twilight Zone; for "Eye of the Beholder" (1960)
+  he reused pieces made for The Time Machine, and our episode records also credit him with the makeup for Rod
+  Serling's "The Masks" (1964), directed by Ida Lupino. He died at his home in Pacific Palisades, Los Angeles,
+  in July 2007, aged 95.
+timeline:
+- date: "1912-04-13"
+  text: "Born in Jacksonville, Florida"
+- date: "1930"
+  text: "Moves to Los Angeles"
+- date: "1934"
+  text: "Joins MGM as Jack Dawn's assistant"
+- date: "1939"
+  text: "The Wizard of Oz"
+- date: "1950"
+  text: "Father of the Bride"
+- date: "1960-11-11"
+  text: "\"Eye of the Beholder\" airs"
+- date: "1964-03-20"
+  text: "\"The Masks\" airs"
+- date: "1965"
+  text: "Special Academy Award for 7 Faces of Dr. Lao"
+- date: "2007-07-27"
+  text: "Dies in Pacific Palisades, Los Angeles"
 sources:
 - title: William J. Tuttle - Wikipedia
   url: https://en.wikipedia.org/wiki/William_J._Tuttle
@@ -38,6 +63,6 @@ sources:
   url: https://www.wikidata.org/wiki/Q1148054
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: high

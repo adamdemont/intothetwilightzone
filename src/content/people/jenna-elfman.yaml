@@ -3,15 +3,42 @@ born: '1971-09-30'
 born_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Jenna Elfman co-starred in "A Human Face," a 2020 episode of the Jordan Peele revival in which grieving parents
-  encounter an alien that can take the form of their dead daughter. She won a Golden Globe as the free-spirited
-  Dharma on Dharma & Greg (1997-2002). Her later work includes Fear the Walking Dead and films such as EDtv and
-  Keeping the Faith.
 relevance: core
 ids:
   wikidata: Q229249
   imdb: nm0001184
+bio: >-
+  Jenna Elfman was born in Los Angeles. She began as a dancer in music videos, including Depeche Mode's "Halo"
+  (1990), toured with ZZ Top in 1994 and appeared in commercials before making her film debut in Grosse Pointe
+  Blank (1997). From 1997 to 2002 she played the title role of Dharma on ABC's Dharma & Greg, winning the 1999
+  Golden Globe for Best Actress in a Television Musical or Comedy and earning three Primetime Emmy
+  nominations. Her films include Krippendorf's Tribe (1998), EDtv (1999), Keeping the Faith (2000) and Looney
+  Tunes: Back in Action (2003), and her later series include Accidentally on Purpose (2009 to 2010), 1600 Penn
+  (2012 to 2013), Imaginary Mary (2017) and Fear the Walking Dead, where she was a regular from 2018 to 2023.
+  On the 2019 Twilight Zone revival she starred with Christopher Meloni in "A Human Face" (2020), a second-
+  season episode about a couple mourning their young daughter who are visited by a strange presence in their
+  basement.
+timeline:
+- date: "1990"
+  text: "Dances in Depeche Mode's \"Halo\" video"
+- date: "1997"
+  text: "Grosse Pointe Blank, her film debut; Dharma & Greg begins (to 2002)"
+- date: "1999"
+  text: "Golden Globe for Dharma & Greg; EDtv"
+- date: "2000"
+  text: "Keeping the Faith"
+- date: "2003"
+  text: "Looney Tunes: Back in Action"
+- date: "2009"
+  text: "Accidentally on Purpose (to 2010)"
+- date: "2012"
+  text: "1600 Penn (to 2013)"
+- date: "2017"
+  text: "Imaginary Mary"
+- date: "2018"
+  text: "Joins Fear the Walking Dead (to 2023)"
+- date: "2020-06-25"
+  text: "\"A Human Face\" is released"
 sources:
 - title: Jenna Elfman - Wikipedia
   url: https://en.wikipedia.org/wiki/Jenna_Elfman
@@ -20,6 +47,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

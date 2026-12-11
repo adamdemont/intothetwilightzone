@@ -10,15 +10,46 @@ born: '1931-05-23'
 died: '2026-10-28'
 born_place: "Chicago, Illinois"
 died_place: "Manhattan, New York"
-bio: >-
-  Barbara Barrie played Myra, the sister who keeps trying to set up her brother Charley (Robert Duvall) with dates
-  while he falls for a doll, in "Miniature" (1963). A stage actress from Chicago, she earned a Tony nomination for
-  the original production of Company (1970). She received an Academy Award nomination for Breaking Away (1979),
-  and on television she played Barney's wife Elizabeth on Barney Miller.
 relevance: core
 ids:
   wikidata: Q266368
   imdb: nm0057363
+bio: >-
+  Barbara Barrie was born Barbara Ann Berman in Chicago and earned a BFA in drama from the University of Texas
+  at Austin in 1952. On The Twilight Zone she played Myra Russell opposite Robert Duvall in Charles Beaumont's
+  "Miniature" (1963), the story of a shy misfit who becomes convinced that the tiny woman in a museum
+  dollhouse is alive. She won the Best Actress award at Cannes for One Potato, Two Potato (1964), originated
+  Sarah in Stephen Sondheim's Company (1970), which brought her a 1971 Tony nomination, and won a 1974 Drama
+  Desk Award for The Killdeer. She was nominated for the Academy Award for Best Supporting Actress for
+  Breaking Away (1979), and repeated her role as Evelyn Stohler in the television series (1980 to 1981),
+  earning an Emmy nomination. She also played Harriet Benjamin in Private Benjamin (1980), Elizabeth Miller on
+  Barney Miller (1975 to 1978) and Helen Keane on Suddenly Susan (1996 to 2000), and wrote books including
+  Adam ZigZag (1994) and Second Act (1997). She died at her home in Manhattan on October 28, 2026, aged 95.
+timeline:
+- date: "1931-05-23"
+  text: "Born Barbara Ann Berman in Chicago"
+- date: "1952"
+  text: "BFA in drama, University of Texas at Austin"
+- date: "1963-02-21"
+  text: "\"Miniature\" airs, with Barrie as Myra Russell"
+- date: "1964"
+  text: "One Potato, Two Potato; Best Actress at Cannes"
+- date: "1970"
+  text: "Company, as Sarah"
+- date: "1971"
+  text: "Tony nomination for Company"
+- date: "1974"
+  text: "Drama Desk Award for The Killdeer"
+- date: "1975"
+  text: "Barney Miller (to 1978)"
+- date: "1979"
+  text: "Breaking Away; Academy Award nomination"
+- date: "1980"
+  text: "Private Benjamin; Breaking Away series (to 1981)"
+- date: "1996"
+  text: "Suddenly Susan (to 2000)"
+- date: "2026-10-28"
+  text: "Dies in Manhattan"
 sources:
 - title: Barbara Barrie - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Barrie
@@ -31,7 +62,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:
