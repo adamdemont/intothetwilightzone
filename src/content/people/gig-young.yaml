@@ -8,11 +8,39 @@ tz_credits:
   ref: 1959/walking-distance
 born: '1913-11-04'
 died: '1978-10-19'
+born_place: "St. Cloud, Minnesota"
+died_place: "New York City, New York"
 bio: >-
-  Gig Young was a suave Warner Bros. supporting player who won the Best Supporting Actor Oscar for They
-  Shoot Horses, Don't They?. He starred in "Walking Distance", one of Rod Serling's most personal scripts,
-  as a burned-out advertising executive who walks back into his own childhood.
+  Gig Young was born Byron Elsworth Barr in St. Cloud, Minnesota. He took his professional name from the
+  character he played in The Gay Sisters (1942), after preview audiences praised the part. He was nominated
+  for the Academy Award for Best Supporting Actor for Come Fill the Cup (1951) and Teacher's Pet (1958), and
+  won it for They Shoot Horses, Don't They? (1969). On television he hosted Warner Bros. Presents for ABC
+  (1955 to 1956) and starred with David Niven and Charles Boyer in The Rogues (1964 to 1965), directing more
+  of its episodes than either. On The Twilight Zone he played Martin Sloan in Rod Serling's "Walking Distance"
+  (1959), the fifth episode, a burned-out advertising executive who walks back into his hometown and finds it
+  exactly as it was in the summers of his boyhood. He died in New York City in 1978.
+timeline:
+- date: "1942"
+  text: "The Gay Sisters gives him his stage name"
+- date: "1951"
+  text: "Come Fill the Cup; Academy Award nomination"
+- date: "1955"
+  text: "Hosts Warner Bros. Presents (to 1956)"
+- date: "1958"
+  text: "Teacher's Pet; second Academy Award nomination"
+- date: "1959-10-30"
+  text: "\"Walking Distance\" airs, with Young as Martin Sloan"
+- date: "1964"
+  text: "The Rogues (to 1965)"
+- date: "1970"
+  text: "Academy Award for They Shoot Horses, Don't They? (1969)"
+- date: "1978-10-19"
+  text: "Dies in New York City"
 sources:
 - title: Walking Distance - TVmaze
   url: https://www.tvmaze.com/episodes/69449/the-twilight-zone-1x05-walking-distance
-last_verified: '2026-11-19'
+- title: "Gig Young"
+  url: https://en.wikipedia.org/wiki/Gig_Young
+  publisher: "Wikipedia"
+  note: "Birth name, stage name, Academy Awards, television, Twilight Zone role."
+last_verified: '2026-12-11'

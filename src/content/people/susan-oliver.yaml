@@ -6,15 +6,37 @@ died_place: "Woodland Hills, California"
 roles:
 - actor
 - director
-bio: >-
-  Susan Oliver played Teenya, the Martian woman who befriends Roddy McDowall's stranded astronaut in "People Are
-  Alike All Over," and later appeared in Night Gallery's "The Tune in Dan's Café." She is famous to Star Trek fans
-  as Vina, the green-skinned Orion illusion of the original pilot "The Cage." She was a regular on Peyton Place
-  and later directed television. An accomplished pilot, she flew solo across the Atlantic in 1967.
 relevance: core
 ids:
   wikidata: Q273180
   imdb: nm0647010
+bio: >-
+  Susan Oliver was born Charlotte Gercke in New York City. On The Twilight Zone she played Teenya in "People
+  Are Alike All Over" (1960), one of the warm, welcoming Martians who greet a fearful biologist after his ship
+  lands on Mars. She played Vina in "The Cage" (1964), the first Star Trek pilot, whose scenes were reused in
+  the 1966 episode "The Menagerie", and Ann Howard in 48 episodes of Peyton Place in 1966. A pilot as well as
+  an actress, she flew her own Aero Commander solo across the Atlantic in 1967, the fourth woman to cross it
+  solo in a single-engined plane, and in 1970 co-piloted the winning plane in the Powder Puff Derby. Her one
+  Emmy nomination came in 1976, for playing the aviator Neta Snook in the television film Amelia Earhart. She
+  later directed, through the AFI's Directing Workshop for Women and on episodes of M*A*S*H and Trapper John,
+  M.D. She died in Woodland Hills, California, in 1990.
+timeline:
+- date: "1960-03-25"
+  text: "\"People Are Alike All Over\" airs, with Oliver as Teenya"
+- date: "1964"
+  text: "Vina in Star Trek's first pilot, \"The Cage\""
+- date: "1966"
+  text: "Ann Howard on Peyton Place"
+- date: "1967"
+  text: "Flies the Atlantic solo"
+- date: "1970"
+  text: "Co-pilots the winning plane in the Powder Puff Derby"
+- date: "1976"
+  text: "Emmy nomination for Amelia Earhart"
+- date: "1977"
+  text: "Writes and directs the short Cowboysan"
+- date: "1990-05-10"
+  text: "Dies in Woodland Hills, California"
 sources:
 - title: Susan Oliver - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Oliver
@@ -23,7 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

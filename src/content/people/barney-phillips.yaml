@@ -5,15 +5,32 @@ born_place: "St. Louis, Missouri"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Barney Phillips appeared in four original-series episodes, most memorably as Haley, the diner counterman who reveals
-  a third eye under his hat at the end of "Will the Real Martian Please Stand Up?" He was also in "The Purple Testament,"
-  "A Thing About Machines" and "Miniature." On television he played Sgt. Ed Jacobs opposite Jack Webb on Dragnet
-  and Doc Kaiser on Twelve O'Clock High.
 relevance: core
 ids:
   wikidata: Q4861767
   imdb: nm0680237
+bio: >-
+  Barney Phillips, born Bernard Philip Ofner in St. Louis, was Sergeant Ed Jacobs on the original Dragnet and
+  Major "Doc" Kaiser on Twelve O'Clock High (1964 to 1967); later he was Fletcher Huff on The Betty White Show
+  and Judge Buford Potts on The Dukes of Hazzard. He made four Twilight Zone appearances: Captain E. L.
+  Gunther in "The Purple Testament" (1960), the television repairman in "A Thing About Machines" (1960),
+  Haley, the diner cook who turns out to be a three-eyed visitor from another world, in "Will the Real Martian
+  Please Stand Up?" (1961), and Diemel in "Miniature" (1963). He died of cancer in Los Angeles in 1982.
+timeline:
+- date: "1952"
+  text: "Sergeant Ed Jacobs on Dragnet"
+- date: "1960-02-12"
+  text: "\"The Purple Testament\" airs"
+- date: "1960-10-28"
+  text: "\"A Thing About Machines\" airs"
+- date: "1961-05-26"
+  text: "\"Will the Real Martian Please Stand Up?\" airs, with Phillips as Haley"
+- date: "1963-02-21"
+  text: "\"Miniature\" airs"
+- date: "1964"
+  text: "Twelve O'Clock High (to 1967)"
+- date: "1982-08-17"
+  text: "Dies in Los Angeles"
 sources:
 - title: Barney Phillips - Wikipedia
   url: https://en.wikipedia.org/wiki/Barney_Phillips
@@ -22,6 +39,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

@@ -2,18 +2,35 @@ name: Wally Cox
 born: '1924-12-06'
 died: '1973-02-15'
 born_place: "Detroit, Michigan"
-died_place: "Hollywood, California"
 roles:
 - actor
 - voice actor
-bio: >-
-  Wally Cox starred as James Elwood, a shy computer programmer whose romantic advice comes from a jealous computer,
-  in "From Agnes – With Love" (1964), and later appeared in the Night Gallery segment "Junior" (1971). He starred
-  as Mister Peepers on early television, voiced Underdog and was a regular on Hollywood Squares.
 relevance: core
 ids:
   wikidata: Q240998
   imdb: nm0185281
+died_place: "Bel Air, Los Angeles, California"
+bio: >-
+  Wally Cox, born Wallace Maynard Cox in Detroit, grew up partly in Evanston, Illinois, where he became
+  friends with Marlon Brando; the two later shared a home and stayed close all his life. After Army service he
+  supported his family by making and selling jewelry, and his comic monologues at parties led to nightclub
+  bookings, including the Village Vanguard from December 1948. He starred as the title character of
+  NBC's Mister Peepers (1952 to 1955) and as the hero of The Adventures of Hiram Holliday, voiced the cartoon
+  hero Underdog (1964 to 1967), and was a regular in the upper-left square of Hollywood Squares. On The
+  Twilight Zone he played James Elwood in "From Agnes, with Love" (1964), a timid programmer who asks the
+  world's most advanced computer for advice on romance. He died at his home in Los Angeles in 1973, at 48, of
+  a heart attack.
+timeline:
+- date: "1948"
+  text: "Begins at the Village Vanguard"
+- date: "1952"
+  text: "Mister Peepers begins on NBC (to 1955)"
+- date: "1964"
+  text: "Begins voicing Underdog (to 1967)"
+- date: "1964-02-14"
+  text: "\"From Agnes, with Love\" airs, with Cox as James Elwood"
+- date: "1973-02-15"
+  text: "Dies at home in Los Angeles"
 sources:
 - title: Wally Cox - Wikipedia
   url: https://en.wikipedia.org/wiki/Wally_Cox
@@ -22,7 +39,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/voice-actors

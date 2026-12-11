@@ -5,15 +5,32 @@ born_place: "Salem, Massachusetts"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  John Larch appeared in three original-series episodes: as Sheriff Koch in "Dust," as the psychiatrist Dr. Rathmann
-  in "Perchance to Dream," and as the terrified father of the all-powerful child Anthony Fremont in "It's a Good
-  Life." A stalwart of film and television westerns and crime dramas, he played the San Francisco police chief in
-  Dirty Harry and appeared in Play Misty for Me. He was a regular on the western Arrest and Trial.
 relevance: core
 ids:
   wikidata: Q1644990
   imdb: nm0488024
+bio: >-
+  John Larch, born in Salem, Massachusetts, played the lead in the radio serial Captain Starr of Space (1953
+  to 1954) before a long run of film and television roles. He appeared in three Twilight Zone episodes: as the
+  psychiatrist Dr. Eliot Rathmann in "Perchance to Dream" (1959), as Sheriff Koch in "Dust" (1961), and as Mr.
+  Fremont, the father of the all-powerful child played by Bill Mumy, in "It's a Good Life" (1961). In films he
+  played General George S. Patton Jr. in Miracle of the White Stallions (1963) and appeared in both Play Misty
+  for Me and Dirty Harry (1971). He died in Los Angeles in 2005.
+timeline:
+- date: "1953"
+  text: "Captain Starr of Space on radio (to 1954)"
+- date: "1959-11-27"
+  text: "\"Perchance to Dream\" airs, with Larch as Dr. Rathmann"
+- date: "1961-01-06"
+  text: "\"Dust\" airs, with Larch as Sheriff Koch"
+- date: "1961-11-03"
+  text: "\"It's a Good Life\" airs, with Larch as Mr. Fremont"
+- date: "1963"
+  text: "Miracle of the White Stallions"
+- date: "1971"
+  text: "Play Misty for Me and Dirty Harry"
+- date: "2005-10-16"
+  text: "Dies in Los Angeles"
 sources:
 - title: John Larch - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Larch
@@ -22,6 +39,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

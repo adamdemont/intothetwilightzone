@@ -5,14 +5,30 @@ born: '1905-02-27'
 died: '1968-09-18'
 born_place: "Niagara Falls, New York"
 died_place: "New York City, New York"
-bio: >-
-  Franchot Tone played Colonel Archie Taylor, the club member who bets a compulsive talker $500,000 that he cannot
-  stay silent for a year, in Rod Serling's "The Silence" (1961). A Group Theatre stage actor who became an MGM leading
-  man, he was nominated for the Academy Award for Mutiny on the Bounty (1935) and was married to Joan Crawford.
 relevance: core
 ids:
   wikidata: Q457229
   imdb: nm0867144
+bio: >-
+  Franchot Tone, born Stanislaus Pascal Franchot Tone in Niagara Falls, New York, led the drama club at
+  Cornell, graduating in 1927, and acted with the Theatre Guild and the Group Theatre before Hollywood. He co-
+  starred with Gary Cooper in The Lives of a Bengal Lancer (1935), was nominated for the Academy Award for
+  Best Actor for Mutiny on the Bounty (1935), and starred in Billy Wilder's wartime espionage film Five Graves
+  to Cairo. On The Twilight Zone he played Colonel Archie Taylor in Rod Serling's "The Silence" (1961), a
+  wealthy club member who, fed up with a chattering fellow member, offers him half a million dollars to stay
+  completely silent for a year while living in a glass room. He later played Dr. Freeland, Ben Casey's
+  supervisor, in 27 episodes from 1965 to 1966. He died in New York City in 1968.
+timeline:
+- date: "1927"
+  text: "Graduates from Cornell"
+- date: "1935"
+  text: "Mutiny on the Bounty; Academy Award nomination"
+- date: "1961-04-28"
+  text: "\"The Silence\" airs, with Tone as Colonel Taylor"
+- date: "1965"
+  text: "Joins Ben Casey (to 1966)"
+- date: "1968-09-18"
+  text: "Dies in New York City"
 sources:
 - title: Franchot Tone - Wikipedia
   url: https://en.wikipedia.org/wiki/Franchot_Tone
@@ -23,6 +39,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

@@ -5,15 +5,38 @@ born: '1920-08-13'
 died: '1992-04-16'
 born_place: "Griswold, Iowa"
 died_place: "Sacramento, California"
-bio: >-
-  Neville Brand starred opposite George Takei in "The Encounter" (1964), a two-hander in which a bitter World War
-  II veteran and a young Japanese American gardener confront each other in an attic; its handling of Pearl Harbor
-  led CBS to keep it out of syndication for decades. Brand was one of the most decorated American soldiers of the
-  war, and played heavies in Stalag 17, Birdman of Alcatraz and Tobe Hooper's Eaten Alive.
 relevance: core
 ids:
   wikidata: Q1982288
   imdb: nm0104507
+bio: >-
+  Neville Brand, born in Griswold, Iowa, served in the Army from 1941 to 1945 as a sergeant and platoon leader
+  with the 83rd Infantry Division in the Ardennes, Rhineland and Central European campaigns; he was wounded in
+  April 1945 and received the Silver Star and the Purple Heart. In films he played Chester in D.O.A. (1950),
+  Duke in Stalag 17 (1953), James V. Dunn in Riot in Cell Block 11 (1954), which brought a BAFTA nomination,
+  and the guard Bull Ransom in Birdman of Alcatraz (1962). He played Al Capone on The Untouchables and starred
+  in the series Laredo (1965 to 1967). On The Twilight Zone he played Fenton, a Second World War veteran,
+  opposite George Takei in "The Encounter" (1964), in which a samurai sword brought home from the war stirs
+  tension and guilt between Fenton and a young Japanese-American gardener. He died in Sacramento in 1992.
+timeline:
+- date: "1941"
+  text: "Enters the Army (to 1945)"
+- date: "1945"
+  text: "Wounded in Germany; later awarded the Silver Star"
+- date: "1950"
+  text: "D.O.A."
+- date: "1953"
+  text: "Stalag 17"
+- date: "1954"
+  text: "Riot in Cell Block 11; BAFTA nomination"
+- date: "1962"
+  text: "Birdman of Alcatraz"
+- date: "1964-05-01"
+  text: "\"The Encounter\" airs, with Brand as Fenton"
+- date: "1965"
+  text: "Laredo begins (to 1967)"
+- date: "1992-04-16"
+  text: "Dies in Sacramento, California"
 sources:
 - title: Neville Brand - Wikipedia
   url: https://en.wikipedia.org/wiki/Neville_Brand
@@ -24,6 +47,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

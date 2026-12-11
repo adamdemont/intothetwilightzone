@@ -5,16 +5,36 @@ roles:
 born: '1925-02-03'
 died: '2005-06-25'
 born_place: "Platteville, Wisconsin"
-died_place: "Lillian Booth Actors Home, New Jersey"
-bio: >-
-  John Fiedler played the department-store manager Mr. Dundee, who fires Art Carney's drunken Santa, in "The Night
-  of the Meek" (1960), and appeared in "Cavender Is Coming" (1962). He was Juror No. 2 in 12 Angry Men, the meek
-  patient Mr. Peterson on The Bob Newhart Show, and the voice of Piglet in Disney's Winnie the Pooh films for nearly
-  four decades.
 relevance: core
 ids:
   wikidata: Q944638
   imdb: nm0275835
+died_place: "Englewood, New Jersey"
+bio: >-
+  John Fiedler, born in Platteville, Wisconsin, made his film debut as Juror No. 2 in 12 Angry Men (1957) and
+  played Karl Lindner in A Raisin in the Sun, on Broadway and in the 1961 film. On The Twilight Zone he played
+  Mr. Dundee in Rod Serling's Christmas story "The Night of the Meek" (1960), in which a fired department-
+  store Santa finds a sack that gives people whatever they wish for, and a field representative in "Cavender
+  Is Coming" (1962). He played Administrator Hengist in the Star Trek episode "Wolf in the Fold" (1967) and
+  Mr. Peterson on The Bob Newhart Show (1972 to 1978), and from 1968 to 2005 was the voice of Piglet in
+  Disney's Winnie the Pooh films. He died in Englewood, New Jersey, in 2005.
+timeline:
+- date: "1957"
+  text: "Juror No. 2 in 12 Angry Men"
+- date: "1960-12-23"
+  text: "\"The Night of the Meek\" airs, with Fiedler as Mr. Dundee"
+- date: "1961"
+  text: "Karl Lindner in A Raisin in the Sun"
+- date: "1962-05-25"
+  text: "\"Cavender Is Coming\" airs"
+- date: "1967"
+  text: "Star Trek, \"Wolf in the Fold\""
+- date: "1968"
+  text: "First voices Piglet"
+- date: "1972"
+  text: "The Bob Newhart Show (to 1978)"
+- date: "2005-06-25"
+  text: "Dies in Englewood, New Jersey"
 sources:
 - title: John Fiedler - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Fiedler
@@ -25,7 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

@@ -6,14 +6,37 @@ born: '1934-07-01'
 died: '2008-05-26'
 born_place: "Lafayette, Indiana"
 died_place: "Pacific Palisades, California"
-bio: >-
-  Sydney Pollack, then a young actor, played Willie Ross, the brash director who clashes with aging star Booth Templeton,
-  in "The Trouble with Templeton" (1960). He became a leading director, winning Academy Awards for directing and
-  producing Out of Africa, and making They Shoot Horses, Don't They?, Three Days of the Condor and Tootsie.
 relevance: core
 ids:
   wikidata: Q51522
   imdb: nm0001628
+bio: >-
+  Sydney Pollack, born in Lafayette, Indiana, studied acting with Sanford Meisner at the Neighborhood
+  Playhouse in New York. As a young actor he played Arthur Willis in "The Trouble with Templeton" (1960), E.
+  Jack Neuman's story of an aging stage actor who walks onto a theater stage and finds himself back in 1927.
+  He turned to directing television, including The Fugitive and The Alfred Hitchcock Hour, with an Emmy
+  nomination for Ben Casey (1963), and then films: They Shoot Horses, Don't They? (1969), The Way We Were
+  (1973), Three Days of the Condor (1975), Tootsie (1982) and Out of Africa (1985), which won him the Academy
+  Awards for Best Director and Best Picture. He also acted, as George Fields in Tootsie and Victor Ziegler in
+  Eyes Wide Shut (1999), and co-founded Mirage Enterprises with Anthony Minghella. He died in Los Angeles in
+  2008.
+timeline:
+- date: "1952"
+  text: "Studies at the Neighborhood Playhouse (to 1954)"
+- date: "1960-12-09"
+  text: "\"The Trouble with Templeton\" airs, with Pollack as Arthur Willis"
+- date: "1963"
+  text: "Emmy nomination for directing Ben Casey"
+- date: "1969"
+  text: "They Shoot Horses, Don't They?"
+- date: "1973"
+  text: "The Way We Were"
+- date: "1982"
+  text: "Tootsie"
+- date: "1986"
+  text: "Academy Awards for Out of Africa (1985)"
+- date: "2008-05-26"
+  text: "Dies in Los Angeles"
 sources:
 - title: Sydney Pollack - Wikipedia
   url: https://en.wikipedia.org/wiki/Sydney_Pollack
@@ -24,7 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

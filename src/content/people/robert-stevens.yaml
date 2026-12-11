@@ -10,19 +10,36 @@ tz_credits:
   work: Walking Distance
   role: director
   ref: 1959/walking-distance
-born: '1920'
-died: '1989'
 born_place: "New York City, New York"
 died_place: "Westport, Connecticut"
-bio: >-
-  Robert Stevens directed the original Twilight Zone's pilot, Where Is Everybody?, and the early classic
-  Walking Distance, helping set the series' visual tone. He was a leading director on Alfred Hitchcock
-  Presents, for which he won an Emmy.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Robert_Stevens_(director)
 ids:
   wikidata: Q546777
   imdb: nm0828720
+born: "1920-12-02"
+died: "1989-08-07"
+bio: >-
+  Robert Stevens, born in New York City, produced and directed more than a hundred episodes of the live
+  anthology Suspense from 1949 to 1952 and was a frequent director of Alfred Hitchcock Presents, with 44
+  episodes from 1955 to 1961. He directed the Twilight Zone pilot, "Where Is Everybody?" (1959), in which a
+  man finds himself alone in an empty town, and the series' fifth episode, "Walking Distance" (1959). He also
+  directed the feature Change of Mind (1969) and the television films The Ghost of Sierra de Cobre (1964) and
+  Ladies of the Corridor (1975). He retired to Westport, Connecticut, in 1987 and died there in 1989, shortly
+  after being robbed and beaten in his home.
+timeline:
+- date: "1949"
+  text: "Suspense begins (to 1952)"
+- date: "1955"
+  text: "Begins directing Alfred Hitchcock Presents (44 episodes to 1961)"
+- date: "1959-10-02"
+  text: "\"Where Is Everybody?\", the Twilight Zone premiere, airs"
+- date: "1959-10-30"
+  text: "\"Walking Distance\" airs"
+- date: "1969"
+  text: "Change of Mind"
+- date: "1989-08-07"
+  text: "Dies in Westport, Connecticut"
 sources:
 - title: Robert Stevens (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Stevens_(director)
@@ -30,4 +47,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q546777
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

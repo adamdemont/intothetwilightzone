@@ -5,15 +5,38 @@ born_place: "Logan, Utah"
 died_place: "Simi Valley, California"
 roles:
 - director
-bio: >-
-  Joseph M. Newman directed four episodes in the original series' fifth season: "In Praise of Pip," "Black Leather
-  Jackets," "The Last Night of a Jockey" and "The Bewitchin' Pool," the last episode produced. He began as an assistant
-  director at MGM in the 1920s and became a solid studio director of films such as 711 Ocean Drive and the science-fiction
-  classic This Island Earth (1955).
 relevance: core
 ids:
   wikidata: Q466631
   imdb: nm0628149
+bio: >-
+  Joseph M. Newman, born in Logan, Utah, began as an assistant director at MGM with Clear All Wires! (1933),
+  worked with Ernst Lubitsch, and was twice nominated for the Academy Award for assistant direction, for David
+  Copperfield (1935) and San Francisco (1936). As a director he made 711 Ocean Drive (1950), with Edmond
+  O'Brien, the science-fiction film This Island Earth (1955) for Universal, and The Big Circus (1959) for
+  Irwin Allen, and he directed for The Alfred Hitchcock Hour. He directed four episodes of the original
+  Twilight Zone's fifth season: "In Praise of Pip" (1963), the season premiere, "The Last Night of a Jockey"
+  (1963), "Black Leather Jackets" (1964) and "The Bewitchin' Pool" (1964), the last new episode of the
+  original series. He died in Simi Valley, California, in 2006, aged 96.
+timeline:
+- date: "1933"
+  text: "Assistant director at MGM on Clear All Wires!"
+- date: "1935"
+  text: "Academy Award nomination for assistant direction, David Copperfield"
+- date: "1950"
+  text: "Directs 711 Ocean Drive"
+- date: "1955"
+  text: "This Island Earth"
+- date: "1963-09-27"
+  text: "\"In Praise of Pip\" airs"
+- date: "1963-10-25"
+  text: "\"The Last Night of a Jockey\" airs"
+- date: "1964-01-31"
+  text: "\"Black Leather Jackets\" airs"
+- date: "1964-06-19"
+  text: "\"The Bewitchin' Pool\", the last first-run episode, airs"
+- date: "2006-01-23"
+  text: "Dies in Simi Valley, California"
 sources:
 - title: Joseph M. Newman - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_M._Newman
@@ -22,6 +45,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1909-08-07 to 1909-08-17: Wikidata and the Wikipedia article (revision 1360449774) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/directors

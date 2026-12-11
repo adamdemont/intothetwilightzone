@@ -7,15 +7,37 @@ roles:
 - actor
 - director
 - writer
-bio: >-
-  Before he became a director, Paul Mazursky acted in two original-series episodes, "He's Alive," with Dennis Hopper,
-  and "The Gift." He went on to write and direct sharply observed comedies of modern life, including Bob & Carol
-  & Ted & Alice, Harry and Tonto, An Unmarried Woman and Down and Out in Beverly Hills, earning five Academy Award
-  nominations. He also continued to act, in films such as A Star Is Born (1976) and on Curb Your Enthusiasm.
 relevance: core
 ids:
   wikidata: Q270560
   imdb: nm0005196
+bio: >-
+  Paul Mazursky, born Irwin Lawrence Mazursky in Brooklyn, began as an actor in Stanley Kubrick's first
+  feature, Fear and Desire (1953), and played one of the classroom of teenagers in Blackboard Jungle (1955).
+  His early television acting included two Twilight Zone episodes, "The Gift" (1962), about a wounded stranger
+  from a crashed craft in a Mexican border village, and "He's Alive" (1963), about a young neo-Nazi street
+  speaker. He became a writer on The Danny Kaye Show in 1963 and with Larry Tucker wrote the pilot for The
+  Monkees. As a director he made Bob & Carol & Ted & Alice (1969), Harry and Tonto (1974), An Unmarried Woman
+  (1978), Moscow on the Hudson (1984), Down and Out in Beverly Hills (1986) and Enemies, A Love Story (1989),
+  and he received five Academy Award nominations, four for writing and one for producing. He died in Los
+  Angeles in 2014.
+timeline:
+- date: "1953"
+  text: "Acting debut in Fear and Desire"
+- date: "1955"
+  text: "Blackboard Jungle"
+- date: "1962-04-27"
+  text: "\"The Gift\" airs"
+- date: "1963"
+  text: "Writer on The Danny Kaye Show"
+- date: "1963-01-24"
+  text: "\"He's Alive\" airs"
+- date: "1969"
+  text: "Directs Bob & Carol & Ted & Alice"
+- date: "1978"
+  text: "An Unmarried Woman"
+- date: "2014-06-30"
+  text: "Dies in Los Angeles"
 sources:
 - title: Paul Mazursky - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Mazursky
@@ -24,7 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

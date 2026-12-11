@@ -5,14 +5,25 @@ born: '1925-07-06'
 died: '2012-01-29'
 born_place: "Rockaway Beach, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  John Rich directed two comic original-series episodes, "A Most Unusual Camera" (1960) and "A Kind of a Stopwatch"
-  (1963). He became one of television comedy's leading directors, with episodes of The Dick Van Dyke Show and Gilligan's
-  Island and, most notably, All in the Family, for which he won Emmy Awards.
 relevance: core
 ids:
   wikidata: Q3182358
   imdb: nm0723664
+bio: >-
+  John Rich, born in Rockaway Beach, New York, studied English at the University of Michigan and served as a
+  navigator in the Army Air Forces during the Second World War. He became one of television's busiest
+  directors, with episodes of The Rifleman, Gunsmoke, Bonanza, Mister Ed, The Dick Van Dyke Show, Gilligan's
+  Island, Hogan's Heroes, The Brady Bunch, All in the Family, Good Times, Barney Miller, Benson and Newhart.
+  He won one Emmy for The Dick Van Dyke Show and two for All in the Family, and in the 1980s formed a company
+  with Henry Winkler that produced MacGyver. For The Twilight Zone he directed two stories about strange
+  devices: "A Most Unusual Camera" (1960) and "A Kind of a Stopwatch" (1963). He died in Los Angeles in 2012.
+timeline:
+- date: "1960-12-16"
+  text: "\"A Most Unusual Camera\" airs"
+- date: "1963-10-18"
+  text: "\"A Kind of a Stopwatch\" airs"
+- date: "2012-01-29"
+  text: "Dies in Los Angeles"
 sources:
 - title: John Rich (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Rich_(director)
@@ -23,6 +34,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/directors

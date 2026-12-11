@@ -18,20 +18,37 @@ tz_credits:
   work: I Am the Night—Color Me Black
   role: director
   ref: 1959/i-am-the-nightcolor-me-black
-born: '1909'
-died: '1977'
 born_place: "Milwaukee, Wisconsin"
 died_place: "San Diego, California"
-bio: >-
-  Character actor turned director Abner Biberman directed four original-series episodes: The Dummy, The
-  Incredible World of Horace Ford, Number 12 Looks Just Like You and I Am the Night—Color Me Black. He
-  had spent the 1930s and 1940s playing heavies in Hollywood films before moving behind the camera, mostly
-  in television.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Abner_Biberman
 ids:
   wikidata: Q129386
   imdb: nm0080867
+born: "1909-04-01"
+died: "1977-06-20"
+bio: >-
+  Abner Biberman, born in Milwaukee, was an actor, director and screenwriter, sometimes credited as Joel
+  Judge. As an actor he played Chota in Gunga Din (1939) and Diamond Louie in His Girl Friday (1940). He
+  became a prolific director of episodic television, with work from Gilligan's Island to Hawaii Five-O, and
+  directed four Twilight Zone episodes: "The Dummy" (1962), about a ventriloquist and his dummy, Reginald
+  Rose's "The Incredible World of Horace Ford" (1963), "Number 12 Looks Just Like You" (1964) and "I Am the
+  Night, Color Me Black" (1964). He died at his home in San Diego in 1977.
+timeline:
+- date: "1939"
+  text: "Plays Chota in Gunga Din"
+- date: "1940"
+  text: "Plays Diamond Louie in His Girl Friday"
+- date: "1962-05-04"
+  text: "\"The Dummy\" airs"
+- date: "1963-04-18"
+  text: "\"The Incredible World of Horace Ford\" airs"
+- date: "1964-01-24"
+  text: "\"Number 12 Looks Just Like You\" airs"
+- date: "1964-03-27"
+  text: "\"I Am the Night, Color Me Black\" airs"
+- date: "1977-06-20"
+  text: "Dies in San Diego, California"
 sources:
 - title: Abner Biberman - Wikipedia
   url: https://en.wikipedia.org/wiki/Abner_Biberman
@@ -39,4 +56,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q129386
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

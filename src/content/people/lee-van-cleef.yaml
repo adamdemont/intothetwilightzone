@@ -5,15 +5,32 @@ born: '1925-01-09'
 died: '1989-12-16'
 born_place: "Somerville, New Jersey"
 died_place: "Oxnard, California"
-bio: >-
-  Lee Van Cleef played Steinhart, one of the townsmen who bet a bounty hunter (Lee Marvin) that he will not visit
-  the grave of the outlaw he failed to catch, in Montgomery Pittman's western ghost story "The Grave" (1961). After
-  years as a screen heavy in westerns such as High Noon, he became an international star in Sergio Leone's For a
-  Few Dollars More (1965) and as Angel Eyes in The Good, the Bad and the Ugly (1966).
 relevance: core
 ids:
   wikidata: Q193278
   imdb: nm0001812
+bio: >-
+  Lee Van Cleef, born in Somerville, New Jersey, served in the Navy from 1942 to 1946 aboard the minesweeper
+  USS Incredible and earned a Bronze Star. His film debut was the silent outlaw Jack Colby in High Noon
+  (1952). On The Twilight Zone he played Steinhart in Montgomery Pittman's western "The Grave" (1961). In Sergio Leone's westerns he
+  was Colonel Douglas Mortimer in For a Few Dollars More (1965) and Angel Eyes in The Good, the Bad and the
+  Ugly (1966), and he later played Police Commissioner Bob Hauk in John Carpenter's Escape from New York
+  (1981). He died at his home in Oxnard, California, in 1989.
+timeline:
+- date: "1942"
+  text: "Enlists in the Navy (to 1946)"
+- date: "1952"
+  text: "Film debut in High Noon"
+- date: "1961-10-27"
+  text: "\"The Grave\" airs, with Van Cleef as Steinhart"
+- date: "1965"
+  text: "For a Few Dollars More"
+- date: "1966"
+  text: "The Good, the Bad and the Ugly"
+- date: "1981"
+  text: "Escape from New York"
+- date: "1989-12-16"
+  text: "Dies in Oxnard, California"
 sources:
 - title: Lee Van Cleef - Wikipedia
   url: https://en.wikipedia.org/wiki/Lee_Van_Cleef
@@ -24,6 +41,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

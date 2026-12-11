@@ -5,16 +5,37 @@ born: '1917-01-03'
 died: '1997-01-09'
 born_place: "Buffalo, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Jesse White was in the cast of Rod Serling's "The Time Element" (1958), the Desilu Playhouse play that led to
-  The Twilight Zone, and later appeared in two original-series comedies: as the repairman in "Once Upon a Time,"
-  Buster Keaton's time-travel episode, and in "Cavender Is Coming" with Carol Burnett. A comic character actor in
-  Harvey (1950) and dozens of films, he became familiar to a generation as the lonely Maytag repairman in commercials
-  from 1967 to 1988.
 relevance: core
 ids:
   wikidata: Q507664
   imdb: nm0924964
+bio: >-
+  Jesse White, born Jesse Marc Weidenfeld in Buffalo, New York, was in Harvey twice: as Duane Wilson in the
+  1943 Broadway production and as Marvin Wilson in the 1950 film. His films include Kiss of Death (1947), The
+  Bad Seed (1956), Designing Woman (1957), It's a Mad, Mad, Mad, Mad World (1963) and Matinee (1993), and on
+  television he was a regular on Private Secretary and The Ann Sothern Show. Rod Serling's work brought him to
+  The Time Element, Serling's 1958 television play, and to The Yellow Canary (1963), which Serling adapted
+  from a Whit Masterson novel. On The Twilight Zone he appeared in "Once Upon a Time" (1961), Richard
+  Matheson's time-travel comedy starring Buster Keaton, and "Cavender Is Coming" (1962), about an apprentice
+  angel trying to earn his wings. From 1967 to 1988 he was the lonely Maytag repairman in the company's
+  television advertising. He died in Los Angeles in 1997.
+timeline:
+- date: "1943"
+  text: "Duane Wilson in Harvey on Broadway"
+- date: "1950"
+  text: "Marvin Wilson in the film of Harvey"
+- date: "1958"
+  text: "Appears in Rod Serling's The Time Element"
+- date: "1961-12-15"
+  text: "\"Once Upon a Time\" airs"
+- date: "1962-05-25"
+  text: "\"Cavender Is Coming\" airs"
+- date: "1963"
+  text: "The Yellow Canary"
+- date: "1967"
+  text: "Becomes the Maytag repairman (to 1988)"
+- date: "1997-01-09"
+  text: "Dies in Los Angeles"
 sources:
 - title: Jesse White (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jesse_White_(actor)
@@ -25,6 +46,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

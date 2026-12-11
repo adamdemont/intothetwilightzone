@@ -5,15 +5,37 @@ born: '1915-08-28'
 died: '1983-08-29'
 born_place: "Brooklyn, New York"
 died_place: "Cathedral City, California"
-bio: >-
-  Simon Oakland played DeCruz, one of the gold thieves who sleep a century in "The Rip Van Winkle Caper" (1961),
-  and Captain Beecham, commander of a destroyer that hears tapping from a sunken submarine, in "The Thirty-Fathom
-  Grave" (1963). He is remembered as the psychiatrist who explains Norman Bates in Psycho and as editor Tony Vincenzo
-  on Kolchak: The Night Stalker.
 relevance: core
 ids:
   wikidata: Q2287751
   imdb: nm0643000
+bio: >-
+  Simon Oakland was born Simon Weiss in Brooklyn and began as a musician, a violinist, before acting. In films
+  he played the journalist Ed Montgomery in I Want to Live! (1958), Dr. Richmond, the psychiatrist who
+  explains Norman Bates in Psycho (1960), the police detective Schrank in West Side Story
+  (1961), and Captain Sam Bennett in Bullitt (1968). He appeared twice on The Twilight Zone: as De Cruz, one
+  of four gold thieves who put themselves to sleep for a century in "The Rip Van Winkle Caper" (1961), and as
+  Captain Beecham of a destroyer that hears tapping from a sunken submarine in "The Thirty-Fathom Grave"
+  (1963). On television he was later the newspaper editor Tony Vincenzo on Kolchak: The Night Stalker (1974 to
+  1975) and General Thomas Moore on Baa Baa Black Sheep (1976 to 1978). He died in Cathedral City, California,
+  in 1983.
+timeline:
+- date: "1958"
+  text: "I Want to Live!"
+- date: "1960"
+  text: "Psycho"
+- date: "1961"
+  text: "West Side Story"
+- date: "1961-04-21"
+  text: "\"The Rip Van Winkle Caper\" airs, with Oakland as De Cruz"
+- date: "1963-01-10"
+  text: "\"The Thirty-Fathom Grave\" airs, with Oakland as Captain Beecham"
+- date: "1968"
+  text: "Bullitt"
+- date: "1974"
+  text: "Kolchak: The Night Stalker (to 1975)"
+- date: "1983-08-29"
+  text: "Dies in Cathedral City, California"
 sources:
 - title: Simon Oakland - Wikipedia
   url: https://en.wikipedia.org/wiki/Simon_Oakland
@@ -24,6 +46,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

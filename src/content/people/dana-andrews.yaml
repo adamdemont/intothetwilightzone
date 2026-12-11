@@ -5,15 +5,34 @@ born: '1909-01-01'
 died: '1992-12-17'
 born_place: "Collins, Mississippi"
 died_place: "Los Alamitos, California"
-bio: >-
-  Dana Andrews starred in the fourth-season episode "No Time Like the Past" (1963) as Paul Driscoll, a scientist
-  who travels back in time hoping to prevent disasters such as Hiroshima, and later played the anguished father
-  in Rod Serling's Night Gallery segment "The Different Ones" (1971). He was a major 1940s star in Laura, The Ox-Bow
-  Incident and The Best Years of Our Lives.
 relevance: core
 ids:
   wikidata: Q365633
   imdb: nm0000763
+bio: >-
+  Dana Andrews, born Carver Dana Andrews near Collins, Mississippi, starred in the 1940s as
+  Donald Martin in The Ox-Bow Incident (1943), the detective Mark McPherson in Laura (1944), Sergeant Bill
+  Tyne in A Walk in the Sun (1945) and Fred Derry in The Best Years of Our Lives (1946). He played John Holden
+  in Curse of the Demon (1957) and was president of the Screen Actors Guild from 1963 to 1965, between George
+  Chandler and Charlton Heston. On The Twilight Zone he played Paul Driscoll in "No Time Like the Past"
+  (1963), a scientist disgusted with the violence of the twentieth century who uses a time machine to try to
+  change history's disasters, then hopes to settle in a peaceful 1880s town. He died in Los Alamitos,
+  California, in 1992.
+timeline:
+- date: "1943"
+  text: "The Ox-Bow Incident"
+- date: "1944"
+  text: "Laura"
+- date: "1946"
+  text: "The Best Years of Our Lives"
+- date: "1957"
+  text: "Curse of the Demon"
+- date: "1963"
+  text: "President of the Screen Actors Guild (to 1965)"
+- date: "1963-03-07"
+  text: "\"No Time Like the Past\" airs, with Andrews as Paul Driscoll"
+- date: "1992-12-17"
+  text: "Dies in Los Alamitos, California"
 sources:
 - title: Dana Andrews - Wikipedia
   url: https://en.wikipedia.org/wiki/Dana_Andrews
@@ -26,6 +45,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

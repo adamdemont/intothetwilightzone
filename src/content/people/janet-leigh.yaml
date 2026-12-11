@@ -5,14 +5,36 @@ born: '1927-07-06'
 died: '2004-10-03'
 born_place: "Merced, California"
 died_place: "Beverly Hills, California"
-bio: >-
-  Janet Leigh starred in "Rendezvous in a Dark Place" (1989), a third-season segment of the 1980s revival about
-  a woman who haunts funerals hoping to meet Death in person. Her career included Touch of Evil and The Manchurian
-  Candidate, and she won a Golden Globe and an Oscar nomination as Marion Crane in Psycho (1960).
 relevance: core
 ids:
   wikidata: Q205314
   imdb: nm0001463
+bio: >-
+  Janet Leigh, born Jeanette Helen Morrison in Merced, California, was discovered at 18 by Norma Shearer, who
+  helped her to a contract at MGM. Her films include Scaramouche (1952), Touch of Evil (1958), The Manchurian
+  Candidate (1962) and Bye Bye Birdie (1963), and Psycho (1960), which won her a Golden Globe and an Academy
+  Award nomination for Best Supporting Actress. She later acted with her daughter Jamie Lee Curtis in The Fog
+  (1980) and Halloween H20 (1998), and wrote four books, among them There Really Was a Hollywood (1984) and
+  Psycho: Behind the Scenes of the Classic Thriller (1995). On the 1985 Twilight Zone, in its final season,
+  she played Barbara LeMay in "Rendezvous in a Dark Place" (1989), an elderly woman who has long hoped to meet
+  Death himself. She died in Beverly Hills in 2004.
+timeline:
+- date: "1952"
+  text: "Scaramouche"
+- date: "1958"
+  text: "Touch of Evil"
+- date: "1960"
+  text: "Psycho; Golden Globe and Academy Award nomination"
+- date: "1962"
+  text: "The Manchurian Candidate"
+- date: "1980"
+  text: "The Fog"
+- date: "1984"
+  text: "There Really Was a Hollywood"
+- date: "1989-03-11"
+  text: "\"Rendezvous in a Dark Place\" airs, with Leigh as Barbara LeMay"
+- date: "2004-10-03"
+  text: "Dies in Beverly Hills, California"
 sources:
 - title: Janet Leigh - Wikipedia
   url: https://en.wikipedia.org/wiki/Janet_Leigh
@@ -23,6 +45,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
