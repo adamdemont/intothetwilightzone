@@ -5,15 +5,34 @@ born: '1911-12-30'
 died: '1998-06-05'
 born_place: "Los Angeles, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Jeanette Nolan played Rachel Simpson, the wife of the old hunter, in Earl Hamner Jr.'s "The Hunt" (1962), and
-  later played witches in two Night Gallery segments: the soul-swapping housekeeper in "The Housekeeper" (1970)
-  and the title aunt in "Since Aunt Ada Came to Stay" (1971). A radio star, she played Lady Macbeth in Orson Welles's
-  Macbeth and was a regular on The Virginian.
 relevance: core
 ids:
   wikidata: Q442980
   imdb: nm0634282
+bio: >-
+  Jeanette Nolan, born in Los Angeles, made her radio debut in 1932 while a student at Los Angeles City
+  College and became a regular on Cavalcade of America, One Man's Family and The Great Gildersleeve. Her film
+  debut was as Lady Macbeth in Orson Welles's Macbeth (1948). In 1935 she married the actor John McIntire, and
+  the two often worked together. She supplied the uncredited voice of Norma Bates in Psycho (1960), played a
+  crazed old woman in Thriller's "Parasite Mansion", and joined The Virginian in 1967 as Holly Grainger
+  opposite McIntire. On The Twilight Zone she played Rachel Simpson in Earl Hamner's "The Hunt" (1962), wife
+  of an old mountain man, played by Arthur Hunnicutt, who comes home from a night's raccoon hunting to find
+  everyone acting strangely. She was nominated for four Emmy Awards. She died in Los Angeles in 1998.
+timeline:
+- date: "1932"
+  text: "Radio debut"
+- date: "1935"
+  text: "Marries John McIntire"
+- date: "1948"
+  text: "Lady Macbeth in Orson Welles's Macbeth"
+- date: "1960"
+  text: "Voice of Norma Bates in Psycho"
+- date: "1962-01-26"
+  text: "\"The Hunt\" airs, with Nolan as Rachel Simpson"
+- date: "1967"
+  text: "Joins The Virginian as Holly Grainger"
+- date: "1998-06-05"
+  text: "Dies in Los Angeles"
 sources:
 - title: Jeanette Nolan - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeanette_Nolan
@@ -26,6 +45,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

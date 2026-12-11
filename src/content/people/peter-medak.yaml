@@ -37,15 +37,39 @@ born: '1937-12-23'
 died: '2026-10-27'
 born_place: "Budapest, Hungary"
 died_place: "Los Angeles, California"
-bio: >-
-  Hungarian-born director Peter Medak, maker of the haunted-house film The Changeling (1980), directed
-  seven segments of the 1985 revival, including Button, Button, Dead Woman's Shoes, Still Life and Grace
-  Note. His later films include The Krays and Let Him Have It.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Peter_Medak
 ids:
   wikidata: Q724100
   imdb: nm0575389
+bio: >-
+  Peter Medak was born in Budapest and left Hungary for Britain in 1956, during the Hungarian Uprising. He
+  directed the feature films The Ruling Class (1972), the haunted-house story The Changeling (1980), The Krays
+  (1990), Let Him Have It (1991), Romeo Is Bleeding (1993) and Species II (1998), and later made The Ghost of
+  Peter Sellers (2018). Much of his career was in American television,
+  where his credits include Hart to Hart, Homicide: Life on the Street, House, Breaking Bad and Hannibal. For
+  the 1985 Twilight Zone he directed seven segments in its first two seasons: "Ye Gods", "Dead Woman's Shoes",
+  "Still Life", "Personal Demons", "Button, Button", "Grace Note" and "Private Channel". He died in Los
+  Angeles in October 2026.
+timeline:
+- date: "1956"
+  text: "Leaves Hungary for the United Kingdom"
+- date: "1972"
+  text: "The Ruling Class"
+- date: "1980"
+  text: "The Changeling"
+- date: "1985-10-25"
+  text: "\"Ye Gods\", his first Twilight Zone segment, airs"
+- date: "1986-03-07"
+  text: "\"Button, Button\" airs"
+- date: "1987-05-21"
+  text: "\"Private Channel\" airs"
+- date: "1990"
+  text: "The Krays"
+- date: "2018"
+  text: "The Ghost of Peter Sellers"
+- date: "2026-10-27"
+  text: "Dies in Los Angeles"
 sources:
 - title: Peter Medak - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Medak
@@ -53,4 +77,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q724100
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

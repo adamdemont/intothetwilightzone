@@ -4,16 +4,37 @@ roles:
 born: '1913-11-05'
 died: '1975-09-09'
 born_place: "New York City, New York"
-died_place: "New York City, New York"
-bio: >-
-  John McGiver starred as Roswell G. Flemington, the bellowing navy enthusiast who is cursed with unbearable hearing,
-  in "Sounds and Silences" (1964), and played the television executive in "The Bard" (1963). A former schoolteacher
-  with a distinctive owlish manner, he played the Tiffany's clerk in Breakfast at Tiffany's and appeared in The
-  Manchurian Candidate.
 relevance: core
 ids:
   wikidata: Q327542
   imdb: nm0569410
+died_place: "West Fulton, New York"
+bio: >-
+  John McGiver, born in Manhattan, served as an officer with the 7th Armored Division in Europe during the
+  Second World War and then taught English and speech at Christopher Columbus High School in the Bronx until
+  1955, when he turned to acting. He played the Tiffany's salesman in Breakfast at Tiffany's (1961), Senator
+  Thomas Jordan in The Manchurian Candidate (1962) and Mr. O'Daniel in Midnight Cowboy (1969), and led his own
+  sitcoms, Many Happy Returns (1964 to 1965) and Mr. Terrific (1967). He made two Twilight Zone appearances:
+  as Shannon in "The Bard" (1963), in which a hack writer conjures William Shakespeare to ghostwrite a
+  television pilot, and as Roswell G. Flemington in "Sounds and Silences" (1964), a loud, navy-obsessed
+  businessman whom ordinary sounds begin to torment. He died at his home in West Fulton, New York, in 1975.
+timeline:
+- date: "1942"
+  text: "Enlists in the Army"
+- date: "1955"
+  text: "Leaves teaching for acting"
+- date: "1961"
+  text: "Breakfast at Tiffany's"
+- date: "1962"
+  text: "The Manchurian Candidate"
+- date: "1963-05-23"
+  text: "\"The Bard\" airs, with McGiver as Shannon"
+- date: "1964-04-03"
+  text: "\"Sounds and Silences\" airs, with McGiver as Roswell G. Flemington"
+- date: "1969"
+  text: "Midnight Cowboy"
+- date: "1975-09-09"
+  text: "Dies in West Fulton, New York"
 sources:
 - title: John McGiver - Wikipedia
   url: https://en.wikipedia.org/wiki/John_McGiver
@@ -24,6 +45,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

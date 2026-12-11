@@ -3,18 +3,34 @@ roles:
 - director
 - producer
 born: '1927-11-16'
-died: '2023'
 born_place: "Los Angeles, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Robert Butler directed two fifth-season episodes, "Caesar and Me" and "The Encounter" (1964), the George Takei
-  and Neville Brand two-hander later withheld from syndication. He went on to direct pilots for many landmark series,
-  including Star Trek's original pilot "The Cage," Batman, Hill Street Blues (for which he won an Emmy), Moonlighting
-  and Lois & Clark, and co-created Remington Steele.
 relevance: core
 ids:
   wikidata: Q2156687
   imdb: nm0125111
+died: "2023-11-03"
+bio: >-
+  Robert Butler, born in Los Angeles, directed the first episodes of a long run of television series,
+  including the original Star Trek, Batman, Hogan's Heroes, Hill Street Blues, Remington Steele, which he co-
+  created, Moonlighting and Lois & Clark: The New Adventures of Superman. He won Emmys for directing the pilot
+  of The Blue Knight (1973) and the premiere of Hill Street Blues (1981). For Disney he directed Kurt Russell
+  in films including The Computer Wore Tennis Shoes (1969) and The Barefoot Executive (1971). On The Twilight
+  Zone he directed two fifth-season episodes in 1964, "Caesar and Me" and "The Encounter". He died in Los
+  Angeles in November 2023, aged 95.
+timeline:
+- date: "1964-04-10"
+  text: "\"Caesar and Me\" airs"
+- date: "1964-05-01"
+  text: "\"The Encounter\" airs"
+- date: "1969"
+  text: "The Computer Wore Tennis Shoes"
+- date: "1973"
+  text: "Emmy for The Blue Knight pilot"
+- date: "1981"
+  text: "Emmy for the Hill Street Blues premiere"
+- date: "2023-11-03"
+  text: "Dies in Los Angeles"
 sources:
 - title: Robert Butler (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Butler_(director)
@@ -25,7 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/directors
 - people/producers

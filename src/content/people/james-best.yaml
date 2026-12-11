@@ -18,16 +18,34 @@ born: '1926-07-26'
 died: '2015-04-06'
 born_place: "Powderly, Kentucky"
 died_place: "Hickory, North Carolina"
-bio: >-
-  James Best guest-starred in hundreds of TV episodes and Westerns before becoming famous as Sheriff Rosco
-  P. Coltrane on The Dukes of Hazzard; he was also a longtime acting teacher and painter. He appeared
-  in three Twilight Zone episodes, all with a rural Southern or Western flavor, including the title role
-  in "The Last Rites of Jeff Myrtlebank".
 links:
   wikipedia: https://en.wikipedia.org/wiki/James_Best
 ids:
   wikidata: Q268084
   imdb: nm0078940
+bio: >-
+  James Best, born Jewel Franklin Guy in Kentucky and raised by adoptive parents in Corydon, Indiana, served
+  in the Army Air Forces during the Second World War, ending up as a military policeman in Germany. In films
+  he played Crater in Winchester '73 (1950), Billy John in Ride Lonesome (1959), Thorne Sherman in The Killer
+  Shrews (1959), Carter in Shenandoah (1965) and Sheriff Charlie Young in Sounder (1972). He appeared in three
+  Twilight Zone episodes: as Johnny Rob in "The Grave" (1961), in the title role of "The
+  Last Rites of Jeff Myrtlebank" (1962), and as Billy Ben Turner in Earl Hamner's "Jess-Belle" (1963). He played Sheriff Rosco P. Coltrane on The Dukes of Hazzard (CBS, 1979 to 1985), and taught
+  acting in Los Angeles for more than 25 years. He died in Hickory, North Carolina, in 2015.
+timeline:
+- date: "1950"
+  text: "Winchester '73"
+- date: "1961-10-27"
+  text: "\"The Grave\" airs, with Best as Johnny Rob"
+- date: "1962-02-23"
+  text: "\"The Last Rites of Jeff Myrtlebank\" airs, with Best in the title role"
+- date: "1963-02-14"
+  text: "\"Jess-Belle\" airs, with Best as Billy Ben Turner"
+- date: "1965"
+  text: "Shenandoah"
+- date: "1979"
+  text: "The Dukes of Hazzard begins (to 1985)"
+- date: "2015-04-06"
+  text: "Dies in Hickory, North Carolina"
 sources:
 - title: James Best - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Best
@@ -37,4 +55,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q268084
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -3,18 +3,35 @@ roles:
 - actor
 born: '1915-12-21'
 died: '2010-09-29'
-born_place: "New York City, New York"
-died_place: "San Fernando Valley, California"
-bio: >-
-  Joe Mantell starred as Jackie Rhoades, the cowardly small-time hood who argues with his bolder reflection, in
-  "Nervous Man in a Four Dollar Room" (1960), playing both versions of himself, and played the mechanic Pole opposite
-  Lee Marvin in Richard Matheson's "Steel" (1963). He also appeared in "The Trial in Paradise" on Serling's The
-  Loner. Mantell was nominated for an Academy Award for Marty (1955) and delivered the last line of Chinatown: "Forget
-  it, Jake. It's Chinatown."
 relevance: core
 ids:
   wikidata: Q1374412
   imdb: nm0544064
+born_place: "Brooklyn, New York"
+died_place: "Tarzana, California"
+bio: >-
+  Joe Mantell, born Joseph Mantel in Brooklyn, played Angie in Marty twice, in the 1953 live television play
+  and the 1955 film, which earned him an Academy Award nomination for Best Supporting Actor. On The Twilight
+  Zone he starred as Jackie Rhoades, a jittery small-time crook whose reflection starts talking back to him,
+  in Rod Serling's "Nervous Man in a Four Dollar Room" (1960), and played Pole opposite Lee Marvin in "Steel"
+  (1963), about a washed-up boxer, his mechanic and their broken-down fighting robot. He later played Lawrence
+  Walsh, an associate of Jake Gittes, in Chinatown (1974) and again in The Two Jakes (1990). He died in
+  Tarzana, California, in 2010, aged 94.
+timeline:
+- date: "1953"
+  text: "Angie in the television play Marty"
+- date: "1955"
+  text: "Marty film; Academy Award nomination"
+- date: "1960-10-14"
+  text: "\"Nervous Man in a Four Dollar Room\" airs, with Mantell as Jackie Rhoades"
+- date: "1963-10-04"
+  text: "\"Steel\" airs, with Mantell as Pole"
+- date: "1974"
+  text: "Chinatown"
+- date: "1990"
+  text: "The Two Jakes"
+- date: "2010-09-29"
+  text: "Dies in Tarzana, California"
 sources:
 - title: Joe Mantell - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Mantell
@@ -25,7 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - the-loner
 categories:

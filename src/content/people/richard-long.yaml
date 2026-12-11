@@ -5,14 +5,33 @@ born: '1927-12-17'
 died: '1974-12-21'
 born_place: "Chicago, Illinois"
 died_place: "Los Angeles, California"
-bio: >-
-  Richard Long appeared in two original-series episodes: as David Gurney, who wakes to find no one remembers him,
-  in "Person or Persons Unknown" (1962), and in multiple roles as the identical "beautiful" people of "Number 12
-  Looks Just Like You" (1964). He starred as Jarrod Barkley on The Big Valley and in Nanny and the Professor.
 relevance: core
 ids:
   wikidata: Q339593
   imdb: nm0519160
+bio: >-
+  Richard Long, born Richard McCord Long in Chicago, played Noah Longstreet in The Stranger (1946) and Tom
+  Kettle in Ma and Pa Kettle (1949). On television he was Rex Randolph in Bourbon Street Beat (1959 to 1960),
+  a regular on 77 Sunset Strip in the early 1960s, the attorney Jarrod Barkley in The Big Valley (1965 to
+  1969), and Professor Harold Everett in Nanny and the Professor (1970 to 1971). On The Twilight Zone he
+  played David Gurney in "Person or Persons Unknown" (1962), a man who wakes to find that his wife, his
+  coworkers and even his mother insist they have never met him, and several roles, among them Uncle Rick and
+  Dr. Rex, in "Number 12 Looks Just Like You" (1964). He died in Los Angeles in 1974, aged 47.
+timeline:
+- date: "1946"
+  text: "The Stranger"
+- date: "1949"
+  text: "Ma and Pa Kettle"
+- date: "1959"
+  text: "Bourbon Street Beat (to 1960)"
+- date: "1962-03-23"
+  text: "\"Person or Persons Unknown\" airs, with Long as David Gurney"
+- date: "1964-01-24"
+  text: "\"Number 12 Looks Just Like You\" airs"
+- date: "1965"
+  text: "The Big Valley begins (to 1969)"
+- date: "1974-12-21"
+  text: "Dies in Los Angeles"
 sources:
 - title: Richard Long (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Long_(actor)
@@ -23,6 +42,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

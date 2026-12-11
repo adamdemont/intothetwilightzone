@@ -1,19 +1,35 @@
 name: Estelle Winwood
 born: '1883-01-24'
 died: '1984-06-20'
-born_place: "Lee, United Kingdom"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  Estelle Winwood played Laurette Bowen, the elderly former wife of the ageless Walter Jameson, who still loves
-  the man who never grew old, in "Long Live Walter Jameson." The English-born actress had a long career on Broadway,
-  and in films such as The Glass Slipper and The Producers she specialized in eccentric old women. She worked into
-  her nineties and lived to 101.
 relevance: core
 ids:
   wikidata: Q454028
   imdb: nm0936115
+born_place: "Lee, Kent, England"
+bio: >-
+  Estelle Winwood, born Estelle Ruth Goodwin in Lee, Kent, trained for the stage in London, made her debut in
+  Johannesburg, played with the Liverpool Repertory Company and in London's West End, and moved to the United
+  States in 1916 for a long Broadway career. On The Twilight Zone she played the elderly wife of the ageless
+  history professor in "Long Live Walter Jameson" (1960). Her later films included Camelot (1967), The
+  Producers (1967) and Murder by Death (1976), made in her nineties. When she took a part on Quincy, M.E. in
+  1979, at 96, she was said to be the oldest actor working in the United States. She died in Woodland Hills,
+  California, in 1984, at 101.
+timeline:
+- date: "1916"
+  text: "Moves to the United States and begins on Broadway"
+- date: "1960-03-18"
+  text: "\"Long Live Walter Jameson\" airs"
+- date: "1967"
+  text: "Camelot and The Producers"
+- date: "1976"
+  text: "Murder by Death, her last film"
+- date: "1979"
+  text: "Appears on Quincy, M.E. at 96"
+- date: "1984-06-20"
+  text: "Dies in Woodland Hills, California, aged 101"
 sources:
 - title: Estelle Winwood - Wikipedia
   url: https://en.wikipedia.org/wiki/Estelle_Winwood
@@ -22,6 +38,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

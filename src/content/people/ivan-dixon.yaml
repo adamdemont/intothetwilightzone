@@ -13,18 +13,40 @@ tz_credits:
   ref: 1959/i-am-the-nightcolor-me-black
 born: '1931-04-06'
 died: '2008-03-16'
-born_place: "New York City, New York"
 died_place: "Charlotte, North Carolina"
-bio: >-
-  Ivan Dixon was an actor and director best known as Sgt. Kinchloe on Hogan's Heroes and for the landmark
-  independent drama Nothing But a Man. He starred as a washed-up boxer in "The Big Tall Wish", one of
-  the earliest network dramas built around Black leads, and later as a minister in "I Am the Night—Color
-  Me Black".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ivan_Dixon
 ids:
   wikidata: Q713366
   imdb: nm0228853
+born_place: "Harlem, New York City"
+bio: >-
+  Ivan Dixon was born in Harlem and earned a drama degree from North Carolina Central University in 1954. He
+  played on Broadway in The Cave Dwellers (1957) and in A Raisin in the Sun, and in films including Something
+  of Value (1957), A Patch of Blue (1965) and Nothing But a Man (1964), in which he starred as Duff Anderson.
+  On The Twilight Zone he played the lead in "The Big Tall Wish" (1960), the aging boxer Bolie Jackson, whose
+  young neighbor believes a big enough wish can change anything, and returned as Reverend Anderson in "I Am
+  the Night, Color Me Black" (1964). He was Staff Sergeant James Kinchloe on Hogan's Heroes from 1965 to 1970
+  and was nominated for an Emmy for The Final War of Olly Winter (1967). He then turned to directing: the
+  feature The Spook Who Sat by the Door (1973) and many television episodes, including The Waltons and The
+  Rockford Files. He died in Charlotte, North Carolina, in 2008.
+timeline:
+- date: "1954"
+  text: "Drama degree from North Carolina Central University"
+- date: "1957"
+  text: "The Cave Dwellers on Broadway; Something of Value"
+- date: "1960-04-08"
+  text: "\"The Big Tall Wish\" airs, with Dixon as Bolie Jackson"
+- date: "1964"
+  text: "Stars in Nothing But a Man"
+- date: "1964-03-27"
+  text: "\"I Am the Night, Color Me Black\" airs"
+- date: "1965"
+  text: "Hogan's Heroes begins (Dixon to 1970)"
+- date: "1973"
+  text: "Directs The Spook Who Sat by the Door"
+- date: "2008-03-16"
+  text: "Dies in Charlotte, North Carolina"
 sources:
 - title: Ivan Dixon - Wikipedia
   url: https://en.wikipedia.org/wiki/Ivan_Dixon
@@ -32,4 +54,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q713366
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

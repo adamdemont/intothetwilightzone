@@ -5,15 +5,32 @@ born_place: "Detroit, Michigan"
 died_place: "Carlsbad, California"
 roles:
 - actor
-bio: >-
-  Martin Milner played Paul Grinstead, the stranger who tries to reassure Vera Miles's frightened traveler in a
-  bus depot, in the first-season episode "Mirror Image." He starred as Tod Stiles on the road series Route 66 (1960-1964)
-  and as Officer Pete Malloy on Jack Webb's police drama Adam-12 (1968-1975). His films include Sweet Smell of Success
-  and Gunfight at the O.K. Corral.
 relevance: core
 ids:
   wikidata: Q287549
   imdb: nm0590398
+bio: >-
+  Martin Milner, born in Detroit, had film parts in Life with Father (1947), Sands of Iwo Jima (1949), Sweet
+  Smell of Success (1957, billed as Marty Milner) and Valley of the Dolls (1967). On The Twilight Zone he
+  played Paul Grinstead in "Mirror Image" (1960), opposite Vera Miles as Millicent Barnes, who starts seeing
+  her exact double at a rainy bus station. The same year he began four seasons as Tod Stiles in Route 66 (1960
+  to 1964), and he later played Officer Pete Malloy on Adam-12 (1968 to 1975). He died in Carlsbad,
+  California, in 2015.
+timeline:
+- date: "1947"
+  text: "Life with Father"
+- date: "1949"
+  text: "Sands of Iwo Jima"
+- date: "1957"
+  text: "Sweet Smell of Success"
+- date: "1960"
+  text: "Route 66 begins (to 1964)"
+- date: "1960-02-26"
+  text: "\"Mirror Image\" airs, with Milner as Paul Grinstead"
+- date: "1968"
+  text: "Adam-12 begins (to 1975)"
+- date: "2015-09-06"
+  text: "Dies in Carlsbad, California"
 sources:
 - title: Martin Milner - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Milner
@@ -22,6 +39,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

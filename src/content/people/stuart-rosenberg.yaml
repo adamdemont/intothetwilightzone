@@ -14,19 +14,44 @@ tz_credits:
   work: Mute
   role: director
   ref: 1959/mute
-born: '1927'
-died: '2007'
 born_place: "Brooklyn, New York"
 died_place: "Beverly Hills, California"
-bio: >-
-  Stuart Rosenberg directed three original-series episodes: the first-season astronaut story I Shot an
-  Arrow into the Air and, in the hour-long fourth season, He's Alive and Richard Matheson's Mute. He became
-  a successful feature director with Cool Hand Luke (1967), Pocket Money and The Amityville Horror.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Stuart_Rosenberg
 ids:
   wikidata: Q966078
   imdb: nm0742341
+born: "1927-08-11"
+died: "2007-03-15"
+bio: >-
+  Stuart Rosenberg, born in Brooklyn, studied Irish literature at New York University before turning to
+  television, where he directed fifteen episodes each of Naked City and The Untouchables and won a 1963 Emmy
+  for directing "The Madman" on The Defenders. He directed three Twilight Zone episodes: "I Shot an Arrow into
+  the Air" (1960), in which stranded astronauts turn on one another, and two hour-long fourth-season episodes
+  in January 1963, "He's Alive", about a young neo-Nazi coached by a shadowy mentor, and "Mute", about a
+  telepathic girl taken in by a small-town sheriff's family. His first big film was Cool Hand Luke (1967); he
+  followed it with WUSA (1970), The Laughing Policeman (1973), The Drowning Pool (1975), Voyage of the Damned
+  (1976), The Amityville Horror (1979) and Brubaker (1980). From 1992 he taught directing at the American Film
+  Institute. He died at home in Beverly Hills in 2007.
+timeline:
+- date: "1960-01-15"
+  text: "\"I Shot an Arrow into the Air\" airs"
+- date: "1963"
+  text: "Emmy for directing \"The Madman\" on The Defenders"
+- date: "1963-01-24"
+  text: "\"He's Alive\" airs"
+- date: "1963-01-31"
+  text: "\"Mute\" airs"
+- date: "1967"
+  text: "Cool Hand Luke"
+- date: "1979"
+  text: "The Amityville Horror"
+- date: "1980"
+  text: "Brubaker"
+- date: "1992"
+  text: "Begins teaching directing at the American Film Institute"
+- date: "2007-03-15"
+  text: "Dies in Beverly Hills, California"
 sources:
 - title: Stuart Rosenberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Stuart_Rosenberg
@@ -34,4 +59,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q966078
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -4,17 +4,40 @@ roles:
 - voice actor
 born: '1904-03-15'
 died: '1985-02-27'
-born_place: "Burnley, United Kingdom"
 died_place: "San Juan Capistrano, California"
-bio: >-
-  J. Pat O'Malley appeared in four original-series episodes, most memorably as Old Ben, the kindly alien fugitive
-  befriended by a lame girl, in "The Fugitive" (1962); he also appeared in "The Chaser," "The Self-Improvement of
-  Salvadore Ross" and "Mr. Garrity and the Graves." The English-born actor was a favorite Disney voice, including
-  Colonel Hathi and Buzzie the vulture in The Jungle Book and Tweedledum and Tweedledee in Alice in Wonderland.
 relevance: core
 ids:
   wikidata: Q1983282
   imdb: nm0641729
+born_place: "Burnley, Lancashire, England"
+bio: >-
+  J. Pat O'Malley, born James Patrick O'Malley in Burnley, Lancashire, sang with Jack Hylton's orchestra from
+  1930 to 1935 before working in American films and television. He is heard in many Disney animated films:
+  Cyril Proudbottom in The Adventures of Ichabod and Mr. Toad (1949), Tweedledum and Tweedledee, the Walrus
+  and the Carpenter in Alice in Wonderland (1951), Jasper and the Colonel in One Hundred and One Dalmatians
+  (1961), and Colonel Hathi in The Jungle Book (1967), and he appeared in Mary Poppins (1964). He appeared in
+  four Twilight Zone episodes: "The Chaser" (1960), "The Fugitive" (1962), "The Self-Improvement of Salvadore
+  Ross" (1964) and "Mr. Garrity and the Graves" (1964). His long television career ran from Perry Mason and
+  Gunsmoke to Batman, The Brady Bunch, Maude and Taxi. He died in San Juan Capistrano, California, in 1985.
+timeline:
+- date: "1930"
+  text: "Sings with Jack Hylton's orchestra (to 1935)"
+- date: "1951"
+  text: "Voices Tweedledum, Tweedledee, the Walrus and the Carpenter in Alice in Wonderland"
+- date: "1960-05-13"
+  text: "\"The Chaser\" airs"
+- date: "1961"
+  text: "One Hundred and One Dalmatians"
+- date: "1962-03-09"
+  text: "\"The Fugitive\" airs"
+- date: "1964-01-17"
+  text: "\"The Self-Improvement of Salvadore Ross\" airs"
+- date: "1964-05-08"
+  text: "\"Mr. Garrity and the Graves\" airs"
+- date: "1967"
+  text: "Colonel Hathi in The Jungle Book"
+- date: "1985-02-27"
+  text: "Dies in San Juan Capistrano, California"
 sources:
 - title: J. Pat O%27Malley - Wikipedia
   url: https://en.wikipedia.org/wiki/J._Pat_O%27Malley
@@ -25,7 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/voice-actors

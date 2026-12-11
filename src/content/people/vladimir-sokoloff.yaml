@@ -5,15 +5,36 @@ born_place: "Moscow, Russia"
 died_place: "West Hollywood, California"
 roles:
 - actor
-bio: >-
-  Vladimir Sokoloff appeared in two original-series episodes, as the priest who counsels Peter Falk's revolutionary
-  dictator in "The Mirror" and as the guitarist who befriends a visitor from another world in "The Gift," his final
-  role. Born in Moscow and trained at the Moscow Art Theatre, he became one of Hollywood's busiest character actors,
-  playing the old man in The Magnificent Seven and roles in For Whom the Bell Tolls and Mr. Sardonicus.
 relevance: core
 ids:
   wikidata: Q1855635
   imdb: nm0812453
+bio: >-
+  Vladimir Sokoloff was born in Moscow and, after graduating in 1913, joined the Moscow Art Theatre as an
+  actor and assistant director. On a 1923 German tour with the Kamerny Theatre he met Max Reinhardt, who
+  invited him to stay in Berlin. His English-language breakthrough was as Paul Cézanne in The Life of Emile
+  Zola (1937); he went on to play the guerrilla Anselmo in For Whom the Bell Tolls (1943) and the old man in
+  The Magnificent Seven (1960). On The Twilight Zone he played Father Tomas in "The Mirror" (1961), with Peter
+  Falk as a revolutionary who takes over a deposed dictator's palace, and the guitarist in "The Gift" (1962);
+  Wikipedia also lists him as Gallegos in "Dust" (1961). He died in February 1962, two months before "The
+  Gift" aired.
+timeline:
+- date: "1913"
+  text: "Joins the Moscow Art Theatre"
+- date: "1923"
+  text: "Stays in Berlin at Max Reinhardt's invitation"
+- date: "1937"
+  text: "Paul Cézanne in The Life of Emile Zola"
+- date: "1943"
+  text: "For Whom the Bell Tolls"
+- date: "1960"
+  text: "The Magnificent Seven"
+- date: "1961-10-20"
+  text: "\"The Mirror\" airs, with Sokoloff as Father Tomas"
+- date: "1962-02-15"
+  text: "Dies in Los Angeles County"
+- date: "1962-04-27"
+  text: "\"The Gift\" airs"
 sources:
 - title: Vladimir Sokoloff - Wikipedia
   url: https://en.wikipedia.org/wiki/Vladimir_Sokoloff
@@ -22,6 +43,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1962-02-14 to 1962-02-15: Wikidata and the Wikipedia article (revision 1352452416) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

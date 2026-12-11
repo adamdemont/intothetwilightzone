@@ -5,15 +5,34 @@ born: '1926-03-17'
 died: '2011-10-12'
 born_place: "New York City, New York"
 died_place: "Baltimore, Maryland"
-bio: >-
-  Patricia Breslin appeared in two original-series episodes: as Pat Carter, the young wife who pulls William Shatner
-  away from a fortune-telling machine, in "Nick of Time" (1960), and as schoolteacher Abigail Sloan in "No Time
-  Like the Past" (1963). She was a regular on Peyton Place and The People's Choice and later married Baltimore Ravens
-  owner Art Modell.
 relevance: core
 ids:
   wikidata: Q439022
   imdb: nm0107746
+bio: >-
+  Patricia Breslin, born in New York City, played Mandy Miller in 104 episodes of The People's Choice (1955 to
+  1958), Laura Brooks on Peyton Place (1964 to 1965) and a contract role on General Hospital (1965 to 1969),
+  and was in the films Homicidal (1961) and I Saw What You Did (1965). On The Twilight Zone she was the young
+  wife of William Shatner's character in "Nick of Time" (1960), newlyweds stranded in a small Ohio town where
+  he grows fixated on a fortune-telling machine in a diner, and Abigail Sloan in "No Time Like the Past"
+  (1963), opposite Dana Andrews as a scientist hoping to escape to a peaceful 1880s town. In 1969 she married
+  Art Modell, owner of the Cleveland Browns, and became a philanthropist in Cleveland and Baltimore. She died
+  in Baltimore in 2011.
+timeline:
+- date: "1955"
+  text: "The People's Choice (to 1958)"
+- date: "1960-11-18"
+  text: "\"Nick of Time\" airs"
+- date: "1961"
+  text: "Homicidal"
+- date: "1963-03-07"
+  text: "\"No Time Like the Past\" airs, with Breslin as Abigail Sloan"
+- date: "1964"
+  text: "Peyton Place (to 1965)"
+- date: "1965"
+  text: "General Hospital (to 1969)"
+- date: "2011-10-12"
+  text: "Dies in Baltimore, Maryland"
 sources:
 - title: Patricia Breslin - Wikipedia
   url: https://en.wikipedia.org/wiki/Patricia_Breslin
@@ -24,6 +43,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1931-03-25 to 1926-03-17: Wikidata and the Wikipedia article (revision 1379698081) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

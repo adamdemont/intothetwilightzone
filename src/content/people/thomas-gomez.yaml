@@ -5,15 +5,31 @@ born_place: "New York City, New York"
 died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  Thomas Gomez played the Devil, called Cadwallader, who sells immortality to a hypochondriac in "Escape Clause"
-  (1959), and Sykes, the peddler who sells "magic dust" to a condemned man's father in "Dust" (1961). He was the
-  first Hispanic American actor nominated for an Academy Award (Ride the Pink Horse, 1947), and also appeared in
-  Key Largo and Force of Evil.
 relevance: core
 ids:
   wikidata: Q363864
   imdb: nm0327089
+bio: >-
+  Thomas Gomez, born in New York City, was the first Spanish-American actor nominated for an Academy Award,
+  for playing Pancho in Ride the Pink Horse (1947). He played Curly Hoff in Key Largo and Leo Morse in Force
+  of Evil (both 1948), and on Broadway replaced Burl Ives as Big Daddy in Cat on a Hot Tin Roof in 1956 and
+  appeared in A Man for All Seasons. On The Twilight Zone he was Mr. Cadwallader, the visitor who offers a
+  frightened hypochondriac immortality in exchange for his soul in "Escape Clause" (1959), and Peter Sykes,
+  the cynical peddler who sells a bag of supposedly magic dust in a poor western town in "Dust" (1961). He
+  died in Santa Monica in 1971 after a car accident.
+timeline:
+- date: "1947"
+  text: "Ride the Pink Horse; Academy Award nomination"
+- date: "1948"
+  text: "Key Largo and Force of Evil"
+- date: "1956"
+  text: "Big Daddy in Cat on a Hot Tin Roof on Broadway"
+- date: "1959-11-06"
+  text: "\"Escape Clause\" airs, with Gomez as Mr. Cadwallader"
+- date: "1961-01-06"
+  text: "\"Dust\" airs, with Gomez as Peter Sykes"
+- date: "1971-06-18"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Thomas Gomez - Wikipedia
   url: https://en.wikipedia.org/wiki/Thomas_Gomez
@@ -24,6 +40,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
