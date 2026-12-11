@@ -18,20 +18,38 @@ tz_credits:
   work: Twenty-Two
   role: director
   ref: 1959/twenty-two
-born: '1925'
-died: '2003'
 born_place: "Minneapolis, Minnesota"
 died_place: "Los Angeles, California"
-bio: >-
-  Jack Smight directed four episodes of the original series' first two seasons, including the desert-asteroid
-  love story The Lonely, the Christmas fable The Night of the Meek and the hospital nightmare Twenty-Two.
-  Coming out of live television drama, he moved on to features such as Harper (1966), No Way to Treat
-  a Lady, Airport 1975 and Midway.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jack_Smight
 ids:
   wikidata: Q606380
   imdb: nm0806915
+born: "1925-03-09"
+died: "2003-09-01"
+bio: >-
+  Jack Smight directed four episodes of the original Twilight Zone's first two seasons: The Lonely (1959),
+  with Jack Warden as a convict exiled to an asteroid; The Lateness of the Hour (1960), with Inger Stevens;
+  The Night of the Meek (1960), the Christmas episode with Art Carney as a department-store Santa; and Twenty-
+  Two (1961). Born in Minneapolis, he flew missions in the Pacific with the Army Air Forces in World War II,
+  then came up through television drama, winning an Emmy in 1959 for directing Eddie on Alcoa Theatre. In
+  films he directed Harper (1966), No Way to Treat a Lady (1968), Ray Bradbury's The Illustrated Man (1969),
+  Airport 1975 (1974) and Midway (1976). He died in Los Angeles in 2003.
+timeline:
+- date: "1925-03-09"
+  text: "Born in Minneapolis, Minnesota."
+- date: "1959"
+  text: "Wins an Emmy for directing Eddie on Alcoa Theatre."
+- date: "1959-11-13"
+  text: "The Lonely, his first Twilight Zone episode, airs."
+- date: "1960-12-23"
+  text: "The Night of the Meek airs."
+- date: "1966"
+  text: "Directs Harper."
+- date: "1969"
+  text: "Directs Ray Bradbury's The Illustrated Man."
+- date: "2003-09-01"
+  text: "Dies in Los Angeles, aged 78."
 sources:
 - title: Jack Smight - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Smight
@@ -39,4 +57,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q606380
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

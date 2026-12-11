@@ -18,20 +18,40 @@ tz_credits:
   work: The Fear
   role: director
   ref: 1959/the-fear
-born: '1918'
-died: '2013'
 born_place: "Brooklyn, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Ted Post directed four original-series episodes, A World of Difference in the first season and three
-  in the final season: Probe 7, Over and Out, Mr. Garrity and the Graves and The Fear. A prolific television
-  director, he moved into features with Clint Eastwood's Hang 'Em High and Magnum Force and the sequel
-  Beneath the Planet of the Apes.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ted_Post
 ids:
   wikidata: Q1338869
   imdb: nm0692872
+born: "1918-03-31"
+died: "2013-08-20"
+bio: >-
+  Ted Post directed four episodes of the original Twilight Zone: A World of Difference (1960), about a
+  businessman who finds himself on a film set, told that his life is only a role; Probe 7, Over and Out
+  (1963); Mr. Garrity and the Graves (1964), with John Dehner as a stranger who claims he can raise the dead;
+  and The Fear (1964), one of the last episodes broadcast. Born in Brooklyn, he directed television Westerns
+  including Gunsmoke and Rawhide, and his films include Hang 'Em High (1968), Magnum Force (1973), Beneath the
+  Planet of the Apes (1970) and the Vietnam War film Go Tell the Spartans (1978). He died in Santa Monica in
+  2013, aged 95.
+timeline:
+- date: "1918-03-31"
+  text: "Born in Brooklyn, New York."
+- date: "1955"
+  text: "Directs Gunsmoke."
+- date: "1960-03-11"
+  text: "A World of Difference, his first Twilight Zone episode, airs."
+- date: "1964-05-29"
+  text: "The Fear, his last, airs."
+- date: "1968"
+  text: "Directs Hang 'Em High."
+- date: "1970"
+  text: "Directs Beneath the Planet of the Apes."
+- date: "1973"
+  text: "Directs Magnum Force."
+- date: "2013-08-20"
+  text: "Dies in Santa Monica, California, aged 95."
 sources:
 - title: Ted Post - Wikipedia
   url: https://en.wikipedia.org/wiki/Ted_Post
@@ -39,4 +59,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1338869
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

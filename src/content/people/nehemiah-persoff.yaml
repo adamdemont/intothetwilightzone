@@ -3,16 +3,41 @@ roles:
 - actor
 born: '1919-08-02'
 died: '2022-04-05'
-born_place: "Jerusalem, Israel"
 died_place: "San Luis Obispo, California"
-bio: >-
-  Nehemiah Persoff played Carl Lanser, the confused passenger on a 1942 freighter who turns out to be the U-boat
-  commander who sank it, condemned to relive the attack, in Rod Serling's "Judgment Night" (1959). Born in Jerusalem,
-  he played Little Bonaparte in Some Like It Hot and later became a painter.
 relevance: core
 ids:
   wikidata: Q918369
   imdb: nm0675490
+born_place: "Jerusalem"
+bio: >-
+  Nehemiah Persoff played Carl Lanser in Judgment Night (1959), from the original Twilight Zone's first
+  season: in 1942 a German-born passenger aboard a British freighter crossing the Atlantic cannot remember how
+  he got there, and is gripped by the sense that the ship is in danger and that he knows exactly when the
+  attack will come. Born in Jerusalem, he came to the United States as a boy, his family settling in Brooklyn
+  and the Bronx by 1929. Drafted in 1942, he spent the war in the army's Special Services, forming an acting
+  company for soldiers, and in 1947 was one of 26 members of Elia Kazan's first beginners' class at the Actors
+  Studio. He played the taxi driver in On the Waterfront (1954), the gangster Little Bonaparte in Some Like It
+  Hot (1959) and Rebbe Mendel in Yentl (1983), and voiced Papa Mousekewitz in An American Tail (1986). He
+  retired from acting in 2003 to paint watercolours, and died in 2022, aged 102.
+timeline:
+- date: "1919-08-02"
+  text: "Born in Jerusalem."
+- date: "1929"
+  text: "His family has settled in New York."
+- date: "1942"
+  text: "Drafted into the US Army."
+- date: "1947"
+  text: "Joins Elia Kazan's class at the Actors Studio."
+- date: "1954"
+  text: "Plays the taxi driver in On the Waterfront."
+- date: "1959-12-04"
+  text: "Judgment Night airs."
+- date: "1986"
+  text: "Voices Papa Mousekewitz in An American Tail."
+- date: "2003"
+  text: "Retires from acting to paint."
+- date: "2022-04-05"
+  text: "Dies in San Luis Obispo, California, aged 102."
 sources:
 - title: Nehemiah Persoff - Wikipedia
   url: https://en.wikipedia.org/wiki/Nehemiah_Persoff
@@ -23,6 +48,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

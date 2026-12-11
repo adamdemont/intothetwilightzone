@@ -13,16 +13,32 @@ tz_credits:
   role: developer/executive producer
 born: '1979-02-21'
 born_place: "New York City, New York"
-bio: >-
-  Jordan Peele co-developed the 2019 revival for CBS All Access with Simon Kinberg and Marco Ramirez,
-  produced it through his company Monkeypaw Productions, and stepped into Rod Serling's shoes as on-screen
-  host and narrator for all 20 episodes across two seasons. He came to the project as one of the defining
-  genre filmmakers of his generation: half of the sketch duo Key & Peele, he won the Academy Award for
-  Best Original Screenplay for Get Out (2017) and followed it with Us and Nope, films that openly acknowledge
-  their debt to The Twilight Zone.
 ids:
   wikidata: Q3371986
   imdb: nm1443502
+bio: >-
+  Jordan Peele co-developed the 2019 revival for CBS All Access with Simon Kinberg and Marco Ramirez, produced
+  it through his company Monkeypaw Productions, and stepped into Rod Serling's shoes as on-screen host and
+  narrator for all 20 episodes across two seasons, from its premiere on April 1, 2019, through 2020. Born in
+  New York City, he studied at Sarah Lawrence College and joined the cast of MADtv in 2003 for five seasons.
+  With Keegan-Michael Key he created and starred in Key & Peele (2012 to 2015), which won two Emmys and a
+  Peabody Award, and in 2012 he founded Monkeypaw. His first film as director, Get Out (2017), won him the
+  Academy Award for Best Original Screenplay, the first for an African American screenwriter in that category,
+  and he followed it with Us (2019) and Nope (2022), films that openly acknowledge their debt to The Twilight
+  Zone.
+timeline:
+- date: "1979-02-21"
+  text: "Born in New York City."
+- date: "2003"
+  text: "Joins the cast of MADtv."
+- date: "2012"
+  text: "Key & Peele premieres; founds Monkeypaw Productions."
+- date: "2017"
+  text: "Get Out is released; its screenplay wins him the Academy Award."
+- date: "2019-04-01"
+  text: "The revival he hosts and executive produces premieres on CBS All Access."
+- date: "2020"
+  text: "The revival's second and final season."
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
@@ -32,7 +48,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q3371986
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: Roaming in the gloaming of The Twilight Zone
   url: https://www.npr.org/2019/04/10/711758888/roaming-in-the-gloaming-of-the-twilight-zone

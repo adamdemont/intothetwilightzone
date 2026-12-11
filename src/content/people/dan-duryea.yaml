@@ -5,14 +5,36 @@ born: '1907-01-23'
 died: '1968-06-07'
 born_place: "White Plains, New York"
 died_place: "Hollywood, California"
-bio: >-
-  Dan Duryea played Al Denton, the drunken former gunfighter given a second chance by a mysterious peddler, in "Mr.
-  Denton on Doomsday" (1959), the series' third episode, and later guest-starred on Rod Serling's The Loner. He
-  was a celebrated film-noir heel in Scarlet Street and The Woman in the Window and appeared in Winchester '73.
 relevance: core
 ids:
   wikidata: Q1159055
   imdb: nm0002053
+bio: >-
+  Dan Duryea played the title role in Mr. Denton on Doomsday (1959), the original Twilight Zone's third
+  episode: Al Denton, a former gunfighter turned town drunk, mocked in a frontier saloon by a bullying
+  gunslinger, who is offered a strange potion by a travelling peddler and a chance to reclaim his pride. Born
+  in White Plains, New York, he graduated in English from Cornell in 1928 and made his name on Broadway in
+  Dead End and The Little Foxes, repeating his role as Leo Hubbard in William Wyler's 1941 film. His film noir
+  roles include Scarlet Street (1945), Criss Cross and Too Late for Tears (both 1949), and played 'Waco
+  Johnny' Dean opposite James Stewart in Winchester '73 (1950). On television he starred as China Smith (1952
+  to 1956) and, at the end of his life, played Eddie Jacks in 60 episodes of Peyton Place.
+timeline:
+- date: "1907-01-23"
+  text: "Born in White Plains, New York."
+- date: "1928"
+  text: "Graduates from Cornell University."
+- date: "1941"
+  text: "Repeats his Broadway role in the film The Little Foxes."
+- date: "1945"
+  text: "Plays Johnny Prince in Scarlet Street."
+- date: "1950"
+  text: "Plays Waco Johnny Dean in Winchester '73."
+- date: "1959-10-16"
+  text: "Mr. Denton on Doomsday airs."
+- date: "1967"
+  text: "Joins Peyton Place as Eddie Jacks."
+- date: "1968-06-07"
+  text: "Dies in Los Angeles, aged 61."
 sources:
 - title: Dan Duryea - Wikipedia
   url: https://en.wikipedia.org/wiki/Dan_Duryea
@@ -25,6 +47,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

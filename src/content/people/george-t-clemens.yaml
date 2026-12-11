@@ -9,19 +9,27 @@ tz_credits:
   work: Eye of the Beholder
   role: director of photography
   ref: 1959/eye-of-the-beholder
-born: '1902'
 died: '1992'
 born_place: "Joplin, Missouri"
-bio: >-
-  George T. Clemens was the director of photography for the great majority of the original Twilight Zone,
-  responsible for the stark, shadow-heavy black-and-white images that defined its mood. His work earned
-  the series an Emmy for cinematography, and he remained with the show into its final season after a long
-  career behind the camera in Hollywood.
 links:
   wikipedia: https://en.wikipedia.org/wiki/George_T._Clemens
 ids:
   wikidata: Q5545030
   imdb: nm0166022
+born: "1902-07-26"
+bio: >-
+  George T. Clemens was the director of photography for the great majority of the original Twilight Zone,
+  responsible for the stark, shadow-heavy black-and-white images that defined its mood. He won a Primetime
+  Emmy for the series in 1961 and was nominated three more times; he remained with the show into its final
+  season after a long career behind the camera in Hollywood. Born George Tansey Clemens in Joplin, Missouri,
+  he also photographed the television series Twelve O'Clock High.
+timeline:
+- date: "1902-07-26"
+  text: "Born George Tansey Clemens in Joplin, Missouri."
+- date: "1961"
+  text: "Wins the Primetime Emmy for cinematography for The Twilight Zone."
+- date: "1992-10-29"
+  text: "Dies, aged 90."
 sources:
 - title: George T. Clemens - Wikipedia
   url: https://en.wikipedia.org/wiki/George_T._Clemens
@@ -31,4 +39,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q5545030
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

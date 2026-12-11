@@ -18,16 +18,37 @@ born: '1915-11-23'
 died: '1992-02-04'
 born_place: "Staten Island, New York"
 died_place: "Santa Barbara, California"
-bio: >-
-  John Dehner was a versatile radio, film and television actor, best remembered as the radio voice of
-  Paladin on Have Gun – Will Travel and for scores of Western roles. He appeared in three original Twilight
-  Zone episodes, from the prison-ship captain in "The Lonely" to the con-man who 'raises the dead' in
-  "Mr. Garrity and the Graves".
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Dehner
 ids:
   wikidata: Q2017853
   imdb: nm0215000
+bio: >-
+  John Dehner appeared in three original Twilight Zone episodes: as Captain Allenby, the sympathetic supply-
+  ship captain who leaves a convict a crate holding an unexpected companion, in The Lonely (1959); as Alan
+  Richards, an engineer whose company's African dam project has angered local people and who scoffs at his
+  wife's protective charms, in The Jungle (1961); and as Jared Garrity, a travelling stranger who claims he
+  can raise the dead from a frontier town's cemetery, in Mr. Garrity and the Graves (1964). Born John Dehner
+  Forkum on Staten Island, he worked as an assistant animator at Walt Disney Studios in 1940 and 1941, on
+  Fantasia, The Reluctant Dragon and early Bambi. On radio he was Paladin in Have Gun, Will Travel (1958 to
+  1960) and the title character of Frontier Gentleman, and on screen he played Pat Garrett in The Left Handed
+  Gun (1958), Prof. Rumfoord in Slaughterhouse-Five (1972), Henry Luce in The Right Stuff (1983) and Admiral
+  Ernest King in War and Remembrance (1988).
+timeline:
+- date: "1915-11-23"
+  text: "Born John Dehner Forkum on Staten Island, New York."
+- date: "1940"
+  text: "Joins Walt Disney Studios as an assistant animator."
+- date: "1958"
+  text: "Plays Pat Garrett in The Left Handed Gun; voices Paladin on CBS radio's Have Gun, Will Travel (to 1960)."
+- date: "1959-11-13"
+  text: "The Lonely airs."
+- date: "1961-12-01"
+  text: "The Jungle airs."
+- date: "1964-05-08"
+  text: "Mr. Garrity and the Graves airs."
+- date: "1992-02-04"
+  text: "Dies in Santa Barbara, California, aged 76."
 sources:
 - title: John Dehner - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Dehner
@@ -35,4 +56,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q2017853
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

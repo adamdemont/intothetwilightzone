@@ -18,16 +18,36 @@ born: '1898-10-06'
 died: '1972-10-28'
 born_place: "Menominee, Michigan"
 died_place: "Woodland Hills, California"
-bio: >-
-  Mitchell Leisen, a former costume and set designer for Cecil B. DeMille who became one of Paramount's
-  top directors of the 1930s and 1940s, directed three first-season Twilight Zone episodes late in his
-  career: The Sixteen-Millimeter Shrine, Escape Clause and People Are Alike All Over. His best-known films
-  include Midnight (1939) and Hold Back the Dawn (1941).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Mitchell_Leisen
 ids:
   wikidata: Q276130
   imdb: nm0500552
+bio: >-
+  Mitchell Leisen, a Paramount director of the 1930s and 1940s, directed three episodes in the original
+  Twilight Zone's first season: The Sixteen-Millimeter Shrine (1959), with Ida Lupino as a faded film star
+  living in her old movies, Escape Clause (1959) and People Are Alike All Over (1960), with Roddy McDowall on
+  Mars. Born in Menominee, Michigan, he began as a costume designer for Cecil B. DeMille on Male and Female
+  (1919) and spent a decade as a designer and art director on films including Robin Hood (1922), The Thief of
+  Bagdad (1924) and The King of Kings (1927), earning an Academy Award nomination for the art direction of
+  Dynamite. As a director at Paramount from Cradle Song (1933) he made Death Takes a Holiday (1934), Easy
+  Living (1937), Midnight (1939), Hold Back the Dawn (1941), nominated for Best Picture, and To Each His Own
+  (1946). His later career was in television, including Thriller and The Girl from U.N.C.L.E.
+timeline:
+- date: "1898-10-06"
+  text: "Born in Menominee, Michigan."
+- date: "1919"
+  text: "Designs costumes for Cecil B. DeMille's Male and Female."
+- date: "1933"
+  text: "Directs his first film, Cradle Song."
+- date: "1939"
+  text: "Directs Midnight."
+- date: "1959-10-23"
+  text: "The Sixteen-Millimeter Shrine airs."
+- date: "1960-03-25"
+  text: "People Are Alike All Over airs."
+- date: "1972-10-28"
+  text: "Dies in Woodland Hills, California, aged 74."
 sources:
 - title: Mitchell Leisen - Wikipedia
   url: https://en.wikipedia.org/wiki/Mitchell_Leisen
@@ -35,4 +55,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q276130
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

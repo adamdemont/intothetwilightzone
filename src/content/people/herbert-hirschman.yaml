@@ -7,16 +7,30 @@ tz_credits:
   role: producer
 born: '1914-04-13'
 died: '1985-07-03'
-bio: >-
-  Herbert Hirschman took over as producer when The Twilight Zone returned in 1963 as an hour-long series
-  for its fourth season, overseeing the first part of that expanded run before Bert Granet succeeded him.
-  He had earlier produced Perry Mason, and later produced the 1979 PBS miniseries The Scarlet Letter;
-  late in life he also turned up in small acting roles in films such as Brainstorm (1983).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Herbert_Hirschman
 ids:
   wikidata: Q16011261
   imdb: nm0386619
+bio: >-
+  Herbert Hirschman took over as producer when The Twilight Zone returned in January 1963 as an hour-long
+  series for its fourth season, overseeing the first part of that expanded run before Bert Granet succeeded
+  him. He arrived after Buck Houghton left, and the hour-long season included episodes such as In His Image,
+  Miniature, Death Ship, Jess-Belle, On Thursday We Leave for Home and The Bard. Hirschman had earlier
+  produced Perry Mason, and later produced the 1979 PBS miniseries The Scarlet Letter; late in life he also
+  took small acting roles, as a man at a dinner party in Stir Crazy (1980) and as Dr. Graf in Brainstorm
+  (1983), his last film. He died in 1985, aged 71.
+timeline:
+- date: "1914-04-13"
+  text: "Born."
+- date: "1963-01-03"
+  text: "The hour-long fourth season he produces begins on CBS."
+- date: "1979"
+  text: "Produces The Scarlet Letter for PBS."
+- date: "1983"
+  text: "Plays Dr. Graf in Brainstorm, his last film role."
+- date: "1985-07-03"
+  text: "Dies, aged 71."
 sources:
 - title: Herbert Hirschman - Wikipedia
   url: https://en.wikipedia.org/wiki/Herbert_Hirschman
@@ -24,4 +38,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q16011261
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
