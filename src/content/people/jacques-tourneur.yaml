@@ -1,20 +1,38 @@
 name: Jacques Tourneur
 born: '1904-11-12'
 died: '1977-12-19'
-born_place: "12th arrondissement of Paris, France"
 died_place: "Bergerac, France"
 roles:
 - director
-bio: >-
-  Jacques Tourneur directed "Night Call," the fifth-season episode from Richard Matheson's story about a lonely,
-  elderly woman who receives telephone calls from a graveyard; it was his only Twilight Zone episode and one of
-  his last directing jobs. For producer Val Lewton he directed the atmospheric horror films Cat People, I Walked
-  with a Zombie and The Leopard Man, and he later made the noir classic Out of the Past and the British horror film
-  Night of the Demon.
 relevance: core
 ids:
   wikidata: Q55393
   imdb: nm0869664
+born_place: "Paris, France"
+bio: >-
+  Jacques Tourneur directed the original Twilight Zone's Night Call (1964): Gladys Cooper plays Elva Keene, an
+  elderly invalid living alone who begins receiving late-night telephone calls of moans and static that slowly
+  become a voice, and which the phone company traces to a fallen line. Born in Paris, the son of the director
+  Maurice Tourneur, he was taken up by the producer Val Lewton at RKO after MGM let him go in 1941, and made
+  low-budget horror films: Cat People (1942), I Walked with a Zombie and The Leopard Man (both 1943). He went
+  on to the film noir Out of the Past (1947) and the British supernatural thriller Night of the Demon (1957).
+  Later he directed television, including The Barbara Stanwyck Show and Bonanza, with a last credit on T.H.E.
+  Cat in 1966. He died in Bergerac, France, in 1977.
+timeline:
+- date: "1904-11-12"
+  text: "Born in Paris, the son of Maurice Tourneur."
+- date: "1942"
+  text: "Directs Cat People for Val Lewton at RKO."
+- date: "1943"
+  text: "Directs I Walked with a Zombie and The Leopard Man."
+- date: "1947"
+  text: "Directs Out of the Past."
+- date: "1957"
+  text: "Directs Night of the Demon."
+- date: "1964-02-07"
+  text: "Night Call airs."
+- date: "1977-12-19"
+  text: "Dies in Bergerac, France, aged 73."
 sources:
 - title: Jacques Tourneur - Wikipedia
   url: https://en.wikipedia.org/wiki/Jacques_Tourneur
@@ -23,6 +41,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/directors

@@ -33,21 +33,40 @@ tz_credits:
   work: The Invaders
   role: director
   ref: 1959/the-invaders
-born: '1919'
-died: '1993'
 born_place: "Bel Air, California"
 died_place: "Beverly Hills, California"
-bio: >-
-  Writer-director Douglas Heyes helmed nine episodes of the original series and was prized for visual
-  ingenuity, most famously in Eye of the Beholder, where he staged the action so that no human face is
-  seen until the final reveal. His other episodes include The Howling Man, The Invaders, The After Hours,
-  The Chaser and Dust. He went on to a long television career that included writing and directing the
-  miniseries Captains and the Kings.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Douglas_Heyes
 ids:
   wikidata: Q3038007
   imdb: nm0382227
+born: "1919-05-22"
+died: "1993-02-08"
+bio: >-
+  Douglas Heyes directed nine episodes of the original Twilight Zone in its first two seasons: "And When the
+  Sky Was Opened", "Elegy", "The Chaser", "The After Hours", "Nervous Man in a Four Dollar Room", "The Howling
+  Man", "Eye of the Beholder", "Dust" and "The Invaders". "Eye of the Beholder" keeps the faces of its doctors
+  and nurses in shadow until the end, and in "Dust" Heyes also took a small acting part as Rogers. He wrote
+  and directed widely for television, with credits on Maverick, 77 Sunset Strip, Naked City, Night Gallery,
+  McCloud, Baretta and Magnum, P.I., and wrote for films including Beau Geste (1966) and Ice Station Zebra
+  (1968). He sometimes worked under the name Matthew Howard. He was also a novelist: The Kiss-Off (1951), The
+  12th of Never (1963), and The Kill (1985), which was nominated for a Shamus Award. He died in Beverly Hills
+  in 1993.
+timeline:
+- date: "1951"
+  text: "Publishes the mystery novel The Kiss-Off"
+- date: "1959-12-11"
+  text: "\"And When the Sky Was Opened\", his first Twilight Zone as director, airs"
+- date: "1960-11-11"
+  text: "\"Eye of the Beholder\" airs"
+- date: "1961-01-27"
+  text: "\"The Invaders\", his ninth and last Twilight Zone, airs"
+- date: "1968"
+  text: "Ice Station Zebra"
+- date: "1985"
+  text: "Publishes The Kill (Shamus Award nominee)"
+- date: "1993-02-08"
+  text: "Dies in Beverly Hills, California"
 sources:
 - title: Douglas Heyes - Wikipedia
   url: https://en.wikipedia.org/wiki/Douglas_Heyes
@@ -55,4 +74,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q3038007
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

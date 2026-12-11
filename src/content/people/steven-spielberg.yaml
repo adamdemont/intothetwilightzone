@@ -19,16 +19,35 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1946-12-18'
 born_place: "Cincinnati, Ohio"
-bio: >-
-  Steven Spielberg's franchise ties begin with Rod Serling: his directorial debut was the Joan Crawford
-  segment Eyes in the 1969 pilot film for Serling's Night Gallery, and he later directed the episode Make
-  Me Laugh. In 1983 he co-produced Twilight Zone: The Movie with John Landis through his company and directed
-  its second segment, Kick the Can, a remake of George Clayton Johnson's original-series episode about
-  residents of a retirement home who briefly regain their youth. He is one of the most commercially successful
-  directors in film history, from Jaws and E.T. to Schindler's List.
 ids:
   wikidata: Q8877
   imdb: nm0000229
+bio: >-
+  Steven Spielberg, born in Cincinnati, signed a seven-year directing contract with Universal in 1968 and made
+  his television debut there with "Eyes" (1969), a Night Gallery segment written by Rod Serling and starring
+  Joan Crawford; he later directed the Night Gallery segment "Make Me Laugh". His first feature, Duel (1971),
+  aired on television before its theatrical release. Jaws (1975) set a domestic box-office record and was
+  followed by Close Encounters of the Third Kind (1977), Raiders of the Lost Ark (1981) and E.T. the Extra-
+  Terrestrial (1982). In 1983 he co-produced Twilight Zone: The Movie with John Landis and directed its "Kick
+  the Can" segment, a new version of George Clayton Johnson's original-series episode about retirement-home
+  residents who briefly become young again. He founded Amblin with Kathleen Kennedy and Frank Marshall and
+  DreamWorks (1994) with Jeffrey Katzenberg and David Geffen, and won Academy Awards for directing Schindler's
+  List and Saving Private Ryan.
+timeline:
+- date: "1968"
+  text: "Signs a seven-year directing contract with Universal"
+- date: "1969"
+  text: "Directs \"Eyes\", written by Rod Serling, for Night Gallery"
+- date: "1971"
+  text: "Duel"
+- date: "1975"
+  text: "Jaws"
+- date: "1982"
+  text: "E.T. the Extra-Terrestrial"
+- date: "1983"
+  text: "Co-produces Twilight Zone: The Movie and directs \"Kick the Can\""
+- date: "1994"
+  text: "Co-founds DreamWorks"
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
@@ -40,7 +59,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q8877
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Night Gallery: show page, The Interviews'
   url: https://interviews.televisionacademy.com/shows/night-gallery

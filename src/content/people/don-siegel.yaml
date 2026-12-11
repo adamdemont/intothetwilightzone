@@ -14,15 +14,37 @@ born: '1912-10-26'
 died: '1991-04-20'
 born_place: "Chicago, Illinois"
 died_place: "Nipomo, California"
-bio: >-
-  Don Siegel, director of Invasion of the Body Snatchers (1956), directed two fifth-season Twilight Zone
-  episodes, Uncle Simon and The Self-Improvement of Salvadore Ross. He later formed a long partnership
-  with Clint Eastwood, directing Coogan's Bluff, The Beguiled, Dirty Harry and Escape from Alcatraz.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Don_Siegel
 ids:
   wikidata: Q358322
   imdb: nm0796923
+bio: >-
+  Don Siegel directed two episodes in the original Twilight Zone's last season: Uncle Simon (1963), in which a
+  woman who has spent 25 years caring for her cruel inventor uncle finds his will tied to the secret project
+  in his laboratory, and The Self-Improvement of Salvadore Ross (1964), from Henry Slesar's story, about a
+  rough-edged man who can trade his traits with other people. Born in Chicago, he studied at Jesus College,
+  Cambridge, and the Royal Academy of Dramatic Art, then started in the Warner Bros. film library and rose to
+  head its montage department, where he made thousands of montages, including the opening of Casablanca. As a
+  director he made Riot in Cell Block 11 (1954) and Invasion of the Body Snatchers (1956), and later The
+  Beguiled and Dirty Harry (both 1971), The Shootist (1976) and Escape from Alcatraz (1979).
+timeline:
+- date: "1912-10-26"
+  text: "Born in Chicago, Illinois."
+- date: "1954"
+  text: "Directs Riot in Cell Block 11."
+- date: "1956"
+  text: "Directs Invasion of the Body Snatchers."
+- date: "1963-11-15"
+  text: "Uncle Simon airs."
+- date: "1964-01-17"
+  text: "The Self-Improvement of Salvadore Ross airs."
+- date: "1971"
+  text: "Directs Dirty Harry."
+- date: "1979"
+  text: "Directs Escape from Alcatraz."
+- date: "1991-04-20"
+  text: "Dies in Nipomo, California, aged 78."
 sources:
 - title: Don Siegel - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Siegel
@@ -32,4 +54,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q358322
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

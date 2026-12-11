@@ -6,15 +6,38 @@ born: '1916-01-04'
 died: '1995-12-04'
 born_place: "Columbus, Georgia"
 died_place: "Southampton, New York"
-bio: >-
-  Robert Parrish directed three first-season episodes: "One for the Angels" (1959), "A Stop at Willoughby" (1960)
-  and "The Mighty Casey" (1960). A former child actor and Oscar-winning film editor (Body and Soul, 1947), he had
-  earlier directed Saddle the Wind (1958), a western scripted by Rod Serling, and later made the science-fiction
-  film Journey to the Far Side of the Sun (1969).
 relevance: core
 ids:
   wikidata: Q1386549
   imdb: nm0663577
+bio: >-
+  Robert Parrish, born in Columbus, Georgia, was a child actor in the late 1920s and early 1930s, with parts
+  in All Quiet on the Western Front (1930) and Charlie Chaplin's City Lights (1931). In the Navy during the
+  Second World War he worked with John Ford on documentary and training films, including The Battle of Midway
+  (1942). As an editor he shared the Academy Award for Body and Soul (1947) with Francis Lyon. He turned to
+  directing with Cry Danger (1951), Fire Down Below (1957) and Saddle the Wind (1958), and directed three
+  first-season episodes of The Twilight Zone: "One for the Angels" (1959), "A Stop at Willoughby" (1960) and
+  "The Mighty Casey" (1960). He wrote a memoir, Growing Up in Hollywood (1976). He died in Southampton, New
+  York, in 1995.
+timeline:
+- date: "1931"
+  text: "Appears in City Lights"
+- date: "1942"
+  text: "Works with John Ford on The Battle of Midway"
+- date: "1948"
+  text: "Shares the Academy Award for editing Body and Soul (1947)"
+- date: "1951"
+  text: "Directs Cry Danger"
+- date: "1959-10-09"
+  text: "\"One for the Angels\" airs"
+- date: "1960-05-06"
+  text: "\"A Stop at Willoughby\" airs"
+- date: "1960-06-17"
+  text: "\"The Mighty Casey\" airs"
+- date: "1976"
+  text: "Publishes Growing Up in Hollywood"
+- date: "1995-12-04"
+  text: "Dies in Southampton, New York"
 sources:
 - title: Robert Parrish - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Parrish
@@ -25,7 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/directors
 - people/crew

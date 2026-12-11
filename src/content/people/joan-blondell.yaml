@@ -5,14 +5,34 @@ born: '1906-08-30'
 died: '1979-12-25'
 born_place: "Manhattan, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Joan Blondell played Phyllis Britt, the nagging wife whose husband's television shows him murdering her, in "What's
-  in the Box" (1964). A wisecracking Warner Bros. star of the 1930s in Footlight Parade and Gold Diggers of 1933,
-  she was nominated for an Academy Award for The Blue Veil (1951) and later appeared in The Cincinnati Kid and Grease.
 relevance: core
 ids:
   wikidata: Q242729
   imdb: nm0000951
+bio: >-
+  Joan Blondell, born Rose Joan Blondell in New York City, grew up on the road with her family's vaudeville
+  act, the Bouncing Blondells, led by her father, the comedian Ed Blondell. At Warner Bros. in the 1930s she
+  sang "Remember My Forgotten Man" in Gold Diggers of 1933 and playing opposite James Cagney in Footlight
+  Parade (1933). She was nominated for the Academy Award for Best Supporting Actress for The Blue Veil (1951),
+  won the National Board of Review's supporting award for The Cincinnati Kid (1965), co-starred as Lottie
+  Hatfield in every episode of Here Come the Brides (1968 to 1970), and played Vi in Grease (1978). On The
+  Twilight Zone she played Phyllis Britt in "What's in the Box" (1964), the wife of a cab driver, played by
+  William Demarest, who sees his own life on a strange television set. She died in Santa Monica in 1979.
+timeline:
+- date: "1933"
+  text: "Gold Diggers of 1933 and Footlight Parade"
+- date: "1951"
+  text: "The Blue Veil; Academy Award nomination for Best Supporting Actress"
+- date: "1964-03-13"
+  text: "\"What's in the Box\" airs, with Blondell as Phyllis Britt"
+- date: "1965"
+  text: "The Cincinnati Kid; National Board of Review award"
+- date: "1968"
+  text: "Here Come the Brides begins (to 1970)"
+- date: "1978"
+  text: "Plays Vi in Grease"
+- date: "1979-12-25"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Joan Blondell - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Blondell
@@ -23,6 +43,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

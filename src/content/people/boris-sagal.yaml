@@ -10,20 +10,39 @@ tz_credits:
   work: The Arrival
   role: director
   ref: 1959/the-arrival
-born: '1923'
-died: '1981'
-born_place: "Dnipro, Ukraine"
 died_place: "Timberline Lodge, Oregon"
-bio: >-
-  Ukrainian-born director Boris Sagal directed two original-series episodes, The Silence and The Arrival.
-  He worked prolifically in television and also directed the film The Omega Man (1971), based on Richard
-  Matheson's I Am Legend. He was killed in 1981 in a helicopter accident while filming the miniseries
-  World War III.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Boris_Sagal
 ids:
   wikidata: Q893766
   imdb: nm0755963
+born: "1923-10-18"
+died: "1981-05-22"
+born_place: "Yekaterinoslav (now Dnipro, Ukraine)"
+bio: >-
+  Boris Sagal directed two original Twilight Zone episodes in 1961: The Silence, in which a wealthy club
+  member offers a chatterbox half a million dollars to stay completely silent for a year in a glass room, and
+  The Arrival, about an airliner that lands with no passengers, crew or luggage and the veteran investigator
+  who takes on the riddle. Born in Yekaterinoslav (now Dnipro, Ukraine) to a Jewish family, he emigrated to
+  the United States and became a prolific television director, of Peter Gunn, Alfred Hitchcock Presents,
+  Combat!, The Man from U.N.C.L.E., Columbo and Rod Serling's Night Gallery, and of the 1972 PBS adaptation of
+  The Scarecrow. He was nominated for Emmys for the miniseries Rich Man, Poor Man and, after his death,
+  Masada. His films include Girl Happy (1965) and The Omega Man (1971). He died in May 1981, aged 57, after
+  being struck by a helicopter's tail rotor at Timberline Lodge, Oregon, while making the miniseries World War
+  III.
+timeline:
+- date: "1923-10-18"
+  text: "Born in Yekaterinoslav, now Dnipro, Ukraine."
+- date: "1961-04-28"
+  text: "The Silence airs."
+- date: "1961-09-22"
+  text: "The Arrival airs."
+- date: "1965"
+  text: "Directs Girl Happy."
+- date: "1971"
+  text: "Directs The Omega Man."
+- date: "1981-05-22"
+  text: "Dies in Portland, Oregon, after an accident while filming World War III."
 sources:
 - title: Boris Sagal - Wikipedia
   url: https://en.wikipedia.org/wiki/Boris_Sagal
@@ -31,4 +50,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q893766
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

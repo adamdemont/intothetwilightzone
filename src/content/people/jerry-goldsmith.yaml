@@ -50,17 +50,41 @@ born: '1929-02-10'
 died: '2004-07-21'
 born_place: "Los Angeles, California"
 died_place: "Beverly Hills, California"
-bio: >-
-  Jerry Goldsmith was a young CBS staff composer when he wrote original scores for several original-series episodes,
-  including The Four of Us Are Dying, Back There, Dust and the nearly wordless The Invaders, and his cues were reused
-  across many more. Two decades later he returned to the franchise to score Twilight Zone: The Movie, giving each
-  of its four segments its own musical identity. In between he became one of Hollywood's most celebrated composers,
-  winning the Oscar for The Omen and scoring Planet of the Apes, Chinatown, Alien and five Star Trek films.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jerry_Goldsmith
 ids:
   wikidata: Q235077
   imdb: nm0000025
+bio: >-
+  Jerry Goldsmith, born Jerrald King Goldsmith in Los Angeles, studied counterpoint as a teenager with Mario
+  Castelnuovo-Tedesco. Around 1950 he took a clerk-typist job in the CBS music department and was soon writing
+  scores for CBS radio and for live television such as Climax! and Playhouse 90; he left CBS in 1960. In those
+  CBS years he wrote original scores for several Twilight Zone episodes, among them "The Four of Us Are
+  Dying", "Back There", "Dust" and the nearly wordless "The Invaders". He went on to Thriller, Dr. Kildare and
+  the theme for The Man from U.N.C.L.E., then to film: Planet of the Apes (1968), Patton (1970), Chinatown
+  (1974), Alien (1979) and Star Trek: The Motion Picture (1979). He won the Academy Award for The Omen (1976)
+  from 18 nominations, and five Primetime Emmys. In 1983 he came back to the franchise to score Twilight Zone:
+  The Movie, writing a different style of music for each of its four stories. He died at his home in Beverly
+  Hills in 2004.
+timeline:
+- date: "1950"
+  text: "Joins the CBS music department (about this year)"
+- date: "1960"
+  text: "Leaves CBS"
+- date: "1961-01-27"
+  text: "\"The Invaders\" airs, with his score"
+- date: "1968"
+  text: "Planet of the Apes"
+- date: "1974"
+  text: "Chinatown"
+- date: "1976"
+  text: "The Omen; wins the Academy Award"
+- date: "1979"
+  text: "Alien and Star Trek: The Motion Picture"
+- date: "1983"
+  text: "Scores Twilight Zone: The Movie"
+- date: "2004-07-21"
+  text: "Dies in Beverly Hills, California"
 sources:
 - title: Jerry Goldsmith - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerry_Goldsmith
@@ -86,7 +110,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q235077
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: medium
 media:

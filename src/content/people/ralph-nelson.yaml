@@ -4,17 +4,36 @@ roles:
 - producer
 born: '1916-08-12'
 died: '1987-12-21'
-born_place: "Queens, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Ralph Nelson directed Rod Serling's "Requiem for a Heavyweight" for Playhouse 90 (1956), winning an Emmy, and
-  directed the 1962 film version with Anthony Quinn and Jackie Gleason. He also directed Richard Matheson's "A World
-  of His Own" (1960), the first-season finale in which Rod Serling himself is written out of the show by the playwright-hero.
-  Nelson's later films include Lilies of the Field (1963) and Charly (1968).
 relevance: core
 ids:
   wikidata: Q1559143
   imdb: nm0625680
+born_place: "Long Island City, New York"
+bio: >-
+  Ralph Nelson was born in Long Island City, New York. He studied acting in New York, understudied Leslie
+  Howard's Hamlet and toured with Alfred Lunt and Lynn Fontanne before moving into directing. He directed Rod
+  Serling's Requiem for a Heavyweight for Playhouse 90 in 1956, winning the Emmy for best direction, and
+  directed the 1962 film version as well. For The Twilight Zone he directed "A World of His Own" (1960), the
+  first-season finale, about a playwright whose dictation machine holds a secret. His later films include
+  Lilies of the Field (1963), which brought Sidney Poitier the Academy Award for Best Actor, the Cary Grant
+  comedy Father Goose (1964), Charly (1968), for which Cliff Robertson won an Academy Award, and Soldier Blue
+  (1970). He died in Santa Monica in 1987.
+timeline:
+- date: "1956"
+  text: "Directs Requiem for a Heavyweight for Playhouse 90"
+- date: "1957"
+  text: "Emmy for directing Requiem for a Heavyweight"
+- date: "1960-07-01"
+  text: "\"A World of His Own\" airs"
+- date: "1962"
+  text: "Directs the film of Requiem for a Heavyweight"
+- date: "1963"
+  text: "Lilies of the Field"
+- date: "1968"
+  text: "Charly"
+- date: "1987-12-21"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Ralph Nelson - Wikipedia
   url: https://en.wikipedia.org/wiki/Ralph_Nelson
@@ -25,7 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - serling-teleplay
 - serling-film

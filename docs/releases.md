@@ -19,6 +19,16 @@ Known not to work yet:
 - The Time Element's crew (Nick Musuraca, Dorothy Hechtlinger, Johnny Green) is named in its summary but has no
   People pages of its own.
 
+## 2026-12-11 — Fuller people pages, batch 4
+
+Visitors can now:
+- Read a full biography and a dated timeline on 29 more people pages, among them the composer, writers and
+  directors behind the 1983 film and the 1985 series, and actors from Rod Serling's Playhouse 90 plays: Theodore Bikel, Joan Blondell, John Carradine, Andy Devine, Harlan Ellison, Jamie Farr, William Froug, Jerry Goldsmith, Van Heflin, Douglas Heyes, Kim Hunter, Richard Kiel, Stephen King, John Landis, Ida Lupino, George R.R. Martin, Ross Martin, Ralph Nelson, Edmond O'Brien, Robert Parrish, Montgomery Pittman, Reginald Rose, Boris Sagal, Don Siegel, Jerry Sohl, Steven Spielberg, J. Michael Straczynski, Jacques Tourneur, Dick York.
+  Every fact is in a source listed on the page, read 2026-12-11.
+
+Known not to work yet:
+- A few claims on the old short pages had no source and were left out (for example Stephen King's writing on the
+  series in Danse Macabre); they are listed in the 2026-12-11 review workbook so a source can be found.
 ## 2026-12-11 — Fuller people pages, batch 3
 
 Visitors can now:

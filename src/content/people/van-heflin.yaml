@@ -5,15 +5,36 @@ born: '1908-12-13'
 died: '1971-07-23'
 born_place: "Walters, Oklahoma"
 died_place: "Hollywood, California"
-bio: >-
-  Van Heflin starred as Fred Staples, the young engineer brought into a cutthroat corporation, in the 1956 film
-  of Rod Serling's Patterns, and led Serling's Playhouse 90 drama "The Rank and File" (1959) as a union man corrupted
-  by power. He won the Academy Award for Johnny Eager (1942) and is remembered as the homesteader in Shane and in
-  3:10 to Yuma.
 relevance: related
 ids:
   wikidata: Q350678
   imdb: nm0001336
+bio: >-
+  Van Heflin, born Emmett Evan Heflin Jr. in Walters, Oklahoma, played Macaulay Connor opposite Katharine
+  Hepburn in Broadway's The Philadelphia Story (1939 to 1940). He won the Academy Award for Best Supporting
+  Actor for Johnny Eager (1942) and went on to play the homesteader Joe Starrett in Shane (1953), Dan Evans in
+  3:10 to Yuma (1957), and the airliner bomber D.O. Guerrero in Airport (1970). His ties to Rod Serling run
+  through Serling's best-known early drama: Heflin starred in the 1956 film of Patterns, Serling's story of a
+  power struggle in a corporate boardroom, and he appeared in The Rank and File, a Playhouse 90 play Serling
+  wrote. He also played Champ Donohue in the television film Certain Honorable Men (1968). He died in
+  Hollywood in 1971, seven weeks after a heart attack.
+timeline:
+- date: "1939"
+  text: "The Philadelphia Story on Broadway (to 1940)"
+- date: "1943"
+  text: "Academy Award for Johnny Eager (1942)"
+- date: "1953"
+  text: "Shane"
+- date: "1956"
+  text: "Stars in the film of Rod Serling's Patterns"
+- date: "1957"
+  text: "3:10 to Yuma"
+- date: "1968"
+  text: "Certain Honorable Men"
+- date: "1970"
+  text: "Airport"
+- date: "1971-07-23"
+  text: "Dies in Hollywood"
 sources:
 - title: Van Heflin - Wikipedia
   url: https://en.wikipedia.org/wiki/Van_Heflin
@@ -24,6 +45,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

@@ -12,19 +12,40 @@ tz_credits:
   ref: 1985/many-many-monkeys
 born: '1922-05-26'
 died: '2013-08-25'
-born_place: "New York City, New York"
 died_place: "Sarasota, Florida"
-bio: >-
-  William Froug took over as producer of The Twilight Zone partway through its fifth and final season,
-  after Bert Granet left with thirteen episodes completed. He shelved several scripts already in development
-  and brought in new writers, a period fans still debate. Decades later he wrote Many, Many Monkeys for
-  the 1985 revival. A prolific writer-producer whose credits included Gilligan's Island and Bewitched,
-  he later taught screenwriting at UCLA and wrote several books on the craft.
 links:
   wikipedia: https://en.wikipedia.org/wiki/William_Froug
 ids:
   wikidata: Q8009452
   imdb: nm0296618
+born_place: "Brooklyn, New York"
+bio: >-
+  William Froug, born in Brooklyn, was vice president of programs at CBS Radio in Hollywood by 1956 and later
+  executive producer in charge of drama at CBS. He won an Emmy and a Producer of the Year award for "Eddie" on
+  Alcoa-Goodyear Theatre (1958 to 1959), wrote for Adventures in Paradise, and produced Gilligan's Island and
+  Bewitched, the latter bringing an Emmy nomination. He produced the second half of the original Twilight
+  Zone's fifth and final season, which ended with Earl Hamner's "The Bewitchin' Pool" in June 1964, and
+  decades later wrote "Many, Many Monkeys" (1989) for the 1985 series. He taught screenwriting at UCLA as a
+  tenured professor and wrote The Screenwriter Looks at the Screenwriter, Zen and the Art of Screenwriting and
+  How I Escaped from Gilligan's Island (2005). The Writers Guild gave him its Valentine Davies Award in 1987.
+  He died in Sarasota, Florida, in 2013.
+timeline:
+- date: "1956"
+  text: "Vice president of programs, CBS Radio Hollywood"
+- date: "1959"
+  text: "Emmy for \"Eddie\" (Alcoa-Goodyear Theatre)"
+- date: "1964"
+  text: "Produces the last half of The Twilight Zone's fifth season"
+- date: "1964-06-19"
+  text: "\"The Bewitchin' Pool\", the last new original-series episode, airs"
+- date: "1987"
+  text: "Writers Guild Valentine Davies Award"
+- date: "1989-03-18"
+  text: "\"Many, Many Monkeys\" airs on the 1985 series"
+- date: "2011"
+  text: "Named an Emmy Legend"
+- date: "2013-08-25"
+  text: "Dies in Sarasota, Florida"
 sources:
 - title: William Froug - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Froug
@@ -36,7 +57,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q8009452
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'William Froug interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/william-froug?clip=83904

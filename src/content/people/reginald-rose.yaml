@@ -10,16 +10,35 @@ born: '1920-12-10'
 died: '2002-04-19'
 born_place: "New York City, New York"
 died_place: "Norwalk, Connecticut"
-bio: >-
-  Reginald Rose, best known for the jury-room drama Twelve Angry Men, is credited with one Twilight Zone
-  episode: The Incredible World of Horace Ford (1963), a reworking of a teleplay he had first done for
-  Studio One in 1955 about a toy designer obsessed with his childhood. A contemporary of Serling from
-  the golden age of live television, he went on to create and write the courtroom series The Defenders.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Reginald_Rose
 ids:
   wikidata: Q1934890
   imdb: nm0741627
+bio: >-
+  Reginald Rose, born in Manhattan, sold his first teleplay, "Bus to Nowhere", to CBS's Studio One in 1951 and
+  wrote seventeen episodes of that anthology over the next six years. His Studio One drama Twelve Angry Men
+  won him an Emmy, and his screenplay for the 1957 film version, directed by Sidney Lumet, was nominated for
+  an Academy Award. He created and wrote The Defenders (1961), a courtroom series whose writing won him two
+  more Emmys, and later wrote The Wild Geese (1978), one of four films he made with producer Euan Lloyd. His
+  Twilight Zone connection is "The Incredible World of Horace Ford", aired April 18, 1963, in the show's
+  fourth, hour-long season. It was based on his teleplay first produced on Studio One in 1955, about a toy
+  designer pulled back into the street of his childhood. He died in Norwalk, Connecticut, in 2002.
+timeline:
+- date: "1951"
+  text: "Sells his first teleplay, \"Bus to Nowhere\", to Studio One"
+- date: "1955"
+  text: "\"The Incredible World of Horace Ford\" first produced on Studio One; Emmy for Twelve Angry Men"
+- date: "1957"
+  text: "Twelve Angry Men film; Academy Award nomination for its screenplay"
+- date: "1961"
+  text: "Creates The Defenders"
+- date: "1963-04-18"
+  text: "\"The Incredible World of Horace Ford\" airs on The Twilight Zone"
+- date: "1978"
+  text: "The Wild Geese"
+- date: "2002-04-19"
+  text: "Dies in Norwalk, Connecticut"
 sources:
 - title: Reginald Rose - Wikipedia
   url: https://en.wikipedia.org/wiki/Reginald_Rose
@@ -27,4 +46,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1934890
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

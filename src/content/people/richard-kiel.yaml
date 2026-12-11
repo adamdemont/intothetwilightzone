@@ -8,11 +8,34 @@ tz_credits:
   ref: 1959/to-serve-man
 born: '1939-09-13'
 died: '2014-09-10'
+born_place: "Detroit, Michigan"
+died_place: "Fresno, California"
 bio: >-
-  Standing over seven feet tall, Richard Kiel became famous as the steel-toothed henchman Jaws in the
-  James Bond films The Spy Who Loved Me and Moonraker. He played the towering Kanamit alien carrying the
-  book whose title gives "To Serve Man" its infamous twist.
+  Richard Kiel was born in Detroit and grew to 7 feet 1.5 inches (2.17 m), which Wikipedia attributes to an
+  excess of growth hormone. Before acting he sold vacuum cleaners and cemetery plots, worked as a nightclub
+  bouncer, and from 1963 to 1965 taught night-school mathematics in Burbank. On The Twilight Zone he played
+  the Kanamit, the towering visitors whose book a government codebreaker works to translate, in "To Serve Man"
+  (1962). He played the henchman Voltaire in three episodes of The Wild Wild West, and played the villain Jaws
+  in the James Bond films The Spy Who Loved Me (1977) and Moonraker (1979). Later he played Mr. Larson in
+  Happy Gilmore (1996). He died in Fresno, California, in 2014.
+timeline:
+- date: "1962-03-02"
+  text: "\"To Serve Man\" airs, with Kiel as the Kanamit"
+- date: "1963"
+  text: "Teaches night-school mathematics in Burbank (to 1965)"
+- date: "1977"
+  text: "Jaws in The Spy Who Loved Me"
+- date: "1979"
+  text: "Jaws again in Moonraker"
+- date: "1996"
+  text: "Mr. Larson in Happy Gilmore"
+- date: "2014-09-10"
+  text: "Dies in Fresno, California"
 sources:
 - title: To Serve Man (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/To_Serve_Man_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+- title: "Richard Kiel"
+  url: https://en.wikipedia.org/wiki/Richard_Kiel
+  publisher: "Wikipedia"
+  note: "Height, early jobs, roles, death."
+last_verified: '2026-12-11'

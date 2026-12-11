@@ -13,19 +13,40 @@ tz_credits:
   ref: 1959/the-masks
 born: '1918-02-04'
 died: '1995-08-03'
-born_place: "London, United Kingdom"
 died_place: "Los Angeles, California"
-bio: >-
-  Ida Lupino holds two distinctions in Twilight Zone history: she starred in the first-season episode
-  The Sixteen-Millimeter Shrine and later directed the fifth-season episode The Masks, making her the
-  only woman to direct an episode of the original series and the only person to both act in and direct
-  one. A star actress of the 1940s, she had become one of the very few women directing in Hollywood, with
-  films such as The Hitch-Hiker (1953).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Ida_Lupino
 ids:
   wikidata: Q148669
   imdb: nm0526946
+born_place: "Herne Hill, London, England"
+bio: >-
+  Ida Lupino holds two distinctions in Twilight Zone history: she starred in the first-season episode The
+  Sixteen-Millimeter Shrine (1959), as Barbara Jean Trenton, a faded film star who shuts herself away watching
+  her old films, and later directed the fifth-season episode The Masks (1964), in which a dying millionaire
+  makes his greedy heirs wear grotesque masks until midnight on Mardi Gras. That made her the only woman to
+  direct an episode of the original series and the only person to both act in and direct one. Born in Herne
+  Hill, London, into the theatrical Lupino family, she starred in Hollywood in They Drive by Night (1940),
+  High Sierra (1941), The Hard Way (1943), which won her the New York Film Critics Circle award, and Road
+  House (1948). In 1948 she co-founded The Filmakers to make low-budget, socially conscious films, and
+  directed Not Wanted (uncredited), Outrage, The Bigamist and The Hitch-Hiker (1953), the first film noir
+  directed by a woman. She then directed more than a hundred television episodes, from Alfred Hitchcock
+  Presents and Thriller to Have Gun, Will Travel, The Fugitive and Gilligan's Island.
+timeline:
+- date: "1918-02-04"
+  text: "Born in Herne Hill, London."
+- date: "1941"
+  text: "Co-stars in High Sierra."
+- date: "1948"
+  text: "Co-founds The Filmakers."
+- date: "1953"
+  text: "Directs The Hitch-Hiker."
+- date: "1959-10-23"
+  text: "Stars in The Sixteen-Millimeter Shrine."
+- date: "1964-03-20"
+  text: "The Masks, which she directed, airs."
+- date: "1995-08-03"
+  text: "Dies in Los Angeles, aged 77."
 sources:
 - title: Ida Lupino - Wikipedia
   url: https://en.wikipedia.org/wiki/Ida_Lupino
@@ -37,4 +58,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q148669
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
