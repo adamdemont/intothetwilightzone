@@ -6,15 +6,39 @@ died_place: "Westwood, California"
 roles:
 - actor
 - singer
-bio: >-
-  Theodore Bikel starred in "Four O'Clock" as Oliver Crangle, a fanatical crank who believes he can shrink every
-  evil person on Earth to two feet tall at four o'clock. Born in Vienna, he was nominated for an Academy Award for
-  The Defiant Ones and created Captain von Trapp in the original Broadway The Sound of Music. He played Tevye in
-  Fiddler on the Roof more than 2,000 times and was a well-known folk singer and president of Actors' Equity.
 relevance: core
 ids:
   wikidata: Q215721
   imdb: nm0000942
+bio: >-
+  Theodore Bikel was born in Vienna. After Germany annexed Austria in 1938 his family fled to Palestine, where
+  he joined Kibbutz Kfar HaMaccabi, and in 1945 he went to London to study at the Royal Academy of Dramatic
+  Art. He played a German gunboat officer in The African Queen (1951), earned an Academy Award nomination as
+  Sheriff Max Muller in The Defiant Ones (1958), and played the linguist Zoltan Karpathy in My Fair Lady
+  (1964). On Broadway he created Captain von Trapp in The Sound of Music (1959), and from 1969 he played Tevye
+  in Fiddler on the Roof more than 2,000 times. A folk singer as well, he co-founded the Newport Folk Festival
+  in 1959, and he later served as president of Actors' Equity. On The Twilight Zone he played Oliver Crangle
+  in "Four O'Clock" (1962), a self-appointed judge who plans to mark every evil person in the world at once at
+  four o'clock. He died in Los Angeles in 2015.
+timeline:
+- date: "1938"
+  text: "Family flees Austria for Palestine"
+- date: "1945"
+  text: "Begins study at RADA in London"
+- date: "1951"
+  text: "The African Queen"
+- date: "1958"
+  text: "Academy Award nomination for The Defiant Ones"
+- date: "1959"
+  text: "Creates Captain von Trapp in The Sound of Music on Broadway; co-founds the Newport Folk Festival"
+- date: "1962-04-06"
+  text: "\"Four O'Clock\" airs, with Bikel as Oliver Crangle"
+- date: "1964"
+  text: "Zoltan Karpathy in My Fair Lady"
+- date: "1969"
+  text: "First plays Tevye in Fiddler on the Roof"
+- date: "2015-07-21"
+  text: "Dies in Los Angeles"
 sources:
 - title: Theodore Bikel - Wikipedia
   url: https://en.wikipedia.org/wiki/Theodore_Bikel
@@ -23,6 +47,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

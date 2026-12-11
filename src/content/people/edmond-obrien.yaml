@@ -6,16 +6,39 @@ died_place: "Inglewood, California"
 roles:
 - actor
 - director
-bio: >-
-  Edmond O'Brien starred in two Serling television dramas: "The Comedian" (1957), the Playhouse 90 teleplay directed
-  by John Frankenheimer, in which he played the abused writer of Mickey Rooney's tyrannical star, and The Doomsday
-  Flight (1966), Serling's airliner-bomb thriller. He won the Academy Award for best supporting actor for The Barefoot
-  Contessa and was nominated again for Seven Days in May (1964), the political thriller Serling scripted. His other
-  films include D.O.A., White Heat and The Wild Bunch.
 relevance: related
 ids:
   wikidata: Q119935
   imdb: nm0639529
+bio: >-
+  Edmond O'Brien, born in Brooklyn, played Hamlet, Romeo and Juliet and other parts on Broadway in the late
+  1930s and 1940s before a long film career. His films include The Hunchback of Notre Dame (1939), The Killers
+  (1946), White Heat (1949), D.O.A. (1950) and The Wild Bunch (1969). He won the Academy Award for Best
+  Supporting Actor for The Barefoot Contessa (1954) and was nominated again for Seven Days in May (1964), a
+  film Rod Serling wrote. On television he worked across the live anthologies, Pulitzer Prize Playhouse,
+  Schlitz Playhouse, Climax! and Playhouse 90, where he starred in Serling's The Comedian (1957), and led his
+  own series Johnny Midnight (1960) and Sam Benedict (1962 to 1963). He also starred in The Doomsday Flight
+  (1966), a television film from a Serling script. He died in Inglewood, California, in 1985, of complications
+  from Alzheimer's disease.
+timeline:
+- date: "1939"
+  text: "The Hunchback of Notre Dame"
+- date: "1949"
+  text: "White Heat"
+- date: "1950"
+  text: "D.O.A."
+- date: "1955"
+  text: "Academy Award for The Barefoot Contessa (1954)"
+- date: "1957"
+  text: "Rod Serling's The Comedian on Playhouse 90"
+- date: "1964"
+  text: "Seven Days in May; Academy Award nomination"
+- date: "1966"
+  text: "The Doomsday Flight"
+- date: "1969"
+  text: "The Wild Bunch"
+- date: "1985-05-09"
+  text: "Dies in Inglewood, California"
 sources:
 - title: Edmond O'Brien - Wikipedia
   url: https://en.wikipedia.org/wiki/Edmond_O'Brien
@@ -25,8 +48,12 @@ sources:
   url: https://www.wikidata.org/wiki/Q119935
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
+- title: "Edmond O'Brien"
+  url: https://en.wikipedia.org/wiki/Edmond_O%27Brien
+  publisher: "Wikipedia"
+  note: "Stage, films, awards, television, death (Wikipedia gives May 8 in its infobox and May 9 in its text). Serling's writing credits on Seven Days in May and The Doomsday Flight are from our film records."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

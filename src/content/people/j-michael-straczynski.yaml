@@ -35,15 +35,34 @@ tz_credits:
   ref: 1985/the-wall
 born: '1954-07-17'
 born_place: "Paterson, New Jersey"
-bio: >-
-  J. Michael Straczynski joined the 1985 revival for its Canadian-produced syndicated third season, first
-  as a story editor and then as its sole story editor, and wrote more of that season's episodes than anyone
-  else, including The Curious Case of Edgar Witherspoon, Dream Me a Life and The Wall. He went on to create
-  Babylon 5, co-create Sense8 and write the screenplay for Changeling, as well as long runs on Marvel
-  comics.
 ids:
   wikidata: Q126941
   imdb: nm0833089
+bio: >-
+  J. Michael Straczynski, born in Paterson, New Jersey, began in animation in the mid-1980s as a writer on He-
+  Man and the Masters of the Universe, co-creator and writer of She-Ra: Princess of Power, and writer and
+  story editor of The Real Ghostbusters. On the 1985 Twilight Zone he wrote "What
+  Are Friends For?" (1986), then became a story editor on the syndicated third season, where the producers made him
+  sole story editor and he wrote more episodes than anyone else on staff, including "The Curious Case of Edgar
+  Witherspoon", "Dream Me a Life", "The Call", "The Wall" and "Special Service". He went on to produce Murder,
+  She Wrote, to create Babylon 5 (1993 to 1998), writing 92 of its 110 episodes and winning two Hugo Awards,
+  and to create Jeremiah and co-create Sense8. He wrote the screenplay for Changeling (2008), runs on The
+  Amazing Spider-Man and Thor, and a Twilight Zone comic series (2013 to 2015).
+timeline:
+- date: "1985"
+  text: "Co-creates She-Ra: Princess of Power"
+- date: "1986-10-04"
+  text: "\"What Are Friends For?\" airs"
+- date: "1988-09-24"
+  text: "\"The Curious Case of Edgar Witherspoon\" airs in the third season"
+- date: "1989-04-08"
+  text: "\"Special Service\" airs"
+- date: "1993"
+  text: "Babylon 5 begins"
+- date: "2008"
+  text: "Changeling"
+- date: "2013"
+  text: "Writes a Twilight Zone comic series (to 2015)"
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -53,7 +72,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q126941
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'J. Michael Straczynski interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/j-michael-straczynski

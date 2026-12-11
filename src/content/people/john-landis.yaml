@@ -18,17 +18,37 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1950-08-03'
 born_place: "Chicago, Illinois"
-bio: >-
-  John Landis co-produced Twilight Zone: The Movie with Steven Spielberg and wrote and directed both its
-  prologue, with Dan Aykroyd and Albert Brooks, and its first segment, Time Out, about a bigot forced
-  to experience persecution. During filming on July 23, 1982, a helicopter crash on his set killed actor
-  Vic Morrow and two child actors, Myca Dinh Le and Renee Shin-Yi Chen, who had been hired in violation
-  of child-labor law. Landis and four others were tried for manslaughter and acquitted in 1987; the tragedy
-  changed safety practice across the industry. He is otherwise known for comedies such as Animal House
-  and The Blues Brothers and for An American Werewolf in London.
 ids:
   wikidata: Q51564
   imdb: nm0000484
+bio: >-
+  John Landis, born in Chicago, started as a mailboy at 20th Century-Fox and in 1969 worked on Kelly's Heroes
+  in Yugoslavia, rising from go-fer to assistant director. He made his directing debut with Schlock (released
+  1973), then The Kentucky Fried Movie (1977), National Lampoon's Animal House (1978), The Blues Brothers
+  (1980), An American Werewolf in London (1981), Trading Places (1983) and Coming to America (1988), and
+  directed Michael Jackson's "Thriller" video (1983). He co-produced Twilight Zone: The Movie with Steven
+  Spielberg and wrote and directed its prologue, with Dan Aykroyd and Albert Brooks, and its first story,
+  "Time Out", in which a bigot is trapped in the lives of the people he hates. On July 23, 1982, while he was
+  filming that segment, a helicopter crash killed Vic Morrow and child actors Myca Dinh Le and Renee Shin-Yi
+  Chen, who had been hired without the required permits. Landis and others were charged with involuntary
+  manslaughter and, after a ten-month trial in 1986 and 1987, acquitted.
+timeline:
+- date: "1969"
+  text: "Works on Kelly's Heroes in Yugoslavia"
+- date: "1978"
+  text: "National Lampoon's Animal House"
+- date: "1980"
+  text: "The Blues Brothers"
+- date: "1981"
+  text: "An American Werewolf in London"
+- date: "1982-07-23"
+  text: "Helicopter crash during filming of \"Time Out\" kills Vic Morrow, Myca Dinh Le and Renee Shin-Yi Chen"
+- date: "1983"
+  text: "Twilight Zone: The Movie released; directs the \"Thriller\" video"
+- date: "1987"
+  text: "Acquitted of involuntary manslaughter after a ten-month trial"
+- date: "1988"
+  text: "Coming to America"
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
@@ -38,4 +58,8 @@ sources:
   url: https://www.wikidata.org/wiki/Q51564
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+- title: "Twilight Zone: The Movie (our film record)"
+  url: https://en.wikipedia.org/wiki/Twilight_Zone_accident
+  publisher: "Wikipedia"
+  note: "Permits and the crash, as cited on our film page."
+last_verified: '2026-12-11'

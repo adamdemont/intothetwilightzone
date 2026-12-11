@@ -5,16 +5,38 @@ born_place: "Detroit, Michigan"
 died_place: "Greenwich Village, New York"
 roles:
 - actor
-bio: >-
-  Kim Hunter acted in several Rod Serling productions: as Grace Carney, the employment counselor who befriends the
-  washed-up boxer in Requiem for a Heavyweight (1956), in The Comedian (1957), as the chimpanzee scientist Zira
-  in Planet of the Apes (1968), which Serling co-wrote, and in the Night Gallery segment "The Late Mr. Peddington"
-  (1972). She won the Academy Award as Stella in A Streetcar Named Desire and was blacklisted for a time in the
-  1950s.
 relevance: related
 ids:
   wikidata: Q59824
   imdb: nm0001375
+bio: >-
+  Kim Hunter, born Janet Cole in Detroit, had her first starring film role as June in the British fantasy A
+  Matter of Life and Death (1946). She created Stella Kowalski in the original Broadway production of A
+  Streetcar Named Desire (1947) and won the Academy Award and Golden Globe for Best Supporting Actress
+  repeating the role in the 1951 film. In the 1950s she was blacklisted from film and television amid
+  suspicions of communism. Rod Serling's television plays were part of her return: she co-starred in his
+  Requiem for a Heavyweight on Playhouse 90 (1956), which won a Peabody Award and several Emmys, and appeared
+  in his The Comedian (1957), directed by John Frankenheimer. She then played the chimpanzee scientist Dr.
+  Zira in Planet of the Apes (1968), adapted from early drafts by Serling, and in two sequels. Later she
+  played Nola Madison in 113 episodes of The Edge of Night, earning a Daytime Emmy nomination. She died in New
+  York City in 2002.
+timeline:
+- date: "1946"
+  text: "A Matter of Life and Death, her first starring role"
+- date: "1947"
+  text: "Stella in A Streetcar Named Desire on Broadway"
+- date: "1952"
+  text: "Academy Award for the 1951 film of A Streetcar Named Desire"
+- date: "1956"
+  text: "Rod Serling's Requiem for a Heavyweight on Playhouse 90"
+- date: "1957"
+  text: "Rod Serling's The Comedian on Playhouse 90"
+- date: "1968"
+  text: "Dr. Zira in Planet of the Apes (and sequels in 1970 and 1971)"
+- date: "1979"
+  text: "Nola Madison on The Edge of Night (to 1980)"
+- date: "2002-09-11"
+  text: "Dies in New York City"
 sources:
 - title: Kim Hunter - Wikipedia
   url: https://en.wikipedia.org/wiki/Kim_Hunter
@@ -25,7 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 media:

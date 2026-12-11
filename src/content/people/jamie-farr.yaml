@@ -3,14 +3,32 @@ roles:
 - actor
 born: '1934-07-01'
 born_place: "Toledo, Ohio"
-bio: >-
-  Jamie Farr appeared early in his career in "The Passersby" (1961), the Civil War ghost story in which wounded
-  soldiers file past a widow's house on a road that leads to the hereafter. He is best known as the cross- dressing
-  Corporal Klinger on M*A*S*H.
 relevance: core
 ids:
   wikidata: Q726335
   imdb: nm0268026
+bio: >-
+  Jamie Farr was born Jameel Joseph Farah in Toledo, Ohio. Credited as Jameel Farah, he made his film debut as
+  Santini in Blackboard Jungle (1955). He was drafted in 1957, served with Army Special Services in Korea, and
+  took the name Jamie Farr in 1959 after his service. On The Twilight Zone he appeared in "The Passersby"
+  (1961), Rod Serling's story of a war widow and the soldiers who pass her ruined plantation home just after
+  the Civil War. His longest-running role came later: hired for a single day in 1972 as Corporal Maxwell
+  Klinger on M*A*S*H, he became a regular in 1975, stayed until the series ended in 1983, and played Klinger
+  again on AfterMASH (1983 to 1985). Wikipedia notes that one M*A*S*H episode drew on his "only Twilight Zone
+  appearance".
+timeline:
+- date: "1955"
+  text: "Film debut in Blackboard Jungle, as Jameel Farah"
+- date: "1957"
+  text: "Drafted into the Army (served to 1959)"
+- date: "1961-10-06"
+  text: "\"The Passersby\" airs"
+- date: "1972"
+  text: "First appears as Klinger on M*A*S*H"
+- date: "1975"
+  text: "Becomes a M*A*S*H regular (to 1983)"
+- date: "1983"
+  text: "AfterMASH begins (to 1985)"
 sources:
 - title: Jamie Farr - Wikipedia
   url: https://en.wikipedia.org/wiki/Jamie_Farr
@@ -21,7 +39,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

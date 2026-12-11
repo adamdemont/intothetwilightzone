@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1920-03-22'
 died: '1981-07-03'
-born_place: "Gródek, Poland"
 died_place: "Ramona, California"
-bio: >-
-  Ross Martin played Johnny Foster, one of the faces stolen by a shape-shifting con man, in "The Four of Us Are
-  Dying" (1960), and Lieutenant Mason, one of three astronauts who find their own wreckage, in Richard Matheson's
-  "Death Ship" (1963). On Night Gallery he played the strange Mr. Gingold in "Camera Obscura" and appeared in "The
-  Other Way Out." He is best known as master of disguise Artemus Gordon on The Wild Wild West.
 relevance: core
 ids:
   wikidata: Q284944
   imdb: nm0553014
+born_place: "Gródek, Poland (now Horodok, Ukraine)"
+bio: >-
+  Ross Martin appeared in two original Twilight Zone episodes: as Johnny, one of the faces borrowed by a
+  small-time con man who can change his features at will, in The Four of Us Are Dying (1960), and as Lt. Ted
+  Mason, a crew member of a survey ship that finds a crashed ship identical to its own, in Richard Matheson's
+  Death Ship (1963). Born Martin Rosenblatt in Gródek, Poland (now Horodok, Ukraine), he came to New York as a
+  baby in 1920. He graduated magna cum laude from City College of New York and took a law degree, then worked
+  in a comedy team with Bernie West and on radio and live television. His breakout was Andamo in Mr. Lucky
+  (1959 to 1960), and he was nominated for a Golden Globe as the kidnapper in Experiment in Terror (1962). He
+  played the Secret Service agent Artemus Gordon in The Wild Wild West (1965 to 1969), which brought him an
+  Emmy nomination. He died in Ramona, California, in 1981.
+timeline:
+- date: "1920-03-22"
+  text: "Born Martin Rosenblatt in Gródek, Poland."
+- date: "1920-09"
+  text: "Arrives in New York with his parents."
+- date: "1959"
+  text: "Mr. Lucky begins."
+- date: "1960-01-01"
+  text: "The Four of Us Are Dying airs."
+- date: "1962"
+  text: "Golden Globe nomination for Experiment in Terror."
+- date: "1963-02-07"
+  text: "Death Ship airs."
+- date: "1965"
+  text: "The Wild Wild West begins (to 1969)."
+- date: "1981-07-03"
+  text: "Dies in Ramona, California, aged 61."
 sources:
 - title: Ross Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/Ross_Martin
@@ -26,6 +48,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

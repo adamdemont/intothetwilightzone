@@ -30,16 +30,38 @@ born: '1934-05-27'
 died: '2018-06-28'
 born_place: "Cleveland, Ohio"
 died_place: "Los Angeles, California"
-bio: >-
-  Combative and prolific speculative fiction writer Harlan Ellison joined the 1985 revival as creative
-  consultant and wrote or supplied stories for segments including Shatterday, Paladin of the Lost Hour,
-  One Life, Furnished in Early Poverty and Gramma, adapted from Stephen King. He quit in protest when
-  CBS halted production of Nackles, his adaptation of a Donald Westlake story about an evil anti-Santa
-  that was to have been his directing debut. He came back for the final syndicated season with Crazy as
-  a Soup Sandwich.
 ids:
   wikidata: Q311253
   imdb: nm0255196
+bio: >-
+  Harlan Ellison, born in Cleveland, wrote more than 1,700 stories, scripts, essays and other works and won
+  eight Hugo Awards, four Nebulas, five Bram Stoker Awards and two Edgars. Among his best-known stories are
+  "'Repent, Harlequin!' Said the Ticktockman" (1965), "I Have No Mouth, and I Must Scream" (1967) and A Boy
+  and His Dog, filmed in 1975. He wrote the Star Trek episode "The City on the Edge of Forever" (1967) and
+  edited the anthology Dangerous Visions (1967). On the 1985 Twilight Zone he was a creative consultant and
+  writer. The series opened with his story "Shatterday", adapted by Alan Brennert; he wrote "Paladin of the
+  Lost Hour", which won the 1987 Writers Guild of America Award, and the teleplay for "Gramma", from Stephen
+  King's story. When CBS's standards office rejected his script "Nackles" and the segment was halted in mid-
+  production, the dispute cost the show his services, but he was coaxed back for the third season, where he
+  wrote "Crazy as a Soup Sandwich". He later served as conceptual consultant on Babylon 5. He died at home in
+  Los Angeles in 2018.
+timeline:
+- date: "1965"
+  text: "\"'Repent, Harlequin!' Said the Ticktockman\""
+- date: "1967"
+  text: "Star Trek's \"The City on the Edge of Forever\"; edits Dangerous Visions"
+- date: "1985"
+  text: "Creative consultant on the new Twilight Zone; \"Shatterday\" adapted for its first episode"
+- date: "1985-11-08"
+  text: "\"Paladin of the Lost Hour\" airs"
+- date: "1986-02-14"
+  text: "\"Gramma\" airs, with his teleplay"
+- date: "1987"
+  text: "Paladin of the Lost Hour wins the Writers Guild of America Award"
+- date: "1989-04-01"
+  text: "\"Crazy as a Soup Sandwich\" airs in the third season"
+- date: "2018-06-28"
+  text: "Dies in Los Angeles"
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -55,7 +77,11 @@ sources:
   url: https://www.wikidata.org/wiki/Q311253
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+- title: "Gramma (The Twilight Zone)"
+  url: https://en.wikipedia.org/wiki/Gramma_(The_Twilight_Zone)
+  publisher: "Wikipedia"
+  note: "Ellison wrote the teleplay."
+last_verified: '2026-12-11'
 media:
 - title: 'Harlan Ellison interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/harlan-ellison?chapter=1&clip=64320&full=true

@@ -5,15 +5,39 @@ born_place: "Flagstaff, Arizona"
 died_place: "Orange, California"
 roles:
 - actor
-bio: >-
-  Andy Devine starred in "Hocus-Pocus and Frisby" as Somerset Frisby, a small-town tall-tale teller kidnapped by
-  aliens who believe his boasts. Known for his raspy, cracking voice, he played the stagecoach driver in John Ford's
-  Stagecoach and Liberty Valance's foil in The Man Who Shot Liberty Valance. On television he was Jingles on Wild
-  Bill Hickok and hosted Andy's Gang.
 relevance: core
 ids:
   wikidata: Q386105
   imdb: nm0222596
+bio: >-
+  Andy Devine, born Andrew Vabre Devine in Flagstaff, in what was then the Territory of Arizona, was known for
+  a raspy, cracking voice. He said it came from a childhood fall with a curtain rod in his mouth, a story one
+  biographer counts among several he told. He played football at Santa Clara, which led to his first sizable
+  film part in The Spirit of Notre Dame (1931). He played Buck in John Ford's Stagecoach (1939), played Danny
+  McGuire in A Star Is Born (1937) and Link Appleyard in The Man Who Shot Liberty Valance (1962), and voiced
+  Friar Tuck in Disney's Robin Hood (1973). On television he was the deputy Jingles in 112 episodes of The
+  Adventures of Wild Bill Hickok and hosted Andy's Gang on NBC. On The Twilight Zone he played the title role
+  in "Hocus-Pocus and Frisby" (1962), a small-town teller of tall tales whom visiting aliens believe. He died
+  in 1977.
+timeline:
+- date: "1931"
+  text: "First sizable film role, The Spirit of Notre Dame"
+- date: "1937"
+  text: "A Star Is Born"
+- date: "1939"
+  text: "Buck in Stagecoach"
+- date: "1951"
+  text: "The Adventures of Wild Bill Hickok begins (to 1958)"
+- date: "1955"
+  text: "Hosts Andy's Gang on NBC (to 1960)"
+- date: "1962-04-13"
+  text: "\"Hocus-Pocus and Frisby\" airs"
+- date: "1962"
+  text: "The Man Who Shot Liberty Valance"
+- date: "1973"
+  text: "Voices Friar Tuck in Robin Hood"
+- date: "1977-02-18"
+  text: "Dies in Orange County, California"
 sources:
 - title: Andy Devine - Wikipedia
   url: https://en.wikipedia.org/wiki/Andy_Devine
@@ -22,6 +46,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

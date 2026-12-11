@@ -12,17 +12,40 @@ tz_credits:
   ref: 1985/still-life
 born: '1906-02-05'
 died: '1988-11-27'
-born_place: "Greenwich Village, New York"
 died_place: "Milan, Italy"
-bio: >-
-  John Carradine was a fixture of John Ford and Cecil B. DeMille films and a horror icon who played Dracula
-  for Universal. He was the stern monk guarding a captive Devil in "The Howling Man", and returned to
-  the franchise a quarter-century later in the revival segment "Still Life".
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Carradine
 ids:
   wikidata: Q312878
   imdb: nm0001017
+born_place: "New York City"
+bio: >-
+  John Carradine, born Richmond Reed Carradine in New York City, was a stage actor before he was a film face.
+  He made his stage debut in New Orleans in 1925 and in the 1940s toured with his own Shakespearean company,
+  playing Hamlet and Macbeth. On screen he worked for John Ford in Stagecoach (1939) and played the preacher
+  Casy in The Grapes of Wrath (1940), then became Count Dracula in House of Frankenstein (1944) and House of
+  Dracula (1945), and Aaron in The Ten Commandments (1956). Wikipedia counts 351 film and television credits.
+  On The Twilight Zone he played Brother Jerome, one of the stern brothers of a remote monastery who keep a
+  man locked in a cell, in "The Howling Man" (1960), and a quarter century later Professor Stottel in the 1985
+  series' "Still Life" (aired January 1986). Four of his sons, David, Robert, Keith and Bruce, also became
+  actors. He died in Milan in 1988.
+timeline:
+- date: "1925"
+  text: "Stage debut in New Orleans"
+- date: "1939"
+  text: "Stagecoach, directed by John Ford"
+- date: "1940"
+  text: "Plays Casy in The Grapes of Wrath"
+- date: "1944"
+  text: "Count Dracula in House of Frankenstein (again in House of Dracula, 1945)"
+- date: "1956"
+  text: "Aaron in The Ten Commandments"
+- date: "1960-11-04"
+  text: "\"The Howling Man\" airs, with Carradine as Brother Jerome"
+- date: "1986-01-03"
+  text: "\"Still Life\" airs on the 1985 series"
+- date: "1988-11-27"
+  text: "Dies in Milan, Italy"
 sources:
 - title: John Carradine - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Carradine
@@ -30,4 +53,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q312878
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
