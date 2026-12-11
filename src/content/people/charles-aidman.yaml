@@ -14,17 +14,38 @@ tz_credits:
 - series: The Twilight Zone (1985)
   work: Seasons 1–2
   role: narrator
-born: '1925'
-died: '1993'
-born_place: "Frankfort, Indiana"
-died_place: "Beverly Hills, California"
-bio: >-
-  Character actor Charles Aidman, who had appeared in the original series' And When the Sky Was Opened
-  and Little Girl Lost, became the unseen narrator of the 1985 revival for its first two CBS seasons,
-  providing the opening and closing narrations in place of Rod Serling.
 ids:
   wikidata: Q357441
   imdb: nm0014493
+born: "1925-01-21"
+died: "1993-11-07"
+born_place: "Frankfort, Indiana"
+died_place: "Beverly Hills, California"
+bio: >-
+  Charles Aidman is the voice that opened The Twilight Zone's first revival: he narrated the 1985 CBS series
+  from its premiere until 1987, when Robin Ward took over for the final season. A quarter of a century earlier
+  he had acted in two original-series episodes, And When the Sky Was Opened (1959) and Little Girl Lost
+  (1962). Born in Frankfort, Indiana, he studied at DePauw University, served as a US Navy gunnery officer in
+  World War II and graduated from Indiana University after the war. In 1963 he adapted Edgar Lee Masters's
+  Spoon River Anthology for the stage, a version still performed. He worked steadily in television, with a
+  recurring role as Jeremy Pike on The Wild Wild West and guest parts on The Dick Van Dyke Show, The Andy
+  Griffith Show, The Invaders, Hawaii Five-O and M*A*S*H, and in films including Pork Chop Hill (1959), War
+  Hunt (1962), Twilight's Last Gleaming (1977) and, last, Innerspace (1987).
+timeline:
+- date: "1925-01-21"
+  text: "Born in Frankfort, Indiana."
+- date: "1959"
+  text: "Acts in And When the Sky Was Opened."
+- date: "1962"
+  text: "Acts in Little Girl Lost."
+- date: "1963"
+  text: "Adapts Spoon River Anthology for the stage."
+- date: "1985"
+  text: "Becomes narrator of the new CBS Twilight Zone."
+- date: "1987"
+  text: "Robin Ward replaces him as narrator; Innerspace is his last feature film."
+- date: "1993-11-07"
+  text: "Dies in Beverly Hills, California, aged 68."
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -34,4 +55,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q357441
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -37,14 +37,35 @@ born: '1939-08-02'
 died: '2015-08-30'
 born_place: "Cleveland, Ohio"
 died_place: "Los Angeles, California"
-bio: >-
-  Wes Craven, already known for The Last House on the Left and A Nightmare on Elm Street, directed seven
-  segments for the 1985 revival's first two seasons, including the premiere's Shatterday with Bruce Willis,
-  the apocalyptic A Little Peace and Quiet and the romantic ghost story Her Pilgrim Soul. He later created
-  the Scream franchise.
 ids:
   wikidata: Q223992
   imdb: nm0000127
+bio: >-
+  Wes Craven directed seven episodes in the first two seasons of the 1985 Twilight Zone, among them
+  Shatterday, Alan Brennert's adaptation of Harlan Ellison, with Bruce Willis as a man who telephones his own
+  apartment and is answered by his own voice; A Little Peace and Quiet; Wordplay; Chameleon; Dealer's Choice;
+  Her Pilgrim Soul; and The Road Less Traveled. Born Wesley Earl Craven in Cleveland, he studied English and
+  psychology at Wheaton College and took master's degrees in philosophy and writing at Johns Hopkins, then
+  taught English and humanities before starting in film as a messenger and sound editor in New York. He became
+  one of the defining names in horror with The Last House on the Left (1972), The Hills Have Eyes (1977) and A
+  Nightmare on Elm Street (1984), followed by The Serpent and the Rainbow, The People Under the Stairs, Wes
+  Craven's New Nightmare and the four Scream films (1996 to 2011). He also directed the drama Music of the
+  Heart (1999) and the thriller Red Eye (2005).
+timeline:
+- date: "1939-08-02"
+  text: "Born Wesley Earl Craven in Cleveland, Ohio."
+- date: "1964"
+  text: "Teaches English at Westminster College in Pennsylvania."
+- date: "1972"
+  text: "Directs The Last House on the Left."
+- date: "1984"
+  text: "Directs A Nightmare on Elm Street."
+- date: "1985-09-27"
+  text: "Shatterday and A Little Peace and Quiet, both directed by him, open the CBS Twilight Zone."
+- date: "1996"
+  text: "Directs Scream."
+- date: "2015-08-30"
+  text: "Dies at home in Los Angeles, aged 76."
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -54,4 +75,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q223992
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
