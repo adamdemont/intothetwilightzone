@@ -5,15 +5,30 @@ roles:
 - writer
 - author
 - fan
-bio: >-
-  Stephen King's short story "Gramma" was adapted by Harlan Ellison for the 1986 revival segment of the same name.
-  He has long described the original series as a formative influence and discussed it at length in his nonfiction
-  study of horror, Danse Macabre (1981). King also wrote for The Twilight Zone Magazine in the early 1980s. He is
-  one of the best-selling authors in history, known for Carrie, The Shining, It and The Stand.
 relevance: core
 ids:
   wikidata: Q39829
   imdb: nm0000175
+bio: >-
+  Stephen King, born in Portland, Maine, graduated from the University of Maine in 1970 with a degree in
+  English and published his first novel, Carrie, in 1974. His books include 'Salem's Lot (1975), The Shining
+  (1977), The Stand (1978), The Dead Zone (1979), It (1986), Misery (1987), the Dark Tower series (1978 to
+  2012) and 11/22/63 (2011), along with about 200 short stories; five novels appeared under the pen name
+  Richard Bachman. His Twilight Zone tie is "Gramma", the 1985 series segment aired on February 14, 1986,
+  adapted by Harlan Ellison from King's short story of the same name in the collection Skeleton Crew (1985).
+  He received the National Book Foundation Medal for Distinguished Contribution to American Letters in 2003
+  and the National Medal of Arts in 2014.
+timeline:
+- date: "1974"
+  text: "Carrie, his first novel"
+- date: "1985"
+  text: "Skeleton Crew, with the story \"Gramma\""
+- date: "1986-02-14"
+  text: "\"Gramma\" airs on The Twilight Zone, teleplay by Harlan Ellison"
+- date: "2003"
+  text: "National Book Foundation Medal"
+- date: "2014"
+  text: "National Medal of Arts"
 sources:
 - title: Gramma (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Gramma_(The_Twilight_Zone)
@@ -24,7 +39,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - Fans & champions
 categories:

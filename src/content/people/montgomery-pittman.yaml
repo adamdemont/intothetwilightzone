@@ -25,18 +25,41 @@ tz_credits:
   ref: 1959/the-last-rites-of-jeff-myrtlebank
 born: '1917-03-01'
 died: '1962-06-26'
-born_place: "Louisiana, United States"
-bio: >-
-  A former carnival pitchman and bit-part actor turned television writer, Montgomery Pittman wrote and
-  directed three Twilight Zone episodes in its third season, Two, The Grave and The Last Rites of Jeff
-  Myrtlebank, and directed two others. He had built his career on Warner Bros. westerns and detective
-  shows such as Maverick and 77 Sunset Strip, often directing his own scripts. He died of cancer at 45,
-  shortly after his Twilight Zone work aired.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Montgomery_Pittman
 ids:
   wikidata: Q6905766
   imdb: nm0685957
+born_place: "New Orleans, Louisiana"
+bio: >-
+  Montgomery Pittman was born in New Orleans and, by his own 1950s account, raised in Arkansas. After small,
+  mostly uncredited acting parts around 1951 and 1952, he began writing for anthology shows such as Four Star
+  Playhouse and Schlitz Playhouse about 1954, wrote the 1955 film Come Next Spring, and became a mainstay of
+  Warner Bros. television for ABC, writing for 77 Sunset Strip, Sugarfoot, Maverick, Cheyenne, Surfside 6 and
+  Colt .45. He began directing around 1958, often his own scripts. For The Twilight Zone he directed five
+  episodes in 1961 and 1962, three of them from his own scripts: "Two", "The Grave" and "The Last Rites of
+  Jeff Myrtlebank", along with "Will the Real Martian Please Stand Up?" and "Dead Man's Shoes". He was the
+  stepfather of the actress Sherry Jackson. He died of cancer in June 1962, aged 45, months after his last
+  Twilight Zone aired.
+timeline:
+- date: "1954"
+  text: "Begins writing for television anthologies (about this year)"
+- date: "1955"
+  text: "Writes the film Come Next Spring"
+- date: "1958"
+  text: "Begins directing for television (about this year)"
+- date: "1961-05-26"
+  text: "\"Will the Real Martian Please Stand Up?\" airs, his first Twilight Zone as director"
+- date: "1961-09-15"
+  text: "\"Two\", which he wrote and directed, opens season three"
+- date: "1961-10-27"
+  text: "\"The Grave\" airs"
+- date: "1962-01-19"
+  text: "\"Dead Man's Shoes\" airs"
+- date: "1962-02-23"
+  text: "\"The Last Rites of Jeff Myrtlebank\" airs"
+- date: "1962-06-26"
+  text: "Dies of cancer"
 sources:
 - title: Montgomery Pittman - Wikipedia
   url: https://en.wikipedia.org/wiki/Montgomery_Pittman
@@ -44,4 +67,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q6905766
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

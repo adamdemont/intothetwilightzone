@@ -25,16 +25,34 @@ tz_credits:
   ref: 1985/the-road-less-traveled
 born: '1948-09-20'
 born_place: "Bayonne, New Jersey"
-bio: >-
-  Before A Song of Ice and Fire made him world-famous, George R. R. Martin worked on staff for the 1985
-  revival, his first television job. He adapted Roger Zelazny's The Last Defender of Camelot and wrote
-  The Road Less Traveled, The Toys of Caliban, The Once and Future King and Lost and Found. The experience
-  led him to Beauty and the Beast and a decade in Hollywood before his return to novels.
 links:
   wikipedia: https://en.wikipedia.org/wiki/George_R._R._Martin
 ids:
   wikidata: Q181677
   imdb: nm0552333
+bio: >-
+  George R. R. Martin, born in Bayonne, New Jersey, studied journalism at Northwestern and sold his first
+  story, "The Hero", to Galaxy in 1971. His novelette "Sandkings" won both the Hugo and the Nebula in 1980.
+  When Philip DeGuere Jr. became producer of the 1985 Twilight Zone, Martin was hired as a staff writer and
+  later became executive story consultant. Our episode records credit him on "The Last Defender of Camelot",
+  his teleplay from a Roger Zelazny story, and on "The Once and Future King", "Lost and Found", "The Toys of
+  Caliban" and "The Road Less Traveled". He then wrote and produced for Beauty and the Beast, launched the
+  shared-world Wild Cards anthologies (1987), and in 1996 published A Game of Thrones, the first novel of A
+  Song of Ice and Fire, which HBO adapted as Game of Thrones (2011 to 2019) with Martin as co-executive
+  producer.
+timeline:
+- date: "1971"
+  text: "First published story, \"The Hero\", in Galaxy"
+- date: "1980"
+  text: "\"Sandkings\" wins the Hugo and the Nebula"
+- date: "1986"
+  text: "Staff writer, then executive story consultant, on The Twilight Zone"
+- date: "1987"
+  text: "Wild Cards begins"
+- date: "1996"
+  text: "A Game of Thrones"
+- date: "2011"
+  text: "Game of Thrones begins on HBO"
 sources:
 - title: George R. R. Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/George_R._R._Martin
@@ -42,4 +60,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q181677
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

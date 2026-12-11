@@ -19,17 +19,32 @@ born: '1913-12-02'
 died: '2002-11-04'
 born_place: "Los Angeles, California"
 died_place: "Thousand Oaks, California"
-bio: >-
-  Science fiction novelist and screenwriter Jerry Sohl received no on-screen credit on The Twilight Zone,
-  yet he wrote three episodes that aired under Charles Beaumont's name after Beaumont's illness left him
-  unable to work: The New Exhibit, Living Doll and Queen of the Nile. Beaumont insisted they split the
-  fees. Sohl also wrote for The Outer Limits and Star Trek and published more than twenty novels, including
-  The Haploids and Night Slaves.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jerry_Sohl
 ids:
   wikidata: Q1687871
   imdb: nm0812257
+bio: >-
+  Jerry Sohl was a science-fiction novelist and television writer. His novels include Costigan's Needle
+  (1953), The Altered Ego (1954) and Point Ultimate (1955), a Cold War story set in a 1999 United States under
+  Soviet occupation. On television he wrote four episodes of Alfred Hitchcock Presents, two of The Outer
+  Limits and three of Star Trek, one under the name Nathan Butler. His Twilight Zone work went uncredited:
+  when Charles Beaumont fell ill and could not write, Sohl ghostwrote three episodes credited to Beaumont,
+  "The New Exhibit" (1963), "Living Doll" (1963) and "Queen of the Nile" (1964), and Beaumont insisted on
+  splitting the fees with him.
+timeline:
+- date: "1953"
+  text: "Costigan's Needle"
+- date: "1955"
+  text: "Point Ultimate"
+- date: "1963-04-04"
+  text: "\"The New Exhibit\" airs, credited to Charles Beaumont"
+- date: "1963-11-01"
+  text: "\"Living Doll\" airs"
+- date: "1964-03-06"
+  text: "\"Queen of the Nile\" airs"
+- date: "2002-11-04"
+  text: "Dies"
 sources:
 - title: Jerry Sohl - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerry_Sohl
@@ -41,4 +56,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1687871
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

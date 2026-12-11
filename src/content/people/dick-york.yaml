@@ -14,15 +14,38 @@ born: '1928-09-04'
 died: '1992-02-20'
 born_place: "Fort Wayne, Indiana"
 died_place: "East Grand Rapids, Michigan"
-bio: >-
-  Dick York was the original Darrin Stephens on Bewitched and appeared in films such as Inherit the Wind.
-  He played a WWII officer who can foresee which soldiers will die in "The Purple Testament" and a bank
-  clerk who suddenly reads minds in "A Penny for Your Thoughts".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Dick_York
 ids:
   wikidata: Q708140
   imdb: nm0948685
+bio: >-
+  Dick York starred in two original Twilight Zone episodes: The Purple Testament (1960), as Captain Phil
+  Riker, alongside an infantry lieutenant in the Philippines who can see a strange light on the faces of men
+  about to die, and A Penny for Your Thoughts (1961), as Hector B. Poole, a meek bank clerk who flips a coin
+  that lands on its edge and can suddenly hear what everyone around him is thinking. Born Richard Allen York
+  in Fort Wayne, Indiana, and raised in Chicago, he starred at 15 in the CBS radio series That Brewster Boy
+  and went on to hundreds of radio shows, then to Broadway in Tea and Sympathy and Bus Stop. He was injured
+  filming They Came to Cordura (1959) and played Bertram Cates in Inherit the Wind (1960). From 1964 he was
+  the first Darrin Stephens in Bewitched, earning an Emmy nomination in 1968, until his back injury and other
+  health problems led him to leave the series in 1969.
+timeline:
+- date: "1928-09-04"
+  text: "Born Richard Allen York in Fort Wayne, Indiana."
+- date: "1959"
+  text: "Suffers a lasting back injury filming They Came to Cordura."
+- date: "1960-02-12"
+  text: "The Purple Testament airs."
+- date: "1960"
+  text: "Plays Bertram Cates in Inherit the Wind."
+- date: "1961-02-03"
+  text: "A Penny for Your Thoughts airs."
+- date: "1964"
+  text: "Begins playing Darrin Stephens in Bewitched."
+- date: "1969"
+  text: "Leaves Bewitched."
+- date: "1992-02-20"
+  text: "Dies in East Grand Rapids, Michigan, aged 63."
 sources:
 - title: Dick York - Wikipedia
   url: https://en.wikipedia.org/wiki/Dick_York
@@ -30,4 +53,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q708140
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
