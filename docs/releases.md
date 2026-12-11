@@ -18,6 +18,16 @@ Known not to work yet:
 - The screen saver's exact release date and the Twilight-Tober Zone host's full name are not yet sourced.
 - The Time Element's crew (Nick Musuraca, Dorothy Hechtlinger, Johnny Green) is named in its summary but has no
   People pages of its own.
+## 2026-12-11 — Fuller people pages, batch 1
+
+Visitors can now:
+- Read a full biography and a dated timeline on 16 people pages that were only a few lines long: Carol, Anne
+  Serling, Burgess Meredith, Jack Klugman, Agnes Moorehead, Earl Hamner Jr., Cliff Robertson, Martin Landau, Ray
+  Bradbury, Vic Morrow, Wes Craven, Joe Dante, Alan Brennert, Charles Aidman, Forest Whitaker and Marc Scott Zicree.
+  Every fact is in a source listed on the page, read 2026-12-11.
+
+Known not to work yet:
+- About 1,500 other people pages are still short; later batches follow, most closely connected people first.
 ## 2026-12-10 — Write to the site
 
 Visitors can now:

@@ -18,16 +18,38 @@ born: '1928-06-20'
 died: '2017-07-15'
 born_place: "Brooklyn, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Martin Landau starred as master of disguise Rollin Hand on Mission: Impossible and won the Oscar for
-  playing Bela Lugosi in Ed Wood. He played the saloon bully in the third Twilight Zone episode ever aired,
-  "Mr. Denton on Doomsday", and a Soviet officer in a deadly cat-and-mouse game in "The Jeopardy Room",
-  and returned in the 1985 revival segment "The Beacon".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martin_Landau
 ids:
   wikidata: Q294641
   imdb: nm0001445
+bio: >-
+  Martin Landau appeared twice on the original Twilight Zone, years apart and in very different parts: as Dan
+  Hotaling, the town bully, in Mr. Denton on Doomsday (1959), the series' third episode, and as Major Ivan
+  Kuchenko, a Soviet defector, in The Jeopardy Room (1964), near the end of the last season. Born in Brooklyn,
+  he spent about five years as a cartoonist at the New York Daily News, working on the comic strip The Gumps,
+  before leaving at 22 for the stage. In 1955 he was one of two applicants chosen from 500 for the Actors
+  Studio (the other was Steve McQueen), made his Broadway debut in 1957 and his first major film role in
+  Hitchcock's North by Northwest (1959). He played Rollin Hand on Mission: Impossible (1966 to 1969), earning
+  a Golden Globe and three Emmy nominations, and starred in Space: 1999. Late in his career he was nominated
+  for Academy Awards for Tucker and Crimes and Misdemeanors, and won Best Supporting Actor for Ed Wood.
+timeline:
+- date: "1928-06-20"
+  text: "Born Martin James Landau in Brooklyn, New York."
+- date: "1955"
+  text: "Accepted to the Actors Studio."
+- date: "1957"
+  text: "Broadway debut in Middle of the Night."
+- date: "1959"
+  text: "Plays Dan Hotaling in Mr. Denton on Doomsday and appears in North by Northwest."
+- date: "1964"
+  text: "Plays Major Ivan Kuchenko in The Jeopardy Room."
+- date: "1966"
+  text: "Begins three seasons as Rollin Hand in Mission: Impossible."
+- date: "1995"
+  text: "Wins the Academy Award for Best Supporting Actor for Ed Wood."
+- date: "2017-07-15"
+  text: "Dies in Los Angeles, aged 89."
 sources:
 - title: Martin Landau - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Landau
@@ -37,4 +59,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q294641
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

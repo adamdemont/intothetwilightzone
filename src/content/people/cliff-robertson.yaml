@@ -14,15 +14,39 @@ born: '1923-09-09'
 died: '2011-09-10'
 born_place: "La Jolla, California"
 died_place: "Stony Brook, New York"
-bio: >-
-  Cliff Robertson won the Best Actor Oscar for Charly and was hand-picked to play John F. Kennedy in PT
-  109. On The Twilight Zone he played a pioneer who walks into the future in "A Hundred Yards Over the
-  Rim" and a ventriloquist losing control of his dummy in "The Dummy".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Cliff_Robertson
 ids:
   wikidata: Q181899
   imdb: nm0731772
+bio: >-
+  Cliff Robertson starred in two episodes of the original Twilight Zone: as Christian Horn, the 1847 wagon-
+  train leader who walks over a ridge in search of water, in A Hundred Yards Over the Rim (1961), and as the
+  ventriloquist Jerry Etherson, haunted by his dummy, in The Dummy (1962). Born in La Jolla, California, he
+  served as a third mate in the US Merchant Marine during World War II and studied at Antioch College in Ohio,
+  Rod Serling's own college, which later gave him its Rebecca Rice Alumni Award. He made his film debut in
+  Picnic (1955), played John F. Kennedy in PT 109 (1963), won an Emmy in 1965 for The Game on Bob Hope
+  Presents the Chrysler Theatre, and won the Academy Award for Best Actor for Charly (1968). Later audiences
+  knew him from Falcon Crest and as Uncle Ben Parker in the Spider-Man films (2002 to 2007). A devoted pilot,
+  he chaired the Experimental Aircraft Association's Young Eagles program and was inducted into the National
+  Aviation Hall of Fame in 2006.
+timeline:
+- date: "1923-09-09"
+  text: "Born Clifford Parker Robertson III in La Jolla, California."
+- date: "1955"
+  text: "Film debut in Picnic."
+- date: "1961"
+  text: "Stars in A Hundred Yards Over the Rim."
+- date: "1962"
+  text: "Stars in The Dummy."
+- date: "1963"
+  text: "Plays John F. Kennedy in PT 109."
+- date: "1968"
+  text: "Wins the Academy Award for Best Actor for Charly."
+- date: "2006"
+  text: "Inducted into the National Aviation Hall of Fame."
+- date: "2011-09-10"
+  text: "Dies in Stony Brook, New York, aged 88."
 sources:
 - title: Cliff Robertson - Wikipedia
   url: https://en.wikipedia.org/wiki/Cliff_Robertson
@@ -30,7 +54,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q181899
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Cliff Robertson interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/cliff-robertson

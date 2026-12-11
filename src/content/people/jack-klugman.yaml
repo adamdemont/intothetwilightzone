@@ -22,16 +22,38 @@ born: '1922-04-27'
 died: '2012-12-24'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Northridge, California"
-bio: >-
-  Jack Klugman was a stage-trained character actor who became a household name as sloppy sportswriter
-  Oscar Madison on The Odd Couple and as the crusading medical examiner in Quincy, M.E. He is tied with
-  Burgess Meredith for the most starring turns on the original Twilight Zone, headlining four episodes
-  as a down-and-out trumpeter, a pool shark, a starship captain and a dying bookie.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jack_Klugman
 ids:
   wikidata: Q286738
   imdb: nm0001430
+bio: >-
+  Jack Klugman starred in four episodes of the original Twilight Zone, tying Burgess Meredith for the most
+  leading roles on the series: A Passage for Trumpet (1960), A Game of Pool (1961), Death Ship (1963) and In
+  Praise of Pip (1963). Born in Philadelphia, the youngest of six children of Russian-Jewish immigrants, he
+  studied at Carnegie Tech, served in the US Army in World War II and made his Broadway debut in Golden Boy in
+  1952. He was Juror No. 5 in 12 Angry Men (1957), earned a Tony nomination in the original Broadway Gypsy
+  (1959) and took over from Walter Matthau as Oscar Madison in The Odd Couple on Broadway in 1965. On
+  television he played Oscar again in The Odd Couple (1970 to 1975), winning two Emmys for it, and then the
+  medical examiner Quincy in Quincy, M.E. (1976 to 1983). He had also won an Emmy in 1964 for The Defenders.
+  Throat cancer interrupted his career in 1989, but he returned to Broadway in the 1990s.
+timeline:
+- date: "1922-04-27"
+  text: "Born in Philadelphia, Pennsylvania."
+- date: "1952"
+  text: "Broadway debut in Golden Boy."
+- date: "1957"
+  text: "Plays Juror No. 5 in the film 12 Angry Men."
+- date: "1960"
+  text: "Stars in A Passage for Trumpet, the first of his four Twilight Zone leads; Tony nomination for Gypsy."
+- date: "1964"
+  text: "Wins a Primetime Emmy for The Defenders."
+- date: "1970"
+  text: "Begins five seasons as Oscar Madison in TV's The Odd Couple (Emmys 1971 and 1973)."
+- date: "1976"
+  text: "Begins Quincy, M.E. (to 1983)."
+- date: "2012-12-24"
+  text: "Dies at home in Los Angeles, aged 90."
 sources:
 - title: Jack Klugman - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Klugman
@@ -39,7 +61,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q286738
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Jack Klugman interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/jack-klugman

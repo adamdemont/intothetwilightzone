@@ -10,16 +10,33 @@ tz_credits:
   work: The Shadow Man
   role: director
   ref: 1985/the-shadow-man
-born: '1946-11-28'
-born_place: "Morristown, New Jersey"
-bio: >-
-  Joe Dante directed It's a Good Life, the third segment of Twilight Zone: The Movie, reimagining Jerome
-  Bixby's tale of an all-powerful boy as a cartoon-colored nightmare with Kathleen Quinlan as the stranger
-  drawn into his house. He returned to the franchise to direct The Shadow Man for the 1985 revival. A
-  lifelong genre enthusiast, he is best known for Piranha, The Howling, Gremlins and Matinee.
 ids:
   wikidata: Q455279
   imdb: nm0001102
+born: "1946-11-28"
+born_place: "Morristown, New Jersey"
+bio: >-
+  Joe Dante directed the third segment of Twilight Zone: The Movie (1983), a remake of the original episode
+  It's a Good Life in a vivid cartoon style, with Kathleen Quinlan as a woman 'adopted' by an all-powerful
+  boy. Steven Spielberg brought him onto the film, and after George Miller left following the fatal helicopter
+  accident, Dante also took over the editing of Miller's segment. Two years later he directed The Shadow Man
+  (1985) for the CBS revival. Born in Morristown, New Jersey, he started in 1974 cutting trailers for Roger
+  Corman's New World Pictures, co-directed Hollywood Boulevard with Allan Arkush and directed Piranha (1978).
+  The Howling (1981) led to Gremlins (1984), and his later films include Explorers, Innerspace, The 'Burbs,
+  Gremlins 2: The New Batch, Matinee (1993), Small Soldiers and Looney Tunes: Back in Action.
+timeline:
+- date: "1946-11-28"
+  text: "Born in Morristown, New Jersey."
+- date: "1974"
+  text: "Joins Roger Corman's New World Pictures cutting trailers."
+- date: "1978"
+  text: "Directs Piranha."
+- date: "1983"
+  text: "Directs the It's a Good Life segment of Twilight Zone: The Movie."
+- date: "1984"
+  text: "Directs Gremlins."
+- date: "1985"
+  text: "Directs The Shadow Man for the CBS Twilight Zone."
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
@@ -29,4 +46,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q455279
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

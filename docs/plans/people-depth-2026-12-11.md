@@ -1,0 +1,45 @@
+# Deepen thin People pages and polish the site (window 10)
+
+Date: 2026-12-11, 22:17 UTC to 2026-12-12 02:30 UTC (9:30 PM New York).
+
+## What Adam approved
+
+Adam, 2026-12-11 22:17 UTC: "Do whatever you can autonomously until 9:30 pm Eastern ... You have my approval to
+approve whatever you see fit." The six questions in the thread were taken as recommended:
+
+1. Order: fame and closeness to the show (Serling family and collaborators, original-series writers, directors and
+   stars, then leads of the later series and the 1983 film), not link counts.
+2. A finished person page: an own-words bio of about 120 to 200 words (Twilight Zone work first), full birth and death
+   dates and places where sourced, and a short dated timeline. At least two sources where they exist.
+3. Sources: Wikipedia and Wikidata, obituaries and trade papers, official studio or estate pages. IMDb is an
+   identifier only. Anything unconfirmed is left out.
+4. Living people: career facts only.
+5. Quality pass: dead links, missing reasons or sources, A to Z slips, phone overflow.
+
+Off limits: accounts, DNS, hosting, sign-in providers, Ko-fi, anything that costs money.
+
+## Steps (one pull request each)
+
+1. People batch 1: Serling family, historians and the original-series circle.
+2. People batches 2+: original-series stars and directors, then later series.
+3. Quality pass fixes.
+4. Review workbook /mnt/project-files/window-2026-12-11/adam-review-2026-12-11.xlsx.
+
+## Acceptance checks
+
+- Every rewritten bio is 100+ words, in our own words, and every fact in it is in a cited source read today.
+- Every new source entry has a title, URL, publisher and a "Read 2026-12-11" note.
+- No private details of living people (family, health, addresses).
+- All CI checks pass; pages viewed at 320 and 1440 px.
+
+## Decided here (Adam reviews later)
+
+- Ranking by mentions across the site plus judgement, listed in the workbook.
+
+## Waiting on Adam
+
+- Nothing yet.
+
+## Found, for later
+
+- (filled in as found)
