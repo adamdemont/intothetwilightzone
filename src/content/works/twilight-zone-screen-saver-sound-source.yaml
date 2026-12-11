@@ -1,0 +1,26 @@
+title: The Twilight Zone Screen Saver
+kind: collectible
+subtype: software
+year: 1994
+publisher: Sound Source Interactive
+description: A licensed Windows screen saver from Sound Source Interactive. A Microsoft Knowledge Base article for
+  Windows 95 (Q130341, May 1995) says it could cause a general protection fault through an outdated DECO.DLL, and points
+  owners to an updated DECO.DLL dated 18 August 1994. The year is inferred from that file date; no box or catalogue
+  listing giving an exact release date has been found yet.
+details:
+  medium: Software (Windows)
+  platforms:
+  - Windows 3.x / Windows 95
+sources:
+- title: 'Microsoft Knowledge Base Q130341: Twilight Zone Screen Saver Causes GP Fault'
+  url: https://jeffpar.github.io/kbarchive/kb/130/Q130341
+  note: Archived copy; created 17 May 1995, reviewed 28 August 1995 (read 2026-12-11).
+- title: 'Microsoft Knowledge Base Q130341 (MSDN copy)'
+  url: https://techshelps.github.io/MSDN/KB/Source/win95x/q130341.htm
+- title: Adam's notes (Technology, 2026)
+  note: Listed as "The Twilight Zone Screen Saver"; checked against the pages above on 2026-12-11.
+research_confidence: medium
+last_verified: '2026-12-11'
+relevance: core
+tags:
+- year-inferred
