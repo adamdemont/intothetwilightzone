@@ -1,19 +1,38 @@
 name: Jack Carson
 born: '1910-10-27'
 died: '1963-01-02'
-born_place: "Carman, Canada"
 died_place: "Encino, California"
 roles:
 - actor
-bio: >-
-  Jack Carson starred in "The Whole Truth" as Harvey Hunnicut, a fast-talking used-car dealer who buys a haunted
-  Model A that forces its owner to tell the truth. A genial Warner Bros. star of the 1940s, he played opposite Joan
-  Crawford in Mildred Pierce and later gave strong supporting performances in A Star Is Born (1954) and Cat on a
-  Hot Tin Roof. He died of stomach cancer two years after his Twilight Zone appearance.
 relevance: core
 ids:
   wikidata: Q1393256
   imdb: nm0007217
+born_place: "Carman, Manitoba, Canada"
+bio: >-
+  Jack Carson, born John Elmer Carson in Carman, Manitoba, began in vaudeville in a comedy team with Dave
+  Willock. His films include Arsenic and Old Lace (1944), Mildred Pierce (1945), as Wally Fay, A Star Is Born
+  (1954), as Matt Libby, and Cat on a Hot Tin Roof (1958), as Gooper. He hosted The Camel Comedy Caravan and
+  his own Jack Carson Show on radio, and on television was one of the rotating hosts of Four Star Revue and
+  starred in a second Jack Carson Show (1954 to 1955). He acted in two Rod Serling scripts: "The Director"
+  (1955), a half-hour drama on Jane Wyman's Fireside Theatre, and the Twilight Zone comedy "The Whole Truth"
+  (1961), as Harvey Hunnicut, a fast-talking used-car salesman who buys a Model A that makes its owner tell
+  nothing but the truth. He died in Encino, California, in 1963.
+timeline:
+- date: "1944"
+  text: "Arsenic and Old Lace"
+- date: "1945"
+  text: "Mildred Pierce"
+- date: "1954"
+  text: "A Star Is Born"
+- date: "1955-09-13"
+  text: "Rod Serling's \"The Director\" airs"
+- date: "1958"
+  text: "Cat on a Hot Tin Roof"
+- date: "1961-01-20"
+  text: "\"The Whole Truth\" airs, with Carson as Harvey Hunnicut"
+- date: "1963-01-02"
+  text: "Dies in Encino, California"
 sources:
 - title: Jack Carson - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Carson
@@ -22,6 +41,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1924-06-03'
 died: '1991-08-22'
-born_place: "Montreal, Canada"
-died_place: "New York City, New York"
-bio: >-
-  Colleen Dewhurst starred in "There Was an Old Woman" (1988), a third-season revival episode about an elderly woman
-  who takes in a homeless boy. One of the great American stage actresses, particularly in Eugene O'Neill, she won
-  two Tony Awards and four Emmys, including for Murphy Brown, and played Marilla Cuthbert in the Anne of Green Gables
-  films.
 relevance: core
 ids:
   wikidata: Q253916
   imdb: nm0223157
+born_place: "Montreal, Quebec, Canada"
+died_place: "South Salem, New York"
+bio: >-
+  Colleen Dewhurst, born in Montreal, worked for Joseph Papp's New York Shakespeare Festival, playing
+  Katharina in The Taming of the Shrew (1956), Cleopatra, Lady Macbeth and later Gertrude in Hamlet. She won
+  Tony Awards for All the Way Home (1961) and as Josie Hogan in the 1974 revival of A Moon for the
+  Misbegotten. She played Marilla Cuthbert in Anne of Green Gables (1985) and its sequels, and Avery Brown on
+  Murphy Brown (1989 to 1990), which brought her two Emmys, the second after her death. On the 1985 Twilight
+  Zone she played Hallie Parker in "There Was an Old Woman" (1988), written by Tom J. Astle, a beloved
+  children's author who grants a gravely ill young fan's request and then begins hearing children throughout
+  her empty house. From 1985 until her death she was president of Actors' Equity, the first national president
+  to die in office. She died in South Salem, New York, in 1991.
+timeline:
+- date: "1956"
+  text: "Katharina in The Taming of the Shrew for Joseph Papp"
+- date: "1961"
+  text: "Tony Award for All the Way Home"
+- date: "1974"
+  text: "Tony Award for A Moon for the Misbegotten"
+- date: "1985"
+  text: "Marilla Cuthbert in Anne of Green Gables; becomes president of Actors' Equity"
+- date: "1988-12-17"
+  text: "\"There Was an Old Woman\" airs, with Dewhurst as Hallie Parker"
+- date: "1989"
+  text: "Avery Brown on Murphy Brown (to 1990)"
+- date: "1991-08-22"
+  text: "Dies in South Salem, New York"
 sources:
 - title: Colleen Dewhurst - Wikipedia
   url: https://en.wikipedia.org/wiki/Colleen_Dewhurst
@@ -24,6 +44,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

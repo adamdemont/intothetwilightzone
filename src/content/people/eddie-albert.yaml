@@ -5,15 +5,40 @@ born_place: "Rock Island, Illinois"
 died_place: "Pacific Palisades, California"
 roles:
 - actor
-bio: >-
-  Eddie Albert starred in "Dream Me a Life," a 1988 episode of the revival's final season, as a bitter widower at
-  a retirement home who is drawn to a new resident. He was nominated for the Academy Award for Roman Holiday and
-  The Heartbreak Kid and starred as lawyer-turned-farmer Oliver Douglas on Green Acres. A decorated World War II
-  veteran of the Battle of Tarawa, he was also an early environmental activist.
 relevance: core
 ids:
   wikidata: Q313046
   imdb: nm0000734
+bio: >-
+  Eddie Albert, born Edward Albert Heimberger in Rock Island, Illinois, joined the Coast Guard in 1942 and
+  served as a Naval Reserve lieutenant; he received the Bronze Star with Combat V for rescuing stranded
+  Marines under fire during the invasion of Tarawa in November 1943. He was nominated for the Academy Award
+  for Best Supporting Actor for Roman Holiday (1953) and The Heartbreak Kid (1972), and played Ali Hakim in
+  Oklahoma! (1955) and Warden Hazen in The Longest Yard (1974). On television he starred as Oliver Wendell
+  Douglas in Green Acres (1965 to 1971) and Frank MacBride in Switch (1975 to 1978). He helped create Earth
+  Day in 1970 and founded the Eddie Albert World Trees Foundation. On the 1985 Twilight Zone he played Roger
+  Leeds in J. Michael Straczynski's "Dream Me a Life" (1988), a bitter widower in a retirement home who begins
+  to share the recurring dream that holds a silent woman there captive. He died at his home in Pacific
+  Palisades in 2005, aged 99.
+timeline:
+- date: "1943"
+  text: "Bronze Star for rescuing Marines at Tarawa"
+- date: "1953"
+  text: "Roman Holiday; Academy Award nomination"
+- date: "1955"
+  text: "Oklahoma!"
+- date: "1965"
+  text: "Green Acres (to 1971)"
+- date: "1970"
+  text: "Helps create Earth Day"
+- date: "1972"
+  text: "The Heartbreak Kid; Academy Award nomination"
+- date: "1975"
+  text: "Switch (to 1978)"
+- date: "1988-10-22"
+  text: "\"Dream Me a Life\" airs, with Albert as Roger Leeds"
+- date: "2005-05-26"
+  text: "Dies in Pacific Palisades, California"
 sources:
 - title: Eddie Albert - Wikipedia
   url: https://en.wikipedia.org/wiki/Eddie_Albert
@@ -22,6 +47,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
