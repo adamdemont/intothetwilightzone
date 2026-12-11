@@ -3,19 +3,47 @@ roles:
 - estate
 - producer
 - publisher
-born: '1929'
-died: '2020'
+born: "1929-02-03"
+died: "2020-01-09"
+born_place: "Columbus, Ohio"
+died_place: "Pacific Palisades, California"
 bio: >-
-  Carolyn "Carol" Serling, Rod Serling's widow, spent the decades after his death in 1975 as the keeper
-  of his legacy and the franchise's link to its creator. She co-produced the 1994 television film Rod
-  Serling's Lost Classics, was involved with The Twilight Zone Magazine in the 1980s, and was credited
-  as an executive producer on the 2019 revival.
+  Carol Serling was Rod Serling's wife for 27 years and, for 45 years after his death in 1975, the keeper of
+  his work and the franchise's closest link to its creator. Born Carol Kramer in Columbus, Ohio, she met Rod
+  in her first year at Antioch College; they married on July 31, 1948, and she graduated in 1950 with a degree
+  in elementary education and psychology. After his death she managed his literary estate, including remakes,
+  publishing and a documentary on his life. She was associate publisher and consulting editor of The Twilight
+  Zone Magazine, project consultant on Twilight Zone: The Movie (1983), supervising producer of the 1994
+  television film Twilight Zone: Rod Serling's Lost Classics, and an executive producer of the 2019 revival
+  hosted by Jordan Peele. At Ithaca College, where Rod taught at the end of his life, she served 18 years as a
+  trustee, gave the papers that founded the Rod Serling Archives, helped endow a scholarship in his name and
+  set up the Rod Serling Award for Advancing Social Justice through Popular Media. She also served Antioch as
+  a trustee from 1983 to 1988.
+timeline:
+- date: "1929-02-03"
+  text: "Born Carol Kramer in Columbus, Ohio."
+- date: "1948-07-31"
+  text: "Marries Rod Serling, whom she met in her first year at Antioch College."
+- date: "1950"
+  text: "Graduates from Antioch College in elementary education and psychology."
+- date: "1975"
+  text: "Rod Serling dies; she takes charge of his literary estate."
+- date: "1983"
+  text: "Project consultant on Twilight Zone: The Movie; elected a trustee of Ithaca College (18 years) and of Antioch College (to 1988)."
+- date: "1994"
+  text: "Supervising producer of Twilight Zone: Rod Serling's Lost Classics."
+- date: "1995"
+  text: "Receives Ithaca College's James J. Whalen Meritorious Service Award."
+- date: "2019"
+  text: "Executive producer of the CBS All Access revival of The Twilight Zone."
+- date: "2020-01-09"
+  text: "Dies at home in Pacific Palisades, California; her ashes are buried beside Rod's in Interlaken, New York."
 sources:
 - title: 'Twilight Zone: Rod Serling''s Lost Classics - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_Rod_Serling%27s_Lost_Classics
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 tz_credits:
 - series: Rod Serling's Lost Classics (1994)
   work: 'Twilight Zone: Rod Serling''s Lost Classics'

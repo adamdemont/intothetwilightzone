@@ -34,18 +34,37 @@ tz_credits:
   work: The Cold Equations
   role: writer
   ref: 1985/the-cold-equations
-born: '1954'
-born_place: "Englewood, New Jersey"
-bio: >-
-  Alan Brennert was the 1985 revival's most prolific writer and one of its producers, and his adaptation
-  of Harlan Ellison's Shatterday, starring Bruce Willis, opened the series. His scripts, including Her
-  Pilgrim Soul, A Message from Charity, Healer and The Cold Equations, are among the revival's most admired.
-  He later won an Emmy as a producer of L.A. Law and became a bestselling novelist with Moloka'i.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Alan_Brennert
 ids:
   wikidata: Q3136498
   imdb: nm0107524
+born: "1954-05-30"
+born_place: "Englewood, New Jersey"
+bio: >-
+  Alan Brennert wrote fourteen episodes of the 1985 Twilight Zone and worked on the series from 1985 to 1989.
+  His Her Pilgrim Soul (1985), in which two scientists' hologram experiment produces a baby girl who ages with
+  startling speed, earned a Writers Guild nomination and later became a stage play; his other episodes include
+  Healer, A Message from Charity, Wong's Lost and Found Emporium, The Star, Quarantine, Dead Run, Voices in
+  the Earth and The Cold Equations, and he adapted Harlan Ellison twice. Born in Englewood, New Jersey, he
+  studied English at California State University, Long Beach and screenwriting at UCLA. Before the Zone he
+  wrote for Wonder Woman, Buck Rogers in the 25th Century and Simon & Simon; afterwards he produced and wrote
+  for China Beach and L.A. Law, sharing the 1991 Emmy for Outstanding Drama Series, and wrote for The Outer
+  Limits and Star Trek: Enterprise. His short story Ma Qui won the 1991 Nebula Award, and his novels include
+  Moloka'i, Honolulu and Palisades Park.
+timeline:
+- date: "1954-05-30"
+  text: "Born in Englewood, New Jersey."
+- date: "1978"
+  text: "Begins writing for Wonder Woman."
+- date: "1985"
+  text: "Joins the CBS Twilight Zone; Her Pilgrim Soul airs on 1985-12-13."
+- date: "1986"
+  text: "Writers Guild nomination for Her Pilgrim Soul."
+- date: "1989"
+  text: "The Cold Equations, his last Twilight Zone teleplay, airs."
+- date: "1991"
+  text: "Shares the Emmy for Outstanding Drama Series (L.A. Law) and wins the Nebula Award for Ma Qui."
 sources:
 - title: Alan Brennert - Wikipedia
   url: https://en.wikipedia.org/wiki/Alan_Brennert
@@ -55,4 +74,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q3136498
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

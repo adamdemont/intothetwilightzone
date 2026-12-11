@@ -2,16 +2,38 @@ name: Forest Whitaker
 roles:
 - host
 - narrator
-born: '1961-07-15'
-born_place: "Longview, Texas"
-bio: >-
-  Forest Whitaker took on Rod Serling's role as on-screen host and narrator for all 43 episodes of the
-  2002 UPN revival, delivering the opening and closing monologues. An actor and director whose credits
-  include Bird, The Crying Game and Ghost Dog, he won the Academy Award for Best Actor a few years later
-  for playing Idi Amin in The Last King of Scotland (2006).
 ids:
   wikidata: Q182763
   imdb: nm0001845
+born: "1961-07-15"
+born_place: "Longview, Texas"
+bio: >-
+  Forest Whitaker hosted and narrated the 2002 revival of The Twilight Zone, standing in Rod Serling's place
+  for all 44 episodes of its single season on UPN (2002 to 2003). Born in Longview, Texas, he studied music
+  and then drama at the University of Southern California, made his film debut in Fast Times at Ridgemont High
+  (1982), and won Best Actor at Cannes in 1988 for playing Charlie Parker in Bird. His films include Platoon,
+  Good Morning, Vietnam, The Crying Game, Ghost Dog: The Way of the Samurai, The Butler, Arrival and Black
+  Panther, and he won the Academy Award, the Golden Globe and the BAFTA for playing Idi Amin in The Last King
+  of Scotland (2006). He directed Waiting to Exhale (1995) and Hope Floats (1998), played Saw Gerrera in Rogue
+  One and Andor, and leads Godfather of Harlem. Since 2011 he has served UNESCO on peace and reconciliation,
+  and in 2012 he founded the Whitaker Peace & Development Initiative.
+timeline:
+- date: "1961-07-15"
+  text: "Born in Longview, Texas."
+- date: "1982"
+  text: "Film debut in Fast Times at Ridgemont High; graduates from USC in acting."
+- date: "1988"
+  text: "Wins Best Actor at Cannes for Bird."
+- date: "1995"
+  text: "Directs Waiting to Exhale."
+- date: "2002-09-18"
+  text: "The revival he hosts and narrates premieres on UPN."
+- date: "2007"
+  text: "Wins the Academy Award for Best Actor for The Last King of Scotland; Hollywood Walk of Fame star."
+- date: "2011-06-21"
+  text: "Named a UNESCO Goodwill Ambassador for Peace and Reconciliation."
+- date: "2012"
+  text: "Founds the Whitaker Peace & Development Initiative."
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
@@ -21,7 +43,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q182763
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 tz_credits:
 - series: The Twilight Zone (2002)
   work: 43 episodes

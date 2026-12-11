@@ -41,16 +41,38 @@ born: '1923-07-10'
 died: '2016-03-24'
 born_place: "Schuyler, Virginia"
 died_place: "Los Angeles, California"
-bio: >-
-  Earl Hamner Jr. wrote eight episodes for the original Twilight Zone's last three seasons, often drawing
-  on the rural Southern settings of his Virginia upbringing in stories such as The Hunt and Jess-Belle.
-  He went on to create The Waltons, based on his own family and narrated by him, which won the Emmy for
-  outstanding drama series, and later created the prime-time soap Falcon Crest.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Earl_Hamner_Jr.
 ids:
   wikidata: Q948870
   imdb: nm0358839
+bio: >-
+  Earl Hamner Jr. wrote eight episodes of the original Twilight Zone, and his first accepted script for the
+  series was his big break as a Hollywood writer. His episodes were The Hunt (1962), A Piano in the House
+  (1962), Jess-Belle (1963), Ring-a-Ding Girl (1963), You Drive (1964), Black Leather Jackets (1964), Stopover
+  in a Quiet Town (1964) and The Bewitchin' Pool (1964). You Drive returned to the hit-and-run theme of his
+  1954 teleplay for Justice. Born in Schuyler, Virginia, he was drafted in World War II and served in France
+  after D-Day, then studied broadcasting at the University of Cincinnati. His novel Spencer's Mountain (1961)
+  became a film, and his novel The Homecoming led to the 1971 CBS film that launched The Waltons in 1972,
+  which won the Emmy for best drama series. He also wrote the screenplay for Charlotte's Web (1973) and
+  created Apple's Way, Boone and Falcon Crest.
+timeline:
+- date: "1923-07-10"
+  text: "Born Earl Henry Hamner Jr. in Schuyler, Virginia."
+- date: "1944"
+  text: "Serves with the US Army in France after the Normandy landings."
+- date: "1953"
+  text: "Publishes his first novel, Fifty Roads to Town."
+- date: "1961"
+  text: "Publishes Spencer's Mountain."
+- date: "1962"
+  text: "The Hunt, his first Twilight Zone episode, airs."
+- date: "1964"
+  text: "The Bewitchin' Pool, his eighth and the last original episode to air, is broadcast."
+- date: "1972"
+  text: "The Waltons, which he created, premieres on CBS."
+- date: "2016-03-24"
+  text: "Dies in Los Angeles, aged 92."
 sources:
 - title: Earl Hamner Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Earl_Hamner_Jr.
@@ -58,7 +80,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q948870
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Earl Hamner, Jr. interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/earl-hamner-jr
