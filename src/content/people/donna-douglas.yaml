@@ -14,15 +14,42 @@ born: '1932-09-26'
 died: '2015-01-01'
 born_place: "East Baton Rouge Parish, Louisiana"
 died_place: "Zachary, Louisiana"
-bio: >-
-  Donna Douglas is best known as Elly May Clampett on The Beverly Hillbillies, and later became a gospel
-  singer and author. Her face is the famous reveal of "Eye of the Beholder", where she played the 'disfigured'
-  Janet Tyler under bandages, and she also appeared in "Cavender Is Coming".
 links:
   wikipedia: https://en.wikipedia.org/wiki/Donna_Douglas
 ids:
   wikidata: Q3036761
   imdb: nm0235031
+bio: >-
+  Donna Douglas was born Doris Ione Smith in Pride, in East Baton Rouge Parish, Louisiana. In 1957 she was
+  named Miss Baton Rouge and Miss New Orleans, and that year she became the "Letters Girl" on The Perry Como
+  Show, followed in 1959 by a turn as the "Billboard Girl" on The Steve Allen Show. On The Twilight Zone she
+  played Janet Tyler in Rod Serling's "Eye of the Beholder" (1960) after the bandages come off; she returned
+  as Woman No. 1 in "Cavender Is Coming" (1962). From 1962 to 1971 she played Elly May Clampett on The Beverly
+  Hillbillies, and in 1966 she played Frankie opposite Elvis Presley in Frankie and Johnny. After the series
+  she earned a real estate license, then turned to gospel singing, releasing her first gospel album in 1982,
+  and gave inspirational talks and published children's books. She died of pancreatic cancer on January 1,
+  2015, aged 82.
+timeline:
+- date: "1932-09-26"
+  text: "Born Doris Ione Smith in Pride, Louisiana"
+- date: "1957"
+  text: "Miss Baton Rouge and Miss New Orleans; The Perry Como Show"
+- date: "1959"
+  text: "The Steve Allen Show"
+- date: "1960-11-11"
+  text: "\"Eye of the Beholder\" airs, with Douglas as Janet Tyler"
+- date: "1962"
+  text: "The Beverly Hillbillies begins (to 1971), as Elly May Clampett"
+- date: "1962-05-25"
+  text: "\"Cavender Is Coming\" airs"
+- date: "1966"
+  text: "Frankie and Johnny, opposite Elvis Presley"
+- date: "1982"
+  text: "First gospel album"
+- date: "2011-11"
+  text: "Publishes Miss Donna's Mulberry Acres Farm"
+- date: "2015-01-01"
+  text: "Dies"
 sources:
 - title: Donna Douglas - Wikipedia
   url: https://en.wikipedia.org/wiki/Donna_Douglas
@@ -30,4 +57,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q3036761
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

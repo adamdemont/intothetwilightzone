@@ -10,15 +10,41 @@ born: '1921-08-28'
 died: '1991-02-03'
 born_place: "Harrisburg, Pennsylvania"
 died_place: "Palm Desert, California"
-bio: >-
-  Nancy Kulp played Mrs. Gann, the harsh aunt from whom young Jenny longs to escape, in "The Fugitive" (1962). She
-  worked as a journalist, served in the WAVES during World War II and was a publicist at MGM before she began acting.
-  She is best known as the prim banker's secretary Jane Hathaway on The Beverly Hillbillies (1962-71), which earned
-  her an Emmy nomination, and in 1984 she ran for Congress in Pennsylvania as a Democrat.
 relevance: core
 ids:
   wikidata: Q2077445
   imdb: nm0474685
+bio: >-
+  Nancy Kulp was born in Harrisburg, Pennsylvania. She earned a journalism degree from Florida State College
+  for Women in 1943 and wrote features for the Miami Beach Tropics, then served in the U.S. Naval Reserve from
+  1944 to 1946, leaving as a lieutenant, junior grade. Her first film was The Model and the Marriage Broker
+  (1951), uncredited. On The Twilight Zone she played Mrs. Gann in Charles Beaumont's "The Fugitive" (1962),
+  the story of a kindly old man who can change his shape and the lonely girl in a leg brace who is his best
+  friend. From 1962 to 1971 she played Jane Hathaway on CBS's The Beverly Hillbillies, earning a 1967 Emmy
+  nomination for Outstanding Supporting Actress in a Comedy Series. She later played Aaronetta Gibbs in
+  Morning's at Seven on Broadway (1980 to 1981), and in 1984 she was the Democratic nominee for Pennsylvania's
+  9th congressional district. She died in Palm Desert, California, in February 1991, aged 69.
+timeline:
+- date: "1921-08-28"
+  text: "Born in Harrisburg, Pennsylvania"
+- date: "1943"
+  text: "Journalism degree, Florida State College for Women"
+- date: "1944"
+  text: "Joins the U.S. Naval Reserve (to 1946)"
+- date: "1951"
+  text: "The Model and the Marriage Broker, her first film"
+- date: "1962"
+  text: "The Beverly Hillbillies begins (to 1971), as Jane Hathaway"
+- date: "1962-03-09"
+  text: "\"The Fugitive\" airs, with Kulp as Mrs. Gann"
+- date: "1967"
+  text: "Emmy nomination"
+- date: "1980"
+  text: "Morning's at Seven on Broadway (to 1981)"
+- date: "1984"
+  text: "Democratic nominee for Congress in Pennsylvania"
+- date: "1991-02-03"
+  text: "Dies in Palm Desert, California"
 sources:
 - title: Nancy Kulp - Wikipedia
   url: https://en.wikipedia.org/wiki/Nancy_Kulp
@@ -31,7 +57,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

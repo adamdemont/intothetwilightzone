@@ -1,17 +1,41 @@
 name: Joel McHale
 born: '1971-11-20'
-born_place: "Rome, Italy"
 roles:
 - actor
 - host
-bio: >-
-  Joel McHale starred in "8," a 2020 episode of the Jordan Peele revival in which an Arctic research team encounters
-  a highly intelligent octopus. He hosted E!'s clip show The Soup for over a decade and starred as Jeff Winger on
-  the sitcom Community.
 relevance: core
 ids:
   wikidata: Q311993
   imdb: nm0570364
+born_place: "Rome, Italy"
+bio: >-
+  Joel McHale was born in Rome, Italy, and raised on Mercer Island, Washington, near Seattle. He earned a
+  history degree from the University of Washington in 1995 and then an MFA from its Professional Actors
+  Training Program. From 2004 to 2015 he hosted E!'s The Soup, which brought him a 2014 Primetime Emmy
+  nomination, and from 2009 to 2015 he starred as Jeff Winger on NBC's Community. He appeared in the films Ted
+  (2012) and Blended (2014), led CBS's The Great Indoors (2016 to 2017), hosted ABC's revival of Card Sharks
+  (2019 to 2021) and since 2023 has led Fox's Animal Control. On the 2019 Twilight Zone revival he starred in
+  "8" (2020), a second-season episode in which scientists at a remote Antarctic station studying melting ice
+  shelves encounter a giant, unusually clever octopus beneath the ice.
+timeline:
+- date: "1995"
+  text: "Graduates from the University of Washington in history"
+- date: "2004"
+  text: "Begins hosting The Soup (to 2015)"
+- date: "2009"
+  text: "Community begins (to 2015), as Jeff Winger"
+- date: "2012"
+  text: "Ted"
+- date: "2014"
+  text: "Primetime Emmy nomination for The Soup; Blended"
+- date: "2016"
+  text: "The Great Indoors (to 2017)"
+- date: "2019"
+  text: "Hosts Card Sharks (to 2021)"
+- date: "2020-06-25"
+  text: "\"8\" is released"
+- date: "2023"
+  text: "Animal Control begins"
 sources:
 - title: Joel McHale - Wikipedia
   url: https://en.wikipedia.org/wiki/Joel_McHale
@@ -20,7 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/narrators-hosts

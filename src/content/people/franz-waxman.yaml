@@ -21,16 +21,47 @@ born: '1906-12-24'
 died: '1967-02-24'
 born_place: "Chorzów, Poland"
 died_place: "Los Angeles, California"
-bio: >-
-  German-born Hollywood composer Franz Waxman contributed music to three Twilight Zone episodes: The Sixteen-Millimeter
-  Shrine in the first season, and He's Alive and The Self-Improvement of Salvadore Ross later in the run. By then
-  he was a two-time Oscar winner, for Sunset Boulevard and A Place in the Sun, with scores such as Bride of Frankenstein
-  and Rebecca behind him.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Franz_Waxman
 ids:
   wikidata: Q213611
   imdb: nm0000077
+bio: >-
+  Franz Waxman was born Franz Wachsmann in Königshütte, Upper Silesia, then in the German Empire and now
+  Chorzów, Poland. In Berlin he orchestrated Frederick Hollander's score for The Blue Angel (1930) and wrote
+  his first dramatic score for Liliom (1934). That year he was severely beaten by Nazi sympathizers in Berlin
+  and left with his wife for Paris, and soon after for Hollywood. The success of his score for Bride of
+  Frankenstein (1935) made him head of music at Universal, and Alfred Hitchcock's Rebecca (1940) made his
+  name. He received twelve Academy Award nominations and won in consecutive years for Sunset Boulevard (1950)
+  and A Place in the Sun (1951), and in 1947 he founded the Los Angeles Music Festival. His music was heard in
+  three episodes of The Twilight Zone, all named in our episode records: Rod Serling's "The Sixteen-Millimeter
+  Shrine" (1959) and "He's Alive" (1963), and Jerry McNeely's "The Self-Improvement of Salvadore Ross" (1964).
+  He died of cancer in Los Angeles in February 1967, two months after his sixtieth birthday.
+timeline:
+- date: "1906-12-24"
+  text: "Born Franz Wachsmann in Königshütte, Upper Silesia"
+- date: "1930"
+  text: "Orchestrates The Blue Angel"
+- date: "1934"
+  text: "Scores Liliom; beaten by Nazi sympathizers, leaves Germany for Paris, then Hollywood"
+- date: "1935"
+  text: "Bride of Frankenstein; becomes head of music at Universal"
+- date: "1940"
+  text: "Rebecca"
+- date: "1947"
+  text: "Founds the Los Angeles Music Festival"
+- date: "1950"
+  text: "Sunset Boulevard, his first Academy Award"
+- date: "1951"
+  text: "A Place in the Sun, his second Academy Award"
+- date: "1959-10-23"
+  text: "\"The Sixteen-Millimeter Shrine\" airs"
+- date: "1963-01-24"
+  text: "\"He's Alive\" airs"
+- date: "1964-01-17"
+  text: "\"The Self-Improvement of Salvadore Ross\" airs"
+- date: "1967-02-24"
+  text: "Dies in Los Angeles"
 sources:
 - title: Franz Waxman - Wikipedia
   url: https://en.wikipedia.org/wiki/Franz_Waxman
@@ -44,6 +75,6 @@ sources:
   url: https://www.wikidata.org/wiki/Q213611
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: medium

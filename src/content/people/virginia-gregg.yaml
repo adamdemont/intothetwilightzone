@@ -10,15 +10,40 @@ born: '1916-03-06'
 died: '1986-09-15'
 born_place: "Harrisburg, Illinois"
 died_place: "Encino, California"
-bio: >-
-  Virginia Gregg played Emily Harper, the self-pitying, hypochondriac daughter forced to wear a coward's mask, in
-  "The Masks" (1964), the episode directed by Ida Lupino. She was one of the busiest actresses of Hollywood radio,
-  heard on Dragnet, Gunsmoke, Have Gun - Will Travel and Yours Truly, Johnny Dollar, and she moved easily into Jack
-  Webb's television productions. She also supplied part of the voice of "Mother" in Hitchcock's Psycho (1960).
 relevance: core
 ids:
   wikidata: Q3560678
   imdb: nm0339615
+bio: >-
+  Virginia Gregg was born in Harrisburg, Illinois. In the 1930s she played double bass with the Pasadena
+  Symphony and Pops, and in 1937 she joined the Singing Strings on KHJ in Los Angeles. She became a prolific
+  radio actress, heard on Dragnet, Gunsmoke, Have Gun–Will Travel, Richard Diamond, Private Detective and One
+  Man's Family. From Body and Soul (1947) she made more than 45 films, among them Love Is a Many-Splendored
+  Thing (1955) and Operation Petticoat (1959), and she was the uncredited voice of Mrs. Bates in Psycho
+  (1960), returning to the voice in Psycho II (1983) and Psycho III (1986). On television she worked steadily
+  from the late 1950s to the early 1970s, in series including Alfred Hitchcock Presents, Gunsmoke and Perry
+  Mason. On The Twilight Zone she played Emily Harper, the dying millionaire's self-pitying daughter, in Rod
+  Serling's "The Masks" (1964), directed by Ida Lupino. "I work steadily, but I have no identity," she once
+  said of her television career. She died in Encino, California, in September 1986, aged 70.
+timeline:
+- date: "1916-03-06"
+  text: "Born in Harrisburg, Illinois"
+- date: "1937"
+  text: "Joins the Singing Strings on KHJ, Los Angeles"
+- date: "1947"
+  text: "Body and Soul"
+- date: "1955"
+  text: "Love Is a Many-Splendored Thing"
+- date: "1959"
+  text: "Operation Petticoat"
+- date: "1960"
+  text: "Psycho, as the voice of Mrs. Bates"
+- date: "1964-03-20"
+  text: "\"The Masks\" airs, with Gregg as Emily Harper"
+- date: "1983"
+  text: "Psycho II"
+- date: "1986-09-15"
+  text: "Dies in Encino, California"
 sources:
 - title: Virginia Gregg - Wikipedia
   url: https://en.wikipedia.org/wiki/Virginia_Gregg
@@ -31,7 +56,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

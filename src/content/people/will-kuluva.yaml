@@ -14,15 +14,43 @@ tz_credits:
   work: The New Exhibit
   role: actor (as Ernest Ferguson)
   ref: 1959/the-new-exhibit
-bio: >-
-  Will Kuluva appeared in two episodes of the original series: as Father Tomás, the priest who tells Peter Falk's
-  paranoid revolutionary Ramos Clemente that his only real enemy is himself, in "The Mirror" (1961), and as Ernest
-  Ferguson, the wax museum owner who becomes one of the victims in "The New Exhibit" (1963). A stage-trained character
-  actor, he worked steadily in television drama through the 1950s and 1960s.
 relevance: core
 ids:
   wikidata: Q21283258
   imdb: nm0474699
+bio: >-
+  Will Kuluva was born in Kansas City, Missouri, graduated from the University of Kansas City in 1937, and
+  studied at the American Academy of Dramatic Arts in New York and the Royal Academy of Dramatic Art in
+  London. Serving as a first lieutenant in the Fifth Army in World War II, he was wounded and received the
+  Purple Heart. On Broadway from 1939 to 1956 he appeared in plays including Darkness at Noon (1951), The
+  Shrike (1952) and My 3 Angels (1953). He made his film debut in Abandoned (1949), and his films included The
+  Shrike (1955), Odds Against Tomorrow (1959) and The Missiles of October (1974), in which he played Valerian
+  Zorin. On The Twilight Zone he played Father Tomás, the priest who tries to talk the new dictator out of his
+  executions, in Rod Serling's "The Mirror" (1961), and Ernest Ferguson in "The New Exhibit" (1963). He played
+  Charlie Kingman in the series Primus (1971 to 1972) and guest-starred on many others, among them Bonanza,
+  Perry Mason and Mission: Impossible. He died in Bequia, Saint Vincent and the Grenadines, in November 1990,
+  aged 73.
+timeline:
+- date: "1917-05-02"
+  text: "Born in Kansas City, Missouri"
+- date: "1937"
+  text: "Graduates from the University of Kansas City"
+- date: "1939"
+  text: "Broadway debut in Steel"
+- date: "1949"
+  text: "Film debut in Abandoned"
+- date: "1951"
+  text: "Darkness at Noon on Broadway"
+- date: "1961-10-20"
+  text: "\"The Mirror\" airs"
+- date: "1963-04-04"
+  text: "\"The New Exhibit\" airs, with Kuluva as Ernest Ferguson"
+- date: "1971"
+  text: "Primus (to 1972)"
+- date: "1974"
+  text: "The Missiles of October, as Valerian Zorin"
+- date: "1990-11-06"
+  text: "Dies in Bequia"
 sources:
 - title: Will Kuluva - Wikipedia
   url: https://en.wikipedia.org/wiki/Will_Kuluva
@@ -37,7 +65,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

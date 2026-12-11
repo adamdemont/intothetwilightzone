@@ -8,13 +8,46 @@ tz_credits:
   ref: 1959/one-for-the-angels
 born: '1923-03-24'
 died: '1986-09-01'
+born_place: "Washington, North Carolina"
+died_place: "Washington, North Carolina"
 bio: >-
-  Murray Hamilton was a character actor best known as the mayor of Amity in Jaws and Mr. Robinson in The
-  Graduate. In "One for the Angels", the second episode aired, he plays a polite, businesslike Death who
-  comes to collect pitchman Lou Bookman.
+  Murray Hamilton was born in Washington, North Carolina, and moved to New York City at 19 to work on the
+  stage. On Broadway he replaced David Wayne as Ensign Pulver in Mister Roberts opposite Henry Fonda, appeared
+  with Fonda again in Critic's Choice (1960), and was nominated for a Tony Award for Absence of a Cello. In
+  the second episode of The Twilight Zone, Rod Serling's "One for the Angels" (1959), he played Mr. Death, the
+  polite visitor who tells Ed Wynn's aging sidewalk pitchman Lou Bookman that his time is up at midnight. His
+  films include Anatomy of a Murder (1959), in which he played the bartender Alphonse Paquette, The Hustler
+  (1961), in which he played the wealthy billiards player Findley, and The Graduate (1967), as Mr. Robinson.
+  He played Mayor Larry Vaughn in Jaws (1975), a role he repeated in Jaws 2 (1978). He died of lung cancer in
+  his hometown in September 1986, aged 63.
+timeline:
+- date: "1923-03-24"
+  text: "Born in Washington, North Carolina"
+- date: "1959"
+  text: "Anatomy of a Murder"
+- date: "1959-10-09"
+  text: "\"One for the Angels\" airs, with Hamilton as Mr. Death"
+- date: "1960"
+  text: "Critic's Choice on Broadway"
+- date: "1961"
+  text: "The Hustler"
+- date: "1965"
+  text: "Tony nomination for Absence of a Cello"
+- date: "1967"
+  text: "The Graduate, as Mr. Robinson"
+- date: "1975"
+  text: "Jaws, as Mayor Larry Vaughn"
+- date: "1978"
+  text: "Jaws 2"
+- date: "1986-09-01"
+  text: "Dies in Washington, North Carolina"
 sources:
 - title: Mr. Death - The Twilight Zone (TVmaze)
   url: https://www.tvmaze.com/characters/583802/the-twilight-zone-mr-death
 - title: One for the Angels - Wikipedia
   url: https://en.wikipedia.org/wiki/One_for_the_Angels
-last_verified: '2026-11-19'
+- title: "Murray Hamilton"
+  url: https://en.wikipedia.org/wiki/Murray_Hamilton
+  publisher: "Wikipedia"
+  note: "Life and career. Episode details from our episode record."
+last_verified: '2026-12-11'

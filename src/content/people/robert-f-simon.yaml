@@ -10,15 +10,39 @@ tz_credits:
   work: No Time Like the Past
   role: actor (as Harvey)
   ref: 1959/no-time-like-the-past
-bio: >-
-  Robert F. Simon played Harvey, the colleague who runs the time machine and warns Dana Andrews's Paul Driscoll
-  that he cannot change history, in "No Time Like the Past" (1963). He was a busy character actor in film and television
-  for some four decades. His recurring roles included Darrin's father Frank Stephens on Bewitched, General Mitchell
-  on M*A*S*H, and newspaper publisher J. Jonah Jameson in the 1970s live- action The Amazing Spider-Man.
 relevance: core
 ids:
   wikidata: Q3435069
   imdb: nm0800359
+bio: >-
+  Robert F. Simon was born in Mansfield, Ohio, and began acting in 1935 with Mansfield's Community Players
+  before moving on to the Cleveland Playhouse. On Broadway he appeared in Clifford Odets's Clash by Night, and
+  in 1949 he replaced Lee J. Cobb as Willy Loman in Death of a Salesman. His films included Edge of the City
+  (1957), as George Nordmann, and The Man Who Shot Liberty Valance (1962), as Handy Strong. On The Twilight
+  Zone he played Harvey, the friend of Dana Andrews's scientist Paul Driscoll, in Rod Serling's "No Time Like
+  the Past" (1963), in which Driscoll uses a time machine to try to change history's worst disasters. On
+  television he played Dave Tobak in Saints and Sinners (1962), Frank Stephens on Bewitched, General Maynard
+  M. Mitchell in three 1973 episodes of M*A*S*H, and J. Jonah Jameson in The Amazing Spider-Man (1978 to
+  1979). He died of a heart attack in Tarzana, California, in November 1992.
+timeline:
+- date: "1908-12-02"
+  text: "Born in Mansfield, Ohio"
+- date: "1935"
+  text: "Begins acting with Mansfield's Community Players"
+- date: "1949"
+  text: "Takes over as Willy Loman in Death of a Salesman on Broadway"
+- date: "1957"
+  text: "Edge of the City"
+- date: "1962"
+  text: "The Man Who Shot Liberty Valance; Saints and Sinners"
+- date: "1963-03-07"
+  text: "\"No Time Like the Past\" airs, with Simon as Harvey"
+- date: "1973"
+  text: "M*A*S*H, as General Mitchell"
+- date: "1978"
+  text: "The Amazing Spider-Man (to 1979), as J. Jonah Jameson"
+- date: "1992-11-29"
+  text: "Dies in Tarzana, California"
 sources:
 - title: Robert F. Simon - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_F._Simon
@@ -31,7 +55,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

@@ -2,15 +2,40 @@ name: Morena Baccarin
 roles:
 - actor
 born: '1979-06-02'
-born_place: "Rio de Janeiro, Brazil"
-bio: >-
-  Morena Baccarin starred in "Downtime" (2020), a second-season episode of the 2019 Twilight Zone in which a hotel
-  manager learns that her life is a simulation. The Brazilian-born actress played Inara Serra in Firefly and Serenity,
-  Jessica Brody on Homeland, and Vanessa in the Deadpool films.
 relevance: core
 ids:
   wikidata: Q231091
   imdb: nm1072555
+born_place: "Rio de Janeiro, Brazil"
+bio: >-
+  Morena Baccarin was born in Rio de Janeiro, Brazil, moved to New York City with her family at the age of 10,
+  and trained in the drama program at the Juilliard School from 1996 to 2000. She played Inara Serra in
+  Firefly (2002 to 2003) and its film Serenity (2005), Adria in the tenth season of Stargate SG-1, and Anna,
+  leader of the Visitors, in V (2009 to 2011). As Jessica Brody on Homeland (2011 to 2013) she was nominated
+  for the 2013 Primetime Emmy for Outstanding Supporting Actress in a Drama Series. She later played Leslie
+  Thompkins on Gotham (to 2019), Vanessa in Deadpool (2016) and its sequels, and Elena Federova in The Endgame
+  (2022). On the 2019 Twilight Zone revival she starred in "Downtime" (2020), a second-season episode in which
+  a woman, on the day she is promoted to hotel manager, watches her world freeze and is told by strangers that
+  her life is not what she believed.
+timeline:
+- date: "1996"
+  text: "Enters Juilliard's drama program (to 2000)"
+- date: "2002"
+  text: "Firefly, as Inara Serra"
+- date: "2005"
+  text: "Serenity"
+- date: "2009"
+  text: "V begins (to 2011), as Anna"
+- date: "2011"
+  text: "Homeland begins, as Jessica Brody (to 2013)"
+- date: "2013"
+  text: "Primetime Emmy nomination for Homeland"
+- date: "2016"
+  text: "Deadpool, as Vanessa"
+- date: "2020-06-25"
+  text: "\"Downtime\" is released"
+- date: "2022"
+  text: "The Endgame"
 sources:
 - title: Morena Baccarin - Wikipedia
   url: https://en.wikipedia.org/wiki/Morena_Baccarin
@@ -21,6 +46,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

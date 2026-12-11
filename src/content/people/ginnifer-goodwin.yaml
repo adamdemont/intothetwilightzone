@@ -7,11 +7,38 @@ tz_credits:
   role: Eve Martin
   ref: 2019/point-of-origin
 born: '1978-05-22'
+born_place: "Memphis, Tennessee"
 bio: >-
-  Ginnifer Goodwin is best known as Snow White on Once Upon a Time and from Big Love, and voiced Judy
-  Hopps in Zootopia. She starred in "Point of Origin", a 2019 episode about a wealthy suburban mother
-  suddenly detained as an undocumented 'immigrant' from another dimension.
+  Ginnifer Goodwin was born in Memphis, Tennessee. She earned a BFA from Boston University and studied
+  Shakespeare at London's Royal Academy of Dramatic Art. In film she played Constance Baker in Mona Lisa Smile
+  (2003), Vivian Cash in Walk the Line (2005) and Gigi Phillips in He's Just Not That into You (2009). She
+  played Margene Heffman on Big Love (2006 to 2011) and then Mary Margaret Blanchard, also Snow White, on Once
+  Upon a Time from 2011. She voiced Judy Hopps in Zootopia (2016) and led the first season of Why Women Kill
+  (2019) as Beth Ann Stanton. On Jordan Peele's 2019 Twilight Zone she played Eve Martin in "Point of Origin"
+  (2019), a comfortable suburban mother suddenly detained by mysterious agents who accuse her of not belonging
+  where she lives.
+timeline:
+- date: "2003"
+  text: "Mona Lisa Smile"
+- date: "2005"
+  text: "Walk the Line, as Vivian Cash"
+- date: "2006"
+  text: "Big Love begins (to 2011), as Margene Heffman"
+- date: "2009"
+  text: "He's Just Not That into You"
+- date: "2011"
+  text: "Once Upon a Time begins, as Mary Margaret Blanchard / Snow White"
+- date: "2016"
+  text: "Zootopia, voicing Judy Hopps"
+- date: "2019"
+  text: "Why Women Kill"
+- date: "2019-05-16"
+  text: "\"Point of Origin\" is released, with Goodwin as Eve Martin"
 sources:
 - title: Eve Martin - The Twilight Zone (TVmaze)
   url: https://www.tvmaze.com/characters/624640/the-twilight-zone-eve-martin
-last_verified: '2026-11-19'
+- title: "Ginnifer Goodwin"
+  url: https://en.wikipedia.org/wiki/Ginnifer_Goodwin
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Episode details from our episode record."
+last_verified: '2026-12-11'

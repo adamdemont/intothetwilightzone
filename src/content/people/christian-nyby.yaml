@@ -10,19 +10,42 @@ tz_credits:
   work: Cavender Is Coming
   role: director
   ref: 1959/cavender-is-coming
-born: '1913'
-died: '1993'
 born_place: "Los Angeles, California"
 died_place: "Temecula, California"
-bio: >-
-  Christian Nyby, credited director of the 1951 science fiction classic The Thing from Another World and
-  earlier the Oscar-nominated editor of Red River, directed two comic third-season Twilight Zone episodes:
-  Showdown with Rance McGrew and Cavender Is Coming. He spent most of his later career directing television.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Christian_Nyby
 ids:
   wikidata: Q366703
   imdb: nm0638528
+born: "1913-09-01"
+died: "1993-09-17"
+bio: >-
+  Christian Nyby was born in Los Angeles. Between 1943 and 1952 he had seventeen feature film editing credits,
+  including four Howard Hawks films: To Have and Have Not (1944), The Big Sleep (1946), Red River (1948),
+  which brought him an Academy Award nomination for Best Film Editing, and The Big Sky (1952). His first
+  directing credit was The Thing from Another World (1951), a Hawks production; because Hawks was on the set
+  for much of the filming, Nyby's credit has been challenged, and in 1982 he called the question "one of the
+  most inane and ridiculous questions I've ever heard." From 1953 to 1975 he directed television, including
+  episodes of Gunsmoke, Wagon Train, Bonanza, Rawhide and Perry Mason. For The Twilight Zone he directed two
+  of Rod Serling's third-season comedies, according to our episode records: "Showdown with Rance McGrew"
+  (1962) and "Cavender Is Coming" (1962). He died in Temecula, California, in September 1993, aged 80.
+timeline:
+- date: "1913-09-01"
+  text: "Born in Los Angeles"
+- date: "1944"
+  text: "Edits To Have and Have Not"
+- date: "1946"
+  text: "Edits The Big Sleep"
+- date: "1948"
+  text: "Edits Red River; Academy Award nomination"
+- date: "1951"
+  text: "Directs The Thing from Another World"
+- date: "1962-02-02"
+  text: "\"Showdown with Rance McGrew\" airs"
+- date: "1962-05-25"
+  text: "\"Cavender Is Coming\" airs"
+- date: "1993-09-17"
+  text: "Dies in Temecula, California"
 sources:
 - title: Christian Nyby - Wikipedia
   url: https://en.wikipedia.org/wiki/Christian_Nyby
@@ -30,4 +53,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q366703
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -13,16 +13,43 @@ born: '1924-09-07'
 died: '2008-03-04'
 born_place: "Brooklyn, New York"
 died_place: "Woodland Hills, California"
-bio: >-
-  Modernist composer Leonard Rosenman wrote the score for a single Twilight Zone episode, And When the Sky Was Opened
-  (1959), the first-season story of astronauts who vanish one by one after returning to Earth. He had broken into
-  films scoring East of Eden and Rebel Without a Cause for James Dean, and later won Academy Awards for his adaptation
-  work on Barry Lyndon and Bound for Glory.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Leonard_Rosenman
 ids:
   wikidata: Q1346580
   imdb: nm0006260
+bio: >-
+  Leonard Rosenman was born in Brooklyn, New York. After serving in the Pacific with the U.S. Army Air Forces
+  in World War II, he took a music degree at the University of California, Berkeley, and studied composition
+  with Arnold Schoenberg, Roger Sessions and Luigi Dallapiccola. His first film scores were for East of Eden
+  and Rebel Without a Cause (both 1955), both starring James Dean, and for Fantastic Voyage (1966) he wrote a
+  largely atonal score. He won Academy Awards for his adaptation scores for Barry Lyndon (1975) and Bound for
+  Glory (1976), was nominated for Cross Creek (1983) and Star Trek IV: The Voyage Home (1986), scored the
+  animated The Lord of the Rings (1978), and won Emmys for Sybil (1976) and Friendly Fire (1979). He also
+  wrote concert music. On The Twilight Zone he composed the score for Rod Serling's "And When the Sky Was
+  Opened" (1959), a first-season episode. He died of a heart attack in Woodland Hills, California, in March
+  2008, aged 83.
+timeline:
+- date: "1924-09-07"
+  text: "Born in Brooklyn, New York"
+- date: "1955"
+  text: "East of Eden and Rebel Without a Cause"
+- date: "1959-12-11"
+  text: "\"And When the Sky Was Opened\" airs"
+- date: "1966"
+  text: "Fantastic Voyage"
+- date: "1975"
+  text: "Barry Lyndon, his first Academy Award"
+- date: "1976"
+  text: "Bound for Glory, his second Academy Award; Emmy for Sybil"
+- date: "1978"
+  text: "The Lord of the Rings"
+- date: "1979"
+  text: "Emmy for Friendly Fire"
+- date: "1986"
+  text: "Star Trek IV: The Voyage Home; Academy Award nomination"
+- date: "2008-03-04"
+  text: "Dies in Woodland Hills, California"
 sources:
 - title: Leonard Rosenman - Wikipedia
   url: https://en.wikipedia.org/wiki/Leonard_Rosenman
@@ -36,6 +63,6 @@ sources:
   url: https://www.wikidata.org/wiki/Q1346580
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: high

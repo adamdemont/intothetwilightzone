@@ -8,15 +8,37 @@ tz_credits:
   work: Blurryman
   role: The Blurryman
   ref: 2019/blurryman
-bio: >-
-  Doug Jones played the Blurryman, the indistinct figure stalking the revival's writers who is revealed as Rod Serling,
-  in the 2019 episode "Blurryman." He is one of the screen's leading creature performers, known for Abe Sapien in
-  Hellboy, the Faun and the Pale Man in Pan's Labyrinth and the Amphibian Man in The Shape of Water. He also played
-  Saru in Star Trek: Discovery.
 relevance: core
 ids:
   wikidata: Q461309
   imdb: nm0427964
+bio: >-
+  Doug Jones was born in Indianapolis, Indiana, and graduated from Ball State University, where he played the
+  school mascot. Trained as a mime and contortionist, he played the advertising character Mac Tonight in the
+  1980s. He played Billy Butcherson in Hocus Pocus (1993) and its 2022 sequel, the Lead Gentleman in the Buffy
+  the Vampire Slayer episode "Hush" (1999), Abe Sapien in Hellboy (2004) and Hellboy II (2008), the Faun and
+  the Pale Man in Pan's Labyrinth (2006), the Silver Surfer in Fantastic Four: Rise of the Silver Surfer
+  (2007) and the Amphibian Man in The Shape of Water (2017). On television he played Saru in Star Trek:
+  Discovery (2017 to 2024) and Baron Afanas in What We Do in the Shadows. On Jordan Peele's 2019 Twilight Zone
+  our records credit him as the title figure in "Blurryman" (2019), the blurry presence a writer on the
+  revival notices lurking in the background of the show's footage.
+timeline:
+- date: "1993"
+  text: "Hocus Pocus, as Billy Butcherson"
+- date: "1999"
+  text: "Buffy the Vampire Slayer, \"Hush\""
+- date: "2004"
+  text: "Hellboy, as Abe Sapien"
+- date: "2006"
+  text: "Pan's Labyrinth"
+- date: "2007"
+  text: "Fantastic Four: Rise of the Silver Surfer"
+- date: "2017"
+  text: "The Shape of Water; Star Trek: Discovery begins (to 2024), as Saru"
+- date: "2019-05-30"
+  text: "\"Blurryman\" is released"
+- date: "2022"
+  text: "Hocus Pocus 2"
 sources:
 - title: Doug Jones (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Doug_Jones_(actor)
@@ -27,6 +49,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

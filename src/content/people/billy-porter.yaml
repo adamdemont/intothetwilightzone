@@ -2,16 +2,44 @@ name: Billy Porter
 born: '1969-09-21'
 roles:
 - actor
-bio: >-
-  Billy Porter starred in "The Who of You," a 2019 episode of Jordan Peele's revival, as a struggling actor who
-  discovers he can swap bodies with other people during a bank robbery. He won a Tony Award as Lola in the musical
-  Kinky Boots and became the first openly gay Black man to win the Emmy for lead actor in a drama, for Pray Tell
-  on Pose. He is also a recording artist with a Grammy for the Kinky Boots cast album.
 relevance: core
+born_place: "Pittsburgh, Pennsylvania"
+bio: >-
+  Billy Porter was born in Pittsburgh and earned a BFA in drama from Carnegie Mellon University in 1991, later
+  completing UCLA's Professional Program in Screenwriting. On Broadway he performed in Miss Saigon, played
+  Teen Angel in the 1994 revival of Grease and appeared in Smokey Joe's Cafe (1995 to 1997). In 2013 he
+  originated Lola in Kinky Boots, winning the Tony and Drama Desk awards for Best Actor in a Musical, and the
+  cast album won the 2014 Grammy for Best Musical Theater Album. As Pray Tell on Pose he won the 2019
+  Primetime Emmy for Outstanding Lead Actor in a Drama Series, the first openly gay Black man to be nominated
+  for and win a lead acting Emmy. He played Fab G in Cinderella (2021), directed Anything's Possible (2022),
+  has released albums from Billy Porter (1997) to Black Mona Lisa (2023), and published the memoir Unprotected
+  (2021). On the 2019 Twilight Zone revival he appeared in Win Rosenfeld's "The Who of You" (2020), a second-
+  season episode about a broke, struggling actor who robs a bank and finds he can jump from body to body.
+timeline:
+- date: "1991"
+  text: "BFA in drama, Carnegie Mellon University; Miss Saigon on Broadway"
+- date: "1994"
+  text: "Grease revival, as Teen Angel"
+- date: "1997"
+  text: "First album, Billy Porter"
+- date: "2013"
+  text: "Kinky Boots, as Lola; Tony Award"
+- date: "2014"
+  text: "Grammy for the Kinky Boots cast album"
+- date: "2019"
+  text: "Primetime Emmy for Pose"
+- date: "2020-06-25"
+  text: "\"The Who of You\" is released"
+- date: "2021"
+  text: "Cinderella; memoir Unprotected"
+- date: "2022"
+  text: "Directs Anything's Possible"
+- date: "2023"
+  text: "Black Mona Lisa"
 sources:
 - title: Billy Porter (entertainer) - Wikipedia
   url: https://en.wikipedia.org/wiki/Billy_Porter_(entertainer)
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

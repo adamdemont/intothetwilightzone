@@ -3,15 +3,32 @@ roles:
 - actor
 born: '2006-10-05'
 born_place: "Vancouver, Canada"
-bio: >-
-  Jacob Tremblay played Oliver Foley, an eleven-year-old internet personality who is elected President of the United
-  States, in "The Wunderkind" (2019), from the first season of the Jordan Peele-hosted Twilight Zone, opposite John
-  Cho as his campaign manager. The Canadian actor was acclaimed as a child for Room (2015) and starred in Wonder
-  (2017), and voiced the title character of Pixar's Luca and Flounder in the 2023 The Little Mermaid.
 relevance: core
 ids:
   wikidata: Q20965633
   imdb: nm5016878
+bio: >-
+  Jacob Tremblay is a Canadian actor born in Vancouver, British Columbia. As a child he played Jack Newsome, a
+  boy born in captivity, in Room (2015), which won him the Critics' Choice Movie Award for Best Young
+  Performer and a Screen Actors Guild nomination. He played August "Auggie" Pullman in Wonder (2017), had a
+  brief role in Doctor Sleep (2019) and headlined the comedy Good Boys (2019). He voiced the title character
+  in Pixar's Luca (2021) and Flounder in the live-action The Little Mermaid (2023). On Jordan Peele's 2019
+  Twilight Zone he played Oliver Foley in "The Wunderkind" (2019), the eleven-year-old internet star running
+  for President of the United States, opposite John Cho as the down-on-his-luck campaign manager who stakes
+  his career on him.
+timeline:
+- date: "2015"
+  text: "Room, as Jack Newsome; Critics' Choice award"
+- date: "2017"
+  text: "Wonder, as Auggie Pullman"
+- date: "2019"
+  text: "Good Boys; Doctor Sleep"
+- date: "2019-04-25"
+  text: "\"The Wunderkind\" is released, with Tremblay as Oliver Foley"
+- date: "2021"
+  text: "Luca, voicing the title character"
+- date: "2023"
+  text: "The Little Mermaid, voicing Flounder"
 sources:
 - title: Jacob Tremblay - Wikipedia
   url: https://en.wikipedia.org/wiki/Jacob_Tremblay
@@ -22,6 +39,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

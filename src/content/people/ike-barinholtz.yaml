@@ -4,14 +4,36 @@ born_place: "Chicago, Illinois"
 roles:
 - actor
 - writer
-bio: >-
-  Ike Barinholtz appeared in "Not All Men," a 2020 episode of the Jordan Peele revival in which a meteor shower
-  appears to turn the men of a town violent. He was a cast member of MADtv and played the nurse Morgan Tookers on
-  The Mindy Project. His films include Neighbors, Blockers and The Oath, which he also wrote and directed.
 relevance: core
 ids:
   wikidata: Q739062
   imdb: nm0054697
+bio: >-
+  Ike Barinholtz was born in Chicago, took classes at The Second City, ImprovOlympic and the Annoyance
+  Theatre, and spent two years performing with Boom Chicago in Amsterdam before moving to Los Angeles. He
+  joined MADtv in 2002 as a featured performer, became a repertory member the following season and stayed
+  until 2007. From 2012 to 2017 he played the nurse Morgan Tookers on The Mindy Project, where he was also a
+  writer and executive story editor. He co-wrote Central Intelligence (2016), appeared in Neighbors (2014),
+  Suicide Squad (2016) and Blockers (2018), and wrote, directed, produced and starred in The Oath (2018). He
+  played Brett in The Afterparty (2022), and for The Studio he won a Critics' Choice Award for Best Supporting
+  Actor in a Comedy Series. On Jordan Peele's 2019 Twilight Zone he appeared with Taissa Farmiga and Rhea
+  Seehorn in "Not All Men" (2019), in which a red meteor shower over a small town seems to turn the men
+  violent.
+timeline:
+- date: "2002"
+  text: "Joins MADtv (to 2007)"
+- date: "2012"
+  text: "The Mindy Project begins (to 2017), as Morgan Tookers"
+- date: "2014"
+  text: "Neighbors"
+- date: "2016"
+  text: "Central Intelligence, as co-writer; Suicide Squad"
+- date: "2018"
+  text: "Blockers; The Oath, which he wrote and directed"
+- date: "2019-05-09"
+  text: "\"Not All Men\" is released"
+- date: "2022"
+  text: "The Afterparty"
 sources:
 - title: Ike Barinholtz - Wikipedia
   url: https://en.wikipedia.org/wiki/Ike_Barinholtz
@@ -20,7 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/writers

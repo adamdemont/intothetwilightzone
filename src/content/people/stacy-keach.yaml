@@ -13,14 +13,49 @@ born: '1941-06-02'
 died: '2026-11-10'
 born_place: "Savannah, Georgia"
 died_place: "Magdalenka, Masovian Voivodeship, Poland"
-bio: >-
-  Actor Stacy Keach serves as the narrator of The Twilight Zone Radio Dramas, taking the part Rod Serling
-  played on television, delivering the openings and closings for the audio adaptations produced from 2002.
-  Keach is best known on screen as private eye Mike Hammer and for films such as Fat City and The Long
-  Riders, and he has a long career as a stage Shakespearean.
 ids:
   wikidata: Q315090
   imdb: nm0005078
+bio: >-
+  Stacy Keach was born in Savannah, Georgia. He took two degrees at the University of California, Berkeley, in
+  1963, an MFA from the Yale School of Drama in 1966, and studied at the London Academy of Music and Dramatic
+  Art as a Fulbright Scholar. On stage he won Drama Desk Awards for MacBird! (1966 to 1967), Indians (1970),
+  which also brought a Tony nomination, Long Day's Journey into Night (1971) and Hamlet (1973), and he later
+  played King Lear at the Goodman Theatre (2006). He made his film debut in The Heart Is a Lonely Hunter
+  (1968), worked with John Huston on Fat City (1972), and appeared in American History X (1998) and Nebraska
+  (2013). On television he played Mike Hammer (1984 to 1987), won a Golden Globe as Ernest Hemingway in the
+  miniseries Hemingway (1988), and played Ken Titus in Titus and Henry Pope in Prison Break; he also narrated
+  CNBC's American Greed (2007 to 2023). From 2002 to 2012 he hosted The Twilight Zone radio dramas, speaking
+  the openings and closings that Rod Serling had spoken on television, and our radio records also list him in
+  the casts of "The Bard", "The Encounter", "The Fever" and "The Jeopardy Room". He died at his home in
+  Magdalenka, Poland, on November 10, 2026, aged 85.
+timeline:
+- date: "1941-06-02"
+  text: "Born in Savannah, Georgia"
+- date: "1963"
+  text: "Graduates from UC Berkeley"
+- date: "1966"
+  text: "MFA, Yale School of Drama; MacBird! Off-Broadway"
+- date: "1968"
+  text: "The Heart Is a Lonely Hunter, his film debut"
+- date: "1970"
+  text: "Indians; Tony nomination"
+- date: "1972"
+  text: "Fat City"
+- date: "1984"
+  text: "Mike Hammer begins (to 1987)"
+- date: "1988"
+  text: "Hemingway"
+- date: "1998"
+  text: "American History X"
+- date: "2002"
+  text: "Begins hosting The Twilight Zone radio dramas (to 2012)"
+- date: "2007"
+  text: "American Greed begins, as narrator (to 2023)"
+- date: "2013"
+  text: "Nebraska"
+- date: "2026-11-10"
+  text: "Dies in Magdalenka, Poland"
 sources:
 - title: The Twilight Zone - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone
@@ -30,4 +65,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q315090
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

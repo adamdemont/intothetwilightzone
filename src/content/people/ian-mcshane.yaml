@@ -7,11 +7,29 @@ tz_credits:
   role: guest star
   ref: 2002/cold-fusion
 born: '1942-09-29'
+born_place: "Blackburn, Lancashire, England"
 bio: >-
-  English actor Ian McShane starred as the antiques dealer Lovejoy, won a Golden Globe as Al Swearengen
-  on Deadwood and played Mr. Wednesday on American Gods. He appeared in "Cold Fusion" as a rival scientist
-  opposite Sean Patrick Flanery.
+  Ian McShane was born in Blackburn, Lancashire, and trained at the Royal Academy of Dramatic Art. He played
+  the antiques dealer Lovejoy for the BBC (1986, then 1991 to 1994). On the 2002 Twilight Zone he played Dr.
+  Chandler in "Cold Fusion" (2003), about a physicist on the verge of unveiling a limitless energy source who
+  finds himself in a deadly rivalry. He then won a Golden Globe as Al Swearengen in HBO's Deadwood (2004 to
+  2006), played Winston in the John Wick films from 2014, and Mr. Wednesday in American Gods (2017 to 2021).
+timeline:
+- date: "1986"
+  text: "Lovejoy (again 1991 to 1994)"
+- date: "2003-04-02"
+  text: "\"Cold Fusion\" airs, with McShane as Dr. Chandler"
+- date: "2004"
+  text: "Deadwood (to 2006); Golden Globe"
+- date: "2014"
+  text: "Winston in John Wick"
+- date: "2017"
+  text: "American Gods (to 2021)"
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+- title: "Ian McShane"
+  url: https://en.wikipedia.org/wiki/Ian_McShane
+  publisher: "Wikipedia"
+  note: "Career facts only (living person)."
+last_verified: '2026-12-11'

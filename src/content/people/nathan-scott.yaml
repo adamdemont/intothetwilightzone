@@ -18,10 +18,41 @@ tz_credits:
   ref: 1959/young-mans-fancy
 born: '1915-05-11'
 died: '2010-02-27'
+born_place: "Salinas, California"
+died_place: "Sherman Oaks, California"
 bio: >-
-  Television composer Nathan Scott scored two first-season Twilight Zone episodes, A Stop at Willoughby and Young
-  Man's Fancy, the former among the most admired episodes of the series. He worked widely in television and film
-  music of the period.
+  Nathan Scott was born in Salinas, California, and earned a music degree at the University of California,
+  Berkeley, in 1939. In 1942 he became West Coast music director of NBC's Blue Network, and during World War
+  II he wrote music and played trombone for the Air Transport Command Band. From 1946 to 1952 he was a staff
+  composer at Republic Pictures, working on dozens of scores including Wake of the Red Witch. From 1952 he
+  arranged and orchestrated Walter Schumann's music for Dragnet, doing the arrangements for every episode
+  until 1959 and scoring about six himself. On The Twilight Zone he scored Rod Serling's "A Stop at
+  Willoughby" (1960), and our episode records also credit him with the music for Richard Matheson's "Young
+  Man's Fancy" (1962). From 1963 until it ended in 1974 he scored nearly every episode of Lassie, and he wrote
+  the theme for Slattery's People (1964). Over his career he was credited on more than 850 television episodes
+  and more than 100 films. His son is the saxophonist Tom Scott. He died at home in Sherman Oaks in February
+  2010, aged 94.
+timeline:
+- date: "1915-05-11"
+  text: "Born in Salinas, California"
+- date: "1939"
+  text: "Graduates from UC Berkeley in music"
+- date: "1942"
+  text: "West Coast music director of the Blue Network"
+- date: "1946"
+  text: "Staff composer at Republic Pictures (to 1952)"
+- date: "1952"
+  text: "Begins arranging music for Dragnet (to 1959)"
+- date: "1960-05-06"
+  text: "\"A Stop at Willoughby\" airs"
+- date: "1962-05-11"
+  text: "\"Young Man's Fancy\" airs"
+- date: "1963"
+  text: "Begins scoring Lassie (to 1974)"
+- date: "1964"
+  text: "Theme for Slattery's People"
+- date: "2010-02-27"
+  text: "Dies in Sherman Oaks, California"
 sources:
 - title: Twilight Zone Composers Strike A Spooky Note - Long Island Weekly
   url: https://longislandweekly.com/twilight-zone-composers-a-spooky-note/
@@ -29,6 +60,10 @@ sources:
   url: https://americanmusicpreservation.com/TheTwilightZoneAnniversaryCollection.htm
 - title: Filmtracks – The Twilight Zone (40th Anniversary Collection)
   url: https://www.filmtracks.com/titles/twilight_zone.html
-last_verified: '2026-11-20'
+- title: "Nathan Scott (composer)"
+  url: https://en.wikipedia.org/wiki/Nathan_Scott_(composer)
+  publisher: "Wikipedia"
+  note: "Life and career. Episode credits from our episode records."
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: medium

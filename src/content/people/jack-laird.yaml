@@ -13,17 +13,43 @@ born: '1923-05-08'
 died: '1991-12-03'
 born_place: "Los Angeles, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Jack Laird was the producer of Rod Serling's Night Gallery on NBC, and the man most responsible for
-  its direction after the pilot. A fan of Universal's classic monster films, he favoured the network's
-  more horror-oriented vision, rejected some of Serling's scripts, and introduced the short comic blackout
-  sketches of the second season, most of which he wrote himself. His clashes with Serling over creative
-  control left the series' creator frustrated with a show that bore his name.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Jack_Laird
 ids:
   wikidata: Q3157240
   imdb: nm0213991
+bio: >-
+  Jack Laird was born in California and made his first screen appearance as a boy, an unbilled bit in The
+  Circus Clown (1934); he went on to act on radio and in television series including Fireside Theatre. On Ben
+  Casey (1961 to 1965) he moved from writer and story editor to associate producer, earning a 1962 Emmy
+  nomination, and he produced the film Dark Intruder (1965). From 1970 to 1973 he was the producer of Rod
+  Serling's Night Gallery, working on 43 episodes as writer, director, producer and actor. A fan of
+  Universal's classic monster films, he preferred NBC's more horror-minded vision of the series to Serling's
+  wish for social commentary, rejected some of Serling's scripts, and conceived the comic blackout sketches of
+  the second season, most of which he wrote himself; Serling said the sketches "distorted the thread" of the
+  show. Laird adapted H. P. Lovecraft for the episodes "Pickman's Model" and "Professor Peabody's Last
+  Lecture", and both men were said to be livid at the cuts made when the series was re-edited for syndication.
+  He was later supervising producer of Kojak (1973 to 1977) and wrote Hellinger's Law (1981) and two Kojak
+  films (1990). He died of heart disease in Los Angeles in December 1991, aged 68.
+timeline:
+- date: "1923-05-08"
+  text: "Born in California"
+- date: "1934"
+  text: "The Circus Clown, his first screen appearance"
+- date: "1961"
+  text: "Ben Casey begins (to 1965)"
+- date: "1962"
+  text: "Emmy nomination for Ben Casey"
+- date: "1965"
+  text: "Produces Dark Intruder"
+- date: "1970"
+  text: "Night Gallery begins (to 1973), with Laird as producer"
+- date: "1973"
+  text: "Kojak begins (to 1977), with Laird as supervising producer"
+- date: "1981"
+  text: "Hellinger's Law"
+- date: "1991-12-03"
+  text: "Dies in Los Angeles"
 sources:
 - title: Night Gallery - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery
@@ -33,7 +59,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q3157240
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: 'Night Gallery: show page, The Interviews'
   url: https://interviews.televisionacademy.com/shows/night-gallery

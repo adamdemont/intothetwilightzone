@@ -3,14 +3,40 @@ roles:
 - actor
 born: '1982-11-18'
 born_place: "Huntington, Vermont"
-bio: >-
-  Damon Wayans Jr. starred in "A Small Town" (2020), a second-season episode of the Jordan Peele revival about a
-  church caretaker who finds a model of his town that lets him repair the real one. The son of Damon Wayans, he
-  is known for Happy Endings, New Girl and the film Let's Be Cops.
 relevance: core
 ids:
   wikidata: Q1158726
   imdb: nm0915458
+bio: >-
+  Damon Wayans Jr. was born in Huntington, Vermont, the son of the actor and comedian Damon Wayans. He made
+  his film debut as a boy in Blankman (1994) and played John on My Wife and Kids (2001 to 2004), where he also
+  worked as a staff writer. He starred in Dance Flick (2009), appeared in The Other Guys (2010), and played
+  Brad Williams on Happy Endings (2011 to 2013), which brought him a Critics' Choice nomination. He played
+  Coach on New Girl, first in 2011 and again in later seasons, voiced Wasabi in Big Hero 6 (2014) and co-
+  starred with Jake Johnson in Let's Be Cops (2014). Later films include How to Be Single (2016), Barb and
+  Star Go to Vista Del Mar (2021), The Harder They Fall (2021) and Players (2024). On the 2019 Twilight Zone
+  revival he played Jason Grant in "A Small Town" (2020), written by Steven Barnes and Tananarive Due, about a
+  widowed church handyman who finds a scale model of his town in the attic and discovers that small fixes to
+  the model show up in the real streets.
+timeline:
+- date: "1994"
+  text: "Blankman, his film debut"
+- date: "2001"
+  text: "My Wife and Kids (to 2004)"
+- date: "2009"
+  text: "Dance Flick"
+- date: "2011"
+  text: "Happy Endings begins (to 2013); New Girl, as Coach"
+- date: "2014"
+  text: "Big Hero 6; Let's Be Cops"
+- date: "2016"
+  text: "How to Be Single"
+- date: "2020-06-25"
+  text: "\"A Small Town\" is released, with Wayans as Jason Grant"
+- date: "2021"
+  text: "The Harder They Fall"
+- date: "2024"
+  text: "Players"
 sources:
 - title: Damon Wayans Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Damon_Wayans_Jr.
@@ -21,6 +47,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

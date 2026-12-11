@@ -24,15 +24,46 @@ tz_credits:
   work: '8'
   role: writer
   ref: 2019/8
-bio: >-
-  Glen Morgan, a veteran writer-producer of The X-Files, was an executive producer of the 2019 revival
-  and one of its busiest writers, credited on A Traveler, Six Degrees of Freedom, The Blue Scorpion and
-  the second-season creature story 8. His other credits include co-writing Final Destination.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Glen_Morgan
 ids:
   wikidata: Q954319
   imdb: nm0604688
+bio: >-
+  Glen Morgan went to high school in El Cajon, California, where he met his longtime writing partner James
+  Wong, and graduated from Loyola Marymount University's School of Film and Television in 1983. With Wong he
+  wrote episodes of The X-Files from 1993, co-created and executive produced Space: Above and Beyond (1995 to
+  1996), and ran the second season of Millennium. He co-wrote and produced Final Destination (2000), wrote,
+  directed and produced the remakes Willard (2003) and Black Christmas (2006), and wrote and executive
+  produced Intruders (2014). He returned to The X-Files as a producer for its tenth and eleventh seasons. On
+  Jordan Peele's 2019 Twilight Zone he was an executive producer, and our episode records credit him as writer
+  of "A Traveler" (2019), "Six Degrees of Freedom" (2019, with Heather Anne Campbell), "The Blue Scorpion"
+  (2019) and the second-season episode "8" (2020).
+timeline:
+- date: "1983"
+  text: "Graduates from Loyola Marymount University"
+- date: "1993"
+  text: "Begins writing for The X-Files with James Wong"
+- date: "1995"
+  text: "Space: Above and Beyond (to 1996)"
+- date: "2000"
+  text: "Final Destination"
+- date: "2003"
+  text: "Willard"
+- date: "2006"
+  text: "Black Christmas"
+- date: "2014"
+  text: "Intruders"
+- date: "2016"
+  text: "The X-Files returns, with Morgan as co-executive producer"
+- date: "2019-04-18"
+  text: "\"A Traveler\" is released"
+- date: "2019-05-02"
+  text: "\"Six Degrees of Freedom\" is released"
+- date: "2019-05-23"
+  text: "\"The Blue Scorpion\" is released"
+- date: "2020-06-25"
+  text: "\"8\" is released"
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
@@ -42,4 +73,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q954319
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

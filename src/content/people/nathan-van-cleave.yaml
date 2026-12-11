@@ -40,11 +40,43 @@ tz_credits:
   ref: 1959/the-incredible-world-of-horace-ford
 born: '1910-05-08'
 died: '1970-07-03'
+born_place: "Bayfield, Wisconsin"
 bio: >-
-  Nathan Van Cleave, a longtime Paramount orchestrator and composer, wrote some of The Twilight Zone's most distinctive
-  episode scores, and his music was used in around thirty episodes, among them A Kind of a Stopwatch, I Sing the
-  Body Electric and The Incredible World of Horace Ford. His film work included the science fiction adventure Robinson
-  Crusoe on Mars (1964).
+  Nathan Van Cleave was born in Bayfield, Wisconsin, and studied music with the composer and theorist Joseph
+  Schillinger. He played with big bands, led his own Van Cleave Orchestra in New York in the early 1930s, and
+  played trumpet and arranged for Charlie Barnet's orchestra before working as a staff arranger for Paul
+  Whiteman (1938 to 1939), Andre Kostelanetz, Fred Waring and CBS Radio. He moved to Los Angeles in 1945,
+  where he composed or orchestrated for films including Easter Parade, White Christmas, Funny Face, The
+  Colossus of New York and Robinson Crusoe on Mars (1964), and wrote the VistaVision fanfare. On television he
+  worked on many episodes of Gunsmoke and The Twilight Zone, and he pioneered the theremin in television
+  scores. Our episode records credit his music to Twilight Zone episodes from Charles Beaumont's "Perchance to
+  Dream" (1959) and "Elegy" (1960) and Richard Matheson's "A World of Difference" (1960) to Ray Bradbury's "I
+  Sing the Body Electric" (1962) and Rod Serling's "A Kind of a Stopwatch" (1963). He died in July 1970.
+timeline:
+- date: "1910-05-08"
+  text: "Born in Bayfield, Wisconsin"
+- date: "1938"
+  text: "Staff arranger for Paul Whiteman (to 1939)"
+- date: "1945"
+  text: "Moves to Los Angeles"
+- date: "1959-11-27"
+  text: "\"Perchance to Dream\" airs"
+- date: "1960-02-19"
+  text: "\"Elegy\" airs"
+- date: "1960-03-11"
+  text: "\"A World of Difference\" airs"
+- date: "1961-09-15"
+  text: "\"Two\" airs"
+- date: "1962-05-18"
+  text: "\"I Sing the Body Electric\" airs"
+- date: "1963-04-18"
+  text: "\"The Incredible World of Horace Ford\" airs"
+- date: "1963-10-18"
+  text: "\"A Kind of a Stopwatch\" airs"
+- date: "1964"
+  text: "Robinson Crusoe on Mars"
+- date: "1970-07-03"
+  text: "Dies"
 sources:
 - title: Twilight Zone Composers Strike A Spooky Note - Long Island Weekly
   url: https://longislandweekly.com/twilight-zone-composers-a-spooky-note/
@@ -56,6 +88,10 @@ sources:
   url: https://www.filmtracks.com/titles/twilight_zone.html
 - title: 'JSTOR – A Dimension of Sound: Music in The Twilight Zone (front matter)'
   url: https://www.jstor.org/stable/j.ctv1qv307
-last_verified: '2026-11-20'
+- title: "Nathan Van Cleave"
+  url: https://en.wikipedia.org/wiki/Nathan_Van_Cleave
+  publisher: "Wikipedia"
+  note: "Life and career. Twilight Zone episode credits from our episode records."
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: medium

@@ -10,14 +10,33 @@ born: '1935-10-08'
 died: '1984-10-26'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Philadelphia, Pennsylvania"
-bio: >-
-  Sue Randall played Millie, the secretary whom Wally Cox's timid computer expert James Elwood adores, in "From
-  Agnes - With Love" (1964). She is best remembered as Miss Landers, Beaver Cleaver's kindly schoolteacher on Leave
-  It to Beaver. She was also a frequent guest actress in westerns and dramas through the 1960s.
 relevance: core
 ids:
   wikidata: Q1153161
   imdb: nm0003711
+bio: >-
+  Sue Randall was born Marion Burnside Randall in Philadelphia. After finishing school in 1953 she studied at
+  the American Academy of Dramatic Arts in New York, graduating with honors, and played Diane Emerson on the
+  daytime serial Valiant Lady. Her only full-length film role was Ruthie Saylor in Desk Set (1957). From 1958
+  to 1962 she played Miss Alice Landers, Beaver Cleaver's teacher, in 28 episodes of Leave It to Beaver, and
+  she appeared in series including Sugarfoot, Gunsmoke, Perry Mason and Death Valley Days. On The Twilight
+  Zone she played Millie, the coworker a timid programmer, played by Wally Cox, hopes to win with a computer's
+  advice, in Bernard C. Schoenfeld's "From Agnes – With Love" (1964). Her Wikipedia article also lists her in
+  Rod Serling's "And When the Sky Was Opened" (1959), a credit our episode record does not yet show. She died
+  in Philadelphia in October 1984, aged 49.
+timeline:
+- date: "1935-10-08"
+  text: "Born Marion Burnside Randall in Philadelphia"
+- date: "1953"
+  text: "Enters the American Academy of Dramatic Arts"
+- date: "1957"
+  text: "Desk Set, as Ruthie Saylor"
+- date: "1958-10-16"
+  text: "First Leave It to Beaver episode as Miss Landers (to 1962)"
+- date: "1964-02-14"
+  text: "\"From Agnes – With Love\" airs, with Randall as Millie"
+- date: "1984-10-26"
+  text: "Dies in Philadelphia"
 sources:
 - title: Sue Randall - Wikipedia
   url: https://en.wikipedia.org/wiki/Sue_Randall
@@ -30,7 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:
