@@ -12,16 +12,31 @@ born: '1910-07-10'
 died: '2002-11-15'
 born_place: "New York City, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Bert Granet's connection to The Twilight Zone predates the series itself: he produced Serling's time-travel
-  drama The Time Element for Westinghouse Desilu Playhouse in 1958, whose success helped persuade CBS
-  to commission the show. He later returned as producer during the fourth and fifth seasons. His wider
-  career included RKO features such as The Locket (1946) and producing The Untouchables for Desilu.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Bert_Granet
 ids:
   wikidata: Q966656
   imdb: nm0334986
+bio: >-
+  Bert Granet's connection to The Twilight Zone predates the series itself: he produced Rod Serling's time-
+  travel drama The Time Element for Westinghouse Desilu Playhouse in 1958, the pilot pitch whose success
+  helped persuade CBS to commission the show. He later returned as the series' producer during its fourth and
+  fifth seasons, succeeding Herbert Hirschman partway through the hour-long fourth season. A writer before he
+  was a producer, he worked on RKO features such as The Locket (1946), then joined Desilu Productions, where
+  he also produced The Untouchables. He died in 2002, aged 92, from injuries suffered in a fall.
+timeline:
+- date: "1910-07-10"
+  text: "Born in New York City."
+- date: "1946"
+  text: "Works on RKO's The Locket."
+- date: "1958"
+  text: "Produces The Time Element for Westinghouse Desilu Playhouse."
+- date: "1963"
+  text: "Becomes producer of The Twilight Zone during its fourth season."
+- date: "1964"
+  text: "Produces the fifth and final season."
+- date: "2002-11-15"
+  text: "Dies in Santa Monica, California, aged 92."
 sources:
 - title: Bert Granet - Wikipedia
   url: https://en.wikipedia.org/wiki/Bert_Granet
@@ -29,4 +44,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q966656
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

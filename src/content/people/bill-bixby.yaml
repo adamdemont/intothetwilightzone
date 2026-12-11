@@ -6,15 +6,34 @@ died_place: "Century City, California"
 roles:
 - actor
 - director
-bio: >-
-  Bill Bixby appeared in "The Thirty-Fathom Grave" (1963), the hour-long episode about a Navy destroyer that hears
-  tapping from a sunken submarine, and in the Night Gallery segments "Last Rites for a Dead Druid" and "The Return
-  of the Sorcerer" (both 1972). He starred in My Favorite Martian, The Courtship of Eddie's Father and, as David
-  Banner, The Incredible Hulk, and directed episodes of Blossom.
 relevance: core
 ids:
   wikidata: Q498503
   imdb: nm0084642
+bio: >-
+  Bill Bixby played OOD Smith in The Thirty-Fathom Grave (1963), from the original Twilight Zone's hour-long
+  fourth season: a Navy destroyer on patrol detects a rhythmic tapping from a sunken submarine, and one petty
+  officer aboard becomes deeply disturbed by what he believes the wreck has to do with him. Born Wilfred
+  Bailey Everett Bixby III in San Francisco, he studied drama at City College of San Francisco and went on to
+  the University of California, Berkeley. He starred in a run of series: as Tim O'Hara in My Favorite Martian
+  (1963 to 1966), Tom Corbett in The Courtship of Eddie's Father (1969 to 1972), which brought him an Emmy
+  nomination, Anthony Blake in The Magician (1973 to 1974) and David Banner in The Incredible Hulk (1977 to
+  1982). He was nominated for two more Emmys in 1976, and late in his career directed 30 episodes of Blossom.
+timeline:
+- date: "1934-01-22"
+  text: "Born Wilfred Bailey Everett Bixby III in San Francisco."
+- date: "1963-01-10"
+  text: "The Thirty-Fathom Grave airs."
+- date: "1963"
+  text: "My Favorite Martian begins (to 1966)."
+- date: "1969"
+  text: "The Courtship of Eddie's Father begins (to 1972)."
+- date: "1977"
+  text: "Plays David Banner in The Incredible Hulk (to 1982)."
+- date: "1992"
+  text: "Begins directing Blossom."
+- date: "1993-11-21"
+  text: "Dies in Century City, Los Angeles, aged 59."
 sources:
 - title: Bill Bixby - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Bixby
@@ -23,7 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

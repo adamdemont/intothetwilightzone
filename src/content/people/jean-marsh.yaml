@@ -6,14 +6,34 @@ died_place: "London, United Kingdom"
 roles:
 - actor
 - writer
-bio: >-
-  Jean Marsh played Alicia, the robot companion given to a prisoner on an asteroid, in "The Lonely" (1959), one
-  of the first Twilight Zone episodes. She co-created Upstairs, Downstairs and won an Emmy as the housemaid Rose;
-  she also appeared in Frenzy, Willow and Return to Oz, and in Doctor Who.
 relevance: core
 ids:
   wikidata: Q271448
   imdb: nm0550577
+bio: >-
+  Jean Marsh played Alicia, the lifelike robot companion left for a convict on a barren asteroid, in The
+  Lonely (1959), from the original Twilight Zone's first season. Born in Stoke Newington, London, she co-
+  created the ITV drama Upstairs, Downstairs (1971 to 1975) with Eileen Atkins and played the parlourmaid Rose
+  Buck, winning the 1975 Emmy for Outstanding Lead Actress in a Drama Series and returning to the role in the
+  BBC revival (2010 to 2012). With Atkins she also created The House of Eliott (1991 to 1994), writing some of
+  its episodes. In Doctor Who she played Lady Joanna in The Crusade (1965), the companion Sara Kingdom in The
+  Daleks' Master Plan and Morgaine in Battlefield (1989), and on film she was Mombi in Return to Oz (1985) and
+  Queen Bavmorda in Willow (1988). She died at her London home in April 2025, aged 90.
+timeline:
+- date: "1934-07-01"
+  text: "Born Jean Lyndsey Torren Marsh in Stoke Newington, London."
+- date: "1959-11-13"
+  text: "The Lonely airs."
+- date: "1965"
+  text: "Plays Sara Kingdom in Doctor Who."
+- date: "1971"
+  text: "Upstairs, Downstairs, which she co-created, begins on ITV."
+- date: "1975"
+  text: "Wins an Emmy as Rose Buck."
+- date: "1988"
+  text: "Plays Queen Bavmorda in Willow."
+- date: "2025-04-13"
+  text: "Dies at home in London, aged 90."
 sources:
 - title: Jean Marsh - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_Marsh
@@ -24,7 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/writers

@@ -16,17 +16,41 @@ tz_credits:
   ref: 1959/the-long-morrow
 born: '1900-09-14'
 died: '1979-05-16'
-born_place: "9th arrondissement of Paris, France"
 died_place: "Santa Monica, California"
-bio: >-
-  French-born Robert Florey, a Hollywood director since the silent era, directed three original-series
-  episodes: Perchance to Dream, The Fever and The Long Morrow. His earlier career included co-directing
-  the Marx Brothers' first film, The Cocoanuts (1929), and Universal's Murders in the Rue Morgue (1932).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Robert_Florey
 ids:
   wikidata: Q1349886
   imdb: nm0282984
+born_place: "Paris, France"
+bio: >-
+  Robert Florey directed three episodes of the original Twilight Zone: Perchance to Dream (1959), Charles
+  Beaumont's first script for the series, The Fever (1960) and The Long Morrow (1964). Born Robert Gustave
+  Fuchs in Paris, he grew up near Georges Méliès's studio, worked for Louis Feuillade in 1920 and went to
+  Hollywood in 1921 as a correspondent for Cinémagazine. He co-directed the experimental short The Life and
+  Death of 9413: a Hollywood Extra (1928) with Slavko Vorkapić, directed the Marx Brothers' first film, The
+  Cocoanuts (1929), and contributed uncredited work to the script of Frankenstein (1931), filming a screen
+  test with Bela Lugosi as the monster before James Whale was given the film. He went on to Murders in the Rue
+  Morgue (1932) and The Beast with Five Fingers (1946), then turned almost entirely to television, where by
+  one historian's count he 'enlivened over 300 episodes' of series including Wagon Train and Alfred Hitchcock
+  Presents.
+timeline:
+- date: "1900-09-14"
+  text: "Born Robert Gustave Fuchs in Paris."
+- date: "1921"
+  text: "Goes to Hollywood as a correspondent for Cinémagazine."
+- date: "1928"
+  text: "Co-directs The Life and Death of 9413: a Hollywood Extra."
+- date: "1929"
+  text: "Directs The Cocoanuts."
+- date: "1932"
+  text: "Directs Murders in the Rue Morgue."
+- date: "1959-11-27"
+  text: "Perchance to Dream airs."
+- date: "1964-01-10"
+  text: "The Long Morrow airs."
+- date: "1979-05-16"
+  text: "Dies in Santa Monica, California, aged 78."
 sources:
 - title: Robert Florey - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Florey
@@ -34,4 +58,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1349886
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -5,15 +5,38 @@ born: '1921-10-01'
 died: '2009-02-06'
 born_place: "White Plains, New York"
 died_place: "Malibu, California"
-bio: >-
-  James Whitmore played Captain William Benteen, the leader of a stranded colony who cannot give up his power, in
-  Rod Serling's "On Thursday We Leave for Home" (1963), and guest-starred in the two-part "The Mourners for Johnny
-  Sharp" on Serling's The Loner. Oscar-nominated for Battleground and Give 'em Hell, Harry!, he is also remembered
-  as Brooks Hatlen in The Shawshank Redemption.
 relevance: core
 ids:
   wikidata: Q313040
   imdb: nm0926235
+bio: >-
+  James Whitmore played Captain William Benteen in On Thursday We Leave for Home (1963), from the original
+  Twilight Zone's hour-long fourth season: for thirty years Benteen has kept a stranded colony alive on a
+  planet with two suns, and when a rescue ship finally comes to take everyone back to Earth, he cannot bring
+  himself to give up his role. Born James Allen Whitmore Jr. in White Plains, New York, he studied government
+  at Yale and served with the 4th Marine Division on Saipan in World War II. A special Tony for Command
+  Decision (1948) led to Hollywood, where he was nominated for the Academy Award for Battleground (1949) and
+  again for playing Harry Truman in Give 'em Hell, Harry! (1975), one of the one-man shows, along with Will
+  Rogers' USA, that made his name on stage. He played a police sergeant in Them! (1954), the President of the
+  Assembly in Planet of the Apes (1968), played Brooks Hatlen in The Shawshank Redemption (1994) and won an
+  Emmy for The Practice in 2000.
+timeline:
+- date: "1921-10-01"
+  text: "Born James Allen Whitmore Jr. in White Plains, New York."
+- date: "1944"
+  text: "Serves with the 4th Marine Division on Saipan."
+- date: "1948"
+  text: "Special Tony Award for Command Decision."
+- date: "1949"
+  text: "Academy Award nomination for Battleground."
+- date: "1963-05-02"
+  text: "On Thursday We Leave for Home airs."
+- date: "1975"
+  text: "Academy Award nomination for Give 'em Hell, Harry!"
+- date: "1994"
+  text: "Plays Brooks Hatlen in The Shawshank Redemption."
+- date: "2009-02-06"
+  text: "Dies in Malibu, California, aged 87."
 sources:
 - title: James Whitmore - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Whitmore
@@ -26,6 +49,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

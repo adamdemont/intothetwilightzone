@@ -7,15 +7,36 @@ tz_credits:
   role: director
   ref: films/twilight-zone-the-movie
 born: '1945-03-03'
-born_place: "Chinchilla, Australia"
-bio: >-
-  Australian filmmaker George Miller, fresh from Mad Max 2, directed the final and most acclaimed segment
-  of Twilight Zone: The Movie, a remake of Nightmare at 20,000 Feet with John Lithgow as a terrified airline
-  passenger who sees a creature tearing at the wing. A former medical doctor, Miller went on to the Mad
-  Max: Fury Road saga, Babe and the Oscar-winning animated film Happy Feet.
 ids:
   wikidata: Q446960
   imdb: nm0004306
+born_place: "Chinchilla, Queensland, Australia"
+bio: >-
+  Australian filmmaker George Miller, fresh from Mad Max 2, directed the final segment of Twilight Zone: The
+  Movie (1983), a remake of Nightmare at 20,000 Feet with John Lithgow as a terrified airline passenger who
+  sees a creature tearing at the wing. He was not involved in or present for the fatal helicopter accident on
+  John Landis's segment, but it shook him and led him to rethink the stunt work in his later films; Joe Dante
+  took over the editing of Miller's segment after he left the project. Born in Chinchilla, Queensland, Miller
+  studied medicine at the University of New South Wales and worked as a doctor for several years. In 1972 he
+  and Byron Kennedy founded Kennedy Miller Productions, and he made Mad Max (1979), Mad Max 2 (1981), Mad Max
+  Beyond Thunderdome (1985), Mad Max: Fury Road (2015) and Furiosa (2024). He co-wrote and produced Babe
+  (1995), directed Babe: Pig in the City (1998), and won the Academy Award for Best Animated Feature for Happy
+  Feet (2006).
+timeline:
+- date: "1945-03-03"
+  text: "Born in Chinchilla, Queensland."
+- date: "1972"
+  text: "Founds Kennedy Miller Productions with Byron Kennedy."
+- date: "1979"
+  text: "Directs Mad Max."
+- date: "1983"
+  text: "Directs the Nightmare at 20,000 Feet segment of Twilight Zone: The Movie."
+- date: "1995"
+  text: "Co-writes and produces Babe."
+- date: "2006"
+  text: "Happy Feet; it wins the Academy Award for Best Animated Feature."
+- date: "2015"
+  text: "Directs Mad Max: Fury Road."
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
@@ -25,4 +46,8 @@ sources:
   url: https://www.wikidata.org/wiki/Q446960
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+- title: "Joe Dante"
+  url: https://en.wikipedia.org/wiki/Joe_Dante
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: Dante took over editing Miller's segment after Miller left the project."
+last_verified: '2026-12-11'

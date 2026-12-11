@@ -10,16 +10,33 @@ born: '1916-07-27'
 died: '1986-10-14'
 born_place: "New York City, New York"
 died_place: "Brentwood, California"
-bio: >-
-  Keenan Wynn, son of Ed Wynn, was an MGM contract player who became one of Hollywood's busiest character
-  actors, with roles in Dr. Strangelove and Disney comedies. He starred in "A World of His Own", the playwright
-  who can conjure people by dictating into a recorder, the episode that famously ends with Rod Serling
-  himself being written out of existence.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Keenan_Wynn
 ids:
   wikidata: Q946859
   imdb: nm0943978
+bio: >-
+  Keenan Wynn played the playwright Gregory West in A World of His Own (1960), from the original Twilight
+  Zone's first season: caught by his wife with another woman, West reveals that his dictation machine brings
+  to life whatever characters he describes into it, and in the closing moments he writes Rod Serling himself
+  off the screen. Born Francis Xavier Aloysius James Jeremiah Keenan Wynn in New York City, the son of the
+  comedian Ed Wynn, he was a Metro-Goldwyn-Mayer contract player through the 1940s and 1950s. His films
+  include Kiss Me Kate (1953), The Absent-Minded Professor (1961), Dr. Strangelove (1964), as Colonel Bat
+  Guano, and Finian's Rainbow (1968). He and his father both appeared in the original 1956 Playhouse 90
+  production of Serling's Requiem for a Heavyweight.
+timeline:
+- date: "1916-07-27"
+  text: "Born in New York City, the son of Ed Wynn."
+- date: "1953"
+  text: "Plays Lippy in Kiss Me Kate."
+- date: "1956"
+  text: "Appears with his father in Rod Serling's Requiem for a Heavyweight on Playhouse 90."
+- date: "1960-07-01"
+  text: "A World of His Own airs."
+- date: "1964"
+  text: "Plays Colonel Bat Guano in Dr. Strangelove."
+- date: "1986-10-14"
+  text: "Dies in Brentwood, California, aged 70."
 sources:
 - title: Keenan Wynn - Wikipedia
   url: https://en.wikipedia.org/wiki/Keenan_Wynn
@@ -27,4 +44,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q946859
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

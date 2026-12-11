@@ -6,14 +6,34 @@ born: '1944-01-19'
 died: '2026-08-22'
 born_place: "Santa Monica, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Shelley Fabares played Ellen Tillman, the girl next door who falls for one of a trio of motorcycle-riding aliens,
-  in "Black Leather Jackets" (1964). She played Mary Stone on The Donna Reed Show, had a number-one hit with "Johnny
-  Angel," starred opposite Elvis Presley in three films, and played Christine Armstrong on Coach.
 relevance: core
 ids:
   wikidata: Q456187
   imdb: nm0001193
+bio: >-
+  Shelley Fabares played Ellen Tillman in Black Leather Jackets (1964), from the original Twilight Zone's last
+  season: three silent young men in leather jackets move into a suburban house and fill it with strange
+  equipment, and one of them, Scott, falls for the girl across the street and begins to doubt the purpose that
+  brought them there. Born Michele Ann Marie Fabares in Santa Monica, she was Mary Stone on The Donna Reed
+  Show and in 1962 took Johnny Angel to number one on the Billboard Hot 100. She starred opposite Elvis
+  Presley in Girl Happy, Spinout and Clambake (1965 to 1967), played Joy Piccolo in the television film
+  Brian's Song (1971) and Christine Armstrong in Coach (1989 to 1997), and was the voice of Martha Kent in
+  Superman: The Animated Series. She died in Los Angeles in August 2026.
+timeline:
+- date: "1944-01-19"
+  text: "Born Michele Ann Marie Fabares in Santa Monica, California."
+- date: "1962"
+  text: "Johnny Angel reaches number one on the Billboard Hot 100."
+- date: "1964-01-31"
+  text: "Black Leather Jackets airs."
+- date: "1965"
+  text: "Co-stars with Elvis Presley in Girl Happy."
+- date: "1971"
+  text: "Plays Joy Piccolo in Brian's Song."
+- date: "1989"
+  text: "Coach begins (to 1997)."
+- date: "2026-08-22"
+  text: "Dies in Los Angeles, aged 82."
 sources:
 - title: Shelley Fabares - Wikipedia
   url: https://en.wikipedia.org/wiki/Shelley_Fabares
@@ -24,7 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

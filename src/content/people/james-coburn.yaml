@@ -5,14 +5,34 @@ born: '1928-08-31'
 died: '2002-11-18'
 born_place: "Laurel, Nebraska"
 died_place: "Beverly Hills, California"
-bio: >-
-  James Coburn played Major French, the soldier who leads post-nuclear survivors to defy the computer that has kept
-  them alive, in "The Old Man in the Cave" (1963). He starred in The Magnificent Seven, Our Man Flint and Pat Garrett
-  and Billy the Kid, and won the Academy Award for Best Supporting Actor for Affliction (1998).
 relevance: core
 ids:
   wikidata: Q4227
   imdb: nm0000336
+bio: >-
+  James Coburn played Major French in The Old Man in the Cave (1963), from the original Twilight Zone's last
+  season: ten years after a nuclear war, a starving community survives by following the advice of an unseen
+  old man in a cave, until the soldiers arrive and challenge their blind faith. The episode was Rod Serling's
+  adaptation of a story by Henry Slesar. Born James Harrison Coburn III in Laurel, Nebraska, he was drafted in
+  1950, driving trucks and working as a disc jockey on an army radio station, and studied acting at Los
+  Angeles City College. He played Britt in The Magnificent Seven (1960), Flying Officer Sedgwick in The Great
+  Escape (1963) and the spy Derek Flint in Our Man Flint (1966), and late in his career won the Academy Award
+  for Best Supporting Actor for Affliction (1997).
+timeline:
+- date: "1928-08-31"
+  text: "Born James Harrison Coburn III in Laurel, Nebraska."
+- date: "1950"
+  text: "Drafted into the US Army."
+- date: "1960"
+  text: "Plays Britt in The Magnificent Seven."
+- date: "1963-11-08"
+  text: "The Old Man in the Cave airs."
+- date: "1966"
+  text: "Stars in Our Man Flint."
+- date: "1998"
+  text: "Wins the Academy Award for Best Supporting Actor for Affliction."
+- date: "2002-11-18"
+  text: "Dies in Beverly Hills, California, aged 74."
 sources:
 - title: James Coburn - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Coburn
@@ -23,7 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

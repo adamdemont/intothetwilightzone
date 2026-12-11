@@ -19,6 +19,15 @@ Known not to work yet:
 - The Time Element's crew (Nick Musuraca, Dorothy Hechtlinger, Johnny Green) is named in its summary but has no
   People pages of its own.
 
+## 2026-12-11 — Fuller people pages, batch 3
+
+Visitors can now:
+- Read a full biography and a dated timeline on 36 more people pages, including the original series'
+  producers, writers, composer and directors: Charles Beaumont, Bill Bixby, George T. Clemens, James Coburn, Bob Crane, John Dehner, Dan Duryea, Jack Elam, Shelley Fabares, Robert Florey, Bert Granet, Bernard Herrmann, Herbert Hirschman, Earl Holliman, Buck Houghton, Ron Howard, George Clayton Johnson, Russell Johnson, Simon Kinberg, Mitchell Leisen, Jean Marsh, Richard Matheson, Don Medford, Vera Miles, George Miller, Lois Nettleton, Rockne S. O'Bannon, Warren Oates, Jordan Peele, Nehemiah Persoff, Ted Post, Albert Salmi, Elliot Silverstein, Jack Smight, James Whitmore, Keenan Wynn.
+  Every fact is in a source listed on the page, read 2026-12-11.
+
+Known not to work yet:
+- George T. Clemens, Bert Granet and Herbert Hirschman have short pages because few reliable sources about them exist online.
 ## 2026-12-11 — Fuller people pages, batch 2
 
 Visitors can now:

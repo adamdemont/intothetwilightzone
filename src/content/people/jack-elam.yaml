@@ -5,15 +5,36 @@ born: '1920-11-13'
 died: '2003-10-20'
 born_place: "Miami, Arizona"
 died_place: "Ashland, Oregon"
-bio: >-
-  Jack Elam played Avery, the rambling, mischievous old bus passenger stranded at a snowbound diner, in "Will the
-  Real Martian Please Stand Up?" (1961). With his wandering eye he was one of the great western heavies, in films
-  such as High Noon and Once Upon a Time in the West, before turning to comedy in Support Your Local Sheriff! and
-  The Cannonball Run.
 relevance: core
 ids:
   wikidata: Q500155
   imdb: nm0001181
+bio: >-
+  Jack Elam played a slightly crazed bus passenger in the original Twilight Zone's Will the Real Martian
+  Please Stand Up? (1961). Born William Scott Elam in Miami, Arizona, he lost the sight of his left eye in a
+  boyhood fight in 1931, and the eye later began to drift. He first worked as an accountant, for Standard Oil,
+  Bank of America and the Hotel Bel-Air and then as an auditor for Samuel Goldwyn and Hopalong Cassidy
+  Productions, until eye strain forced him to quit in 1947 and he turned to acting. He played gunmen and
+  heavies in dozens of Westerns, from Rawhide (1951) to the opening of Sergio Leone's Once Upon a Time in the
+  West (1968), starred as Deputy Marshal J. D. Smith in The Dakotas (1963), and played comedy opposite James
+  Garner in Support Your Local Sheriff! (1969).
+timeline:
+- date: "1920-11-13"
+  text: "Born William Scott Elam in Miami, Arizona."
+- date: "1931"
+  text: "Loses the sight of his left eye in a fight."
+- date: "1947"
+  text: "Leaves accounting for acting."
+- date: "1951"
+  text: "Plays Tevis in Rawhide."
+- date: "1961-05-26"
+  text: "Will the Real Martian Please Stand Up? airs."
+- date: "1968"
+  text: "Appears in the opening of Once Upon a Time in the West."
+- date: "1969"
+  text: "Co-stars in Support Your Local Sheriff!"
+- date: "2003-10-20"
+  text: "Dies in Ashland, Oregon, aged 82."
 sources:
 - title: Jack Elam - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Elam
@@ -24,7 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

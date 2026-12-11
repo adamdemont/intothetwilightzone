@@ -12,14 +12,40 @@ tz_credits:
   ref: 1959/execution
 born: '1924-11-10'
 died: '2014-01-16'
+born_place: "Ashley, Pennsylvania"
+died_place: "Bainbridge Island, Washington"
 bio: >-
-  Russell Johnson was a WWII bomber navigator turned actor, forever remembered as the resourceful Professor
-  on Gilligan's Island and a staple of 1950s sci-fi such as It Came from Outer Space. Fittingly, both
-  of his Twilight Zone roles involve time travel: a man who tries to stop Lincoln's assassination in "Back
-  There" and the scientist with a time machine in "Execution".
+  Russell Johnson appeared in two original Twilight Zone episodes about tampering with time. In Execution
+  (1960) he is Professor Manion, whose experimental machine pulls the 1880 killer Joe Caswell out of the
+  hangman's noose and into a 20th-century laboratory; in Back There (1961) he is Peter Corrigan, who steps out
+  of his Washington club after a debate about whether history can be changed and finds himself in April 1865,
+  on the night of Lincoln's visit to Ford's Theatre. Born in Ashley, Pennsylvania, he flew 44 combat missions
+  as a B-25 bombardier in the Pacific in World War II, and on March 4, 1945, was shot down off the
+  Philippines, breaking both ankles; he received the Purple Heart. He appeared in the science-fiction films It
+  Came from Outer Space (1953) and This Island Earth (1955), and played the Professor, Roy Hinkley, in
+  Gilligan's Island (1964 to 1967) and its three television films.
+timeline:
+- date: "1924-11-10"
+  text: "Born Russell David Johnson in Ashley, Pennsylvania."
+- date: "1945-03-04"
+  text: "Shot down off Zamboanga in the Philippines; awarded the Purple Heart."
+- date: "1953"
+  text: "Appears in It Came from Outer Space."
+- date: "1960-04-01"
+  text: "Execution airs."
+- date: "1961-01-13"
+  text: "Back There airs."
+- date: "1964"
+  text: "Gilligan's Island begins (to 1967)."
+- date: "2014-01-16"
+  text: "Dies at home on Bainbridge Island, Washington, aged 89."
 sources:
 - title: Back There - Wikipedia
   url: https://en.wikipedia.org/wiki/Back_There
 - title: Russell Johnson - TVmaze
   url: https://www.tvmaze.com/people/86580/russell-johnson
-last_verified: '2026-11-19'
+- title: "Russell Johnson"
+  url: https://en.wikipedia.org/wiki/Russell_Johnson
+  publisher: "Wikipedia"
+  note: "Read 2026-12-11: full name, birth and death, war service, films, Gilligan's Island and both Twilight Zone roles. Episode stories come from this site's episode records."
+last_verified: '2026-12-11'
