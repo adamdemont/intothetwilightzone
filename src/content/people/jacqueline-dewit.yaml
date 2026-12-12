@@ -8,18 +8,40 @@ tz_credits:
   ref: 1959/time-enough-at-last
 born: '1912-09-26'
 died: '1998-01-07'
-born_place: "Los Angeles, California"
-died_place: "Los Angeles, California"
-bio: >-
-  Jacqueline deWit played Helen Bemis, the cruel wife who mocks Burgess Meredith's book-loving Henry Bemis and scrawls
-  over the pages of his poetry book, in "Time Enough at Last" (1959). A Los Angeles-born character actress, she
-  appeared in films including The Snake Pit (1948), All That Heaven Allows (1955) and Tea and Sympathy (1956). On
-  radio she played Ruth Thompson on Meet Mr. McNulty, and on television she appeared as Mike Nesmith's aunt in The
-  Monkees.
 relevance: core
 ids:
   wikidata: Q6120245
   imdb: nm0223190
+born_place: "Los Angeles, California"
+died_place: "Los Angeles, California"
+bio: >-
+  Jacqueline deWit, born in Los Angeles in 1912, was a character actress of stage, radio, film and television,
+  active on screen from 1943 to 1970. She appeared on Broadway in The Taming of the Shrew in 1935. In films
+  she had an uncredited part as a nurse in Hitchcock's Spellbound (1945), played Bud Abbott's wife, Hazel
+  Temple Morrison, in Little Giant (1946), Celia Sommerville in The Snake Pit (1948), Mona Plash in Douglas
+  Sirk's All That Heaven Allows (1955) and Lilly Sears in Tea and Sympathy (1956). On radio she played Ruth
+  Thompson on Meet Mr. McNulty and repeated the role on its television version, The Ray Milland Show, and she
+  played Valerie on Second Husband. On The Twilight Zone she played Helen Bemis, the nagging wife of Burgess
+  Meredith's Henry Bemis, in Rod Serling's "Time Enough at Last", directed by John Brahm and aired on 20
+  November 1959, the eighth episode of the first season: a nearsighted bank teller who wants nothing more than
+  time to read is kept from books by his boss and his wife, until he hides in the bank vault on his lunch
+  break and emerges to a transformed world. In 1967 she played Mike Nesmith's aunt Kate in The Monkees. She
+  died in Los Angeles on 7 January 1998, aged 85.
+timeline:
+- date: "1912-09-26"
+  text: "Born in Los Angeles, California"
+- date: "1935"
+  text: "On Broadway in The Taming of the Shrew"
+- date: "1948"
+  text: "Plays Celia Sommerville in The Snake Pit"
+- date: "1955"
+  text: "Plays Mona Plash in All That Heaven Allows"
+- date: "1959-11-20"
+  text: "Plays Helen Bemis in \"Time Enough at Last\" (The Twilight Zone)"
+- date: "1967"
+  text: "Plays Kate Nesmith in The Monkees"
+- date: "1998-01-07"
+  text: "Dies in Los Angeles, aged 85"
 sources:
 - title: Jacqueline deWit - Wikipedia
   url: https://en.wikipedia.org/wiki/Jacqueline_deWit
@@ -32,7 +54,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

@@ -8,17 +8,42 @@ tz_credits:
   ref: 1959/mute
 born: '1920-09-12'
 died: '2008-09-24'
-born_place: "New York City, New York"
-died_place: "Santa Rosa, California"
-bio: >-
-  Irene Dailey played Miss Frank, the schoolteacher whose harsh methods force the telepathic Ilse to speak, in "Mute"
-  (1963). A New York stage actress and the sister of the song-and-dance star Dan Dailey, she worked mainly in theatre
-  and television. Her best-known role was the meddling Liz Matthews on the soap opera Another World, which brought
-  her a Daytime Emmy in 1979.
 relevance: core
 ids:
   wikidata: Q6068983
   imdb: nm0197320
+born_place: "New York City"
+died_place: "Santa Rosa, California"
+bio: >-
+  Irene Dailey, born in New York City in 1920, was a stage, film and television actress. On Broadway her
+  credits included Idiot's Delight, The Good Woman of Szechwan and You Know I Can't Hear You When the Water's
+  Running, and in 1964 she created Nettie Cleary in the original production of The Subject Was Roses. She won
+  a Drama Desk Award in 1966 for Rooms and the Sarah Siddons Award for Chicago theatre in 1971. On The
+  Twilight Zone she played Miss Frank, the schoolteacher, in Richard Matheson's "Mute", directed by Stuart
+  Rosenberg and aired on 31 January 1963: after a fire kills her parents, a young girl raised to communicate
+  only by telepathy is taken in by a kindly sheriff's family in a small Pennsylvania town, where everyone
+  around her misunderstands her silence. Her films include No Way to Treat a Lady (1968), Five Easy Pieces
+  (1970), The Grissom Gang (1971), as Ma Grissom, and The Amityville Horror (1979). On daytime television she
+  played Pamela Stewart on The Edge of Night (1969-1970) and, from 1974 to 1986, Liz Matthews on Another
+  World, which won her a Daytime Emmy in 1979; she returned to the role until 1994. She died in Santa Rosa,
+  California, on 24 September 2008, aged 88.
+timeline:
+- date: "1920-09-12"
+  text: "Born in New York City"
+- date: "1963-01-31"
+  text: "Plays Miss Frank in \"Mute\" (The Twilight Zone)"
+- date: "1964"
+  text: "Creates Nettie Cleary in The Subject Was Roses on Broadway"
+- date: "1966"
+  text: "Drama Desk Award for Rooms"
+- date: "1974"
+  text: "Begins playing Liz Matthews on Another World"
+- date: "1979"
+  text: "Daytime Emmy for Another World; appears in The Amityville Horror"
+- date: "1994"
+  text: "Last appearance on Another World"
+- date: "2008-09-24"
+  text: "Dies in Santa Rosa, California, aged 88"
 sources:
 - title: Irene Dailey - Wikipedia
   url: https://en.wikipedia.org/wiki/Irene_Dailey
@@ -31,7 +56,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

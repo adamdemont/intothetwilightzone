@@ -1,9 +1,4 @@
 name: Craig Safan
-born: '1948-12-17'
-born_place: "Los Angeles, California"
-bio: >-
-  Film and TV composer (The Last Starfighter, Cheers) and the most prolific contributor to the 1985 series on record,
-  with seven scores on the Intrada set.
 roles:
 - composer
 tz_credits:
@@ -30,10 +25,37 @@ tz_credits:
   ref: 1985/teachers-aide
 relevance: core
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 ids:
   wikidata: Q465612
   imdb: nm0006268
+born: "1948-12-17"
+born_place: "Los Angeles, California"
+bio: >-
+  Craig Safan is a film and television composer, born in Los Angeles in 1948. He studied fine arts at Brandeis
+  University, graduating in 1970, took an orchestration class from Alvin Lucier, and spent a year in London on
+  a Watson Foundation Fellowship. His film work ranges from the sweeping orchestral score of The Last
+  Starfighter (1984) to Remo Williams: The Adventure Begins (1985), which mixed a large orchestra with
+  electronics and Korean instruments, Stand and Deliver (1988) and the purely electronic A Nightmare on Elm
+  Street 4: The Dream Master (1988). On television he wrote the music for Cheers and won ASCAP's Top TV Series
+  award for it seven years running, from 1988 to 1994. In the mid-1980s he also scored occasional episodes of
+  the revived anthology shows, among them The Twilight Zone. The Intrada release of the 1985 series' music
+  credits him with seven scores, all in the first season: "Teacher's Aide" (8 November 1985), "Dead Woman's
+  Shoes" and "Wong's Lost and Found Emporium" (22 November), "The Uncle Devil Show" and "Opening Day" (29
+  November), and "To See the Invisible Man" and "Tooth and Consequences" (31 January 1986).
+timeline:
+- date: "1948-12-17"
+  text: "Born in Los Angeles, California"
+- date: "1970"
+  text: "Graduates from Brandeis University"
+- date: "1984"
+  text: "Scores The Last Starfighter"
+- date: "1985-11-08"
+  text: "\"Teacher's Aide\", the first of his seven Twilight Zone scores, airs"
+- date: "1986-01-31"
+  text: "\"To See the Invisible Man\" and \"Tooth and Consequences\" air with his scores"
+- date: "1988"
+  text: "Stand and Deliver; A Nightmare on Elm Street 4: The Dream Master; first of seven straight ASCAP awards for Cheers"
 sources:
 - title: Intrada – The Twilight Zone (3CD) ISC 348
   url: https://store.intrada.com/s.nl/it.A/id.10063/.f

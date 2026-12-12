@@ -1,8 +1,6 @@
 name: Carmen Mathews
 born: '1911-05-08'
 died: '1995-08-31'
-born_place: "Philadelphia, Pennsylvania"
-died_place: "Redding, Connecticut"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,38 @@ tz_credits:
   work: Static
   role: actor (as Vinnie Broun)
   ref: 1959/static
-bio: >-
-  Carmen Mathews played Vinnie Broun, the woman Dean Jagger's Ed Lindsay failed to marry twenty years earlier, in
-  "Static" (1961), a videotaped episode in which an old radio carries him back to the past. She was primarily a
-  stage actress with a long Broadway career, and she made frequent television appearances from the 1950s on, including
-  many episodes of Alfred Hitchcock Presents.
 relevance: core
 ids:
   wikidata: Q2939613
   imdb: nm0558618
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Redding, Connecticut"
+bio: >-
+  Carmen Mathews, born in Philadelphia in 1911, was an actress who worked mainly on the stage. After Bennett
+  Junior College she studied for three semesters at the Royal Academy of Dramatic Art in London and began
+  professionally with the Stratford-on-Avon Shakespearean company, where, she said, her parts were "mostly
+  furniture." Her American career took hold in the fall of 1938 with a lady-in-waiting role in Maurice Evans's
+  Hamlet; she later replaced Katherine Locke as Ophelia on Broadway and on tour, and she also played the Queen
+  in Richard II and Theresa Tapper in the musical Courtin' Time (1951). On television she appeared in six
+  episodes of Alfred Hitchcock Presents. On The Twilight Zone she played Vinnie Broun in Charles Beaumont's
+  "Static", directed by Buzz Kulik and aired on 10 March 1961: Ed Lindsay, a grouchy bachelor in a boarding
+  house, digs his old radio out of the basement and finds it playing programs from decades earlier that only
+  he can hear. Her films include A Rage to Live (1965), Rabbit, Run (1970), Sounder (1972) and Daniel (1983),
+  and she played Colonel Lilian Rayburn on M*A*S*H. She died at her farm in Redding, Connecticut, on 31 August
+  1995, aged 84.
+timeline:
+- date: "1911-05-08"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1938"
+  text: "Joins Maurice Evans's Hamlet, later playing Ophelia"
+- date: "1951"
+  text: "Plays Theresa Tapper in Courtin' Time on Broadway"
+- date: "1961-03-10"
+  text: "Plays Vinnie Broun in \"Static\" (The Twilight Zone)"
+- date: "1972"
+  text: "Appears in Sounder"
+- date: "1995-08-31"
+  text: "Dies at her farm in Redding, Connecticut"
 sources:
 - title: Carmen Mathews - Wikipedia
   url: https://en.wikipedia.org/wiki/Carmen_Mathews
@@ -31,7 +52,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

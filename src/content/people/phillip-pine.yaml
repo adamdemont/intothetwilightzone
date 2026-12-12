@@ -1,8 +1,6 @@
 name: Phillip Pine
 born: '1920-07-16'
 died: '2006-12-22'
-born_place: "Hanford, California"
-died_place: "Las Vegas, Nevada"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,40 @@ tz_credits:
   work: The Four of Us Are Dying
   role: actor (as Virgil Sterig)
   ref: 1959/the-four-of-us-are-dying
-bio: >-
-  Phillip Pine played Virgil Sterig, the murdered gangster whose face the shape-shifting con man Arch Hammer borrows,
-  in "The Four of Us Are Dying" (1960). A character actor with a long run of guest roles in crime dramas and westerns
-  from the 1950s through the 1970s, he often played hoods and hard men. Science- fiction fans also know him as Colonel
-  Green, the warlord summoned to fight alongside history's villains in the Star Trek episode "The Savage Curtain."
+- series: The Twilight Zone (1959)
+  work: The Incredible World of Horace Ford
+  role: actor (as Leonard O'Brien)
+  ref: 1959/the-incredible-world-of-horace-ford
 relevance: core
 ids:
   wikidata: Q7185780
   imdb: nm0683984
+born_place: "Hanford, California"
+died_place: "Las Vegas, Nevada"
+bio: >-
+  Phillip Pine, born Phillip Edmund Pine in Hanford, California, in 1920, was a film and television actor who
+  also worked as a writer, director and producer, with a career running from 1945 to 2005. In films he played
+  Dr. Joe Freed in The Lost Missile (1958). He appeared twice on The Twilight Zone. In Rod Serling's "The Four
+  of Us Are Dying", directed by John Brahm and aired on 1 January 1960, he played Virgil Sterig, one of the
+  men whose faces the small-time con man Arch Hammer borrows as he chases money and a woman through a seedy
+  city. In Reginald Rose's "The Incredible World of Horace Ford", directed by Abner Biberman and aired on 18
+  April 1963, he played Leonard O'Brien in the story of a toy designer, played by Pat Hingle, who keeps
+  reminiscing about his perfect boyhood on Randolph Street and goes back to find the old neighborhood exactly
+  as he left it. In 1969 he played Colonel Green, the genocidal Earth warlord, in the Star Trek episode "The
+  Savage Curtain". He died in Las Vegas on 22 December 2006, aged 86.
+timeline:
+- date: "1920-07-16"
+  text: "Born in Hanford, California"
+- date: "1958"
+  text: "Plays Dr. Joe Freed in The Lost Missile"
+- date: "1960-01-01"
+  text: "Plays Virgil Sterig in \"The Four of Us Are Dying\" (The Twilight Zone)"
+- date: "1963-04-18"
+  text: "Plays Leonard O'Brien in \"The Incredible World of Horace Ford\""
+- date: "1969"
+  text: "Plays Colonel Green in Star Trek's \"The Savage Curtain\""
+- date: "2006-12-22"
+  text: "Dies in Las Vegas, Nevada, aged 86"
 sources:
 - title: Phillip Pine - Wikipedia
   url: https://en.wikipedia.org/wiki/Phillip_Pine
@@ -31,7 +54,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

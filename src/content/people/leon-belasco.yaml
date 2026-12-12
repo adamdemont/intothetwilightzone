@@ -1,8 +1,6 @@
 name: Leon Belasco
 born: '1901-10-11'
 died: '1988-06-01'
-born_place: "Odesa, Ukraine"
-died_place: "Orange, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,42 @@ tz_credits:
   work: A Kind of a Stopwatch
   role: actor (as Potts)
   ref: 1959/a-kind-of-a-stopwatch
-bio: >-
-  Leon Belasco played Potts, the old man in the bar who gives Richard Erdman's bore McNulty a stopwatch that can
-  stop time, in "A Kind of a Stopwatch" (1963). Born in the Russian Empire, he was a violinist and bandleader before
-  becoming a Hollywood character actor. Over several decades he played a long line of excitable waiters, musicians
-  and continental types in films and on television.
 relevance: core
 ids:
   wikidata: Q6524510
   imdb: nm0067589
+born_place: "Odessa, Russian Empire"
+died_place: "Orange, California"
+bio: >-
+  Leon Belasco, born Leonid Simeonovich Berladsky in Odessa, then in the Russian Empire, in 1901, was a
+  violinist and bandleader who became one of Hollywood's busiest character actors. He trained as a musician in
+  Japan and Manchuria and was briefly concertmaster of the Japanese-Russian Symphony Orchestra, a forerunner
+  of the NHK Symphony Orchestra. In New York he formed his own band, which played mainly in hotels and
+  introduced the Andrews Sisters, and in 1933 he and his orchestra were heard on CBS radio's Oldsmobile
+  Program. His film debut came in the silent The Best People (1926), and in 1942 alone he appeared in 13
+  films, among them Holiday Inn, Casablanca, Yankee Doodle Dandy and Road to Morocco. He was in the Marx
+  Brothers' last film together, Love Happy (1949). On television from 1953, he was best known as the landlord
+  Appopoplous in My Sister Eileen (1960). On The Twilight Zone he played Potts, the stranger at a bar, in Rod
+  Serling's "A Kind of a Stopwatch", directed by John Rich and aired on 18 October 1963, who gives the
+  blowhard Patrick McNulty a stopwatch that can freeze the world. His last film was Superdad (1973). He died
+  in Orange, California, on 1 June 1988.
+timeline:
+- date: "1901-10-11"
+  text: "Born Leonid Simeonovich Berladsky in Odessa, Russian Empire"
+- date: "1926"
+  text: "Film debut in The Best People"
+- date: "1933"
+  text: "Heard with his orchestra on CBS radio's Oldsmobile Program"
+- date: "1942"
+  text: "Appears in 13 films, including Casablanca and Holiday Inn"
+- date: "1960"
+  text: "Plays Appopoplous in My Sister Eileen"
+- date: "1963-10-18"
+  text: "Plays Potts in \"A Kind of a Stopwatch\" (The Twilight Zone)"
+- date: "1973"
+  text: "Last film, Superdad"
+- date: "1988-06-01"
+  text: "Dies in Orange, California"
 sources:
 - title: Leon Belasco - Wikipedia
   url: https://en.wikipedia.org/wiki/Leon_Belasco
@@ -31,7 +56,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

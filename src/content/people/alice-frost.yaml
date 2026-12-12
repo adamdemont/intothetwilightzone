@@ -1,8 +1,6 @@
 name: Alice Frost
 born: '1910-08-01'
 died: '1998-01-06'
-born_place: "Minneapolis, Minnesota"
-died_place: "Naples, Florida"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,37 @@ tz_credits:
   work: It's a Good Life
   role: actor (as Aunt Amy)
   ref: 1959/its-a-good-life
-bio: >-
-  Alice Frost played Aunt Amy, who forgets herself and begins to sing in a house where six-year-old Anthony controls
-  everything, in "It's a Good Life" (1961). She was a major radio actress, a member of Orson Welles's Mercury Theatre
-  on the Air and the star of Mr. and Mrs. North as the sleuthing Pam North. On television she was a regular on the
-  family drama Mama.
 relevance: core
 ids:
   wikidata: Q21996959
   imdb: nm0296470
+born_place: "Minneapolis, Minnesota"
+died_place: "Naples, Florida"
+bio: >-
+  Alice Frost, born in Minneapolis in 1910, was a radio, stage and television actress. On Broadway she
+  appeared in Green Grow the Lilacs (1931), The Great Lover (1932), As Husbands Go and It's a Wise Child (both
+  1933). She was an inaugural member of Orson Welles's Mercury Theatre, on stage in Caesar (1937-38) and The
+  Shoemaker's Holiday (1938) and on radio in The Mercury Theatre on the Air. On radio she also played Ruth
+  Evans on Big Sister and, for nearly ten years, the sleuthing Pamela North on Mr. and Mrs. North. Back on
+  Broadway in 1955 she appeared in A Roomful of Roses and The Bad Seed. On television she played Trina on Mama
+  and Mama Holstrom in ten episodes of The Farmer's Daughter. On The Twilight Zone she played Aunt Amy in Rod
+  Serling's "It's a Good Life", directed by James Sheldon and aired on 3 November 1961, the eighth episode of
+  the third season: in an isolated Ohio town every adult lives in fear of a six-year-old boy with limitless
+  mental powers, and everyone must think only happy thoughts, because displeasing him has terrible
+  consequences. She died in Naples, Florida, on 6 January 1998, aged 87.
+timeline:
+- date: "1910-08-01"
+  text: "Born in Minneapolis, Minnesota"
+- date: "1931"
+  text: "On Broadway in Green Grow the Lilacs"
+- date: "1937"
+  text: "Joins Orson Welles's Mercury Theatre in Caesar"
+- date: "1955"
+  text: "On Broadway in The Bad Seed"
+- date: "1961-11-03"
+  text: "Plays Aunt Amy in \"It's a Good Life\" (The Twilight Zone)"
+- date: "1998-01-06"
+  text: "Dies in Naples, Florida, aged 87"
 sources:
 - title: Alice Frost - Wikipedia
   url: https://en.wikipedia.org/wiki/Alice_Frost
@@ -31,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

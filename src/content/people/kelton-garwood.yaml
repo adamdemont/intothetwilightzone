@@ -8,14 +8,39 @@ tz_credits:
   work: Five Characters in Search of an Exit
   role: actor (as The Hobo)
   ref: 1959/five-characters-in-search-of-an-exit
-bio: >-
-  Kelton Garwood played the Hobo, one of the five lost figures trapped inside a giant cylinder, in "Five Characters
-  in Search of an Exit" (1961). His most familiar television role was Percy Crump, the undertaker of Dodge City,
-  in a long run of Gunsmoke episodes. He also worked later under the name Jonathan Harper.
 relevance: core
 ids:
   wikidata: Q113537159
   imdb: nm0308839
+born_place: "Columbus, Ohio"
+died_place: "Chatsworth, California"
+bio: >-
+  Kelton Garwood, born in Columbus, Ohio, in 1928, was a character actor whose career ran from 1952 to 1988.
+  He made his Broadway debut in The Carefree Tree (1955) and returned in Ionesco's The Chairs (1958), playing
+  the Orator. On television he played a magician in the Peter Gunn episode "Murder on the Midway" (1959) and
+  Beauregard O'Hanlon in five episodes of Bourbon Street Beat (1959-1960). On The Twilight Zone he played the
+  Hobo in Rod Serling's "Five Characters in Search of an Exit", directed by Lamont Johnson and aired on 22
+  December 1961: an army major wakes inside a huge, featureless cylinder with a clown, a hobo, a ballerina and
+  a bagpiper, none of whom remembers how they arrived, and while the others have resigned themselves to the
+  place, the major is determined to climb out. Garwood made twelve appearances on Gunsmoke, nine of them as
+  Percy Crump, the Dodge City undertaker, between 1966 and 1972. His films include The Story of Ruth (1960),
+  Move Over, Darling (1963), The Sandpiper (1965) and Return to Snowy River (1988). He died in Chatsworth,
+  California, on 28 July 1991, aged 63.
+timeline:
+- date: "1928-05-21"
+  text: "Born in Columbus, Ohio"
+- date: "1955"
+  text: "Broadway debut in The Carefree Tree"
+- date: "1959"
+  text: "Joins Bourbon Street Beat as Beauregard O'Hanlon"
+- date: "1961-12-22"
+  text: "Plays the Hobo in \"Five Characters in Search of an Exit\" (The Twilight Zone)"
+- date: "1966"
+  text: "First appears as Percy Crump on Gunsmoke (to 1972)"
+- date: "1988"
+  text: "Return to Snowy River"
+- date: "1991-07-28"
+  text: "Dies in Chatsworth, California, aged 63"
 sources:
 - title: Kelton Garwood - Wikipedia
   url: https://en.wikipedia.org/wiki/Kelton_Garwood
@@ -28,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

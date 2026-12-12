@@ -8,18 +8,41 @@ tz_credits:
   ref: 1959/hes-alive
 born: '1900-03-06'
 died: '1967-09-29'
-born_place: "Vienna, Austria"
-died_place: "New York City, New York"
-bio: >-
-  Ludwig Donath played Ernst Ganz, the gentle concentration-camp survivor whom Dennis Hopper's young neo- Nazi Peter
-  Vollmer has killed on Hitler's advice, in "He's Alive" (1963). Born in Vienna, he acted on the Austrian and German
-  stage before fleeing the Nazis. In Hollywood he is best remembered as Al Jolson's father, the cantor, in The Jolson
-  Story (1946) and Jolson Sings Again (1949), and he played the East German scientist Professor Lindt in Hitchcock's
-  Torn Curtain (1966).
 relevance: core
 ids:
   wikidata: Q85442
   imdb: nm0232213
+born_place: "Vienna, Austria-Hungary"
+died_place: "New York City"
+bio: >-
+  Ludwig Donath, born in Vienna in 1900, was an Austrian actor whose career crossed from the German-language
+  stage to Hollywood and Broadway. He began at Vienna's Volkstheater in 1919, moved in 1920 to the Munich
+  Kammerspiele and became a prominent stage actor in Berlin; his film debut was the silent Theodor Herzl
+  (1921). After the Nazis took power in 1933 he went to Czechoslovakia, then worked at Vienna's Theater an der
+  Wien until the Anschluss in 1938, fled to Switzerland and reached the United States in 1940. In Hollywood he
+  often played Nazi villains, and he played Al Jolson's father, Moses Yoelson, in The Jolson Story (1946) and
+  Jolson Sings Again (1949). Blacklisted in the early 1950s, he moved to New York and worked mainly in
+  television and on Broadway, including She Loves Me (1963-64). On The Twilight Zone he played Ernst Ganz in
+  Rod Serling's "He's Alive", directed by Stuart Rosenberg and aired on 24 January 1963, in which a young neo-
+  Nazi street speaker, Peter Vollmer, is coached by a shadowy mentor. He played Professor Gustav Lindt in
+  Hitchcock's Torn Curtain (1966) and died in New York City in September 1967.
+timeline:
+- date: "1900-03-06"
+  text: "Born in Vienna"
+- date: "1919"
+  text: "Begins his stage career at the Volkstheater, Vienna"
+- date: "1938"
+  text: "Flees Austria after the Anschluss"
+- date: "1940"
+  text: "Moves to the United States"
+- date: "1946"
+  text: "Plays Moses Yoelson in The Jolson Story"
+- date: "1963-01-24"
+  text: "Plays Ernst Ganz in \"He's Alive\" (The Twilight Zone)"
+- date: "1966"
+  text: "Plays Professor Gustav Lindt in Torn Curtain"
+- date: "1967-09"
+  text: "Dies in New York City"
 sources:
 - title: Ludwig Donath - Wikipedia
   url: https://en.wikipedia.org/wiki/Ludwig_Donath
@@ -32,7 +55,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

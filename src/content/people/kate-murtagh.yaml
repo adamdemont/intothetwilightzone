@@ -1,8 +1,6 @@
 name: Kate Murtagh
 born: '1920-10-29'
 died: '2017-09-10'
-born_place: "Los Angeles, California"
-died_place: "Woodland Hills, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,42 @@ tz_credits:
   work: Mr. Garrity and the Graves
   role: actor (as Zelda Gooberman)
   ref: 1959/mr-garrity-and-the-graves
-bio: >-
-  Kate Murtagh played Zelda Gooberman, the unlamented dead wife whose possible return is the town's running joke,
-  in "Mr. Garrity and the Graves" (1964). She was a character actress in film and television for several decades.
-  She is also widely recognised as the waitress holding a tray of orange juice on the cover of Supertramp's album
-  Breakfast in America (1979).
 relevance: core
 ids:
   wikidata: Q1735700
   imdb: nm0615421
+born_place: "Los Angeles, California"
+died_place: "Woodland Hills, California"
+bio: >-
+  Kate Murtagh, born in Los Angeles in 1920, was a singer, comedian, cartoonist and character actress. In 1934
+  she began singing on local radio with her sisters Jean and Onriett in a vocal trio coached by their parents;
+  by 1935 they were on RKO's vaudeville circuit, they appeared in the film Freshman Year (1938), toured with
+  Hellzapoppin in 1940-41 and reached Broadway in the 1944 revue Take a Bow. After the trio disbanded around
+  the end of 1946 she worked as a solo comedy and singing act, played Melissa Tatum in Broadway's Texas, Li'l
+  Darlin' (1949), and in 1955 launched a syndicated one-panel comic, Annie and Fannie. Her screen work, from
+  1951 to 1999, included Breakfast at Tiffany's (1961), Farewell, My Lovely (1975) and Doctor Detroit (1983).
+  On The Twilight Zone she played Zelda Gooberman in Rod Serling's "Mr. Garrity and the Graves", directed by
+  Ted Post and aired on 8 May 1964, in which a stranger arrives in an Arizona frontier town in 1890 announcing
+  that he can raise the dead. In 1979 she posed as Libby, the waitress holding orange juice and a menu, on the
+  cover of Supertramp's Breakfast in America. She died in Woodland Hills, California, on 10 September 2017,
+  aged 96.
+timeline:
+- date: "1920-10-29"
+  text: "Born in Los Angeles, California"
+- date: "1934"
+  text: "Begins singing on radio with her sisters"
+- date: "1944"
+  text: "On Broadway with her sisters in Take a Bow"
+- date: "1955"
+  text: "Her comic Annie and Fannie is syndicated"
+- date: "1964-05-08"
+  text: "Plays Zelda Gooberman in \"Mr. Garrity and the Graves\" (The Twilight Zone)"
+- date: "1979"
+  text: "Appears on the cover of Supertramp's Breakfast in America"
+- date: "1999"
+  text: "Retires from acting"
+- date: "2017-09-10"
+  text: "Dies in Woodland Hills, California, aged 96"
 sources:
 - title: Kate Murtagh - Wikipedia
   url: https://en.wikipedia.org/wiki/Kate_Murtagh
@@ -31,7 +56,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

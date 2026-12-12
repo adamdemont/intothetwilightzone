@@ -1,8 +1,6 @@
 name: Howard Smith
 born: '1893-08-12'
 died: '1968-01-10'
-born_place: "Attleboro, Massachusetts"
-died_place: "Hollywood, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,37 @@ tz_credits:
   work: A Stop at Willoughby
   role: actor (as Oliver Misrell)
   ref: 1959/a-stop-at-willoughby
-bio: >-
-  Howard Smith played Oliver Misrell, the bellowing advertising boss whose "push, push, push" drives Gart Williams
-  to dream of Willoughby, in "A Stop at Willoughby" (1960). A veteran stage actor, he created the role of Charley,
-  Willy Loman's neighbour, in the original 1949 Broadway production of Death of a Salesman. On television he was
-  a regular on Hazel as Harvey Griffin, and he played many blustering executives and officials in film and TV.
 relevance: core
 ids:
   wikidata: Q3162845
   imdb: nm0808473
+born_place: "Attleboro, Massachusetts"
+died_place: "Hollywood, California"
+bio: >-
+  Howard Smith, born in Attleboro, Massachusetts, in 1893, was a stage and screen character actor known for
+  gruff, overbearing authority figures. His film debut was Young America (1918). On Broadway his credits
+  included Solitaire, Decision and Dear Ruth, and he created the role of Charley in the original production of
+  Death of a Salesman, recreating it in the 1951 film. His other films include Kiss of Death (1947), Call
+  Northside 777 (1948), A Face in the Crowd (1957), as J.B. Jeffries, and No Time for Sergeants (1958), as
+  Major General Eugene Bush. On The Twilight Zone he played the overbearing boss Oliver Misrell in Rod
+  Serling's "A Stop at Willoughby", directed by Robert Parrish and aired on 6 May 1960: Gart Williams, an
+  exhausted Madison Avenue executive, dozes off on his commuter train and wakes to find it pulled into
+  Willoughby, a sunny village of 1888 where life moves at a gentle pace. From 1961 to 1965 he played Harvey
+  Griffin, George Baxter's gruff client, on Hazel. His final film was The Hardy Boys: The Mystery of the
+  Chinese Junk (1967). He died in Hollywood on 10 January 1968, following a heart attack.
+timeline:
+- date: "1893-08-12"
+  text: "Born in Attleboro, Massachusetts"
+- date: "1918"
+  text: "Film debut in Young America"
+- date: "1951"
+  text: "Plays Charley again in the film of Death of a Salesman"
+- date: "1960-05-06"
+  text: "Plays Oliver Misrell in \"A Stop at Willoughby\" (The Twilight Zone)"
+- date: "1961"
+  text: "Begins playing Harvey Griffin on Hazel (to 1965)"
+- date: "1968-01-10"
+  text: "Dies in Hollywood, California"
 sources:
 - title: Howard Smith (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Howard_Smith_(actor)
@@ -31,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

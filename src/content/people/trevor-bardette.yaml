@@ -1,7 +1,6 @@
 name: Trevor Bardette
 born: '1902-11-19'
 died: '1977-11-28'
-born_place: "Nashville, Arkansas"
 died_place: "Los Angeles, California"
 roles:
 - actor
@@ -10,15 +9,38 @@ tz_credits:
   work: One More Pallbearer
   role: actor (as Colonel Hawthorne)
   ref: 1959/one-more-pallbearer
-bio: >-
-  Trevor Bardette played Colonel Hawthorne, the retired army officer who once court-martialled Joseph Wiseman's
-  Paul Radin and who refuses his bargain for a place in a fallout shelter, in "One More Pallbearer" (1962). A prolific
-  character actor in westerns from the 1930s onward, he is best remembered as the outlaw patriarch Old Man Clanton
-  on The Life and Legend of Wyatt Earp.
 relevance: core
 ids:
   wikidata: Q2412911
   imdb: nm0054253
+born_place: "Nashville, Arkansas"
+bio: >-
+  Trevor Bardette, born Terva Gaston Hubbard in Nashville, Arkansas, in 1902, was a character actor who worked
+  in films and television for more than three decades, many of them in westerns. He acted with the dramatic
+  club at Oregon State University and gave up a planned career in mechanical engineering for film work in
+  1936. His first role was Col. Gonzales in the Hopalong Cassidy feature Borderland (1937), and his films
+  include Dick Tracy (1945), as Professor Linwood J. Starling, and The Big Sleep (1946). On television he
+  played the title character in the Adventures of Superman episode "The Human Bomb" (1951), and from 1959 to
+  1961 he played Old Man Clanton in 21 episodes of The Life and Legend of Wyatt Earp. On The Twilight Zone he
+  played Colonel Hawthorne in Rod Serling's "One More Pallbearer", directed by Lamont Johnson and aired on 12
+  January 1962: a wealthy, bitter man invites three people who once humiliated him into his luxurious bomb
+  shelter beneath a skyscraper and offers them safety from a coming nuclear attack, if they apologize. His
+  last film was Mackenna's Gold (1969). He died on 28 November 1977, aged 75.
+timeline:
+- date: "1902-11-19"
+  text: "Born Terva Gaston Hubbard in Nashville, Arkansas"
+- date: "1936"
+  text: "Begins working in film"
+- date: "1937"
+  text: "First role, Col. Gonzales in Borderland"
+- date: "1959"
+  text: "Begins playing Old Man Clanton on The Life and Legend of Wyatt Earp (to 1961)"
+- date: "1962-01-12"
+  text: "Plays Colonel Hawthorne in \"One More Pallbearer\" (The Twilight Zone)"
+- date: "1969"
+  text: "Last film, Mackenna's Gold"
+- date: "1977-11-28"
+  text: "Dies, aged 75"
 sources:
 - title: Trevor Bardette - Wikipedia
   url: https://en.wikipedia.org/wiki/Trevor_Bardette
@@ -31,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

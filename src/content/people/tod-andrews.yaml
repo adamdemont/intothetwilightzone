@@ -8,17 +8,34 @@ tz_credits:
   ref: 1959/the-bewitchin-pool
 born: '1914-11-10'
 died: '1972-11-07'
-born_place: "New York City, New York"
-died_place: "Beverly Hills, California"
-bio: >-
-  Tod Andrews played Gil Sharewood, the quarrelling father too wrapped up in his marriage to notice his children,
-  in "The Bewitchin' Pool" (1964), the last episode of the original series to air. Early in his career he acted
-  as Michael Ames. On stage he played the title role in Mister Roberts after Henry Fonda, and on television he starred
-  as the Confederate raider John Singleton Mosby in The Gray Ghost (1957-58).
 relevance: core
 ids:
   wikidata: Q7812065
   imdb: nm0028878
+born_place: "El Paso, Texas"
+died_place: "Los Angeles, California"
+bio: >-
+  Tod Andrews, born Theodore Edwin Anderson in El Paso, Texas, in 1914, was a stage, film and television
+  actor. He began his career as Michael Ames at the Pasadena Playhouse and often used that name for his film
+  work with Warner Bros. and on Broadway. In 1950, when Henry Fonda left the title role of Mister Roberts,
+  Joshua Logan gave the part to Andrews for the touring production. On television he starred as Maj. John
+  Mosby, the Confederate raider known as the Gray Ghost, in the syndicated Civil War series The Gray Ghost
+  (1957-1958). On The Twilight Zone he played Gil Sharewood in Earl Hamner Jr.'s "The Bewitchin' Pool",
+  directed by Joseph M. Newman and aired on 19 June 1964, the last original broadcast of the series: Sport and
+  Jeb, children of wealthy parents locked in a bitter divorce, find that their backyard swimming pool leads to
+  a secret rural haven run by kindly Aunt T, where children are loved. He died of a heart attack in Los
+  Angeles on 7 November 1972, two days before his 58th birthday.
+timeline:
+- date: "1914"
+  text: "Born Theodore Edwin Anderson in El Paso, Texas"
+- date: "1950"
+  text: "Takes over the title role of Mister Roberts on tour from Henry Fonda"
+- date: "1957"
+  text: "Stars as John Mosby in The Gray Ghost (to 1958)"
+- date: "1964-06-19"
+  text: "Plays Gil Sharewood in \"The Bewitchin' Pool\", the original series' last broadcast episode"
+- date: "1972-11-07"
+  text: "Dies in Los Angeles"
 sources:
 - title: Tod Andrews - Wikipedia
   url: https://en.wikipedia.org/wiki/Tod_Andrews
@@ -31,7 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

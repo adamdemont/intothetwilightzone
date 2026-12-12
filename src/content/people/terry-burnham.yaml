@@ -1,8 +1,6 @@
 name: Terry Burnham
 born: '1949-08-08'
 died: '2013-10-07'
-born_place: "Los Angeles, California"
-died_place: "Long Beach, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,37 @@ tz_credits:
   work: Nightmare as a Child
   role: actor (as Markie)
   ref: 1959/nightmare-as-a-child
-bio: >-
-  Terry Burnham was the child actress who played Markie, the solemn little girl who turns out to be Helen Foley's
-  own childhood self, opposite Janice Rule in "Nightmare as a Child" (1960). The year before, she had played the
-  young Sarah Jane in Douglas Sirk's Imitation of Life (1959). She worked as a child performer in films and television
-  guest roles around the turn of the 1960s.
 relevance: core
 ids:
   wikidata: Q18613228
   imdb: nm0122519
+born_place: "Los Angeles, California"
+died_place: "Long Beach, California"
+bio: >-
+  Terry Burnham, born in Los Angeles in 1949, was a child actress who worked in television and film from 1955
+  until she retired in 1971. She made her television debut at six, on 22 December 1955, in the Climax! episode
+  "The Day They Gave the Babies Away", alongside Brandon deWilde. In 1957 she appeared in the M Squad episode
+  "Let There Be Light", starring Lee Marvin, and in 1958 in "The Magic Fishbone" on Shirley Temple's
+  Storybook. Her first major national attention came in 1959, when she played Susie, the young daughter of
+  Lana Turner's character, in Imitation of Life; Sandra Dee played the character as a teenager. On The
+  Twilight Zone she played Markie in Rod Serling's "Nightmare as a Child", directed by Alvin Ganzer and aired
+  on 29 April 1960: schoolteacher Helen Foley, played by Janice Rule, finds a serious little girl waiting in
+  her apartment building who seems to know her strangely well, and the same day a man from her past appears,
+  stirring a memory she has long buried. Through the 1960s she worked on series including Wagon Train, Leave
+  It to Beaver and Family Affair. She died in Long Beach, California, on 7 October 2013, aged 64.
+timeline:
+- date: "1949-08-08"
+  text: "Born in Los Angeles, California"
+- date: "1955-12-22"
+  text: "Television debut in Climax!"
+- date: "1959"
+  text: "Plays Susie in Imitation of Life"
+- date: "1960-04-29"
+  text: "Plays Markie in \"Nightmare as a Child\" (The Twilight Zone)"
+- date: "1971"
+  text: "Retires from acting"
+- date: "2013-10-07"
+  text: "Dies in Long Beach, California, aged 64"
 sources:
 - title: Terry Burnham - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_Burnham
@@ -31,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

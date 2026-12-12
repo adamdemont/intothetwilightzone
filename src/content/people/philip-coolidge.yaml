@@ -1,8 +1,6 @@
 name: Philip Coolidge
 born: '1908-08-05'
 died: '1967-05-23'
-born_place: "Concord, Massachusetts"
-died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,42 @@ tz_credits:
   work: A Piano in the House
   role: actor (as Throckmorton)
   ref: 1959/a-piano-in-the-house
-bio: >-
-  Philip Coolidge played Throckmorton, the curiosity-shop owner who sells Barry Morse's cruel critic a player piano
-  that reveals people's true natures, in "A Piano in the House" (1962). His long, thin face made him a familiar
-  character actor in the 1950s and 1960s. He played the theatre owner Ollie Higgins in William Castle's The Tingler
-  (1959) and a doctor in Hitchcock's North by Northwest (1959).
 relevance: core
 ids:
   wikidata: Q16005786
   imdb: nm0177642
+born_place: "Concord, Massachusetts"
+died_place: "Los Angeles, California"
+bio: >-
+  Philip Coolidge, born in Concord, Massachusetts, in 1908, was a stage and screen character actor. He made
+  his stage debut in 1930 with the Peabody Repertory Company in Boston, playing four roles in Romeo and
+  Juliet, and in 1938 he played the church organist Simon Stimson in the original Broadway production of Our
+  Town. His later Broadway work included Jacobowsky and the Colonel, Darkness at Noon (1951), The Crucible,
+  Kismet, Rhinoceros, and Voltemand in John Gielgud's Hamlet with Richard Burton; by the late 1940s he was
+  also directing. His first film role, uncredited, was in Boomerang (1947). In 1959 he played Ollie Higgins in
+  The Tingler, Dr. Cross in North by Northwest and Wilbur Peterson in It Happened to Jane, and in 1960 Mayor
+  Jason Carter in Inherit the Wind. On The Twilight Zone he played the shopkeeper Throckmorton in Earl Hamner
+  Jr.'s "A Piano in the House", directed by David Greene and aired on 16 February 1962, selling a cruel
+  theater critic an old player piano whose tunes make anyone who hears them reveal their true nature. He
+  played the butler Chester Cooper in 22 episodes of The Farmer's Daughter (1963-1964) and died in Los Angeles
+  on 23 May 1967, aged 58.
+timeline:
+- date: "1908-08-05"
+  text: "Born in Concord, Massachusetts"
+- date: "1930"
+  text: "Stage debut with the Peabody Repertory Company, Boston"
+- date: "1938"
+  text: "Plays Simon Stimson in the original Our Town on Broadway"
+- date: "1947"
+  text: "First film role, in Boomerang"
+- date: "1959"
+  text: "The Tingler and North by Northwest"
+- date: "1962-02-16"
+  text: "Plays Throckmorton in \"A Piano in the House\" (The Twilight Zone)"
+- date: "1963"
+  text: "Begins playing Chester Cooper on The Farmer's Daughter"
+- date: "1967-05-23"
+  text: "Dies in Los Angeles, aged 58"
 sources:
 - title: Philip Coolidge - Wikipedia
   url: https://en.wikipedia.org/wiki/Philip_Coolidge
@@ -31,7 +56,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

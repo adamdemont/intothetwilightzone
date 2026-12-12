@@ -8,16 +8,34 @@ tz_credits:
   ref: 1959/the-7th-is-made-up-of-phantoms
 born: '1942-01-17'
 died: '2025-08-28'
-born_place: "Fayetteville, North Carolina"
-bio: >-
-  Randy Boone played Pvt. Michael McClusky, the youngest and most frightened member of a modern tank crew that rides
-  into Custer's last battle, in "The 7th Is Made Up of Phantoms" (1963). A singer and guitarist from North Carolina,
-  he got his start on the series It's a Man's World (1962). He then played the ranch hand Randy Benton on The Virginian
-  and was a regular on Cimarron Strip.
 relevance: core
 ids:
   wikidata: Q7292097
   imdb: nm0095522
+born_place: "Fayetteville, North Carolina"
+bio: >-
+  Randy Boone, born in Fayetteville, North Carolina, in 1942, was an actor and folk singer who played guitar-
+  playing young men in 1960s television. He was performing as a folk singer in a bar when he was cast as Vern
+  Hodges, a guitarist from North Carolina, in It's a Man's World (1962-1963). On The Twilight Zone he played
+  Pvt. Michael McClusky in Rod Serling's "The 7th Is Made Up of Phantoms", directed by Alan Crosland Jr. and
+  aired on 6 December 1963, the tenth episode of the fifth season: three National Guardsmen on tank maneuvers
+  near the Little Bighorn battlefield in 1964 begin hearing war cries and finding relics, and seem to be
+  slipping back toward the day of Custer's last stand. From 1964 to 1966 he played Randy Benton, a young ranch
+  hand who played guitar and sang, on The Virginian, and in 1966 he played a country singer in the film
+  Country Boy. He died on 28 August 2025, aged 83.
+timeline:
+- date: "1942-01-17"
+  text: "Born in Fayetteville, North Carolina"
+- date: "1962"
+  text: "Plays Vern Hodges in It's a Man's World"
+- date: "1963-12-06"
+  text: "Plays Pvt. Michael McClusky in \"The 7th Is Made Up of Phantoms\" (The Twilight Zone)"
+- date: "1964"
+  text: "Joins The Virginian as Randy Benton (to 1966)"
+- date: "1966"
+  text: "Plays a country singer in Country Boy"
+- date: "2025-08-28"
+  text: "Dies, aged 83"
 sources:
 - title: Randy Boone - Wikipedia
   url: https://en.wikipedia.org/wiki/Randy_Boone
@@ -30,7 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

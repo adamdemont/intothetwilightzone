@@ -11,16 +11,39 @@ tz_credits:
   role: director
   ref: films/the-twilight-zone-rod-serlings-lost-classics
 born: '1935-02-07'
-born_place: "Irvington, New Jersey"
-bio: >-
-  Television film director Robert Markowitz directed Twilight Zone: Rod Serling's Lost Classics, the 1994
-  CBS movie that brought two unproduced Serling stories to the screen: The Theatre, expanded by Richard
-  Matheson from a Serling outline, and Where the Dead Are, a complete script Serling had written in 1968.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Robert_Markowitz
 ids:
   wikidata: Q7347357
   imdb: nm0548740
+born_place: "Irvington, New Jersey"
+bio: >-
+  Robert Markowitz is an American film and television director, born in Irvington, New Jersey, in 1935, who
+  worked from 1976 to 2006, mostly in television films. He began with episodes of Serpico (1976) and
+  Delvecchio (1976-1977) and the ABC film The Storyteller (1977), and later directed an episode of Amazing
+  Stories (1986). His television films include A Dangerous Life (1988), Decoration Day (1990), Because Mommy
+  Works (1994), HBO's The Tuskegee Airmen (1995), TNT's David (1997), The Great Gatsby (2000), The Pilot's
+  Wife (2002) and Word of Honor (2003); his last credit was TNT's Avenger (2006), starring Sam Elliott and
+  Timothy Hutton. In 1994 he directed both halves of Twilight Zone: Rod Serling's Lost Classics, the CBS film
+  built from material Serling left behind and aired on 19 May 1994, with James Earl Jones as host. In "The
+  Theatre", which Richard Matheson expanded from a Serling outline, a moviegoer sees her own life on the
+  screen; in "Where the Dead Are", Serling's own 1968 script, Patrick Bergin plays a Civil War surgeon sent to
+  an isolated island where something is wrong, opposite Jack Palance.
+timeline:
+- date: "1935-02-07"
+  text: "Born in Irvington, New Jersey"
+- date: "1976"
+  text: "Directs episodes of Serpico and Delvecchio"
+- date: "1986"
+  text: "Directs an episode of Amazing Stories"
+- date: "1994-05-19"
+  text: "Twilight Zone: Rod Serling's Lost Classics, which he directed, airs on CBS"
+- date: "1995"
+  text: "Directs The Tuskegee Airmen for HBO"
+- date: "2000"
+  text: "Directs The Great Gatsby"
+- date: "2006"
+  text: "Avenger, his last directing credit"
 sources:
 - title: 'Twilight Zone: Rod Serling''s Lost Classics - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_Rod_Serling%27s_Lost_Classics
@@ -30,4 +53,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q7347357
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
