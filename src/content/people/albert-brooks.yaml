@@ -9,11 +9,43 @@ tz_credits:
   role: The Driver (Prologue)
   ref: films/twilight-zone-the-movie
 born: '1947-07-22'
+born_place: "Beverly Hills, California"
 bio: >-
-  Albert Brooks is a comedian, writer-director and actor known for Lost in America, Defending Your Life
-  and an Oscar-nominated turn in Broadcast News, as well as voicing Marlin in Finding Nemo. He plays the
-  nervous driver in the film's prologue, singing TV theme songs on a dark highway with Dan Aykroyd.
+  Albert Brooks was born Albert Lawrence Einstein in Beverly Hills, California, and performed as Albert
+  Brooks. His short The Famous Comedians School aired on PBS in 1972, and in 1975 he directed six short films
+  for the first season of Saturday Night Live. His first mainstream film role was in Martin Scorsese's Taxi
+  Driver (1976), and he went on to write, direct and star in Real Life (1979), Modern Romance (1981), Lost in
+  America (1985), Defending Your Life (1991) and Mother (1996). He was nominated for the Academy Award for
+  Best Supporting Actor for Broadcast News (1987), voiced Marlin in Finding Nemo (2003) and guest voices on
+  The Simpsons, and played the gangster Bernie Rose in Drive (2011). His first novel, 2030, was published in
+  2011. In Twilight Zone: The Movie (1983) he played the driver in the prologue, opposite Dan Aykroyd as his
+  passenger on a late-night drive.
+timeline:
+- date: "1972"
+  text: "The Famous Comedians School on PBS"
+- date: "1975"
+  text: "Short films for Saturday Night Live"
+- date: "1976"
+  text: "Taxi Driver"
+- date: "1979"
+  text: "Real Life"
+- date: "1983"
+  text: "Twilight Zone: The Movie"
+- date: "1985"
+  text: "Lost in America"
+- date: "1987"
+  text: "Broadcast News; Academy Award nomination"
+- date: "1991"
+  text: "Defending Your Life"
+- date: "2003"
+  text: "Finding Nemo, voicing Marlin"
+- date: "2011"
+  text: "Drive; novel 2030"
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
-last_verified: '2026-11-19'
+- title: "Albert Brooks"
+  url: https://en.wikipedia.org/wiki/Albert_Brooks
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Film details from our film record."
+last_verified: '2026-12-11'

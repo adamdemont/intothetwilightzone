@@ -19,14 +19,44 @@ tz_credits:
   work: The Silence
   role: voice cast
 born: '1955-02-15'
+born_place: "Waterloo, New York"
 bio: >-
-  Christopher McDonald is a familiar screen heavy, remembered as Shooter McGavin in Happy Gilmore and
-  later as Marty Kaan on Hacks, which brought him an Emmy. He played a crooked boss in "Mr. Motivation"
-  in the 2002 series and voiced lead roles in four Twilight Zone radio dramas, starting with "The Night
-  of the Meek."
+  Christopher McDonald was born in Waterloo, New York, and earned his degree at Hobart College in Geneva, New
+  York, where he played football and soccer. He played Goose McKenzie in Grease 2 (1982), Darryl Dickinson in
+  Thelma & Louise (1991), the game-show host Jack Barry in Quiz Show (1994), Shooter McGavin in Happy Gilmore
+  (1996), a role he repeated in the 2025 sequel, and Tappy Tibbons in Requiem for a Dream (2000). Since 2021
+  he has played the Las Vegas casino owner Marty Ghilain on Hacks, which brought him a 2022 Primetime Emmy
+  nomination. On the 2002 Twilight Zone he played Rick in "Mr. Motivation" (2002), the story of a meek office
+  worker whose talking self-help doll coaches him to stand up to his overbearing boss. In the radio dramas he
+  voiced leads in four Rod Serling adaptations, according to our radio records: Henry Corwin in "The Night of
+  the Meek", Jared Garrity in "Mr. Garrity and the Graves", Rance McGrew in "Showdown with Rance McGrew" and
+  Archie Taylor in "The Silence".
+timeline:
+- date: "1982"
+  text: "Grease 2"
+- date: "1991"
+  text: "Thelma & Louise"
+- date: "1994"
+  text: "Quiz Show, as Jack Barry"
+- date: "1996"
+  text: "Happy Gilmore, as Shooter McGavin"
+- date: "2000"
+  text: "Requiem for a Dream"
+- date: "2002-11-20"
+  text: "\"Mr. Motivation\" airs"
+- date: "2021"
+  text: "Hacks begins, as Marty Ghilain"
+- date: "2022"
+  text: "Primetime Emmy nomination for Hacks"
+- date: "2025"
+  text: "Happy Gilmore 2"
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Christopher McDonald"
+  url: https://en.wikipedia.org/wiki/Christopher_McDonald
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Episode and radio roles from our records."
+last_verified: '2026-12-11'

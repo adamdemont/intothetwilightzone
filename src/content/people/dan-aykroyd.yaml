@@ -8,11 +8,41 @@ tz_credits:
   role: The Passenger (Prologue / Epilogue)
   ref: films/twilight-zone-the-movie
 born: '1952-07-01'
+born_place: "Ottawa, Ontario"
 bio: >-
-  Dan Aykroyd was an original Saturday Night Live cast member who co-created The Blues Brothers and co-wrote
-  and starred in Ghostbusters. He opens and closes Twilight Zone: The Movie as the passenger who asks
-  the driver, 'Do you want to see something really scary?'
+  Dan Aykroyd was born in Ottawa, Ontario, and studied criminology and sociology at Carleton University before
+  leaving to perform; in 1973 he was a member of The Second City in Toronto and Chicago. He was an original
+  cast member of Saturday Night Live from 1975 to 1979, winning a 1977 Emmy for writing on the show. He co-
+  wrote The Blues Brothers (1980), playing Elwood Blues, played Louis Winthorpe III in Trading Places (1983),
+  and co-wrote Ghostbusters (1984), playing Ray Stantz. He was nominated for the Academy Award for Best
+  Supporting Actor for Driving Miss Daisy (1989), and he co-founded the House of Blues in 1992. In Twilight
+  Zone: The Movie (1983) he opened the film as the passenger in the prologue, riding with Albert Brooks's
+  driver on a late-night drive, and returned at the end of the fourth segment, "Nightmare at 20,000 Feet", as
+  an ambulance driver.
+timeline:
+- date: "1952-07-01"
+  text: "Born in Ottawa, Ontario"
+- date: "1973"
+  text: "The Second City"
+- date: "1975"
+  text: "Saturday Night Live begins (to 1979)"
+- date: "1977"
+  text: "Emmy for writing on Saturday Night Live"
+- date: "1980"
+  text: "The Blues Brothers"
+- date: "1983"
+  text: "Trading Places; Twilight Zone: The Movie"
+- date: "1984"
+  text: "Ghostbusters"
+- date: "1989"
+  text: "Driving Miss Daisy; Academy Award nomination"
+- date: "1992"
+  text: "Co-founds the House of Blues"
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
-last_verified: '2026-11-19'
+- title: "Dan Aykroyd"
+  url: https://en.wikipedia.org/wiki/Dan_Aykroyd
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Film details from our film record."
+last_verified: '2026-12-11'

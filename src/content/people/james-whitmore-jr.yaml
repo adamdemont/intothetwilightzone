@@ -13,15 +13,28 @@ tz_credits:
   work: The Girl I Married
   role: Ira
   ref: 1985/the-girl-i-married
-bio: >-
-  James Whitmore Jr. played state trooper Dennis Wells in "Nightcrawlers" (1985), William Friedkin's segment of
-  the revival, and the lawyer Ira in the 1987 segment "The Girl I Married." The son of actor James Whitmore, he
-  acted in Baa Baa Black Sheep and other series before becoming a prolific television director on shows including
-  Quantum Leap, The X-Files and NCIS.
 relevance: core
 ids:
   wikidata: Q3161487
   imdb: nm0926215
+bio: >-
+  James Whitmore Jr. was born in Manhattan, the son of the actor James Whitmore. He played Captain Jim
+  Gutterman in Baa Baa Black Sheep (1976 to 1977) and Freddie Beamer in The Rockford Files (1977 to 1979), and
+  from the 1980s became a prolific television director, with episodes of Quantum Leap, JAG, NCIS, NCIS: Los
+  Angeles, Angel and Bones among his credits. On the 1985 Twilight Zone he acted in two episodes: as Sheriff
+  Dennis Wells in William Friedkin's "Nightcrawlers" (1985), written by Philip DeGuere, in which a jittery
+  Vietnam veteran warns the people in a roadside diner that something born of his war has followed him, and as
+  Ira Richman in "The Girl I Married" (1987), about a lawyer and his wife who each miss the idealistic people
+  they once were.
+timeline:
+- date: "1976"
+  text: "Baa Baa Black Sheep (to 1977)"
+- date: "1977"
+  text: "The Rockford Files (to 1979), as Freddie Beamer"
+- date: "1985-10-18"
+  text: "\"Nightcrawlers\" airs, with Whitmore as Sheriff Dennis Wells"
+- date: "1987-07-17"
+  text: "\"The Girl I Married\" airs, with Whitmore as Ira Richman"
 sources:
 - title: Nightcrawlers (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Nightcrawlers_(The_Twilight_Zone)
@@ -34,7 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

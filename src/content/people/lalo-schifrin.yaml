@@ -1,6 +1,4 @@
 name: Lalo Schifrin
-bio: >-
-  Argentine composer (Mission: Impossible, Bullitt); music from the pilot Dark Intruder was reworked for Night Gallery.
 roles:
 - composer
 tz_credits:
@@ -8,9 +6,44 @@ tz_credits:
   work: The Ghost of Sorworth Place and others (adapted from Dark Intruder)
 relevance: related
 research_confidence: medium
+born: "1932-06-21"
+died: "2025-06-26"
+born_place: "Buenos Aires, Argentina"
+died_place: "Los Angeles, California"
+bio: >-
+  Lalo Schifrin was an Argentine composer, pianist and arranger, born in Buenos Aires in 1932. At 20 he won a
+  scholarship to the Conservatoire de Paris, where from 1952 he studied with Olivier Messiaen and Charles
+  Koechlin. He met Dizzy Gillespie in 1956, wrote Gillespiana for him, and in 1960 joined Gillespie's quintet
+  in New York as pianist and arranger. For television he wrote the Mission: Impossible theme (1966), in an
+  unusual 5/4 meter. His film scores include Cool Hand Luke (1967), Bullitt (1968), Dirty Harry (1971), the
+  start of a long collaboration with Clint Eastwood, Enter the Dragon (1973), whose soundtrack went gold, and
+  the Rush Hour films (1998-2007). He earned six Oscar nominations and several Grammy Awards, and later
+  received an honorary Academy Award. His tie to The Twilight Zone's world runs through Night Gallery:
+  according to NightGallery.net and a study of the series' composers, music he wrote for the pilot Dark
+  Intruder was reworked for Night Gallery, heard in segments such as "The Ghost of Sorworth Place". He died in
+  Los Angeles on 26 June 2025, aged 93.
+timeline:
+- date: "1932-06-21"
+  text: "Born in Buenos Aires, Argentina"
+- date: "1952"
+  text: "Begins studies at the Conservatoire de Paris"
+- date: "1960"
+  text: "Joins Dizzy Gillespie's quintet as pianist and arranger"
+- date: "1966"
+  text: "Mission: Impossible theme"
+- date: "1968"
+  text: "Scores Bullitt"
+- date: "1973"
+  text: "Scores Enter the Dragon"
+- date: "2025-06-26"
+  text: "Dies in Los Angeles, aged 93"
 sources:
 - title: NightGallery.net – Music
   url: https://nightgallery.net/music
 - title: Socialist Jazz – The soundtrack composers in Night Gallery
   url: https://socialistjazz.blogspot.com/2016/05/the-soundtrack-composers-in-night.html
-last_verified: '2026-11-20'
+- title: "Lalo Schifrin"
+  url: https://en.wikipedia.org/wiki/Lalo_Schifrin
+  publisher: "Wikipedia"
+  note: "Birth, training, career, awards, death. The article gives the honorary Oscar as 2018 in one place and 2019 in another, so no year is given here"
+last_verified: '2026-12-11'

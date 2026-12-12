@@ -9,11 +9,38 @@ tz_credits:
   work: The Time of Your Life
   role: voice cast
 born: '1944-05-05'
+born_place: "Salisbury, Wiltshire, England"
 bio: >-
-  Welsh actor John Rhys-Davies played Sallah in the Indiana Jones films and Gimli in The Lord of the Rings,
-  and starred on Sliders. He voiced the leads in the radio adaptations of "Once Upon a Time" and "The
-  Time of Your Life."
+  John Rhys-Davies was born in Salisbury, Wiltshire, to Welsh parents, and spent his childhood in Tanganyika,
+  now Tanzania, before his family moved to Ammanford, Wales. He went to Truro School in Cornwall and was among
+  the first 105 students at the University of East Anglia, then taught at a school in Norfolk before training
+  at RADA in London. He played Macro in I, Claudius (1976) and Vasco Rodrigues in the miniseries Shōgun (1980)
+  before playing Sallah in Raiders of the Lost Ark (1981), a role he took up again in Indiana Jones and the
+  Dial of Destiny (2023). He played General Pushkin in the Bond film The Living Daylights (1987) and Professor
+  Maximillian Arturo on Sliders (1995 to 1997), and in The Lord of the Rings (2001 to 2003) he played Gimli
+  and voiced Treebeard. In The Twilight Zone radio dramas he voiced roles in two stories, according to our
+  radio records: Woodrow Mulligan in Richard Matheson's "Once Upon a Time", the role Buster Keaton played on
+  television, and Hal Scratchman in "The Time of Your Life".
+timeline:
+- date: "1976"
+  text: "I, Claudius"
+- date: "1980"
+  text: "Shōgun"
+- date: "1981"
+  text: "Raiders of the Lost Ark, as Sallah"
+- date: "1987"
+  text: "The Living Daylights"
+- date: "1995"
+  text: "Sliders (to 1997)"
+- date: "2001"
+  text: "The Lord of the Rings begins (to 2003), as Gimli"
+- date: "2023"
+  text: "Indiana Jones and the Dial of Destiny"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "John Rhys-Davies"
+  url: https://en.wikipedia.org/wiki/John_Rhys-Davies
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Radio roles from our radio records."
+last_verified: '2026-12-11'

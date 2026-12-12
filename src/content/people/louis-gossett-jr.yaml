@@ -15,15 +15,44 @@ born_place: "Brooklyn, New York"
 died_place: "Santa Monica, California"
 aka:
 - Lou Gossett Jr.
-bio: >-
-  Louis Gossett Jr., also credited as Lou Gossett Jr., won an Emmy for Roots (1977) and became the first Black man
-  to win the Academy Award for Best Supporting Actor, as the drill sergeant in An Officer and a Gentleman (1982). He
-  also starred in Enemy Mine and the Iron Eagle films. He voiced the leads in the radio dramas "Probe 7, Over and
-  Out" and "Steel."
 relevance: related
 ids:
   wikidata: Q329719
   imdb: nm0001283
+bio: >-
+  Louis Gossett Jr. was born in Coney Island, Brooklyn. He made his Broadway debut at 17 in Take a Giant Step
+  (1953), which won him the Donaldson Award for best newcomer, and attended New York University. He played
+  George Murchison in A Raisin in the Sun on Broadway (1959) and in the 1961 film. As Fiddler in Roots (1977)
+  he won an Emmy, and as Gunnery Sergeant Emil Foley in An Officer and a Gentleman (1982) he won the Academy
+  Award for Best Supporting Actor, the first Black American actor to win in that category. His later work
+  included Enemy Mine (1985), the Iron Eagle films as Colonel Chappy Sinclair (1986 to 1995) and Watchmen
+  (2019), which brought another Emmy nomination. He founded the Eracism Foundation and wrote the memoir An
+  Actor and a Gentleman (2010). In The Twilight Zone radio dramas he voiced the leads in two adaptations of
+  original-series episodes: Colonel Adam Cook in "Probe 7, Over and Out" and Tim "Steel" Kelly in Richard
+  Matheson's "Steel". He died in Santa Monica, California, in March 2024, aged 87.
+timeline:
+- date: "1936-05-27"
+  text: "Born in Coney Island, Brooklyn"
+- date: "1953"
+  text: "Take a Giant Step, his Broadway debut"
+- date: "1959"
+  text: "A Raisin in the Sun on Broadway"
+- date: "1961"
+  text: "A Raisin in the Sun, the film"
+- date: "1977"
+  text: "Roots; Emmy Award"
+- date: "1982"
+  text: "An Officer and a Gentleman; Academy Award"
+- date: "1985"
+  text: "Enemy Mine"
+- date: "1986"
+  text: "Iron Eagle"
+- date: "2010"
+  text: "Memoir An Actor and a Gentleman"
+- date: "2019"
+  text: "Watchmen"
+- date: "2024-03-29"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Louis Gossett Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Louis_Gossett_Jr.
@@ -33,7 +62,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q329719
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-24'
+last_verified: '2026-12-11'
 tags:
 - radio
 categories:

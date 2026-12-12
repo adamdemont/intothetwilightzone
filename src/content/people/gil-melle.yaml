@@ -1,9 +1,6 @@
 name: Gil Mellé
 roles:
 - composer
-bio: >-
-  Jazz musician and composer whose electronic theme for Night Gallery's first two seasons was one of the first television
-  openings built on electronic instruments.
 tz_credits:
 - series: Night Gallery
   work: Main title theme, seasons 1–2
@@ -13,6 +10,34 @@ tz_credits:
   work: Series theme seasons 1-2 (electronic; re-arranged for season 2)
 - series: Night Gallery (1969-1973)
   work: Flipside and other segments
+born: "1931-12-31"
+died: "2004-10-28"
+born_place: "New York City"
+died_place: "Malibu, California"
+bio: >-
+  Gil Mellé, born Gilbert John Mellé in New York City in 1931, was a jazz saxophonist, composer and visual
+  artist. Between 1952 and 1957 he led sessions for Blue Note and Prestige, playing tenor, baritone and
+  soprano saxophone, and he appeared at the first Newport Jazz Festival. In the 1950s he also created cover
+  art for albums by Miles Davis, Thelonious Monk and Sonny Rollins. Moving into film and television, he became
+  one of the first composers there to use electronic instruments he built himself, either alone or alongside
+  an orchestra. His score for The Andromeda Strain (1971) was nominated for a Golden Globe, and he wrote the
+  theme music for Kolchak: The Night Stalker (1974-75). For Rod Serling's Night Gallery he composed the
+  electronic main title theme used in the first two seasons, rearranged for the second, and according to
+  NightGallery.net's music history he also scored individual segments. He died in Malibu, California, on 28
+  October 2004, aged 72.
+timeline:
+- date: "1931-12-31"
+  text: "Born Gilbert John Mellé in New York City"
+- date: "1952"
+  text: "Begins leading sessions for Blue Note"
+- date: "1970-12-16"
+  text: "Night Gallery's weekly series begins, opening with Mellé's electronic theme"
+- date: "1971"
+  text: "The Andromeda Strain score, nominated for a Golden Globe"
+- date: "1974"
+  text: "Theme music for Kolchak: The Night Stalker"
+- date: "2004-10-28"
+  text: "Dies in Malibu, California, aged 72"
 sources:
 - title: 'Wikipedia: Night Gallery'
   url: https://en.wikipedia.org/wiki/Night_Gallery
@@ -26,7 +51,11 @@ sources:
   url: https://moviemusicuk.us/2004/10/28/gil-melle-1931-2004/
 - title: Intrada – The Gil Melle Collection Volume 2 (Dragon's Domain DDR840)
   url: https://store.intrada.com/s.nl/it.A/id.13271/.f
+- title: "Gil Mellé"
+  url: https://en.wikipedia.org/wiki/Gil_Mell%C3%A9
+  publisher: "Wikipedia"
+  note: "Birth, jazz career, electronic instruments, film and television scores, death"
 research_confidence: medium
 relevance: related
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 locked: true

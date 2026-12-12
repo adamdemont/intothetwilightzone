@@ -15,17 +15,48 @@ tz_credits:
   work: The Leprechaun-Artist
   role: writer/director
   ref: 1985/the-leprechaun-artist
-born: '1949'
 born_place: "Somerset, Kentucky"
-bio: >-
-  Tommy Lee Wallace, a longtime collaborator of John Carpenter and director of Halloween III: Season of
-  the Witch, directed three segments of the 1985 revival, Dreams for Sale, Little Boy Lost and The Leprechaun-Artist,
-  the last of which he also co-wrote. He later directed the 1990 miniseries of Stephen King's It.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Tommy_Lee_Wallace
 ids:
   wikidata: Q574983
   imdb: nm0908890
+born: "1949-09-06"
+bio: >-
+  Tommy Lee Wallace was born Thomas Lee Wallace in Somerset, Kentucky. He earned a BFA in design from Ohio
+  University and completed the MFA program in film production at the University of Southern California. He
+  worked on John Carpenter's films from the start: associate art director on Dark Star (1974), sound effects
+  editor and art director on Assault on Precinct 13 (1976), editor and production designer on Halloween
+  (1978), in which he also played The Shape in the closet scene, and co-editor of The Fog (1980). He wrote and
+  directed Halloween III: Season of the Witch (1982), co-wrote and directed Fright Night Part 2 (1988),
+  adapted and directed the miniseries Stephen King's It (1990), and wrote and directed Vampires: Los Muertos
+  (2002). On the 1985 Twilight Zone he directed "Dreams for Sale" (1985) and "Little Boy Lost" (1985), and
+  wrote, with James Crocker, and directed "The Leprechaun-Artist" (1986).
+timeline:
+- date: "1949-09-06"
+  text: "Born in Somerset, Kentucky"
+- date: "1974"
+  text: "Dark Star"
+- date: "1976"
+  text: "Assault on Precinct 13"
+- date: "1978"
+  text: "Halloween, as editor and production designer"
+- date: "1980"
+  text: "The Fog"
+- date: "1982"
+  text: "Directs Halloween III: Season of the Witch"
+- date: "1985-10-04"
+  text: "\"Dreams for Sale\" airs"
+- date: "1985-10-18"
+  text: "\"Little Boy Lost\" airs"
+- date: "1986-02-21"
+  text: "\"The Leprechaun-Artist\" airs"
+- date: "1988"
+  text: "Fright Night Part 2"
+- date: "1990"
+  text: "Stephen King's It"
+- date: "2002"
+  text: "Vampires: Los Muertos"
 sources:
 - title: Tommy Lee Wallace - Wikipedia
   url: https://en.wikipedia.org/wiki/Tommy_Lee_Wallace
@@ -33,4 +64,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q574983
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

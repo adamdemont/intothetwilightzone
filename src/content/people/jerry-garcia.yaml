@@ -1,7 +1,4 @@
 name: Jerry Garcia
-bio: >-
-  Grateful Dead guitarist and Merl Saunders's frequent partner; he played on and is a credited composer of the 1985
-  Twilight Zone theme arrangement.
 roles:
 - musician
 - composer
@@ -10,6 +7,34 @@ tz_credits:
   work: Theme co-composer and performer
 relevance: core
 research_confidence: medium
+born: "1942-08-01"
+died: "1995-08-09"
+born_place: "San Francisco, California"
+died_place: "Forest Knolls, California"
+bio: >-
+  Jerry Garcia, born in San Francisco in 1942, was the lead guitarist and a founder of the Grateful Dead,
+  which began as the Warlocks in 1965 and played until his death. Outside the band he led the Jerry Garcia
+  Band and worked often with the keyboardist Merl Saunders, a longtime friend, in the Saunders-Garcia Band and
+  other groups. That friendship brought him to The Twilight Zone. When CBS revived the series in 1985,
+  executive producer Philip DeGuere brought in Saunders, who enlisted Garcia and the rest of the Grateful Dead
+  to write and record a new theme and incidental music. The band recorded at its Front Street studio and sent
+  the tracks to Los Angeles; Mickey Hart handled sound effects and sound design. The new theme drew on
+  elements of Marius Constant's theme for the original series, and it appeared in the Dead's set on 9 March
+  1985 at the Berkeley Community Theater, with Saunders sitting in. Garcia was inducted into the Rock and Roll
+  Hall of Fame with the Grateful Dead in 1994, and died on 9 August 1995 in Forest Knolls, California.
+timeline:
+- date: "1942-08-01"
+  text: "Born in San Francisco, California"
+- date: "1965"
+  text: "Co-founds the band that becomes the Grateful Dead"
+- date: "1985-03-09"
+  text: "The new Twilight Zone theme appears in the Dead's set at the Berkeley Community Theater, with Merl Saunders"
+- date: "1985-09"
+  text: "The Twilight Zone (1985) begins on CBS with the theme and music by Saunders and the Grateful Dead"
+- date: "1994"
+  text: "Inducted into the Rock and Roll Hall of Fame with the Grateful Dead"
+- date: "1995-08-09"
+  text: "Dies in Forest Knolls, California"
 sources:
 - title: ClassicThemes – The Twilight Zone theme history
   url: https://classicthemes.com/50sTVThemes/themePages/twilightZone.html
@@ -17,4 +42,8 @@ sources:
   url: https://store.intrada.com/s.nl/it.A/id.10063/.f
 - title: JamBase – The Twilight Zone soundtrack recorded by Merl Saunders & Grateful Dead
   url: https://www.jambase.com/article/grateful-dead-merl-saunders-twilight-zone-soundtrack
-last_verified: '2026-11-20'
+- title: "Jerry Garcia"
+  url: https://en.wikipedia.org/wiki/Jerry_Garcia
+  publisher: "Wikipedia"
+  note: "Birth, Grateful Dead, Merl Saunders, Hall of Fame, death"
+last_verified: '2026-12-11'

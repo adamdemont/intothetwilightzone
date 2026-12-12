@@ -10,17 +10,44 @@ tz_credits:
   work: Nightmare at 20,000 Feet
   role: director of photography
   ref: films/twilight-zone-the-movie
-born: '1942'
-died: '2020'
-born_place: "New Orleans, Louisiana"
-died_place: "Motion Picture & Television Country House and Hospital, California"
-bio: >-
-  Allen Daviau photographed two segments of Twilight Zone: The Movie (1983), Steven Spielberg's Kick the Can and
-  George Miller's Nightmare at 20,000 Feet. He was Spielberg's cinematographer on E.T. the Extra- Terrestrial, The
-  Color Purple and Empire of the Sun, and received five Academy Award nominations. He died in 2020.
 ids:
   wikidata: Q720068
   imdb: nm0005679
+born: "1942-06-14"
+died: "2020-04-15"
+born_place: "New Orleans, Louisiana"
+died_place: "Los Angeles, California"
+bio: >-
+  Allen Daviau was born in New Orleans. He began by filming music pieces for the Animals and the Jimi Hendrix
+  Experience, and in 1968 shot Steven Spielberg's short Amblin', Spielberg's first film on 35 mm. He
+  photographed Spielberg's E.T. the Extra-Terrestrial (1982), and the next year shot Spielberg's "Kick the
+  Can" segment of Twilight Zone: The Movie (1983); our records also credit him as director of photography on
+  George Miller's "Nightmare at 20,000 Feet" segment. He went on to shoot The Color Purple (1985), Empire of
+  the Sun (1987), Avalon (1990) and Bugsy (1991), and each of his five films from E.T. to Bugsy brought him an
+  Academy Award nomination for cinematography. Empire of the Sun won him a BAFTA, and it and Bugsy won the
+  American Society of Cinematographers' top award; the ASC gave him its lifetime achievement award in 2007. He
+  died of complications of COVID-19 in Los Angeles in April 2020, aged 77.
+timeline:
+- date: "1942-06-14"
+  text: "Born in New Orleans, Louisiana"
+- date: "1968"
+  text: "Shoots Spielberg's Amblin'"
+- date: "1982"
+  text: "E.T. the Extra-Terrestrial; Academy Award nomination"
+- date: "1983"
+  text: "Twilight Zone: The Movie"
+- date: "1985"
+  text: "The Color Purple"
+- date: "1987"
+  text: "Empire of the Sun; BAFTA"
+- date: "1990"
+  text: "Avalon"
+- date: "1991"
+  text: "Bugsy"
+- date: "2007"
+  text: "ASC lifetime achievement award"
+- date: "2020-04-15"
+  text: "Dies in Los Angeles"
 sources:
 - title: 'Wikipedia: Allen Daviau'
   url: https://en.wikipedia.org/wiki/Allen_Daviau
@@ -32,6 +59,6 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 relevance: core
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/crew

@@ -8,11 +8,50 @@ tz_credits:
   ref: 1985/monsters
 born: '1904-06-17'
 died: '1991-11-29'
+born_place: "Chicago, Illinois"
+died_place: "Santa Monica, California"
 bio: >-
-  Ralph Bellamy was a Hollywood mainstay for six decades, from His Girl Friday to Rosemary's Baby and
-  Trading Places, and won a Tony playing Franklin D. Roosevelt in Sunrise at Campobello. In the 1986 segment
-  "Monsters!" he plays a friendly elderly boarder whom a horror-loving boy suspects is a vampire.
+  Ralph Bellamy was born in Chicago. He began acting in New York and by 1927 owned his own theater company. He
+  made his film debut in The Secret Six (1931), was nominated for the Academy Award for Best Supporting Actor
+  for The Awful Truth (1937), and played in His Girl Friday (1940). On Broadway he won a Tony Award in 1957 as
+  Franklin D. Roosevelt in Sunrise at Campobello, a role he played again in the miniseries The Winds of War
+  (1983), and from 1952 to 1964 he was president of Actors' Equity. His later films included Rosemary's Baby
+  (1968), Trading Places (1983) and, in his final performance, Pretty Woman (1990). He received the Screen
+  Actors Guild Life Achievement Award in 1984 and an honorary Academy Award. On the 1985 Twilight Zone he
+  played Emmett Duckworth, the kindly elderly man who moves in next door to a boy who lives for horror movies,
+  in Robert Crais's "Monsters!" (1986). He died in Santa Monica, California, in November 1991, aged 87.
+timeline:
+- date: "1904-06-17"
+  text: "Born in Chicago"
+- date: "1927"
+  text: "Owns his own theater company"
+- date: "1931"
+  text: "The Secret Six, his film debut"
+- date: "1937"
+  text: "The Awful Truth; Academy Award nomination"
+- date: "1940"
+  text: "His Girl Friday"
+- date: "1952"
+  text: "President of Actors' Equity (to 1964)"
+- date: "1957"
+  text: "Tony Award for Sunrise at Campobello"
+- date: "1968"
+  text: "Rosemary's Baby"
+- date: "1983"
+  text: "Trading Places; The Winds of War"
+- date: "1984"
+  text: "SAG Life Achievement Award"
+- date: "1986-01-24"
+  text: "\"Monsters!\" airs, with Bellamy as Emmett Duckworth"
+- date: "1990"
+  text: "Pretty Woman, his final film"
+- date: "1991-11-29"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: The Twilight Zone (1985) - Episode List (TVmaze)
   url: https://www.tvmaze.com/shows/3289/the-twilight-zone/episodes
-last_verified: '2026-11-19'
+- title: "Ralph Bellamy"
+  url: https://en.wikipedia.org/wiki/Ralph_Bellamy
+  publisher: "Wikipedia"
+  note: "Life and career. Episode details from our episode record."
+last_verified: '2026-12-11'

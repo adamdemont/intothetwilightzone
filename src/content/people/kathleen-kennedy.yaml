@@ -7,15 +7,39 @@ tz_credits:
   work: Kick the Can
   role: associate producer (Spielberg segment)
   ref: films/twilight-zone-the-movie
-born: '1953'
 born_place: "Berkeley, California"
-bio: >-
-  Kathleen Kennedy was associate producer of Steven Spielberg's segment of Twilight Zone: The Movie (1983), the
-  remake of Kick the Can. She co-founded Amblin Entertainment with Spielberg and Frank Marshall and produced E.T.
-  the Extra-Terrestrial, Jurassic Park and many other films. In 2012 she became president of Lucasfilm.
 ids:
   wikidata: Q237207
   imdb: nm0005086
+born: "1953-06-05"
+bio: >-
+  Kathleen Kennedy is a film producer, born in Berkeley, California, in 1953. In 1979 she worked as an
+  assistant to John Milius, executive producer of 1941, and on Raiders of the Lost Ark (1981) she was credited
+  as associate to Steven Spielberg. She was associate producer of Poltergeist (1982), and E.T. the Extra-
+  Terrestrial (1982) gave her her first producer credit with Spielberg and the first of her eight Best Picture
+  nominations. With Spielberg and Frank Marshall she co-founded Amblin Entertainment. On Twilight Zone: The
+  Movie, released on 24 June 1983, she was an associate producer; the feature set segments by Spielberg, John
+  Landis, Joe Dante and George Miller side by side. She and Marshall later founded The Kennedy/Marshall
+  Company, and in 2019 the two received the Academy's Irving G. Thalberg Memorial Award. She became president
+  of Lucasfilm on 30 October 2012, after Disney's acquisition of the company, and her move away from that role
+  was announced on 15 January 2026.
+timeline:
+- date: "1953-06-05"
+  text: "Born in Berkeley, California"
+- date: "1979"
+  text: "Assistant to John Milius on 1941"
+- date: "1981"
+  text: "Associate to Steven Spielberg on Raiders of the Lost Ark"
+- date: "1982"
+  text: "Produces E.T. the Extra-Terrestrial, her first Best Picture nomination"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie released, with Kennedy as an associate producer"
+- date: "2012-10-30"
+  text: "Becomes president of Lucasfilm"
+- date: "2019"
+  text: "Irving G. Thalberg Memorial Award, with Frank Marshall"
+- date: "2026-01-15"
+  text: "Stepping down as Lucasfilm president announced"
 sources:
 - title: 'Wikipedia: Kathleen Kennedy (producer)'
   url: https://en.wikipedia.org/wiki/Kathleen_Kennedy_(producer)
@@ -27,6 +51,6 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
 relevance: core
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/producers

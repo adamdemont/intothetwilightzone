@@ -3,11 +3,7 @@ roles:
 - composer
 relevance: related
 research_confidence: medium
-last_verified: '2026-11-20'
-bio: >-
-  Oliver Nelson wrote music for Night Gallery. A jazz saxophonist and arranger, he is best known for the album The
-  Blues and the Abstract Truth, and in the late 1960s and 1970s he scored Universal television series including
-  Ironside and The Six Million Dollar Man. He died in 1975.
+last_verified: '2026-12-11'
 tz_credits:
 - series: Night Gallery (1969-1973)
   work: >-
@@ -19,6 +15,38 @@ tz_credits:
 ids:
   wikidata: Q720687
   imdb: nm0625648
+born: "1932-06-04"
+died: "1975-10-28"
+died_place: "Los Angeles, California"
+bio: >-
+  Oliver Nelson was born in St. Louis, Missouri. He played alto saxophone in Louis Jordan's band (1950 to
+  1951), worked with Erskine Hawkins and Wild Bill Davis, played tenor in Quincy Jones's big band and briefly
+  with Count Basie and Duke Ellington, and studied at Washington University in St. Louis and Lincoln
+  University, taking a master's degree in 1958. He was house arranger at the Apollo Theater in Harlem and
+  arranged for musicians including Thelonious Monk and Sonny Rollins. His album The Blues and the Abstract
+  Truth (1961), built around "Stolen Moments", is counted among the most significant jazz recordings of its
+  era. In 1967 he moved to Los Angeles to work in film and television, scoring Ironside, Columbo, The Six
+  Million Dollar Man and Longstreet as well as films such as Death of a Gunfighter (1969), and arranging Gato
+  Barbieri's music for Last Tango in Paris (1972). He also scored Night Gallery; our records credit him with
+  about seven episodes, including "The Boy Who Predicted Earthquakes", "The Hand of Borgus Weems" and "Green
+  Fingers". He died of a heart attack in Los Angeles in October 1975, aged 43.
+timeline:
+- date: "1932-06-04"
+  text: "Born in St. Louis, Missouri"
+- date: "1950"
+  text: "Joins Louis Jordan's band (to 1951)"
+- date: "1958"
+  text: "Master's degree, Lincoln University"
+- date: "1961"
+  text: "The Blues and the Abstract Truth"
+- date: "1967"
+  text: "Moves to Los Angeles"
+- date: "1969"
+  text: "Death of a Gunfighter"
+- date: "1972"
+  text: "Arranges the music for Last Tango in Paris"
+- date: "1975-10-28"
+  text: "Dies in Los Angeles"
 sources:
 - title: NightGallery.net – Music
   url: https://nightgallery.net/music
@@ -32,9 +60,6 @@ sources:
   url: https://www.wikidata.org/wiki/Q720687
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-born: '1932'
-died: '1975'
 born_place: "St. Louis, Missouri"
-died_place: "Los Angeles, California"
 categories:
 - people/composers

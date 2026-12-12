@@ -9,13 +9,30 @@ tz_credits:
   role: composer
 - series: The Twilight Zone (2019-2020)
   work: Main title and series score (with Brandon Roberts)
-bio: >-
-  Film composer Marco Beltrami scored the 2019 revival with his frequent collaborator Brandon Roberts, while the
-  main title continued to draw on Marius Constant's famous motif. Beltrami is best known for horror and action scores
-  including the Scream films, The Hurt Locker and A Quiet Place.
 ids:
   wikidata: Q465754
   imdb: nm0001937
+bio: >-
+  Marco Beltrami was born in Setauket, on Long Island, New York. He studied at Brown University and the Yale
+  School of Music, then at the USC Thornton School of Music, where his teacher was Jerry Goldsmith, composer
+  of some of the original Twilight Zone's scores. He scored Scream (1996) and its sequels, and was nominated
+  for Academy Awards for 3:10 to Yuma (2007) and The Hurt Locker (2008), the latter shared with Buck Sanders.
+  His other scores include Logan (2017), A Quiet Place (2018) and Ford v Ferrari (2019), and he won an Emmy
+  for the documentary Free Solo. On Jordan Peele's 2019 Twilight Zone he wrote the main title and series
+  score, which our records credit to him with Brandon Roberts.
+timeline:
+- date: "1996"
+  text: "Scream"
+- date: "2007"
+  text: "3:10 to Yuma; Academy Award nomination"
+- date: "2008"
+  text: "The Hurt Locker; Academy Award nomination"
+- date: "2017"
+  text: "Logan"
+- date: "2018"
+  text: "A Quiet Place"
+- date: "2019"
+  text: "The Twilight Zone, main title and series score; Ford v Ferrari"
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
@@ -31,6 +48,6 @@ sources:
   url: https://www.wikidata.org/wiki/Q465754
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: medium

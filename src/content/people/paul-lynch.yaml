@@ -33,17 +33,46 @@ tz_credits:
   work: Crazy as a Soup Sandwich
   role: director
   ref: 1985/crazy-as-a-soup-sandwich
-born: '1946'
 born_place: "Liverpool, United Kingdom"
-bio: >-
-  English-born Canadian director Paul Lynch, best known for the slasher film Prom Night (1980), directed
-  ten episodes of the 1985 revival, more than anyone else, across all three seasons, including Examination
-  Day, A Message from Charity, Wong's Lost and Found Emporium and Crazy as a Soup Sandwich.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Paul_Lynch_(director)
 ids:
   wikidata: Q2061052
   imdb: nm0528420
+born: "1946-06-11"
+bio: >-
+  Paul Lynch was born in Liverpool, England, and grew up in Hoylake until his family moved to Oakville,
+  Ontario, when he was 11. He left school at 16 to work as a cartoonist for the Toronto Star, then as a
+  photographer for newspapers and magazines. He directed his first feature, The Hard Part Begins (1973),
+  followed by the slasher film Prom Night (1980), with Jamie Lee Curtis and Leslie Nielsen, and Humongous
+  (1982). In television he directed for Murder, She Wrote, Beauty and the Beast, Star Trek: The Next
+  Generation, Star Trek: Deep Space Nine, Due South, Xena: Warrior Princess, Sliders and So Weird, and he won
+  three Gemini Awards. For the 1985 Twilight Zone our records credit him with directing ten episodes, among
+  them "Examination Day" (1985), "Shadow Play" (1986), "The Storyteller" (1986), "The Hunters" (1988) and
+  Harlan Ellison's "Crazy as a Soup Sandwich" (1989).
+timeline:
+- date: "1946-06-11"
+  text: "Born in Liverpool, England"
+- date: "1973"
+  text: "The Hard Part Begins, his first feature"
+- date: "1980"
+  text: "Prom Night"
+- date: "1982"
+  text: "Humongous"
+- date: "1985-11-01"
+  text: "\"Examination Day\" and \"A Message from Charity\" air"
+- date: "1985-11-22"
+  text: "\"Wong's Lost and Found Emporium\" airs"
+- date: "1986-04-04"
+  text: "\"Shadow Play\" airs"
+- date: "1986-10-11"
+  text: "\"The Storyteller\" airs"
+- date: "1988-10-15"
+  text: "\"The Hunters\" airs"
+- date: "1989-04-01"
+  text: "\"Crazy as a Soup Sandwich\" airs"
+- date: "1993"
+  text: "Star Trek: Deep Space Nine"
 sources:
 - title: Paul Lynch (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Lynch_(director)
@@ -51,4 +80,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q2061052
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

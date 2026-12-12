@@ -9,11 +9,35 @@ tz_credits:
   work: Pattern for Doomsday
   role: voice cast
 born: '1961-02-13'
+born_place: "Washington, D.C."
 bio: >-
-  Henry Rollins fronted the punk band Black Flag and then the Rollins Band, and is also a spoken-word
-  performer, broadcaster and actor. He voiced the leads in the radio dramas "The Whole Truth" and "Pattern
-  for Doomsday."
+  Henry Rollins was born Henry Lawrence Garfield in Washington, D.C. He sang in the short-lived hardcore band
+  State of Alert, whose only EP came out in 1981, and that year joined Black Flag as its vocalist, staying
+  until 1986. He then founded the label and publisher 2.13.61 to release his spoken-word albums and books, and
+  in 1987 formed the Rollins Band. His spoken-word recording Get in the Van won the 1994 Grammy for Best
+  Spoken Word Recording. He made his film debut in The Chase (1994), appeared in Johnny Mnemonic and Heat
+  (both 1995), played A.J. Weston on Sons of Anarchy (2009) and voiced Zaheer in The Legend of Korra (2014),
+  and has hosted a weekly show on KCRW since 2009. In The Twilight Zone radio dramas he voiced Harvey Hunnicut
+  in Rod Serling's "The Whole Truth", and appeared in "Pattern for Doomsday", a radio story by Jerry Sohl from
+  an idea by Charles Beaumont, according to our radio records.
+timeline:
+- date: "1981"
+  text: "Joins Black Flag (to 1986)"
+- date: "1987"
+  text: "Forms the Rollins Band"
+- date: "1994"
+  text: "Grammy for Get in the Van; The Chase"
+- date: "1995"
+  text: "Johnny Mnemonic; Heat"
+- date: "2009"
+  text: "Sons of Anarchy; begins weekly KCRW show"
+- date: "2014"
+  text: "The Legend of Korra"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Henry Rollins"
+  url: https://en.wikipedia.org/wiki/Henry_Rollins
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Radio roles from our radio records."
+last_verified: '2026-12-11'

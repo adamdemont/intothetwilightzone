@@ -9,11 +9,38 @@ tz_credits:
   work: A Hundred Yards over the Rim
   role: voice cast
 born: '1968-09-26'
+born_place: "Mount Vernon, Washington"
 bio: >-
-  Jim Caviezel starred in The Thin Red Line and The Count of Monte Cristo, played Jesus in The Passion
-  of the Christ and led the series Person of Interest. Early in the radio series he voiced the leads in
-  "Back There" and "A Hundred Yards over the Rim."
+  Jim Caviezel was born in Mount Vernon, Washington, and attended the University of Washington, leaving before
+  graduating to act. His breakthrough was Private Witt in Terrence Malick's The Thin Red Line (1998), followed
+  by Detective John Sullivan in Frequency (2000) and Edmond Dantès in The Count of Monte Cristo (2002). He
+  played Jesus in The Passion of the Christ (2004), the villain Carroll Oerstadt opposite Denzel Washington in
+  Déjà Vu (2006) and Tim Ballard in Sound of Freedom (2023). On television he starred in the 2009 miniseries
+  remake of The Prisoner and as John Reese on CBS's Person of Interest (2011 to 2016). In The Twilight Zone
+  radio dramas he voiced the leads in two Rod Serling adaptations, according to our radio records: Pete
+  Corrigan in "Back There" and Chris Horn in "A Hundred Yards over the Rim".
+timeline:
+- date: "1998"
+  text: "The Thin Red Line"
+- date: "2000"
+  text: "Frequency"
+- date: "2002"
+  text: "The Count of Monte Cristo"
+- date: "2004"
+  text: "The Passion of the Christ"
+- date: "2006"
+  text: "Déjà Vu"
+- date: "2009-11"
+  text: "The Prisoner"
+- date: "2011"
+  text: "Person of Interest (to 2016), as John Reese"
+- date: "2023"
+  text: "Sound of Freedom"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Jim Caviezel"
+  url: https://en.wikipedia.org/wiki/Jim_Caviezel
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Radio roles from our radio records."
+last_verified: '2026-12-11'

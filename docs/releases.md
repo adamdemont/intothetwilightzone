@@ -3,6 +3,28 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-12 — Fuller people pages, batch 8
+
+Visitors can now:
+- Read a full biography and a dated timeline on 64 more people pages: stars and makers of Twilight Zone: The Movie,
+  the 1985 and 2002 series, Rod Serling's Lost Classics and Night Gallery, and the composers behind the 1985 series'
+  music: Sean Astin, Dan Aykroyd, Jason Bateman, Ed Begley Jr., Ira Steven Behr, Ralph Bellamy, Marco Beltrami,
+  Patrick Bergin, Karen Black, Albert Brooks, Linda Cardellini, Jim Caviezel, Gary Cole, Martha Coolidge,
+  Scatman Crothers, Allen Daviau, Melinda Dillon, Shelley Duvall, Kim Fields, Stan Freberg, Jerry Garcia,
+  David Gerrold, Billy Goldenberg, Louis Gossett Jr., Katherine Heigl, Ernie Hudson, Amy Irving, Kate Jackson,
+  Don Johnson, James Earl Jones, Kathleen Kennedy, Richard Kind, Paul Lynch, Frank Marshall, Melissa Mathison,
+  Christopher McDonald, Gil Mellé, Oliver Nelson, Jack Palance, Luke Perry, Lou Diamond Phillips, Jeremy Piven,
+  Basil Poledouris, Kathleen Quinlan, John Ratzenberger, John Rhys-Davies, Henry Rollins, Michael Rooker,
+  Portia de Rossi, Lalo Schifrin, John Schneider, Jane Seymour, Mark Snow, Daniel J. Travanti, Blair Underwood,
+  Usher, Dee Wallace, Tommy Lee Wallace, Adam West, Bud Westmore, James Whitmore Jr., Fred Willard,
+  Patrick Williams, Michael York. Every fact is in a source listed on the page, read 2026-12-11 and 2026-12-12;
+  living people's pages give career facts only.
+
+Known not to work yet:
+- 1,444 of the 1,838 people pages are still under 80 words.
+- Two role conflicts between sources (Gary Cole in "Her Pilgrim Soul", Kathleen Kennedy's segment of
+  Twilight Zone: The Movie) are listed for Adam in the review workbook; the bios leave both out.
+
 ## 2026-12-11 — Fuller people pages, batch 7
 
 Visitors can now:

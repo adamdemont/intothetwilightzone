@@ -10,11 +10,45 @@ tz_credits:
   role: voice cast
 born: '1966-10-11'
 died: '2019-03-04'
+born_place: "Mansfield, Ohio"
+died_place: "Burbank, California"
 bio: >-
-  Luke Perry became a teen idol as Dylan McKay on Beverly Hills, 90210 and later played Fred Andrews on
-  Riverdale. He voiced the leads in the radio dramas "The Self-Improvement of Salvadore Ross" and "A World
-  of Difference."
+  Luke Perry was born Coy Luther Perry III in Mansfield, Ohio, and grew up in Fredericktown, Ohio. He moved to
+  Los Angeles in 1984 to act, working odd jobs while he played parts on the daytime serials Loving (1987 to
+  1988) and Another World (1988 to 1989). As Dylan McKay on Fox's Beverly Hills, 90210 (1990 to 1995, and
+  again 1998 to 2000) he became a star, and in film he played Oliver Pike in Buffy the Vampire Slayer (1992)
+  and the rodeo rider Lane Frost in 8 Seconds (1994). He played Reverend Jeremiah Cloutier on Oz, led the
+  series Jeremiah (2002 to 2004), and from 2017 played Fred Andrews, Archie's father, on Riverdale. His last
+  film role was Wayne Maunder in Once Upon a Time in Hollywood (2019). In The Twilight Zone radio dramas he
+  voiced the leads in two adaptations, according to our radio records: Salvadore Ross in Jerry McNeely's "The
+  Self-Improvement of Salvadore Ross" and Arthur Curtis in Richard Matheson's "A World of Difference". He died
+  after a stroke in Burbank, California, in March 2019, aged 52.
+timeline:
+- date: "1966-10-11"
+  text: "Born Coy Luther Perry III in Mansfield, Ohio"
+- date: "1984"
+  text: "Moves to Los Angeles"
+- date: "1987"
+  text: "Loving (to 1988)"
+- date: "1990"
+  text: "Beverly Hills, 90210 begins, as Dylan McKay"
+- date: "1992"
+  text: "Buffy the Vampire Slayer"
+- date: "1994"
+  text: "8 Seconds"
+- date: "2002"
+  text: "Jeremiah (to 2004)"
+- date: "2017"
+  text: "Riverdale begins, as Fred Andrews"
+- date: "2019"
+  text: "Once Upon a Time in Hollywood"
+- date: "2019-03-04"
+  text: "Dies in Burbank, California"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Luke Perry"
+  url: https://en.wikipedia.org/wiki/Luke_Perry
+  publisher: "Wikipedia"
+  note: "Life and career. Radio roles from our radio records."
+last_verified: '2026-12-11'
