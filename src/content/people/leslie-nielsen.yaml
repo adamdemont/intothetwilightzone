@@ -1,19 +1,48 @@
 name: Leslie Nielsen
 born: '1926-02-11'
 died: '2010-11-28'
-born_place: "Regina, Canada"
-died_place: "Fort Lauderdale, Florida"
 roles:
 - actor
-bio: >-
-  Leslie Nielsen starred in two Night Gallery segments, "A Question of Fear," as a soldier of fortune who bets he
-  can spend a night in a haunted house, and "Phantom of What Opera?," as the Phantom; he also guested on Serling's
-  western The Loner. A Canadian-born dramatic lead of the 1950s and 60s (Forbidden Planet, The Poseidon Adventure),
-  he reinvented himself as a deadpan comic in Airplane! and the Police Squad! and Naked Gun films.
 relevance: related
 ids:
   wikidata: Q82786
   imdb: nm0000558
+born_place: "Regina, Saskatchewan, Canada"
+died_place: "Fort Lauderdale, Florida"
+bio: >-
+  Leslie Nielsen, born in Regina, Saskatchewan, in 1926, enlisted in the Royal Canadian Air Force at 17 and
+  trained as an aerial gunner. After the war he worked briefly as a disc jockey in Calgary, studied at the
+  Lorne Greene Academy of Radio Arts in Toronto and won a scholarship to the Neighborhood Playhouse in New
+  York. In 1950 he made his first television appearance on Studio One and appeared in 46 live programs that
+  year. Forbidden Planet (1956) brought him film success and an MGM contract. His Rod Serling connections
+  began with "The Kingdom of McComb", a Serling-written episode of The Loner that aired on 9 October 1965, and
+  continued on Night Gallery: he played the Phantom in Gene Kearney's "Phantom of What Opera?" on 15 September
+  1971, and a soldier of fortune who bets he can spend a night in a haunted house in "A Question of Fear",
+  written by Theodore J. Flicker and directed by Jack Laird, on 27 October 1971. He was the captain of the SS
+  Poseidon in The Poseidon Adventure (1972), then turned to deadpan comedy as Dr. Rumack in Airplane! (1980)
+  and Lt. Frank Drebin in Police Squad! (1982) and The Naked Gun films from 1988. He died in Fort Lauderdale,
+  Florida, on 28 November 2010.
+timeline:
+- date: "1926-02-11"
+  text: "Born in Regina, Saskatchewan"
+- date: "1943"
+  text: "Enlists in the Royal Canadian Air Force"
+- date: "1950"
+  text: "First television role, on Studio One"
+- date: "1956"
+  text: "Forbidden Planet"
+- date: "1965-10-09"
+  text: "Guest stars in \"The Kingdom of McComb\" (The Loner)"
+- date: "1971-09-15"
+  text: "Plays the Phantom in \"Phantom of What Opera?\" (Night Gallery)"
+- date: "1971-10-27"
+  text: "Stars in \"A Question of Fear\" (Night Gallery)"
+- date: "1980"
+  text: "Airplane!"
+- date: "1988"
+  text: "The Naked Gun"
+- date: "2010-11-28"
+  text: "Dies in Fort Lauderdale, Florida"
 sources:
 - title: Leslie Nielsen - Wikipedia
   url: https://en.wikipedia.org/wiki/Leslie_Nielsen
@@ -22,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

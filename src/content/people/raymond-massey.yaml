@@ -1,19 +1,47 @@
 name: Raymond Massey
 born: '1896-08-30'
 died: '1983-07-29'
-born_place: "Toronto, Canada"
-died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Raymond Massey appeared in the Night Gallery segments "Clean Kills and Other Trophies" (1971), as a big- game
-  hunter whose trophy room hides one last kill, and "Rare Objects" (1972), as a collector of famous people. The
-  Canadian-born actor was nominated for an Oscar for Abe Lincoln in Illinois, starred in Things to Come and East
-  of Eden, and played Dr. Gillespie on Dr. Kildare.
 relevance: related
 ids:
   wikidata: Q531461
   imdb: nm0557339
+born_place: "Toronto, Ontario, Canada"
+died_place: "Los Angeles, California"
+bio: >-
+  Raymond Massey, born in Toronto in 1896, served in the First World War with the Royal Regiment of Canadian
+  Artillery on the Western Front, was wounded at the Battle of Mont Sorrel in 1916 and in 1918 joined the
+  Canadian Siberian Expeditionary Force. He first appeared on the London stage in 1922 in Eugene O'Neill's In
+  the Zone and acted in dozens of plays over the next decade. After an uncredited part in High Treason (1928)
+  he played John and Oswald Cabal in H. G. Wells's Things to Come (1936). He triumphed on Broadway in the
+  Pulitzer Prize-winning Abe Lincoln in Illinois, and the 1940 film brought him an Academy Award nomination
+  for Best Actor. He played Jonathan Brewster in Arsenic and Old Lace (1944) and Adam Trask, father of James
+  Dean's Cal, in East of Eden (1955), and from 1961 to 1966 he was Dr. Leonard Gillespie on NBC's Dr. Kildare.
+  He appeared twice in Rod Serling scripts on Night Gallery: as Colonel Archie Dittman, a big-game hunter, in
+  "Clean Kills and Other Trophies", aired on 6 January 1971, and as Dr. Glendon, a collector of famous people,
+  in "Rare Objects", aired on 22 October 1972 with Mickey Rooney. He died in Los Angeles on 29 July 1983.
+timeline:
+- date: "1896-08-30"
+  text: "Born in Toronto, Ontario"
+- date: "1916"
+  text: "Wounded at the Battle of Mont Sorrel"
+- date: "1922"
+  text: "London stage debut in In the Zone"
+- date: "1936"
+  text: "Things to Come"
+- date: "1940"
+  text: "Oscar nomination for Abe Lincoln in Illinois"
+- date: "1955"
+  text: "East of Eden"
+- date: "1961"
+  text: "Begins playing Dr. Gillespie on Dr. Kildare (to 1966)"
+- date: "1971-01-06"
+  text: "Plays Colonel Archie Dittman in \"Clean Kills and Other Trophies\" (Night Gallery)"
+- date: "1972-10-22"
+  text: "Plays Dr. Glendon in \"Rare Objects\" (Night Gallery)"
+- date: "1983-07-29"
+  text: "Dies in Los Angeles"
 sources:
 - title: Raymond Massey - Wikipedia
   url: https://en.wikipedia.org/wiki/Raymond_Massey
@@ -22,7 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

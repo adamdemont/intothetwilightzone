@@ -3,17 +3,46 @@ roles:
 - actor
 born: '1916-02-26'
 died: '1987-06-24'
-born_place: "Bushwick, New York"
-died_place: "Fort Lauderdale, Florida"
-bio: >-
-  Jackie Gleason played Maish Rennick, the debt-ridden manager who exploits his washed-up boxer, in the 1962 film
-  of Rod Serling's Requiem for a Heavyweight, opposite Anthony Quinn and Mickey Rooney. Gleason was one of television's
-  first giants as the star of The Jackie Gleason Show and Ralph Kramden in The Honeymooners, and was nominated for
-  an Academy Award as Minnesota Fats in The Hustler (1961).
 relevance: related
 ids:
   wikidata: Q454200
   imdb: nm0001276
+born_place: "New York City"
+died_place: "Lauderhill, Florida"
+bio: >-
+  Jackie Gleason, born Herbert Walton Gleason Jr. in New York City in 1916, worked the city's nightclubs
+  before Warner Bros. signed him for Navy Blues (1941). Television made him one of its first giants. He played
+  Chester A. Riley in the first version of The Life of Riley (1949-1950), hosted Cavalcade of Stars from 1950
+  to 1952, and headlined The Jackie Gleason Show on CBS from 1952, a show that returned in later forms until
+  1970. As the bus driver Ralph Kramden he starred in The Honeymooners (1955-1956). On Broadway the musical
+  Take Me Along (1959-60) won him a Tony Award, and his performance as Minnesota Fats in The Hustler (1961)
+  earned an Academy Award nomination. In the film of Rod Serling's Requiem for a Heavyweight, released on 16
+  October 1962 and directed by Ralph Nelson from Serling's own adaptation of his 1956 Playhouse 90 drama, he
+  played Maish Rennick, the boxing manager, opposite Anthony Quinn, Mickey Rooney and Julie Harris; Wikipedia
+  says he was "extremely well-received" in the part. That year he also wrote, produced and starred in Gigot,
+  as a poor mute janitor. Later he played Sheriff Buford T. Justice in Smokey and the Bandit (1977). He died
+  in Lauderhill, Florida, on 24 June 1987.
+timeline:
+- date: "1916-02-26"
+  text: "Born Herbert Walton Gleason Jr. in New York City"
+- date: "1941"
+  text: "Film debut in Navy Blues"
+- date: "1949-10-04"
+  text: "The Life of Riley begins, with Gleason as Chester A. Riley"
+- date: "1952-09-20"
+  text: "The Jackie Gleason Show begins on CBS"
+- date: "1955-10-01"
+  text: "The Honeymooners begins"
+- date: "1960"
+  text: "Tony Award for Take Me Along"
+- date: "1961"
+  text: "Oscar nomination for The Hustler"
+- date: "1962-10-16"
+  text: "Requiem for a Heavyweight, from Rod Serling's script, released"
+- date: "1977"
+  text: "Smokey and the Bandit"
+- date: "1987-06-24"
+  text: "Dies in Lauderhill, Florida"
 sources:
 - title: Jackie Gleason - Wikipedia
   url: https://en.wikipedia.org/wiki/Jackie_Gleason
@@ -24,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - serling-film
 categories:

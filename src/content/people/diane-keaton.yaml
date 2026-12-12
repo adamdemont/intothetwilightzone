@@ -3,17 +3,44 @@ roles:
 - actor
 born: '1946-01-05'
 died: '2025-10-11'
-born_place: "Los Angeles, California"
-died_place: "Los Angeles, California"
-bio: >-
-  Diane Keaton made one of her first screen appearances as Nurse Frances Nevins in "Room with a View," a segment
-  of Night Gallery's first season (1970), playing a nurse drawn into a bedridden man's murder plot. Within two years
-  she was Kay Adams in The Godfather (1972), and she won the Academy Award for Best Actress for Woody Allen's Annie
-  Hall (1977). Her later films included Reds, Baby Boom, Father of the Bride and Something's Gotta Give.
 relevance: related
 ids:
   wikidata: Q102642
   imdb: nm0000473
+born_place: "Los Angeles, California"
+died_place: "Santa Monica, California"
+bio: >-
+  Diane Keaton, born Diane Hall in Los Angeles in 1946, studied acting at the Neighborhood Playhouse in
+  Manhattan. In 1968 she understudied Sheila in the original Broadway production of Hair, and in 1969 she
+  played Linda Christie in Woody Allen's Play It Again, Sam, earning a Tony nomination for Best Featured
+  Actress in a Play. Her film debut was Lovers and Other Strangers (1970). The same year she took one of her
+  first television roles in Night Gallery's first season, playing Nurse Frances Nevins in "Room with a View",
+  written by Hal Dresner, directed by Jerrold Freedman and aired on 23 December 1970, in which a nurse is
+  drawn into a bedridden man's murder plot; Joseph Wiseman played the patient. Two years later she was Kay
+  Adams in The Godfather (1972), a role she repeated in its two sequels. She won the Academy Award for Best
+  Actress for Annie Hall (1977) and was nominated again for Reds (1981) and Something's Gotta Give (2003). Her
+  other films include Baby Boom (1987) and Father of the Bride (1991), and she directed the documentary Heaven
+  (1987) and the feature Unstrung Heroes (1995). She died in Santa Monica, California, on 11 October 2025,
+  aged 79.
+timeline:
+- date: "1946-01-05"
+  text: "Born Diane Hall in Los Angeles"
+- date: "1968"
+  text: "Understudies Sheila in Hair on Broadway"
+- date: "1969"
+  text: "Tony nomination for Play It Again, Sam"
+- date: "1970"
+  text: "Film debut in Lovers and Other Strangers"
+- date: "1970-12-23"
+  text: "Plays Nurse Frances Nevins in \"Room with a View\" (Night Gallery)"
+- date: "1972"
+  text: "Plays Kay Adams in The Godfather"
+- date: "1977"
+  text: "Academy Award for Best Actress, Annie Hall"
+- date: "1995"
+  text: "Directs Unstrung Heroes"
+- date: "2025-10-11"
+  text: "Dies in Santa Monica, California, aged 79"
 sources:
 - title: Diane Keaton - Wikipedia
   url: https://en.wikipedia.org/wiki/Diane_Keaton
@@ -24,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

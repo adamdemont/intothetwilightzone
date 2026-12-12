@@ -3,16 +3,44 @@ roles:
 - actor
 born: '1920-02-26'
 died: '2004-05-17'
-born_place: "Tulsa, Oklahoma"
-died_place: "New York City, New York"
-bio: >-
-  Tony Randall played the title role and six other characters in 7 Faces of Dr. Lao (1964), George Pal's fantasy
-  film scripted by Charles Beaumont from Charles G. Finney's novel. Randall is best remembered as Felix Unger on
-  The Odd Couple, which won him an Emmy, and for comedies opposite Doris Day and Rock Hudson.
 relevance: related
 ids:
   wikidata: Q286717
   imdb: nm0709704
+born_place: "Tulsa, Oklahoma"
+died_place: "New York City"
+bio: >-
+  Tony Randall, born Aryeh Leonard Rosenberg in Tulsa, Oklahoma, in 1920, left Northwestern University after a
+  year to study under Sanford Meisner at the Neighborhood Playhouse. He worked as a radio announcer at WTAG in
+  Worcester, Massachusetts, and played Reggie York in the 1949-1952 revival of I Love a Mystery. On television
+  he played the history teacher Harvey Weskit in Mister Peepers (1952-1955), and on Broadway he was E. K.
+  Hornbeck in Inherit the Wind (1955-1957). Supporting Doris Day and Rock Hudson in Pillow Talk (1959) earned
+  him a Golden Globe nomination, and he rejoined Day for Lover Come Back (1961) and Send Me No Flowers (1964).
+  His tie to The Twilight Zone's circle is George Pal's fantasy 7 Faces of Dr. Lao (1964), scripted by
+  Twilight Zone writer Charles Beaumont from Charles G. Finney's novel: Randall played and voiced all seven
+  title faces, and also slipped in, without makeup, as a solemn spectator in the crowd. He starred as Felix
+  Unger opposite Jack Klugman in The Odd Couple (1970-1975), winning the 1975 Emmy for Outstanding Lead Actor
+  in a Comedy Series, then led The Tony Randall Show (from 1976) and Love, Sidney (1981-1983). In 1991 he
+  founded the National Actors Theatre. He died in New York City on 17 May 2004.
+timeline:
+- date: "1920-02-26"
+  text: "Born Aryeh Leonard Rosenberg in Tulsa, Oklahoma"
+- date: "1952"
+  text: "Begins Mister Peepers (to 1955)"
+- date: "1955"
+  text: "Plays E. K. Hornbeck in Inherit the Wind on Broadway"
+- date: "1959"
+  text: "Pillow Talk"
+- date: "1964"
+  text: "Plays the seven faces in 7 Faces of Dr. Lao, scripted by Charles Beaumont"
+- date: "1970"
+  text: "The Odd Couple begins (to 1975)"
+- date: "1975"
+  text: "Emmy for The Odd Couple"
+- date: "1991"
+  text: "Founds the National Actors Theatre"
+- date: "2004-05-17"
+  text: "Dies in New York City"
 sources:
 - title: Tony Randall - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Randall
@@ -23,6 +51,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

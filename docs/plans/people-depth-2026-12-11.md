@@ -40,6 +40,8 @@ Off limits: accounts, DNS, hosting, sign-in providers, Ko-fi, anything that cost
 - Claims on the old short bios that the fetched source did not support were left out, not kept; each is a row in
   the workbook so a source can be found later.
 - Episode titles, air dates and plot summaries come from our own episode records, which carry their own sources.
+- Where a person's page credits them on an episode but the episode's cast list left them out, the name was added
+  to the cast list (67 credits on 60 episodes, PR #198); seven of these came from a fresh source read.
 
 ## Waiting on Adam
 
@@ -52,4 +54,7 @@ Off limits: accounts, DNS, hosting, sign-in providers, Ko-fi, anything that cost
 - Record pages: while the thumbs-up counts load, Favorite and Later sit after an empty space held for the counts.
   Moving the space to the end of the row failed the layout-shift check (0.11 and 0.14 on two pages), so it was
   left as it was.
-- About 270 original-series cast and crew pages and about 1,000 other people pages are still under 80 words.
+- At the end of the window 1,372 of the 1,838 people pages are still under 80 words (PRs #189-#198 and batch 10
+  rewrote about 400). Next in line: original-series guest stars, then Night Gallery and the later series' casts.
+- Greg Yaitanes's Wikipedia article doesn't mention The Twilight Zone, so his page stays short until another
+  source is found.

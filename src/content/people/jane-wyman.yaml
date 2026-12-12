@@ -3,18 +3,42 @@ roles:
 - actor
 born: '1917-01-05'
 died: '2007-09-10'
-born_place: "St. Joseph, Missouri"
-died_place: "Palm Springs, California"
-bio: >-
-  Jane Wyman starred as the ruthless vintner Angela Channing on Falcon Crest (1981-90), the prime-time soap created
-  by Twilight Zone writer Earl Hamner Jr., and earlier guest-starred in "If I Should Die Before I Wake," an episode
-  of The Sixth Sense (1972), later folded into the Night Gallery syndication package. She won the Academy Award
-  for Best Actress for Johnny Belinda (1948) and was nominated for The Yearling, Magnificent Obsession and The Blue
-  Veil.
 relevance: related
 ids:
   wikidata: Q95055
   imdb: nm0943837
+born_place: "St. Joseph, Missouri"
+died_place: "Rancho Mirage, California"
+bio: >-
+  Jane Wyman, born Sarah Jane Mayfield in St. Joseph, Missouri, in 1917, made her uncredited screen debut as
+  an extra in The Kid from Spain (1932) and signed her first Warner Bros. contract in 1936. The Lost Weekend
+  (1945) brought her critical attention, and she was nominated for the Academy Award for Best Actress for The
+  Yearling (1946) before winning it for Johnny Belinda (1948). Further nominations followed for The Blue Veil
+  (1951) and Magnificent Obsession (1954), and she starred with Rock Hudson again in Douglas Sirk's All That
+  Heaven Allows (1955). That year she began hosting, producing and acting in her own NBC anthology, Jane Wyman
+  Presents the Fireside Theatre, later The Jane Wyman Show. On 2 December 1972 she guest-starred opposite Gary
+  Collins in "If I Should Die Before I Wake", an episode of ABC's paranormal drama The Sixth Sense, whose
+  episodes were later cut down and folded into the Night Gallery syndication package. From 1981 to 1990 she
+  starred as the ruthless vintner Angela Channing on Falcon Crest, the prime-time drama created by Twilight
+  Zone writer Earl Hamner Jr., a role that won her a Golden Globe. She died at her home in Rancho Mirage,
+  California, on 10 September 2007.
+timeline:
+- date: "1917-01-05"
+  text: "Born Sarah Jane Mayfield in St. Joseph, Missouri"
+- date: "1932"
+  text: "Screen debut as an extra in The Kid from Spain"
+- date: "1936"
+  text: "First Warner Bros. contract"
+- date: "1948"
+  text: "Johnny Belinda; Academy Award for Best Actress"
+- date: "1955"
+  text: "All That Heaven Allows; begins her NBC anthology series"
+- date: "1972-12-02"
+  text: "Guest-stars in \"If I Should Die Before I Wake\" (The Sixth Sense)"
+- date: "1981"
+  text: "Begins Falcon Crest as Angela Channing (to 1990)"
+- date: "2007-09-10"
+  text: "Dies at home in Rancho Mirage, California"
 sources:
 - title: Jane Wyman - Wikipedia
   url: https://en.wikipedia.org/wiki/Jane_Wyman
@@ -25,7 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - earl-hamner
 - the-sixth-sense

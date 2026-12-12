@@ -2,15 +2,43 @@ name: Sally Field
 roles:
 - actor
 born: '1946-11-06'
-born_place: "Pasadena, California"
-bio: >-
-  Sally Field starred in "Whisper" (1973), a third-season Night Gallery episode in which a young wife acts as a
-  medium for restless spirits. Then known for Gidget and The Flying Nun, she went on to win two Academy Awards for
-  Best Actress, for Norma Rae (1979) and Places in the Heart (1984), and Emmys for Sybil and Brothers & Sisters.
 relevance: related
 ids:
   wikidata: Q187033
   imdb: nm0000398
+born_place: "Pasadena, California"
+bio: >-
+  Sally Field is an American actress, born in Pasadena, California, in 1946. She became known on television as
+  the surfer girl in ABC's Gidget (1965-1966) and as Sister Bertrille in The Flying Nun (1967-1970). In Night
+  Gallery's third and final season she starred in "Whisper", written by David Rayfiel, directed by Jeannot
+  Szwarc and aired on 13 May 1973, as a young wife who acts as a medium for restless spirits, with Dean
+  Stockwell and Kent Smith. Her performance in the television film Sybil (1976) won her an Emmy, and she won
+  the Academy Award for Best Actress twice, for Norma Rae (1979) and Places in the Heart (1984). Her later
+  films include Steel Magnolias (1989), Mrs. Doubtfire (1993) and Forrest Gump (1994), in which she played Tom
+  Hanks's mother. She won a second Emmy in 2007 as Nora Walker on Brothers & Sisters (2006-2011), was
+  nominated for an Oscar for playing Mary Todd Lincoln in Lincoln (2012), and was nominated for a Tony for The
+  Glass Menagerie on Broadway in 2017.
+timeline:
+- date: "1946-11-06"
+  text: "Born in Pasadena, California"
+- date: "1965"
+  text: "Stars in Gidget"
+- date: "1967"
+  text: "Begins The Flying Nun (to 1970)"
+- date: "1973-05-13"
+  text: "Stars in \"Whisper\" (Night Gallery)"
+- date: "1977"
+  text: "Emmy for Sybil"
+- date: "1979"
+  text: "Norma Rae; first Academy Award"
+- date: "1984"
+  text: "Places in the Heart; second Academy Award"
+- date: "2007"
+  text: "Emmy for Brothers & Sisters"
+- date: "2012"
+  text: "Oscar nomination for Lincoln"
+- date: "2017"
+  text: "Tony nomination for The Glass Menagerie"
 sources:
 - title: Sally Field - Wikipedia
   url: https://en.wikipedia.org/wiki/Sally_Field
@@ -21,7 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

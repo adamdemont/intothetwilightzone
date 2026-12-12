@@ -3,16 +3,43 @@ roles:
 - actor
 born: '1915-04-21'
 died: '2001-06-03'
-born_place: "Chihuahua City, Mexico"
-died_place: "Boston, Massachusetts"
-bio: >-
-  Anthony Quinn played the punch-drunk boxer Mountain Rivera in the 1962 film of Rod Serling's Requiem for a Heavyweight,
-  and starred in The Salamander (1981), made after Serling's death from his screenplay of Morris West's novel. Quinn
-  won two Academy Awards, for Viva Zapata! and Lust for Life, and is famed for Zorba the Greek and Lawrence of Arabia.
 relevance: related
 ids:
   wikidata: Q83484
   imdb: nm0000063
+born_place: "Chihuahua City, Mexico"
+died_place: "Boston, Massachusetts"
+bio: >-
+  Anthony Quinn, born in Chihuahua City, Mexico, in 1915, was a film star whose career ran from small parts at
+  Paramount to two Academy Awards. He made his debut in Paramount's The Plainsman in 1936, with small roles
+  that year in Parole and The Milky Way. He won the Academy Award for Best Supporting Actor for Viva Zapata!
+  (1952), played the volatile strongman in Federico Fellini's La Strada (1954) and won a second supporting
+  Oscar for Lust for Life (1956). In 1962 he played the Bedouin sheikh Auda abu Tayi in Lawrence of Arabia and
+  had the lead role in the film of Rod Serling's Requiem for a Heavyweight, released on 16 October 1962 and
+  directed by Ralph Nelson from Serling's adaptation of his 1956 Playhouse 90 drama: he played the punch-drunk
+  boxer Mountain Rivera, opposite Jackie Gleason, Mickey Rooney and Julie Harris. Zorba the Greek (1964)
+  brought him a Best Actor nomination. He also starred in The Salamander, released on 25 April 1981, a
+  political thriller from Morris West's novel filmed after Serling's death from his 1975 screenplay. Quinn was
+  also an avid painter whose work was exhibited in the early 1980s. He died in Boston on 3 June 2001, aged 86.
+timeline:
+- date: "1915-04-21"
+  text: "Born in Chihuahua City, Mexico"
+- date: "1936"
+  text: "Film debut in The Plainsman"
+- date: "1952"
+  text: "Viva Zapata!; first Academy Award"
+- date: "1954"
+  text: "La Strada"
+- date: "1956"
+  text: "Lust for Life; second Academy Award"
+- date: "1962-10-16"
+  text: "Requiem for a Heavyweight, from Rod Serling's script, released with Quinn in the lead"
+- date: "1964"
+  text: "Zorba the Greek"
+- date: "1981-04-25"
+  text: "The Salamander, from Serling's screenplay, released"
+- date: "2001-06-03"
+  text: "Dies in Boston, aged 86"
 sources:
 - title: Anthony Quinn - Wikipedia
   url: https://en.wikipedia.org/wiki/Anthony_Quinn
@@ -23,6 +50,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

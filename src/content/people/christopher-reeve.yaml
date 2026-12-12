@@ -3,17 +3,42 @@ roles:
 - actor
 born: '1952-09-25'
 died: '2004-10-10'
-born_place: "New York City, New York"
-died_place: "Mount Kisco, New York"
-bio: >-
-  Christopher Reeve starred as Richard Collier, a playwright who wills himself back to 1912 to find an actress he
-  has fallen for, in Somewhere in Time (1980), written by Twilight Zone writer Richard Matheson from his novel Bid
-  Time Return and directed by Night Gallery veteran Jeannot Szwarc. Reeve was Superman in four films from 1978,
-  and after a 1995 riding accident left him paralyzed he became a leading advocate for spinal cord research.
 relevance: related
 ids:
   wikidata: Q174311
   imdb: nm0001659
+born_place: "New York City"
+died_place: "Mount Kisco, New York"
+bio: >-
+  Christopher Reeve, born in New York City in 1952, graduated from Cornell University in 1974 and studied at
+  Juilliard from 1973 to 1975. He made his Broadway debut in 1976 in A Matter of Gravity, opposite Katharine
+  Hepburn, and became internationally famous as Superman in the 1978 film and its sequels through 1987. His
+  link to The Twilight Zone's world is Somewhere in Time (1980), which Twilight Zone writer Richard Matheson
+  adapted from his own time-travel romance Bid Time Return, directed by Night Gallery veteran Jeannot Szwarc.
+  Reeve starred as Richard Collier, a playwright who wills himself back to 1912 to find an actress he has
+  fallen for. Early reviews called it "unduly sentimental and melodramatic", but through cable screenings and
+  video rentals it became a cult classic. He went on to Deathtrap (1982) and The Remains of the Day (1993). On
+  27 May 1995 he was thrown from his horse in Culpeper, Virginia, and paralyzed from the neck down; he then
+  became a leading advocate for spinal cord injury research, including through the Christopher & Dana Reeve
+  Foundation. He made his directing debut with In the Gloaming (1997) and starred in and executive-produced a
+  remake of Rear Window (1998). He died in Mount Kisco, New York, on 10 October 2004.
+timeline:
+- date: "1952-09-25"
+  text: "Born in New York City"
+- date: "1974"
+  text: "Graduates from Cornell University"
+- date: "1976"
+  text: "Broadway debut in A Matter of Gravity"
+- date: "1978"
+  text: "Superman"
+- date: "1980"
+  text: "Somewhere in Time, from Richard Matheson's novel and screenplay"
+- date: "1995-05-27"
+  text: "Paralyzed in a riding accident in Culpeper, Virginia"
+- date: "1997"
+  text: "Directs In the Gloaming"
+- date: "2004-10-10"
+  text: "Dies in Mount Kisco, New York"
 sources:
 - title: Christopher Reeve - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Reeve
@@ -24,7 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - richard-matheson
 categories:

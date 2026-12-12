@@ -3,17 +3,46 @@ roles:
 - actor
 born: '1907-02-15'
 died: '1994-01-01'
-born_place: "New York City, New York"
-died_place: "Santa Monica, California"
-bio: >-
-  Cesar Romero played Count Dracula in "A Matter of Semantics" (1971), a Night Gallery blackout sketch in which
-  the vampire tries to make a withdrawal at a blood bank. A Hollywood leading man and dancer from the 1930s, he
-  appeared in The Thin Man and Ocean's 11 (1960) and became a pop-culture icon as the Joker on the 1960s Batman
-  series.
 relevance: related
 ids:
   wikidata: Q443585
   imdb: nm0003110
+born_place: "New York City"
+died_place: "Santa Monica, California"
+bio: >-
+  Cesar Romero, born César Julio Romero Jr. in New York City in 1907, began as a dancer, making his debut in
+  the musical Lady Do in 1927, and in 1932 played Ricci in the Broadway run of Dinner at Eight. In film he
+  took a villainous supporting role opposite William Powell and Myrna Loy in The Thin Man (1934), starred as
+  the Cisco Kid in six westerns between 1939 and 1941, and danced and played comedy opposite Carmen Miranda
+  and Betty Grable in 20th Century Fox musicals such as Week-End in Havana (1941) and Springtime in the
+  Rockies (1942). He played Hernán Cortés opposite Tyrone Power in Captain from Castile (1947) and Duke Santos
+  in Ocean's 11 (1960). On television he was the first actor to play the Joker, in 22 episodes of Batman
+  (1966-1968) and the 1966 film. For Night Gallery he played Count Dracula in "A Matter of Semantics", a short
+  comic segment written by Gene Kearney and directed by Jack Laird, aired on 10 November 1971, in which the
+  vampire tries to make a withdrawal at a blood bank. He later played Peter Stavros in 52 episodes of Falcon
+  Crest, the prime-time drama created by Twilight Zone writer Earl Hamner Jr. He died in Santa Monica,
+  California, on 1 January 1994, aged 86.
+timeline:
+- date: "1907-02-15"
+  text: "Born César Julio Romero Jr. in New York City"
+- date: "1927"
+  text: "Debut as a dancer in Lady Do"
+- date: "1932"
+  text: "On Broadway in Dinner at Eight"
+- date: "1934"
+  text: "The Thin Man"
+- date: "1939"
+  text: "First of six Cisco Kid westerns (to 1941)"
+- date: "1960"
+  text: "Plays Duke Santos in Ocean's 11"
+- date: "1966"
+  text: "First plays the Joker on Batman"
+- date: "1971-11-10"
+  text: "Plays Count Dracula in \"A Matter of Semantics\" (Night Gallery)"
+- date: "1985"
+  text: "Joins Falcon Crest as Peter Stavros"
+- date: "1994-01-01"
+  text: "Dies in Santa Monica, California, aged 86"
 sources:
 - title: Cesar Romero - Wikipedia
   url: https://en.wikipedia.org/wiki/Cesar_Romero
@@ -24,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

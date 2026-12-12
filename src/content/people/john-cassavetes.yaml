@@ -4,17 +4,46 @@ roles:
 - director
 born: '1929-12-09'
 died: '1989-02-03'
-born_place: "New York City, New York"
-died_place: "Los Angeles, California"
-bio: >-
-  John Cassavetes played Tony Sinclair, the reckless younger brother of a reformed gunman (Robert Taylor), in Saddle
-  the Wind (1958), a western written by Rod Serling. He pioneered American independent cinema as director of Shadows,
-  Faces and A Woman Under the Influence, and as an actor was Oscar-nominated for The Dirty Dozen and starred in
-  Rosemary's Baby.
 relevance: related
 ids:
   wikidata: Q51488
   imdb: nm0001023
+born_place: "New York City"
+died_place: "Los Angeles, California"
+bio: >-
+  John Cassavetes, born in New York City in 1929, graduated from the American Academy of Dramatic Arts in 1950
+  and made his name in live television drama, notably Crime in the Streets (1955), which he repeated in the
+  1956 film. Edge of the City (1957) gave him his first starring film role. While briefly under contract to
+  MGM he co-starred with Robert Taylor in Saddle the Wind, a western written by Rod Serling from a story by
+  Thomas Thompson, directed by Robert Parrish and released on 5 March 1958, as Tony Sinclair, the volatile
+  younger brother of a reformed gunfighter; Julie London and Donald Crisp also starred. He played the title
+  role in NBC's Johnny Staccato (1959-1960), and the same year he made his debut as writer and director with
+  Shadows (1959). As an actor he was nominated for an Academy Award for The Dirty Dozen (1967) and played Guy
+  Woodhouse in Rosemary's Baby (1968). His own Faces (1968) received three Oscar nominations, including one
+  for its screenplay, and he was nominated as director for A Woman Under the Influence (1974). He went on to
+  direct Gloria (1980) and Love Streams (1984), which won the Golden Bear in Berlin. He died in Los Angeles on
+  3 February 1989, aged 59.
+timeline:
+- date: "1929-12-09"
+  text: "Born in New York City"
+- date: "1950"
+  text: "Graduates from the American Academy of Dramatic Arts"
+- date: "1957"
+  text: "First starring film role, Edge of the City"
+- date: "1958-03-05"
+  text: "Saddle the Wind, written by Rod Serling, released"
+- date: "1959"
+  text: "Directs Shadows; stars in Johnny Staccato"
+- date: "1967"
+  text: "Oscar nomination for The Dirty Dozen"
+- date: "1968"
+  text: "Faces; Rosemary's Baby"
+- date: "1974"
+  text: "A Woman Under the Influence"
+- date: "1984"
+  text: "Love Streams wins the Golden Bear"
+- date: "1989-02-03"
+  text: "Dies in Los Angeles, aged 59"
 sources:
 - title: John Cassavetes - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Cassavetes
@@ -25,7 +54,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

@@ -1,20 +1,44 @@
 name: Sebastian Cabot
 born: '1918-07-06'
 died: '1977-08-22'
-born_place: "London, United Kingdom"
-died_place: "British Columbia, Canada"
 roles:
 - actor
 - narrator
-bio: >-
-  Sebastian Cabot played Pip, the genial "guide" who grants a dead hoodlum his every wish, in "A Nice Place to Visit,"
-  one of the first-season episodes with the most famous twist endings. The English character actor is best known
-  as the gentleman's gentleman Mr. French on Family Affair. He narrated Disney's Winnie the Pooh featurettes and
-  voiced Bagheera in The Jungle Book, and hosted the anthology Ghost Story (1972).
 relevance: core
 ids:
   wikidata: Q1233327
   imdb: nm0001982
+born_place: "Marylebone, London, England"
+died_place: "Victoria, British Columbia, Canada"
+bio: >-
+  Sebastian Cabot, born in Marylebone, London, in 1918, left school at 14 to work in an automotive garage and
+  became chauffeur and valet to the actor Frank Pettingell before joining a repertory company. After an
+  uncredited bit in Foreign Affaires (1935), he earned his first screen credit in Hitchcock's Secret Agent
+  (1936). In Hollywood he played the Wazir in Kismet (1955) and Dr. Philip Hillyer, who doubts the traveller's
+  story, in The Time Machine (1960). On The Twilight Zone he played Pip, the genial guide, in Charles
+  Beaumont's "A Nice Place to Visit", directed by John Brahm and aired on 15 April 1960: the small-time crook
+  Rocky Valentine, played by Larry Blyden, is shot fleeing a robbery and wakes to find Pip ready to grant his
+  every wish, until Rocky starts to wonder why. Cabot was one of three leads in CBS's Checkmate (1960-1962)
+  and played the gentleman's gentleman Giles French on Family Affair (1966-1971), earning a 1968 Emmy
+  nomination. He narrated Disney's Winnie the Pooh films from 1966 to 1977 and in 1972 hosted the supernatural
+  anthology Ghost Story as Winston Essex. He died in Victoria, British Columbia, on 23 August 1977.
+timeline:
+- date: "1918-07-06"
+  text: "Born in Marylebone, London"
+- date: "1936"
+  text: "First screen credit, in Hitchcock's Secret Agent"
+- date: "1955"
+  text: "Plays the Wazir in Kismet"
+- date: "1960"
+  text: "Plays Dr. Hillyer in The Time Machine; begins Checkmate"
+- date: "1960-04-15"
+  text: "Plays Pip in \"A Nice Place to Visit\" (The Twilight Zone)"
+- date: "1966"
+  text: "Begins Family Affair; narrates Winnie the Pooh and the Honey Tree"
+- date: "1972"
+  text: "Hosts Ghost Story"
+- date: "1977-08-23"
+  text: "Dies in Victoria, British Columbia"
 sources:
 - title: Sebastian Cabot (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Sebastian_Cabot_(actor)
@@ -23,7 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/narrators-hosts

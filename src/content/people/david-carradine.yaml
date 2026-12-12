@@ -1,19 +1,43 @@
 name: David Carradine
 born: '1936-12-08'
 died: '2009-06-03'
-born_place: "Hollywood, California"
-died_place: "Bangkok, Thailand"
 roles:
 - actor
-bio: >-
-  David Carradine starred in "The Phantom Farmhouse," a second-season Night Gallery segment adapted from Seabury
-  Quinn, as a psychiatrist drawn to a mysterious young woman who lives in a farmhouse near his sanitarium. He became
-  famous as the Shaolin monk Kwai Chang Caine on Kung Fu (1972-1975). His films include Bound for Glory and Death
-  Race 2000, and Quentin Tarantino revived his career as the title character of Kill Bill.
 relevance: related
 ids:
   wikidata: Q187038
   imdb: nm0001016
+born_place: "Hollywood, California"
+died_place: "Bangkok, Thailand"
+bio: >-
+  David Carradine, born John Arthur Carradine Jr. in Hollywood in 1936, was a stage, film and television actor
+  best known for martial-arts roles. On Broadway in 1965 he played Atahuallpa opposite Christopher Plummer's
+  Pizarro in The Royal Hunt of the Sun, winning a Theatre World Award, and in 1966 he took the title role in
+  the television western Shane, which lasted 17 episodes. For Night Gallery he appeared in "The Phantom
+  Farmhouse", Halsted Welles's adaptation of a Seabury Quinn story, directed by Jeannot Szwarc and aired on 20
+  October 1971, with David McCallum and Linda Marsh, about a psychiatrist drawn to a mysterious young woman
+  who lives in a farmhouse near his sanitarium. From 1972 to 1975 he played the Shaolin monk Kwai Chang Caine
+  on Kung Fu, and from 1993 to 1997 Caine's grandson and namesake in Kung Fu: The Legend Continues. His films
+  include Death Race 2000 (1975), in which he played the driver Frankenstein, and Bound for Glory (1976), as
+  the folksinger Woody Guthrie, which earned him a Golden Globe nomination. Quentin Tarantino cast him as Bill
+  in Kill Bill (2003-2004), a role that won him a Saturn Award. He died in Bangkok, Thailand, in June 2009.
+timeline:
+- date: "1936-12-08"
+  text: "Born John Arthur Carradine Jr. in Hollywood, California"
+- date: "1965"
+  text: "Plays Atahuallpa in The Royal Hunt of the Sun on Broadway"
+- date: "1966"
+  text: "Stars in the television series Shane"
+- date: "1971-10-20"
+  text: "Appears in \"The Phantom Farmhouse\" (Night Gallery)"
+- date: "1972"
+  text: "Kung Fu begins (to 1975)"
+- date: "1976"
+  text: "Plays Woody Guthrie in Bound for Glory"
+- date: "2003"
+  text: "Plays Bill in Kill Bill"
+- date: "2009-06"
+  text: "Dies in Bangkok, Thailand"
 sources:
 - title: David Carradine - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Carradine
@@ -22,6 +46,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

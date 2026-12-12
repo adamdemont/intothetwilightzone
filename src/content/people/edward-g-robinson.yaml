@@ -1,19 +1,46 @@
 name: Edward G. Robinson
 born: '1893-12-12'
 died: '1973-01-26'
-born_place: "Bucharest, Romania"
-died_place: "Hollywood, California"
 roles:
 - actor
-bio: >-
-  Edward G. Robinson starred in "The Messiah on Mott Street" (1971), Serling's Night Gallery Christmas story of
-  a dying old man in the Lower East Side who waits for the Messiah to save his grandson; it was one of his last
-  screen roles. A star since Little Caesar (1931), he made Double Indemnity, Scarlet Street and Key Largo, and received
-  an honorary Oscar shortly after his death.
 relevance: related
 ids:
   wikidata: Q83812
   imdb: nm0000064
+born_place: "Bucharest, Romania"
+died_place: "Los Angeles, California"
+bio: >-
+  Edward G. Robinson, born Emanuel Goldenberg in Bucharest in 1893, was one of the great character stars of
+  Hollywood. He made his stage debut in April 1913 in Paid in Full and reached Broadway in 1915 in Under Fire.
+  His breakout film role was Rico in Little Caesar (1931). In 1944 he played the insurance investigator Barton
+  Keyes in Double Indemnity and a professor in Fritz Lang's The Woman in the Window, followed by Lang's
+  Scarlet Street (1945), and in Key Largo (1948) he played the gangster Johnny Rocco in the last of his five
+  films with Humphrey Bogart. Called before the House Un-American Activities Committee in 1950 and 1952, he
+  was cleared of deliberate Communist involvement but graylisted, until Cecil B. DeMille cast him as Dathan in
+  The Ten Commandments (1956). For Night Gallery he played Abe Goldman in Rod Serling's "The Messiah on Mott
+  Street", directed by Don Taylor and aired on 15 December 1971, a Christmas-season story of a dying old man
+  on the Lower East Side who waits for the Messiah to save his grandson. His final film was Soylent Green
+  (1973), as Sol Roth. He died in Los Angeles on 26 January 1973, and an honorary Academy Award voted that
+  year was presented after his death.
+timeline:
+- date: "1893-12-12"
+  text: "Born Emanuel Goldenberg in Bucharest"
+- date: "1913"
+  text: "Stage debut in Paid in Full"
+- date: "1915"
+  text: "Broadway debut in Under Fire"
+- date: "1931"
+  text: "Little Caesar"
+- date: "1944"
+  text: "Double Indemnity and The Woman in the Window"
+- date: "1948"
+  text: "Key Largo"
+- date: "1956"
+  text: "Plays Dathan in The Ten Commandments"
+- date: "1971-12-15"
+  text: "Plays Abe Goldman in \"The Messiah on Mott Street\" (Night Gallery)"
+- date: "1973-01-26"
+  text: "Dies in Los Angeles"
 sources:
 - title: Edward G. Robinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_G._Robinson
@@ -22,7 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

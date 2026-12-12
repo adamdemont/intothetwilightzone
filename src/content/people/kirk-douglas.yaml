@@ -1,21 +1,47 @@
 name: Kirk Douglas
 born: '1916-12-09'
 died: '2020-02-05'
-born_place: "Amsterdam, New York"
-died_place: "Beverly Hills, California"
 roles:
 - actor
 - producer
-bio: >-
-  Kirk Douglas starred as Colonel Martin "Jiggs" Casey, the Marine officer who uncovers a military coup plot, in
-  Seven Days in May (1964), with a screenplay by Rod Serling; his company Joel Productions co-produced the film.
-  One of Hollywood's biggest stars, he was nominated for Academy Awards for Champion, The Bad and the Beautiful
-  and Lust for Life, and starred in Spartacus and Paths of Glory. He received an honorary Oscar in 1996 and lived
-  to 103.
 relevance: related
 ids:
   wikidata: Q104027
   imdb: nm0000018
+born_place: "Amsterdam, New York"
+died_place: "Beverly Hills, California"
+bio: >-
+  Kirk Douglas, born Issur Danielovitch in Amsterdam, New York, in 1916, was one of Hollywood's biggest stars
+  and an independent producer. His first film was The Strange Love of Martha Ivers (1946), and he made his
+  Broadway debut in Three Sisters in 1949, the year he founded his production company, Bryna Productions. He
+  was nominated for the Academy Award for Best Actor for Champion (1949), The Bad and the Beautiful (1952) and
+  Lust for Life (1956), which won him a Golden Globe. Through Bryna he produced Stanley Kubrick's Paths of
+  Glory (1957), and on Spartacus (1960) he insisted on an on-screen credit for the blacklisted writer Dalton
+  Trumbo. His tie to Rod Serling is Seven Days in May, released on 12 February 1964 and directed by John
+  Frankenheimer from Serling's screenplay of the Fletcher Knebel and Charles W. Bailey II novel about a
+  planned military coup against a president who signs a nuclear disarmament treaty. Douglas produced the film
+  and starred as Colonel Martin "Jiggs" Casey, the Marine officer who uncovers the plot, opposite Burt
+  Lancaster. In 1963 he also starred on Broadway in One Flew Over the Cuckoo's Nest. He received an honorary
+  Academy Award in 1996 and died at his home in Beverly Hills on 5 February 2020, aged 103.
+timeline:
+- date: "1916-12-09"
+  text: "Born Issur Danielovitch in Amsterdam, New York"
+- date: "1946"
+  text: "First film, The Strange Love of Martha Ivers"
+- date: "1949"
+  text: "Founds Bryna Productions; Champion brings his first Oscar nomination"
+- date: "1957"
+  text: "Produces and stars in Paths of Glory"
+- date: "1960"
+  text: "Spartacus"
+- date: "1963"
+  text: "Stars on Broadway in One Flew Over the Cuckoo's Nest"
+- date: "1964-02-12"
+  text: "Seven Days in May, from Rod Serling's screenplay, released"
+- date: "1996"
+  text: "Honorary Academy Award"
+- date: "2020-02-05"
+  text: "Dies in Beverly Hills, aged 103"
 sources:
 - title: Kirk Douglas - Wikipedia
   url: https://en.wikipedia.org/wiki/Kirk_Douglas
@@ -26,7 +52,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/producers

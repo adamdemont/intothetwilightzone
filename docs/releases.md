@@ -3,6 +3,24 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-12 — Fuller people pages, batch 10
+
+Visitors can now:
+- Read a full biography and a dated timeline on 31 more people pages, the best-known stars whose pages were still
+  short: Night Gallery's guest stars, the casts of Rod Serling's films and television plays, and original-series
+  guest stars: Jeff Bridges, Sebastian Cabot, David Carradine, John Cassavetes, Lee J. Cobb, Joan Crawford, Kirk
+  Douglas, Sally Field, Jackie Gleason, Joan Hackett, Laurence Harvey, Pat Hingle, Van Johnson, Diane Keaton, Burt
+  Lancaster, Raymond Massey, David McCallum, Ray Milland, Paul Newman, Leslie Nielsen, Geraldine Page, Walter
+  Pidgeon, Anthony Quinn, Tony Randall, Christopher Reeve, Edward G. Robinson, Cesar Romero, Kim Stanley, Rod
+  Steiger, Orson Welles, Jane Wyman. Every fact is in a source listed on the page, read 2026-12-12; living
+  people's pages give career facts only.
+- See corrected parts for Van Johnson in The Doomsday Flight (the pilot, Captain Anderson, not a passenger) and for
+  David Carradine in Night Gallery's "The Phantom Farmhouse" (David McCallum played the psychiatrist).
+
+Known not to work yet:
+- 1,372 of the 1,838 people pages are still under 80 words.
+- David Carradine's part in "The Phantom Farmhouse" is not named yet; it is listed for Adam in the review workbook.
+
 ## 2026-12-12 — Fuller people pages, batch 9, and fuller episode cast lists
 
 Visitors can now:
