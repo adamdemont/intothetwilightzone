@@ -7,16 +7,35 @@ tz_credits:
   role: actor (as Paula Harper)
   ref: 1959/the-masks
 born: '1937-07-05'
-born_place: "Los Angeles, California"
-bio: >-
-  Brooke Hayward played Paula Harper, the vain granddaughter who spends her time admiring herself in mirrors, in
-  "The Masks" (1964). The daughter of the agent and producer Leland Hayward and the actress Margaret Sullavan, she
-  acted briefly in the early 1960s. She wrote the bestselling family memoir Haywire (1977), later made into a television
-  film, and was married to Dennis Hopper during the 1960s.
 relevance: core
 ids:
   wikidata: Q4974445
   imdb: nm0371713
+born_place: "Los Angeles, California"
+bio: >-
+  Brooke Hayward is an American actress and author, born in Los Angeles in 1937. She made her Broadway debut
+  in Mandingo in May 1961, and that year played Elizabeth in the film Mad Dog Coll. Through the early 1960s
+  she appeared in television drama, including Target: The Corruptors! (1961), General Electric Theater (1962),
+  Bonanza, as Laura White in "The Storm" (1962), and The Alfred Hitchcock Hour (1963). On The Twilight Zone
+  she played Paula Harper in Rod Serling's "The Masks", directed by Ida Lupino and aired on 20 March 1964: on
+  Mardi Gras night the dying millionaire Jason Foster gathers his greedy daughter's family and makes them wear
+  grotesque masks he has chosen until midnight, as the price of inheriting his fortune. Her Wikipedia
+  biography calls it a memorable performance. Later that year she appeared in The Rogues. As an author she
+  wrote Haywire, published by Alfred A. Knopf in 1977, which became a best-seller. Her later film appearances
+  include The Day of the Dolphin (1973) and Six Degrees of Separation (1993).
+timeline:
+- date: "1937-07-05"
+  text: "Born in Los Angeles, California"
+- date: "1961"
+  text: "Plays Elizabeth in Mad Dog Coll"
+- date: "1961-05"
+  text: "Broadway debut in Mandingo"
+- date: "1964-03-20"
+  text: "Plays Paula Harper in \"The Masks\" (The Twilight Zone)"
+- date: "1977"
+  text: "Publishes Haywire, a best-seller"
+- date: "1993"
+  text: "Appears in Six Degrees of Separation"
 sources:
 - title: Brooke Hayward - Wikipedia
   url: https://en.wikipedia.org/wiki/Brooke_Hayward
@@ -29,7 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

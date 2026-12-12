@@ -1,8 +1,6 @@
 name: Patricia Smith
 born: '1930-02-20'
 died: '2011-01-02'
-born_place: "New Haven, Connecticut"
-died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,40 @@ tz_credits:
   work: Long Distance Call
   role: actor (as Sylvia Bayles)
   ref: 1959/long-distance-call
-bio: >-
-  Patricia Smith played Sylvia Bayles, the mother who senses that her dead mother-in-law is calling her son away,
-  in "Long Distance Call" (1961). Her film work in the 1950s included The Bachelor Party and The Spirit of St. Louis,
-  both 1957. On television she was a frequent guest actress and played Debbie Reynolds's sister on The Debbie Reynolds
-  Show (1969-70).
 relevance: core
 ids:
   wikidata: Q7145844
   imdb: nm0809507
+born_place: "Connecticut"
+died_place: "Los Angeles, California"
+bio: >-
+  Patricia Smith, born Patricia Harlan Smith in Connecticut in 1930, was a stage, film and television actress.
+  She made her Broadway debut in late 1951 as Jessica Lovell in Point of No Return, which starred Henry Fonda
+  and ran for 356 performances. In 1957 she played Helen Samson opposite Don Murray in The Bachelor Party and
+  appeared opposite James Stewart in The Spirit of St. Louis. On The Twilight Zone she played Sylvia Bayles in
+  "Long Distance Call", written by Charles Beaumont and William Idelson, directed by James Sheldon and aired
+  on 31 March 1961, the twenty-second episode of the second season: young Billy gets a toy telephone from the
+  grandmother who adores him, and after she dies he keeps talking to her on it, while his parents grow
+  frightened by what the voice on the line seems to want. She appeared on Gunsmoke in 1958 and 1961, played
+  Wanda Buren in a 1965 Perry Mason, and was a regular as Debbie Reynolds's sister Charlotte on The Debbie
+  Reynolds Show (1969-70). Later she had a recurring role in the first season of The Bob Newhart Show
+  (1972-73) and played Sara Kingsley on Star Trek: The Next Generation. She died in Los Angeles on 2 January
+  2011, aged 80.
+timeline:
+- date: "1930-02-20"
+  text: "Born Patricia Harlan Smith in Connecticut"
+- date: "1951"
+  text: "Broadway debut in Point of No Return"
+- date: "1957"
+  text: "The Bachelor Party and The Spirit of St. Louis"
+- date: "1961-03-31"
+  text: "Plays Sylvia Bayles in \"Long Distance Call\" (The Twilight Zone)"
+- date: "1969"
+  text: "Joins The Debbie Reynolds Show as Charlotte"
+- date: "1972"
+  text: "Recurring role on The Bob Newhart Show"
+- date: "2011-01-02"
+  text: "Dies in Los Angeles, aged 80"
 sources:
 - title: Patricia Smith (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patricia_Smith_(actress)
@@ -31,7 +54,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

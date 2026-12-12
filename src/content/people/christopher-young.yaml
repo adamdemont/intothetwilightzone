@@ -1,7 +1,4 @@
 name: Christopher Young
-bio: >-
-  Horror and thriller film composer (Hellraiser, Sinister) who was early in his career when he scored segments of
-  the 1985 revival.
 roles:
 - composer
 tz_credits:
@@ -13,9 +10,42 @@ tz_credits:
   ref: 1985/a-matter-of-minutes
 relevance: core
 research_confidence: high
+born: "1958-04-28"
+born_place: "Red Bank, New Jersey"
+bio: >-
+  Christopher Young is a film composer, born in Red Bank, New Jersey, in 1958. He earned a music degree from
+  Hampshire College in Massachusetts, did postgraduate work at the University of North Texas and later studied
+  at the UCLA film school under David Raksin. A jazz drummer at first, he decided to compose for film after
+  hearing the work of Bernard Herrmann, who wrote The Twilight Zone's first-season theme, and in 1980 he moved
+  to Los Angeles. On television he scored both stories in the fifteenth episode of the 1985 series' first
+  season, aired on 24 January 1986: "A Small Talent for War", directed by Claudia Weill, in which an alien
+  envoy gives the world's diplomats a single day to prove humanity is worth keeping, and "A Matter of
+  Minutes", directed by Sheldon Larry, in which a couple slips out of step with time. His film scores include
+  Clive Barker's Hellraiser (1987), The Grudge (2004), Sam Raimi's Spider-Man 3 (2007) and Drag Me to Hell
+  (2009), and Sinister (2012). He teaches at the Thornton School of Music at the University of Southern
+  California.
+timeline:
+- date: "1958-04-28"
+  text: "Born in Red Bank, New Jersey"
+- date: "1980"
+  text: "Moves to Los Angeles"
+- date: "1986-01-24"
+  text: "Scores \"A Small Talent for War\" and \"A Matter of Minutes\" (The Twilight Zone, 1985)"
+- date: "1987"
+  text: "Scores Hellraiser"
+- date: "2004"
+  text: "Scores The Grudge"
+- date: "2007"
+  text: "Scores Spider-Man 3"
+- date: "2012"
+  text: "Scores Sinister"
 sources:
 - title: Intrada – The Twilight Zone (3CD) ISC 348
   url: https://store.intrada.com/s.nl/it.A/id.10063/.f
 - title: SoundtrackCollector – Twilight Zone (1985) composers
   url: https://www.soundtrackcollector.com/title/28972/Twilight+Zone
-last_verified: '2026-11-20'
+- title: "Christopher Young"
+  url: https://en.wikipedia.org/wiki/Christopher_Young
+  publisher: "Wikipedia"
+  note: "Birth, education, career, and his Twilight Zone episode credit (S1 E15)"
+last_verified: '2026-12-11'

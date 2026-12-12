@@ -10,17 +10,36 @@ born: '1930-03-26'
 died: '2014-11-25'
 born_place: "Los Angeles, California"
 died_place: "Long Beach, California"
-bio: >-
-  John Tomerlin, a friend and frequent collaborator of Charles Beaumont, adapted Beaumont's story The
-  Beautiful People into the fifth-season episode Number 12 Looks Just Like You. He wrote the script largely
-  alone while Beaumont was ill yet received only shared credit. The two had earlier written the novel
-  Run from the Hunter together under the pen name Keith Grantland, and Tomerlin also wrote for Thriller
-  and the 1973 TV film The Picture of Dorian Gray.
 links:
   wikipedia: https://en.wikipedia.org/wiki/John_Tomerlin
 ids:
   wikidata: Q53835418
   imdb: nm0866634
+bio: >-
+  John Tomerlin was a writer of fiction and television and a friend and collaborator of Charles Beaumont. With
+  Beaumont he wrote the novel Run from the Hunter (1957) under the joint pseudonym Keith Grantland, and his
+  first science-fiction story, "Alienation of Affection", appeared in Science Fantasy in February 1957. For
+  The Twilight Zone he adapted Beaumont's short story "The Beautiful People" as "Number 12 Looks Just Like
+  You", directed by Abner Biberman and aired on 24 January 1964 in the fifth season. In a future society where
+  everyone undergoes a Transformation at nineteen to take on one of a few perfect, approved faces and bodies,
+  young Marilyn resists, wanting to remain herself despite pressure from everyone she loves. According to his
+  Wikipedia biography, Tomerlin alone adapted the ailing Beaumont's story, yet he was given secondary credit.
+  He also wrote for the anthology Thriller and for Richard Diamond, Private Detective, wrote the screenplay
+  for a 1973 television film of Oscar Wilde's The Picture of Dorian Gray, and published his only science-
+  fiction novel, The High Tower, in 1980. He died on 25 November 2014.
+timeline:
+- date: "1930-03-26"
+  text: "Born"
+- date: "1957"
+  text: "Run from the Hunter, written with Charles Beaumont as Keith Grantland"
+- date: "1964-01-24"
+  text: "\"Number 12 Looks Just Like You\", his adaptation of Beaumont's story, airs (The Twilight Zone)"
+- date: "1973"
+  text: "Writes the television film The Picture of Dorian Gray"
+- date: "1980"
+  text: "Publishes the novel The High Tower"
+- date: "2014-11-25"
+  text: "Dies"
 sources:
 - title: John Tomerlin - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Tomerlin
@@ -28,4 +47,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q53835418
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

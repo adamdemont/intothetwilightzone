@@ -6,19 +6,47 @@ tz_credits:
   work: The Lateness of the Hour
   role: actor (as Mrs. Loren)
   ref: 1959/the-lateness-of-the-hour
+- series: The Twilight Zone (1959)
+  work: Walking Distance
+  role: actor (as Martin Sloan's mother)
+  ref: 1959/walking-distance
 born: '1907-08-03'
 died: '1995-03-10'
 born_place: "Denver, Colorado"
 died_place: "Hollywood, California"
-bio: >-
-  Irene Tedrow played Mrs. Loren, the wife who has grown dependent on her husband's robot servants, in "The Lateness
-  of the Hour" (1960), one of the season-two episodes shot on videotape. She came up through radio, where she played
-  the mother in Meet Corliss Archer, and became one of television's most familiar character actresses. Her best-known
-  recurring role was Mrs. Lucy Elkins on Dennis the Menace.
 relevance: core
 ids:
   wikidata: Q367905
   imdb: nm0853792
+bio: >-
+  Irene Tedrow, born in Denver, Colorado, in 1907, was a character actress whose career ran through stage,
+  radio, film and television. She was a founding member of San Diego's Old Globe Theater, where she began as
+  an ingénue, and in 1934 she played 18 characters in its Shakespeare adaptations at the Chicago fair. On
+  Broadway she appeared in King Richard III (1937), Hamlet (1938-1939) and King Henry IV, Part I (1939), and
+  returned in Our Town (1969). Her radio work dates back at least to 1929, and from 1943 to 1956 she played
+  Janet Archer, the mother, on Meet Corliss Archer. She appeared twice on The Twilight Zone, both times in Rod
+  Serling scripts. In "Walking Distance", aired on 30 October 1959, she played the mother of Martin Sloan, the
+  burned-out executive who walks back into the hometown of his boyhood summers. In "The Lateness of the Hour",
+  aired on 2 December 1960, she played Mrs. Loren, whose inventor husband has built robot servants to meet the
+  family's every need until their daughter Jana demands a real life. She played Mrs. Lucy Elkins in 26
+  episodes of Dennis the Menace (1959-1963) and died in Hollywood on 10 March 1995, aged 87.
+timeline:
+- date: "1907-08-03"
+  text: "Born in Denver, Colorado"
+- date: "1937"
+  text: "On Broadway in King Richard III"
+- date: "1943"
+  text: "Begins playing Janet Archer on radio's Meet Corliss Archer (to 1956)"
+- date: "1959"
+  text: "Begins playing Mrs. Lucy Elkins on Dennis the Menace"
+- date: "1959-10-30"
+  text: "Plays Martin Sloan's mother in \"Walking Distance\" (The Twilight Zone)"
+- date: "1960-12-02"
+  text: "Plays Mrs. Loren in \"The Lateness of the Hour\""
+- date: "1969"
+  text: "On Broadway in Our Town"
+- date: "1995-03-10"
+  text: "Dies in Hollywood, aged 87"
 sources:
 - title: Irene Tedrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Irene_Tedrow
@@ -31,7 +59,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

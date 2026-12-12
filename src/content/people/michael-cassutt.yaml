@@ -1,6 +1,5 @@
 name: Michael Cassutt
 born: '1954-04-13'
-born_place: "Owatonna, Minnesota"
 roles:
 - writer
 tz_credits:
@@ -16,15 +15,41 @@ tz_credits:
   work: The Card
   role: writer
   ref: 1985/the-card
-bio: >-
-  Writer and space historian Michael Cassutt wrote three segments of the 1985 revival, Wish Bank, Red
-  Snow and The Card, early in a long television writing career. He has also published novels and books
-  on the history of human spaceflight.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Michael_Cassutt
 ids:
   wikidata: Q3448670
   imdb: nm0144372
+born_place: "Owatonna, Minnesota"
+bio: >-
+  Michael Cassutt is a television writer, novelist and historian of human spaceflight, born in Owatonna,
+  Minnesota, in 1954 and raised in Hudson, Wisconsin. After a degree in radio-television from the University
+  of Arizona he worked as a disc jockey and radio program director, then as a network television executive at
+  CBS, before writing full time from 1985. That year he joined the CBS revival of The Twilight Zone, which
+  aired three of his stories: "Wish Bank" (18 October 1985), in which a woman frees a genie only to find that
+  wishes are now processed by a bureaucratic office of forms, clerks and fine print; "Red Snow" (21 March
+  1986), about a KGB colonel investigating mysterious deaths in a remote Siberian labor-camp town; and "The
+  Card" (21 February 1987), in which a compulsive shopper discovers the penalties for her overdrafts are far
+  stranger than late fees. He went on to Max Headroom, Eerie, Indiana, Beverly Hills, 90210, Stargate SG-1 and
+  Z Nation (2013-2018). His books include the novels Missing Man (1998) and Red Moon (2001), the Heaven's
+  Shadow trilogy with David S. Goyer, and Deke! (1994) with Deke Slayton.
+timeline:
+- date: "1954-04-13"
+  text: "Born in Owatonna, Minnesota"
+- date: "1985"
+  text: "Begins writing full time"
+- date: "1985-10-18"
+  text: "\"Wish Bank\", his first Twilight Zone story, airs"
+- date: "1986-03-21"
+  text: "\"Red Snow\" airs"
+- date: "1987-02-21"
+  text: "\"The Card\" airs"
+- date: "1994"
+  text: "Deke!, written with Deke Slayton"
+- date: "2001"
+  text: "Publishes the novel Red Moon"
+- date: "2011"
+  text: "Heaven's Shadow, with David S. Goyer"
 sources:
 - title: Michael Cassutt - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Cassutt
@@ -32,4 +57,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q3448670
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

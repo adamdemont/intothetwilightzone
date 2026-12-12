@@ -1,8 +1,6 @@
 name: Laura Devon
 born: '1931-05-23'
 died: '2007-07-19'
-born_place: "Chicago, Illinois"
-died_place: "Beverly Hills, California"
 roles:
 - actor
 tz_credits:
@@ -10,14 +8,39 @@ tz_credits:
   work: Jess-Belle
   role: actor (as Ellwyn Glover)
   ref: 1959/jess-belle
-bio: >-
-  Laura Devon played Ellwyn Glover, the bride-to-be who falls ill under the witch's curse, in "Jess-Belle" (1963),
-  Earl Hamner Jr.'s hour-long Appalachian folk tale. She was an actress and singer who worked in film and television
-  in the 1960s, including Howard Hawks's racing drama Red Line 7000 (1965).
 relevance: core
 ids:
   wikidata: Q6498851
   imdb: nm0222873
+born_place: "Chicago, Illinois"
+died_place: "Beverly Hills, California"
+bio: >-
+  Laura Devon, born Mary Louise Briley in Chicago in 1931, was a singer and actress whose screen career ran
+  from 1960 to 1967. She was singing at the London Chop House in Detroit in 1961 when Bob Goldstein of 20th
+  Century Fox discovered her, and she recorded a single of two Henry Mancini songs, "I Like the Look" and
+  "Dreamsville". Her first significant television part came in a 1962 episode of Route 66. On The Twilight
+  Zone she played Ellwyn Glover in Earl Hamner Jr.'s "Jess-Belle", directed by Buzz Kulik and aired on 14
+  February 1963, the seventh episode of the fourth season: in the Blue Ridge Mountains, Jess-Belle loves
+  Billy-Ben Turner, who is engaged to another woman, and turns to the local witch for a love charm whose price
+  she did not foresee. Devon also had a recurring role on Dr. Kildare and was in the repertory cast of The
+  Richard Boone Show. Her films include Goodbye Charlie (1964), Howard Hawks's Red Line 7000 (1965), Chamber
+  of Horrors (1966), A Covenant with Death (1967) and Gunn (1967), her last. She died in Beverly Hills on 19
+  July 2007, aged 76.
+timeline:
+- date: "1931-05-23"
+  text: "Born Mary Louise Briley in Chicago, Illinois"
+- date: "1961"
+  text: "Discovered by 20th Century Fox while singing in Detroit"
+- date: "1962"
+  text: "First significant television role, on Route 66"
+- date: "1963-02-14"
+  text: "Plays Ellwyn Glover in \"Jess-Belle\" (The Twilight Zone)"
+- date: "1965"
+  text: "Plays Julie Kazarian in Red Line 7000"
+- date: "1967"
+  text: "Gunn, her last film"
+- date: "2007-07-19"
+  text: "Dies in Beverly Hills, California, aged 76"
 sources:
 - title: Laura Devon - Wikipedia
   url: https://en.wikipedia.org/wiki/Laura_Devon
@@ -30,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

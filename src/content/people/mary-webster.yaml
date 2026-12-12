@@ -1,8 +1,6 @@
 name: Mary Webster
 born: '1935-03-13'
 died: '2017-01-23'
-born_place: "Chicago, Illinois"
-died_place: "Dallas, Texas"
 roles:
 - actor
 tz_credits:
@@ -10,14 +8,44 @@ tz_credits:
   work: A Passage for Trumpet
   role: actor (as Nan)
   ref: 1959/a-passage-for-trumpet
-bio: >-
-  Mary Webster played Nan, the young woman new to the city whom Jack Klugman's Joey Crown meets on a rooftop after
-  he chooses to go on living, in "A Passage for Trumpet" (1960). She worked in films and television in the late
-  1950s and early 1960s, including the Jules Verne adventure Master of the World (1961) with Vincent Price.
+- series: The Twilight Zone (1959)
+  work: Death Ship
+  role: actor
+  ref: 1959/death-ship
 relevance: core
 ids:
   wikidata: Q28595126
   imdb: nm3497822
+born_place: "Chicago, Illinois"
+died_place: "Dallas, Texas"
+bio: >-
+  Mary Webster, born in Chicago in 1935, was an American actress whose screen career ran from 1955 to 1963. On
+  stage she appeared on Broadway in Dear Charles (1954) and toured nationally in The Desperate Hours and
+  Mister Roberts. Her first film role was Patricia, opposite Jerry Lewis, in The Delicate Delinquent (1957);
+  the same year she played Millie Parker in her first western, The Tin Star, and Judy Graham Bayne in Eighteen
+  and Anxious. In Master of the World (1961), with Vincent Price, she played Dorothy Prudent. On television
+  she appeared in Father Knows Best (1955), The Millionaire and Perry Mason (both 1960). She was in two
+  Twilight Zone episodes, both starring Jack Klugman. In Rod Serling's "A Passage for Trumpet", directed by
+  Don Medford and aired on 20 May 1960, she played Nan, the young woman the despairing trumpet player Joey
+  Crown meets after a desperate act leaves him in a city where nobody can see or hear him. In Richard
+  Matheson's "Death Ship", aired on 7 February 1963, she appeared in the story of a spaceship crew who find a
+  crashed ship identical to their own. She retired in the mid-1960s, moved to Dallas, and died there on 23
+  January 2017, aged 81.
+timeline:
+- date: "1935-03-13"
+  text: "Born in Chicago, Illinois"
+- date: "1954"
+  text: "On Broadway in Dear Charles"
+- date: "1957"
+  text: "First film, The Delicate Delinquent; The Tin Star"
+- date: "1960-05-20"
+  text: "Plays Nan in \"A Passage for Trumpet\" (The Twilight Zone)"
+- date: "1961"
+  text: "Plays Dorothy Prudent in Master of the World"
+- date: "1963-02-07"
+  text: "Appears in \"Death Ship\" (The Twilight Zone)"
+- date: "2017-01-23"
+  text: "Dies in Dallas, Texas, aged 81"
 sources:
 - title: Mary Webster (American actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Mary_Webster_(American_actress)
@@ -30,7 +58,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

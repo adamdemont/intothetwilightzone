@@ -8,18 +8,37 @@ tz_credits:
   ref: 1959/the-purple-testament
 born: '1931-12-09'
 died: '2022-08-24'
-born_place: "Los Angeles, California"
-died_place: "Wildomar, California"
-bio: >-
-  William Reynolds starred as Lt. Fitzgerald, the infantry officer in the 1945 Philippines who sees a strange light
-  on the faces of men about to die, in "The Purple Testament" (1960). A Universal contract player in the 1950s,
-  he played Jane Wyman's son in Douglas Sirk's All That Heaven Allows (1955). On television he led the war series
-  The Gallant Men and played Special Agent Tom Colby in the later seasons of The F.B.I. alongside Efrem Zimbalist
-  Jr.
 relevance: core
 ids:
   wikidata: Q3568907
   imdb: nm0721999
+born_place: "Los Angeles, California"
+died_place: "Wildomar, California"
+bio: >-
+  William Reynolds, born in Los Angeles in 1931, was an actor whose career ran from a 1950s studio contract to
+  a long run on network television. He signed with Universal Studios in 1952, and his early films included
+  Carrie (1952). In Douglas Sirk's All That Heaven Allows (1955) he played Ned Scott, the son of Jane Wyman's
+  character. On The Twilight Zone he starred in Rod Serling's "The Purple Testament", directed by Richard L.
+  Bare and aired on 12 February 1960, as Lt. Fitzgerald, an infantry officer in the Philippines during the
+  Second World War who can see a strange light on the faces of men about to die, a gift that becomes an
+  unbearable burden. From 1962 to 1963 he costarred on ABC's The Gallant Men as Capt. Jim Benedict, and from
+  1967 to 1973 he was a series regular as Special Agent Tom Colby on The F.B.I., returning twice more in the
+  1973-74 season. He died in Wildomar, California, on 24 August 2022, aged 90.
+timeline:
+- date: "1931-12-09"
+  text: "Born in Los Angeles, California"
+- date: "1952"
+  text: "Signs with Universal Studios"
+- date: "1955"
+  text: "Plays Ned Scott in All That Heaven Allows"
+- date: "1960-02-12"
+  text: "Stars as Lt. Fitzgerald in \"The Purple Testament\" (The Twilight Zone)"
+- date: "1962"
+  text: "Costars as Capt. Jim Benedict in The Gallant Men"
+- date: "1967"
+  text: "Joins The F.B.I. as Special Agent Tom Colby (to 1973)"
+- date: "2022-08-24"
+  text: "Dies in Wildomar, California, aged 90"
 sources:
 - title: William Reynolds (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Reynolds_(actor)
@@ -32,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

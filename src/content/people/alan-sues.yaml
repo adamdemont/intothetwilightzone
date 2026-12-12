@@ -8,17 +8,37 @@ tz_credits:
   ref: 1959/the-masks
 born: '1926-03-07'
 died: '2011-12-01'
-born_place: "Ross, California"
-died_place: "West Hollywood, California"
-bio: >-
-  Alan Sues played Wilfred Harper Jr., the brutish grandson whose mask shows a leering idiot, in "The Masks" (1964),
-  a rare straight dramatic role for him. He became famous as a member of the cast of Rowan & Martin's Laugh-In (1968-72),
-  where his characters included the sportscaster Big Al and the hungover children's host Uncle Al. Before television
-  he worked on Broadway, including Tea and Sympathy.
 relevance: core
 ids:
   wikidata: Q2830600
   imdb: nm0837297
+born_place: "Ross, California"
+died_place: "West Hollywood, California"
+bio: >-
+  Alan Sues, born in Ross, California, in 1926, was a comic actor whose career ran from Broadway to sketch
+  television. He made his Broadway debut as Ralph in Tea and Sympathy (1953-1955), directed by Elia Kazan, and
+  later appeared in The Mad Show (1966-1967) and as Professor Moriarty in The Adventures of Sherlock Holmes
+  (1974-1976), a part he called one of his favorites "because it's so against type." His film roles in 1963
+  and 1964 included The Wheeler Dealers and The Americanization of Emily. On The Twilight Zone he took a rare
+  dramatic part as Wilfred Harper Jr. in Rod Serling's "The Masks", directed by Ida Lupino and aired on 20
+  March 1964: on Mardi Gras night a dying millionaire, Jason Foster, makes his greedy daughter's family wear
+  grotesque masks he has chosen until midnight as the price of inheriting his fortune. From 1968 he was a
+  regular on Rowan & Martin's Laugh-In, where his characters included Big Al the Sportscaster and Uncle Al the
+  Kiddies' Pal. Later he voiced the title role in The Reluctant Dragon (1981). He died on 1 December 2011,
+  aged 85.
+timeline:
+- date: "1926-03-07"
+  text: "Born in Ross, California"
+- date: "1953"
+  text: "Broadway debut as Ralph in Tea and Sympathy"
+- date: "1964-03-20"
+  text: "Plays Wilfred Harper Jr. in \"The Masks\" (The Twilight Zone)"
+- date: "1968"
+  text: "Joins Rowan & Martin's Laugh-In as a regular performer"
+- date: "1974"
+  text: "Plays Professor Moriarty on Broadway in The Adventures of Sherlock Holmes"
+- date: "2011-12-01"
+  text: "Dies, aged 85"
 sources:
 - title: Alan Sues - Wikipedia
   url: https://en.wikipedia.org/wiki/Alan_Sues
@@ -31,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

@@ -3,6 +3,26 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-12 — Fuller people pages, batch 9, and fuller episode cast lists
+
+Visitors can now:
+- Read a full biography and a dated timeline on 41 more people pages: original-series guest stars and
+  writers, composers and makers of the 1985 and 2002 series, the 2019 series and Rod Serling's Lost Classics:
+  Ana Lily Amirpour, Tod Andrews, Trevor Bardette, Terry Becker, Leon Belasco, Xander Berkeley, Randy Boone,
+  Walter Brooke, Terry Burnham, James T. Callahan, Michael Cassutt, Russell Collins, Curt Conway, Philip Coolidge,
+  Nick Cravat, Irene Dailey, Pen Densham, Laura Devon, Jacqueline deWit, Ludwig Donath, Alice Frost, Kelton
+  Garwood, Brooke Hayward, Wayne Knight, Robert Markowitz, Carmen Mathews, Kate Murtagh, E. Jack Neuman, Paul
+  Newlan, Phillip Pine, William Reynolds, Craig Safan, Merl Saunders, William Self, Howard Smith, Patricia Smith,
+  Alan Sues, Irene Tedrow, John Tomerlin, Mary Webster, Christopher Young. Every fact is in a source listed on the
+  page, read 2026-12-12; living people's pages give career facts only.
+- See 67 more cast credits on 60 episode pages, so each of those episodes now links to everyone our
+  people pages credit on it. Seven of them (William Reynolds, Walter Brooke, Laura Devon, Irene Tedrow twice,
+  Phillip Pine, Mary Webster) were missing from our records entirely and come from a fresh source read.
+
+Known not to work yet:
+- 1,403 of the 1,838 people pages are still under 80 words.
+- Two birth-date conflicts (Tod Andrews, Terry Becker) are listed for Adam in the review workbook.
+
 ## 2026-12-12 — Fuller people pages, batch 8
 
 Visitors can now:

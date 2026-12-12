@@ -1,8 +1,6 @@
 name: Walter Brooke
 born: '1914-10-23'
 died: '1986-08-20'
-born_place: "New York City, New York"
-died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,45 @@ tz_credits:
   work: A Short Drink from a Certain Fountain
   role: actor (as Dr. Raymond Gordon)
   ref: 1959/a-short-drink-from-a-certain-fountain
-bio: >-
-  Walter Brooke played Dr. Raymond Gordon, the doctor who gives his elderly brother Harmon a youth serum, in "A
-  Short Drink from a Certain Fountain" (1963). A character actor in film and television from the 1950s to the 1980s,
-  he is best remembered as Mr. McGuire, the guest who tells Dustin Hoffman that the future is "plastics" in The
-  Graduate (1967). On television he played District Attorney Frank Scanlon on The Green Hornet.
+- series: The Twilight Zone (1959)
+  work: The Jungle
+  role: actor (as Chad)
+  ref: 1959/the-jungle
 relevance: core
 ids:
   wikidata: Q3565697
   imdb: nm0111754
+born_place: "New York City"
+died_place: "Los Angeles, California"
+bio: >-
+  Walter Brooke, born Gustav William Tweer Jr. in New York City in 1914, was a character actor whose film
+  career ran from You're in the Army Now (1941) to Jagged Edge (1985). He worked on Broadway from Romeo and
+  Juliet (1940) through Two Blind Mice (1949), Twilight Walk (1951) and Hide and Seek (1957). He appeared
+  twice on The Twilight Zone. In Charles Beaumont's "The Jungle", aired on 1 December 1961, he played Chad in
+  the story of an engineer who returns to New York from Africa, scoffs at his wife's protective charms and
+  finds signs of the jungle closing in on his walk home. In Rod Serling's "A Short Drink from a Certain
+  Fountain", aired on 13 December 1963, he played Dr. Raymond Gordon, whose aging millionaire brother Harmon
+  begs him for an injection of an experimental youth serum that works, though not quite as anyone planned. He
+  is best remembered as Mr. McGuire, the friend of Benjamin Braddock's parents who offers him one word,
+  "Plastics", in The Graduate (1967), and he played District Attorney Frank Scanlon on The Green Hornet. He
+  died in Los Angeles on 20 August 1986, aged 71.
+timeline:
+- date: "1914-10-23"
+  text: "Born Gustav William Tweer Jr. in New York City"
+- date: "1940"
+  text: "On Broadway in Romeo and Juliet"
+- date: "1941"
+  text: "First film, You're in the Army Now"
+- date: "1961-12-01"
+  text: "Plays Chad in \"The Jungle\" (The Twilight Zone)"
+- date: "1963-12-13"
+  text: "Plays Dr. Raymond Gordon in \"A Short Drink from a Certain Fountain\""
+- date: "1967"
+  text: "Plays Mr. McGuire in The Graduate"
+- date: "1985"
+  text: "Last film, Jagged Edge"
+- date: "1986-08-20"
+  text: "Dies in Los Angeles, aged 71"
 sources:
 - title: Walter Brooke - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Brooke
@@ -31,7 +59,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

@@ -1,8 +1,6 @@
 name: Terry Becker
 born: '1930-08-05'
 died: '2014-12-30'
-born_place: "New York City, New York"
-died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,37 @@ tz_credits:
   work: I Am the Night—Color Me Black
   role: actor (as Jagger)
   ref: 1959/i-am-the-nightcolor-me-black
-bio: >-
-  Terry Becker played Jagger, the condemned man whose hanging in a hate-filled town coincides with a sun that never
-  rises, in "I Am the Night - Color Me Black" (1964), Rod Serling's late-series parable about hatred. He is best
-  known as Chief Francis Sharkey on Voyage to the Bottom of the Sea (1965-68). He later worked behind the camera
-  as a director and producer.
 relevance: core
 ids:
   wikidata: Q3518884
   imdb: nm0065596
+born_place: "New York City"
+died_place: "Los Angeles, California"
+bio: >-
+  Terry Becker, born Solomon Becker in New York City, was an actor who became a television director and
+  producer. On The Twilight Zone he played Jagger in Rod Serling's "I Am the Night—Color Me Black", directed
+  by Abner Biberman and aired on 27 March 1964: in a small town, a man convicted of killing a bigot is to be
+  hanged at dawn, but on the day of the execution the sun fails to rise, and darkness lingers while the
+  residents confront their own hatred. On Voyage to the Bottom of the Sea he played Chief Francis Ethelbert
+  Sharkey in the second to fourth seasons (1965-1968), replacing Henry Kulky, who had played the chief in the
+  first. Moving behind the camera, he was associate producer of 26 episodes of Room 222 (1969-70) and directed
+  eight, and he directed episodes of Mission: Impossible, Love, American Style, The Brady Bunch and M*A*S*H
+  between 1970 and 1972. He produced and directed the film The Thirsty Dead (1974), and in 1973 he formed
+  O'Connor-Becker Productions with Carroll O'Connor, a partnership that lasted until 1983. He died in Los
+  Angeles on 30 December 2014.
+timeline:
+- date: "1964-03-27"
+  text: "Plays Jagger in \"I Am the Night—Color Me Black\" (The Twilight Zone)"
+- date: "1965"
+  text: "Takes over as Chief Sharkey on Voyage to the Bottom of the Sea (to 1968)"
+- date: "1969"
+  text: "Associate producer and director on Room 222"
+- date: "1973"
+  text: "Forms O'Connor-Becker Productions with Carroll O'Connor"
+- date: "1974"
+  text: "Produces and directs The Thirsty Dead"
+- date: "2014-12-30"
+  text: "Dies in Los Angeles"
 sources:
 - title: Terry Becker - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_Becker
@@ -31,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

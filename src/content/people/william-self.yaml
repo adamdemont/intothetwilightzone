@@ -6,21 +6,44 @@ tz_credits:
 - series: The Twilight Zone (1959)
   work: Where Is Everybody? (pilot)
   role: CBS executive in charge
-born: '1921'
-died: '2010'
-born_place: "Dayton, Ohio"
-died_place: "Los Angeles, California"
-bio: >-
-  Former actor William Self was a CBS programming executive in Hollywood when The Twilight Zone was developed,
-  and he was involved in getting the 1959 pilot Where Is Everybody? made and recommended Buck Houghton
-  as the series' producer. He later ran 20th Century Fox Television during its 1960s boom and produced
-  numerous television films. He recounted the show's origins in his Television Academy Foundation oral
-  history.
 links:
   wikipedia: https://en.wikipedia.org/wiki/William_Edwin_Self
 ids:
   wikidata: Q8008495
   imdb: nm0783116
+born: "1921-06-21"
+died: "2010-11-15"
+born_place: "Dayton, Ohio"
+died_place: "Los Angeles, California"
+bio: >-
+  William Self, born in Dayton, Ohio, in 1921, was an actor turned television executive and producer. His
+  first film role was in The Story of G.I. Joe (1945), and between 1945 and 1952 he appeared in more than
+  thirty films, four of them for Howard Hawks, including Red River (1948) and The Thing from Another World
+  (1951); his last was Battle Circus (1953). In late 1957 he became a program executive for the CBS Television
+  Network, and, in the words of his Wikipedia biography, "the first pilot he produced was Rod Serling's The
+  Twilight Zone": the pilot "Where Is Everybody?", which aired on 2 October 1959 as the series' first episode.
+  In his Television Academy oral history he recounts the show's beginnings, and he recommended Buck Houghton
+  as its producer. Hired by 20th Century Fox Television in 1959, he rose to its presidency in 1968, during the
+  years of Peyton Place, Batman, Julia and M*A*S*H. He later produced The Shootist (1976), returned to CBS
+  from 1977 to 1985, and in 1985 founded William Self Productions, whose films included Sarah, Plain and Tall
+  (1991). He died in Los Angeles on 15 November 2010.
+timeline:
+- date: "1921-06-21"
+  text: "Born in Dayton, Ohio"
+- date: "1945"
+  text: "First film role, in The Story of G.I. Joe"
+- date: "1957"
+  text: "Becomes a program executive for the CBS Television Network"
+- date: "1959-10-02"
+  text: "\"Where Is Everybody?\", the Twilight Zone pilot he oversaw at CBS, airs as the first episode"
+- date: "1968"
+  text: "Becomes president of 20th Century Fox Television"
+- date: "1976"
+  text: "Produces The Shootist"
+- date: "1985"
+  text: "Founds William Self Productions"
+- date: "2010-11-15"
+  text: "Dies in Los Angeles"
 sources:
 - title: William Self - Television Academy Interviews
   url: https://interviews.televisionacademy.com/interviews/william-self
@@ -32,4 +55,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q8008495
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

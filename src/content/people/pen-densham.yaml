@@ -10,16 +10,39 @@ tz_credits:
   work: The Lineman
   role: writer
   ref: 2002/the-lineman
-born: '1947'
-born_place: "Ruislip, United Kingdom"
-bio: >-
-  English-born filmmaker Pen Densham co-founded Trilogy Entertainment Group, one of the production companies
-  behind the 2002 revival, and served as an executive producer alongside John Watson, Mark Stern and Ira
-  Steven Behr; he also wrote The Lineman. Densham and Watson had earlier revived another classic anthology,
-  The Outer Limits, in 1995, and Densham co-wrote and produced Robin Hood: Prince of Thieves.
 ids:
   wikidata: Q7162089
   imdb: nm0219720
+born: "1947-10-14"
+born_place: "Ruislip, Middlesex, England"
+bio: >-
+  Pen Densham is an English-born writer, producer and director, born in Ruislip, Middlesex, in 1947. In
+  Hollywood he and John Watson founded Trilogy Entertainment Group. In 1990 the partners sold their spec
+  script for Robin Hood: Prince of Thieves, which they also produced; it was released in 1991. They were
+  producers on Ron Howard's Backdraft as well, and Densham wrote, produced and directed Moll Flanders (1996),
+  starring Morgan Freeman and Robin Wright. With his partners he brought back another classic anthology, The
+  Outer Limits, in 1995, serving as executive producer and writer across its seven-year run. Trilogy then
+  became one of the companies behind the 2002 revival of The Twilight Zone, hosted by Forest Whitaker on UPN.
+  Densham was an executive producer of all 43 episodes, which aired from 18 September 2002 to 21 May 2003, and
+  he wrote "The Lineman", directed by Jonathan Frakes and aired on 23 October 2002, in which a telephone
+  lineman survives a lightning strike and finds he can hear other people's thoughts.
+timeline:
+- date: "1947-10-14"
+  text: "Born in Ruislip, Middlesex, England"
+- date: "1990"
+  text: "Sells the Robin Hood: Prince of Thieves spec script with John Watson"
+- date: "1991"
+  text: "Robin Hood: Prince of Thieves released"
+- date: "1995"
+  text: "The Outer Limits revival begins, with Densham as executive producer"
+- date: "1996"
+  text: "Writes, produces and directs Moll Flanders"
+- date: "2002-09-18"
+  text: "The Twilight Zone (2002) begins on UPN, with Densham as executive producer"
+- date: "2002-10-23"
+  text: "\"The Lineman\", which he wrote, airs"
+- date: "2003-05-21"
+  text: "The 2002 series' last episode airs"
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
@@ -29,4 +52,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q7162089
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

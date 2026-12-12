@@ -11,18 +11,43 @@ tz_credits:
   work: >-
     Episode suites incl. 'Nightcrawlers', 'I of Newton', 'Children's Zoo', 'But Can She Type?', 'The Shadow Man',
     'The Misfortune Cookie', 'Kentucky Rye'
-born: '1934-02-14'
-died: '2008-10-24'
-born_place: "San Mateo, California"
-died_place: "San Francisco, California"
-bio: >-
-  Keyboardist Merl Saunders, a frequent collaborator of the Grateful Dead's Jerry Garcia, co-created and performed
-  the 1985 revival's main title theme with the band, and their music was used in episodes of the series.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Merl_Saunders
 ids:
   wikidata: Q1921889
   imdb: nm0766905
+born: "1934-02-14"
+died: "2008-10-24"
+born_place: "San Mateo, California"
+died_place: "San Francisco, California"
+bio: >-
+  Merl Saunders, born Merl Washington in San Mateo, California, in 1934, was a keyboardist and bandleader best
+  known for his long partnership with Jerry Garcia of the Grateful Dead. He went to Polytechnic High School in
+  San Francisco, served in the U.S. Air Force from 1953 to 1957, and later worked as musical director for the
+  Billy Williams Revue. In 1971 he began playing with Garcia at The Matrix, a small nightclub on Fillmore
+  Street, and in 1973 the two released Fire Up, with Tom Fogerty, and Live at Keystone. When CBS revived The
+  Twilight Zone in 1985, executive producer Philip DeGuere brought Saunders in, and he enlisted Garcia and the
+  rest of the Grateful Dead to write and record a new main title theme and incidental music, drawing on
+  elements of Marius Constant's original theme. He served as the show's musical director for two and a half
+  seasons. In 1990 he released Blues from the Rainforest with Garcia and Muruga Booker and led the Rainforest
+  Band for about ten years after. He died in San Francisco on 24 October 2008.
+timeline:
+- date: "1934-02-14"
+  text: "Born Merl Washington in San Mateo, California"
+- date: "1953"
+  text: "Joins the U.S. Air Force (to 1957)"
+- date: "1971"
+  text: "Begins playing with Jerry Garcia at The Matrix in San Francisco"
+- date: "1973"
+  text: "Fire Up and Live at Keystone with Garcia"
+- date: "1985-03-09"
+  text: "Sits in with the Grateful Dead at the Berkeley Community Theater, where the new Twilight Zone theme is heard"
+- date: "1985-09"
+  text: "The Twilight Zone (1985) begins on CBS with his theme and music; he serves as musical director for two and a half seasons"
+- date: "1990"
+  text: "Blues from the Rainforest, with Garcia and Muruga Booker"
+- date: "2008-10-24"
+  text: "Dies in San Francisco"
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -44,6 +69,6 @@ sources:
   url: https://www.wikidata.org/wiki/Q1921889
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: medium

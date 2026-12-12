@@ -1,8 +1,6 @@
 name: Nick Cravat
 born: '1912-01-11'
 died: '1994-01-29'
-born_place: "New York City, New York"
-died_place: "Woodland Hills, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,38 @@ tz_credits:
   work: Nightmare at 20,000 Feet
   role: actor (as The Gremlin)
   ref: 1959/nightmare-at-20-000-feet
-bio: >-
-  Nick Cravat wore the furry suit of the gremlin that crawls across the wing of William Shatner's airliner in "Nightmare
-  at 20,000 Feet" (1963), one of the most famous images in the series. A circus acrobat, he had performed in a double
-  act with Burt Lancaster before both went to Hollywood. He became a fixture of Lancaster's films, most memorably
-  as his mute sidekick in The Flame and the Arrow (1950) and The Crimson Pirate (1952).
 relevance: core
 ids:
   wikidata: Q331120
   imdb: nm0186576
+born_place: "Manhattan, New York City"
+died_place: "Woodland Hills, California"
+bio: >-
+  Nick Cravat, born Nicholas Cuccia in Manhattan in 1912, was an acrobat, stunt performer and actor. His
+  family name was thought too hard to pronounce, so he took the stage name Cravat from a character in a play.
+  He met Burt Lancaster at a summer camp in New York, and in the early 1930s the two formed an acrobatic act,
+  Lang and Cravat, which ended in 1939 when Lancaster injured his hand. After Lancaster became a film star,
+  Cravat worked beside him on screen from 1949, playing Piccolo in The Flame and the Arrow (1950), Ojo in The
+  Crimson Pirate (1952) and Russo in Run Silent, Run Deep (1958). On The Twilight Zone he played the gremlin
+  in Richard Matheson's "Nightmare at 20,000 Feet", directed by Richard Donner and aired on 11 October 1963:
+  the creature that Bob Wilson, flying home after a breakdown, glimpses crouched on the airliner's wing during
+  a storm, while no one else can see it. His last film role was M'Ling in The Island of Dr. Moreau (1977). He
+  died in Woodland Hills, California, on 29 January 1994, aged 82.
+timeline:
+- date: "1912-01-11"
+  text: "Born Nicholas Cuccia in Manhattan, New York City"
+- date: "1939"
+  text: "His acrobatic act with Burt Lancaster, Lang and Cravat, ends"
+- date: "1950"
+  text: "Plays Piccolo in The Flame and the Arrow"
+- date: "1952"
+  text: "Plays Ojo in The Crimson Pirate"
+- date: "1963-10-11"
+  text: "Plays the gremlin in \"Nightmare at 20,000 Feet\" (The Twilight Zone)"
+- date: "1977"
+  text: "Plays M'Ling in The Island of Dr. Moreau, his last film role"
+- date: "1994-01-29"
+  text: "Dies in Woodland Hills, California, aged 82"
 sources:
 - title: Nick Cravat - Wikipedia
   url: https://en.wikipedia.org/wiki/Nick_Cravat
@@ -31,7 +52,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

@@ -1,6 +1,5 @@
 name: Ana Lily Amirpour
 born: '1980-11-26'
-born_place: "Margate, United Kingdom"
 roles:
 - director
 tz_credits:
@@ -12,13 +11,36 @@ tz_credits:
   work: Ovation
   role: director
   ref: 2019/ovation
-bio: >-
-  Ana Lily Amirpour, writer-director of the Persian-language vampire film A Girl Walks Home Alone at Night
-  (2014), directed two episodes of the 2019 revival, the Christmas Eve story A Traveler in the first season
-  and Ovation in the second.
 ids:
   wikidata: Q18704858
   imdb: nm3235877
+born_place: "Margate, Kent, England"
+bio: >-
+  Ana Lily Amirpour is a film director and writer, born in Margate, Kent, England, to Iranian parents. Her
+  first feature, A Girl Walks Home Alone at Night, grew from her 2011 short of the same name and premiered at
+  the Sundance Film Festival in 2014. The Bad Batch premiered at the 73rd Venice International Film Festival
+  on 6 September 2016 and won its Special Jury Prize, and Mona Lisa and the Blood Moon premiered at the 78th
+  Venice festival on 5 September 2021. On television she directed the second episode of Legion's second season
+  (2018). For Jordan Peele's revival of The Twilight Zone she directed two episodes. "A Traveler", written by
+  Glen Morgan and aired on 18 April 2019 in the first season, is set at a remote Alaskan police station on
+  Christmas Eve, where a charming stranger who calls himself an extreme tourist turns up inside a locked
+  holding cell. "Ovation", aired on 25 June 2020 in the second season, follows a street singer whose career
+  takes off on a wave of applause that never seems to stop.
+timeline:
+- date: "2011"
+  text: "Makes the short A Girl Walks Home Alone at Night"
+- date: "2014"
+  text: "The feature A Girl Walks Home Alone at Night premieres at Sundance"
+- date: "2016-09-06"
+  text: "The Bad Batch premieres at Venice and wins the Special Jury Prize"
+- date: "2018"
+  text: "Directs an episode of Legion's second season"
+- date: "2019-04-18"
+  text: "\"A Traveler\", which she directed, airs (The Twilight Zone, 2019)"
+- date: "2020-06-25"
+  text: "\"Ovation\", which she directed, airs"
+- date: "2021-09-05"
+  text: "Mona Lisa and the Blood Moon premieres at Venice"
 sources:
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
@@ -28,4 +50,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q18704858
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

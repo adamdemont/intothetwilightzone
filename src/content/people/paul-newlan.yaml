@@ -1,8 +1,6 @@
 name: Paul Newlan
 born: '1903-06-29'
 died: '1973-11-23'
-born_place: "Plattsburgh, New York"
-died_place: "Studio City, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,39 @@ tz_credits:
   work: The Brain Center at Whipple's
   role: actor (as Walter Hanley)
   ref: 1959/the-brain-center-at-whipples
-bio: >-
-  Paul Newlan played Walter Hanley, the plant manager who argues that people are more than costs before he too is
-  replaced, in "The Brain Center at Whipple's" (1964). A large-framed character actor, he worked in film and television
-  from the 1930s to the 1970s. His best-known role was Captain Grey, Lee Marvin's superior on the police series
-  M Squad (1957-60).
 relevance: core
 ids:
   wikidata: Q7152710
   imdb: nm0627945
+born_place: "Plattsmouth, Nebraska"
+died_place: "Studio City, California"
+bio: >-
+  Paul Newlan, born Paul Emory "Tiny" Newlan in Plattsmouth, Nebraska, in 1903, was a character actor whose
+  career ran from 1920 to 1971. He started in vaudeville, sometimes playing as many as ten shows a day, and
+  his first listed film credit was Millions in the Air (1935). In 1955 he played the outlaw Jules Beni in the
+  syndicated western Stories of the Century, and he appeared on Gunsmoke in 1956. He was best known as Captain
+  Grey on NBC's police series M Squad, and he also played Big Harpe in Davy Crockett and General Prichard in
+  Twelve O'Clock High. On The Twilight Zone he played Walter Hanley in Rod Serling's "The Brain Center at
+  Whipple's", directed by Richard Donner and aired on 15 May 1964: factory owner Wallace V. Whipple replaces
+  his workers, department by department, with a massive automated machine, dismissing the pleas of his plant
+  manager and the men he lays off. The same year he played Gen. William Hallerton in The Americanization of
+  Emily, and in 1965 Sgt. Harry Ward in The Slender Thread. His final credit was Marcus Welby, M.D. in 1971.
+  He died in Studio City, California, on 23 November 1973.
+timeline:
+- date: "1903-06-29"
+  text: "Born in Plattsmouth, Nebraska"
+- date: "1935"
+  text: "First listed film credit, Millions in the Air"
+- date: "1955"
+  text: "Plays Jules Beni in Stories of the Century"
+- date: "1964"
+  text: "Plays Gen. William Hallerton in The Americanization of Emily"
+- date: "1964-05-15"
+  text: "Plays Walter Hanley in \"The Brain Center at Whipple's\" (The Twilight Zone)"
+- date: "1971"
+  text: "Final credit, Marcus Welby, M.D."
+- date: "1973-11-23"
+  text: "Dies in Studio City, California"
 sources:
 - title: Paul Newlan - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Newlan
@@ -31,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

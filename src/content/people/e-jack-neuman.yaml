@@ -8,17 +8,42 @@ tz_credits:
   ref: 1959/the-trouble-with-templeton
 born: '1921-02-27'
 died: '1998-01-15'
-born_place: "Toledo, Ohio"
-died_place: "Los Angeles, California"
-bio: >-
-  E. Jack Neuman wrote the second-season episode The Trouble with Templeton (1960), in which an aging
-  Broadway star longs to return to the past. A productive television writer-producer, he went on to create
-  Police Story, Sam Benedict and Petrocelli and produced the Peabody-winning Mr. Novak.
 links:
   wikipedia: https://en.wikipedia.org/wiki/E._Jack_Neuman
 ids:
   wikidata: Q61749615
   imdb: nm0626981
+born_place: "Toledo, Ohio"
+died_place: "Los Angeles, California"
+bio: >-
+  E. Jack Neuman, born in Toledo, Ohio, in 1921, was a writer and producer whose career ran from 1943 to 1990,
+  first in radio and then in television. He wrote for radio dramas including On Stage, Yours Truly, Johnny
+  Dollar, Richard Diamond, Private Detective and Suspense, and his Suspense episode "The Shot" won the Mystery
+  Writers of America's Edgar Award for best radio mystery episode in 1953. For The Twilight Zone he wrote "The
+  Trouble with Templeton", directed by Buzz Kulik and aired on 9 December 1960, with Brian Aherne as Booth
+  Templeton, an aging stage actor unhappy in his marriage and his new production who still mourns his first
+  wife; walking onto the theater stage, he finds himself back in 1927 with a chance to see her again. Neuman
+  went on to create and write Sam Benedict (1962-1963), to write and produce Mr. Novak (1963-1965), which won
+  a Peabody Award, and to create Police Story (1973-1979) and Petrocelli (1974-1976). Berlin Affair (1970) won
+  him a second Edgar, and Voices Within: The Lives of Truddi Chase (1990) a Writers Guild of America award. He
+  died in Los Angeles on 15 January 1998, aged 76.
+timeline:
+- date: "1921-02-27"
+  text: "Born in Toledo, Ohio"
+- date: "1953"
+  text: "Edgar Award for the Suspense radio episode \"The Shot\""
+- date: "1960-12-09"
+  text: "\"The Trouble with Templeton\", which he wrote, airs (The Twilight Zone)"
+- date: "1962"
+  text: "Creates Sam Benedict"
+- date: "1963"
+  text: "Writes and produces Mr. Novak, a Peabody Award winner"
+- date: "1973"
+  text: "Creates Police Story"
+- date: "1990"
+  text: "Writers Guild award for Voices Within: The Lives of Truddi Chase"
+- date: "1998-01-15"
+  text: "Dies in Los Angeles, aged 76"
 sources:
 - title: E. Jack Neuman - Wikipedia
   url: https://en.wikipedia.org/wiki/E._Jack_Neuman
@@ -26,4 +51,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q61749615
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

@@ -1,8 +1,6 @@
 name: Curt Conway
 born: '1915-05-04'
 died: '1974-04-10'
-born_place: "Boston, Massachusetts"
-died_place: "Los Angeles, California"
 roles:
 - actor
 tz_credits:
@@ -10,14 +8,39 @@ tz_credits:
   work: He's Alive
   role: actor (as Adolf Hitler)
   ref: 1959/hes-alive
-bio: >-
-  Curt Conway played the shadowy mentor who coaches Dennis Hopper's Peter Vollmer in demagoguery and is finally
-  revealed as Adolf Hitler, in "He's Alive" (1963). He was both an actor and a stage director, active in New York
-  theatre before working in television drama. He was for a time married to the actress Kim Stanley.
 relevance: core
 ids:
   wikidata: Q4936910
   imdb: nm0176661
+born_place: "Boston, Massachusetts"
+died_place: "Los Angeles, California"
+bio: >-
+  Curt Conway, born in Boston in 1915, was an actor and acting teacher who came out of New York's Group
+  Theatre and later the Actors Studio. He appeared in a number of Broadway plays, among them Johnny Johnson
+  (1936), The Time of Your Life (1938), No for an Answer (1941), A View from the Bridge with A Memory of Two
+  Mondays (1955) and A Touch of the Poet (1958). In 1952 he founded his own acting school, the Theatre Studio,
+  on West 48th Street in Manhattan. He appeared on television from 1960 until his death, and on The Twilight
+  Zone he played the shadowy figure revealed as Adolf Hitler in Rod Serling's "He's Alive", directed by Stuart
+  Rosenberg and aired on 24 January 1963: Peter Vollmer, played by Dennis Hopper, a young neo-Nazi who draws
+  jeers on New York street corners, is coached by this mysterious mentor until his rhetoric grows more
+  effective and more dangerous with each lesson. On film he played Truman Peters in Hud (1963) and appeared in
+  Invitation to a Gunfighter (1964) and Maurie (1973). In the late 1960s and early 1970s he taught acting in
+  San Diego and at UC Irvine. He died in Los Angeles on 10 April 1974, aged 58.
+timeline:
+- date: "1915-05-04"
+  text: "Born in Boston, Massachusetts"
+- date: "1936"
+  text: "On Broadway in Johnny Johnson"
+- date: "1952"
+  text: "Founds the Theatre Studio acting school in Manhattan"
+- date: "1958"
+  text: "On Broadway in A Touch of the Poet"
+- date: "1963"
+  text: "Plays Truman Peters in Hud"
+- date: "1963-01-24"
+  text: "Plays Adolf Hitler in \"He's Alive\" (The Twilight Zone)"
+- date: "1974-04-10"
+  text: "Dies in Los Angeles, aged 58"
 sources:
 - title: Curt Conway - Wikipedia
   url: https://en.wikipedia.org/wiki/Curt_Conway
@@ -30,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:

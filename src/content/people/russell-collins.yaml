@@ -1,8 +1,6 @@
 name: Russell Collins
 born: '1897-10-11'
 died: '1965-11-14'
-born_place: "Indianapolis, Indiana"
-died_place: "West Hollywood, California"
 roles:
 - actor
 tz_credits:
@@ -10,15 +8,40 @@ tz_credits:
   work: Kick the Can
   role: actor (as Ben Conroy)
   ref: 1959/kick-the-can
-bio: >-
-  Russell Collins played Ben Conroy, the old friend who refuses to join Charles Whitley's game of kick the can and
-  is left behind when the others become children again, in "Kick the Can" (1962). A stage actor of long standing,
-  he moved into films in the 1950s, including Bad Day at Black Rock (1955), where he played the telegraph operator.
-  He also made many television drama appearances before his death in the mid-1960s.
 relevance: core
 ids:
   wikidata: Q3453450
   imdb: nm0172660
+born_place: "Indianapolis, Indiana"
+died_place: "West Hollywood, California"
+bio: >-
+  Russell Collins, born in Indianapolis in 1897, was a stage and screen character actor whose career ran from
+  1922 to 1965. He studied at Carnegie Tech's drama school, Indiana University and Northwestern University,
+  and he said he had "first learned his trade in the days immediately following World War I." He played early
+  roles with the Group Theatre, made his Broadway debut in Success Story (1932) and starred in the musical
+  Johnny Johnson; later Broadway work included The Iceman Cometh (1946) and Sabrina Fair (1953), and he played
+  Doc in the 1950 London production of Mister Roberts. In films he played Mr. Qua in Niagara (1953), Mr.
+  Hastings in Bad Day at Black Rock (1955) and Gordon Knapp in Fail-Safe (1964). On The Twilight Zone he
+  played Ben Conroy in George Clayton Johnson's "Kick the Can", directed by Lamont Johnson and aired on 9
+  February 1962: at a retirement home a lonely resident, played by Ernest Truex, becomes convinced that the
+  secret of youth lies in children's games and coaxes his fellow residents into a night-time game of kick the
+  can, while Conroy, his skeptical old friend, resists. He died in West Hollywood on 14 November 1965, aged
+  68.
+timeline:
+- date: "1897-10-11"
+  text: "Born in Indianapolis, Indiana"
+- date: "1932"
+  text: "Broadway debut in Success Story"
+- date: "1950"
+  text: "Plays Doc in Mister Roberts in London"
+- date: "1955"
+  text: "Plays Mr. Hastings in Bad Day at Black Rock"
+- date: "1962-02-09"
+  text: "Plays Ben Conroy in \"Kick the Can\" (The Twilight Zone)"
+- date: "1964"
+  text: "Plays Gordon Knapp in Fail-Safe"
+- date: "1965-11-14"
+  text: "Dies in West Hollywood, California, aged 68"
 sources:
 - title: Russell Collins - Wikipedia
   url: https://en.wikipedia.org/wiki/Russell_Collins
@@ -31,7 +54,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - 1959-series
 categories:
