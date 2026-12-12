@@ -5,15 +5,42 @@ born: '1917-02-06'
 died: '2016-12-18'
 born_place: "Budapest, Hungary"
 died_place: "Los Angeles, California"
-bio: >-
-  Zsa Zsa Gabor starred in "The Painted Mirror" (1971), a second-season Night Gallery segment in which an antique
-  dealer's mirror opens onto a prehistoric world. The Hungarian-born actress and socialite starred in Moulin Rouge
-  (1952) and Orson Welles's Touch of Evil, but became famous above all as a television personality, celebrity of
-  her nine marriages, and talk-show regular.
 relevance: related
 ids:
   wikidata: Q207405
   imdb: nm0001248
+bio: >-
+  Zsa Zsa Gabor, born in Budapest in 1917, first acted on stage in Vienna in 1934, in Richard Tauber's
+  operetta Der singende Traum, and emigrated to the United States in 1941. Her first film role was a
+  supporting part in Lovely to Look At (1952). The same year she played the dancer Jane Avril in John Huston's
+  Moulin Rouge, and she went on to Lili (1953), Orson Welles's Touch of Evil (1958) and the science-fiction
+  film Queen of Outer Space (1958), as Talleah; in all she appeared in more than 70 films. She was a frequent
+  talk and variety guest, with 42 appearances on The Merv Griffin Show and 64 on Hollywood Squares, played
+  Minerva on Batman in 1968, and starred on Broadway in Forty Carats (1968-1970). For Night Gallery she played
+  Mrs. Moore in "The Painted Mirror", Gene Kearney's adaptation of a Donald Wandrei story, which he also
+  directed, aired on 15 December 1971: an antique dealer finds that an old mirror opens on a prehistoric
+  jungle, a handy place to lose an overbearing partner. Later she made cameo appearances in A Nightmare on Elm
+  Street 3: Dream Warriors (1987) and The Naked Gun 2½ (1991). She died in Los Angeles on 18 December 2016,
+  aged 99.
+timeline:
+- date: "1917-02-06"
+  text: "Born in Budapest"
+- date: "1934-08-31"
+  text: "Stage debut in Vienna in Der singende Traum"
+- date: "1941"
+  text: "Emigrates to the United States"
+- date: "1952"
+  text: "Film debut in Lovely to Look At; plays Jane Avril in Moulin Rouge"
+- date: "1958"
+  text: "Touch of Evil; Queen of Outer Space"
+- date: "1968"
+  text: "Forty Carats on Broadway (to 1970)"
+- date: "1971-12-15"
+  text: "Plays Mrs. Moore in \"The Painted Mirror\" (Night Gallery)"
+- date: "1987"
+  text: "Cameo in A Nightmare on Elm Street 3: Dream Warriors"
+- date: "2016-12-18"
+  text: "Dies in Los Angeles, aged 99"
 sources:
 - title: Zsa Zsa Gabor - Wikipedia
   url: https://en.wikipedia.org/wiki/Zsa_Zsa_Gabor
@@ -24,7 +51,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

@@ -5,14 +5,45 @@ born_place: "Brooklyn, New York"
 died_place: "Murfreesboro, Tennessee"
 roles:
 - actor
-bio: >-
-  John Saxon appeared in "I'll Never Leave You – Ever" (1972), a Night Gallery segment about a woman who turns to
-  witchcraft to be free of her dying husband. He starred in Enter the Dragon and played Lt. Thompson in A Nightmare
-  on Elm Street, with a long career in Italian genre films and TV.
 relevance: related
 ids:
   wikidata: Q470591
   imdb: nm0768334
+bio: >-
+  John Saxon was born Carmine Orrico in Brooklyn in 1936. The agent Henry Willson spotted his photograph on a
+  detective-magazine cover, and in April 1954, aged 17, he signed with Universal under his new stage name.
+  Rock, Pretty Baby (1956) made him a teen idol, he played opposite Esther Williams in The Unguarded Moment
+  (1956), and he won the Golden Globe for New Star of the Year in 1958 for This Happy Feeling. A Mexican
+  bandit in The Appaloosa (1966) brought a Golden Globe nomination for Best Supporting Actor. From the early
+  1960s he also worked in Italian films, among them Mario Bava's The Girl Who Knew Too Much (1963). On
+  television he played Dr. Theodore Stuart on The Bold Ones: The New Doctors (1969-1972). For Night Gallery he
+  appeared in "I'll Never Leave You – Ever", Jack Laird's adaptation of a Rene Morris story, directed by
+  Daniel Haller and aired on 16 February 1972, opposite Lois Nettleton and Royal Dano: a wife in rural
+  Cornwall consults a witch to be rid of her invalid husband, whose spirit stays with her. He played Roper
+  opposite Bruce Lee in Enter the Dragon (1973), Lt. Fuller in Black Christmas (1974) and Lt. Donald Thompson
+  in A Nightmare on Elm Street (1984), and had recurring parts on Dynasty and Falcon Crest. He died in
+  Murfreesboro, Tennessee, on 25 July 2020, aged 83.
+timeline:
+- date: "1936-08-05"
+  text: "Born Carmine Orrico in Brooklyn, New York"
+- date: "1954"
+  text: "Signs with Universal"
+- date: "1956"
+  text: "Rock, Pretty Baby"
+- date: "1958"
+  text: "Golden Globe, New Star of the Year"
+- date: "1966"
+  text: "Golden Globe nomination for The Appaloosa"
+- date: "1969"
+  text: "The Bold Ones: The New Doctors begins (to 1972)"
+- date: "1972-02-16"
+  text: "Appears in \"I'll Never Leave You – Ever\" (Night Gallery)"
+- date: "1973"
+  text: "Plays Roper in Enter the Dragon"
+- date: "1984"
+  text: "Plays Lt. Donald Thompson in A Nightmare on Elm Street"
+- date: "2020-07-25"
+  text: "Dies in Murfreesboro, Tennessee, aged 83"
 sources:
 - title: John Saxon - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Saxon
@@ -21,7 +52,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:
