@@ -4,16 +4,46 @@ roles:
 - director
 born: '1952-08-19'
 born_place: "Bellefonte, Pennsylvania"
-bio: >-
-  Jonathan Frakes has a Twilight Zone credit on each side of the camera: he acted in "But Can She Type?" (1985),
-  the revival comedy about a secretary who finds a world where secretaries are celebrities, and directed "The Lineman"
-  (2002) for the UPN revival. He is best known as Commander William Riker on Star Trek: The Next Generation, and
-  directed the feature films Star Trek: First Contact and Star Trek: Insurrection as well as many episodes of later
-  Star Trek series.
 relevance: core
 ids:
   wikidata: Q346595
   imdb: nm0000408
+bio: >-
+  Jonathan Frakes, born in Bellefonte, Pennsylvania, in 1952, earned a BFA in theatre arts from Penn State in
+  1974 and a master's degree from Harvard in 1976, where he joined the Loeb Drama Center acting company. He
+  made his Broadway debut in the musical Shenandoah in 1976, played Tom Carroll on the NBC soap The Doctors
+  (1977-1978) and Stanley Hazard in the miniseries North and South (1985). In The Twilight Zone's 1985 revival
+  he appeared in "But Can She Type?", written by Martin Pasko and Rebecca Parr Cioffi, directed by Shelley
+  Levinson and aired on 20 December 1985: Pam Dawber stars as an overworked secretary whom a photocopier
+  carries into a parallel world where secretaries are celebrities. From 1987 to 1994 he played Commander
+  William T. Riker in all 176 episodes of Star Trek: The Next Generation, and he began directing with its
+  episode "The Offspring" (1990). He directed the features Star Trek: First Contact (1996), Star Trek:
+  Insurrection (1998), Clockstoppers (2002) and Thunderbirds (2004), and hosted Beyond Belief: Fact or
+  Fiction. For the 2002 Twilight Zone revival he directed "The Lineman", written by Pen Densham and aired on
+  23 October 2002, in which Jeremy Piven plays a telephone lineman who survives a lightning strike and can
+  then hear other people's thoughts. He has since directed many episodes of Leverage, The Librarians, Star
+  Trek: Discovery, Star Trek: Picard and Star Trek: Strange New Worlds.
+timeline:
+- date: "1952-08-19"
+  text: "Born in Bellefonte, Pennsylvania"
+- date: "1974"
+  text: "BFA in theatre arts, Penn State"
+- date: "1976"
+  text: "Broadway debut in Shenandoah"
+- date: "1985-12-20"
+  text: "Appears in \"But Can She Type?\" (The Twilight Zone, 1985)"
+- date: "1987"
+  text: "Begins playing William Riker on Star Trek: The Next Generation"
+- date: "1990"
+  text: "Directs his first episode, \"The Offspring\""
+- date: "1996"
+  text: "Directs Star Trek: First Contact"
+- date: "1998"
+  text: "Directs Star Trek: Insurrection"
+- date: "2002-10-23"
+  text: "Directs \"The Lineman\" (The Twilight Zone, 2002)"
+- date: "2004"
+  text: "Directs Thunderbirds"
 sources:
 - title: Jonathan Frakes - Wikipedia
   url: https://en.wikipedia.org/wiki/Jonathan_Frakes
@@ -24,7 +54,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors

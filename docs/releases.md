@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-12 — Fuller people pages, batch 11
+
+Visitors can now:
+- Read a full biography and a dated timeline on 5 more people pages: Barbara Eden (The Yellow Canary, written by
+  Rod Serling), Guillermo del Toro (Cabinet of Curiosities), Zsa Zsa Gabor and John Saxon (Night Gallery), and
+  Jonathan Frakes (actor in the 1985 revival, director in the 2002 revival). Barbara Eden's page now names her
+  part in The Yellow Canary correctly (Lissa Paxton, the singer's wife).
+
+Known not to work yet:
+- 1,367 of the 1,838 people pages are still under 80 words.
+
 ## 2026-12-12 — Fuller people pages, batch 10
 
 Visitors can now:

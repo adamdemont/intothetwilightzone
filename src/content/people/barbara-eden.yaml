@@ -3,14 +3,45 @@ roles:
 - actor
 born: '1931-08-23'
 born_place: "Tucson, Arizona"
-bio: >-
-  Barbara Eden co-starred with Pat Boone as the wife of a kidnapped baby's father in The Yellow Canary (1963), a
-  thriller with a screenplay by Rod Serling. She became a television icon as Jeannie on I Dream of Jeannie (1965-70),
-  and also starred in 7 Faces of Dr. Lao and Harper Valley PTA.
 relevance: related
 ids:
   wikidata: Q232298
   imdb: nm0001174
+bio: >-
+  Barbara Eden, born in Tucson, Arizona, in 1931, studied singing at the San Francisco Conservatory of Music
+  and acting at the Elizabeth Holloway School of Theater before television brought her a semi-regular spot on
+  The Johnny Carson Show in 1955. She played Loco Jones in 52 episodes of the syndicated comedy How to Marry a
+  Millionaire (1957-1959), and her first major film role was Sgt. Katey Mulligan in A Private's Affair (1959).
+  Films followed opposite Elvis Presley in Flaming Star (1960), in Voyage to the Bottom of the Sea (1961) and
+  in Five Weeks in a Balloon (1962). Her tie to Rod Serling is The Yellow Canary (1963), the Buzz Kulik
+  thriller that Serling adapted from a novel by Whit Masterson: she played Lissa Paxton, wife of the self-
+  centred pop singer played by Pat Boone, whose baby is kidnapped; Jack Klugman and Steve Forrest also
+  starred. She then played Angela Benedict opposite Tony Randall in 7 Faces of Dr. Lao (1964). From 1965 to
+  1970 she starred as Jeannie in 139 episodes of I Dream of Jeannie, earning Golden Globe nominations in 1966
+  and 1969. Later she starred in Harper Valley PTA (1978) and its television series (1981-1982). She received
+  a star on the Hollywood Walk of Fame in 1988 for her television work, and published the memoir Jeannie Out
+  of the Bottle in 2011.
+timeline:
+- date: "1931-08-23"
+  text: "Born in Tucson, Arizona"
+- date: "1955"
+  text: "Semi-regular on The Johnny Carson Show"
+- date: "1957"
+  text: "How to Marry a Millionaire begins (to 1959)"
+- date: "1959"
+  text: "First major film role, A Private's Affair"
+- date: "1963-05-15"
+  text: "Plays Lissa Paxton in The Yellow Canary, written by Rod Serling"
+- date: "1964"
+  text: "7 Faces of Dr. Lao"
+- date: "1965"
+  text: "I Dream of Jeannie begins (to 1970)"
+- date: "1978"
+  text: "Harper Valley PTA"
+- date: "1988-11-17"
+  text: "Star on the Hollywood Walk of Fame"
+- date: "2011"
+  text: "Publishes the memoir Jeannie Out of the Bottle"
 sources:
 - title: Barbara Eden - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Eden
@@ -19,7 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - serling-films
 categories:
