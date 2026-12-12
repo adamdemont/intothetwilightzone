@@ -24,14 +24,40 @@ tz_credits:
   ref: 2002/the-executions-of-grady-finch
 born: '1953'
 born_place: "New York City, New York"
-bio: >-
-  Ira Steven Behr, fresh from running Star Trek: Deep Space Nine, was one of the executive producers of
-  the 2002 UPN revival and wrote several of its episodes, most notably It's Still a Good Life, the sequel
-  to the 1961 classic that brought back Bill Mumy and Cloris Leachman and cast Mumy's daughter Liliana
-  as Anthony Fremont's even more powerful child. He later worked as an executive producer on Outlander.
 ids:
   wikidata: Q6066272
   imdb: nm0066985
+bio: >-
+  Ira Steven Behr was born in New York City and studied at Lehman College. He was a writer and producer on
+  Fame (1982) and joined Star Trek: The Next Generation as a producer in its third season (1989 to 1990). On
+  Star Trek: Deep Space Nine he rose from supervising producer to co-executive producer and then succeeded
+  Michael Piller as showrunner and executive producer, staying until the series ended in 1999; he was later
+  the driving force behind the documentary What We Left Behind. He was a consulting producer on the second
+  season of Dark Angel, became an executive producer of The 4400, ran the first season of Alphas, and wrote
+  and co-produced Outlander (2014 to 2016). On UPN's 2002 Twilight Zone he was a writer and executive
+  producer, and our episode records credit him as writer of "Shades of Guilt" (2002), "Chosen" (2002), "It's
+  Still a Good Life" (2003), the sequel to "It's a Good Life" with Bill Mumy and Cloris Leachman returning as
+  the grown Anthony Fremont and his mother, and "The Executions of Grady Finch" (2003), written with Frederick
+  Rappaport and Brent V. Friedman.
+timeline:
+- date: "1982"
+  text: "Fame, as writer and producer"
+- date: "1989"
+  text: "Star Trek: The Next Generation (to 1990)"
+- date: "1993"
+  text: "Star Trek: Deep Space Nine, co-executive producer, later showrunner (to 1999)"
+- date: "2002-09-25"
+  text: "\"Shades of Guilt\" airs"
+- date: "2002-11-06"
+  text: "\"Chosen\" airs"
+- date: "2003-02-19"
+  text: "\"It's Still a Good Life\" airs"
+- date: "2003-05-07"
+  text: "\"The Executions of Grady Finch\" airs"
+- date: "2004"
+  text: "The 4400"
+- date: "2014"
+  text: "Outlander (to 2016)"
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
@@ -41,7 +67,7 @@ sources:
   url: https://www.wikidata.org/wiki/Q6066272
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'
 media:
 - title: >-
     The Twilight Zone producer on short-lived revival 20 years later: 'They did not know what they wanted'

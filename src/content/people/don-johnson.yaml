@@ -9,10 +9,40 @@ tz_credits:
   work: Execution
   role: voice cast
 born: '1949-12-15'
+born_place: "Flat Creek, Missouri"
 bio: >-
-  Don Johnson became a 1980s icon as Sonny Crockett on Miami Vice, winning a Golden Globe, and later starred
-  in Nash Bridges and Knives Out. In the radio dramas he voiced the lead roles in "Two" and "Execution."
+  Don Johnson was born in Flat Creek, Missouri, and grew up in Wichita, Kansas, graduating from Wichita South
+  High School in 1967. He studied drama at the University of Kansas on a scholarship, leaving in his second
+  year after winning a place at the American Conservatory Theater in San Francisco. His early films included
+  The Magic Garden of Stanley Sweetheart (1970) and A Boy and His Dog (1975). As the undercover detective
+  Sonny Crockett on Miami Vice (1984 to 1990) he became an international star, winning a 1986 Golden Globe,
+  and that year his recording of "Heartbeat" reached No. 5 on the Billboard Hot 100. He played the title role
+  in CBS's Nash Bridges (1996 to 2001), Big Daddy Bennett in Django Unchained (2012), Richard Drysdale in
+  Knives Out (2019) and Police Chief Judd Crawford in HBO's Watchmen (2019). In The Twilight Zone radio dramas
+  he voiced the leads in two adaptations, according to our radio records: The Man in Montgomery Pittman's
+  "Two" and Joe Caswell in Rod Serling's "Execution".
+timeline:
+- date: "1967"
+  text: "Graduates from Wichita South High School"
+- date: "1970"
+  text: "The Magic Garden of Stanley Sweetheart"
+- date: "1975"
+  text: "A Boy and His Dog"
+- date: "1984"
+  text: "Miami Vice begins (to 1990), as Sonny Crockett"
+- date: "1986"
+  text: "Golden Globe for Miami Vice; \"Heartbeat\""
+- date: "1996"
+  text: "Nash Bridges (to 2001)"
+- date: "2012"
+  text: "Django Unchained"
+- date: "2019"
+  text: "Knives Out; Watchmen"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Don Johnson"
+  url: https://en.wikipedia.org/wiki/Don_Johnson
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Radio roles from our radio records."
+last_verified: '2026-12-11'

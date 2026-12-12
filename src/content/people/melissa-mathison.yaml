@@ -10,14 +10,39 @@ born: '1950-06-03'
 died: '2015-11-04'
 born_place: "Los Angeles, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Screenwriter Melissa Mathison, who had just written E.T. the Extra-Terrestrial for Steven Spielberg,
-  rewrote the script for his Kick the Can segment of Twilight Zone: The Movie and took screen credit under
-  the pseudonym Josh Rogan, alongside George Clayton Johnson and Richard Matheson. Her other screenplays
-  included The Black Stallion, The Indian in the Cupboard, Kundun and The BFG.
 ids:
   wikidata: Q435696
   imdb: nm0558953
+bio: >-
+  Melissa Mathison was born in Los Angeles, graduated from Providence High School in 1968 and attended the
+  University of California, Berkeley, leaving in 1974 to work as an assistant to Francis Ford Coppola on The
+  Godfather Part II. Her screenplay for The Black Stallion (1979) caught Steven Spielberg's attention, and she
+  wrote E.T. the Extra-Terrestrial (1982), which won a Saturn Award and was nominated for the Academy Award
+  for Best Original Screenplay. For Twilight Zone: The Movie (1983) she wrote Spielberg's "Kick the Can"
+  segment, based on George Clayton Johnson's 1962 episode, under the pseudonym Josh Rogan; our film record
+  lists the segment's writers as Johnson, Richard Matheson and Rogan. She later wrote The Indian in the
+  Cupboard (1995), from Lynne Reid Banks's novel, and Kundun (1997), about the Dalai Lama, and her last film,
+  The BFG (2016), was released after her death and dedicated to her. She died in Los Angeles in November 2015,
+  aged 65.
+timeline:
+- date: "1950-06-03"
+  text: "Born in Los Angeles"
+- date: "1974"
+  text: "Assistant on The Godfather Part II"
+- date: "1979"
+  text: "The Black Stallion"
+- date: "1982"
+  text: "E.T. the Extra-Terrestrial; Academy Award nomination"
+- date: "1983"
+  text: "Twilight Zone: The Movie, \"Kick the Can\", as Josh Rogan"
+- date: "1995"
+  text: "The Indian in the Cupboard"
+- date: "1997"
+  text: "Kundun"
+- date: "2015-11-04"
+  text: "Dies in Los Angeles"
+- date: "2016"
+  text: "The BFG, released after her death"
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
@@ -27,4 +52,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q435696
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

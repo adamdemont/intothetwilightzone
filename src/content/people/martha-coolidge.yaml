@@ -16,15 +16,42 @@ tz_credits:
   ref: 1985/shelter-skelter
 born: '1946-08-17'
 born_place: "New Haven, Connecticut"
-bio: >-
-  Martha Coolidge directed three segments of the 1985 revival, Night of the Meek, Quarantine and Shelter
-  Skelter, soon after her breakthrough with Valley Girl (1983). She went on to direct Real Genius and
-  Rambling Rose and served as the first woman president of the Directors Guild of America.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martha_Coolidge
 ids:
   wikidata: Q270092
   imdb: nm0004838
+bio: >-
+  Martha Coolidge was born in New Haven, Connecticut. She studied illustration at the Rhode Island School of
+  Design, where she became its first film major, and earned an MFA from New York University's Tisch School of
+  the Arts. After making documentaries in New York she directed her first feature, Not a Pretty Picture
+  (1976). Valley Girl (1983) was her breakthrough, followed by Real Genius (1985), and Rambling Rose (1991)
+  won three Independent Spirit Awards, including Best Director. She won an Emmy for directing HBO's
+  Introducing Dorothy Dandridge (1999), and from 2002 to 2003 she was the first woman president of the
+  Directors Guild of America. For the 1985 Twilight Zone she directed three episodes, according to our episode
+  records: Rockne S. O'Bannon's "Night of the Meek" (1985), based on Rod Serling's story of a department-store
+  Santa who finds a sack that produces exactly the gift each person wants, "Quarantine" (1986), about a
+  scientist who wakes three centuries later in a peaceful telepathic society, and "Shelter Skelter" (1987),
+  about a survivalist sheltering from a nuclear war.
+timeline:
+- date: "1976"
+  text: "Not a Pretty Picture, her first feature"
+- date: "1983"
+  text: "Valley Girl"
+- date: "1985"
+  text: "Real Genius"
+- date: "1985-12-20"
+  text: "\"Night of the Meek\" airs"
+- date: "1986-02-07"
+  text: "\"Quarantine\" airs"
+- date: "1987-05-21"
+  text: "\"Shelter Skelter\" airs"
+- date: "1991"
+  text: "Rambling Rose"
+- date: "1999"
+  text: "Introducing Dorothy Dandridge; Emmy for directing"
+- date: "2002"
+  text: "First woman president of the Directors Guild of America (to 2003)"
 sources:
 - title: Martha Coolidge - Wikipedia
   url: https://en.wikipedia.org/wiki/Martha_Coolidge
@@ -32,4 +59,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q270092
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

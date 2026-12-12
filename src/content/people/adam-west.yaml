@@ -10,11 +10,37 @@ tz_credits:
   role: voice cast
 born: '1928-09-19'
 died: '2017-06-09'
+born_place: "Walla Walla, Washington"
+died_place: "Los Angeles, California"
 bio: >-
-  Adam West played Batman in the 1960s television series and later found a new audience as Mayor Adam
-  West on Family Guy. He voiced the leads in the radio adaptations of "A Short Drink from a Certain Fountain"
-  and "Still Valley."
+  Adam West was born William West Anderson in Walla Walla, Washington, and earned a degree in literature at
+  Whitman College. He played Colonel Dan McReady in Robinson Crusoe on Mars (1964), whose score was by
+  Twilight Zone composer Nathan Van Cleave, and from 1966 to 1968 he played Batman and Bruce Wayne in ABC's
+  Batman and in the 1966 feature film. He wrote the memoir Back to the Batcave (1994) with Jeff Rovin, and
+  from 2000 he voiced Mayor Adam West, a parody of himself, on Family Guy. He received a star on the Hollywood
+  Walk of Fame in 2012. In The Twilight Zone radio dramas he voiced the leads in two Rod Serling adaptations,
+  according to our radio records: Harmon Gordon in "A Short Drink from a Certain Fountain" and Joe Paradine in
+  "Still Valley". He died of leukemia in Los Angeles in June 2017, aged 88.
+timeline:
+- date: "1928-09-19"
+  text: "Born William West Anderson in Walla Walla, Washington"
+- date: "1964"
+  text: "Robinson Crusoe on Mars"
+- date: "1966"
+  text: "Batman begins on ABC (to 1968); Batman, the film"
+- date: "1994"
+  text: "Memoir Back to the Batcave"
+- date: "2000"
+  text: "Family Guy, as Mayor Adam West"
+- date: "2012-04-05"
+  text: "Star on the Hollywood Walk of Fame"
+- date: "2017-06-09"
+  text: "Dies in Los Angeles"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Adam West"
+  url: https://en.wikipedia.org/wiki/Adam_West
+  publisher: "Wikipedia"
+  note: "Life and career. Radio roles from our radio records."
+last_verified: '2026-12-11'

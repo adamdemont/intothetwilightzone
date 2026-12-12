@@ -7,19 +7,45 @@ tz_credits:
   work: 'Twilight Zone: The Movie'
   role: executive producer
   ref: films/twilight-zone-the-movie
-born: '1946'
+born: "1946-09-13"
+born_place: "Glendale, California"
 bio: >-
-  Frank Marshall was executive producer of Twilight Zone: The Movie (1983), the Warner Bros. anthology produced
-  by Steven Spielberg and John Landis. He was a founding partner of Amblin Entertainment with Spielberg and Kathleen
-  Kennedy, and produced Raiders of the Lost Ark, the Back to the Future films and many others. He also directed
-  films including Arachnophobia and Alive.
+  Frank Marshall is a film producer and director, born in Glendale, California, in 1946. He produced Raiders
+  of the Lost Ark (1981), and in 1981 he co-founded Amblin Entertainment with Steven Spielberg and Kathleen
+  Kennedy. Two years later he was an executive producer of Twilight Zone: The Movie, released on 24 June 1983,
+  the Warner Bros. feature in which Spielberg, John Landis, Joe Dante and George Miller each directed a
+  segment, three of them new versions of original-series episodes. Marshall went on to executive-produce Back
+  to the Future (1985) and produce The Sixth Sense (1999). In 1991 he and Kennedy founded The Kennedy/Marshall
+  Company. As a director he made his feature debut with Arachnophobia (1990), followed by Alive (1993), Congo
+  (1995) and Eight Below (2006). In 2019 he and Kennedy received the Academy's Irving G. Thalberg Memorial
+  Award, which honours "creative producers, whose bodies of work reflect a consistently high quality of motion
+  picture production."
+timeline:
+- date: "1946-09-13"
+  text: "Born in Glendale, California"
+- date: "1981"
+  text: "Produces Raiders of the Lost Ark; co-founds Amblin Entertainment with Spielberg and Kennedy"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie released, with Marshall as executive producer"
+- date: "1985"
+  text: "Executive producer of Back to the Future"
+- date: "1990"
+  text: "Directs his first feature, Arachnophobia"
+- date: "1991"
+  text: "Founds The Kennedy/Marshall Company with Kathleen Kennedy"
+- date: "2019"
+  text: "Irving G. Thalberg Memorial Award, with Kennedy"
 sources:
 - title: 'Wikipedia: Frank Marshall (film producer)'
   url: https://en.wikipedia.org/wiki/Frank_Marshall_(film_producer)
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
+- title: "Frank Marshall (filmmaker)"
+  url: https://en.wikipedia.org/wiki/Frank_Marshall_(filmmaker)
+  publisher: "Wikipedia"
+  note: "Birth, producing and directing career, Thalberg award"
 research_confidence: high
 relevance: core
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/producers

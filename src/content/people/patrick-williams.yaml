@@ -1,13 +1,9 @@
 name: Patrick Williams
-bio: >-
-  American composer, arranger and jazz bandleader (1939-2018), known for The Mary Tyler Moore Show, The Streets
-  of San Francisco and many TV films, and an Emmy winner. He is credited with the music for the 1994 CBS TV movie
-  Twilight Zone: Rod Serling's Lost Classics.
 roles:
 - composer
 relevance: core
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tz_credits:
 - series: 'Twilight Zone: Rod Serling''s Lost Classics (1994 TV film)'
   work: Music
@@ -15,6 +11,33 @@ tz_credits:
   work: Rod Serling's Lost Classics
   role: composer
   ref: films/the-twilight-zone-rod-serlings-lost-classics
+born: "1939-04-23"
+died: "2018-07-25"
+born_place: "Bonne Terre, Missouri"
+died_place: "Santa Monica, California"
+bio: >-
+  Patrick Williams was born in Bonne Terre, Missouri. He took a history degree at Duke University in 1961,
+  then studied composition and conducting at Columbia University after moving to New York. In television he
+  wrote the theme music for The Bob Newhart Show, The Streets of San Francisco and Lou Grant, and music for
+  The Mary Tyler Moore Show and Columbo, winning four Emmys. He scored more than 65 feature films, and as
+  music adaptor on Breaking Away (1979) he was nominated for an Academy Award. He won Grammys for his jazz
+  arrangements, including Best Instrumental Arrangement in 1974, and his An American Concerto was nominated
+  for a Pulitzer Prize. Our records credit him with the music for Rod Serling's Lost Classics (1994), the CBS
+  television film built from material Serling left behind, hosted by James Earl Jones. He died of cancer in
+  Santa Monica in July 2018, aged 79.
+timeline:
+- date: "1939-04-23"
+  text: "Born in Bonne Terre, Missouri"
+- date: "1961"
+  text: "History degree, Duke University"
+- date: "1974"
+  text: "Grammy for Best Instrumental Arrangement"
+- date: "1979"
+  text: "Breaking Away; Academy Award nomination"
+- date: "1994-05-19"
+  text: "Rod Serling's Lost Classics airs on CBS"
+- date: "2018-07-25"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: 'SciFi-Movies – Twilight Zone: Rod Serling''s Lost Classics (1994) credits'
   url: https://scifi-movies.com/en/credits/0001933/twilight-zone-rod-serling-s-lost-classics-1994/
@@ -24,7 +47,9 @@ sources:
   url: https://musiquefantastique.com/genre-film-music-news/r-i-p-patrick-williams/
 - title: 'Wikipedia: Patrick Williams (musician)'
   url: https://en.wikipedia.org/wiki/Patrick_Williams_(musician)
-born: '1939'
-died: '2018'
+- title: "Patrick Williams (composer)"
+  url: https://en.wikipedia.org/wiki/Patrick_Williams_(composer)
+  publisher: "Wikipedia"
+  note: "Life and career. His Lost Classics credit is from our records; the article does not mention it."
 categories:
 - people/composers

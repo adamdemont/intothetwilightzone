@@ -11,14 +11,52 @@ born: '1931-01-17'
 died: '2024-09-09'
 born_place: "Arkabutla, Mississippi"
 died_place: "Pawling, New York"
-bio: >-
-  James Earl Jones, whose bass voice was famous from Darth Vader and countless narrations, hosted and
-  narrated Twilight Zone: Rod Serling's Lost Classics, the 1994 CBS anthology film built from two unproduced
-  Serling works. One of the most honored American actors, he won Tony Awards for The Great White Hope
-  and Fences and received an honorary Academy Award.
 ids:
   wikidata: Q203960
   imdb: nm0000469
+bio: >-
+  James Earl Jones was born in Arkabutla, Mississippi, and at five moved to his grandparents' farm in Dublin,
+  Michigan, where he grew up with a severe stutter. He took a degree in drama at the University of Michigan in
+  1955, having been commissioned as an Army officer, and reached Broadway in Sunrise at Campobello (1958). He
+  made his film debut in Stanley Kubrick's Dr. Strangelove (1964), won a Tony for The Great White Hope (1969)
+  and an Academy Award nomination for its film version (1970), and won a second Tony for August Wilson's
+  Fences (1987). From 1977 he was the voice of Darth Vader, and he voiced Mufasa in The Lion King (1994); his
+  films also included Coming to America (1988), Field of Dreams (1989) and The Hunt for Red October (1990). He
+  received the National Medal of Arts (1992), the Kennedy Center Honors (2002) and an honorary Academy Award
+  (2011). He was the host and narrator of Rod Serling's Lost Classics (1994), the CBS television film built
+  from material Serling left behind, introducing Richard Matheson's "The Theatre" and Serling's own "Where the
+  Dead Are". He died at his home in Pawling, New York, on September 9, 2024, aged 93.
+timeline:
+- date: "1931-01-17"
+  text: "Born in Arkabutla, Mississippi"
+- date: "1955"
+  text: "Drama degree, University of Michigan"
+- date: "1958"
+  text: "Sunrise at Campobello on Broadway"
+- date: "1964"
+  text: "Dr. Strangelove, his film debut"
+- date: "1969"
+  text: "Tony Award for The Great White Hope"
+- date: "1970"
+  text: "Academy Award nomination for The Great White Hope"
+- date: "1977"
+  text: "Star Wars, voicing Darth Vader"
+- date: "1987"
+  text: "Tony Award for Fences"
+- date: "1989"
+  text: "Field of Dreams"
+- date: "1992"
+  text: "National Medal of Arts"
+- date: "1994"
+  text: "The Lion King, voicing Mufasa"
+- date: "1994-05-19"
+  text: "Rod Serling's Lost Classics airs, with Jones as host"
+- date: "2002"
+  text: "Kennedy Center Honors"
+- date: "2011"
+  text: "Honorary Academy Award"
+- date: "2024-09-09"
+  text: "Dies in Pawling, New York"
 sources:
 - title: 'Twilight Zone: Rod Serling''s Lost Classics - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_Rod_Serling%27s_Lost_Classics
@@ -28,4 +66,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q203960
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

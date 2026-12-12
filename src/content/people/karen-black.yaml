@@ -10,11 +10,42 @@ tz_credits:
   role: voice cast
 born: '1939-07-01'
 died: '2013-08-08'
+born_place: "Park Ridge, Illinois"
+died_place: "Los Angeles, California"
 bio: >-
-  Karen Black earned an Oscar nomination for Five Easy Pieces and became a cult horror favorite through
-  Trilogy of Terror and Burnt Offerings. She voiced roles in the radio versions of "The Bewitchin' Pool"
-  and "The Hunt."
+  Karen Black was born Karen Blanche Ziegler in Park Ridge, Illinois. She spent a year at Purdue University
+  and two years studying theatre at Northwestern University under Alvina Krause. After a small part in Easy
+  Rider (1969) she played the waitress Rayette in Five Easy Pieces (1970), which brought her an Academy Award
+  nomination and a Golden Globe for Best Supporting Actress, and she won a second Golden Globe as Myrtle
+  Wilson in The Great Gatsby (1974). She played the stewardess Nancy Pryor in Airport 1975 (1974), a country
+  singer in Nashville (1975), for which she wrote and performed two songs, and a jewel thief in Alfred
+  Hitchcock's last film, Family Plot (1976). Her horror roles in Dan Curtis's anthology film Trilogy of Terror
+  (1975), Burnt Offerings (1976) and House of 1000 Corpses (2003) made her a cult favorite. In The Twilight
+  Zone radio dramas she voiced roles in two Earl Hamner Jr. adaptations, according to our radio records: Aunt
+  T in "The Bewitchin' Pool" and Rachel Simpson in "The Hunt". She died in Los Angeles in August 2013, aged
+  74.
+timeline:
+- date: "1939-07-01"
+  text: "Born Karen Blanche Ziegler in Park Ridge, Illinois"
+- date: "1969"
+  text: "Easy Rider"
+- date: "1970"
+  text: "Five Easy Pieces; Academy Award nomination"
+- date: "1974"
+  text: "The Great Gatsby; Airport 1975"
+- date: "1975"
+  text: "Nashville; Trilogy of Terror"
+- date: "1976"
+  text: "Family Plot; Burnt Offerings"
+- date: "2003"
+  text: "House of 1000 Corpses"
+- date: "2013-08-08"
+  text: "Dies in Los Angeles"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Karen Black"
+  url: https://en.wikipedia.org/wiki/Karen_Black
+  publisher: "Wikipedia"
+  note: "Life and career. Radio roles from our radio records."
+last_verified: '2026-12-11'

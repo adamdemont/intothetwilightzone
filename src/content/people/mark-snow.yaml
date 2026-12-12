@@ -11,14 +11,39 @@ born: '1946-08-26'
 died: '2025-07-04'
 born_place: "Brooklyn, New York"
 died_place: "Washington, Connecticut"
-bio: >-
-  Mark Snow, the composer behind The X-Files' famous whistling theme, was the series composer for the 2002 UPN revival
-  of The Twilight Zone.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Mark_Snow
 ids:
   wikidata: Q534413
   imdb: nm0006296
+bio: >-
+  Mark Snow was born Martin Fulterman in Brooklyn, New York. He graduated from the High School of Music & Art
+  in 1964 and went on to Juilliard, where he and his roommate Michael Kamen formed the band that became the
+  New York Rock & Roll Ensemble. In television he scored 93 episodes of Hart to Hart (1979 to 1984), and his
+  music for The X-Files ran to 217 episodes (1993 to 2002, and 2016 to 2018); its theme, released as a single,
+  topped the French charts and reached No. 2 in the UK. He also scored Millennium (1996 to 1999), Smallville
+  (2001 to 2007), Ghost Whisperer (2005 to 2010) and Blue Bloods (2010 to 2024), and was nominated for a César
+  Award for Private Fears in Public Places (2006). He was the composer for UPN's 2002 revival of The Twilight
+  Zone, credited across its 43 episodes in 2002 and 2003.
+timeline:
+- date: "1946-08-26"
+  text: "Born Martin Fulterman in Brooklyn"
+- date: "1964"
+  text: "Graduates from the High School of Music & Art"
+- date: "1979"
+  text: "Hart to Hart (to 1984)"
+- date: "1993"
+  text: "The X-Files begins"
+- date: "1996"
+  text: "Millennium (to 1999)"
+- date: "2001"
+  text: "Smallville (to 2007)"
+- date: "2002"
+  text: "The Twilight Zone on UPN (to 2003), as series composer"
+- date: "2005"
+  text: "Ghost Whisperer (to 2010)"
+- date: "2010"
+  text: "Blue Bloods (to 2024)"
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
@@ -32,6 +57,6 @@ sources:
   url: https://www.wikidata.org/wiki/Q534413
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 relevance: core
 research_confidence: high

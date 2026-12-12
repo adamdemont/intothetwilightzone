@@ -1,7 +1,6 @@
 name: Billy Goldenberg
 roles:
 - composer
-bio: Composer of the theme and score for the 1969 Night Gallery pilot film.
 tz_credits:
 - series: Night Gallery
   work: Night Gallery (1969 pilot film)
@@ -17,6 +16,33 @@ tz_credits:
   work: The Escape Route
 - series: Night Gallery (1969-1973)
   work: Four in One wheel fanfare
+born_place: "Brooklyn, New York"
+died_place: "New York City, New York"
+bio: >-
+  Billy Goldenberg was born William Leon Goldenberg in Brooklyn, New York, and studied physics and mathematics
+  at Columbia College rather than attend Juilliard. Early on he was hired to write the music for the comedy
+  sketches of An Evening with Nichols and May. He composed the theme and score for the Night Gallery pilot
+  film, broadcast by NBC on November 8, 1969, whose three Rod Serling stories, "The Cemetery", "Eyes" and "The
+  Escape Route", launched the series, and our records also credit him with the fanfare used for NBC's Four in
+  One wheel. He went on to score Steven Spielberg's television film Duel (1971), episodes of Columbo, the
+  first two episodes of Kojak, including its theme, and Woody Allen's Play It Again, Sam (1972). He won Emmy
+  Awards for The Lives of Benjamin Franklin (1974), Queen of the Stardust Ballroom (1975), King and Rage of
+  Angels. He died in New York City in August 2020, aged 84.
+timeline:
+- date: "1936-02-10"
+  text: "Born William Leon Goldenberg in Brooklyn"
+- date: "1969-11-08"
+  text: "The Night Gallery pilot airs, with his theme and score"
+- date: "1971"
+  text: "Duel"
+- date: "1972"
+  text: "Play It Again, Sam"
+- date: "1974"
+  text: "Emmy for The Lives of Benjamin Franklin"
+- date: "1975"
+  text: "Emmy for Queen of the Stardust Ballroom"
+- date: "2020-08-03"
+  text: "Dies in New York City"
 sources:
 - title: 'Wikipedia: Night Gallery (film)'
   url: https://en.wikipedia.org/wiki/Night_Gallery_(film)
@@ -30,7 +56,11 @@ sources:
   url: https://confluencefilmblog.blogspot.com/2010/07/soundtrack-spotlight-2-night-gallery.html
 - title: The Extras – Night Gallery, The UFO Incident, and Composer Billy Goldenberg
   url: https://www.theextras.tv/podcasts/blog-post-billyg-082222
+- title: "Billy Goldenberg"
+  url: https://en.wikipedia.org/wiki/Billy_Goldenberg
+  publisher: "Wikipedia"
+  note: "Life and career. Night Gallery credits from our records."
 research_confidence: medium
 relevance: related
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 locked: true

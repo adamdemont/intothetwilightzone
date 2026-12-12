@@ -9,10 +9,41 @@ tz_credits:
   work: The Shelter
   role: voice cast
 born: '1945-12-17'
+born_place: "Benton Harbor, Michigan"
 bio: >-
-  Ernie Hudson is best known as Winston Zeddemore in Ghostbusters and also played Warden Leo Glynn on
-  Oz. He voiced the leads in the radio adaptations of "Shadow Play" and "The Shelter."
+  Ernie Hudson was born in Benton Harbor, Michigan. He graduated from Wayne State University in 1973, began a
+  doctorate at the University of Minnesota but left to appear on stage in The Great White Hope, and later left
+  the Yale School of Drama after a year to act in Leadbelly. He played Winston Zeddemore in Ghostbusters
+  (1984) and Ghostbusters II (1989), returning for Ghostbusters: Afterlife (2021) and Ghostbusters: Frozen
+  Empire (2024). He played Solomon in The Hand That Rocks the Cradle (1992) and Sergeant Daryl Albrecht in The
+  Crow (1994), and on television he played Warden Leo Glynn on Oz (1997 to 2003), Jacob on Grace and Frankie
+  and Herbert "Magic" Williams on Quantum Leap (2022 to 2024). In The Twilight Zone radio dramas he voiced the
+  leads in two adaptations, according to our radio records: Adam Grant in Charles Beaumont's "Shadow Play" and
+  Dr. Bill Stockton in Rod Serling's "The Shelter".
+timeline:
+- date: "1973"
+  text: "Graduates from Wayne State University"
+- date: "1984"
+  text: "Ghostbusters, as Winston Zeddemore"
+- date: "1989"
+  text: "Ghostbusters II"
+- date: "1992"
+  text: "The Hand That Rocks the Cradle"
+- date: "1994"
+  text: "The Crow"
+- date: "1997"
+  text: "Oz (to 2003), as Warden Leo Glynn"
+- date: "2021"
+  text: "Ghostbusters: Afterlife"
+- date: "2022"
+  text: "Quantum Leap (to 2024)"
+- date: "2024"
+  text: "Ghostbusters: Frozen Empire"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Ernie Hudson"
+  url: https://en.wikipedia.org/wiki/Ernie_Hudson
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). Radio roles from our radio records."
+last_verified: '2026-12-11'

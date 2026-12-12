@@ -16,11 +16,51 @@ tz_credits:
   role: voice cast
 born: '1933-09-18'
 died: '2020-05-15'
+born_place: "Cleveland, Ohio"
+died_place: "Los Angeles, California"
 bio: >-
-  Fred Willard was a master of oblivious comic characters, from Fernwood 2 Night to Best in Show and Anchorman,
-  and earned Emmy nominations for Everybody Loves Raymond and Modern Family. He voiced the leads in four
-  radio adaptations, including "The Howling Man" and "Third from the Sun."
+  Fred Willard was born in Cleveland and raised in Shaker Heights, Ohio, and graduated from the Virginia
+  Military Institute in 1955. One of his earliest jobs was at The Second City in Chicago, and he was a
+  founding member of the improv group Ace Trucking Company, which performed on The Tonight Show more than 50
+  times. He played Jerry Hubbard, Martin Mull's sidekick, on Fernwood 2 Night (1977 to 1978) and was an
+  original cast member of Real People. He appeared in Christopher Guest's This Is Spinal Tap (1984), Waiting
+  for Guffman (1996), Best in Show (2000) and A Mighty Wind (2003), played Ed Harken in Anchorman (2004) and
+  its sequel, and appeared in live action in WALL-E (2008). He was nominated for Emmys as a guest actor on
+  Everybody Loves Raymond and Modern Family, and his final role was in Space Force (2020). In The Twilight
+  Zone radio dramas he voiced leads in four adaptations, according to our radio records: David Ellington in
+  Charles Beaumont's "The Howling Man", Edward Hall in Beaumont's "Perchance to Dream", Max Phillips in Rod
+  Serling's "In Praise of Pip" and Will Sturka in Serling's "Third from the Sun". He died at his home in Los
+  Angeles in May 2020, aged 86.
+timeline:
+- date: "1933-09-18"
+  text: "Born in Cleveland, Ohio"
+- date: "1955"
+  text: "Graduates from the Virginia Military Institute"
+- date: "1977"
+  text: "Fernwood 2 Night (to 1978)"
+- date: "1979"
+  text: "Real People"
+- date: "1984"
+  text: "This Is Spinal Tap"
+- date: "2000"
+  text: "Best in Show"
+- date: "2003"
+  text: "A Mighty Wind; first of three Emmy nominations for Everybody Loves Raymond"
+- date: "2004"
+  text: "Anchorman"
+- date: "2008"
+  text: "WALL-E"
+- date: "2010"
+  text: "Emmy nomination for Modern Family"
+- date: "2020"
+  text: "Space Force, his final role"
+- date: "2020-05-15"
+  text: "Dies in Los Angeles"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Fred Willard"
+  url: https://en.wikipedia.org/wiki/Fred_Willard
+  publisher: "Wikipedia"
+  note: "Life and career. Radio roles from our radio records."
+last_verified: '2026-12-11'

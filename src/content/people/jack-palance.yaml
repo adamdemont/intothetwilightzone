@@ -8,14 +8,51 @@ tz_credits:
   ref: films/the-twilight-zone-rod-serlings-lost-classics
 born: '1919-02-18'
 died: '2006-11-10'
+born_place: "Lattimer Mines, Pennsylvania"
+died_place: "Montecito, California"
 bio: >-
-  Jack Palance was a menacing presence in Shane and Sudden Fear before winning an Academy Award late in
-  life for City Slickers, and he also hosted Ripley's Believe It or Not!. In "Where the Dead Are" he played
-  Dr. Jeremy Wheaton, the physician behind the island's unnatural longevity.
+  Jack Palance was born Volodymyr Palahniuk in Lattimer Mines, Pennsylvania. He boxed in the late 1930s as
+  Jack Brazzo, then trained as a pilot in the U.S. Army Air Forces and was injured in a 1943 B-24 crash. At
+  Stanford he switched from journalism to drama, and on Broadway he understudied Marlon Brando in A Streetcar
+  Named Desire and later replaced him as Stanley Kowalski. He made his film debut in Panic in the Streets
+  (1950) and was nominated for Academy Awards for Sudden Fear (1952) and Shane (1953). In 1956 he starred as
+  the worn-out heavyweight in Rod Serling's Requiem for a Heavyweight on Playhouse 90, which won him a
+  Primetime Emmy. He played the producer Jeremy Prokosch in Jean-Luc Godard's Contempt (1963), hosted Ripley's
+  Believe It or Not! (1982 to 1986), and won the Academy Award for Best Supporting Actor for City Slickers in
+  1992. Nearly four decades after Requiem he returned to Serling's work as Dr. Jeremy Wheaton in Serling's
+  "Where the Dead Are", a segment of Rod Serling's Lost Classics (1994). He died in Montecito, California, in
+  November 2006, aged 87.
+timeline:
+- date: "1919-02-18"
+  text: "Born Volodymyr Palahniuk in Lattimer Mines, Pennsylvania"
+- date: "1943"
+  text: "Injured in a B-24 crash"
+- date: "1950"
+  text: "Panic in the Streets, his film debut"
+- date: "1952"
+  text: "Sudden Fear; Academy Award nomination"
+- date: "1953"
+  text: "Shane; Academy Award nomination"
+- date: "1956-10-11"
+  text: "Requiem for a Heavyweight airs on Playhouse 90"
+- date: "1963"
+  text: "Contempt"
+- date: "1982"
+  text: "Ripley's Believe It or Not! (to 1986)"
+- date: "1992-03-30"
+  text: "Academy Award for City Slickers"
+- date: "1994-05-19"
+  text: "Rod Serling's Lost Classics airs"
+- date: "2006-11-10"
+  text: "Dies in Montecito, California"
 sources:
 - title: 'Twilight Zone: Rod Serling''s Lost Classics - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_Rod_Serling%27s_Lost_Classics
 - title: 'Twilight Zone: Rod Serling''s Lost Classics (1994) credits - Sci-Fi-Movies'
   url: >-
     https://scifi-movies.com/en/credits/0001933/twilight-zone-rod-serling-s-lost-classics-1994/
-last_verified: '2026-11-19'
+- title: "Jack Palance"
+  url: https://en.wikipedia.org/wiki/Jack_Palance
+  publisher: "Wikipedia"
+  note: "Life and career. Requiem and Lost Classics details from our film records."
+last_verified: '2026-12-11'

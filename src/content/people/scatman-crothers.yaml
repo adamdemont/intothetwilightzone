@@ -8,11 +8,42 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1910-05-23'
 died: '1986-11-22'
+born_place: "Terre Haute, Indiana"
+died_place: "Van Nuys, California"
 bio: >-
-  Scatman Crothers was a singer, musician and actor whose credits include The Shining, One Flew Over the
-  Cuckoo's Nest and the sitcom Chico and the Man. In Steven Spielberg's 'Kick the Can' segment he plays
-  the magical newcomer to a retirement home who lets the residents become children again.
+  Scatman Crothers was born Benjamin Sherman Crothers in Terre Haute, Indiana. He began performing at 13,
+  singing and teaching himself guitar and drums, played speakeasies in Terre Haute and formed his own band,
+  and in the 1930s performed on radio in Dayton, Ohio, where he took the name "Scatman" from his scat singing.
+  He voiced Scat Cat in Disney's The Aristocats (1970), the title character of Hong Kong Phooey (1974) and
+  Jazz in The Transformers, and played Louie Wilson on Chico and the Man (1974 to 1978). His films included
+  One Flew Over the Cuckoo's Nest (1975), as Mr. Turkle, The Shootist (1976) and The Shining (1980), as Dick
+  Hallorann. In Twilight Zone: The Movie (1983) he played Mr. Bloom in Steven Spielberg's "Kick the Can"
+  segment, based on George Clayton Johnson's 1962 episode. He died at his home in Van Nuys, California, in
+  November 1986, aged 76.
+timeline:
+- date: "1910-05-23"
+  text: "Born Benjamin Sherman Crothers in Terre Haute, Indiana"
+- date: "1970"
+  text: "The Aristocats, voicing Scat Cat"
+- date: "1974"
+  text: "Chico and the Man (to 1978); Hong Kong Phooey"
+- date: "1975"
+  text: "One Flew Over the Cuckoo's Nest"
+- date: "1976"
+  text: "The Shootist"
+- date: "1980"
+  text: "The Shining, as Dick Hallorann"
+- date: "1983"
+  text: "Twilight Zone: The Movie, as Mr. Bloom"
+- date: "1984"
+  text: "The Transformers, voicing Jazz"
+- date: "1986-11-22"
+  text: "Dies in Van Nuys, California"
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
-last_verified: '2026-11-19'
+- title: "Scatman Crothers"
+  url: https://en.wikipedia.org/wiki/Scatman_Crothers
+  publisher: "Wikipedia"
+  note: "Life and career. Segment details from our film record."
+last_verified: '2026-12-11'

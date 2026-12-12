@@ -10,17 +10,33 @@ tz_credits:
   work: Night Gallery (pilot)
   role: makeup
   ref: films/night-gallery-pilot
-born: '1918'
-died: '1973'
-born_place: "Los Angeles, California"
-died_place: "Los Angeles, California"
-bio: >-
-  Bud Westmore headed makeup on Night Gallery and its 1969 pilot as chief of Universal's makeup department, which
-  created the series' many ghouls and monsters. A member of the Westmore makeup dynasty, he ran Universal's department
-  from 1946 to 1970, overseeing the Creature from the Black Lagoon and the makeup for Spartacus. He died in 1973.
 ids:
   wikidata: Q4983974
   imdb: nm0922863
+born: "1918-01-13"
+died: "1973-06-24"
+born_place: "New Orleans, Louisiana"
+died_place: "Los Angeles, California"
+bio: >-
+  Bud Westmore was born George Hamilton Westmore in New Orleans, the son of George Westmore, of the Westmore
+  family prominent in Hollywood make-up. He headed the make-up department at Universal Studios, where his work
+  included Abbott and Costello Meet Frankenstein (1948), Creature from the Black Lagoon (1954) and Spartacus
+  (1960), and on television The Munsters. At Universal he also did the make-up for Rod Serling's Night
+  Gallery, which our records credit to him from the 1969 pilot film into the series that followed. He died of
+  a heart attack in Los Angeles in June 1973, aged 55.
+timeline:
+- date: "1918-01-13"
+  text: "Born George Hamilton Westmore in New Orleans"
+- date: "1948"
+  text: "Abbott and Costello Meet Frankenstein"
+- date: "1954"
+  text: "Creature from the Black Lagoon"
+- date: "1960"
+  text: "Spartacus"
+- date: "1969-11-08"
+  text: "The Night Gallery pilot airs"
+- date: "1973-06-24"
+  text: "Dies in Los Angeles"
 sources:
 - title: 'Wikipedia: Bud Westmore'
   url: https://en.wikipedia.org/wiki/Bud_Westmore
@@ -34,6 +50,6 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: related
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/crew

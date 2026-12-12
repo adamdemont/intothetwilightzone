@@ -10,17 +10,40 @@ tz_credits:
   work: A Saucer of Loneliness
   role: teleplay
   ref: 1985/a-saucer-of-loneliness
-born: '1944'
-born_place: "Chicago, Illinois"
-bio: >-
-  Science fiction writer David Gerrold, author of Star Trek's The Trouble with Tribbles, wrote two segments
-  for the 1985 revival: A Day in Beaumont, an affectionate pastiche of 1950s alien-invasion films, and
-  A Saucer of Loneliness, adapted from Theodore Sturgeon's story.
 links:
   wikipedia: https://en.wikipedia.org/wiki/David_Gerrold
 ids:
   wikidata: Q1174539
   imdb: nm0314775
+born: "1944-01-24"
+born_place: "Chicago, Illinois"
+bio: >-
+  David Gerrold was born Jerrold David Friedman in Chicago. Days after Star Trek premiered in September 1966
+  he wrote an outline for the series, which became his script for "The Trouble with Tribbles". His novels
+  include When HARLIE Was One (1972), The Man Who Folded Himself (1973) and the War Against the Chtorr series,
+  beginning with A Matter for Men (1983), and his novelette "The Martian Child" won both the Hugo and the
+  Nebula awards. He created the Sleestak for Land of the Lost, and worked on the start of Star Trek: The Next
+  Generation in 1987. For the 1985 Twilight Zone he wrote "A Day in Beaumont" (1986), in which a young couple
+  in a 1950s small town see a meteor land and find signs of an alien invasion, and adapted Theodore Sturgeon's
+  story "A Saucer of Loneliness" (1986), about a shy waitress touched by a tiny flying saucer carrying a
+  message meant for her alone.
+timeline:
+- date: "1944-01-24"
+  text: "Born Jerrold David Friedman in Chicago"
+- date: "1966-09"
+  text: "Outlines \"The Trouble with Tribbles\" for Star Trek"
+- date: "1972"
+  text: "When HARLIE Was One"
+- date: "1973"
+  text: "The Man Who Folded Himself"
+- date: "1983"
+  text: "A Matter for Men, the first Chtorr novel"
+- date: "1986-04-11"
+  text: "\"A Day in Beaumont\" airs"
+- date: "1986-09-27"
+  text: "\"A Saucer of Loneliness\" airs"
+- date: "1987"
+  text: "Star Trek: The Next Generation begins"
 sources:
 - title: David Gerrold - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Gerrold
@@ -28,4 +51,4 @@ sources:
   url: https://www.wikidata.org/wiki/Q1174539
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+last_verified: '2026-12-11'

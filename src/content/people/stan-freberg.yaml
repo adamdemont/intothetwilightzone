@@ -25,12 +25,45 @@ tz_credits:
   role: voice cast
 born: '1926-08-07'
 died: '2015-04-07'
+born_place: "Pasadena, California"
+died_place: "Santa Monica, California"
 bio: >-
-  Stan Freberg was a pioneering radio satirist, voice actor and advertising man, known for comedy records
-  such as "St. George and the Dragonet" and for his work with Warner Bros. cartoons and Time for Beany.
-  His long radio career made him a natural for the Twilight Zone radio dramas, where he voiced the leads
-  in "Four O'Clock," "The Masks" and several others.
+  Stan Freberg was born Stanley Friberg in Pasadena, California. He began voicing cartoons at Warner Bros. in
+  1944, and from 1949 to 1953 he co-voiced and puppeteered Time for Beany with Daws Butler, a series that won
+  three Emmys. His comedy records included the soap-opera parody "John and Marsha" (1951) and the Dragnet
+  parody "St. George and the Dragonet" (1953), a No. 1 hit for four weeks, and Stan Freberg Presents the
+  United States of America, Volume One (1961), which the Library of Congress selected for preservation in
+  2019. In 1957 he replaced Jack Benny on CBS radio with The Stan Freberg Show, which ran 15 episodes after he
+  refused tobacco sponsors. His company Freberg Limited made radio and television commercials that won 21 Clio
+  Awards. He entered the National Radio Hall of Fame in 1995 and hosted the syndicated When Radio Was until
+  2006. In The Twilight Zone radio dramas of the early 2000s he voiced leads in seven adaptations, according
+  to our radio records, among them Oliver Crangle in "Four O'Clock", Wallace V. Whipple in "The Brain Center
+  at Whipple's", Jason Foster in "The Masks", Old Ben in "The Fugitive" and Ben Conroy in "Kick the Can". He
+  died in Santa Monica in April 2015, aged 88.
+timeline:
+- date: "1926-08-07"
+  text: "Born Stanley Friberg in Pasadena, California"
+- date: "1944"
+  text: "Begins at Warner Bros. Cartoons"
+- date: "1949"
+  text: "Time for Beany (to 1953)"
+- date: "1951"
+  text: "\"John and Marsha\""
+- date: "1953"
+  text: "\"St. George and the Dragonet\""
+- date: "1957"
+  text: "The Stan Freberg Show on CBS radio"
+- date: "1961"
+  text: "Stan Freberg Presents the United States of America"
+- date: "1995"
+  text: "National Radio Hall of Fame; begins hosting When Radio Was"
+- date: "2015-04-07"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+- title: "Stan Freberg"
+  url: https://en.wikipedia.org/wiki/Stan_Freberg
+  publisher: "Wikipedia"
+  note: "Life and career. Radio roles from our radio records."
+last_verified: '2026-12-11'

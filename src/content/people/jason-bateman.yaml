@@ -7,11 +7,45 @@ tz_credits:
   role: guest star
   ref: 2002/burned
 born: '1969-01-14'
+born_place: "Rye, New York"
 bio: >-
-  A child actor of the 1980s, Jason Bateman returned to prominence as Michael Bluth on Arrested Development
-  and later starred in, directed and produced the Netflix drama Ozark, winning an Emmy for directing.
-  He starred as a ruthless real estate developer in "Burned," which closed out the 2002 series' run.
+  Jason Bateman was born in Rye, New York, and acted as a child on Little House on the Prairie (1981 to 1982),
+  as Derek Taylor on Silver Spoons (1982 to 1984) and on The Hogan Family (1986 to 1991), where he also
+  directed episodes. From 2003 he played Michael Bluth on Arrested Development, winning a Golden Globe for
+  Best Actor in a Television Comedy. His films include Juno (2007), Horrible Bosses (2011) and Game Night
+  (2018), and he voiced Nick Wilde in Zootopia (2016). He played Marty Byrde on Netflix's Ozark (2017 to 2022)
+  and won the 2019 Primetime Emmy for directing its second-season premiere, and in 2020 he co-created the
+  podcast SmartLess with Will Arnett and Sean Hayes. On UPN's 2002 Twilight Zone he starred in "Burned"
+  (2003), the story, according to our episode record, of an agoraphobic real-estate tycoon locked away in his
+  home who is visited by the ghosts of children who died in a fire he started years before.
+timeline:
+- date: "1981"
+  text: "Little House on the Prairie (to 1982)"
+- date: "1982"
+  text: "Silver Spoons (to 1984)"
+- date: "1986"
+  text: "The Hogan Family (to 1991)"
+- date: "2003"
+  text: "Arrested Development begins, as Michael Bluth"
+- date: "2003-05-21"
+  text: "\"Burned\" airs"
+- date: "2007"
+  text: "Juno"
+- date: "2011"
+  text: "Horrible Bosses"
+- date: "2016"
+  text: "Zootopia, voicing Nick Wilde"
+- date: "2017"
+  text: "Ozark begins (to 2022), as Marty Byrde"
+- date: "2019"
+  text: "Primetime Emmy for directing Ozark"
+- date: "2020"
+  text: "SmartLess"
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+- title: "Jason Bateman"
+  url: https://en.wikipedia.org/wiki/Jason_Bateman
+  publisher: "Wikipedia"
+  note: "Career facts only (living person). His Twilight Zone role is from our episode record; the article does not mention it."
+last_verified: '2026-12-11'
