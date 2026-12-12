@@ -3,17 +3,47 @@ roles:
 - actor
 born: '1924-07-19'
 died: '2009-01-03'
-born_place: "Miami, Florida"
-died_place: "Carolina Beach, North Carolina"
-bio: >-
-  Pat Hingle starred as the toy designer obsessed with returning to his childhood street in "The Incredible World
-  of Horace Ford" (1963), and guest-starred in the two-part "The Mourners for Johnny Sharp" on Rod Serling's The
-  Loner. A Tony-nominated stage actor, he appeared in On the Waterfront and Splendor in the Grass and played Commissioner
-  Gordon in four Batman films.
 relevance: core
 ids:
   wikidata: Q165283
   imdb: nm0385757
+born_place: "Miami, Florida"
+died_place: "Carolina Beach, North Carolina"
+bio: >-
+  Pat Hingle, born Martin Patterson Hingle in Miami in 1924, enlisted in the U.S. Navy in December 1941 and
+  served on the destroyer USS Marshall in the Second World War, and was recalled during the Korean War. He
+  joined the Actors Studio in 1952, which led to his first Broadway show, End as a Man. On Broadway he played
+  Gooper in Cat on a Hot Tin Roof (1955), earned a Tony nomination for The Dark at the Top of the Stairs and
+  won rave reviews in the title role of J.B. (1958). His uncredited first film role was a bartender in On the
+  Waterfront (1954), and he played Warren Beatty's father in Splendor in the Grass (1961). On The Twilight
+  Zone he starred as Horace Ford in Reginald Rose's "The Incredible World of Horace Ford", directed by Abner
+  Biberman and aired on 18 April 1963: a toy designer approaching middle age keeps reminiscing about his
+  perfect boyhood on Randolph Street, and when he goes back he finds it exactly as he left it. He also guest-
+  starred in "The Mourners for Johnny Sharp", the only two-part story on Rod Serling's western The Loner,
+  aired on 5 and 12 February 1966. Later he played Judge Adam Fenton in Hang 'Em High (1968), Chief Jannings
+  in Sudden Impact (1983) and Commissioner Jim Gordon in Batman (1989) and its three sequels. He died at home
+  in Carolina Beach, North Carolina, on 3 January 2009.
+timeline:
+- date: "1924-07-19"
+  text: "Born Martin Patterson Hingle in Miami, Florida"
+- date: "1941-12"
+  text: "Enlists in the U.S. Navy"
+- date: "1952"
+  text: "Joins the Actors Studio"
+- date: "1954"
+  text: "First film role, in On the Waterfront"
+- date: "1958"
+  text: "Stars in J.B. on Broadway"
+- date: "1963-04-18"
+  text: "Stars in \"The Incredible World of Horace Ford\" (The Twilight Zone)"
+- date: "1966-02-05"
+  text: "Guest-stars in \"The Mourners for Johnny Sharp\" (The Loner)"
+- date: "1968"
+  text: "Hang 'Em High"
+- date: "1989"
+  text: "Plays Commissioner Gordon in Batman"
+- date: "2009-01-03"
+  text: "Dies at home in Carolina Beach, North Carolina"
 sources:
 - title: Pat Hingle - Wikipedia
   url: https://en.wikipedia.org/wiki/Pat_Hingle
@@ -26,6 +56,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

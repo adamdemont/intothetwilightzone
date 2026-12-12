@@ -3,17 +3,42 @@ roles:
 - actor
 born: '1928-10-01'
 died: '1973-11-25'
-born_place: "Joniškis, Lithuania"
-died_place: "London, United Kingdom"
-bio: >-
-  Laurence Harvey starred in "The Caterpillar" (1972), one of Night Gallery's most notorious segments, as a man
-  in colonial Borneo whose plot to have an earwig placed in a rival's ear goes horribly wrong. He received an Academy
-  Award nomination for Room at the Top (1959) and starred in The Manchurian Candidate (1962) and Butterfield 8.
-  He died of cancer the year after The Caterpillar aired.
 relevance: related
 ids:
   wikidata: Q374045
   imdb: nm0002131
+born_place: "Joniškis, Lithuania"
+died_place: "Hampstead, London"
+bio: >-
+  Laurence Harvey was born Zvi Mosheh Skikne in Joniškis, Lithuania, in 1928; he later gave 1927 as his birth
+  year so that he could join the South African Navy at 14, and that year appears in many sources. His family
+  moved to South Africa when he was about five, and he grew up in Johannesburg. In London he enrolled at the
+  Royal Academy of Dramatic Art but left after three months. Room at the Top (1959) brought him Academy Award
+  and BAFTA nominations for Best Actor. In 1960 John Wayne chose him to play William Barret Travis in The
+  Alamo, and he starred opposite Elizabeth Taylor in BUtterfield 8; in 1962 he played the brainwashed Raymond
+  Shaw in The Manchurian Candidate. He made his directing debut with The Ceremony (1963) and helped John
+  Schlesinger finance Darling (1965). On Night Gallery he starred in Rod Serling's "The Caterpillar", directed
+  by Jeannot Szwarc and aired on 1 March 1972, as a man in colonial Borneo whose plot to kill a rival by
+  having a burrowing insect dropped into his ear goes horribly wrong; Joanna Pettet co-starred. He died of
+  stomach cancer in Hampstead, London, on 25 November 1973, aged 45, and his last film as director and star,
+  Welcome to Arrow Beach, was released the next year.
+timeline:
+- date: "1928-10-01"
+  text: "Born Zvi Mosheh Skikne in Joniškis, Lithuania"
+- date: "1959"
+  text: "Room at the Top; Oscar nomination for Best Actor"
+- date: "1960"
+  text: "The Alamo and BUtterfield 8"
+- date: "1962"
+  text: "Plays Raymond Shaw in The Manchurian Candidate"
+- date: "1963"
+  text: "Directs The Ceremony"
+- date: "1972-03-01"
+  text: "Stars in Rod Serling's \"The Caterpillar\" (Night Gallery)"
+- date: "1973-11-25"
+  text: "Dies in Hampstead, London, aged 45"
+- date: "1974"
+  text: "Welcome to Arrow Beach released"
 sources:
 - title: Laurence Harvey - Wikipedia
   url: https://en.wikipedia.org/wiki/Laurence_Harvey
@@ -24,7 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

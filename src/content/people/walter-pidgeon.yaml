@@ -1,18 +1,47 @@
 name: Walter Pidgeon
 born: '1897-09-23'
 died: '1984-09-25'
-born_place: "Saint John, Canada"
-died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  Walter Pidgeon played Colonel Edward Hall, the stern military father of a court-martialed POW (Paul Newman), in
-  The Rack (1956), MGM's film of Rod Serling's teleplay. He was nominated for Academy Awards for Mrs. Miniver and
-  Madame Curie and played Dr. Morbius in Forbidden Planet.
 relevance: related
 ids:
   wikidata: Q350640
   imdb: nm0682074
+born_place: "Saint John, New Brunswick, Canada"
+died_place: "Santa Monica, California"
+bio: >-
+  Walter Pidgeon, born in Saint John, New Brunswick, in 1897, volunteered in the First World War as a
+  lieutenant with the 65th Battery of the Royal Regiment of Canadian Artillery, though he never saw action.
+  Elsie Janis hired him as a singer for her revue, and he made his featured Broadway debut in Puzzles of 1925.
+  His first film was Mannequin (1925), and after a return to New York in 1928 he starred in early sound
+  musicals including Bride of the Regiment and Viennese Nights (both 1930). Back in films from Saratoga
+  (1937), he starred in How Green Was My Valley (1941), the year's Best Picture, and was nominated for the
+  Academy Award for Best Actor for Mrs. Miniver (1942) and Madame Curie (1943). He was president of the Screen
+  Actors Guild from 1952 to 1957. In The Rack, MGM's film of Rod Serling's television play, released on 2
+  November 1956, he played Colonel Edward W. Hall Sr., the stern military father of Paul Newman's Captain
+  Hall, a Korean War prisoner court-martialed for collaborating with his captors. The same year he played Dr.
+  Morbius in Forbidden Planet. He returned to Broadway in Take Me Along, earning a Tony nomination, and played
+  the Senate majority leader in Advise & Consent (1962). He died in Santa Monica, California, on 25 September
+  1984.
+timeline:
+- date: "1897-09-23"
+  text: "Born in Saint John, New Brunswick"
+- date: "1925"
+  text: "Featured Broadway debut in Puzzles of 1925; first film, Mannequin"
+- date: "1941"
+  text: "How Green Was My Valley"
+- date: "1942"
+  text: "Oscar nomination for Mrs. Miniver"
+- date: "1952"
+  text: "Becomes president of the Screen Actors Guild (to 1957)"
+- date: "1956"
+  text: "Plays Dr. Morbius in Forbidden Planet"
+- date: "1956-11-02"
+  text: "The Rack, from Rod Serling's teleplay, released"
+- date: "1962"
+  text: "Advise & Consent"
+- date: "1984-09-25"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Walter Pidgeon - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Pidgeon
@@ -23,6 +52,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

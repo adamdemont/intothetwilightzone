@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1934-03-01'
 died: '1983-10-08'
-born_place: "East Harlem, New York"
-died_place: "Encino, California"
-bio: >-
-  Joan Hackett played Esther, the much-mocked young wife of the cruel critic Fitzgerald Fortune (Barry Morse), in
-  "A Piano in the House" (1962), in which a player piano draws out people's hidden selves. She starred in Sidney
-  Lumet's The Group (1966) and Support Your Local Sheriff!, and received an Academy Award nomination and a Golden
-  Globe for Only When I Laugh (1981).
 relevance: core
 ids:
   wikidata: Q273541
   imdb: nm0352466
+born_place: "New York City"
+died_place: "Los Angeles, California"
+bio: >-
+  Joan Hackett, born in East Harlem, New York City, in 1934, grew up in Elmhurst, Queens, where she worked as
+  a model before turning to acting. On The Twilight Zone she had a leading role as Esther Fortune in Earl
+  Hamner Jr.'s "A Piano in the House", directed by David Greene and aired on 16 February 1962, as the much-
+  mocked young wife of the cruel theater critic Fitzgerald Fortune, played by Barry Morse, who buys an old
+  player piano whose tunes make anyone who hears them reveal their true nature. Her Off-Broadway performance
+  as Chris in Call Me by My Rightful Name won her an Obie Award, a Theatre World Award and the Drama Desk
+  Vernon Rice Award in 1961. In Sidney Lumet's The Group (1966) she played Dottie Renfrew Latham, earning a
+  BAFTA nomination, and she played Catherine Allen opposite Charlton Heston in Will Penny (1968) and Prudy
+  Perkins opposite James Garner in Support Your Local Sheriff! (1969). As Toby Landau in Only When I Laugh
+  (1981) she won the Golden Globe for Best Supporting Actress and was nominated for the Academy Award. She
+  died in Los Angeles on 8 October 1983.
+timeline:
+- date: "1934-03-01"
+  text: "Born in East Harlem, New York City"
+- date: "1961"
+  text: "Obie and Theatre World Awards for Call Me by My Rightful Name"
+- date: "1962-02-16"
+  text: "Plays Esther Fortune in \"A Piano in the House\" (The Twilight Zone)"
+- date: "1966"
+  text: "Plays Dottie in The Group"
+- date: "1968"
+  text: "Will Penny"
+- date: "1981"
+  text: "Only When I Laugh; Golden Globe and Oscar nomination"
+- date: "1983-10-08"
+  text: "Dies in Los Angeles"
 sources:
 - title: Joan Hackett - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Hackett
@@ -24,6 +46,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

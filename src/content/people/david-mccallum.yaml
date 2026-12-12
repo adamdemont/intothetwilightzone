@@ -3,18 +3,43 @@ roles:
 - actor
 born: '1933-09-19'
 died: '2023-09-25'
-born_place: "Maryhill, United Kingdom"
-died_place: "NewYork–Presbyterian Hospital, New York"
-bio: >-
-  David McCallum starred in "The Phantom Farmhouse" (1971), the Night Gallery adaptation of Seabury Quinn's werewolf
-  story, as a psychiatrist who falls for a mysterious woman from an isolated farmhouse. The Scottish actor became
-  a 1960s idol as Illya Kuryakin in The Man from U.N.C.L.E., starred in The Invisible Man (1975) and Sapphire &
-  Steel, and played the medical examiner Ducky Mallard on NCIS for twenty years. He also starred in The Outer Limits
-  episode "The Sixth Finger."
 relevance: related
 ids:
   wikidata: Q313023
   imdb: nm0564724
+born_place: "Glasgow, Scotland"
+died_place: "New York City"
+bio: >-
+  David McCallum, born in Glasgow in 1933, trained at the Royal Academy of Dramatic Art from 1949 to 1951. In
+  British films he played Harold Bride, the Titanic's junior radio operator, in A Night to Remember (1958),
+  and he played Eric Ashley-Pitt in The Great Escape (1963). He became internationally known as the secret
+  agent Illya Kuryakin in The Man from U.N.C.L.E. (1964-1968), a role that brought two Primetime Emmy
+  nominations and a Golden Globe nomination. For Night Gallery he starred as Dr. Joel Winter, a psychiatrist,
+  in "The Phantom Farmhouse", Halsted Welles's adaptation of a Seabury Quinn werewolf story, directed by
+  Jeannot Szwarc and aired on 20 October 1971: Winter falls for a mysterious young woman, played by Linda
+  Marsh, who lives in a farmhouse near his sanitarium; David Carradine also appeared. McCallum went on to star
+  in the American series The Invisible Man (1975-1976) and to play Steel opposite Joanna Lumley in Britain's
+  Sapphire & Steel (1979-1982). From 2003 he played Dr. Donald "Ducky" Mallard, the chief medical examiner on
+  NCIS, for twenty seasons. He died in New York City on 25 September 2023, aged 90.
+timeline:
+- date: "1933-09-19"
+  text: "Born in Glasgow, Scotland"
+- date: "1949"
+  text: "Enters the Royal Academy of Dramatic Art"
+- date: "1958"
+  text: "Plays Harold Bride in A Night to Remember"
+- date: "1963"
+  text: "The Great Escape"
+- date: "1964"
+  text: "The Man from U.N.C.L.E. begins (to 1968)"
+- date: "1971-10-20"
+  text: "Plays Dr. Joel Winter in \"The Phantom Farmhouse\" (Night Gallery)"
+- date: "1979"
+  text: "Sapphire & Steel begins"
+- date: "2003"
+  text: "Begins playing Ducky Mallard on NCIS"
+- date: "2023-09-25"
+  text: "Dies in New York City, aged 90"
 sources:
 - title: David McCallum - Wikipedia
   url: https://en.wikipedia.org/wiki/David_McCallum
@@ -25,7 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

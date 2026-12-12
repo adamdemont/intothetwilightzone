@@ -5,18 +5,46 @@ roles:
 - director
 born: '1915-05-06'
 died: '1985-10-10'
-born_place: "Kenosha, Wisconsin"
-died_place: "Los Angeles, California"
-bio: >-
-  Orson Welles narrated "Silent Snow, Secret Snow" (1971), Gene Kearney's Night Gallery adaptation of Conrad Aiken's
-  story about a boy withdrawing into an imagined world of falling snow; his voice carries nearly the whole segment.
-  Welles had already changed broadcasting with The War of the Worlds (1938), the radio panic that Rod Serling's
-  generation grew up remembering, and changed cinema with Citizen Kane (1941). His later work included Touch of
-  Evil, Chimes at Midnight and F for Fake.
 relevance: related
 ids:
   wikidata: Q24829
   imdb: nm0000080
+born_place: "Kenosha, Wisconsin"
+died_place: "Los Angeles, California"
+bio: >-
+  Orson Welles, born in Kenosha, Wisconsin, in 1915, was a director, actor and broadcaster whose work in radio
+  shaped the generation of writers that included Rod Serling. With John Houseman he founded the Mercury
+  Theatre, which opened on 11 November 1937 with Caesar, and the Mercury's radio adaptation of The War of the
+  Worlds, broadcast on 30 October 1938, brought him instant fame. His first feature, Citizen Kane (1941),
+  which he co-wrote, produced, directed and starred in, received nine Oscar nominations and won for Best
+  Original Screenplay, shared with Herman J. Mankiewicz. RKO cut his next film, The Magnificent Ambersons
+  (1942), against his wishes. As an actor he played Harry Lime in The Third Man (1949); as a director he went
+  on to Touch of Evil (1958) and Chimes at Midnight. He received an honorary Academy Award in 1970 and the
+  American Film Institute's Life Achievement Award in 1975. For Night Gallery he narrated "Silent Snow, Secret
+  Snow", Gene Kearney's adaptation of Conrad Aiken's story about a boy withdrawing into an imagined world of
+  falling snow, which aired on 20 October 1971; his voice carries nearly the whole segment. He died in Los
+  Angeles on 10 October 1985.
+timeline:
+- date: "1915-05-06"
+  text: "Born in Kenosha, Wisconsin"
+- date: "1937-11-11"
+  text: "The Mercury Theatre opens with Caesar"
+- date: "1938-10-30"
+  text: "The War of the Worlds broadcast"
+- date: "1941"
+  text: "Citizen Kane; Oscar for Best Original Screenplay"
+- date: "1949"
+  text: "Plays Harry Lime in The Third Man"
+- date: "1958"
+  text: "Directs Touch of Evil"
+- date: "1970"
+  text: "Honorary Academy Award"
+- date: "1971-10-20"
+  text: "Narrates \"Silent Snow, Secret Snow\" (Night Gallery)"
+- date: "1975"
+  text: "AFI Life Achievement Award"
+- date: "1985-10-10"
+  text: "Dies in Los Angeles"
 sources:
 - title: Orson Welles - Wikipedia
   url: https://en.wikipedia.org/wiki/Orson_Welles
@@ -27,7 +55,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

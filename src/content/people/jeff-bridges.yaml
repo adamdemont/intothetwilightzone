@@ -2,16 +2,38 @@ name: Jeff Bridges
 roles:
 - actor
 born: '1949-12-04'
-born_place: "Los Angeles, California"
-bio: >-
-  Jeff Bridges appeared as a teenager in "The Ordeal of Bud Windom," an episode of Rod Serling's western The Loner
-  (1965-66), which starred his father Lloyd Bridges. He won the Academy Award for Best Actor for Crazy Heart (2009)
-  after earlier nominations for The Last Picture Show, Thunderbolt and Lightfoot and Starman, and is widely known
-  as The Dude in The Big Lebowski.
 relevance: related
 ids:
   wikidata: Q174843
   imdb: nm0000313
+born_place: "Los Angeles, California"
+bio: >-
+  Jeff Bridges is an American actor, born in Los Angeles in 1949, who began on television as a boy alongside
+  his father, Lloyd Bridges, in Sea Hunt (1958-1960). His Rod Serling connection is The Loner, Serling's half-
+  hour CBS western starring his father as William Colton, a Union cavalry officer drifting west after the
+  Civil War. Jeff played a supporting role in its fifteenth episode, "The Ordeal of Bud Windom", written by
+  Norman Katkov, directed by Paul Henreid and aired on 25 December 1965, with Sonny Tufts. He went on to
+  Academy Award nominations for The Last Picture Show (1971), Thunderbolt and Lightfoot (1974) and Starman
+  (1984), and became widely known as the Dude in the Coen brothers' The Big Lebowski (1998). He won the
+  Academy Award for Best Actor for Crazy Heart (2009) and was nominated again for True Grit (2010) and Hell or
+  High Water (2016). From 2022 he starred in FX's The Old Man, earning Emmy and Golden Globe nominations.
+timeline:
+- date: "1949-12-04"
+  text: "Born in Los Angeles, California"
+- date: "1958"
+  text: "Appears with his father in Sea Hunt"
+- date: "1965-12-25"
+  text: "Supporting role in \"The Ordeal of Bud Windom\" (The Loner)"
+- date: "1971"
+  text: "Oscar nomination for The Last Picture Show"
+- date: "1984"
+  text: "Oscar nomination for Starman"
+- date: "1998"
+  text: "The Big Lebowski"
+- date: "2009"
+  text: "Crazy Heart; Academy Award for Best Actor"
+- date: "2022"
+  text: "Begins The Old Man on FX"
 sources:
 - title: Jeff Bridges - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Bridges
@@ -20,7 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - the-loner
 categories:

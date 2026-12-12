@@ -1,18 +1,50 @@
 name: Geraldine Page
 born: '1924-11-22'
 died: '1987-06-13'
-born_place: "Kirksville, Missouri"
-died_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Geraldine Page starred in three Night Gallery segments: "The Sins of the Fathers" (1972), as a Welsh widow who
-  hires her son out as a sin-eater, "Stop Killing Me" (1972) and "Something in the Woodwork" (1973). One of the
-  great American stage and film actresses, she was nominated for eight Academy Awards and won for The Trip to Bountiful.
 relevance: related
 ids:
   wikidata: Q228650
   imdb: nm0656183
+born_place: "Kirksville, Missouri"
+died_place: "New York City"
+bio: >-
+  Geraldine Page, born in Kirksville, Missouri, in 1924, graduated from the Goodman School of Drama at the Art
+  Institute of Chicago in 1945. Her breakthrough came Off-Broadway in Summer and Smoke (1952), directed by
+  José Quintero at Circle in the Square, which won her a Drama Desk Award. Her film debut, Hondo (1953),
+  brought an Oscar nomination for Best Supporting Actress, and she played the fading star of Sweet Bird of
+  Youth on Broadway (1959-1960), earning her first Tony nomination, and in the 1962 film, earning an Oscar
+  nomination for Best Actress. On television she won Emmys for A Christmas Memory (1967) and The Thanksgiving
+  Visitor (1969). She made three appearances on Night Gallery: Jack Laird's "Stop Killing Me", aired on 9
+  February 1972; "The Sins of the Fathers", Halsted Welles's story of a Welsh widow who hires her son out as a
+  sin-eater, with Richard Thomas, aired on 23 February 1972; and Rod Serling's "Something in the Woodwork",
+  aired on 14 January 1973. After a long run of nominations she won the Academy Award for Best Actress for The
+  Trip to Bountiful (1985), a part the Los Angeles Times called "the performance of a lifetime." She died in
+  New York City on 13 June 1987.
+timeline:
+- date: "1924-11-22"
+  text: "Born in Kirksville, Missouri"
+- date: "1945"
+  text: "Graduates from the Goodman School of Drama"
+- date: "1952"
+  text: "Summer and Smoke Off-Broadway"
+- date: "1953"
+  text: "Film debut in Hondo; first Oscar nomination"
+- date: "1959"
+  text: "Sweet Bird of Youth on Broadway"
+- date: "1967"
+  text: "Emmy for A Christmas Memory"
+- date: "1972-02-09"
+  text: "Stars in \"Stop Killing Me\" (Night Gallery)"
+- date: "1972-02-23"
+  text: "Stars in \"The Sins of the Fathers\" (Night Gallery)"
+- date: "1973-01-14"
+  text: "Stars in Rod Serling's \"Something in the Woodwork\" (Night Gallery)"
+- date: "1985"
+  text: "The Trip to Bountiful; Academy Award for Best Actress"
+- date: "1987-06-13"
+  text: "Dies in New York City"
 sources:
 - title: Geraldine Page - Wikipedia
   url: https://en.wikipedia.org/wiki/Geraldine_Page
@@ -21,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

@@ -1,18 +1,46 @@
 name: Rod Steiger
 born: '1925-04-14'
 died: '2002-07-09'
-born_place: "Westhampton, New York"
-died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Rod Steiger starred as the guilt-ridden sheriff in A Town Has Turned to Dust (1958), Rod Serling's Playhouse 90
-  drama about a lynching, a story CBS forced him to move from the Emmett Till case to the 1870s Southwest. He won
-  the Academy Award for In the Heat of the Night and was nominated for On the Waterfront and The Pawnbroker.
 relevance: related
 ids:
   wikidata: Q273215
   imdb: nm0001768
+born_place: "Westhampton, New York"
+died_place: "Los Angeles, California"
+bio: >-
+  Rod Steiger, born in Westhampton, New York, in 1925, enlisted in the U.S. Navy in 1942, served aboard the
+  USS Taussig from 1944 and saw action in the South Pacific, including the Battle of Iwo Jima. After the war
+  he studied method acting at the Actors Studio, founded in 1947, and worked in live television drama, playing
+  the title role in Marty on the Goodyear Television Playhouse on 24 May 1953. His film career took off with
+  On the Waterfront (1954), which brought him an Oscar nomination, and he played Jud Fry in Oklahoma! (1955).
+  For Rod Serling he starred in A Town Has Turned to Dust, broadcast on Playhouse 90 on 19 June 1958, directed
+  by John Frankenheimer and co-starring William Shatner: Serling's second attempt at the Emmett Till story,
+  about a lynching in a drought-stricken town, which CBS made him move to the 1870s Southwest with a Mexican
+  rather than a Black victim. It still earned an Emmy nomination. Steiger won the Silver Bear in Berlin and an
+  Oscar nomination for The Pawnbroker (1964), played Komarovsky in Doctor Zhivago (1965) and won the Academy
+  Award for Best Actor as Bill Gillespie in In the Heat of the Night (1967). He played Napoleon in Waterloo
+  (1970) and died in Los Angeles on 9 July 2002, aged 77.
+timeline:
+- date: "1925-04-14"
+  text: "Born in Westhampton, New York"
+- date: "1942"
+  text: "Enlists in the U.S. Navy"
+- date: "1953-05-24"
+  text: "Plays Marty on the Goodyear Television Playhouse"
+- date: "1954"
+  text: "On the Waterfront; first Oscar nomination"
+- date: "1958-06-19"
+  text: "Stars in Rod Serling's A Town Has Turned to Dust (Playhouse 90)"
+- date: "1964"
+  text: "The Pawnbroker"
+- date: "1967"
+  text: "In the Heat of the Night; Academy Award for Best Actor"
+- date: "1970"
+  text: "Plays Napoleon in Waterloo"
+- date: "2002-07-09"
+  text: "Dies in Los Angeles, aged 77"
 sources:
 - title: Rod Steiger - Wikipedia
   url: https://en.wikipedia.org/wiki/Rod_Steiger
@@ -23,6 +51,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

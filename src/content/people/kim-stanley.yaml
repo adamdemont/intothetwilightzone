@@ -3,16 +3,43 @@ roles:
 - actor
 born: '1925-02-11'
 died: '2001-08-20'
-born_place: "Tularosa, New Mexico"
-died_place: "Santa Fe, New Mexico"
-bio: >-
-  Kim Stanley starred opposite Patrick O'Neal in "A Fear of Spiders" (1971), the Night Gallery segment in which
-  a cruel food writer is visited by a giant spider. A legendary stage actress of the 1950s, she was Oscar-nominated
-  for Séance on a Wet Afternoon and Frances and won an Emmy for Ben Casey.
 relevance: related
 ids:
   wikidata: Q259474
   imdb: nm0822535
+born_place: "Tularosa, New Mexico"
+died_place: "Santa Fe, New Mexico"
+bio: >-
+  Kim Stanley, born Patricia Reid in Tularosa, New Mexico, in 1925, was a stage and screen actress. On
+  Broadway she played Millie Owens in Picnic, which opened on 19 February 1953, and Cherie in Bus Stop, which
+  opened on 2 March 1955, and she was nominated for the Tony Award for Best Actress in a Play for A Touch of
+  the Poet (1958-59) and A Far Country (1961-62). Her first film was The Goddess (1958), as Emily Ann
+  Faulkner. She won an Emmy for "A Cardinal Act of Mercy" on Ben Casey (1963) and was nominated for the
+  Academy Award for Best Actress for Séance on a Wet Afternoon (1964). For Night Gallery she played Elizabeth
+  Croft, the lonely neighbor, in Rod Serling's "A Fear of Spiders", directed by John Astin and aired on 6
+  October 1971, opposite Patrick O'Neal as a cold food critic who rebuffs her and is then plagued by a spider
+  that keeps growing. She was nominated again, for Best Supporting Actress, as Lillian Farmer in Frances
+  (1982). Later in life she preferred teaching, in New York City, Los Angeles and Santa Fe. She died in Santa
+  Fe on 20 August 2001, aged 76.
+timeline:
+- date: "1925-02-11"
+  text: "Born Patricia Reid in Tularosa, New Mexico"
+- date: "1953-02-19"
+  text: "Picnic opens on Broadway"
+- date: "1955-03-02"
+  text: "Bus Stop opens on Broadway"
+- date: "1958"
+  text: "First film, The Goddess"
+- date: "1963"
+  text: "Emmy for Ben Casey"
+- date: "1964"
+  text: "Oscar nomination for Séance on a Wet Afternoon"
+- date: "1971-10-06"
+  text: "Plays Elizabeth Croft in \"A Fear of Spiders\" (Night Gallery)"
+- date: "1982"
+  text: "Oscar nomination for Frances"
+- date: "2001-08-20"
+  text: "Dies in Santa Fe, New Mexico, aged 76"
 sources:
 - title: Kim Stanley - Wikipedia
   url: https://en.wikipedia.org/wiki/Kim_Stanley
@@ -23,6 +50,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

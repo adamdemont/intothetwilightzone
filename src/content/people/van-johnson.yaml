@@ -1,18 +1,46 @@
 name: Van Johnson
 born: '1916-08-25'
 died: '2008-12-12'
-born_place: "Newport, Rhode Island"
-died_place: "Nyack, New York"
 roles:
 - actor
-bio: >-
-  Van Johnson played a passenger aboard the threatened airliner in The Doomsday Flight (1966), Rod Serling's NBC
-  TV movie about an altitude-triggered bomb, which was blamed for real copycat extortion threats. An MGM star of
-  the 1940s, he appeared in Thirty Seconds over Tokyo, Battleground and The Caine Mutiny.
 relevance: related
 ids:
   wikidata: Q436638
   imdb: nm0004496
+born_place: "Newport, Rhode Island"
+died_place: "Nyack, New York"
+bio: >-
+  Van Johnson, born Charles Van Dell Johnson in Newport, Rhode Island, in 1916, began his career in earnest in
+  the Broadway revue New Faces of 1936 and was a chorus boy and Gene Kelly's understudy in Pal Joey. Warner
+  Bros. dropped him after a six-month contract, and MGM soon signed him; his first credit there was an
+  uncredited part in Somewhere I'll Find You (1942). His breakthrough came in A Guy Named Joe (1943), during
+  which a car accident left him with facial scars. He became MGM's archetype of, in one description, "the red-
+  haired, freckle-faced soldier, sailor, or bomber pilot who used to live down the street," playing Ted Lawson
+  in Thirty Seconds Over Tokyo (1944), Holley in Battleground (1949) and, on loan to Columbia, Lt. Stephen
+  Maryk in The Caine Mutiny (1954), the year he also starred in Brigadoon. In Rod Serling's NBC television
+  film The Doomsday Flight, directed by William Graham and broadcast on 13 December 1966, he played the
+  airliner's pilot, Captain Anderson, while a bomber who has hidden an altitude-triggered bomb aboard calls in
+  ransom demands; the film was blamed for copycat extortion calls to airlines. In 1985 he returned to Broadway
+  as Georges in La Cage aux Folles. He died in Nyack, New York, on 12 December 2008, aged 92.
+timeline:
+- date: "1916-08-25"
+  text: "Born Charles Van Dell Johnson in Newport, Rhode Island"
+- date: "1936"
+  text: "Broadway in New Faces of 1936"
+- date: "1942"
+  text: "First MGM credit"
+- date: "1943"
+  text: "Breakthrough in A Guy Named Joe"
+- date: "1944"
+  text: "Thirty Seconds Over Tokyo"
+- date: "1954"
+  text: "The Caine Mutiny and Brigadoon"
+- date: "1966-12-13"
+  text: "Plays Captain Anderson in Rod Serling's The Doomsday Flight (NBC)"
+- date: "1985"
+  text: "Stars in La Cage aux Folles on Broadway"
+- date: "2008-12-12"
+  text: "Dies in Nyack, New York, aged 92"
 sources:
 - title: Van Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/Van_Johnson
@@ -23,6 +51,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors

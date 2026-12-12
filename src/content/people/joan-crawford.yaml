@@ -3,19 +3,47 @@ born: '1904-03-23'
 died: '1977-05-10'
 roles:
 - actor
-bio: >-
-  Joan Crawford starred in "Eyes," Serling's segment of the 1969 Night Gallery pilot film, as a wealthy blind woman
-  who buys a few hours of sight from a desperate man; it was the first professional directing job of 22-year-old
-  Steven Spielberg. Her guest role on The Sixth Sense (1972) was her last screen performance. One of the great stars
-  of the studio era, she won the Academy Award for Mildred Pierce.
 relevance: related
+born_place: "San Antonio, Texas"
+died_place: "New York City"
+bio: >-
+  Joan Crawford was born Lucille Fay LeSueur in San Antonio, Texas; she always gave the year as 1908, while
+  biographers have cited 1904, 1905, 1906 and 1909. She danced in traveling revues, reached Broadway in 1924
+  and signed with MGM in 1925, making her first film, Lady of the Night, that year. Our Dancing Daughters
+  (1928) made her a star, and she went on to Grand Hotel (1932) and The Women (1939). At Warner Bros. she won
+  the Academy Award for Best Actress for Mildred Pierce (1945) and was nominated again for Possessed (1947)
+  and Sudden Fear (1952). What Ever Happened to Baby Jane? (1962) revived her career, and from 1959 she also
+  sat on the board of Pepsi-Cola. In Rod Serling's Night Gallery pilot film, broadcast by NBC on 8 November
+  1969, she starred in Serling's segment "Eyes" as a wealthy blind woman who buys a few hours of sight from a
+  desperate man; it was, in Wikipedia's words, "the first occasion when Steven Spielberg directed a
+  professional actor." Her last film was Trog (1970), and her final dramatic role was Joan Fairchild in a 1972
+  episode of The Sixth Sense. She died in New York City on 10 May 1977.
+timeline:
+- date: "1924"
+  text: "Appears on Broadway"
+- date: "1925"
+  text: "Signs with MGM; first film, Lady of the Night"
+- date: "1928"
+  text: "Stardom with Our Dancing Daughters"
+- date: "1945"
+  text: "Mildred Pierce; Academy Award for Best Actress"
+- date: "1962"
+  text: "What Ever Happened to Baby Jane?"
+- date: "1969-11-08"
+  text: "Stars in \"Eyes\", directed by Steven Spielberg, in the Night Gallery pilot film"
+- date: "1970"
+  text: "Last film, Trog"
+- date: "1972"
+  text: "Final dramatic role, on The Sixth Sense"
+- date: "1977-05-10"
+  text: "Dies in New York City"
 sources:
 - title: Joan Crawford - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Crawford
 - title: Night Gallery (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery_(film)
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 tags:
 - night-gallery
 categories:

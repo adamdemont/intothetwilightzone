@@ -4,16 +4,45 @@ roles:
 - director
 born: '1907-01-03'
 died: '1986-03-10'
-born_place: "Neath, United Kingdom"
-died_place: "Torrance, California"
-bio: >-
-  Ray Milland played Dr. Ravadon, the surgeon asked to amputate a hand its owner insists has a murderous will of
-  its own, in Night Gallery's "The Hand of Borgus Weems" (1971). He won the Academy Award for The Lost Weekend (1945)
-  and starred in Dial M for Murder and, late in his career, Roger Corman's X: The Man with the X-Ray Eyes.
 relevance: related
 ids:
   wikidata: Q181774
   imdb: nm0001537
+born_place: "Neath, Wales"
+died_place: "Torrance, California"
+bio: >-
+  Ray Milland, born Alfred Reginald Jones in Neath, Wales, in 1907, joined the Royal Horse Guards of the
+  Household Cavalry in 1925 and bought himself out in 1928 to try acting. After an uncredited part in
+  Piccadilly (1929) he played Jim Edwards in The Flying Scotsman, signed with MGM in 1930 and, from 1934, held
+  a long Paramount contract. He played John Geste in Beau Geste (1939), starred opposite Ginger Rogers in
+  Billy Wilder's first film as director, The Major and the Minor (1942), and made the ghost story The
+  Uninvited (1944). As the alcoholic writer of The Lost Weekend (1945) he won the Academy Award for Best
+  Actor, the first Welsh actor to do so, along with a Golden Globe and the best actor award at Cannes. He
+  starred with Grace Kelly in Hitchcock's Dial M for Murder (1954), directed himself in the western A Man
+  Alone (1955) and played Dr. Xavier in Roger Corman's X: The Man with the X-Ray Eyes (1963). For Night
+  Gallery he played the hand surgeon Dr. Ravadon in "The Hand of Borgus Weems", written by Alvin Sapinsley,
+  directed by John Meredyth Lucas and aired on 15 September 1971, opposite George Maharis as a patient who
+  insists his hand has a murderous will of its own. He played Oliver Barrett III in Love Story (1970) and died
+  in Torrance, California, on 10 March 1986.
+timeline:
+- date: "1907-01-03"
+  text: "Born Alfred Reginald Jones in Neath, Wales"
+- date: "1925"
+  text: "Joins the Household Cavalry"
+- date: "1929"
+  text: "First films, Piccadilly and The Flying Scotsman"
+- date: "1934"
+  text: "Begins a long contract at Paramount"
+- date: "1945"
+  text: "The Lost Weekend; Academy Award for Best Actor"
+- date: "1954"
+  text: "Dial M for Murder"
+- date: "1970"
+  text: "Love Story"
+- date: "1971-09-15"
+  text: "Plays Dr. Ravadon in \"The Hand of Borgus Weems\" (Night Gallery)"
+- date: "1986-03-10"
+  text: "Dies in Torrance, California"
 sources:
 - title: Ray Milland - Wikipedia
   url: https://en.wikipedia.org/wiki/Ray_Milland
@@ -24,7 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-11'
 categories:
 - people/actors
 - people/directors
