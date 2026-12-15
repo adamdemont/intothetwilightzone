@@ -1,4 +1,5 @@
 // Fan votes: a thumbs up or thumbs down on any record page (docs/plans/fan-votes.md, decision 0008).
+// Stored as commons Reactions ('Up' or 'Down', one per member per record, EntityKey = the record); counts in VoteTotals.
 // - One vote per member per record; a member can change or withdraw it. Up and down cancel out.
 // - Counts are public. Only votes from active members count, so suspending a spammer undoes their votes.
 // - When a record's net score falls below zero, Adam gets an alert on the Moderation page (and an email
@@ -10,6 +11,8 @@ import { HttpError, itemKey, now, oneOf, readJson, str, today } from './http';
 import { rateLimit } from './guard';
 import { sendEmail } from './email';
 import { type Ctx, requireAdmin, requireMod, requireUser } from './session';
+import { audit } from './moderation';
+import { cap, entityType, ms, ts } from './db';
 
 const MAX_KEYS_PER_READ = 50; // D1 allows 100 bound parameters per query
 const PUBLIC_CACHE_SEC = 60;
@@ -39,12 +42,12 @@ type Totals = { up: number; down: number };
 /** Recount one record from the votes of active members. Returns the statement so callers can batch it. */
 function recount(db: D1Database, key: string) {
   return db
-    .prepare(`INSERT INTO vote_totals (item_key, up, down, updated_at)
-      SELECT ?1, COALESCE(SUM(v.value = 1), 0), COALESCE(SUM(v.value = -1), 0), ?2
-      FROM votes v JOIN users u ON u.id = v.user_id AND u.status = 'active' WHERE v.item_key = ?1
-      ON CONFLICT (item_key) DO UPDATE SET up = excluded.up, down = excluded.down, updated_at = excluded.updated_at
-      RETURNING up, down`)
-    .bind(key, now());
+    .prepare(`INSERT INTO VoteTotals (EntityKey, UpCount, DownCount, CreatedAt, UpdatedAt)
+      SELECT ?1, COALESCE(SUM(R.Reaction = 'Up'), 0), COALESCE(SUM(R.Reaction = 'Down'), 0), ?2, ?2
+      FROM Reactions R JOIN Users U ON U.ID = R.UserID AND U.Status = 'Active' WHERE R.EntityKey = ?1
+      ON CONFLICT (EntityKey) DO UPDATE SET UpCount = excluded.UpCount, DownCount = excluded.DownCount, UpdatedAt = excluded.UpdatedAt
+      RETURNING UpCount AS up, DownCount AS down`)
+    .bind(key, ts());
 }
 
 /** Recount every record a member voted on (after suspension, lifting it, or deleting the account). */
@@ -62,8 +65,8 @@ export async function recountForMember(ctx: Ctx, keys: string[]) {
   }
 }
 
-export async function memberVoteKeys(env: Env, userId: string) {
-  const r = await env.DB!.prepare('SELECT item_key FROM votes WHERE user_id = ?1').bind(userId).all<{ item_key: string }>();
+export async function memberVoteKeys(env: Env, userId: number) {
+  const r = await env.DB!.prepare('SELECT EntityKey AS item_key FROM Reactions WHERE UserID = ?1').bind(userId).all<{ item_key: string }>();
   return r.results.map((x) => x.item_key);
 }
 
@@ -94,8 +97,8 @@ export async function read(ctx: Ctx) {
   const db = ctx.env.DB!;
   const marks = keys.map((_, i) => `?${i + 1}`).join(',');
   const [totals, mine] = await db.batch([
-    db.prepare(`SELECT item_key, up, down FROM vote_totals WHERE item_key IN (${marks})`).bind(...keys),
-    db.prepare(`SELECT item_key, value FROM votes WHERE user_id = ?${keys.length + 1} AND item_key IN (${marks})`).bind(...keys, ctx.user?.id ?? ''),
+    db.prepare(`SELECT EntityKey AS item_key, UpCount AS up, DownCount AS down FROM VoteTotals WHERE EntityKey IN (${marks})`).bind(...keys),
+    db.prepare(`SELECT EntityKey AS item_key, CASE Reaction WHEN 'Up' THEN 1 ELSE -1 END AS value FROM Reactions WHERE UserID = ?${keys.length + 1} AND EntityKey IN (${marks})`).bind(...keys, ctx.user?.id ?? 0),
   ]);
   const out: Record<string, { up: number; down: number; mine?: number }> = {};
   for (const k of keys) out[k] = { up: 0, down: 0 };
@@ -128,7 +131,7 @@ export async function all(ctx: Ctx) {
   const cache = typeof caches !== 'undefined' ? (caches as unknown as { default: Cache }).default : null;
   const cacheKey = new Request(`${url.origin}/api/votes/all`);
   if (cache) { const hit = await cache.match(cacheKey).catch(() => undefined); if (hit) return hit; }
-  const res = await ctx.env.DB!.prepare('SELECT item_key, up, down FROM vote_totals WHERE up <> down').all<{ item_key: string; up: number; down: number }>();
+  const res = await ctx.env.DB!.prepare('SELECT EntityKey AS item_key, UpCount AS up, DownCount AS down FROM VoteTotals WHERE UpCount <> DownCount').all<{ item_key: string; up: number; down: number }>();
   const net: Record<string, number> = {};
   for (const r of res.results ?? []) net[r.item_key] = r.up - r.down;
   const out = new Response(JSON.stringify({ net }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'public, max-age=300' } });
@@ -149,11 +152,11 @@ export async function cast(ctx: Ctx) {
   await rateLimit(ctx.env, `vote:h:${u.id}`, 120, 3600);
   await rateLimit(ctx.env, `vote:d:${u.id}`, 600, 86400);
   const db = ctx.env.DB!;
-  const t = now();
+  const t = ts();
   const write = value === 0
-    ? db.prepare('DELETE FROM votes WHERE user_id = ?1 AND item_key = ?2').bind(u.id, key)
-    : db.prepare(`INSERT INTO votes (user_id, item_key, value, created_at, updated_at) VALUES (?1, ?2, ?3, ?4, ?4)
-        ON CONFLICT (user_id, item_key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at`).bind(u.id, key, value, t);
+    ? db.prepare('DELETE FROM Reactions WHERE UserID = ?1 AND EntityKey = ?2').bind(u.id, key)
+    : db.prepare(`INSERT INTO Reactions (UserID, EntityType, EntityKey, Reaction, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?5, ?5)
+        ON CONFLICT (UserID, EntityKey) DO UPDATE SET Reaction = excluded.Reaction, UpdatedAt = excluded.UpdatedAt`).bind(u.id, entityType(key), key, value === 1 ? 'Up' : 'Down', t);
   const [, totals] = await db.batch([write, recount(db, key)]);
   const tot = (totals.results[0] as Totals | undefined) ?? { up: 0, down: 0 };
   await checkAlert(ctx, key, item);
@@ -164,6 +167,7 @@ export async function cast(ctx: Ctx) {
 // Alerts for Adam
 
 type AlertRow = { status: string; emailed_at: number | null; times: number };
+const ALERT_ROW = `lower(Status) AS status, ${ms('EmailedAt')} AS emailed_at, TimesBelowZero AS times`;
 
 /**
  * Open, update or close a record's alert. It reads the totals again rather than trusting the caller's copy, so two
@@ -171,29 +175,29 @@ type AlertRow = { status: string; emailed_at: number | null; times: number };
  */
 export async function checkAlert(ctx: Ctx, key: string, item: [string, string] | undefined) {
   const db = ctx.env.DB!;
-  const t = (await db.prepare('SELECT up, down FROM vote_totals WHERE item_key = ?1').bind(key).first<Totals>()) ?? { up: 0, down: 0 };
+  const t = (await db.prepare('SELECT UpCount AS up, DownCount AS down FROM VoteTotals WHERE EntityKey = ?1').bind(key).first<Totals>()) ?? { up: 0, down: 0 };
   const net = t.up - t.down;
-  const at = now();
-  const row = await db.prepare('SELECT status, emailed_at, times FROM vote_alerts WHERE item_key = ?1').bind(key).first<AlertRow>();
+  const at = ts();
+  const row = await db.prepare(`SELECT ${ALERT_ROW} FROM VoteAlerts WHERE EntityKey = ?1`).bind(key).first<AlertRow>();
   const [title, path] = item ?? [key, ''];
   if (net < 0) {
     if (!row) {
       // ON CONFLICT: when two votes arrive together, only the one that creates the alert sends the email.
-      const made = await db.prepare("INSERT INTO vote_alerts (item_key, title, path, status, up, down, times, opened_at) VALUES (?1, ?2, ?3, 'open', ?4, ?5, 1, ?6) ON CONFLICT (item_key) DO NOTHING RETURNING item_key").bind(key, title, path, t.up, t.down, at).first();
+      const made = await db.prepare("INSERT INTO VoteAlerts (EntityKey, Title, Path, Status, UpCount, DownCount, TimesBelowZero, OpenedAt, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, 'Open', ?4, ?5, 1, ?6, ?6, ?6) ON CONFLICT (EntityKey) DO NOTHING RETURNING EntityKey").bind(key, title, path, t.up, t.down, at).first();
       if (made) await notify(ctx, key, title, path, t, 1, null);
       return;
     }
     if (row.status === 'recovered') {
       // A fresh fall below zero, after it had climbed back (or after Adam kept it and it climbed back).
-      const made = await db.prepare("UPDATE vote_alerts SET status = 'open', up = ?2, down = ?3, times = times + 1, opened_at = ?4, title = ?5, path = ?6 WHERE item_key = ?1 AND status = 'recovered' RETURNING item_key").bind(key, t.up, t.down, at, title, path).first();
+      const made = await db.prepare("UPDATE VoteAlerts SET Status = 'Open', UpCount = ?2, DownCount = ?3, TimesBelowZero = TimesBelowZero + 1, OpenedAt = ?4, Title = ?5, Path = ?6 WHERE EntityKey = ?1 AND Status = 'Recovered' RETURNING EntityKey").bind(key, t.up, t.down, at, title, path).first();
       if (made) await notify(ctx, key, title, path, t, row.times + 1, row.emailed_at);
       return;
     }
   } else if (row && (row.status === 'open' || row.status === 'kept')) {
-    await db.prepare("UPDATE vote_alerts SET status = 'recovered', up = ?2, down = ?3 WHERE item_key = ?1").bind(key, t.up, t.down).run();
+    await db.prepare("UPDATE VoteAlerts SET Status = 'Recovered', UpCount = ?2, DownCount = ?3 WHERE EntityKey = ?1").bind(key, t.up, t.down).run();
     return;
   }
-  if (row) await db.prepare('UPDATE vote_alerts SET up = ?2, down = ?3 WHERE item_key = ?1').bind(key, t.up, t.down).run();
+  if (row) await db.prepare('UPDATE VoteAlerts SET UpCount = ?2, DownCount = ?3 WHERE EntityKey = ?1').bind(key, t.up, t.down).run();
 }
 
 /** Who gets alert emails: VOTE_ALERT_EMAIL, else the first of ADMIN_EMAILS. */
@@ -211,11 +215,11 @@ async function notify(ctx: Ctx, key: string, title: string, path: string, t: Tot
   const db = env.DB!;
   const day = Math.floor(Date.now() / DAY) * 86400;
   const sent = await db
-    .prepare("INSERT INTO rate_limits (key, window_start, count) VALUES ('vote-alert-email', ?1, 1) ON CONFLICT (key, window_start) DO UPDATE SET count = count + 1 RETURNING count")
+    .prepare("INSERT INTO RateLimits (RateKey, WindowStart, Count) VALUES ('vote-alert-email', ?1, 1) ON CONFLICT (RateKey, WindowStart) DO UPDATE SET Count = Count + 1 RETURNING Count AS count")
     .bind(day)
     .first<{ count: number }>();
   if ((sent?.count ?? 0) > ALERT_EMAILS_PER_DAY) return; // a flood of alerts: the Moderation page still lists them all
-  await db.prepare('UPDATE vote_alerts SET emailed_at = ?2 WHERE item_key = ?1').bind(key, now()).run();
+  await db.prepare('UPDATE VoteAlerts SET EmailedAt = ?2 WHERE EntityKey = ?1').bind(key, ts()).run();
   const origin = new URL(ctx.req.url).origin;
   const net = t.up - t.down;
   const text = [
@@ -244,8 +248,10 @@ export async function alerts(ctx: Ctx) {
   requireMod(ctx);
   const done = new URL(ctx.req.url).searchParams.get('status') === 'done';
   const rows = await ctx.env.DB!
-    .prepare(`SELECT a.*, m.handle AS decided_handle FROM vote_alerts a LEFT JOIN users m ON m.id = a.decided_by
-      WHERE a.status ${done ? "!= 'open'" : "= 'open'"} ORDER BY ${done ? 'COALESCE(a.decided_at, a.opened_at) DESC' : '(a.up - a.down) ASC, a.opened_at ASC'} LIMIT 200`)
+    .prepare(`SELECT A.EntityKey AS item_key, COALESCE(A.Title, '') AS title, COALESCE(A.Path, '') AS path, lower(A.Status) AS status, A.UpCount AS up, A.DownCount AS down,
+      A.TimesBelowZero AS times, ${ms('A.OpenedAt')} AS opened_at, ${ms('A.EmailedAt')} AS emailed_at, A.DecidedByUserID AS decided_by, ${ms('A.DecidedAt')} AS decided_at,
+      COALESCE(A.Note, '') AS note, M.Handle AS decided_handle FROM VoteAlerts A LEFT JOIN Profiles M ON M.UserID = A.DecidedByUserID
+      WHERE A.Status ${done ? "!= 'Open'" : "= 'Open'"} ORDER BY ${done ? 'COALESCE(A.DecidedAt, A.OpenedAt) DESC' : '(A.UpCount - A.DownCount) ASC, A.OpenedAt ASC'} LIMIT 200`)
     .all();
   return { status: done ? 'done' : 'open', items: rows.results, email: { on: canEmail(ctx.env) } };
 }
@@ -262,9 +268,9 @@ export async function decide(ctx: Ctx) {
   const from: Record<typeof action, (typeof ALERT_STATUSES)[number][]> = { keep: ['open', 'remove'], remove: ['open', 'kept'], applied: ['remove'], open: ['kept', 'remove', 'applied'] };
   const db = ctx.env.DB!;
   const allowed = from[action];
-  const r = await db.prepare(`UPDATE vote_alerts SET status = ?2, note = ?3, decided_by = ?4, decided_at = ?5 WHERE item_key = ?1 AND status IN (${allowed.map((s) => `'${s}'`).join(', ')})`).bind(key, status, note, admin.id, now()).run();
+  const r = await db.prepare(`UPDATE VoteAlerts SET Status = ?2, Note = ?3, DecidedByUserID = ?4, DecidedAt = ?5 WHERE EntityKey = ?1 AND Status IN (${allowed.map((s) => `'${cap(s)}'`).join(', ')})`).bind(key, cap(status), note || null, admin.id, ts()).run();
   if (!r.meta.changes) throw new HttpError(404, 'not_found', 'That alert was not found, or was already decided.');
-  await db.prepare('INSERT INTO audit_log (actor_id, action, target_type, target_id, note, at) VALUES (?1, ?2, ?3, ?4, ?5, ?6)').bind(admin.id, `vote-alert:${action}`, 'record', key, note, now()).run();
+  await audit(ctx, `vote-alert:${action}`, 'record', key, note);
   return { ok: true };
 }
 
@@ -274,7 +280,8 @@ export async function decide(ctx: Ctx) {
  */
 export async function removals(ctx: Ctx) {
   requireAdmin(ctx);
-  const rows = await ctx.env.DB!.prepare("SELECT item_key, title, up, down, decided_at, note FROM vote_alerts WHERE status = 'remove' ORDER BY item_key").all<{ item_key: string; title: string; up: number; down: number; decided_at: number; note: string }>();
+  const rows = await ctx.env.DB!.prepare(`SELECT EntityKey AS item_key, COALESCE(Title, '') AS title, UpCount AS up, DownCount AS down, ${ms('DecidedAt')} AS decided_at, COALESCE(Note, '') AS note
+    FROM VoteAlerts WHERE Status = 'Remove' ORDER BY EntityKey`).all<{ item_key: string; title: string; up: number; down: number; decided_at: number; note: string }>();
   const out: Record<string, { status: 'exclude'; notes: string; date: string }> = {};
   for (const r of rows.results) {
     const date = new Date(r.decided_at).toISOString().slice(0, 10);

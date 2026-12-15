@@ -75,6 +75,14 @@ on('POST', '/api/mod/votes', votes.decide);
 on('GET', '/api/mod/votes/removals', votes.removals);
 on('POST', '/api/takedowns', mod.createTakedown);
 
+/** True once the commons tables exist (migration 0003). Remembered per worker once true. */
+let ready = false;
+async function schemaReady(db: D1Database) {
+  if (ready) return true;
+  ready = !!(await db.prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'Profiles'").first());
+  return ready;
+}
+
 export async function handle(req: Request, env: Env, waitUntil?: (p: Promise<unknown>) => void): Promise<Response> {
   const ctx: Ctx = { env, req, user: null, sessionHash: null, setCookies: [], waitUntil };
   let res: Response;
@@ -89,6 +97,11 @@ export async function handle(req: Request, env: Env, waitUntil?: (p: Promise<unk
       // Accounts aren't set up on this deployment yet: say so plainly, so pages can fall back.
       if (url.pathname === '/api/me') return json({ user: null, config: { features: { accounts: false } } });
       throw new HttpError(503, 'not_configured', 'Accounts are not switched on for this version of the site yet.');
+    }
+    if (!(await schemaReady(env.DB))) {
+      // The code is deployed but migration 0003 (commons tables) isn't applied yet: fan features pause, nothing is written.
+      if (url.pathname === '/api/me') return json({ user: null, config: { features: { accounts: false }, maintenance: true } });
+      throw new HttpError(503, 'maintenance', 'Fan accounts are being upgraded. Please try again in a few minutes.');
     }
     checkOrigin(req);
     await loadSession(ctx);

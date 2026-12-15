@@ -1,0 +1,76 @@
+{
+  "commons": "1.0.0",
+  "tables": {
+    "Attachments": {
+      "group": "content",
+      "hash": "8060bbff60dfb5f1",
+      "omitted": []
+    },
+    "AuditEvents": {
+      "group": "app-platform",
+      "hash": "6d44293d4f24f599",
+      "omitted": []
+    },
+    "Comments": {
+      "group": "content",
+      "hash": "adb7b8a7ada3d0df",
+      "omitted": []
+    },
+    "Communities": {
+      "group": "community",
+      "hash": "e24f86de660378ec",
+      "omitted": [
+        "CategoryID"
+      ]
+    },
+    "Feedback": {
+      "group": "app-platform",
+      "hash": "657f7c8f9acda7d5",
+      "omitted": []
+    },
+    "ListItems": {
+      "group": "content",
+      "hash": "d48b18f33f8073a5",
+      "omitted": []
+    },
+    "Lists": {
+      "group": "content",
+      "hash": "5c2a19ba47796921",
+      "omitted": []
+    },
+    "ModerationReports": {
+      "group": "community",
+      "hash": "5086cc122f6f854e",
+      "omitted": []
+    },
+    "Profiles": {
+      "group": "community",
+      "hash": "56fb8b7f2d507486",
+      "omitted": [
+        "LocalityID"
+      ]
+    },
+    "Reactions": {
+      "group": "content",
+      "hash": "53ed67c73dc0a118",
+      "omitted": []
+    },
+    "Sessions": {
+      "group": "app-platform",
+      "hash": "f655c6b7e7497671",
+      "omitted": []
+    },
+    "SocialPosts": {
+      "group": "community",
+      "hash": "3ddb51326d6c4e92",
+      "omitted": []
+    },
+    "Users": {
+      "group": "core",
+      "hash": "6e19c133007fa8d9",
+      "omitted": [
+        "PersonID"
+      ]
+    }
+  }
+}

@@ -8,6 +8,7 @@ import {
 import { SITE_NAME, HELP_EMAIL, features, type Env } from './env';
 import { HttpError, b64url, fromB64url, newId, now, randomToken, readJson, sha256, str } from './http';
 import { ipKey, rateLimit, verifyTurnstile } from './guard';
+import { USER_COLS, USER_FROM, ts } from './db';
 import { type Ctx, type User, putChallenge, requireUser, startSession, takeChallenge } from './session';
 import { sendEmail } from './email';
 
@@ -39,23 +40,34 @@ function rp(env: Env, req: Request) {
 }
 
 async function handleTaken(env: Env, handle: string) {
-  return !!(await env.DB!.prepare('SELECT 1 FROM users WHERE handle = ?1').bind(handle).first());
+  return !!(await env.DB!.prepare('SELECT 1 FROM Profiles WHERE Handle = ?1').bind(handle).first());
 }
 
-async function createUser(env: Env, id: string, handle: string, displayName: string, email: string | null): Promise<User> {
-  const t = now();
+/** The member with this account number, as a session User. */
+export async function userById(env: Env, id: number) {
+  return env.DB!.prepare(`SELECT ${USER_COLS} FROM ${USER_FROM} WHERE U.ID = ?1`).bind(id).first<User>();
+}
+
+type SignUpMethod = 'Passkey' | 'Email' | 'Google' | 'Microsoft';
+
+/** A new account: a Users row and its public Profile, made together (a D1 batch is one transaction). */
+async function createUser(env: Env, webauthnId: string, handle: string, displayName: string, email: string | null, method: SignUpMethod): Promise<User> {
+  const t = ts();
   const admins = (env.ADMIN_EMAILS ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
-  const role = email && admins.includes(email) ? 'admin' : 'member';
+  const role = email && admins.includes(email) ? 'Admin' : 'Member';
+  const db = env.DB!;
   try {
-    await env.DB!
-      .prepare('INSERT INTO users (id, handle, display_name, email, email_verified, role, created_at, updated_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?7)')
-      .bind(id, handle, displayName || handle, email, email ? 1 : 0, role, t)
-      .run();
+    await db.batch([
+      db.prepare('INSERT INTO Users (Email, DisplayName, AuthProvider, Role, IsEmailVerified, WebAuthnUserID, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?7)')
+        .bind(email, displayName || handle, method, role, email ? 1 : 0, webauthnId, t),
+      db.prepare('INSERT INTO Profiles (UserID, Handle, DisplayName, CreatedAt, UpdatedAt) SELECT ID, ?2, ?3, ?4, ?4 FROM Users WHERE WebAuthnUserID = ?1')
+        .bind(webauthnId, handle, displayName || handle, t),
+    ]);
   } catch (e) {
     if (String(e).includes('UNIQUE')) throw new HttpError(409, 'handle_taken', 'Someone just took that username. Please pick another.', { field: 'handle' });
     throw e;
   }
-  return (await env.DB!.prepare('SELECT * FROM users WHERE id = ?1').bind(id).first<User>())!;
+  return (await db.prepare(`SELECT ${USER_COLS} FROM ${USER_FROM} WHERE U.WebAuthnUserID = ?1`).bind(webauthnId).first<User>())!;
 }
 
 function profileFields(body: Record<string, unknown>) {
@@ -72,38 +84,38 @@ export async function passkeyRegisterOptions(ctx: Ctx) {
   const { env, req } = ctx;
   const body = await readJson(req);
   const { rpID } = rp(env, req);
-  let userId: string, userName: string, displayName: string, exclude: { id: string; transports?: string[] }[] = [];
+  let webauthnId: string, userName: string, displayName: string, exclude: { id: string; transports?: string[] }[] = [];
   let profile: { handle: string; displayName: string } | null = null;
   if (ctx.user) {
-    userId = ctx.user.id; userName = ctx.user.handle; displayName = ctx.user.display_name;
-    const rows = await env.DB!.prepare('SELECT id, transports FROM passkeys WHERE user_id = ?1').bind(userId).all<{ id: string; transports: string }>();
+    webauthnId = ctx.user.webauthn_id; userName = ctx.user.handle; displayName = ctx.user.display_name;
+    const rows = await env.DB!.prepare('SELECT CredentialID AS id, Transports AS transports FROM UserPasskeys WHERE UserID = ?1').bind(ctx.user.id).all<{ id: string; transports: string | null }>();
     exclude = rows.results.map((r) => ({ id: r.id, transports: r.transports ? r.transports.split(',') : undefined }));
   } else {
     await rateLimit(env, `reg-ip:${await ipKey(env, req)}`, 10, 3600);
     await verifyTurnstile(env, req, body.turnstile);
     profile = profileFields(body);
     if (await handleTaken(env, profile.handle)) throw new HttpError(409, 'handle_taken', 'That username is taken. Please pick another.', { field: 'handle' });
-    userId = newId(); userName = profile.handle; displayName = profile.displayName;
+    webauthnId = newId(); userName = profile.handle; displayName = profile.displayName;
   }
   const options = await generateRegistrationOptions({
     rpName: SITE_NAME,
     rpID,
     userName,
     userDisplayName: displayName,
-    userID: new Uint8Array(new TextEncoder().encode(userId)),
+    userID: new Uint8Array(new TextEncoder().encode(webauthnId)),
     attestationType: 'none',
     excludeCredentials: exclude as never,
     authenticatorSelection: { residentKey: 'required', userVerification: 'preferred' },
   });
   const challengeId = newId(24);
-  await putChallenge(env, challengeId, 'passkey-reg', { challenge: options.challenge, userId, profile, adding: !!ctx.user }, 10 * MIN);
+  await putChallenge(env, challengeId, 'passkey-reg', { challenge: options.challenge, webauthnId, userId: ctx.user?.id ?? null, profile, adding: !!ctx.user }, 10 * MIN);
   return { challengeId, options };
 }
 
 export async function passkeyRegisterVerify(ctx: Ctx) {
   const { env, req } = ctx;
   const body = await readJson(req, 32 * 1024);
-  const ch = await takeChallenge<{ challenge: string; userId: string; profile: { handle: string; displayName: string } | null; adding: boolean }>(env, body.challengeId, 'passkey-reg');
+  const ch = await takeChallenge<{ challenge: string; webauthnId: string; userId: number | null; profile: { handle: string; displayName: string } | null; adding: boolean }>(env, body.challengeId, 'passkey-reg');
   if (ch.adding && ctx.user?.id !== ch.userId) throw new HttpError(403, 'forbidden');
   const { rpID, origin } = rp(env, req);
   let v;
@@ -118,12 +130,12 @@ export async function passkeyRegisterVerify(ctx: Ctx) {
   if (ch.adding) user = ctx.user!;
   else {
     if (await handleTaken(env, ch.profile!.handle)) throw new HttpError(409, 'handle_taken', 'Someone just took that username. Please pick another.', { field: 'handle' });
-    user = await createUser(env, ch.userId, ch.profile!.handle, ch.profile!.displayName, null);
+    user = await createUser(env, ch.webauthnId, ch.profile!.handle, ch.profile!.displayName, null, 'Passkey');
   }
   const nickname = typeof body.nickname === 'string' ? body.nickname.slice(0, 40) : '';
   await env.DB!
-    .prepare('INSERT INTO passkeys (id, user_id, public_key, counter, transports, device_type, backed_up, nickname, created_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)')
-    .bind(credential.id, user.id, b64url(credential.publicKey), credential.counter, (credential.transports ?? []).join(','), credentialDeviceType, credentialBackedUp ? 1 : 0, nickname, now())
+    .prepare('INSERT INTO UserPasskeys (CredentialID, UserID, PublicKey, SignCount, Transports, DeviceType, IsBackedUp, Nickname, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?9)')
+    .bind(credential.id, user.id, b64url(credential.publicKey), credential.counter, (credential.transports ?? []).join(',') || null, credentialDeviceType || null, credentialBackedUp ? 1 : 0, nickname || null, ts())
     .run();
   if (!ch.adding) await startSession(ctx, user);
   return { ok: true, created: !ch.adding };
@@ -145,7 +157,8 @@ export async function passkeyLoginVerify(ctx: Ctx) {
   const ch = await takeChallenge<{ challenge: string }>(env, body.challengeId, 'passkey-auth');
   const response = body.response as { id?: string } | undefined;
   if (!response || typeof response.id !== 'string') throw new HttpError(400, 'passkey_failed');
-  const pk = await env.DB!.prepare('SELECT * FROM passkeys WHERE id = ?1').bind(response.id).first<{ id: string; user_id: string; public_key: string; counter: number; transports: string }>();
+  const pk = await env.DB!.prepare('SELECT ID, CredentialID AS id, UserID AS user_id, PublicKey AS public_key, SignCount AS counter, Transports AS transports FROM UserPasskeys WHERE CredentialID = ?1')
+    .bind(response.id).first<{ ID: number; id: string; user_id: number; public_key: string; counter: number; transports: string | null }>();
   if (!pk) throw new HttpError(400, 'passkey_unknown', 'This site doesn\'t recognise that passkey. It may belong to an account that was deleted, or to another site.');
   const { rpID, origin } = rp(env, req);
   let v;
@@ -162,8 +175,8 @@ export async function passkeyLoginVerify(ctx: Ctx) {
     throw new HttpError(400, 'passkey_failed', 'That passkey could not be checked. Please try again.');
   }
   if (!v.verified) throw new HttpError(400, 'passkey_failed', 'That passkey could not be checked. Please try again.');
-  await env.DB!.prepare('UPDATE passkeys SET counter = ?1, last_used_at = ?2 WHERE id = ?3').bind(v.authenticationInfo.newCounter, now(), pk.id).run();
-  const user = await env.DB!.prepare('SELECT * FROM users WHERE id = ?1').bind(pk.user_id).first<User>();
+  await env.DB!.prepare('UPDATE UserPasskeys SET SignCount = ?1, LastUsedAt = ?2 WHERE ID = ?3').bind(v.authenticationInfo.newCounter, ts(), pk.ID).run();
+  const user = await userById(env, pk.user_id);
   if (!user) throw new HttpError(400, 'passkey_unknown');
   if (user.status === 'suspended') throw new HttpError(403, 'suspended', `This account is suspended. If you think that is a mistake, email ${HELP_EMAIL}.`);
   await startSession(ctx, user);
@@ -172,10 +185,10 @@ export async function passkeyLoginVerify(ctx: Ctx) {
 
 export async function removePasskey(ctx: Ctx, id: string) {
   const u = requireUser(ctx);
-  const n = await ctx.env.DB!.prepare('SELECT COUNT(*) AS n FROM passkeys WHERE user_id = ?1').bind(u.id).first<{ n: number }>();
-  const others = await ctx.env.DB!.prepare('SELECT COUNT(*) AS n FROM identities WHERE user_id = ?1').bind(u.id).first<{ n: number }>();
+  const n = await ctx.env.DB!.prepare('SELECT COUNT(*) AS n FROM UserPasskeys WHERE UserID = ?1').bind(u.id).first<{ n: number }>();
+  const others = await ctx.env.DB!.prepare('SELECT COUNT(*) AS n FROM UserIdentities WHERE UserID = ?1').bind(u.id).first<{ n: number }>();
   if ((n?.n ?? 0) <= 1 && !(u.email && u.email_verified) && !(others?.n)) throw new HttpError(400, 'last_sign_in', 'This is your only way to sign in. Add another passkey or an email address first.');
-  await ctx.env.DB!.prepare('DELETE FROM passkeys WHERE id = ?1 AND user_id = ?2').bind(id, u.id).run();
+  await ctx.env.DB!.prepare('DELETE FROM UserPasskeys WHERE ID = ?1 AND UserID = ?2').bind(id, u.id).run();
   return { ok: true };
 }
 
@@ -205,21 +218,21 @@ export async function emailVerify(ctx: Ctx) {
   const { env, req } = ctx;
   const body = await readJson(req);
   if (typeof body.token !== 'string' || body.token.length > 100) throw new HttpError(400, 'expired', 'That link has expired or was already used. Please ask for a new one.');
-  let data: { email: string; purpose: 'login' | 'add'; userId: string | null };
+  let data: { email: string; purpose: 'login' | 'add'; userId: number | null };
   try { data = await takeChallenge(env, await sha256(body.token), 'email-link'); }
   catch { throw new HttpError(400, 'expired', 'That link has expired or was already used. Please ask for a new one.'); }
   if (data.purpose === 'add') {
     if (!ctx.user || ctx.user.id !== data.userId) throw new HttpError(400, 'wrong_account', 'Please open this link in the browser where you are signed in.');
-    const clash = await env.DB!.prepare('SELECT id FROM users WHERE email = ?1 AND id != ?2').bind(data.email, ctx.user.id).first();
+    const clash = await env.DB!.prepare('SELECT ID FROM Users WHERE Email = ?1 AND ID != ?2').bind(data.email, ctx.user.id).first();
     if (clash) throw new HttpError(409, 'email_taken', 'That email address belongs to another account.');
-    await env.DB!.prepare('UPDATE users SET email = ?1, email_verified = 1, updated_at = ?2 WHERE id = ?3').bind(data.email, now(), ctx.user.id).run();
+    await env.DB!.prepare('UPDATE Users SET Email = ?1, IsEmailVerified = 1, UpdatedAt = ?2 WHERE ID = ?3').bind(data.email, ts(), ctx.user.id).run();
     await maybePromote(env, ctx.user.id, data.email);
     return { ok: true, added: true };
   }
-  const user = await env.DB!.prepare('SELECT * FROM users WHERE email = ?1').bind(data.email).first<User>();
+  const user = await env.DB!.prepare(`SELECT ${USER_COLS} FROM ${USER_FROM} WHERE U.Email = ?1`).bind(data.email).first<User>();
   if (user) {
     if (user.status === 'suspended') throw new HttpError(403, 'suspended', 'This account is suspended.');
-    if (!user.email_verified) await env.DB!.prepare('UPDATE users SET email_verified = 1 WHERE id = ?1').bind(user.id).run();
+    if (!user.email_verified) await env.DB!.prepare('UPDATE Users SET IsEmailVerified = 1 WHERE ID = ?1').bind(user.id).run();
     await maybePromote(env, user.id, data.email);
     await startSession(ctx, user);
     return { ok: true };
@@ -230,9 +243,9 @@ export async function emailVerify(ctx: Ctx) {
   return { needsProfile: true, ticket, email: data.email };
 }
 
-async function maybePromote(env: Env, userId: string, email: string) {
+async function maybePromote(env: Env, userId: number, email: string) {
   const admins = (env.ADMIN_EMAILS ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
-  if (admins.includes(email)) await env.DB!.prepare("UPDATE users SET role = 'admin' WHERE id = ?1").bind(userId).run();
+  if (admins.includes(email)) await env.DB!.prepare("UPDATE Users SET Role = 'Admin' WHERE ID = ?1").bind(userId).run();
 }
 
 /** Finish creating an account that started with an email link or Google. */
@@ -242,9 +255,10 @@ export async function completeSignup(ctx: Ctx) {
   const { handle, displayName } = profileFields(body);
   if (await handleTaken(env, handle)) throw new HttpError(409, 'handle_taken', 'That username is taken. Please pick another.', { field: 'handle' });
   const t = await takeChallenge<{ email: string | null; provider: string | null; subject: string | null }>(env, body.ticket, 'signup');
-  if (t.email && (await env.DB!.prepare('SELECT 1 FROM users WHERE email = ?1').bind(t.email).first())) throw new HttpError(409, 'email_taken', 'An account with that email already exists. Please sign in instead.');
-  const user = await createUser(env, newId(), handle, displayName, t.email);
-  if (t.provider && t.subject) await env.DB!.prepare('INSERT INTO identities (provider, subject, user_id, created_at) VALUES (?1, ?2, ?3, ?4)').bind(t.provider, t.subject, user.id, now()).run();
+  if (t.email && (await env.DB!.prepare('SELECT 1 FROM Users WHERE Email = ?1').bind(t.email).first())) throw new HttpError(409, 'email_taken', 'An account with that email already exists. Please sign in instead.');
+  const method: SignUpMethod = t.provider === 'google' ? 'Google' : t.provider === 'microsoft' ? 'Microsoft' : 'Email';
+  const user = await createUser(env, newId(), handle, displayName, t.email, method);
+  if (t.provider && t.subject) await linkIdentity(env, t.provider, t.subject, user.id);
   await startSession(ctx, user);
   return { ok: true };
 }
@@ -259,6 +273,11 @@ const MSA_TENANT = '9188040d-6c67-4c5b-b112-36a304b66dad';
 
 type Provider = 'google' | 'microsoft';
 type IdClaims = { iss?: string; aud?: string; sub?: string; tid?: string; email?: string; email_verified?: boolean; xms_edov?: boolean | string; exp?: number };
+
+async function linkIdentity(env: Env, provider: string, subject: string, userId: number) {
+  const t = ts();
+  await env.DB!.prepare('INSERT INTO UserIdentities (Provider, Subject, UserID, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?4)').bind(provider, subject, userId, t).run();
+}
 
 const OIDC: Record<Provider, {
   authorize: string; token: string; label: string;
@@ -323,7 +342,7 @@ async function oidcCallback(ctx: Ctx, provider: Provider) {
   if (!features(env)[provider]) return back(`error=${provider}_failed`);
   const state = url.searchParams.get('state'), code = url.searchParams.get('code');
   if (!state || !code) return back(`error=${provider}_cancelled`);
-  let st: { verifier: string; linking: string | null };
+  let st: { verifier: string; linking: number | null };
   try { st = await takeChallenge(env, await sha256(state), provider); } catch { return back('error=expired'); }
   const [clientId, clientSecret] = cfg.client(env);
   const tr = await fetch(cfg.token, {
@@ -337,17 +356,17 @@ async function oidcCallback(ctx: Ctx, provider: Provider) {
   try { claims = JSON.parse(new TextDecoder().decode(fromB64url(tok.id_token.split('.')[1] ?? ''))) as IdClaims; } catch { return back(`error=${provider}_failed`); }
   const { ok, email } = cfg.check(claims, clientId);
   if (!claims.sub || !ok || (claims.exp ?? 0) * 1000 < now()) return back(`error=${provider}_failed`);
-  const linked = await env.DB!.prepare('SELECT u.* FROM identities i JOIN users u ON u.id = i.user_id WHERE i.provider = ?1 AND i.subject = ?2').bind(provider, claims.sub).first<User>();
+  const linked = await env.DB!.prepare(`SELECT ${USER_COLS} FROM UserIdentities I JOIN Users U ON U.ID = I.UserID JOIN Profiles P ON P.UserID = U.ID WHERE I.Provider = ?1 AND I.Subject = ?2`).bind(provider, claims.sub).first<User>();
   if (st.linking) {
     if (linked && linked.id !== st.linking) return back(`error=${provider}_other_account`);
-    if (!linked) await env.DB!.prepare('INSERT INTO identities (provider, subject, user_id, created_at) VALUES (?1, ?2, ?3, ?4)').bind(provider, claims.sub, st.linking, now()).run();
+    if (!linked) await linkIdentity(env, provider, claims.sub, st.linking);
     return back(`linked=${provider}`);
   }
   let user = linked;
   if (!user && email) {
     // A provider-verified address that matches a verified address here is the same person.
-    user = await env.DB!.prepare('SELECT * FROM users WHERE email = ?1 AND email_verified = 1').bind(email).first<User>();
-    if (user) await env.DB!.prepare('INSERT INTO identities (provider, subject, user_id, created_at) VALUES (?1, ?2, ?3, ?4)').bind(provider, claims.sub, user.id, now()).run();
+    user = await env.DB!.prepare(`SELECT ${USER_COLS} FROM ${USER_FROM} WHERE U.Email = ?1 AND U.IsEmailVerified = 1`).bind(email).first<User>();
+    if (user) await linkIdentity(env, provider, claims.sub, user.id);
   }
   if (user) {
     if (user.status === 'suspended') return back('error=suspended');
@@ -356,7 +375,7 @@ async function oidcCallback(ctx: Ctx, provider: Provider) {
     return back('signed-in');
   }
   const ticket = newId(24);
-  const free = email && !(await env.DB!.prepare('SELECT 1 FROM users WHERE email = ?1').bind(email).first());
+  const free = email && !(await env.DB!.prepare('SELECT 1 FROM Users WHERE Email = ?1').bind(email).first());
   await putChallenge(env, ticket, 'signup', { email: free ? email : null, provider, subject: claims.sub }, 30 * MIN);
   return back(`signup=${ticket}`);
 }
@@ -374,6 +393,6 @@ export async function claimAdmin(ctx: Ctx) {
   await rateLimit(ctx.env, `claim:${u.id}`, 5, 3600);
   const code = typeof body.code === 'string' ? body.code.trim() : '';
   if (!ctx.env.ADMIN_BOOTSTRAP_TOKEN || ctx.env.ADMIN_BOOTSTRAP_TOKEN.length < 16 || code !== ctx.env.ADMIN_BOOTSTRAP_TOKEN) throw new HttpError(403, 'bad_code', 'That code is not right.');
-  await ctx.env.DB!.prepare("UPDATE users SET role = 'admin' WHERE id = ?1").bind(u.id).run();
+  await ctx.env.DB!.prepare("UPDATE Users SET Role = 'Admin' WHERE ID = ?1").bind(u.id).run();
   return { ok: true };
 }

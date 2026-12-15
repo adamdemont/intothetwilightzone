@@ -1,6 +1,7 @@
 // Sessions: a random token in an HttpOnly cookie; the database keeps only its SHA-256 hash.
 import type { Env } from './env';
 import { HttpError, getCookie, now, randomToken, sha256 } from './http';
+import { USER_COLS, ms, ts } from './db';
 
 export const SESSION_COOKIE = '__Host-tz_s';
 /** Readable by page scripts: holds only the handle, so pages know to ask "who am I?" without calling the API for every visitor. */
@@ -9,7 +10,7 @@ const DAY = 86_400_000;
 const SESSION_DAYS = 30;
 
 export interface User {
-  id: string;
+  id: number;
   handle: string;
   display_name: string;
   email: string | null;
@@ -19,6 +20,9 @@ export interface User {
   status: 'active' | 'suspended';
   show_favorites: number;
   created_at: number;
+  /** The passkey user handle (the old text id for members who joined before decision 0025). */
+  webauthn_id: string;
+  profile_id: number;
 }
 
 export interface Ctx {
@@ -47,17 +51,17 @@ export async function loadSession(ctx: Ctx) {
   if (!token || !ctx.env.DB) return;
   const hash = await sha256(token);
   const row = await ctx.env.DB
-    .prepare('SELECT u.*, s.seen_at, s.expires_at FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.id_hash = ?1')
+    .prepare(`SELECT ${USER_COLS}, ${ms('S.LastSeenAt')} AS seen_at, ${ms('S.ExpiresAt')} AS expires_at FROM Sessions S JOIN Users U ON U.ID = S.UserID JOIN Profiles P ON P.UserID = U.ID WHERE S.SessionHash = ?1`)
     .bind(hash)
     .first<User & { seen_at: number; expires_at: number }>();
   if (!row || row.expires_at < now()) {
-    if (row) await ctx.env.DB.prepare('DELETE FROM sessions WHERE id_hash = ?1').bind(hash).run();
+    if (row) await ctx.env.DB.prepare('DELETE FROM Sessions WHERE SessionHash = ?1').bind(hash).run();
     clearSessionCookies(ctx);
     return;
   }
   if (row.status === 'suspended') {
     // Suspended members are signed out everywhere.
-    await ctx.env.DB.prepare('DELETE FROM sessions WHERE user_id = ?1').bind(row.id).run();
+    await ctx.env.DB.prepare('DELETE FROM Sessions WHERE UserID = ?1').bind(row.id).run();
     clearSessionCookies(ctx);
     return;
   }
@@ -65,8 +69,8 @@ export async function loadSession(ctx: Ctx) {
   ctx.user = user;
   ctx.sessionHash = hash;
   // Slide the expiry forward at most once a day.
-  if (now() - seen_at > DAY) {
-    await ctx.env.DB.prepare('UPDATE sessions SET seen_at = ?1, expires_at = ?2 WHERE id_hash = ?3').bind(now(), now() + SESSION_DAYS * DAY, hash).run();
+  if (now() - (seen_at ?? 0) > DAY) {
+    await ctx.env.DB.prepare('UPDATE Sessions SET LastSeenAt = ?1, ExpiresAt = ?2 WHERE SessionHash = ?3').bind(ts(), ts(now() + SESSION_DAYS * DAY), hash).run();
     ctx.setCookies.push(cookie(SESSION_COOKIE, token, SESSION_DAYS * 86400, true), cookie(HINT_COOKIE, user.handle, SESSION_DAYS * 86400, false));
   }
 }
@@ -75,18 +79,20 @@ export async function startSession(ctx: Ctx, user: User) {
   const token = randomToken(32);
   const hash = await sha256(token);
   const t = now();
-  await ctx.env.DB!
-    .prepare('INSERT INTO sessions (id_hash, user_id, created_at, seen_at, expires_at, label) VALUES (?1, ?2, ?3, ?3, ?4, ?5)')
-    .bind(hash, user.id, t, t + SESSION_DAYS * DAY, deviceLabel(ctx.req.headers.get('User-Agent') ?? ''))
-    .run();
+  await ctx.env.DB!.batch([
+    ctx.env.DB!
+      .prepare("INSERT INTO Sessions (SessionHash, UserID, DeviceName, Platform, StartedAt, LastSeenAt, ExpiresAt, CreatedAt) VALUES (?1, ?2, ?3, 'Web', ?4, ?4, ?5, ?4)")
+      .bind(hash, user.id, deviceLabel(ctx.req.headers.get('User-Agent') ?? ''), ts(t), ts(t + SESSION_DAYS * DAY)),
+    ctx.env.DB!.prepare('UPDATE Users SET LastLoginAt = ?1 WHERE ID = ?2').bind(ts(t), user.id),
+  ]);
   ctx.setCookies.push(cookie(SESSION_COOKIE, token, SESSION_DAYS * 86400, true), cookie(HINT_COOKIE, user.handle, SESSION_DAYS * 86400, false));
   ctx.user = user;
   ctx.sessionHash = hash;
   // Tidy up: expired sessions and challenges.
   if (Math.random() < 0.1) {
     await ctx.env.DB!.batch([
-      ctx.env.DB!.prepare('DELETE FROM sessions WHERE expires_at < ?1').bind(t),
-      ctx.env.DB!.prepare('DELETE FROM challenges WHERE expires_at < ?1').bind(t),
+      ctx.env.DB!.prepare('DELETE FROM Sessions WHERE ExpiresAt < ?1').bind(ts(t)),
+      ctx.env.DB!.prepare('DELETE FROM AuthChallenges WHERE ExpiresAt < ?1').bind(ts(t)),
     ]);
   }
 }
@@ -96,7 +102,7 @@ export function clearSessionCookies(ctx: Ctx) {
 }
 
 export async function endSession(ctx: Ctx) {
-  if (ctx.sessionHash) await ctx.env.DB!.prepare('DELETE FROM sessions WHERE id_hash = ?1').bind(ctx.sessionHash).run();
+  if (ctx.sessionHash) await ctx.env.DB!.prepare('DELETE FROM Sessions WHERE SessionHash = ?1').bind(ctx.sessionHash).run();
   clearSessionCookies(ctx);
   ctx.user = null;
 }
@@ -122,11 +128,11 @@ export function publicUser(u: User) {
 
 // Single-use challenges (passkey challenges, email tokens, OAuth state, sign-up tickets).
 export async function putChallenge(env: Env, id: string, kind: string, data: unknown, ttlMs: number) {
-  await env.DB!.prepare('INSERT INTO challenges (id, kind, data, expires_at) VALUES (?1, ?2, ?3, ?4)').bind(id, kind, JSON.stringify(data), now() + ttlMs).run();
+  await env.DB!.prepare('INSERT INTO AuthChallenges (ChallengeKey, Kind, DataJSON, ExpiresAt) VALUES (?1, ?2, ?3, ?4)').bind(id, kind, JSON.stringify(data), ts(now() + ttlMs)).run();
 }
 export async function takeChallenge<T>(env: Env, id: unknown, kind: string): Promise<T> {
   if (typeof id !== 'string' || !id || id.length > 200) throw new HttpError(400, 'expired', 'That has expired. Please start again.');
-  const row = await env.DB!.prepare('DELETE FROM challenges WHERE id = ?1 AND kind = ?2 RETURNING data, expires_at').bind(id, kind).first<{ data: string; expires_at: number }>();
-  if (!row || row.expires_at < now()) throw new HttpError(400, 'expired', 'That has expired. Please start again.');
+  const row = await env.DB!.prepare('DELETE FROM AuthChallenges WHERE ChallengeKey = ?1 AND Kind = ?2 RETURNING DataJSON AS data, ExpiresAt AS expires_at').bind(id, kind).first<{ data: string; expires_at: string }>();
+  if (!row || row.expires_at < ts()) throw new HttpError(400, 'expired', 'That has expired. Please start again.');
   return JSON.parse(row.data) as T;
 }
