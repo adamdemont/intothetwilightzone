@@ -24,7 +24,10 @@
     "brand": "node scripts/build-brand-assets.cjs",
     "check:all": "npm run check:data && npm run tokens -- --check && npm run build:preview && npm run check:site",
     "tokens": "node scripts/build-tokens.mjs",
-    "icons": "node scripts/build-icons.mjs"
+    "icons": "node scripts/build-icons.mjs",
+    "commons": "npx -y github:adamdemont/commons",
+    "db:types": "npm run commons -- types",
+    "db:check": "npm run commons -- check"
   },
   "dependencies": {
     "@simplewebauthn/browser": "^13.3.0",
