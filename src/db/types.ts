@@ -7,9 +7,8 @@ export interface AttachmentsRow {
   UserID: number | null;
   EntityType: string | null;
   EntityID: number | null;
+  /** The row's text key, for tables keyed by text (e.g. a Key or slug); use instead of EntityID. */
   EntityKey: string | null;
-  Kind: string;
-  Title: string;
   FileName: string | null;
   /** Storage location (private). */
   FileURL: string | null;
@@ -19,6 +18,8 @@ export interface AttachmentsRow {
   /** e.g. SHA-256, to spot duplicates. */
   Checksum: string | null;
   Description: string | null;
+  Kind: string;
+  Title: string;
   Rights: string;
   License: string | null;
   Body: string | null;
@@ -44,15 +45,16 @@ export interface AuditEventsRow {
   Action: string;
   EntityType: string | null;
   EntityID: number | null;
+  /** The row's text key, for tables keyed by text (e.g. a Key or slug); use instead of EntityID. */
   EntityKey: string | null;
   Summary: string | null;
-  Note: string | null;
   /** Before and after values. */
   ChangesJSON: string | null;
   IPAddress: string | null;
   UserAgent: string | null;
   /** UTC. */
   OccurredAt: string;
+  Note: string | null;
   LegacyID: number | null;
   /** UTC. */
   CreatedAt: string;
@@ -60,10 +62,11 @@ export interface AuditEventsRow {
   UpdatedAt: string;
 }
 
-/** AuthChallenges. */
+/** AuthChallenges. One-time sign-in challenges (passkey, magic link, email code). Only a SHA-256 hash is stored, so a leaked table can't be used to sign in. */
 export interface AuthChallengesRow {
   ID: number;
-  ChallengeKey: string;
+  /** SHA-256 of the challenge, hex. */
+  ChallengeHash: string;
   Kind: string;
   DataJSON: string;
   /** UTC. */
@@ -72,6 +75,16 @@ export interface AuthChallengesRow {
   CreatedAt: string;
   /** UTC. */
   UpdatedAt: string;
+  /** Links to Users. Empty before the user is known (e.g. passkey sign-in). */
+  UserID: number | null;
+  /** Options: Passkey Register, Passkey Sign In, Magic Link, Email Code, Email Verify, Other. */
+  Purpose: string;
+  /** Where a link or code was sent. */
+  Email: string | null;
+  /** UTC. Set once; a used challenge is never accepted again. */
+  UsedAt: string | null;
+  /** Wrong tries, for codes. */
+  Attempts: number;
 }
 
 /** Comments. Threaded comments on any record. */
@@ -80,7 +93,9 @@ export interface CommentsRow {
   /** Links to Users. Author (multi-user apps). */
   UserID: number | null;
   EntityType: string;
-  EntityID: number;
+  EntityID: number | null;
+  /** The row's text key, for tables keyed by text (e.g. a Key or slug); use instead of EntityID. */
+  EntityKey: string | null;
   /** Links to Comments. Reply to. */
   ParentCommentID: number | null;
   Body: string;
@@ -151,6 +166,7 @@ export interface ListItemsRow {
   /** Empty for a plain text item. */
   EntityType: string | null;
   EntityID: number | null;
+  /** The row's text key, for tables keyed by text (e.g. a Key or slug); use instead of EntityID. */
   EntityKey: string | null;
   /** For plain items, or a label. */
   Text: string | null;
@@ -193,6 +209,8 @@ export interface ModerationReportsRow {
   /** e.g. SocialPosts, Comments, Profiles. */
   EntityType: string;
   EntityID: number | null;
+  /** The row's text key, for tables keyed by text (e.g. a Key or slug); use instead of EntityID. */
+  EntityKey: string | null;
   /** Options: Spam, Harassment, Hate, Violence, Misinformation, Nudity, Copyright, Other. */
   Reason: string;
   Details: string | null;
@@ -233,11 +251,13 @@ export interface ProfilesRow {
   UpdatedAt: string;
 }
 
-/** RateLimits. */
+/** RateLimits. Counters for fixed-window rate limits (sign-in tries, signups, API calls). Delete old windows on a schedule. */
 export interface RateLimitsRow {
   ID: number;
-  RateKey: string;
-  WindowStart: number;
+  /** What's limited, e.g. signin:ip:<hash>. Hash IP addresses and emails rather than storing them. */
+  LimitKey: string;
+  /** UTC. Start of the window (rounded down, e.g. to the minute). */
+  WindowStart: string;
   Count: number;
   /** UTC. */
   CreatedAt: string;
@@ -252,7 +272,8 @@ export interface ReactionsRow {
   UserID: number;
   EntityType: string;
   EntityID: number | null;
-  EntityKey: string;
+  /** The row's text key, for tables keyed by text (e.g. a Key or slug); use instead of EntityID. */
+  EntityKey: string | null;
   /** e.g. Like, Love, an emoji. */
   Reaction: string;
   /** UTC. */
@@ -321,21 +342,44 @@ export interface SocialPostsRow {
   UpdatedAt: string;
 }
 
-/** TakedownNotices. */
-export interface TakedownNoticesRow {
+/** TakedownRequests. Copyright (DMCA) and other takedown notices, counter-notices and what was done. Keep for the record. */
+export interface TakedownRequestsRow {
   ID: number;
-  SenderName: string;
-  Organization: string | null;
-  Email: string;
+  /** Options: Copyright, Counter-Notice, Trademark, Privacy, Defamation, Other. */
+  NoticeType: string;
+  /** Person or company making the claim. */
+  ClaimantName: string;
+  /** e.g. the rights holder an agent acts for. */
+  ClaimantOrganization: string | null;
+  ClaimantEmail: string | null;
+  /** As given in the notice. */
+  ClaimantAddress: string | null;
+  /** The work they say is infringed. */
   WorkDescription: string;
-  URLs: string;
-  IsGoodFaithStatement: number;
-  IsAccuracyStatement: number;
-  Signature: string;
+  /** The pages or files named, one per line. */
+  InfringingURLs: string;
+  /** The record affected, when known. */
+  EntityType: string | null;
+  EntityID: number | null;
+  /** For tables keyed by text. */
+  EntityKey: string | null;
+  /** Options: Received, Reviewing, Removed, Restored, Rejected, Withdrawn. Colors: Received orange, Reviewing blue, Removed gray, Restored green, Rejected red, Withdrawn gray. */
   Status: string;
-  Note: string | null;
+  /** UTC. */
+  ReceivedAt: string;
   /** UTC. */
   ResolvedAt: string | null;
+  /** What was done and why. */
+  ResponseNotes: string | null;
+  /** Links to TakedownRequests. The notice this counter-notice answers. */
+  CounterNoticeOfID: number | null;
+  /** The notice as received (private storage). */
+  DocumentURL: string | null;
+  /** Links to Users. */
+  HandledByUserID: number | null;
+  IsGoodFaithStatement: number;
+  IsAccuracyStatement: number;
+  Signature: string | null;
   LegacyID: string | null;
   /** UTC. */
   CreatedAt: string;
@@ -343,44 +387,62 @@ export interface TakedownNoticesRow {
   UpdatedAt: string;
 }
 
-/** UserIdentities. */
+/** UserIdentities. Each way a user signs in through another provider (Google, Apple, GitHub...). No tokens; the provider keeps those. */
 export interface UserIdentitiesRow {
   ID: number;
+  /** Links to Users. */
   UserID: number;
+  /** Options: google, apple, microsoft, github, discord, other. Lowercase, as OAuth libraries name them. */
   Provider: string;
-  Subject: string;
+  /** The provider's stable user ID ("sub"), not the email. */
+  ProviderUserID: string;
   /** UTC. */
   CreatedAt: string;
   /** UTC. */
   UpdatedAt: string;
+  /** As the provider reported it. */
+  Email: string | null;
+  /** 0 or 1. */
+  IsEmailVerified: number | null;
+  /** UTC. */
+  LastUsedAt: string | null;
 }
 
-/** UserPasskeys. */
+/** UserPasskeys. WebAuthn passkeys a user has registered. Only the public key is stored; it can't be used to sign in by itself. */
 export interface UserPasskeysRow {
   ID: number;
+  /** Links to Users. */
   UserID: number;
+  /** base64url, as the browser returns it. */
   CredentialID: string;
+  /** COSE public key, base64url. */
   PublicKey: string;
+  /** From the authenticator; a lower value than stored can mean a cloned key. */
   SignCount: number;
+  /** JSON array, e.g. ["internal", "hybrid"]. */
   Transports: string | null;
   DeviceType: string | null;
+  /** 0 or 1. Synced passkey (backup state flag). */
   IsBackedUp: number;
-  Nickname: string | null;
+  /** e.g. iPhone, YubiKey. */
+  Name: string | null;
   /** UTC. */
   LastUsedAt: string | null;
   /** UTC. */
   CreatedAt: string;
   /** UTC. */
   UpdatedAt: string;
+  /** Identifies the authenticator model. */
+  AAGUID: string | null;
 }
 
 /** Users. Sign-in accounts (never passwords; the login provider handles sign-in). Single-user apps can skip Users and UserSettings. */
 export interface UsersRow {
   ID: number;
-  /** Lowercase. */
+  /** Lowercase. Optional for passkey-only or provider-only accounts; unique when filled. */
   Email: string | null;
   DisplayName: string | null;
-  /** Options: Email, Google, Apple, Microsoft, Other. */
+  /** Options: Email, Google, Apple, Microsoft, Passkey, Other. How the account was first created; UserIdentities lists every way it signs in. */
   AuthProvider: string;
   /** The provider's user ID (not a secret). */
   AuthSubject: string | null;
@@ -388,7 +450,7 @@ export interface UsersRow {
   TimeZone: string;
   /** e.g. en-US. */
   Locale: string | null;
-  /** Options: Owner, Admin, Member, Viewer. */
+  /** Options: Owner, Admin, Moderator, Member, Viewer. Moderator: handles reports and content, not settings or billing. */
   Role: string;
   /** Options: Invited, Active, Suspended, Deleted. Colors: Invited blue, Active green, Suspended orange, Deleted gray. */
   Status: string;
@@ -440,225 +502,6 @@ export interface VoteTotalsRow {
   UpdatedAt: string;
 }
 
-/** audit_log. */
-export interface audit_logRow {
-  id: number;
-  actor_id: string | null;
-  action: string;
-  target_type: string;
-  target_id: string;
-  note: string;
-  at: number;
-}
-
-/** challenges. */
-export interface challengesRow {
-  id: string;
-  kind: string;
-  data: string;
-  expires_at: number;
-}
-
-/** forum_categories. */
-export interface forum_categoriesRow {
-  id: string;
-  title: string;
-  description: string;
-  sort: number;
-}
-
-/** identities. */
-export interface identitiesRow {
-  provider: string;
-  subject: string;
-  user_id: string;
-  created_at: number;
-}
-
-/** legacy_sessions. */
-export interface legacy_sessionsRow {
-  id_hash: string;
-  user_id: string;
-  created_at: number;
-  seen_at: number;
-  expires_at: number;
-  label: string;
-}
-
-/** legacy_users. */
-export interface legacy_usersRow {
-  id: string;
-  handle: string;
-  display_name: string;
-  email: string | null;
-  email_verified: number;
-  bio: string;
-  role: string;
-  status: string;
-  show_favorites: number;
-  created_at: number;
-  updated_at: number;
-}
-
-/** list_items. */
-export interface list_itemsRow {
-  user_id: string;
-  list: string;
-  item_key: string;
-  added_on: string;
-}
-
-/** passkeys. */
-export interface passkeysRow {
-  id: string;
-  user_id: string;
-  public_key: string;
-  counter: number;
-  transports: string;
-  device_type: string;
-  backed_up: number;
-  nickname: string;
-  created_at: number;
-  last_used_at: number | null;
-}
-
-/** posts. */
-export interface postsRow {
-  id: string;
-  topic_id: string;
-  user_id: string | null;
-  body: string;
-  status: string;
-  created_at: number;
-  edited_at: number | null;
-}
-
-/** rate_limits. */
-export interface rate_limitsRow {
-  key: string;
-  window_start: number;
-  count: number;
-}
-
-/** reports. */
-export interface reportsRow {
-  id: string;
-  reporter_id: string | null;
-  target_type: string;
-  target_id: string;
-  reason: string;
-  note: string;
-  status: string;
-  created_at: number;
-  resolved_by: string | null;
-  resolved_at: number | null;
-}
-
-/** suggestions. */
-export interface suggestionsRow {
-  id: string;
-  user_id: string | null;
-  kind: string;
-  page_url: string;
-  title: string;
-  body: string;
-  sources: string;
-  credit: number;
-  status: string;
-  review_note: string;
-  reviewed_by: string | null;
-  reviewed_at: number | null;
-  created_at: number;
-}
-
-/** takedowns. */
-export interface takedownsRow {
-  id: string;
-  name: string;
-  organization: string;
-  email: string;
-  work: string;
-  urls: string;
-  statement_good_faith: number;
-  statement_accurate: number;
-  signature: string;
-  status: string;
-  note: string;
-  created_at: number;
-  resolved_at: number | null;
-}
-
-/** topics. */
-export interface topicsRow {
-  id: string;
-  category_id: string;
-  user_id: string | null;
-  title: string;
-  item_key: string;
-  status: string;
-  locked: number;
-  pinned: number;
-  post_count: number;
-  created_at: number;
-  last_post_at: number;
-}
-
-/** uploads. */
-export interface uploadsRow {
-  id: string;
-  user_id: string | null;
-  kind: string;
-  title: string;
-  description: string;
-  item_key: string;
-  rights: string;
-  license: string;
-  body: string;
-  link_url: string;
-  r2_key: string;
-  filename: string;
-  media_type: string;
-  size: number;
-  status: string;
-  review_note: string;
-  reviewed_by: string | null;
-  reviewed_at: number | null;
-  created_at: number;
-}
-
-/** vote_alerts. */
-export interface vote_alertsRow {
-  item_key: string;
-  title: string;
-  path: string;
-  status: string;
-  up: number;
-  down: number;
-  times: number;
-  opened_at: number;
-  emailed_at: number | null;
-  decided_by: string | null;
-  decided_at: number | null;
-  note: string;
-}
-
-/** vote_totals. */
-export interface vote_totalsRow {
-  item_key: string;
-  up: number;
-  down: number;
-  updated_at: number;
-}
-
-/** votes. */
-export interface votesRow {
-  user_id: string;
-  item_key: string;
-  value: number;
-  created_at: number;
-  updated_at: number;
-}
-
 /** Every table, by name. */
 export interface Tables {
   Attachments: AttachmentsRow;
@@ -675,28 +518,10 @@ export interface Tables {
   Reactions: ReactionsRow;
   Sessions: SessionsRow;
   SocialPosts: SocialPostsRow;
-  TakedownNotices: TakedownNoticesRow;
+  TakedownRequests: TakedownRequestsRow;
   UserIdentities: UserIdentitiesRow;
   UserPasskeys: UserPasskeysRow;
   Users: UsersRow;
   VoteAlerts: VoteAlertsRow;
   VoteTotals: VoteTotalsRow;
-  audit_log: audit_logRow;
-  challenges: challengesRow;
-  forum_categories: forum_categoriesRow;
-  identities: identitiesRow;
-  legacy_sessions: legacy_sessionsRow;
-  legacy_users: legacy_usersRow;
-  list_items: list_itemsRow;
-  passkeys: passkeysRow;
-  posts: postsRow;
-  rate_limits: rate_limitsRow;
-  reports: reportsRow;
-  suggestions: suggestionsRow;
-  takedowns: takedownsRow;
-  topics: topicsRow;
-  uploads: uploadsRow;
-  vote_alerts: vote_alertsRow;
-  vote_totals: vote_totalsRow;
-  votes: votesRow;
 }

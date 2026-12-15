@@ -151,3 +151,48 @@ Adam asked to run `npx -y github:adamdemont/commons init`, re-audit, run `diff`,
   (it always holds a full YYYY-MM-DD, so it sorts correctly).
 - Questions sent to Adam (2026-12-15): drop the backup tables now or about 2027-01-15; skip the role and permission tables;
   keep sources, media credits and outside IDs in the YAML records rather than Citations, MediaCredits and ExternalIDs.
+
+## Follow-up, 2026-12-15 13:37 UTC: commons 1.12.1
+
+Adam: commons 1.12 ships the nine requests. Run `diff` and `upgrade`; add UserPasskeys, UserIdentities, AuthChallenges,
+RateLimits and TakedownRequests; make Users.Email optional; rebuild the record-linked tables so EntityID is optional
+(each row uses EntityID or EntityKey, not both); RateLimits.LimitKey; AuthChallenges.ChallengeHash = SHA-256 hex of the
+challenge; Moderator role; Homage, Parody, Reference, Inspired By and Compared To relation types. He also said yes to all
+three questions: drop the backup tables now, skip the role tables, keep sources, credits and outside IDs in YAML.
+
+Migrations (one paste: `migrations/console/upgrade-from-0003.sql`, one transaction):
+- 0004 drops the 18 backup tables (the Time Travel bookmark taken before the paste is the way back).
+- 0005 (`upgrade`): EntityKey on Comments and ModerationReports, one reaction per member per record.
+- 0006 renames the sign-in columns to commons' names (Name, ProviderUserID, LimitKey, ChallengeHash).
+- 0007 (`rebuild`): Comments, Reactions, ListItems, Attachments, ModerationReports, AuditEvents. Users is not rebuilt.
+- 0008 adds the commons columns to the four sign-in tables, turns RateLimits.WindowStart into a UTC time, and moves
+  copyright notices into TakedownRequests (Open -> Received, Actioned -> Removed, Dismissed -> Rejected).
+
+Checks: `scripts/check-migrations.mjs` seeds the old tables, applies 0003 and then 0004-0008 and proves every table
+keeps its rows, no foreign key is broken and the old tables are gone. On `wrangler pages dev` with the old tables seeded,
+0003 and then the one-paste upgrade applied: accounts-api (all pass), votes-api (all pass, with an alert address set),
+votes-ui (all pass, axe clean), email sign-up and sign-in (a used link is refused), passkey sign-up and sign-in (AAGUID
+stored). A fresh database takes all eight migrations and the all-in-one file. `db:check` is clean; `diff` is up to date.
+
+### Decided here (Adam reviews later)
+
+- **Users is not rebuilt.** Its Email has been optional and unique since 0003, so the result would be the same table, and
+  dropping Users would empty Profiles, Sessions, Lists, UserPasskeys and UserIdentities through ON DELETE CASCADE
+  (`PRAGMA defer_foreign_keys` defers checks, not cascades). The first test run proved the loss.
+- **The rebuilt tables keep the site's rules from 0003**, which `rebuild` dropped: ON DELETE actions, nullable
+  Attachments.EntityType, FileName and FileURL, one vote per member per record, and ListItems.AddedOn as TEXT.
+- **AuthChallenges keeps a Kind column** beside Purpose, because a challenge is only accepted for the exact step it was
+  made for (an OAuth state can't be used as a sign-up ticket). A challenge is marked UsedAt instead of deleted, and
+  expired ones are cleared as before. Challenges in flight during the paste are cleared: anyone mid-sign-in starts again.
+- **UserPasskeys keeps DeviceType**, and Transports stays a comma list (commons suggests JSON).
+- **Connections stay in YAML** with their kinds mapped to WorkRelations types in docs/CONTENT_SCHEMA.md.
+
+### For commons (Adam adds them there)
+
+1. `rebuild` on a table that others reference (Users, Lists, Profiles) deletes the rows that point at it through ON DELETE
+   CASCADE. It should refuse such a table or say so.
+2. `rebuild` writes the commons table and drops the app's own edits to existing columns (UNIQUE, COLLATE NOCASE,
+   ON DELETE, nullability, extra UNIQUE rules). It should keep them, or list what it drops.
+3. `add` on a table the app already has writes a CREATE TABLE IF NOT EXISTS that does nothing; it should say so and point
+   to `switch`. It also writes the UserIdentities index twice.
+4. WorkRelations still lacks Easter Egg, Quotation and Lyric Mention (33, 2 and 7 site connections).

@@ -75,11 +75,11 @@ on('POST', '/api/mod/votes', votes.decide);
 on('GET', '/api/mod/votes/removals', votes.removals);
 on('POST', '/api/takedowns', mod.createTakedown);
 
-/** True once the commons tables exist (migration 0003). Remembered per worker once true. */
+/** True once the commons tables exist (migration 0008, the last of the commons 1.12 set). Remembered per worker once true. */
 let ready = false;
 async function schemaReady(db: D1Database) {
   if (ready) return true;
-  ready = !!(await db.prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'Profiles'").first());
+  ready = !!(await db.prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'TakedownRequests'").first());
   return ready;
 }
 

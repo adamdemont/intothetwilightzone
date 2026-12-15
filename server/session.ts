@@ -126,13 +126,17 @@ export function publicUser(u: User) {
   return { id: u.id, handle: u.handle, displayName: u.display_name, role: u.role };
 }
 
-// Single-use challenges (passkey challenges, email tokens, OAuth state, sign-up tickets).
-export async function putChallenge(env: Env, id: string, kind: string, data: unknown, ttlMs: number) {
-  await env.DB!.prepare('INSERT INTO AuthChallenges (ChallengeKey, Kind, DataJSON, ExpiresAt) VALUES (?1, ?2, ?3, ?4)').bind(id, kind, JSON.stringify(data), ts(now() + ttlMs)).run();
+// Single-use challenges (passkey challenges, email tokens, OAuth state, sign-up tickets). Only the SHA-256 hex of
+// the challenge is stored (commons AuthChallenges.ChallengeHash), so a leaked table can't be used to sign in. Kind
+// (a site column) is the exact step; Purpose is commons' coarser label.
+const PURPOSE: Record<string, string> = { 'passkey-reg': 'Passkey Register', 'passkey-auth': 'Passkey Sign In', 'email-link': 'Magic Link' };
+export async function putChallenge(env: Env, id: string, kind: string, data: unknown, ttlMs: number, who: { userId?: number | null; email?: string | null } = {}) {
+  await env.DB!.prepare('INSERT INTO AuthChallenges (ChallengeHash, Kind, Purpose, UserID, Email, DataJSON, ExpiresAt) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)')
+    .bind(await sha256(id), kind, PURPOSE[kind] ?? 'Other', who.userId ?? null, who.email ?? null, JSON.stringify(data), ts(now() + ttlMs)).run();
 }
 export async function takeChallenge<T>(env: Env, id: unknown, kind: string): Promise<T> {
   if (typeof id !== 'string' || !id || id.length > 200) throw new HttpError(400, 'expired', 'That has expired. Please start again.');
-  const row = await env.DB!.prepare('DELETE FROM AuthChallenges WHERE ChallengeKey = ?1 AND Kind = ?2 RETURNING DataJSON AS data, ExpiresAt AS expires_at').bind(id, kind).first<{ data: string; expires_at: string }>();
+  const row = await env.DB!.prepare('UPDATE AuthChallenges SET UsedAt = ?3 WHERE ChallengeHash = ?1 AND Kind = ?2 AND UsedAt IS NULL RETURNING DataJSON AS data, ExpiresAt AS expires_at').bind(await sha256(id), kind, ts()).first<{ data: string; expires_at: string }>();
   if (!row || row.expires_at < ts()) throw new HttpError(400, 'expired', 'That has expired. Please start again.');
   return JSON.parse(row.data) as T;
 }

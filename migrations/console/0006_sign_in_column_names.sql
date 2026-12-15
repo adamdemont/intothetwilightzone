@@ -1,0 +1,1 @@
+ALTER TABLE UserPasskeys RENAME COLUMN Nickname TO Name; ALTER TABLE UserIdentities RENAME COLUMN Subject TO ProviderUserID; ALTER TABLE RateLimits RENAME COLUMN RateKey TO LimitKey; ALTER TABLE AuthChallenges RENAME COLUMN ChallengeKey TO ChallengeHash;

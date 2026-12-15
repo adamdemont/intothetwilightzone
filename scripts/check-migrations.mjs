@@ -136,5 +136,28 @@ db.exec(readFileSync(`${dir}/undo/0003_commons_accounts.sql`, 'utf8'));
 ok(schemaOf().replace(/"(\w+)"/g, "$1") === oldSchema, 'undo-0003 restores the old tables, indexes and foreign keys (SQLite only adds quotes around renamed names)');
 ok(before.users === n('SELECT COUNT(*) AS n FROM users') && before.sessions === n('SELECT COUNT(*) AS n FROM sessions') && db.prepare('PRAGMA foreign_key_check').all().length === 0, 'undo-0003 keeps every old row and leaves no broken foreign key');
 
+// 4. The later migrations (0004 onward: old tables dropped, commons 1.12 upgrade, rebuilds) keep every row of the
+// commons tables. A rebuild drops and recreates a table that others point at, so this also proves no ON DELETE
+// CASCADE fired on the way.
+db.exec(m3);
+const later = files.filter((f) => f >= '0004');
+const tables = () => db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%' AND name NOT LIKE '%\\_\\_%' ESCAPE '\\' AND name GLOB '[A-Z]*'").all().map((r) => r.name);
+const counts = () => Object.fromEntries(tables().map((t) => [t, n(`SELECT COUNT(*) AS n FROM "${t}"`)]));
+db.exec("INSERT INTO RateLimits (RateKey, WindowStart, Count) VALUES ('signin:ip:abc', 1765800000, 3)");
+const mid = counts();
+for (const f of later) db.exec(readFileSync(`${dir}/${f}`, 'utf8'));
+const end = counts();
+const renamed = { TakedownNotices: 'TakedownRequests' };
+for (const [t, c] of Object.entries(mid)) {
+  const now = end[renamed[t] ?? t];
+  ok(now === c, `after ${later.join(', ')}: ${renamed[t] ?? t} keeps its ${c} rows (${now})`);
+}
+ok(one("SELECT Status, ClaimantName, ReceivedAt FROM TakedownRequests WHERE LegacyID = 'd1'").Status === 'Received', 'an open copyright notice becomes a Received takedown request');
+ok(one("SELECT WindowStart FROM RateLimits WHERE LimitKey = 'signin:ip:abc'").WindowStart === '2025-12-15 12:00:00.000', 'rate-limit windows become UTC times');
+ok(n("SELECT COUNT(*) AS n FROM pragma_table_info('AuthChallenges') WHERE name IN ('ChallengeHash', 'Purpose', 'UsedAt', 'Attempts', 'UserID', 'Email', 'Kind')") === 7, 'AuthChallenges has the commons columns and keeps Kind');
+ok(n("SELECT COUNT(*) AS n FROM pragma_table_info('Users') WHERE name = 'Email' AND \"notnull\" = 0") === 1, 'Users.Email is optional');
+ok(!tables().some((t) => /^[a-z]/.test(t)) && !db.prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND (name GLOB '[a-z]*' AND name NOT LIKE 'sqlite_%')").get(), 'the old lower-case tables are gone');
+ok(db.prepare('PRAGMA foreign_key_check').all().length === 0, 'no broken foreign key after the later migrations');
+
 console.log(fails ? `${fails} FAILED` : 'ALL PASS');
 process.exit(fails ? 1 : 0);

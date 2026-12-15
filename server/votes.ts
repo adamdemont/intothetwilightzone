@@ -215,8 +215,8 @@ async function notify(ctx: Ctx, key: string, title: string, path: string, t: Tot
   const db = env.DB!;
   const day = Math.floor(Date.now() / DAY) * 86400;
   const sent = await db
-    .prepare("INSERT INTO RateLimits (RateKey, WindowStart, Count) VALUES ('vote-alert-email', ?1, 1) ON CONFLICT (RateKey, WindowStart) DO UPDATE SET Count = Count + 1 RETURNING Count AS count")
-    .bind(day)
+    .prepare("INSERT INTO RateLimits (LimitKey, WindowStart, Count) VALUES ('vote-alert-email', ?1, 1) ON CONFLICT (LimitKey, WindowStart) DO UPDATE SET Count = Count + 1 RETURNING Count AS count")
+    .bind(ts(day * 1000))
     .first<{ count: number }>();
   if ((sent?.count ?? 0) > ALERT_EMAILS_PER_DAY) return; // a flood of alerts: the Moderation page still lists them all
   await db.prepare('UPDATE VoteAlerts SET EmailedAt = ?2 WHERE EntityKey = ?1').bind(key, ts()).run();

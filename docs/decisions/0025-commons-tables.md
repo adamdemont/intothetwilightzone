@@ -48,3 +48,9 @@ them. The site's tables held the same things under different names.
 - **Keeping fan features read-only on the old tables during the switch.** A short pause is simpler and writes nothing.
 - **A Cloudflare API token in GitHub so CI applies migrations.** A change to Adam's account setup; the console paste
   works and needs no new access.
+
+## Amended 2026-12-15 (commons 1.12.1)
+
+The site's own sign-in tables now follow commons: UserPasskeys, UserIdentities, AuthChallenges (only a SHA-256 hash of
+each challenge is stored) and RateLimits, and copyright notices live in commons' TakedownRequests. The backup tables are
+dropped. Users is kept as it is rather than rebuilt (see docs/plans/commons-tables-2026-12-15.md).
