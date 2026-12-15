@@ -47,7 +47,12 @@ a record that does not match fails the build.
 | works | `works/<slug>.yaml` | title, kind (`game`/`collectible`/`artwork`/`stage`/`attraction`/`parody`/`convention`/`television`/`soundtrack`/`event`/`link`/`fan-community`/`memorial`/`education`/`other`) | year, creator, publisher, description (own words), subtype, details (free-form map) |
 | locations | `locations/<slug>.yaml` | name | kind (`backlot-set`/`filming-location`/`serling-place`/`attraction`/`museum-exhibit`/`memorial`/`archive`), address, city, region, country, place_key (commons place key of its town, region or country, filled by `scripts/place-keys.mjs`; decision 0025), lat, lng, status, opened, closed, filmed[] ({ref, note}), notes |
 
-`connections.kind`: `official-adaptation`, `remake`, `inspired-by`, `compared`, `homage`, `parody`, `reference`, `lyric-mention`.
+`connections.kind`: `official-adaptation`, `remake`, `inspired-by`, `compared`, `homage`, `parody`, `reference`, `lyric-mention`,
+`quotation`, `easter-egg`. Connections stay in YAML (decision 0025), but their kinds use the meanings of commons
+WorkRelations.RelationType (1.12), so they can move into that table one day without loss: `official-adaptation` = Adaptation,
+`remake` = Remake, `inspired-by` = Inspired By, `compared` = Compared To, `homage` = Homage, `parody` = Parody, `reference` =
+Reference. `lyric-mention`, `quotation` and `easter-egg` have no commons type yet (asked of Adam, 2026-12-15); until then they
+would be stored as Reference with the site kind kept beside it.
 `compared` is a resemblance that critics or fans point out, where neither the makers nor a published source say the
 episode inspired the work; it shows as "Compared to" (decision 0006). `inspired-by` needs the makers or a source to say so.
 `connections.confidence`: `confirmed-by-creator`, `documented`, `fan-noted`, shown on the site as "Confirmed by its makers",

@@ -30,7 +30,7 @@ export async function me(ctx: Ctx) {
       db.prepare("SELECT COUNT(*) AS n FROM Comments WHERE Status = 'Pending'"),
       db.prepare("SELECT COUNT(*) AS n FROM SocialPosts WHERE Status = 'Pending'"),
       db.prepare("SELECT COUNT(*) AS n FROM ModerationReports WHERE Status = 'Open'"),
-      db.prepare("SELECT COUNT(*) AS n FROM TakedownNotices WHERE Status = 'Open'"),
+      db.prepare("SELECT COUNT(*) AS n FROM TakedownRequests WHERE Status IN ('Received', 'Reviewing')"),
       db.prepare("SELECT COUNT(*) AS n FROM VoteAlerts WHERE Status = 'Open'"),
     ]);
     const n = (x: D1Result) => (x.results[0] as { n: number }).n;
@@ -57,7 +57,7 @@ export async function security(ctx: Ctx) {
   const u = requireUser(ctx);
   const db = ctx.env.DB!;
   const [pk, ss, ids] = await db.batch([
-    db.prepare(`SELECT ID AS id, COALESCE(Nickname, '') AS nickname, COALESCE(DeviceType, '') AS device_type, IsBackedUp AS backed_up, ${ms('CreatedAt')} AS created_at, ${ms('LastUsedAt')} AS last_used_at
+    db.prepare(`SELECT ID AS id, COALESCE(Name, '') AS nickname, COALESCE(DeviceType, '') AS device_type, IsBackedUp AS backed_up, ${ms('CreatedAt')} AS created_at, ${ms('LastUsedAt')} AS last_used_at
       FROM UserPasskeys WHERE UserID = ?1 ORDER BY CreatedAt`).bind(u.id),
     db.prepare(`SELECT SessionHash AS id_hash, COALESCE(DeviceName, '') AS label, ${ms('StartedAt')} AS created_at, ${ms('LastSeenAt')} AS seen_at FROM Sessions WHERE UserID = ?1 AND ExpiresAt > ?2 ORDER BY LastSeenAt DESC`).bind(u.id, ts()),
     db.prepare(`SELECT Provider AS provider, ${ms('CreatedAt')} AS created_at FROM UserIdentities WHERE UserID = ?1`).bind(u.id),
@@ -176,9 +176,9 @@ export async function exportData(ctx: Ctx) {
   const db = ctx.env.DB!;
   const q = (sql: string) => db.prepare(sql).bind(u.id);
   const [pk, ss, ids, li, sg, up, tp, ps, rp, vt] = await db.batch([
-    q(`SELECT Nickname AS nickname, DeviceType AS device_type, IsBackedUp AS backed_up, ${ms('CreatedAt')} AS created_at, ${ms('LastUsedAt')} AS last_used_at FROM UserPasskeys WHERE UserID = ?1`),
+    q(`SELECT Name AS nickname, AAGUID AS aaguid, DeviceType AS device_type, IsBackedUp AS backed_up, ${ms('CreatedAt')} AS created_at, ${ms('LastUsedAt')} AS last_used_at FROM UserPasskeys WHERE UserID = ?1`),
     q(`SELECT DeviceName AS label, ${ms('StartedAt')} AS created_at, ${ms('LastSeenAt')} AS seen_at, ${ms('ExpiresAt')} AS expires_at FROM Sessions WHERE UserID = ?1`),
-    q(`SELECT Provider AS provider, ${ms('CreatedAt')} AS created_at FROM UserIdentities WHERE UserID = ?1`),
+    q(`SELECT Provider AS provider, Email AS email, ${ms('CreatedAt')} AS created_at, ${ms('LastUsedAt')} AS last_used_at FROM UserIdentities WHERE UserID = ?1`),
     q(`SELECT L.ListKey AS list, I.EntityKey AS item_key, I.AddedOn AS added_on FROM ${ITEMS_OF} WHERE L.UserID = ?1`),
     q(`SELECT ID AS id, ${feedbackTypeSql('FeedbackType')} AS kind, PageURL AS page_url, Title AS title, Message AS body, Sources AS sources, WantsCredit AS credit, ${feedbackStatusSql('Status')} AS status, ReviewNote AS review_note, ${ms('CreatedAt')} AS created_at FROM Feedback WHERE UserID = ?1`),
     q(`SELECT ID AS id, lower(Kind) AS kind, Title AS title, Description AS description, EntityKey AS item_key, Rights AS rights, License AS license, Body AS body, LinkURL AS link_url, FileName AS filename, MediaType AS media_type, SizeBytes AS size, lower(Status) AS status, ReviewNote AS review_note, ${ms('CreatedAt')} AS created_at FROM Attachments WHERE UserID = ?1`),

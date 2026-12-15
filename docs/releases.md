@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-15 — Sign-in and copyright notices on the newest shared tables
+
+Visitors can now:
+- Do everything they could before: nothing looks different. Behind the scenes, sign-in, passkeys, Google and Microsoft
+  links, rate limits and copyright notices use the commons 1.12 tables, and sign-in links and tickets are stored only
+  as a fingerprint (a SHA-256 hash), so a copy of the database can't be used to sign in.
+
+Known not to work yet:
+- Fan features show "being upgraded" from the moment this deploys until Adam pastes
+  migrations/console/upgrade-from-0003.sql into the database console. Anyone in the middle of signing in at that moment
+  starts again.
+
 ## 2026-12-15 — Fan accounts move to the shared commons tables
 
 Visitors can now:

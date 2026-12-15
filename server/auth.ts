@@ -108,7 +108,7 @@ export async function passkeyRegisterOptions(ctx: Ctx) {
     authenticatorSelection: { residentKey: 'required', userVerification: 'preferred' },
   });
   const challengeId = newId(24);
-  await putChallenge(env, challengeId, 'passkey-reg', { challenge: options.challenge, webauthnId, userId: ctx.user?.id ?? null, profile, adding: !!ctx.user }, 10 * MIN);
+  await putChallenge(env, challengeId, 'passkey-reg', { challenge: options.challenge, webauthnId, userId: ctx.user?.id ?? null, profile, adding: !!ctx.user }, 10 * MIN, { userId: ctx.user?.id });
   return { challengeId, options };
 }
 
@@ -125,7 +125,7 @@ export async function passkeyRegisterVerify(ctx: Ctx) {
     throw new HttpError(400, 'passkey_failed', 'That passkey could not be checked. Please try again.');
   }
   if (!v.verified || !v.registrationInfo) throw new HttpError(400, 'passkey_failed', 'That passkey could not be checked. Please try again.');
-  const { credential, credentialDeviceType, credentialBackedUp } = v.registrationInfo;
+  const { credential, credentialDeviceType, credentialBackedUp, aaguid } = v.registrationInfo;
   let user: User;
   if (ch.adding) user = ctx.user!;
   else {
@@ -134,8 +134,8 @@ export async function passkeyRegisterVerify(ctx: Ctx) {
   }
   const nickname = typeof body.nickname === 'string' ? body.nickname.slice(0, 40) : '';
   await env.DB!
-    .prepare('INSERT INTO UserPasskeys (CredentialID, UserID, PublicKey, SignCount, Transports, DeviceType, IsBackedUp, Nickname, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?9)')
-    .bind(credential.id, user.id, b64url(credential.publicKey), credential.counter, (credential.transports ?? []).join(',') || null, credentialDeviceType || null, credentialBackedUp ? 1 : 0, nickname || null, ts())
+    .prepare('INSERT INTO UserPasskeys (CredentialID, UserID, PublicKey, SignCount, Transports, DeviceType, IsBackedUp, Name, AAGUID, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?10, ?9, ?9)')
+    .bind(credential.id, user.id, b64url(credential.publicKey), credential.counter, (credential.transports ?? []).join(',') || null, credentialDeviceType || null, credentialBackedUp ? 1 : 0, nickname || null, ts(), aaguid && !/^0{8}-0{4}-0{4}-0{4}-0{12}$/.test(aaguid) ? aaguid : null)
     .run();
   if (!ch.adding) await startSession(ctx, user);
   return { ok: true, created: !ch.adding };
@@ -206,7 +206,7 @@ export async function emailStart(ctx: Ctx) {
   // "add" links an email to the signed-in account; otherwise sign in or sign up.
   const purpose = ctx.user && body.purpose === 'add' ? 'add' : 'login';
   const token = randomToken(32);
-  await putChallenge(env, await sha256(token), 'email-link', { email, purpose, userId: ctx.user?.id ?? null }, 20 * MIN);
+  await putChallenge(env, token, 'email-link', { email, purpose, userId: ctx.user?.id ?? null }, 20 * MIN, { userId: ctx.user?.id, email });
   const link = `${new URL(req.url).origin}/account/verify/#t=${token}`;
   const action = purpose === 'add' ? 'confirm this email address for your account' : 'sign in';
   await sendEmail(env, email, `Your ${SITE_NAME} sign-in link`,
@@ -219,7 +219,7 @@ export async function emailVerify(ctx: Ctx) {
   const body = await readJson(req);
   if (typeof body.token !== 'string' || body.token.length > 100) throw new HttpError(400, 'expired', 'That link has expired or was already used. Please ask for a new one.');
   let data: { email: string; purpose: 'login' | 'add'; userId: number | null };
-  try { data = await takeChallenge(env, await sha256(body.token), 'email-link'); }
+  try { data = await takeChallenge(env, body.token, 'email-link'); }
   catch { throw new HttpError(400, 'expired', 'That link has expired or was already used. Please ask for a new one.'); }
   if (data.purpose === 'add') {
     if (!ctx.user || ctx.user.id !== data.userId) throw new HttpError(400, 'wrong_account', 'Please open this link in the browser where you are signed in.');
@@ -239,7 +239,7 @@ export async function emailVerify(ctx: Ctx) {
   }
   // New here: ask for a username before creating the account.
   const ticket = newId(24);
-  await putChallenge(env, ticket, 'signup', { email: data.email, provider: null, subject: null }, 30 * MIN);
+  await putChallenge(env, ticket, 'signup', { email: data.email, provider: null, subject: null }, 30 * MIN, { email: data.email });
   return { needsProfile: true, ticket, email: data.email };
 }
 
@@ -254,11 +254,11 @@ export async function completeSignup(ctx: Ctx) {
   const body = await readJson(req);
   const { handle, displayName } = profileFields(body);
   if (await handleTaken(env, handle)) throw new HttpError(409, 'handle_taken', 'That username is taken. Please pick another.', { field: 'handle' });
-  const t = await takeChallenge<{ email: string | null; provider: string | null; subject: string | null }>(env, body.ticket, 'signup');
+  const t = await takeChallenge<{ email: string | null; provider: string | null; subject: string | null; idEmail?: string | null; idVerified?: boolean }>(env, body.ticket, 'signup');
   if (t.email && (await env.DB!.prepare('SELECT 1 FROM Users WHERE Email = ?1').bind(t.email).first())) throw new HttpError(409, 'email_taken', 'An account with that email already exists. Please sign in instead.');
   const method: SignUpMethod = t.provider === 'google' ? 'Google' : t.provider === 'microsoft' ? 'Microsoft' : 'Email';
   const user = await createUser(env, newId(), handle, displayName, t.email, method);
-  if (t.provider && t.subject) await linkIdentity(env, t.provider, t.subject, user.id);
+  if (t.provider && t.subject) await linkIdentity(env, t.provider, t.subject, user.id, t.idEmail ?? null, !!t.idVerified);
   await startSession(ctx, user);
   return { ok: true };
 }
@@ -274,9 +274,11 @@ const MSA_TENANT = '9188040d-6c67-4c5b-b112-36a304b66dad';
 type Provider = 'google' | 'microsoft';
 type IdClaims = { iss?: string; aud?: string; sub?: string; tid?: string; email?: string; email_verified?: boolean; xms_edov?: boolean | string; exp?: number };
 
-async function linkIdentity(env: Env, provider: string, subject: string, userId: number) {
+/** Link a provider account. Email is what the provider reported; IsEmailVerified says whether it vouched for it. */
+async function linkIdentity(env: Env, provider: string, subject: string, userId: number, email: string | null, verified: boolean) {
   const t = ts();
-  await env.DB!.prepare('INSERT INTO UserIdentities (Provider, Subject, UserID, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?4)').bind(provider, subject, userId, t).run();
+  await env.DB!.prepare('INSERT INTO UserIdentities (Provider, ProviderUserID, UserID, Email, IsEmailVerified, LastUsedAt, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?6, ?6)')
+    .bind(provider, subject, userId, email, email ? (verified ? 1 : 0) : null, t).run();
 }
 
 const OIDC: Record<Provider, {
@@ -325,7 +327,7 @@ async function oidcStart(ctx: Ctx, provider: Provider) {
   const verifier = randomToken(48);
   const challenge = b64url(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)));
   const linking = url.searchParams.get('link') === '1' && ctx.user ? ctx.user.id : null;
-  await putChallenge(env, await sha256(state), provider, { verifier, linking }, 10 * MIN);
+  await putChallenge(env, state, provider, { verifier, linking }, 10 * MIN, { userId: linking });
   const p = new URLSearchParams({
     client_id: cfg.client(env)[0], redirect_uri: `${url.origin}/api/auth/${provider}/callback`, response_type: 'code',
     scope: 'openid email profile', state, code_challenge: challenge, code_challenge_method: 'S256', prompt: 'select_account',
@@ -343,7 +345,7 @@ async function oidcCallback(ctx: Ctx, provider: Provider) {
   const state = url.searchParams.get('state'), code = url.searchParams.get('code');
   if (!state || !code) return back(`error=${provider}_cancelled`);
   let st: { verifier: string; linking: number | null };
-  try { st = await takeChallenge(env, await sha256(state), provider); } catch { return back('error=expired'); }
+  try { st = await takeChallenge(env, state, provider); } catch { return back('error=expired'); }
   const [clientId, clientSecret] = cfg.client(env);
   const tr = await fetch(cfg.token, {
     method: 'POST',
@@ -356,17 +358,20 @@ async function oidcCallback(ctx: Ctx, provider: Provider) {
   try { claims = JSON.parse(new TextDecoder().decode(fromB64url(tok.id_token.split('.')[1] ?? ''))) as IdClaims; } catch { return back(`error=${provider}_failed`); }
   const { ok, email } = cfg.check(claims, clientId);
   if (!claims.sub || !ok || (claims.exp ?? 0) * 1000 < now()) return back(`error=${provider}_failed`);
-  const linked = await env.DB!.prepare(`SELECT ${USER_COLS} FROM UserIdentities I JOIN Users U ON U.ID = I.UserID JOIN Profiles P ON P.UserID = U.ID WHERE I.Provider = ?1 AND I.Subject = ?2`).bind(provider, claims.sub).first<User>();
+  const linked = await env.DB!.prepare(`SELECT ${USER_COLS} FROM UserIdentities I JOIN Users U ON U.ID = I.UserID JOIN Profiles P ON P.UserID = U.ID WHERE I.Provider = ?1 AND I.ProviderUserID = ?2`).bind(provider, claims.sub).first<User>();
+  const idEmail = typeof claims.email === 'string' ? claims.email.trim().toLowerCase().slice(0, 254) || null : null;
+  if (linked) await env.DB!.prepare('UPDATE UserIdentities SET Email = ?3, IsEmailVerified = ?4, LastUsedAt = ?5 WHERE Provider = ?1 AND ProviderUserID = ?2')
+    .bind(provider, claims.sub, idEmail, idEmail ? (email ? 1 : 0) : null, ts()).run();
   if (st.linking) {
     if (linked && linked.id !== st.linking) return back(`error=${provider}_other_account`);
-    if (!linked) await linkIdentity(env, provider, claims.sub, st.linking);
+    if (!linked) await linkIdentity(env, provider, claims.sub, st.linking, idEmail, !!email);
     return back(`linked=${provider}`);
   }
   let user = linked;
   if (!user && email) {
     // A provider-verified address that matches a verified address here is the same person.
     user = await env.DB!.prepare(`SELECT ${USER_COLS} FROM ${USER_FROM} WHERE U.Email = ?1 AND U.IsEmailVerified = 1`).bind(email).first<User>();
-    if (user) await linkIdentity(env, provider, claims.sub, user.id);
+    if (user) await linkIdentity(env, provider, claims.sub, user.id, idEmail, true);
   }
   if (user) {
     if (user.status === 'suspended') return back('error=suspended');
@@ -376,7 +381,7 @@ async function oidcCallback(ctx: Ctx, provider: Provider) {
   }
   const ticket = newId(24);
   const free = email && !(await env.DB!.prepare('SELECT 1 FROM Users WHERE Email = ?1').bind(email).first());
-  await putChallenge(env, ticket, 'signup', { email: free ? email : null, provider, subject: claims.sub }, 30 * MIN);
+  await putChallenge(env, ticket, 'signup', { email: free ? email : null, provider, subject: claims.sub, idEmail, idVerified: !!email }, 30 * MIN);
   return back(`signup=${ticket}`);
 }
 

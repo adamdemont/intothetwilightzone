@@ -1,21 +1,22 @@
 // Rate limits and the Turnstile human check.
 import type { Env } from './env';
 import { HttpError, hmac } from './http';
+import { ts } from './db';
 
 /** Fixed-window counter in D1. Throws 429 once `limit` actions happen inside `windowSec`. */
 export async function rateLimit(env: Env, key: string, limit: number, windowSec: number) {
   const db = env.DB!;
   const win = Math.floor(Date.now() / 1000 / windowSec) * windowSec;
   const row = await db
-    .prepare('INSERT INTO RateLimits (RateKey, WindowStart, Count) VALUES (?1, ?2, 1) ON CONFLICT (RateKey, WindowStart) DO UPDATE SET Count = Count + 1 RETURNING Count AS count')
-    .bind(key, win)
+    .prepare('INSERT INTO RateLimits (LimitKey, WindowStart, Count) VALUES (?1, ?2, 1) ON CONFLICT (LimitKey, WindowStart) DO UPDATE SET Count = Count + 1 RETURNING Count AS count')
+    .bind(key, ts(win * 1000))
     .first<{ count: number }>();
   if ((row?.count ?? 0) > limit) {
     const wait = Math.ceil((win + windowSec - Date.now() / 1000) / 60);
     throw new HttpError(429, 'rate_limited', `You've done that a lot just now. Please try again in ${wait} minute${wait === 1 ? '' : 's'}.`);
   }
   // Housekeeping: now and then, drop windows older than two days.
-  if (Math.random() < 0.02) await db.prepare('DELETE FROM RateLimits WHERE WindowStart < ?1').bind(Math.floor(Date.now() / 1000) - 172800).run();
+  if (Math.random() < 0.02) await db.prepare('DELETE FROM RateLimits WHERE WindowStart < ?1').bind(ts(Date.now() - 172800 * 1000)).run();
 }
 
 /** A per-day pseudonym for the visitor's IP address, so limits work without storing addresses. */

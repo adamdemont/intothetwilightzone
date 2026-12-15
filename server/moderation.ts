@@ -47,10 +47,12 @@ export async function queue(ctx: Ctx) {
         FROM ModerationReports R LEFT JOIN Profiles M ON M.ID = R.ReporterProfileID WHERE R.Status ${open ? "= 'Open'" : "!= 'Open'"} ORDER BY R.CreatedAt ${open ? 'ASC' : 'DESC'} LIMIT 100`;
       break;
     case 'takedowns':
-      sql = `SELECT ID AS id, SenderName AS name, COALESCE(Organization, '') AS organization, Email AS email, WorkDescription AS work, URLs AS urls,
-        IsGoodFaithStatement AS statement_good_faith, IsAccuracyStatement AS statement_accurate, Signature AS signature, lower(Status) AS status, COALESCE(Note, '') AS note,
-        ${ms('CreatedAt')} AS created_at, ${ms('ResolvedAt')} AS resolved_at
-        FROM TakedownNotices WHERE Status ${open ? "= 'Open'" : "!= 'Open'"} ORDER BY CreatedAt ${open ? 'ASC' : 'DESC'} LIMIT 100`;
+      // commons TakedownRequests; the page keeps its words: open (Received, Reviewing), actioned (Removed), dismissed.
+      sql = `SELECT ID AS id, ClaimantName AS name, COALESCE(ClaimantOrganization, '') AS organization, COALESCE(ClaimantEmail, '') AS email, WorkDescription AS work, InfringingURLs AS urls,
+        IsGoodFaithStatement AS statement_good_faith, IsAccuracyStatement AS statement_accurate, COALESCE(Signature, '') AS signature,
+        CASE Status WHEN 'Removed' THEN 'actioned' WHEN 'Rejected' THEN 'dismissed' WHEN 'Received' THEN 'open' WHEN 'Reviewing' THEN 'open' ELSE lower(Status) END AS status, COALESCE(ResponseNotes, '') AS note,
+        ${ms('ReceivedAt')} AS created_at, ${ms('ResolvedAt')} AS resolved_at
+        FROM TakedownRequests WHERE Status ${open ? "IN ('Received', 'Reviewing')" : "NOT IN ('Received', 'Reviewing')"} ORDER BY ReceivedAt ${open ? 'ASC' : 'DESC'} LIMIT 100`;
       break;
   }
   const rows = await db.prepare(sql).all();
@@ -64,7 +66,7 @@ export async function audit(ctx: Ctx, action: string, type: string, id: number |
     .bind(ctx.user!.id, type, typeof id === 'number' ? id : null, typeof id === 'number' ? null : id, action, note || null, t).run();
 }
 
-const ACT_TABLE = { suggestion: 'Feedback', upload: 'Attachments', post: 'Comments', topic: 'SocialPosts', report: 'ModerationReports', takedown: 'TakedownNotices', user: 'Users' } as const;
+const ACT_TABLE = { suggestion: 'Feedback', upload: 'Attachments', post: 'Comments', topic: 'SocialPosts', report: 'ModerationReports', takedown: 'TakedownRequests', user: 'Users' } as const;
 
 /** One action on one queue item. */
 export async function act(ctx: Ctx) {
@@ -135,7 +137,8 @@ export async function act(ctx: Ctx) {
     case 'takedown': {
       requireAdmin(ctx);
       const status = oneOf(action, ['actioned', 'dismissed', 'open'] as const, 'action');
-      return done(await db.prepare('UPDATE TakedownNotices SET Status = ?1, Note = ?2, ResolvedAt = ?3 WHERE ID = ?4').bind(cap(status), note || null, t, id).run());
+      const TAKEDOWN_STATUS = { actioned: 'Removed', dismissed: 'Rejected', open: 'Received' } as const;
+      return done(await db.prepare('UPDATE TakedownRequests SET Status = ?1, ResponseNotes = ?2, ResolvedAt = ?3, HandledByUserID = ?5 WHERE ID = ?4').bind(TAKEDOWN_STATUS[status], note || null, status === 'open' ? null : t, id, mod.id).run());
     }
     case 'user': {
       const a = oneOf(action, ['suspend', 'unsuspend', 'make-moderator', 'make-member'] as const, 'action');
@@ -190,7 +193,7 @@ export async function createTakedown(ctx: Ctx) {
   const signature = str(body, 'signature', { max: 120, required: true, label: 'your signature' });
   if (body.goodFaith !== true || body.accurate !== true) throw new HttpError(400, 'must_agree', 'Please confirm both statements.', { field: 'goodFaith' });
   const t = ts();
-  await ctx.env.DB!.prepare("INSERT INTO TakedownNotices (SenderName, Organization, Email, WorkDescription, URLs, IsGoodFaithStatement, IsAccuracyStatement, Signature, Status, CreatedAt, UpdatedAt) VALUES (?1, ?2, ?3, ?4, ?5, 1, 1, ?6, 'Open', ?7, ?7)")
+  await ctx.env.DB!.prepare("INSERT INTO TakedownRequests (NoticeType, ClaimantName, ClaimantOrganization, ClaimantEmail, WorkDescription, InfringingURLs, IsGoodFaithStatement, IsAccuracyStatement, Signature, Status, ReceivedAt, CreatedAt, UpdatedAt) VALUES ('Copyright', ?1, ?2, ?3, ?4, ?5, 1, 1, ?6, 'Received', ?7, ?7, ?7)")
     .bind(name, organization || null, email, work, urls, signature, t).run();
   return { ok: true };
 }

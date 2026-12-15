@@ -1,19 +1,24 @@
 {
-  "commons": "1.0.0",
+  "commons": "1.12.1",
   "tables": {
     "Attachments": {
       "group": "content",
-      "hash": "8060bbff60dfb5f1",
+      "hash": "7f812616467eb347",
       "omitted": []
     },
     "AuditEvents": {
       "group": "app-platform",
-      "hash": "6d44293d4f24f599",
+      "hash": "2a2617bdb493e10c",
+      "omitted": []
+    },
+    "AuthChallenges": {
+      "group": "app-platform",
+      "hash": "72ea4fd27304cbf7",
       "omitted": []
     },
     "Comments": {
       "group": "content",
-      "hash": "adb7b8a7ada3d0df",
+      "hash": "32616372669e02d6",
       "omitted": []
     },
     "Communities": {
@@ -30,7 +35,7 @@
     },
     "ListItems": {
       "group": "content",
-      "hash": "d48b18f33f8073a5",
+      "hash": "b7c28429035676c1",
       "omitted": []
     },
     "Lists": {
@@ -40,7 +45,7 @@
     },
     "ModerationReports": {
       "group": "community",
-      "hash": "5086cc122f6f854e",
+      "hash": "f555fc4ab43f3092",
       "omitted": []
     },
     "Profiles": {
@@ -50,9 +55,14 @@
         "LocalityID"
       ]
     },
+    "RateLimits": {
+      "group": "app-platform",
+      "hash": "b4069e764afbaa60",
+      "omitted": []
+    },
     "Reactions": {
       "group": "content",
-      "hash": "53ed67c73dc0a118",
+      "hash": "0ffd2c4a0c999503",
       "omitted": []
     },
     "Sessions": {
@@ -65,9 +75,24 @@
       "hash": "3ddb51326d6c4e92",
       "omitted": []
     },
+    "TakedownRequests": {
+      "group": "content",
+      "hash": "7e3e6c91d8138eda",
+      "omitted": []
+    },
+    "UserIdentities": {
+      "group": "app-platform",
+      "hash": "a9e34e0c5cccac1d",
+      "omitted": []
+    },
+    "UserPasskeys": {
+      "group": "app-platform",
+      "hash": "7458c772b64bf047",
+      "omitted": []
+    },
     "Users": {
       "group": "core",
-      "hash": "6e19c133007fa8d9",
+      "hash": "eb5da22eb61c5e91",
       "omitted": [
         "PersonID"
       ]
