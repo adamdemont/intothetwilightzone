@@ -25,7 +25,7 @@ const files = readdirSync(dir).filter((f) => /^\d{4}_.*\.sql$/.test(f)).sort();
 const outputs = { [`${dir}/console/all-in-one-line.sql`]: files.map((f) => oneLine(readFileSync(`${dir}/${f}`, 'utf8'))).join(' ') + '\n' };
 for (const f of files) outputs[`${dir}/console/${f}`] = oneLine(readFileSync(`${dir}/${f}`, 'utf8')) + '\n';
 // The last migration pasted into the live database. Update it after each paste.
-const LIVE = '0003';
+const LIVE = '0008';
 const pending = files.filter((f) => f.slice(0, 4) > LIVE);
 if (pending.length > 1) outputs[`${dir}/console/upgrade-from-${LIVE}.sql`] = pending.map((f) => oneLine(readFileSync(`${dir}/${f}`, 'utf8'))).join(' ') + '\n';
 const undo = existsSync(`${dir}/undo`) ? readdirSync(`${dir}/undo`).filter((f) => f.endsWith('.sql')) : [];
