@@ -196,3 +196,11 @@ stored). A fresh database takes all eight migrations and the all-in-one file. `d
 3. `add` on a table the app already has writes a CREATE TABLE IF NOT EXISTS that does nothing; it should say so and point
    to `switch`. It also writes the UserIdentities index twice.
 4. WorkRelations still lacks Easter Egg, Quotation and Lyric Mention (33, 2 and 7 site connections).
+
+## Follow-up, 2026-12-15 15:20 UTC: commons 1.14.0
+
+Commons 1.14.0 fixes the four items above. Step 1 check: the only rebuild applied live is 0007 (Comments, Reactions,
+ListItems, Attachments, ModerationReports, AuditEvents); no other table references them (Comments only itself), Users was
+never rebuilt, and Adam's before/after counts matched. `diff` showed no table changes; `upgrade` recorded 1.14.0 with no
+migration. Users is not rebuilt (its Email is already optional and unique). Connection kinds now map to all ten
+WorkRelations types (docs/CONTENT_SCHEMA.md).

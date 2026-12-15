@@ -51,8 +51,8 @@ a record that does not match fails the build.
 `quotation`, `easter-egg`. Connections stay in YAML (decision 0025), but their kinds use the meanings of commons
 WorkRelations.RelationType (1.12), so they can move into that table one day without loss: `official-adaptation` = Adaptation,
 `remake` = Remake, `inspired-by` = Inspired By, `compared` = Compared To, `homage` = Homage, `parody` = Parody, `reference` =
-Reference. `lyric-mention`, `quotation` and `easter-egg` have no commons type yet (asked of Adam, 2026-12-15); until then they
-would be stored as Reference with the site kind kept beside it.
+Reference, `lyric-mention` = Lyric Mention, `quotation` = Quotation, `easter-egg` = Easter Egg (the last three since
+commons 1.14.0).
 `compared` is a resemblance that critics or fans point out, where neither the makers nor a published source say the
 episode inspired the work; it shows as "Compared to" (decision 0006). `inspired-by` needs the makers or a source to say so.
 `connections.confidence`: `confirmed-by-creator`, `documented`, `fan-noted`, shown on the site as "Confirmed by its makers",

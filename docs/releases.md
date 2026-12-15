@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-15 — Shared tables at commons 1.14.0
+
+Visitors can now:
+- Nothing new on the pages: the site records that its database tables match commons 1.14.0 (no database change), and
+  every kind of connection between works now has a matching commons relation type.
+
+Known not to work yet:
+- Nothing known.
+
 ## 2026-12-15 — Sign-in and copyright notices on the newest shared tables
 
 Visitors can now:
