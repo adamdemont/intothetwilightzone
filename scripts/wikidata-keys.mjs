@@ -61,16 +61,27 @@ const titles = [...wanted.keys()];
 for (let i = 0; i < titles.length; i += 50) {
   const batch = titles.slice(i, i + 50);
   const d = await lookup(batch);
-  // Follow Wikipedia's normalizing and redirects back to the title as written in the record.
-  const back = new Map(batch.map((t) => [t, t]));
-  for (const n of d.query?.normalized ?? []) back.set(n.to, back.get(n.from) ?? n.from);
-  for (const rd of d.query?.redirects ?? []) back.set(rd.to, back.get(rd.from) ?? rd.from);
+  // Follow Wikipedia's normalizing and redirects back to every title as written in the records. A redirect to a
+  // section of another article, or to a list, is about something bigger than the record: no ID.
+  const back = new Map(batch.map((t) => [t, new Set([t])]));
+  const via = (to, from) => { const s = back.get(to) ?? new Set(); for (const t of back.get(from) ?? [from]) s.add(t); back.set(to, s); };
+  for (const n of d.query?.normalized ?? []) via(n.to, n.from);
+  const sectioned = new Set();
+  for (const rd of d.query?.redirects ?? []) {
+    via(rd.to, rd.from);
+    if (rd.tofragment) for (const t of back.get(rd.from) ?? [rd.from]) sectioned.add(t);
+  }
   for (const p of d.query?.pages ?? []) {
-    const original = back.get(p.title) ?? p.title;
-    if (p.missing) why.set(original, 'no such article');
-    else if (p.pageprops?.disambiguation !== undefined) why.set(original, 'disambiguation page');
-    else if (!p.pageprops?.wikibase_item) why.set(original, 'article has no Wikidata item');
-    else qid.set(original, p.pageprops.wikibase_item);
+    for (const original of back.get(p.title) ?? [p.title]) {
+      if (!wanted.has(original)) continue;
+      if (p.missing) why.set(original, 'no such article');
+      else if (sectioned.has(original)) why.set(original, `redirects to a section of "${p.title}"`);
+      else if (/^List of /i.test(p.title)) why.set(original, `redirects to the list "${p.title}"`);
+      else if (p.pageprops?.disambiguation !== undefined) why.set(original, 'disambiguation page');
+      else if (!p.pageprops?.wikibase_item) why.set(original, 'article has no Wikidata item');
+      else if (p.title !== original && !names(p.title, original)) why.set(original, `redirects to "${p.title}"`);
+      else qid.set(original, p.pageprops.wikibase_item);
+    }
   }
   await new Promise((r) => setTimeout(r, 300));
 }
