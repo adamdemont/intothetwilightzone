@@ -21,7 +21,7 @@ and once on **Preview**, which serves the branch previews. (Done by Adam on 2026
 5. Check it worked: run `SELECT name FROM sqlite_master WHERE type='table' ORDER BY name;`. It should list
    38 tables, including `Users`, `Profiles`, `Communities` and `Reactions` (the commons tables, decision 0025)
    and the older ones they replaced (`legacy_users`, `votes`...), which a later migration removes.
-   (Command-line alternative: `npx wrangler d1 migrations apply intothetwilightzone --remote`.)
+   (The console paste is the only way to change the live database; Claude threads never run `--remote`, see CLAUDE.md "Costs".)
 6. Later, when a new migration file is added, paste only the new statements, not the whole file again: a Claude
    thread will give you the line to paste.
 
