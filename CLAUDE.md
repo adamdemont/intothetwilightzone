@@ -115,3 +115,12 @@ dependencies, because CI and Cloudflare builds can't fetch the private repo).
   Never store secrets (passwords, full card, account or ID numbers, keys): last four characters only.
 - After changing migrations: `npm run db:types` (typed rows) and `npm run db:check` (conventions).
 <!-- commons:end -->
+
+## Costs (Adam, 2026-12-15, after a ~$200 D1 bill elsewhere)
+
+- Dev, tests and CI use local resources only (`wrangler pages dev`, `wrangler d1 ... --local`). Never `--remote`.
+- Never bulk-import or reload tables in the live D1.
+- Places data comes from the data.adamdemont.com API (static files) or a commons release's places.sqlite, never a D1 load.
+- Before any migration is applied to the live database (Adam's console paste) or anything is added that could cost money,
+  tell Adam what it writes (tables and rough row counts) and the estimated cost, and wait for his OK. Apply it with
+  `--local` first and check the row counts. A commons `rebuild` writes every row of the rebuilt tables about three times.
