@@ -11,9 +11,7 @@ Visitors can now:
   as a fingerprint (a SHA-256 hash), so a copy of the database can't be used to sign in.
 
 Known not to work yet:
-- Fan features show "being upgraded" from the moment this deploys until Adam pastes
-  migrations/console/upgrade-from-0003.sql into the database console. Anyone in the middle of signing in at that moment
-  starts again.
+- Nothing known. (Adam pasted the upgrade into the live database at 14:16 UTC; every count matched.)
 
 ## 2026-12-15 — Fan accounts move to the shared commons tables
 
