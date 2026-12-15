@@ -1,5 +1,5 @@
 {
-  "commons": "1.12.1",
+  "commons": "1.14.0",
   "tables": {
     "Attachments": {
       "group": "content",
@@ -82,7 +82,7 @@
     },
     "UserIdentities": {
       "group": "app-platform",
-      "hash": "a9e34e0c5cccac1d",
+      "hash": "cec3f1bc82c85099",
       "omitted": []
     },
     "UserPasskeys": {
