@@ -42,7 +42,12 @@ only); American English, PascalCase, ID/CreatedAt/UpdatedAt and UTC times, as co
    exactly the record's city name lies within 25 miles of the record's position; the rest are listed in the run
    summary, never guessed. Built in the same pull request as step 1 (this thread works on one branch). Nothing on the
    pages changes yet.
-4. **Wikidata keys** on people, organizations, works and characters where a Wikidata item is verified.
+4. **Wikidata keys** (`ids.wikidata`): 1,288 people already had one. `scripts/wikidata-keys.mjs` adds the rest where
+   a record links its own Wikipedia article (`links.wikipedia`), reading the Wikidata item Wikipedia itself records
+   for that article; run by `.github/workflows/wikidata-keys.yml` and committed to the pull request's branch. Skipped
+   and listed, never guessed: lists, sections, disambiguation pages, and articles whose title does not name the record
+   (a parent body or a building). An existing ID that disagrees with its link is reported, not changed. Commons keys
+   follow from the ID (`person:wd<QID>`), so the site stores only the ID.
 5. **Remove the legacy tables** (migration 0004) after 30 days, mid-January 2027, once nothing has needed them.
 
 ## Acceptance checks (step 1)
@@ -59,9 +64,10 @@ only); American English, PascalCase, ID/CreatedAt/UpdatedAt and UTC times, as co
   delete) pass both on a fresh database and on one moved from old tables; `votes-ui.cjs` passes (axe clean).
 - [x] Email-link sign-up and sign-in, and passkey sign-up and sign-in (Chromium virtual authenticator), work.
 - [x] Before 0003 is pasted, the new code shows fan features as "being upgraded" (503) and writes nothing.
-- [ ] Every CI check passes on the pull request.
 - [x] Place keys: the Action's run summary lists every key found and every place left without one, with a reason.
-- [ ] After the switch-over: row counts match (Adam's before and after), and sign-in, lists and votes work live.
+- [x] After the switch-over (2026-12-15 09:56 UTC): row counts match (Adam's before and after screenshots: 1 member,
+  1 passkey, 1 list item, 1 vote, 1 topic, 1 post), Adam's profile and forum post read live, and he confirmed a list tick saved.
+- [x] Every CI check passed on PR #201 before the merge.
 
 ## Switch-over (Adam, with Claude watching)
 
@@ -100,7 +106,6 @@ exactly as before (anything fans did in between on the new tables is lost).
 
 ## Waiting on Adam
 
-- The switch-over (step 2), at a time that suits him.
 - Commons gaps for him to add there (below).
 
 ## Missing from commons (for Adam to add there)

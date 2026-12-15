@@ -1,0 +1,48 @@
+name: Wikidata keys
+
+# Reads the Wikidata ID of every record whose own Wikipedia article is linked (scripts/wikidata-keys.mjs;
+# decision 0025, plan docs/plans/commons-tables-2026-12-15.md step 4). Runs here because Claude's
+# cloud sessions cannot reach Wikipedia.
+#
+# - On a pull request from this repository that touches the script or this file, the IDs found are committed back
+#   to that pull request's own branch, so they are reviewed and checked with the change. (A commit made by this job
+#   does not start the job again.) The run summary lists every record left without an ID and why.
+# - On demand it only reports.
+on:
+  pull_request:
+    paths:
+      - 'scripts/wikidata-keys.mjs'
+      - '.github/workflows/wikidata-keys.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  wikidata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Look up the Wikidata IDs
+        run: node scripts/wikidata-keys.mjs --write
+      - name: Commit the IDs to this pull request's branch
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          BRANCH: ${{ github.head_ref }}
+        run: |
+          git add src/content
+          if git diff --cached --quiet; then echo "No new Wikidata IDs."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Wikidata IDs: Wikipedia read $(date -u +%F)"
+          git push origin "HEAD:refs/heads/$BRANCH"
