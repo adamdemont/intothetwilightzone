@@ -9,6 +9,8 @@ Visitors can now:
 - Do everything they could before: nothing looks or works differently. Behind the scenes, member accounts, sign-in,
   lists, votes, forums, contributions and moderation now use the same tables as Adam's other apps (decision 0025).
   Every existing member, passkey, list, vote, post and report is copied across, and members stay signed in.
+- Nothing new on the pages from place keys yet: each real-world place record now carries the commons key of the
+  town it is in (`place_key`), so the site's places line up with Adam's other apps.
 
 Known not to work yet:
 - Fan features show "being upgraded" from the moment this deploys until Adam pastes migration 0003 into the

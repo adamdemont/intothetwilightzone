@@ -534,6 +534,8 @@ const locations = defineCollection({
     city: z.string().optional(),
     region: z.string().optional(),
     country: z.string().optional(),
+    // Commons place key of the town or city (or region) the place is in, from data.adamdemont.com (scripts/place-keys.mjs, decision 0025).
+    place_key: z.string().regex(/^[a-z]+:[A-Za-z0-9._-]+$/).optional(),
     opened: z.string().optional(),
     closed: z.string().optional(),
     filmed: z.array(z.object({ ref: z.string(), note: z.string().optional() })).default([]),

@@ -35,8 +35,13 @@ only); American English, PascalCase, ID/CreatedAt/UpdatedAt and UTC times, as co
 2. **Switch-over with Adam** (about 15 minutes): merge, wait for the deploy, paste
    `migrations/console/0003_commons_accounts.sql` into the D1 console, check counts and sign-in, lists and votes.
    Steps for Adam: "Switch-over" below.
-3. **Commons place keys** on the 75 real-world places, saved in their records, from data.adamdemont.com
-   /places/resolve. Needs that host allowed in this environment's network settings, or a GitHub Action to run it.
+3. **Commons place keys** on the 75 real-world places (`place_key`, the town or city each is in), from
+   data.adamdemont.com. Cloud sessions cannot reach that host, so `.github/workflows/place-keys.yml` runs
+   `scripts/place-keys.mjs` in GitHub Actions and commits the keys to the pull request's branch (coordinator,
+   2026-12-15 05:04 UTC: use the Action rather than wait on a network change). A key is written only when a town of
+   exactly the record's city name lies within 25 miles of the record's position; the rest are listed in the run
+   summary, never guessed. Built in the same pull request as step 1 (this thread works on one branch). Nothing on the
+   pages changes yet.
 4. **Wikidata keys** on people, organizations, works and characters where a Wikidata item is verified.
 5. **Remove the legacy tables** (migration 0004) after 30 days, mid-January 2027, once nothing has needed them.
 
@@ -55,6 +60,7 @@ only); American English, PascalCase, ID/CreatedAt/UpdatedAt and UTC times, as co
 - [x] Email-link sign-up and sign-in, and passkey sign-up and sign-in (Chromium virtual authenticator), work.
 - [x] Before 0003 is pasted, the new code shows fan features as "being upgraded" (503) and writes nothing.
 - [ ] Every CI check passes on the pull request.
+- [ ] Place keys: the Action's run summary lists every key found and every place left without one, with a reason.
 - [ ] After the switch-over: row counts match (Adam's before and after), and sign-in, lists and votes work live.
 
 ## Switch-over (Adam, with Claude watching)
@@ -95,7 +101,6 @@ exactly as before (anything fans did in between on the new tables is lost).
 ## Waiting on Adam
 
 - The switch-over (step 2), at a time that suits him.
-- Step 3 needs data.adamdemont.com allowed in this environment's network settings, or a GitHub Action.
 - Commons gaps for him to add there (below).
 
 ## Missing from commons (for Adam to add there)
