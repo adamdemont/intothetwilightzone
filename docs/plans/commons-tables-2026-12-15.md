@@ -135,3 +135,19 @@ AuthProvider; 19. Status, IsLocked, PostCount and LastPostAt on SocialPosts; 20.
   first matched the City of London; the name check no longer drops "City of", and it was looked up again (London). Bot commits do not start CI here, so a commit of ours follows each one.
 
 - `scripts/e2e/accounts-api.mjs` and the votes tests run by hand against `wrangler pages dev`; CI could run them.
+
+## Follow-up, 2026-12-15 12:31 UTC: commons 1.5.1 tooling
+
+Adam asked to run `npx -y github:adamdemont/commons init`, re-audit, run `diff`, and finish with `db:types` and
+`db:check`.
+
+- `init` added the `commons`, `db:types` and `db:check` npm scripts and the commons section of CLAUDE.md. They run
+  commons with npx from GitHub, so they work on a machine signed in to GitHub, not in CI or the Cloudflare build.
+- `db:types` wrote `src/db/types.ts` (row types for every table; rerun after each migration).
+- `diff` (copies 1.0.0, commons 1.5.1): no changes to the tables the site copied. New tables in groups the site uses:
+  Roles, Permissions, RolePermissions, UserRoles (app-platform); ExternalIDs, Citations, MediaCredits (content).
+- `db:check`: the commons tables pass. All 219 errors are the old tables kept as a backup (lower-case names, no ID,
+  CreatedAt or UpdatedAt); they go when migration 0004 drops them. One warning: ListItems.AddedOn is declared DATE
+  (it always holds a full YYYY-MM-DD, so it sorts correctly).
+- Questions sent to Adam (2026-12-15): drop the backup tables now or about 2027-01-15; skip the role and permission tables;
+  keep sources, media credits and outside IDs in the YAML records rather than Citations, MediaCredits and ExternalIDs.
