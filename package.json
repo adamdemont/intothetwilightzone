@@ -16,7 +16,7 @@
     "review:status": "python3 scripts/review.py status",
     "assess": "python3 scripts/assess.py",
     "dev:accounts": "astro build && wrangler d1 migrations apply intothetwilightzone --local && wrangler pages dev dist",
-    "check:server": "tsc -p server/tsconfig.json && node scripts/d1-console-sql.mjs --check",
+    "check:server": "tsc -p server/tsconfig.json && node scripts/d1-console-sql.mjs --check && node scripts/check-migrations.mjs",
     "d1:console": "node scripts/d1-console-sql.mjs",
     "check:data": "node scripts/check-data.mjs",
     "check:site": "node scripts/check-site.mjs",

@@ -9,6 +9,8 @@
 He asked for the feature itself, so this went straight to a build with screenshots rather than mock-ups first.
 The rules it follows are in [decision 0008](../decisions/0008-fan-votes.md).
 
+Since 2026-12-15 votes are stored in the commons tables Reactions, VoteTotals and VoteAlerts ([decision 0025](../decisions/0025-commons-tables.md)); the rules did not change.
+
 ## Steps (one pull request each)
 
 1. **Votes on every record page, and Adam's alerts** (this PR). Built on the fan accounts work (PR #25), which this

@@ -7,7 +7,7 @@ export async function rateLimit(env: Env, key: string, limit: number, windowSec:
   const db = env.DB!;
   const win = Math.floor(Date.now() / 1000 / windowSec) * windowSec;
   const row = await db
-    .prepare('INSERT INTO rate_limits (key, window_start, count) VALUES (?1, ?2, 1) ON CONFLICT (key, window_start) DO UPDATE SET count = count + 1 RETURNING count')
+    .prepare('INSERT INTO RateLimits (RateKey, WindowStart, Count) VALUES (?1, ?2, 1) ON CONFLICT (RateKey, WindowStart) DO UPDATE SET Count = Count + 1 RETURNING Count AS count')
     .bind(key, win)
     .first<{ count: number }>();
   if ((row?.count ?? 0) > limit) {
@@ -15,7 +15,7 @@ export async function rateLimit(env: Env, key: string, limit: number, windowSec:
     throw new HttpError(429, 'rate_limited', `You've done that a lot just now. Please try again in ${wait} minute${wait === 1 ? '' : 's'}.`);
   }
   // Housekeeping: now and then, drop windows older than two days.
-  if (Math.random() < 0.02) await db.prepare('DELETE FROM rate_limits WHERE window_start < ?1').bind(Math.floor(Date.now() / 1000) - 172800).run();
+  if (Math.random() < 0.02) await db.prepare('DELETE FROM RateLimits WHERE WindowStart < ?1').bind(Math.floor(Date.now() / 1000) - 172800).run();
 }
 
 /** A per-day pseudonym for the visitor's IP address, so limits work without storing addresses. */

@@ -11,10 +11,17 @@
 Local only: the session tokens are fixed ("tok-<handle>").
 """
 import hashlib, time
+from datetime import datetime, timezone
+
+def ts(ms):
+    return datetime.fromtimestamp(ms / 1000, timezone.utc).strftime("%Y-%m-%d %H:%M:%S.") + f"{int(ms % 1000):03d}"
 
 t = int(time.time() * 1000)
 exp = t + 30 * 86400000
-for uid, h, role in [("uadmin00000001", "adam", "admin"), ("umemberb000001", "bea", "member"), ("umemberc000001", "cal", "member"), ("umemberd000001", "dot", "member")]:
-    print(f"INSERT INTO users (id, handle, display_name, role, created_at, updated_at) VALUES ('{uid}', '{h}', '{h.title()}', '{role}', {t}, {t});")
+# Each member's old-style text id is kept as LegacyID (as migration 0003 does for real members), so the tests also prove
+# that ids from before the move to commons tables still work.
+for uid, h, role in [("uadmin00000001", "adam", "Admin"), ("umemberb000001", "bea", "Member"), ("umemberc000001", "cal", "Member"), ("umemberd000001", "dot", "Member")]:
+    print(f"INSERT INTO Users (DisplayName, AuthProvider, Role, WebAuthnUserID, LegacyID, CreatedAt, UpdatedAt) VALUES ('{h.title()}', 'Passkey', '{role}', '{uid}', '{uid}', '{ts(t)}', '{ts(t)}');")
+    print(f"INSERT INTO Profiles (UserID, Handle, DisplayName, CreatedAt, UpdatedAt) SELECT ID, '{h}', '{h.title()}', '{ts(t)}', '{ts(t)}' FROM Users WHERE LegacyID = '{uid}';")
     tok = "tok-" + h
-    print(f"INSERT INTO sessions (id_hash, user_id, created_at, seen_at, expires_at, label) VALUES ('{hashlib.sha256(tok.encode()).hexdigest()}', '{uid}', {t}, {t}, {exp}, 'test');")
+    print(f"INSERT INTO Sessions (SessionHash, UserID, DeviceName, StartedAt, LastSeenAt, ExpiresAt) SELECT '{hashlib.sha256(tok.encode()).hexdigest()}', ID, 'test', '{ts(t)}', '{ts(t)}', '{ts(exp)}' FROM Users WHERE LegacyID = '{uid}';")

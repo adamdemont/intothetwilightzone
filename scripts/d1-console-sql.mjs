@@ -1,11 +1,12 @@
-// Writes migrations/console/all-in-one-line.sql: every migration in migrations/, comments removed, on one line.
-// The Cloudflare dashboard's D1 console takes a single line, and a "--" comment there swallows everything after it,
-// so docs/ACCOUNTS_SETUP.md tells Adam to paste this file instead of the migrations themselves.
-// `node scripts/d1-console-sql.mjs --check` fails if the file is out of date (run in CI).
+// Writes the one-line SQL files that Adam pastes into the Cloudflare dashboard's D1 console, which takes a single line
+// (and where a "--" comment swallows everything after it):
+//   migrations/console/all-in-one-line.sql   every migration, for a brand-new database (docs/ACCOUNTS_SETUP.md)
+//   migrations/console/<migration>.sql      one migration on its own, for a database that already has the earlier ones
+//   migrations/console/undo-<migration>.sql  takes a migration back out, during its switch-over only (migrations/undo/)
+// `node scripts/d1-console-sql.mjs --check` fails if any file is out of date (run in CI).
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 
 const dir = 'migrations';
-const out = `${dir}/console/all-in-one-line.sql`;
 
 function stripComments(line) {
   let res = '', quoted = false;
@@ -16,19 +17,23 @@ function stripComments(line) {
   }
   return res.trim();
 }
+const oneLine = (text) => text.split('\n').map(stripComments).filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
 
-const sql = readdirSync(dir).filter((f) => /^\d{4}_.*\.sql$/.test(f)).sort()
-  .map((f) => readFileSync(`${dir}/${f}`, 'utf8').split('\n').map(stripComments).filter(Boolean).join(' '))
-  .join(' ').replace(/\s+/g, ' ').trim() + '\n';
+const files = readdirSync(dir).filter((f) => /^\d{4}_.*\.sql$/.test(f)).sort();
+const outputs = { [`${dir}/console/all-in-one-line.sql`]: files.map((f) => oneLine(readFileSync(`${dir}/${f}`, 'utf8'))).join(' ') + '\n' };
+for (const f of files) outputs[`${dir}/console/${f}`] = oneLine(readFileSync(`${dir}/${f}`, 'utf8')) + '\n';
+const undo = existsSync(`${dir}/undo`) ? readdirSync(`${dir}/undo`).filter((f) => f.endsWith('.sql')) : [];
+for (const f of undo) outputs[`${dir}/console/undo-${f}`] = oneLine(readFileSync(`${dir}/undo/${f}`, 'utf8')) + '\n';
 
 if (process.argv.includes('--check')) {
-  if (!existsSync(out) || readFileSync(out, 'utf8') !== sql) {
-    console.error(`${out} is out of date. Run: node scripts/d1-console-sql.mjs`);
+  const stale = Object.entries(outputs).filter(([out, sql]) => !existsSync(out) || readFileSync(out, 'utf8') !== sql).map(([out]) => out);
+  if (stale.length) {
+    console.error(`Out of date: ${stale.join(', ')}. Run: node scripts/d1-console-sql.mjs`);
     process.exit(1);
   }
-  console.log(`${out} is up to date.`);
+  console.log(`${Object.keys(outputs).length} console files are up to date.`);
 } else {
   mkdirSync(`${dir}/console`, { recursive: true });
-  writeFileSync(out, sql);
-  console.log(`Wrote ${out} (${sql.length} characters).`);
+  for (const [out, sql] of Object.entries(outputs)) writeFileSync(out, sql);
+  console.log(`Wrote ${Object.keys(outputs).map((o) => `${o} (${outputs[o].length} characters)`).join(', ')}.`);
 }

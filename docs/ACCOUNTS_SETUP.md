@@ -19,7 +19,8 @@ and once on **Preview**, which serves the branch previews. (Done by Adam on 2026
    forums and the fan votes. (The console takes a single line, so this file holds every migration with its
    comments removed. Pasting the commented migration files themselves silently does nothing.)
 5. Check it worked: run `SELECT name FROM sqlite_master WHERE type='table' ORDER BY name;`. It should list
-   about 18 tables, including `forum_categories`, `users` and `votes`.
+   38 tables, including `Users`, `Profiles`, `Communities` and `Reactions` (the commons tables, decision 0025)
+   and the older ones they replaced (`legacy_users`, `votes`...), which a later migration removes.
    (Command-line alternative: `npx wrangler d1 migrations apply intothetwilightzone --remote`.)
 6. Later, when a new migration file is added, paste only the new statements, not the whole file again: a Claude
    thread will give you the line to paste.
