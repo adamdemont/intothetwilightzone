@@ -122,6 +122,13 @@ AuthProvider; 19. Status, IsLocked, PostCount and LastPostAt on SocialPosts; 20.
 
 ## Found, for later
 
+- Wikidata IDs (2026-12-15, PR #202): 251 added. The first run gave 3 1985 segments one ID because their links redirect
+  to a section of the episode list; it was reverted, and links that redirect to a list or a section now get no ID
+  (90 records, mostly 1985 segments with no article of their own). 9 records link an article about something else by
+  name (Calisphere -> California Digital Library, Bundy Museum -> Harlow E. Bundy House, three people under fuller or
+  shorter names): listed in the run summary for a check by hand. films/monsters-1988 shares its ID with films/monsters
+  and is already marked as its duplicate.
+
 - Place keys (2026-12-15): 73 of 75 found after the second run. Left without a key: Leyte (the API has no state of that name),
   Universal Studios' Courthouse Square (no Universal City, California, in commons; the nearest is in Texas). Toronto
   had no map position, so it got the city centre in data/fan/geo.yaml (also puts it on /map/). The Almeida Theatre
