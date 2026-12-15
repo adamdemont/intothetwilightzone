@@ -60,7 +60,7 @@ only); American English, PascalCase, ID/CreatedAt/UpdatedAt and UTC times, as co
 - [x] Email-link sign-up and sign-in, and passkey sign-up and sign-in (Chromium virtual authenticator), work.
 - [x] Before 0003 is pasted, the new code shows fan features as "being upgraded" (503) and writes nothing.
 - [ ] Every CI check passes on the pull request.
-- [ ] Place keys: the Action's run summary lists every key found and every place left without one, with a reason.
+- [x] Place keys: the Action's run summary lists every key found and every place left without one, with a reason.
 - [ ] After the switch-over: row counts match (Adam's before and after), and sign-in, lists and votes work live.
 
 ## Switch-over (Adam, with Claude watching)
@@ -117,9 +117,9 @@ AuthProvider; 19. Status, IsLocked, PostCount and LastPostAt on SocialPosts; 20.
 
 ## Found, for later
 
-- Place keys, first run (2026-12-15): 72 of 75 found. Left without a key: Leyte (the API has no state of that name),
+- Place keys (2026-12-15): 73 of 75 found after the second run. Left without a key: Leyte (the API has no state of that name),
   Universal Studios' Courthouse Square (no Universal City, California, in commons; the nearest is in Texas). Toronto
   had no map position, so it got the city centre in data/fan/geo.yaml (also puts it on /map/). The Almeida Theatre
-  first matched the City of London; the name check no longer drops "City of", and it was looked up again.
+  first matched the City of London; the name check no longer drops "City of", and it was looked up again (London). Bot commits do not start CI here, so a commit of ours follows each one.
 
 - `scripts/e2e/accounts-api.mjs` and the votes tests run by hand against `wrangler pages dev`; CI could run them.
