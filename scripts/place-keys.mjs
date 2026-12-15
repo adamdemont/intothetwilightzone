@@ -22,7 +22,7 @@ const MAX_MILES = 25;
 
 const COUNTRY = { 'united states': 'US', usa: 'US', canada: 'CA', 'united kingdom': 'GB', uk: 'GB', france: 'FR', japan: 'JP', mexico: 'MX', philippines: 'PH', austria: 'AT', vietnam: 'VN' };
 const code = (c) => (/^[A-Z]{2}$/.test(String(c ?? '')) ? c : COUNTRY[String(c ?? '').toLowerCase()]);
-const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/^(the|city of|town of)\s+/, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/^the\s+/, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const miles = (a, b, c, d) => {
   const r = (x) => (x * Math.PI) / 180;
   const h = Math.sin(r(c - a) / 2) ** 2 + Math.cos(r(a)) * Math.cos(r(c)) * Math.sin(r(d - b) / 2) ** 2;

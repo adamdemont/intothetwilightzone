@@ -117,4 +117,9 @@ AuthProvider; 19. Status, IsLocked, PostCount and LastPostAt on SocialPosts; 20.
 
 ## Found, for later
 
+- Place keys, first run (2026-12-15): 72 of 75 found. Left without a key: Leyte (the API has no state of that name),
+  Universal Studios' Courthouse Square (no Universal City, California, in commons; the nearest is in Texas). Toronto
+  had no map position, so it got the city centre in data/fan/geo.yaml (also puts it on /map/). The Almeida Theatre
+  first matched the City of London; the name check no longer drops "City of", and it was looked up again.
+
 - `scripts/e2e/accounts-api.mjs` and the votes tests run by hand against `wrangler pages dev`; CI could run them.
