@@ -12,7 +12,17 @@ directors:
 cast:
 - Ed Marinaro
 - Eugene Robert Glazer
+- Patricia Phillips
 - George Touliatos
+- Richard Monette
+- Mark Melymick
+cast_roles:
+  Ed Marinaro: Darius Stevens
+  Eugene Robert Glazer: Michael Stevens
+  Patricia Phillips: Anita Stevens
+  George Touliatos: Dave
+  Richard Monette: Dr. Wilson
+  Mark Melymick: Larry
 narrator: Robin Ward
 synopsis: A dying, wealthy patriarch arranges to have his mind transferred into a robotic body so he can go on living,
   a decision that puts him in bitter conflict with his own son.
@@ -25,9 +35,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Father_and_Son_Game
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

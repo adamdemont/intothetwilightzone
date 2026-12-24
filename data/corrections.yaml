@@ -8,6 +8,78 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/ron-glass
+  kind: credit
+  was: "Played the mathematics professor in \"I of Newton\"."
+  now: "Played the demon."
+  source:
+    title: "CTVA: The Twilight Zone (1985), season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+- date: 2026-12-24
+  record: people/sherman-hemsley
+  kind: credit
+  was: "Played the Devil in \"I of Newton\"."
+  now: "Played the mathematics professor."
+  source:
+    title: "CTVA: The Twilight Zone (1985), season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+- date: 2026-12-24
+  record: characters/jack-denton
+  kind: credit
+  was: "The church handyman in \"A Small Town\" was named Jack Denton."
+  now: "Jason Grant."
+  source:
+    title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+    url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+- date: 2026-12-24
+  record: characters/mayor-conroy
+  kind: credit
+  was: "The mayor in \"A Small Town\" was named Conroy."
+  now: "Conway."
+  source:
+    title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+    url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+- date: 2026-12-24
+  record: characters/mike-try-try
+  kind: credit
+  was: "The man in \"Try, Try\" was named Mike."
+  now: "Mark Wheeler."
+  source:
+    title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+    url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+- date: 2026-12-24
+  record: characters/katherine-langford-six-degrees
+  kind: credit
+  was: "Katherine Langford was played by Jessica Williams."
+  now: "Played by Lucinda Dryzek. Jessica Williams played Rei Tanaka."
+  source:
+    title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+    url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+- date: 2026-12-24
+  record: characters/sam-baxter
+  kind: credit
+  was: "Played by Ron Glass."
+  now: "Played by Sherman Hemsley. Ron Glass played the demon."
+  source:
+    title: "CTVA: The Twilight Zone (1985), season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+- date: 2026-12-24
+  record: characters/the-demon-i-of-newton
+  kind: credit
+  was: "Played by Sherman Hemsley."
+  now: "Played by Ron Glass. Sherman Hemsley played the professor."
+  source:
+    title: "CTVA: The Twilight Zone (1985), season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+- date: 2026-12-24
+  record: characters/tony-dealers-choice
+  kind: credit
+  was: "Played by Morgan Freeman."
+  now: "Played by Barney Martin. Morgan Freeman played Marty."
+  source:
+    title: "CTVA: The Twilight Zone (1985), season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+- date: 2026-12-24
   record: people/barry-morse
   kind: fact
   was: 'Born in Shoreditch.'

@@ -16,7 +16,22 @@ cast:
 - Jeremy Sisto
 - Alicia Witt
 - Terry Chen
+- Stephen E. Miller
 - Larry Musser
+- Robert Clarke
+- Clay St. Thomas
+- Marsha Regis
+- Tanis Parenteau
+cast_roles:
+  Jeremy Sisto: Grady Finch
+  Alicia Witt: Liz
+  Terry Chen: Nathan Park
+  Stephen E. Miller: Warden Tobey
+  Larry Musser: Lead executioner
+  Robert Clarke: Dr. Yarrow
+  Clay St. Thomas: Prison TV reporter
+  Marsha Regis: Young woman
+  Tanis Parenteau: Young woman
 narrator: Forest Whitaker
 synopsis: A death-row inmate who claims his innocence survives one execution attempt after another, as some unknown
   force keeps intervening at the last moment, while those around him struggle to explain it.
@@ -27,9 +42,12 @@ themes:
 ids:
   imdb: tt0734806
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

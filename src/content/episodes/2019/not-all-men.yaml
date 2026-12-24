@@ -11,7 +11,27 @@ directors:
 cast:
 - Taissa Farmiga
 - Rhea Seehorn
+- Percy Hynes White
+- Luke Kirby
+- Peter Kelamis
 - Ike Barinholtz
+- Steph Song
+- Agape Mngomezulu
+- Paul Piaskowski
+- Jill Morrison
+- Duncan Minett
+cast_roles:
+  Taissa Farmiga: Annie Miller
+  Rhea Seehorn: Martha
+  Percy Hynes White: Cole
+  Luke Kirby: Dylan
+  Peter Kelamis: Phil Smith
+  Ike Barinholtz: Mike
+  Steph Song: Olivia
+  Agape Mngomezulu: Steve
+  Paul Piaskowski: Zeke
+  Jill Morrison: Robyn
+  Duncan Minett: Larry
 narrator: Jordan Peele
 synopsis: After a red meteor shower lights up the sky over a small town, the men around two sisters begin turning
   aggressive and violent, and the women must find a way to survive the night.
@@ -22,11 +42,14 @@ themes:
 ids:
   imdb: tt9199166
 sources:
+- title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+  url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

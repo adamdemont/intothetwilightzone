@@ -11,6 +11,9 @@ directors:
 cast:
 - Topher Grace
 - Kylie Bunbury
+cast_roles:
+  Topher Grace: Mark Wheeler
+  Kylie Bunbury: Claudia King
 narrator: Jordan Peele
 synopsis: A woman meets a charming stranger at a museum who seems to know exactly what she will say and do next,
   because he has lived this day many times before.
@@ -21,11 +24,14 @@ themes:
 ids:
   imdb: tt11839584
 sources:
+- title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+  url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -11,6 +11,27 @@ directors:
 cast:
 - Scott Coffey
 - Andrew Robinson
+- Claudia Cron
+- Louise Fitch
+- Joan Foley
+- Roger Nolan
+- Rebeccah Bush
+- Alex Daniels
+- Julie Araskog
+- Jackson Hughes
+- Juliette Sorci
+cast_roles:
+  Scott Coffey: Keith Barnes
+  Andrew Robinson: Williams
+  Claudia Cron: Gloria
+  Louise Fitch: Mrs. Feldman
+  Joan Foley: Trish
+  Roger Nolan: Yuppie man
+  Rebeccah Bush: Clerk
+  Alex Daniels: Host
+  Julie Araskog: Yuppie woman
+  Jackson Hughes: Paul
+  Juliette Sorci: Little girl
 narrator: Charles Aidman
 synopsis: On a flight, a teenager's portable stereo is damaged in an accident and begins picking up the thoughts
   of the people around him, including one passenger with a deadly plan.
@@ -23,9 +44,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Private_Channel
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

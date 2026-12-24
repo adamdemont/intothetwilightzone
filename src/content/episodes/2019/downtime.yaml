@@ -12,6 +12,11 @@ cast:
 - Morena Baccarin
 - Colman Domingo
 - Tony Hale
+- Serinda Swan
+cast_roles:
+  Morena Baccarin: Michelle Weaver
+  Colman Domingo: Carl Weaver
+  Tony Hale: Tom
 narrator: Jordan Peele
 synopsis: On the day she is promoted to hotel manager, a woman watches her world freeze around her and is told by
   strangers that her life is not quite what she believed.
@@ -22,11 +27,14 @@ themes:
 ids:
   imdb: tt11187562
 sources:
+- title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+  url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

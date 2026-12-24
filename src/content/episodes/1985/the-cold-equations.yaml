@@ -15,7 +15,14 @@ cast:
 - Terence Knox
 - Christianne Hirt
 - Barclay Hope
+- Michael J. Reynolds
 - Nicky Guadagni
+cast_roles:
+  Terence Knox: Thomas Barton
+  Christianne Hirt: Marilyn
+  Barclay Hope: Gerry
+  Michael J. Reynolds: Commander
+  Nicky Guadagni: Clerk
 narrator: Robin Ward
 synopsis: The pilot of an emergency supply ship bound for a distant colony discovers a stowaway on board, and the
   strict physics of his fuel supply leave him an agonizing choice.
@@ -28,11 +35,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Cold_Equations_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Cold Equations - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Cold_Equations
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -11,7 +11,18 @@ directors:
 - Ryszard Bugajski
 cast:
 - Dean Stockwell
+- Brent Carver
+- Peter Boretski
 - Walter Massey
+- Nicholas Pasco
+- Al Therrien
+cast_roles:
+  Dean Stockwell: Martin Decker
+  Brent Carver: Joseph
+  Peter Boretski: Ostroff
+  Walter Massey: Professor
+  Nicholas Pasco: Orderly
+  Al Therrien: Second orderly
 narrator: Robin Ward
 synopsis: In an oppressive state, a scientist is held and interrogated for the research notes he has hidden, and
   he searches for a way to escape that his captors cannot block.
@@ -24,9 +35,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Room_2426
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

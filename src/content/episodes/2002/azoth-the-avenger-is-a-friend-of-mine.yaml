@@ -13,6 +13,20 @@ cast:
 - Rory Culkin
 - Patrick Warburton
 - Peter LaCroix
+- Suzy Joachim
+- Gina Doty
+- Ryan McDonell
+- Thomas Edge
+- Kenyan Lewis
+cast_roles:
+  Rory Culkin: Craig Hansen
+  Patrick Warburton: Azoth the Avenger
+  Peter LaCroix: Darrell Hansen
+  Suzy Joachim: Lorraine Hansen
+  Gina Doty: Ms. Hutchins
+  Ryan McDonell: Street punk
+  Thomas Edge: Second street punk
+  Kenyan Lewis: Third street punk
 narrator: Forest Whitaker
 synopsis: A lonely, bullied boy's favorite comic-book barbarian somehow comes to life, ready to defend him, though
   the hero's sword-swinging methods may not suit a modern suburb.
@@ -23,9 +37,12 @@ themes:
 ids:
   imdb: tt0734772
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

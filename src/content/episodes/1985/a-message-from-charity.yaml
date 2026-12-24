@@ -13,10 +13,27 @@ source_authors:
 directors:
 - Paul Lynch
 cast:
-- Duncan McNeil
+- Kerry Noonan
+- Robert Duncan McNeill
+- Vanessa Brown
+- Gerald Hiken
 - James Cromwell
 - Michael Fox
-- Kerry Noonan
+- Jennifer Parsons
+- Jack Wells
+- Philip Proctor
+- Barbara Lindsay
+cast_roles:
+  Kerry Noonan: Charity Payne
+  Robert Duncan McNeill: Peter Wood
+  Vanessa Brown: Aunt Beulah
+  Gerald Hiken: Squire Jonas Hacker
+  James Cromwell: Obediah Payne
+  Michael Fox: Tom Carter
+  Jennifer Parsons: Ursula Miller
+  Jack Wells: Dr. Maxwell
+  Philip Proctor: Mr. Wood
+  Barbara Lindsay: Mrs. Wood
 narrator: Charles Aidman
 synopsis: A feverish teenage boy in modern New England forms a telepathic bond with a girl living in the same place
   in the colonial era, and the friendship they build across the centuries puts her in danger.
@@ -30,11 +47,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/A_Message_from_Charity
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

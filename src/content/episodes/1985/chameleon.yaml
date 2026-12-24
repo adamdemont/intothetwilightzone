@@ -9,10 +9,23 @@ writers:
 directors:
 - Wes Craven
 cast:
-- Terry O'Quinn
+- "Terry O'Quinn"
+- Ben Piazza
 - John Ashton
+- Steve Bassett
 - Iona Morris
+- Alma Martinez
+- Chad Hayes
 - Lin Shaye
+cast_roles:
+  "Terry O'Quinn": Curt Lockridge
+  Ben Piazza: Dr. Vaughn Heilman
+  John Ashton: Chief Bradley Simmons
+  Steve Bassett: Gerald Tyson
+  Iona Morris: Annie
+  Alma Martinez: Teresa Rojas
+  Chad Hayes: Peter Iverson
+  Lin Shaye: Woman in the tank
 narrator: Charles Aidman
 synopsis: A space shuttle comes home with an unexplained passenger aboard, and the NASA team studying it confronts
   a bodiless visitor that can change its shape at will. The scientists must work out what it is and what it wants.
@@ -25,6 +38,9 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Chameleon_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
@@ -33,5 +49,5 @@ sources:
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
 - title: The Logbook - Twilight Zone (1985) episode guide part 1
   url: https://web.archive.org/web/20220524013414/https://www.thelogbook.com/logbook/series/twilight-zone/zone-remake-1/
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

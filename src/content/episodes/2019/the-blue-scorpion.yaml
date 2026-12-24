@@ -9,9 +9,25 @@ writers:
 directors:
 - Craig William Macneill
 cast:
-- Chris O'Dowd
+- "Chris O'Dowd"
 - Amy Landecker
 - Alex Diakun
+- James Morrison
+- Adam Korson
+- "Luisa D'Oliveira"
+- Darcy Laurie
+- "Kiefer O'Reilly"
+- Paolo Maiolo
+cast_roles:
+  "Chris O'Dowd": Jeff Storck
+  Amy Landecker: Anne Storck
+  Alex Diakun: Eulogio Cienfuegos
+  James Morrison: Bob Jeff
+  Adam Korson: Jeff Dolin
+  "Luisa D'Oliveira": Grace Niu
+  Darcy Laurie: Lieutenant Bludworth
+  "Kiefer O'Reilly": Dylan
+  Paolo Maiolo: Officer Stewart
 narrator: Jordan Peele
 synopsis: A depressed anthropology professor facing divorce and his father's apparent suicide finds a revolver nicknamed
   the Blue Scorpion in his father's house, and grows fixated on it after spotting a bullet bearing his own name.
@@ -22,11 +38,14 @@ themes:
 ids:
   imdb: tt9199174
 sources:
+- title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+  url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

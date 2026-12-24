@@ -11,6 +11,33 @@ directors:
 cast:
 - Kumail Nanjiani
 - Tracy Morgan
+- Amara Karan
+- Diarra Kilpatrick
+- Ryan Robbins
+- Marc Joseph
+- Toby Hargrave
+- Danny Dworkis
+- Jacob Machin
+- Briana Rayner
+- Darcy Michael
+- Sean Hewlett
+- Brendon Zub
+- Byron Bertram
+cast_roles:
+  Kumail Nanjiani: Samir Wassan
+  Tracy Morgan: J.C. Wheeler
+  Amara Karan: Rena
+  Diarra Kilpatrick: DiDi Scott
+  Ryan Robbins: David
+  Marc Joseph: Deven
+  Toby Hargrave: Joe Donner
+  Danny Dworkis: Pete
+  Jacob Machin: Bartender
+  Briana Rayner: Candy Gower
+  Darcy Michael: Master of ceremonies
+  Sean Hewlett: Will
+  Brendon Zub: Gabe
+  Byron Bertram: Murray
 narrator: Jordan Peele
 synopsis: 'A struggling stand-up comic receives cryptic advice from a legendary performer: put your own life into the
   act. The laughs finally come, but every joke seems to cost him something real.'
@@ -30,13 +57,16 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Comedian_(The_Twilight_Zone)
 sources:
+- title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+  url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: article

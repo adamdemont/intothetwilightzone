@@ -9,9 +9,33 @@ writers:
 directors:
 - Paul Lynch
 cast:
-- Glynnis O'Connor
+- "Glynnis O'Connor"
 - David Faustino
+- Parley Baer
+- Nike Doukas
 - Ellen Albertini Dow
+- Robert Britton
+- Patricia Allison
+- Morgan Saint John
+- Tony Anton
+- Billy Anton
+- Melissa Clayton
+- Billie Joe Wright
+- Frank Moon
+cast_roles:
+  "Glynnis O'Connor": Dorothy Livingston
+  David Faustino: Micah Frost
+  Parley Baer: Grandfather Frost
+  Nike Doukas: Heather
+  Ellen Albertini Dow: Old woman
+  Robert Britton: Bus driver
+  Patricia Allison: Mrs. Dockweiller
+  Morgan Saint John: William
+  Tony Anton: Daniel
+  Billy Anton: Nathaniel
+  Melissa Clayton: Pigtailed girl
+  Billie Joe Wright: Farm boy
+  Frank Moon: Man with a scar
 narrator: Charles Aidman
 synopsis: A young teacher learns that one of her students reads a long story aloud each night to his great-great-grandfather,
   a man impossibly old, who seems to stay alive only as long as the tale goes on.
@@ -24,9 +48,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Storyteller_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

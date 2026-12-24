@@ -10,7 +10,23 @@ writers:
 directors:
 - Peter O'Fallon
 cast:
+- Tyler Christopher
 - Jason Alexander
+- Joyce Krenz
+- Kwesi Ameyaw
+- Allixandria East
+- Liza Huget
+- Lynda Boyd
+- Kurt Max Runte
+cast_roles:
+  Tyler Christopher: Dr. Jay Ferguson
+  Jason Alexander: Death
+  Joyce Krenz: "Jay's mother"
+  Kwesi Ameyaw: Paramedic
+  Allixandria East: Wife
+  Liza Huget: Nurse
+  Lynda Boyd: Head nurse
+  Kurt Max Runte: Senior resident
 narrator: Forest Whitaker
 synopsis: An exhausted young doctor plagued by crippling headaches treats an odd patient during a night shift, a
   man who turns out to be Death himself, weary of his work and talking about quitting for good.
@@ -21,9 +37,12 @@ themes:
 ids:
   imdb: tt0734796
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

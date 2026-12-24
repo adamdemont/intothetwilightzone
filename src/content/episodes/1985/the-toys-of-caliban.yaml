@@ -13,8 +13,17 @@ directors:
 cast:
 - Richard Mulligan
 - Anne Haney
-- Richard Biggs
+- Alexandra Borrie
 - David Greenlee
+- Richard Biggs
+- Earl Bullock
+cast_roles:
+  Richard Mulligan: Ernest Ross
+  Anne Haney: Mary Ross
+  Alexandra Borrie: Mandy
+  David Greenlee: Toby Ross
+  Richard Biggs: Resident
+  Earl Bullock: Minister
 narrator: Charles Aidman
 synopsis: An aging couple have spent years hiding their mentally disabled son, whose strange power can be catastrophic
   if he is not carefully watched. Keeping his gift contained grows harder, and outside attention threatens their
@@ -28,9 +37,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Toys_of_Caliban
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

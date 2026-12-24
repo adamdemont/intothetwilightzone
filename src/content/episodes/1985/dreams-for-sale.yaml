@@ -10,6 +10,18 @@ directors:
 - Tommy Lee Wallace
 cast:
 - Meg Foster
+- David Hayward
+- Vincent Guastaferro
+- Lee Anthony
+- Kristi Purdy
+- Deanna Purdy
+cast_roles:
+  Meg Foster: Dreamer
+  David Hayward: Mark
+  Vincent Guastaferro: Dream technician
+  Lee Anthony: Rescue technician
+  Kristi Purdy: Twin
+  Deanna Purdy: Twin
 narrator: Charles Aidman
 synopsis: A woman spends an idyllic afternoon picnicking with her husband and twin daughters in a sunlit meadow,
   but odd glitches keep interrupting the perfect day, hinting that this paradise may not be what it seems.
@@ -22,6 +34,9 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Dreams_for_Sale_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
@@ -30,5 +45,5 @@ sources:
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
 - title: The Logbook - Twilight Zone (1985) episode guide part 1
   url: https://web.archive.org/web/20220524013414/https://www.thelogbook.com/logbook/series/twilight-zone/zone-remake-1/
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -12,8 +12,17 @@ source_authors:
 directors:
 - Randy Bradshaw
 cast:
-- Esai Morales
 - Maury Chaykin
+- Esai Morales
+- Paul Jolicoeur
+- Guy Sanvido
+- Elliott McIver
+cast_roles:
+  Maury Chaykin: Fats Brown
+  Esai Morales: Jesse Cardiff
+  Paul Jolicoeur: Customer
+  Guy Sanvido: Owner
+  Elliott McIver: Player
 narrator: Robin Ward
 synopsis: A gifted pool player is tired of hearing that he will never match a legendary champion who died years
   ago. When the dead man appears to accept his challenge, the stakes become far higher than money.
@@ -27,9 +36,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/A_Game_of_Pool_(The_Twilight_Zone,_1985)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -11,17 +11,21 @@ directors:
 cast:
 - Victor Garber
 - Stacey Nelkin
-- John Agar
-- Warren Stevens
-- Jeff Morrow
 - Kenneth Tobey
+- John Agar
+- Jeff Morrow
+- Warren Stevens
+- Richard Partlow
+- "Myles O'Brien"
 cast_roles:
   Victor Garber: Dr. Kevin Carlson
   Stacey Nelkin: Faith Carlson
-  John Agar: Pop
-  Warren Stevens: Major Whitmore
+  Kenneth Tobey: Sheriff Haskins
+  John Agar: Pops
   Jeff Morrow: H.G. Orson
-  Kenneth Tobey: Sheriff Haskin
+  Warren Stevens: Major Whitmore
+  Richard Partlow: Sergeant
+  "Myles O'Brien": Young man
 narrator: Charles Aidman
 synopsis: In the 1950s, a young couple sees a meteor come down near their small town and soon finds evidence of
   an alien invasion that no one in authority will believe.
@@ -35,6 +39,9 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/A_Day_in_Beaumont
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: A Day in Beaumont - Wikipedia
   url: https://en.wikipedia.org/wiki/A_Day_in_Beaumont
   note: "Cast and parts. Read 2026-12-24."
@@ -44,5 +51,5 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -13,6 +13,30 @@ directors:
 - Paul Lynch
 cast:
 - Peter Coyote
+- Guy Boyd
+- Janet Eilber
+- Deborah May
+- William Schallert
+- Raymond Bieri
+- William Smith
+- Earl Billings
+- George Petrie
+- Ella Raino Edwards
+- Hank Garrett
+- Gilbert De la Pena
+cast_roles:
+  Peter Coyote: Adam Grant
+  Guy Boyd: Mark Ritchie
+  Janet Eilber: Erin Jacobs
+  Deborah May: Carol Ritchie
+  William Schallert: Father Grant
+  Raymond Bieri: Flash
+  William Smith: Guard
+  Earl Billings: Jimmy
+  George Petrie: Judge
+  Ella Raino Edwards: Foreman
+  Hank Garrett: Warden
+  Gilbert De la Pena: Munoz
 narrator: Charles Aidman
 synopsis: A man condemned to death insists that the world around him is part of his recurring nightmare, and that
   everyone in it will vanish once his sentence is carried out.
@@ -25,11 +49,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Shadow_Play_(The_Twilight_Zone,_1985)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

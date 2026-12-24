@@ -11,7 +11,24 @@ directors:
 - Paul Tucker
 cast:
 - Mimi Kennedy
+- Joseph Hacker
+- Barbra Horan
 - Christopher McDonald
+- Martin Doyle
+- Bob Delegall
+- John D. LeMay
+- Harry Stephens
+- Cynthia Kania
+cast_roles:
+  Mimi Kennedy: Christie
+  Joseph Hacker: Marc
+  Barbra Horan: Shauna
+  Christopher McDonald: Delivery man
+  Martin Doyle: News editor
+  Bob Delegall: Sales manager
+  John D. LeMay: Ted
+  Harry Stephens: Man
+  Cynthia Kania: Woman
 narrator: Charles Aidman
 synopsis: A television news anchor facing her fortieth birthday fears being replaced by younger faces. A mysterious
   bottled water promises to restore her youth, but the supply comes with conditions she has not considered.
@@ -24,9 +41,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Aqua_Vita
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -15,6 +15,11 @@ directors:
 cast:
 - Akosua Busia
 - Cindy Harrell
+- Leslie Ackerman
+- Raye Birk
+cast_roles:
+  Akosua Busia: Jenny Templeton
+  Cindy Harrell: Kathy
 narrator: Charles Aidman
 synopsis: A university student keeps losing her belongings without explanation. When she finally discovers where
   the missing objects have gone, the answer reaches much further than her cluttered apartment.
@@ -34,11 +39,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Lost_and_Found_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: Phyllis Eisenstein Titles - SFADB
   url: https://sfadb.com/Phyllis_Eisenstein_Titles
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

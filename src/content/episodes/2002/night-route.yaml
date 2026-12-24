@@ -12,7 +12,21 @@ directors:
 cast:
 - Ione Skye
 - Dylan Walsh
+- Art Kitching
+- Wanda Cannon
+- Constance Barnes
+- Nicki Clyne
+- Emily Perkins
 - Michael Puttonen
+cast_roles:
+  Ione Skye: Melina Kroner
+  Dylan Walsh: Adam
+  Art Kitching: Jet
+  Wanda Cannon: Devora
+  Constance Barnes: Janet
+  Nicki Clyne: Theresa
+  Emily Perkins: Dina
+  Michael Puttonen: Elderly man
 narrator: Forest Whitaker
 synopsis: After narrowly escaping a car crash, an English professor notices a strange city bus that keeps appearing
   wherever she goes, its doors open and waiting for her to climb aboard.
@@ -29,5 +43,5 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: The Twilight Zone (2002) season 1 - scifi-movies.com
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

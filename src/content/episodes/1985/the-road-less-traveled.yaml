@@ -10,6 +10,18 @@ directors:
 - Wes Craven
 cast:
 - Cliff De Young
+- Margaret Klenck
+- Jaclyn-Rose Lester
+- Clare Nono
+- John Zarchen
+- Christopher Brown
+cast_roles:
+  Cliff De Young: Jeff McDowell
+  Margaret Klenck: Denise McDowell
+  Jaclyn-Rose Lester: Megan
+  Clare Nono: Susan
+  John Zarchen: Jock
+  Christopher Brown: Grunt
 narrator: Charles Aidman
 synopsis: A man who dodged the draft years ago and built a quiet family life begins seeing a man in a wheelchair
   who looks disturbingly familiar, forcing him to confront the life he did not choose.
@@ -22,9 +34,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Road_Less_Traveled_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

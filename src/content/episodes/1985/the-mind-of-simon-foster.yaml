@@ -11,8 +11,19 @@ directors:
 cast:
 - Bruce Weitz
 - Géza Kovács
+- Ilse von Glatz
+- Rafe MacPherson
+- Reg Dreger
 - Jennifer Griffin
 - Alyson Court
+cast_roles:
+  Bruce Weitz: Simon Foster
+  Géza Kovács: Pawnbroker
+  Ilse von Glatz: Counselor
+  Rafe MacPherson: Manager
+  Reg Dreger: Principal
+  Jennifer Griffin: Carolyn
+  Alyson Court: Beverly
 narrator: Robin Ward
 synopsis: In a bleak economic future, an unemployed man who is desperate for money begins selling off his memories,
   one by one, to a pawnbroker who trades in them, and the price keeps rising.
@@ -25,9 +36,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Mind_of_Simon_Foster
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

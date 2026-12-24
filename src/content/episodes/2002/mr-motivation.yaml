@@ -14,8 +14,17 @@ directors:
 cast:
 - Wallace Langham
 - Christopher McDonald
-- Pat O'Brien
+- "Pat O'Brien"
+- Hélène Joy
+- Darrell Izeard
 - Zachary Ansley
+cast_roles:
+  Wallace Langham: Charlie
+  Christopher McDonald: Rick
+  "Pat O'Brien": Voice of Mr. Motivation
+  Hélène Joy: Linda
+  Darrell Izeard: Joe
+  Zachary Ansley: Carl
 narrator: Forest Whitaker
 synopsis: A meek office worker receives a talking self-help doll that coaches him to stand up to his overbearing boss. Its
   advice works wonders at first, but the doll's ambitions keep growing.
@@ -26,9 +35,12 @@ themes:
 ids:
   imdb: tt0734794
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

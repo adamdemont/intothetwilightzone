@@ -10,8 +10,15 @@ writers:
 directors:
 - Peter O'Fallon
 cast:
-- Shannon Elizabeth
 - Adrian Pasdar
+- Shannon Elizabeth
+- John Henry Reardon
+- Benjamin Ratner
+cast_roles:
+  Adrian Pasdar: Andrew Lomax
+  Shannon Elizabeth: Sondra Lomax
+  John Henry Reardon: Sam
+  Benjamin Ratner: Lafe Narz
 narrator: Forest Whitaker
 synopsis: A graphic novelist's ideal woman steps off the page and into his life. As the line between his drawings
   and his days blurs, he struggles to tell which world he actually belongs to.
@@ -22,9 +29,12 @@ themes:
 ids:
   imdb: tt0734779
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

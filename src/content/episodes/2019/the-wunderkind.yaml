@@ -12,6 +12,22 @@ cast:
 - John Cho
 - Jacob Tremblay
 - Allison Tolman
+- Erica Tremblay
+- Aaron Douglas
+- Kimberley Sustad
+- Lane Edwards
+- John Larroquette
+- Shawn Ahmed
+cast_roles:
+  John Cho: Raff Hanks
+  Jacob Tremblay: Oliver Foley
+  Allison Tolman: Maura McGowan
+  Erica Tremblay: Lily Foley
+  Aaron Douglas: Mitch
+  Kimberley Sustad: Helen Foley
+  Lane Edwards: Joseph Foley
+  John Larroquette: James Stevens
+  Shawn Ahmed: Orderly
 narrator: Jordan Peele
 synopsis: 'A down-on-his-luck campaign manager stakes his career on an unlikely candidate: an eleven-year-old internet
   star running for President of the United States, whose viral appeal quickly outpaces anyone''s ability to control
@@ -23,6 +39,9 @@ themes:
 ids:
   imdb: tt9199162
 sources:
+- title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+  url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
@@ -31,5 +50,5 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
 - title: The Wunderkind - Theme Ontology
   url: https://prod.themeontology.org/story/tz2019e1x05.html
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

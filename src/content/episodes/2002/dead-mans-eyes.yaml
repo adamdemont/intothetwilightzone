@@ -11,8 +11,20 @@ directors:
 - Jerry Levine
 cast:
 - Portia de Rossi
-- Kristin Lehman
+- Peter Kelamis
+- Paula Shaw
+- Dion Luther
 - William deVry
+- Kristin Lehman
+- Chris Shields
+cast_roles:
+  Portia de Rossi: Laurel Janus
+  Peter Kelamis: Lew Gallo
+  Paula Shaw: Judge
+  Dion Luther: Stanley Coe
+  William deVry: Nick Janus
+  Kristin Lehman: Becca Niles
+  Chris Shields: Jury foreman
 narrator: Forest Whitaker
 synopsis: A widow who puts on her late husband's eyeglasses begins seeing what he saw in his final moments, and
   she sets out to uncover who was responsible for his death.
@@ -29,5 +41,5 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: The Twilight Zone (2002) season 1 - scifi-movies.com
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -11,8 +11,20 @@ directors:
 - Bob Balaban
 cast:
 - Shawn Hatosy
-- Xander Berkeley
 - Lindy Booth
+- Xander Berkeley
+- Alana Husband
+- Karen Holness
+- Shawn Stewart
+- Alexis Llewellyn
+cast_roles:
+  Shawn Hatosy: Mario Devlin
+  Lindy Booth: Shannon
+  Xander Berkeley: Harry Kellogg
+  Alana Husband: Jenna
+  Karen Holness: Veejay
+  Shawn Stewart: Attendant
+  Alexis Llewellyn: Little girl
 narrator: Forest Whitaker
 synopsis: An ambitious young illusionist worms his way into the lives of a veteran magician and his wife, determined
   to learn the secret behind their legendary act.
@@ -30,5 +42,5 @@ sources:
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

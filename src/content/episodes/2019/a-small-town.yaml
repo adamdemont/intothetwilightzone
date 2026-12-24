@@ -12,7 +12,15 @@ directors:
 cast:
 - Damon Wayans Jr.
 - David Krumholtz
+- Natalie Martinez
 - Paula Newsome
+- Keegan Connor Tracy
+- Andrew Alvarez
+cast_roles:
+  Damon Wayans Jr.: Jason Grant
+  David Krumholtz: Mayor Conway
+  Natalie Martinez: Ana
+  Paula Newsome: Pastor Nichelle Del Rio
 narrator: Jordan Peele
 synopsis: A widowed church handyman finds a scale model of his town in the attic, and discovers that small fixes
   made to the model show up in the real streets.
@@ -23,11 +31,14 @@ themes:
 ids:
   imdb: tt11839582
 sources:
+- title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+  url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

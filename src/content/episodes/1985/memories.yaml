@@ -11,6 +11,17 @@ directors:
 cast:
 - Barbara Stock
 - Nigel Bennett
+- James Kidnie
+- Judy Sinclair
+- Lucy Filippone
+- Alan Rosenthal
+cast_roles:
+  Barbara Stock: Mary McNeil
+  Nigel Bennett: Sinclair
+  James Kidnie: Vigilante
+  Judy Sinclair: Mrs. Gustin
+  Lucy Filippone: Woman
+  Alan Rosenthal: Man
 narrator: Robin Ward
 synopsis: A therapist who uses hypnosis to explore her patients' past lives is suddenly confronted with a world
   in which everyone can recall every life they have ever lived.
@@ -23,9 +34,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Memories_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

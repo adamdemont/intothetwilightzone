@@ -11,7 +11,21 @@ directors:
 cast:
 - Anthony Franciosa
 - Wayne Robson
+- Laurie Paton
+- Susan Wright
 - George Buza
+- B. J. McQueen
+- Thick Wilson
+- Garry Robbins
+cast_roles:
+  Anthony Franciosa: Mr. Lancaster
+  Wayne Robson: Arky Lochner
+  Laurie Paton: Girlfriend
+  Susan Wright: Cassandra Fishbine
+  George Buza: Gus
+  B. J. McQueen: Bork
+  Thick Wilson: "Volkerps's voice"
+  Garry Robbins: Volkerps
 narrator: Robin Ward
 synopsis: A small-time crook who traded his soul to a demon for winning racing tips looks to a tough mob boss to
   get him out of the deal.
@@ -25,9 +39,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Crazy_as_a_Soup_Sandwich
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

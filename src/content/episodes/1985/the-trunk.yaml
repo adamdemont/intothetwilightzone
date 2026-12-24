@@ -10,9 +10,24 @@ writers:
 directors:
 - Steve DiMarco
 cast:
-- Alf Humphreys
-- Lisa Schrage
 - Bud Cort
+- Lisa Schrage
+- Milan Cheylov
+- Rummy Bishop
+- Kelly Denomme
+- Elena Kudaba
+- Gerry Quigley
+- Mark Danton
+- Alf Humphreys
+cast_roles:
+  Bud Cort: Willy Gardner
+  Lisa Schrage: Candy
+  Milan Cheylov: Danny
+  Rummy Bishop: Old man
+  Kelly Denomme: Young woman
+  Elena Kudaba: Mrs. Kudaba
+  Gerry Quigley: Cap
+  Mark Danton: Rocco
 narrator: Robin Ward
 synopsis: The awkward owner of a small motel finds an old trunk that hands over whatever he wishes for, and he uses
   it to buy the friendship and admiration he has always lacked.
@@ -25,9 +40,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Trunk_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

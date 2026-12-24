@@ -14,6 +14,15 @@ directors:
 cast:
 - Scott Wilson
 - Tess Harper
+- Larry Riley
+- D. W. Brown
+- Jeanne Mori
+cast_roles:
+  Scott Wilson: Matthew Forman
+  Tess Harper: Sarah
+  Larry Riley: Joshua
+  D. W. Brown: John
+  Jeanne Mori: Irene
 narrator: Charles Aidman
 synopsis: A scientist frozen in suspended animation wakes some three centuries later in a peaceful, telepathic society
   that has turned its back on machines. Its people need his old expertise to help protect Earth from a threat approaching
@@ -27,6 +36,9 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Quarantine_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
@@ -35,5 +47,5 @@ sources:
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
 - title: Quarantine - Theme Ontology
   url: https://themeontology.org/story/tz1985e1x17b.html
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

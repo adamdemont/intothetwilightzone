@@ -13,7 +13,19 @@ directors:
 cast:
 - Sean Patrick Flanery
 - Ian McShane
+- Keith Hamilton Cobb
+- Gordon Michael Woolvett
+- Scott Hylands
+- Nancy Sorel
 - Aaron Pearl
+cast_roles:
+  Sean Patrick Flanery: Paul Thorson
+  Ian McShane: Dr. Chandler
+  Keith Hamilton Cobb: Commander Skyles
+  Gordon Michael Woolvett: Marine Corporal Gordon
+  Scott Hylands: Admiral Munro
+  Nancy Sorel: Morgan
+  Aaron Pearl: Team commander
 narrator: Forest Whitaker
 synopsis: A physicist on the verge of unveiling a limitless energy source finds himself in a deadly rivalry, with
   the stakes rising faster than his experiment.
@@ -24,9 +36,12 @@ themes:
 ids:
   imdb: tt0734775
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

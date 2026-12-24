@@ -12,7 +12,24 @@ directors:
 - Jim McBride
 cast:
 - Jeff Yagher
+- Lisa Jane Persky
 - Red West
+- Paul Eiding
+- Banks Harper
+- Brian Hatton
+- Mitch Carter
+- Cynthia Sanders
+- Nancy Throckmorton
+cast_roles:
+  Jeff Yagher: Gary Pitkin and Elvis Presley
+  Lisa Jane Persky: Sandra
+  Red West: Boss
+  Paul Eiding: Sam Phillips
+  Banks Harper: Marion Keisker
+  Brian Hatton: Bill
+  Mitch Carter: Scotty
+  Cynthia Sanders: Waitress
+  Nancy Throckmorton: Barmaid
 narrator: Charles Aidman
 synopsis: A professional Elvis Presley impersonator is unexpectedly thrown back in time to the years before Elvis
   became famous, where he comes face to face with the young, unknown singer he has spent his career copying.
@@ -25,9 +42,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Once_and_Future_King_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

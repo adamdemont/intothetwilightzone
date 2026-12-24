@@ -12,7 +12,19 @@ directors:
 cast:
 - Scott Bairstow
 - Marisol Nichols
+- Peter Flemming
+- Jim Shield
+- Simon Wong
 - Scott Heindl
+- Michelle Harrison
+cast_roles:
+  Scott Bairstow: Jeffrey Freed
+  Marisol Nichols: Lieutenant Joanne Yarrow
+  Peter Flemming: Private Danny Wolowicz
+  Jim Shield: Hughes
+  Simon Wong: Phillip Kim
+  Scott Heindl: Kreetor
+  Michelle Harrison: Kelly Freed
 narrator: Forest Whitaker
 synopsis: In a future that has bred violence out of humanity, a special forces team must track down a lethal creature,
   forcing them to confront instincts their society thought it had erased.
@@ -30,5 +42,5 @@ sources:
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
