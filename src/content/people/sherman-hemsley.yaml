@@ -5,18 +5,44 @@ born: '1938-02-01'
 died: '2012-07-24'
 born_place: "South Philadelphia, Pennsylvania"
 died_place: "El Paso, Texas"
-bio: >-
-  Sherman Hemsley played Sam, the mathematics professor whose careless remark summons a demon, in "I of Newton" (1985). He
-  was George Jefferson on All in the Family and The Jeffersons, and later starred in Amen.
 relevance: core
 ids:
   wikidata: Q941960
   imdb: nm0376200
+bio: >-
+  Sherman Hemsley was Sam in "I of Newton" (1985), the mathematics professor whose careless remark summons a
+  demon, played by Ron Glass. Alan Brennert wrote it from a story by Joe Haldeman. Born in Philadelphia,
+  Hemsley served in the Air Force, then studied at the Academy of Dramatic Arts there at night while working
+  for the Postal Service. In New York he studied with Lloyd Richards and joined Vinnette Carroll's Urban
+  Arts Company. After playing Gitlow in Purlie on Broadway, he was cast as George Jefferson in All in the
+  Family, and carried the part on for ten years in The Jeffersons (1975–85). He starred in Amen (1986–91) as
+  Deacon Ernest Frye, and was the voice of B. P. Richfield in Dinosaurs. He entered the Television Academy
+  Hall of Fame in 2012.
+timeline:
+- date: "1938-02-01"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1955"
+  text: "Joins the U.S. Air Force"
+- date: "1973"
+  text: "All in the Family, as George Jefferson"
+- date: "1975"
+  text: "The Jeffersons begins"
+- date: "1985-12-13"
+  text: "The Twilight Zone, \"I of Newton,\" as Sam"
+- date: "1986"
+  text: "Amen, as Deacon Frye"
+- date: "1991"
+  text: "Dinosaurs, voice of B. P. Richfield"
+- date: "2012"
+  text: "Television Academy Hall of Fame"
+- date: "2012-07-24"
+  text: "Dies in El Paso, Texas, aged 74"
 sources:
 - title: "CTVA: The Twilight Zone (1985), season 1"
   url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
 - title: Sherman Hemsley - Wikipedia
   url: https://en.wikipedia.org/wiki/Sherman_Hemsley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Sherman Hemsley"
@@ -24,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

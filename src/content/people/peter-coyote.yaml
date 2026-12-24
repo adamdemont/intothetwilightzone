@@ -4,17 +4,44 @@ roles:
 - narrator
 born: '1941-10-10'
 born_place: "Manhattan, New York"
-bio: >-
-  Peter Coyote starred as Adam Grant, the man who insists he is reliving the same nightmare of execution, in the
-  1986 remake of Serling's "Shadow Play." He played Keys in E.T. the Extra-Terrestrial and became a leading documentary
-  narrator, winning an Emmy for narrating Ken Burns's The Roosevelts.
 relevance: core
 ids:
   wikidata: Q354873
   imdb: nm0001075
+bio: >-
+  Peter Coyote was Adam Grant in "Shadow Play" (1986), the 1985 series' new version of the story by Charles
+  Beaumont, about a condemned man who insists that everyone around him is part of his recurring nightmare.
+  Born Robert Peter Cohon in New York City, he studied English literature at Grinnell College and served a
+  short apprenticeship at the San Francisco Actor's Workshop. In the late 1960s he helped to found the
+  Diggers, an improvising group in Haight-Ashbury. He was Keys in E.T. the Extra-Terrestrial (1982), and
+  appeared in Jagged Edge, Bitter Moon and Erin Brockovich. He is also a leading narrator of documentaries.
+  He won Emmys for The Pacific Century and for Ken Burns's The Roosevelts, and has narrated Burns's The
+  Vietnam War, Country Music and The American Revolution.
+timeline:
+- date: "1941-10-10"
+  text: "Born Robert Peter Cohon in New York City"
+- date: "1964"
+  text: "Graduates from Grinnell College"
+- date: "1982"
+  text: "E.T. the Extra-Terrestrial, as Keys"
+- date: "1985"
+  text: "Jagged Edge"
+- date: "1986-04-04"
+  text: "The Twilight Zone, \"Shadow Play,\" as Adam Grant"
+- date: "1992"
+  text: "Emmy for narrating The Pacific Century"
+- date: "2000"
+  text: "Erin Brockovich"
+- date: "2004"
+  text: "The 4400"
+- date: "2015"
+  text: "Emmy for narrating The Roosevelts"
+- date: "2025"
+  text: "Narrates The American Revolution"
 sources:
 - title: Peter Coyote - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Coyote
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Peter Coyote"
@@ -22,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/narrators-hosts

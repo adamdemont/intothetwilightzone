@@ -8,6 +8,14 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/richard-mulligan
+  kind: credit
+  was: '"The Toys of Caliban" was adapted from Rod Serling after his death.'
+  now: '"The Toys of Caliban" was written by George R. R. Martin from a story by Terry Matz.'
+  source:
+    title: 'Postcards from the Zone: 2.10, The Toys of Caliban'
+    url: http://postcardsfromthezone.blogspot.com/2006/05/210-toys-of-caliban.html
+- date: 2026-12-24
   record: people/rene-auberjonois
   kind: fact
   was: "William Gropper in Camera Obscura."

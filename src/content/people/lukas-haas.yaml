@@ -3,23 +3,50 @@ born: '1976-04-16'
 born_place: "West Hollywood, California"
 roles:
 - actor
-bio: >-
-  Lukas Haas is one of the few actors to appear in two Twilight Zone revivals: as a boy in the 1985 episode "What
-  Are Friends For?" and as an adult in the 2002 episode "Harsh Mistress." He broke through as the Amish boy in Witness
-  (1985) and has since appeared in Mars Attacks!, Brick, Inception and First Man.
 relevance: core
 ids:
   wikidata: Q532169
   imdb: nm0001305
+bio: >-
+  Lukas Haas is one of the few actors to appear in two of the revivals. As a boy he was Mike, the friend by
+  the lake, in "What Are Friends For?" (1986), written by J. Michael Straczynski. Sixteen years later he was
+  Cory Williams, the would-be rock star who buys a demanding old guitar, in "Harsh Mistress" (2002). Born in
+  West Hollywood, he first acted on screen in Testament (1983), and became known at nine as the Amish boy
+  who sees a murder in Witness (1985). He was nominated for an Emmy for The Ryan White Story. His later
+  films include Mars Attacks!, Brick, Inception, The Revenant, First Man, as the astronaut Michael Collins,
+  and Babylon. He also plays drums and piano.
+timeline:
+- date: "1976-04-16"
+  text: "Born in West Hollywood, California"
+- date: "1983"
+  text: "First part, in Testament"
+- date: "1985"
+  text: "Witness"
+- date: "1986-10-04"
+  text: "The Twilight Zone, \"What Are Friends For?\" as Mike"
+- date: "1989"
+  text: "Emmy nomination for The Ryan White Story"
+- date: "1996"
+  text: "Mars Attacks!"
+- date: "2002-10-30"
+  text: "The Twilight Zone, \"Harsh Mistress,\" as Cory Williams"
+- date: "2005"
+  text: "Brick"
+- date: "2010"
+  text: "Inception"
+- date: "2018"
+  text: "First Man, as Michael Collins"
 sources:
 - title: Lukas Haas - Wikipedia
   url: https://en.wikipedia.org/wiki/Lukas_Haas
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Lukas Haas"
   url: https://www.wikidata.org/wiki/Q532169
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1985-series
 - 2002-series
