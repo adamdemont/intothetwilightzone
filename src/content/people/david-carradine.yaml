@@ -13,9 +13,9 @@ bio: >-
   David Carradine, born John Arthur Carradine Jr. in Hollywood in 1936, was a stage, film and television actor
   best known for martial-arts roles. On Broadway in 1965 he played Atahuallpa opposite Christopher Plummer's
   Pizarro in The Royal Hunt of the Sun, winning a Theatre World Award, and in 1966 he took the title role in
-  the television western Shane, which lasted 17 episodes. For Night Gallery he appeared in "The Phantom
+  the television western Shane, which lasted 17 episodes. For Night Gallery he played Gideon, a rebellious patient, in "The Phantom
   Farmhouse", Halsted Welles's adaptation of a Seabury Quinn story, directed by Jeannot Szwarc and aired on 20
-  October 1971, with David McCallum and Linda Marsh, about a psychiatrist drawn to a mysterious young woman
+  October 1971, with David McCallum as Dr. Joel Winter and Linda Marsh, about a psychiatrist drawn to a mysterious young woman
   who lives in a farmhouse near his sanitarium. From 1972 to 1975 he played the Shaolin monk Kwai Chang Caine
   on Kung Fu, and from 1993 to 1997 Caine's grandson and namesake in Kung Fu: The Legend Continues. His films
   include Death Race 2000 (1975), in which he played the driver Frankenstein, and Bound for Glory (1976), as
@@ -29,7 +29,7 @@ timeline:
 - date: "1966"
   text: "Stars in the television series Shane"
 - date: "1971-10-20"
-  text: "Appears in \"The Phantom Farmhouse\" (Night Gallery)"
+  text: "Plays Gideon in \"The Phantom Farmhouse\" (Night Gallery)"
 - date: "1972"
   text: "Kung Fu begins (to 1975)"
 - date: "1976"
@@ -39,6 +39,10 @@ timeline:
 - date: "2009-06"
   text: "Dies in Bangkok, Thailand"
 sources:
+- title: "Night Gallery episode guide, season two"
+  url: https://www.nightgallery.net/episode-guide-season-two
+  publisher: nightgallery.net
+  note: Cast list for "The Phantom Farmhouse", with David Carradine as Gideon and David McCallum as Dr. Joel Winter. Read 2026-12-24.
 - title: David Carradine - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Carradine
 - title: "Wikidata: David Carradine"
@@ -46,6 +50,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-12-11'
+last_verified: '2026-12-24'
 categories:
 - people/actors

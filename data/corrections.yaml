@@ -1,0 +1,818 @@
+# Facts, credits, links and rights this site once had wrong, and what replaced them (docs/plan.md, T3). Shown at
+# /corrections/ and as a "Corrected" line on the record's own page. Entries are permanent: a correction that is itself
+# corrected gets a new entry. Newest first. Checked by npm run check:data.
+#   date     the day the page changed (YYYY-MM-DD)
+#   record   an existing collection/id
+#   kind     fact | credit | link | rights
+#   was, now one line each
+#   source   title and url that settle it
+#   reported_by  optional display name, only when the person asked to be named
+- date: 2026-12-24
+  record: people/david-carradine
+  kind: credit
+  was: His part in "The Phantom Farmhouse" was not named.
+  now: He played Gideon, a patient.
+  source:
+    title: Night Gallery episode guide, season two (nightgallery.net)
+    url: https://www.nightgallery.net/episode-guide-season-two
+- date: 2026-12-24
+  record: people/gary-cole
+  kind: credit
+  was: Played Kevin Drayton in "Her Pilgrim Soul".
+  now: Played Daniel Gaddis. Kristoffer Tabori played Kevin Drayton.
+  source:
+    title: Daniel Gaddis (TVmaze)
+    url: https://www.tvmaze.com/characters/379826/the-twilight-zone-daniel-gaddis
+- date: 2026-12-24
+  record: people/glen-morgan
+  kind: fact
+  was: Born in El Cajon, California.
+  now: Born in Syracuse, New York. He moved to El Cajon at 14.
+  source:
+    title: Glen Morgan (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Glen_Morgan
+- date: 2026-12-24
+  record: people/jack-laird
+  kind: fact
+  was: Born in Los Angeles, California.
+  now: Born in Monrovia, California.
+  source:
+    title: Jack Laird (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jack_Laird
+- date: 2026-12-24
+  record: people/terry-becker
+  kind: fact
+  was: Born August 5, 1930.
+  now: Born August 5, 1921.
+  source:
+    title: Terry Becker dies at 93 (The Hollywood Reporter)
+    url: https://www.hollywoodreporter.com/tv/tv-news/terry-becker-dead-voyage-bottom-762279/
+- date: 2026-12-24
+  record: people/tod-andrews
+  kind: fact
+  was: Born November 10, 1914.
+  now: Born November 9, 1914.
+  source:
+    title: Tod Andrews (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Tod_Andrews
+- date: 2026-12-24
+  record: films/the-time-element
+  kind: credit
+  was: Named an actress as Carol Kearny.
+  now: Carolyn Kearney, the spelling IMDb uses. Two other sources spell it differently, and the page says so.
+  source:
+    title: The Time Element (IMDb)
+    url: https://www.imdb.es/title/tt0745802
+- date: 2026-12-11
+  record: people/van-johnson
+  kind: credit
+  was: Played a passenger in The Doomsday Flight.
+  now: Played the airliner's pilot, Captain Anderson.
+  source:
+    title: The Doomsday Flight (Wikipedia)
+    url: https://en.wikipedia.org/wiki/The_Doomsday_Flight
+- date: 2026-12-11
+  record: people/david-carradine
+  kind: credit
+  was: Played the psychiatrist in Night Gallery's "The Phantom Farmhouse".
+  now: David McCallum played the psychiatrist.
+  source:
+    title: David Carradine (Wikipedia)
+    url: https://en.wikipedia.org/wiki/David_Carradine
+- date: 2026-12-11
+  record: people/colleen-dewhurst
+  kind: fact
+  was: Died in New York City. "There Was an Old Woman" was described as a woman taking in a homeless boy.
+  now: Died in South Salem, New York. She played Hallie Parker, a children's author who begins hearing children in her
+    empty house.
+  source:
+    title: Colleen Dewhurst (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Colleen_Dewhurst
+- date: 2026-12-11
+  record: people/jackie-cooper
+  kind: fact
+  was: Died in Beverly Hills, California.
+  now: Died in Santa Monica, California.
+  source:
+    title: Jackie Cooper (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jackie_Cooper
+- date: 2026-12-11
+  record: people/richard-matheson
+  kind: fact
+  was: Died in Los Angeles, California.
+  now: Died in Calabasas, California.
+  source:
+    title: Richard Matheson (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Richard_Matheson
+- date: 2026-12-04
+  record: books/the-art-of-george-wilson
+  kind: fact
+  was: Published March 5, 2025, from a distributor listing made before the book came out.
+  now: Published in July 2025.
+  source:
+    title: "New book: The Art of George Wilson, out now from Hermes Press (downthetubes.net)"
+    url: https://downthetubes.net/new-book-the-art-of-george-wilson-out-now-from-hermes-press/
+- date: 2026-11-24
+  record: works/pinball-fx-vr-twilight-zone
+  kind: fact
+  was: Released in 2024.
+  now: Released April 3, 2025, when Pinball FX VR itself came out.
+  source:
+    title: "Now available: Pinball FX VR is here (Zen Studios)"
+    url: https://zenstudios.com/news/now-available-play-pinball-fx-vr/
+- date: 2026-11-23
+  record: films/the-rack
+  kind: credit
+  was: Screenplay credited to Rod Serling.
+  now: Screenplay by Stewart Stern, from Serling's teleplay.
+  source:
+    title: The Rack (AFI Catalog of Feature Films)
+    url: https://catalog.afi.com/Catalog/moviedetails/51964
+- date: 2026-11-23
+  record: films/incident-in-an-alley
+  kind: credit
+  was: Screenplay credited to Rod Serling.
+  now: Screenplay by Harry Medford and Orville H. Hampton, from Serling's teleplay.
+  source:
+    title: Incident in an Alley (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Incident_in_an_Alley
+- date: 2026-11-29
+  record: people/alan-baxter
+  kind: fact
+  was: Died May 8, 1976.
+  now: Died May 7, 1976.
+  source:
+    title: Alan Baxter (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Alan_Baxter_(actor)
+- date: 2026-11-29
+  record: people/andrea-evans
+  kind: fact
+  was: Born March 18, 1957.
+  now: Born June 18, 1957.
+  source:
+    title: Andrea Evans (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Andrea_Evans
+- date: 2026-11-29
+  record: people/ann-blyth
+  kind: fact
+  was: Born August 16, 1928.
+  now: Born August 16, 1927.
+  source:
+    title: Ann Blyth (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ann_Blyth
+- date: 2026-11-29
+  record: people/anthony-de-longis
+  kind: fact
+  was: Born May 16, 1950.
+  now: Born March 23, 1950.
+  source:
+    title: Anthony De Longis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Anthony_De_Longis
+- date: 2026-11-29
+  record: people/arnold-laven
+  kind: fact
+  was: Born February 23, 1922.
+  now: Born February 3, 1922.
+  source:
+    title: Arnold Laven (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arnold_Laven
+- date: 2026-11-29
+  record: people/arthur-batanides
+  kind: fact
+  was: Born October 14, 1923.
+  now: Born April 9, 1923.
+  source:
+    title: Arthur Batanides (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arthur_Batanides
+- date: 2026-11-29
+  record: people/arthur-malet
+  kind: fact
+  was: Died July 18, 2013.
+  now: Died May 18, 2013.
+  source:
+    title: Arthur Malet (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Arthur_Malet
+- date: 2026-11-29
+  record: people/barbara-nichols
+  kind: fact
+  was: Born December 30, 1928.
+  now: Born December 10, 1928.
+  source:
+    title: Barbara Nichols (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Barbara_Nichols
+- date: 2026-11-29
+  record: people/barbara-stock
+  kind: fact
+  was: Born February 26, 1956.
+  now: Born May 26, 1956.
+  source:
+    title: Barbara Stock (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Barbara_Stock
+- date: 2026-11-29
+  record: people/bethel-leslie
+  kind: fact
+  was: Died December 28, 1999.
+  now: Died November 28, 1999.
+  source:
+    title: Bethel Leslie (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bethel_Leslie
+- date: 2026-11-29
+  record: people/bruce-bilson
+  kind: fact
+  was: Died 2025.
+  now: Died January 16, 2026.
+  source:
+    title: Bruce Bilson (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bruce_Bilson
+- date: 2026-11-29
+  record: people/bruce-malmuth
+  kind: fact
+  was: Died June 28, 2005.
+  now: Died June 29, 2005.
+  source:
+    title: Bruce Malmuth (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Bruce_Malmuth
+- date: 2026-11-29
+  record: people/burt-metcalfe
+  kind: fact
+  was: Died August 19, 2022.
+  now: Died July 27, 2022.
+  source:
+    title: Burt Metcalfe (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Burt_Metcalfe
+- date: 2026-11-29
+  record: people/christopher-smith
+  kind: fact
+  was: Born 1970.
+  now: Born July 1, 1972.
+  source:
+    title: Christopher Smith (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Christopher_Smith_(director)
+- date: 2026-11-29
+  record: people/christopher-titus
+  kind: fact
+  was: Born September 5, 1964.
+  now: Born October 1, 1964.
+  source:
+    title: Christopher Titus (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Christopher_Titus
+- date: 2026-11-29
+  record: people/dane-clark
+  kind: fact
+  was: Born February 18, 1912.
+  now: Born February 26, 1912.
+  source:
+    title: Dane Clark (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Dane_Clark
+- date: 2026-11-29
+  record: people/daniel-haller
+  kind: fact
+  was: Born 1926.
+  now: Born September 14, 1929.
+  source:
+    title: Daniel Haller (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Daniel_Haller
+- date: 2026-11-29
+  record: people/danny-nucci
+  kind: fact
+  was: Born February 15, 1968.
+  now: Born September 15, 1968.
+  source:
+    title: Danny Nucci (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Danny_Nucci
+- date: 2026-11-29
+  record: people/daryl-duke
+  kind: fact
+  was: Died November 21, 2006.
+  now: Died October 21, 2006.
+  source:
+    title: Daryl Duke (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Daryl_Duke
+- date: 2026-11-29
+  record: people/david-birney
+  kind: fact
+  was: Died April 29, 2022.
+  now: Died April 27, 2022.
+  source:
+    title: David Birney (Wikipedia)
+    url: https://en.wikipedia.org/wiki/David_Birney
+- date: 2026-11-29
+  record: people/david-lowell-rich
+  kind: fact
+  was: Died November 7, 2001.
+  now: Died October 21, 2001.
+  source:
+    title: David Lowell Rich (Wikipedia)
+    url: https://en.wikipedia.org/wiki/David_Lowell_Rich
+- date: 2026-11-29
+  record: people/david-lynch
+  kind: fact
+  was: Died January 15, 2025.
+  now: Died January 16, 2025.
+  source:
+    title: David Lynch (Wikipedia)
+    url: https://en.wikipedia.org/wiki/David_Lynch
+- date: 2026-11-29
+  record: people/diana-lynn
+  kind: fact
+  was: Born October 7, 1926.
+  now: Born July 5, 1926.
+  source:
+    title: Diana Lynn (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Diana_Lynn
+- date: 2026-11-29
+  record: people/don-stark
+  kind: fact
+  was: Born December 15, 1954.
+  now: Born July 5, 1954.
+  source:
+    title: Don Stark (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Don_Stark
+- date: 2026-11-29
+  record: people/e-j-andre
+  kind: fact
+  was: Born June 16, 1908.
+  now: Born August 14, 1908.
+  source:
+    title: E. J. André (Wikipedia)
+    url: https://en.wikipedia.org/wiki/E._J._André
+- date: 2026-11-29
+  record: people/edson-stroll
+  kind: fact
+  was: Born March 6, 1929.
+  now: Born January 6, 1929.
+  source:
+    title: Edson Stroll (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Edson_Stroll
+- date: 2026-11-29
+  record: people/edward-faulkner
+  kind: fact
+  was: Born February 9, 1932.
+  now: Born February 29, 1932.
+  source:
+    title: Edward Faulkner (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Edward_Faulkner
+- date: 2026-11-29
+  record: people/eric-christmas
+  kind: fact
+  was: Died July 14, 2000.
+  now: Died July 22, 2000.
+  source:
+    title: Eric Christmas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Eric_Christmas
+- date: 2026-11-29
+  record: people/eric-till
+  kind: fact
+  was: Born September 24, 1929.
+  now: Born November 24, 1929.
+  source:
+    title: Eric Till (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Eric_Till
+- date: 2026-11-29
+  record: people/eugene-clark
+  kind: fact
+  was: Born 1955.
+  now: Born December 3, 1951.
+  source:
+    title: Eugene Clark (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Eugene_Clark_(actor)
+- date: 2026-11-29
+  record: people/fernando-lamas
+  kind: fact
+  was: Born January 9, 1916.
+  now: Born January 9, 1915.
+  source:
+    title: Fernando Lamas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Fernando_Lamas
+- date: 2026-11-29
+  record: people/gerrit-graham
+  kind: fact
+  was: Born November 27, 1949.
+  now: Born November 27, 1948.
+  source:
+    title: Gerrit Graham (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Gerrit_Graham
+- date: 2026-11-29
+  record: people/hope-summers
+  kind: fact
+  was: Died July 22, 1979.
+  now: Died June 22, 1979.
+  source:
+    title: Hope Summers (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Hope_Summers
+- date: 2026-11-29
+  record: people/jacqueline-scott
+  kind: fact
+  was: Born November 25, 1931.
+  now: Born June 25, 1931.
+  source:
+    title: Jacqueline Scott (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jacqueline_Scott
+- date: 2026-11-29
+  record: people/james-sikking
+  kind: fact
+  was: Died April 13, 2024.
+  now: Died July 13, 2024.
+  source:
+    title: James Sikking (Wikipedia)
+    url: https://en.wikipedia.org/wiki/James_B._Sikking
+- date: 2026-11-29
+  record: people/jared-martin
+  kind: fact
+  was: Died May 27, 2017.
+  now: Died May 24, 2017.
+  source:
+    title: Jared Martin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jared_Martin
+- date: 2026-11-29
+  record: people/jean-carson
+  kind: fact
+  was: Born December 28, 1923.
+  now: Born February 28, 1923.
+  source:
+    title: Jean Carson (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jean_Carson
+- date: 2026-11-29
+  record: people/jeff-yagher
+  kind: fact
+  was: Born January 18, 1962.
+  now: Born January 18, 1961.
+  source:
+    title: Jeff Yagher (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jeff_Yagher
+- date: 2026-11-29
+  record: people/jennifer-dale
+  kind: fact
+  was: Born 1955.
+  now: Born January 16, 1956.
+  source:
+    title: Jennifer Dale (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jennifer_Dale
+- date: 2026-11-29
+  record: people/jennifer-rubin
+  kind: fact
+  was: Born May 3, 1962.
+  now: Born April 3, 1962.
+  source:
+    title: Jennifer Rubin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jennifer_Rubin_(actress)
+- date: 2026-11-29
+  record: people/jesslyn-fax
+  kind: fact
+  was: Born December 4, 1893.
+  now: Born January 4, 1893.
+  source:
+    title: Jesslyn Fax (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jesslyn_Fax
+- date: 2026-11-29
+  record: people/john-meredyth-lucas
+  kind: fact
+  was: Born April 19, 1919.
+  now: Born May 1, 1919.
+  source:
+    title: John Meredyth Lucas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/John_Meredyth_Lucas
+- date: 2026-11-29
+  record: people/john-meredyth-lucas
+  kind: fact
+  was: Died February 19, 2002.
+  now: Died October 19, 2002.
+  source:
+    title: John Meredyth Lucas (Wikipedia)
+    url: https://en.wikipedia.org/wiki/John_Meredyth_Lucas
+- date: 2026-11-29
+  record: people/jon-lormer
+  kind: fact
+  was: Born May 3, 1906.
+  now: Born May 7, 1906.
+  source:
+    title: Jon Lormer (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Jon_Lormer
+- date: 2026-11-29
+  record: people/joseph-m-newman
+  kind: fact
+  was: Born August 7, 1909.
+  now: Born August 17, 1909.
+  source:
+    title: Joseph M. Newman (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Joseph_M._Newman
+- date: 2026-11-29
+  record: people/joseph-ruskin
+  kind: fact
+  was: Died May 28, 2013.
+  now: Died December 28, 2013.
+  source:
+    title: Joseph Ruskin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Joseph_Ruskin
+- date: 2026-11-29
+  record: people/kenneth-mars
+  kind: fact
+  was: Born April 14, 1935.
+  now: Born April 4, 1935.
+  source:
+    title: Kenneth Mars (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kenneth_Mars
+- date: 2026-11-29
+  record: people/kim-hamilton
+  kind: fact
+  was: Born May 18, 1932.
+  now: Born September 12, 1932.
+  source:
+    title: Kim Hamilton (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kim_Hamilton
+- date: 2026-11-29
+  record: people/kim-hamilton
+  kind: fact
+  was: Died June 16, 2013.
+  now: Died September 16, 2013.
+  source:
+    title: Kim Hamilton (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Kim_Hamilton
+- date: 2026-11-29
+  record: people/lonny-chapman
+  kind: fact
+  was: Died October 12, 2012.
+  now: Died October 12, 2007.
+  source:
+    title: Lonny Chapman (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Lonny_Chapman
+- date: 2026-11-29
+  record: people/malcolm-atterbury
+  kind: fact
+  was: Died August 23, 1992.
+  now: Died August 16, 1992.
+  source:
+    title: Malcolm Atterbury (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Malcolm_Atterbury
+- date: 2026-11-29
+  record: people/martin-kosleck
+  kind: fact
+  was: Died January 16, 1994.
+  now: Died January 15, 1994.
+  source:
+    title: Martin Kosleck (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Martin_Kosleck
+- date: 2026-11-29
+  record: people/martin-kove
+  kind: fact
+  was: Born March 6, 1946.
+  now: Born March 6, 1947.
+  source:
+    title: Martin Kove (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Martin_Kove
+- date: 2026-11-29
+  record: people/martin-pasko
+  kind: fact
+  was: Died June 10, 2020.
+  now: Died May 10, 2020.
+  source:
+    title: Martin Pasko (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Martin_Pasko
+- date: 2026-11-29
+  record: people/michael-dunn
+  kind: fact
+  was: Died August 29, 1973.
+  now: Died August 30, 1973.
+  source:
+    title: Michael Dunn (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Michael_Dunn_(actor)
+- date: 2026-11-29
+  record: people/michael-kahn
+  kind: fact
+  was: Born 1935.
+  now: Born December 8, 1930.
+  source:
+    title: Michael Kahn (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Michael_Kahn_(film_editor)
+- date: 2026-11-29
+  record: people/nan-martin
+  kind: fact
+  was: Born August 15, 1927.
+  now: Born July 15, 1927.
+  source:
+    title: Nan Martin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nan_Martin
+- date: 2026-11-29
+  record: people/natalie-trundy
+  kind: fact
+  was: Died November 5, 2019.
+  now: Died December 5, 2019.
+  source:
+    title: Natalie Trundy (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Natalie_Trundy
+- date: 2026-11-29
+  record: people/nora-marlowe
+  kind: fact
+  was: Born August 13, 1915.
+  now: Born September 5, 1915.
+  source:
+    title: Nora Marlowe (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Nora_Marlowe
+- date: 2026-11-29
+  record: people/norman-z-mcleod
+  kind: fact
+  was: Died January 26, 1964.
+  now: Died January 27, 1964.
+  source:
+    title: Norman Z. McLeod (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Norman_Z._McLeod
+- date: 2026-11-29
+  record: people/parke-godwin
+  kind: fact
+  was: Died July 19, 2013.
+  now: Died June 19, 2013.
+  source:
+    title: Parke Godwin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Parke_Godwin
+- date: 2026-11-29
+  record: people/patricia-breslin
+  kind: fact
+  was: Born March 25, 1931.
+  now: Born March 17, 1926.
+  source:
+    title: Patricia Breslin (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Patricia_Breslin
+- date: 2026-11-29
+  record: people/paul-comi
+  kind: fact
+  was: Born February 23, 1932.
+  now: Born February 11, 1932.
+  source:
+    title: Paul Comi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Paul_Comi
+- date: 2026-11-29
+  record: people/paul-comi
+  kind: fact
+  was: Died November 26, 2016.
+  now: Died August 26, 2016.
+  source:
+    title: Paul Comi (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Paul_Comi
+- date: 2026-11-29
+  record: people/paul-f-tompkins
+  kind: fact
+  was: Born August 12, 1968.
+  now: Born September 12, 1968.
+  source:
+    title: Paul F. Tompkins (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Paul_F._Tompkins
+- date: 2026-11-29
+  record: people/peggy-webber
+  kind: fact
+  was: Died 2023.
+  now: Died August 15, 2026.
+  source:
+    title: Peggy Webber (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Peggy_Webber
+- date: 2026-11-29
+  record: people/phyllis-eisenstein
+  kind: fact
+  was: Died December 8, 2020.
+  now: Died December 7, 2020.
+  source:
+    title: Phyllis Eisenstein (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Phyllis_Eisenstein
+- date: 2026-11-29
+  record: people/richard-biggs
+  kind: fact
+  was: Born November 18, 1960.
+  now: Born March 18, 1960.
+  source:
+    title: Richard Biggs (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Richard_Biggs
+- date: 2026-11-29
+  record: people/robert-gist
+  kind: fact
+  was: Born January 3, 1917.
+  now: Born October 1, 1917.
+  source:
+    title: Robert Gist (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Robert_Gist
+- date: 2026-11-29
+  record: people/robert-gist
+  kind: fact
+  was: Died April 21, 1998.
+  now: Died May 21, 1998.
+  source:
+    title: Robert Gist (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Robert_Gist
+- date: 2026-11-29
+  record: people/robert-sorrells
+  kind: fact
+  was: Born June 26, 1930.
+  now: Born June 29, 1930.
+  source:
+    title: Robert Sorrells (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Robert_Sorrells
+- date: 2026-11-29
+  record: people/ron-soble
+  kind: fact
+  was: Died May 3, 2002.
+  now: Died May 2, 2002.
+  source:
+    title: Ron Soble (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ron_Soble
+- date: 2026-11-29
+  record: people/rudy-larriva
+  kind: fact
+  was: Born 1915.
+  now: Born February 12, 1916.
+  source:
+    title: Rudy Larriva (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Rudy_Larriva
+- date: 2026-11-29
+  record: people/russell-thorson
+  kind: fact
+  was: Born October 10, 1906.
+  now: Born October 14, 1906.
+  source:
+    title: Russell Thorson (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Russell_Thorson
+- date: 2026-11-29
+  record: people/ryszard-bugajski
+  kind: fact
+  was: Born April 7, 1943.
+  now: Born April 27, 1943.
+  source:
+    title: Ryszard Bugajski (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ryszard_Bugajski
+- date: 2026-11-29
+  record: people/ryszard-bugajski
+  kind: fact
+  was: Died April 7, 2019.
+  now: Died June 7, 2019.
+  source:
+    title: Ryszard Bugajski (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Ryszard_Bugajski
+- date: 2026-11-29
+  record: people/scott-coffey
+  kind: fact
+  was: Born May 1, 1967.
+  now: Born May 1, 1964.
+  source:
+    title: Scott Coffey (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Scott_Coffey
+- date: 2026-11-29
+  record: people/season-hubley
+  kind: fact
+  was: Born May 14, 1951.
+  now: Born March 14, 1951.
+  source:
+    title: Season Hubley (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Season_Hubley
+- date: 2026-11-29
+  record: people/shani-wallis
+  kind: fact
+  was: Born April 5, 1933.
+  now: Born April 14, 1933.
+  source:
+    title: Shani Wallis (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Shani_Wallis
+- date: 2026-11-29
+  record: people/sterling-holloway
+  kind: fact
+  was: Born January 4, 1905.
+  now: Born January 14, 1905.
+  source:
+    title: Sterling Holloway (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Sterling_Holloway
+- date: 2026-11-29
+  record: people/terry-chen
+  kind: fact
+  was: Born July 3, 1975.
+  now: Born February 3, 1975.
+  source:
+    title: Terry Chen (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Terry_Chen
+- date: 2026-11-29
+  record: people/vera-miles
+  kind: fact
+  was: Born August 23, 1929.
+  now: Born August 23, 1930.
+  source:
+    title: Vera Miles (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Mirror_Image_(The_Twilight_Zone)
+- date: 2026-11-29
+  record: people/vladimir-sokoloff
+  kind: fact
+  was: Died February 14, 1962.
+  now: Died February 15, 1962.
+  source:
+    title: Vladimir Sokoloff (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Vladimir_Sokoloff
+- date: 2026-11-29
+  record: people/walter-burke
+  kind: fact
+  was: Born August 25, 1909.
+  now: Born August 25, 1908.
+  source:
+    title: Walter Burke (Wikipedia)
+    url: https://en.wikipedia.org/wiki/Walter_Burke
+- date: 2026-11-29
+  record: people/william-allen-young
+  kind: fact
+  was: Born 1953.
+  now: Born January 24, 1954.
+  source:
+    title: William Allen Young (Wikipedia)
+    url: https://en.wikipedia.org/wiki/William_Allen_Young

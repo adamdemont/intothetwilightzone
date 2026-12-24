@@ -1,5 +1,5 @@
 name: Terry Becker
-born: '1930-08-05'
+born: '1921-08-05'
 died: '2014-12-30'
 roles:
 - actor
@@ -15,7 +15,7 @@ ids:
 born_place: "New York City"
 died_place: "Los Angeles, California"
 bio: >-
-  Terry Becker, born Solomon Becker in New York City, was an actor who became a television director and
+  Terry Becker, born Solomon Becker in New York City in 1921, was an actor who became a television director and
   producer. On The Twilight Zone he played Jagger in Rod Serling's "I Am the Night—Color Me Black", directed
   by Abner Biberman and aired on 27 March 1964: in a small town, a man convicted of killing a bigot is to be
   hanged at dawn, but on the day of the execution the sun fails to rise, and darkness lingers while the
@@ -27,6 +27,8 @@ bio: >-
   O'Connor-Becker Productions with Carroll O'Connor, a partnership that lasted until 1983. He died in Los
   Angeles on 30 December 2014.
 timeline:
+- date: "1921-08-05"
+  text: "Born Solomon Becker in New York City"
 - date: "1964-03-27"
   text: "Plays Jagger in \"I Am the Night—Color Me Black\" (The Twilight Zone)"
 - date: "1965"
@@ -40,6 +42,10 @@ timeline:
 - date: "2014-12-30"
   text: "Dies in Los Angeles"
 sources:
+- title: "Terry Becker, Actor on Voyage to the Bottom of the Sea, Dies at 93"
+  url: https://www.hollywoodreporter.com/tv/tv-news/terry-becker-dead-voyage-bottom-762279/
+  publisher: The Hollywood Reporter
+  note: Gives his age at death as 93, which fits a 1921 birth. Read 2026-12-24.
 - title: Terry Becker - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_Becker
 - title: I Am the Night—Color Me Black (The Twilight Zone) - Wikipedia
@@ -49,9 +55,9 @@ sources:
 - title: "Wikidata: Terry Becker"
   url: https://www.wikidata.org/wiki/Q3518884
   publisher: Wikidata
-  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
+  note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-12-11'
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

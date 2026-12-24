@@ -3,6 +3,22 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — How we source, and a public corrections log
+
+Visitors can now:
+- Read [How we source](/policy/) (the page called "Sources and policy" before): how a record is made, what counts as a source
+  and in what order, how connections are graded, what is hosted and what is only linked, and where rights holders write.
+- See every correction we can document on [Corrections](/corrections/): what the page said, what it says now and the source that
+  settled it. It opens with 101 entries and can be filtered by subject and kind. A corrected page carries the same note above
+  its sources' date.
+- Read seven new corrections: birthplaces for Glen Morgan (Syracuse, New York) and Jack Laird (Monrovia, California); birth dates
+  for Tod Andrews and Terry Becker; Gary Cole's part in "Her Pilgrim Soul" (Daniel Gaddis); David Carradine's in "The Phantom
+  Farmhouse" (Gideon); and the spelling Carolyn Kearney in The Time Element.
+
+Known not to work yet:
+- Corrections whose old wording was not kept are not in the log.
+- 128 records still rest only on this site's own research spreadsheets; their source line says so.
+
 ## 2026-12-24 — Safer pages, and a tidier Menu button on phones
 
 Visitors can now:

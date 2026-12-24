@@ -21,7 +21,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | 5 Build | Mostly | 7,136 records published. Thin people pages are the main gap (D1). |
 | 6 Connect and polish | Mostly | 7,981 HTML files, 0 broken internal links, 0 duplicate titles. |
 | 7 Harden | **No** | T1, T2; the account setup checks have not come back. |
-| 8 Ready for people | **No** | No "How we source" page and no public corrections log (T3). |
+| 8 Ready for people | **No** | The exit checks at the end of this file. |
 | 9 Launch and rounds | Live since 2026-11-28 | Rounds continue under this plan. |
 
 ### What the numbers say
@@ -68,7 +68,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | Legacy | Everything it inspired | [discover](plans/research-discover.md) | Complete | About 200 links are fan-noted, labelled so |
 | Trust and members | Accounts, lists, votes | [accounts](plans/fan-accounts.md), [votes](plans/fan-votes.md) | Complete | |
 | | Community and Contribute | none | Two pages, one job | Module T4 below |
-| | How we source, corrections | none | Missing | Module T3 below |
+| | How we source, corrections | T3 below | Complete | |
 | | Room and protection | none | Gaps | Modules T1, T2 below |
 
 ## Next, in this order (agreed 2026-12-24)
@@ -77,12 +77,12 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 |---|---|---|---|
 | 1 | **T1 Room to grow** | Built 2026-12-24 | Done |
 | 2 | **T2 Security headers** | First of two pull requests built 2026-12-24; enforcing comes next | In progress |
-| 3 | **T3 How we source, and corrections** | The page a rights holder would read first. | 1 pull request |
+| 3 | **T3 How we source, and corrections** | The page a rights holder would read first. | Built 2026-12-24 |
 | 4 | **T4 One Community page** | Approved 2026-12-10; ten empty forums look abandoned. | 1 pull request |
 | 5 | **D1 People in depth** | The biggest content gap. | Batches of about 40 people |
 | 6 | **P1 Play, second pass** | The thinnest group: 23 of 45 games have one source. | 2 pull requests |
 
-Fitted in alongside: the "Not filmed" list for Night Gallery, splitting the three heavy pages, and one spelling style throughout.
+Fitted in alongside: a published source for each of the 128 records that rest only on Adam's spreadsheets, the "Not filmed" list for Night Gallery, splitting the three heavy pages, the gap before Favorite while vote counts load, and one spelling style throughout.
 
 ## Expert teams
 
@@ -160,7 +160,8 @@ and checks. None writes to the live database, and any later step that would stop
 - **Records:** `data/corrections.yaml`. `date` (required, day), `record` (required, an existing collection/id), `was` (required,
   one line), `now` (required, one line), `source` (required, title and link), `reported_by` (optional, display name, only with
   consent), `kind` (required: fact, credit, link, rights). Unique by record, date and `now`. Checked by `check:data`.
-- **Starts with** the corrections already written in releases.md (for example Van Johnson and David Carradine, 2026-12-12).
+- **Starts with** 101 entries: 85 birth and death dates from November 29, whose old values the source notes kept; nine from
+  releases.md with a known old wording; and seven from the December 11 workbook. Corrections whose old wording is lost are not listed.
 - **Views:** page and record line. **States:** empty filter says so. **Access:** public; written by pull request.
 - **Tests:** 1. A visitor asks "says who?" about an air date and reaches its source in two steps. 2. A studio reader finds the
   rights contact from the footer in one. 3. A fan's accepted correction appears with no name when consent is absent.
@@ -241,7 +242,7 @@ The site is ready to show to the Rod Serling Memorial Foundation and, later, CBS
 
 - [x] File count under 15,000 and guarded by a check (T1).
 - [ ] Both headers live, sign-in and players tested under them (T2).
-- [ ] How we source and Corrections are public (T3).
+- [x] How we source and Corrections are public (T3).
 - [ ] Every tier A person is finished (D1).
-- [ ] No published fact rests only on Adam's spreadsheets (139 records do today): confirmed elsewhere or labelled "unverified".
+- [ ] No published fact rests only on Adam's spreadsheets (128 records do today): confirmed elsewhere or labelled "unverified".
 - [ ] Every row in log.md, "Waiting on Adam", marked **before outreach** is done.

@@ -1,0 +1,68 @@
+---
+// The public corrections log (data/corrections.yaml; docs/plan.md, T3).
+import Base from '../layouts/Base.astro';
+import { allCorrections, CORRECTION_KINDS } from '../lib/corrections';
+import { formatDate } from '../lib/data';
+const items = await allCorrections();
+const days = [...new Set(items.map((c) => c.date))];
+const groups = [...new Set(items.map((c) => c.group))].sort();
+const kinds = Object.entries(CORRECTION_KINDS).filter(([k]) => items.some((c) => c.kind === k));
+---
+<Base title="Corrections" description="Every mistake corrected on IntoTheTwilightZone.com: what a page said, what it says now, and the source that settled it.">
+  <h1>Corrections</h1>
+  <p class="lead">When a page here turns out to be wrong, we fix it and say so. Each entry shows what the page said, what it says now, and the source that settled it.</p>
+  <p>Entries stay for good, and each corrected page carries its own note. The log opened on December 24, 2026, with the {items.filter((c) => c.date < '2026-12-24').length} earlier corrections whose old wording we still had. Spelling and layout fixes are not listed. Found a mistake? <a href="/contribute/suggest/">Suggest a change</a>, and see <a href="/policy/">how we source</a>.</p>
+  <form class="lib-filters" id="fix-filters" data-pagefind-ignore data-no-submit>
+    <label>About <select id="fix-group"><option value="">Anything</option>{groups.map((g) => <option>{g}</option>)}</select></label>
+    <label>Kind <select id="fix-kind"><option value="">Any</option>{kinds.map(([k, l]) => <option value={k}>{l}</option>)}</select></label>
+    <label>Search <input id="fix-q" type="search" placeholder="Name or title" /></label>
+    <span id="fix-count" class="small muted" role="status"></span>
+  </form>
+  {days.map((day) => (
+    <section class="fix-day">
+      <h2>{formatDate(day)}</h2>
+      <ul class="plain fixes">
+        {items.filter((c) => c.date === day).map((c) => (
+          <li data-group={c.group} data-kind={c.kind}>
+            <p class="fix-title">{c.url ? <a href={c.url}>{c.title}</a> : c.title} <span class="tag">{CORRECTION_KINDS[c.kind]}</span></p>
+            <dl>
+              <dt>Before</dt><dd class="muted">{c.was}</dd>
+              <dt>Now</dt><dd>{c.now}</dd>
+              <dt>Source</dt><dd><a href={c.source.url} rel="noopener">{c.source.title}</a>{c.reported_by && <> · Reported by {c.reported_by}</>}</dd>
+            </dl>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  <p id="fix-none" class="notice" hidden>No corrections match. <button type="button" class="btn" id="fix-clear">Clear the filters</button></p>
+</Base>
+<script>
+  const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const form = el<HTMLFormElement>('fix-filters');
+  const group = el<HTMLSelectElement>('fix-group');
+  const kind = el<HTMLSelectElement>('fix-kind');
+  const q = el<HTMLInputElement>('fix-q');
+  const rows = [...document.querySelectorAll<HTMLLIElement>('.fixes > li')];
+  const apply = () => {
+    const text = q.value.trim().toLowerCase();
+    let shown = 0;
+    for (const r of rows) {
+      r.hidden = !((!group.value || r.dataset.group === group.value) && (!kind.value || r.dataset.kind === kind.value) && (!text || r.textContent!.toLowerCase().includes(text)));
+      if (!r.hidden) shown++;
+    }
+    for (const day of document.querySelectorAll<HTMLElement>('.fix-day')) day.hidden = !day.querySelector('li:not([hidden])');
+    el('fix-none').hidden = shown > 0;
+    el('fix-count').textContent = `${shown} of ${rows.length}`;
+  };
+  form.addEventListener('input', apply);
+  el('fix-clear').addEventListener('click', () => { form.reset(); apply(); group.focus(); });
+  apply();
+</script>
+<style>
+  .fixes > li { padding: var(--space-3) 0; border-bottom: 1px solid var(--line); }
+  .fix-title { margin: 0 0 var(--space-1); font-weight: 600; }
+  .fixes dl { display: grid; grid-template-columns: 5rem 1fr; gap: 2px var(--space-3); margin: 0; font-size: var(--step--1); }
+  .fixes dt { color: var(--muted); }
+  .fixes dd { margin: 0; overflow-wrap: anywhere; }
+</style>
