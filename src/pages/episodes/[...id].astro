@@ -75,6 +75,8 @@ const moreWith: [string, string][] = [...d.cast.map((n) => [n, 'Cast'] as [strin
 const cameFrom = [
   ...drawsOn.map(({ c, work }) => ({ title: work?.title ?? c.data.to, url: work?.url, label: `${(CONNECTION_VERBS[c.data.kind] ?? CONNECTION_LABELS[c.data.kind]).toLowerCase()}${work ? ` · ${work.kind.toLowerCase()}` : ''}`, confidence: c.data.confidence, vote: c.id })),
 ];
+// Sourced facts under three headings (round 7).
+const FACTS = [['Behind the scenes', d.trivia.filter((t) => t.about === 'making')], ['How it was received', d.trivia.filter((t) => t.about === 'reception')], ['Did you know', d.trivia.filter((t) => !t.about)]] as const;
 const jsonld = {
   '@context': 'https://schema.org',
   '@type': 'TVEpisode',
@@ -102,6 +104,9 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
   {d.aka.length > 0 && <p class="muted">Also known as {d.aka.join(', ')}</p>}
   <div hidden data-pagefind-ignore><span data-pagefind-filter="Series">{d.series} series</span>{d.air_date && <span data-pagefind-filter="Decade">{d.air_date.slice(0, 3)}0s</span>}{[...d.writers, ...d.source_authors].map((n) => <span data-pagefind-filter="Writer">{n}</span>)}{themes.map((t) => <span data-pagefind-filter="Theme">{THEME.get(t)!.label}</span>)}</div>
   <EpisodeActions id={e.id} />
+
+  {/* Round 7: the story comes before the credits. */}
+  <section class="ep-story"><h2>The story</h2>{d.synopsis ? <p class="lead">{d.synopsis}</p> : <p class="notice">A synopsis for this episode has not been written yet.</p>}</section>
 
   <dl class="facts">
     {d.air_date && <><dt>First aired</dt><dd>{formatDate(d.air_date)}</dd></>}
@@ -134,23 +139,18 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
   </dl>
   <nav class="page-tabs" aria-label="On this page" data-pagefind-ignore data-auto-contents><ul></ul></nav>
 
-  {d.synopsis ? (
-    <section><h2>Synopsis</h2><p>{d.synopsis}</p></section>
-  ) : (
-    <p class="notice">A synopsis for this episode has not been written yet.</p>
-  )}
   <EpisodeExtras e={e} />
 
-  {d.trivia.length > 0 && (
+  {FACTS.map(([h, list]) => list.length > 0 && (
     <section>
-      <h2>Did you know</h2>
+      <h2>{h}</h2>
       <ul>
-        {d.trivia.map((t) => (
-          <li>{t.text} <span class="small muted">({t.sources.map((src, i) => <>{i > 0 && ', '}{src.url ? <a href={src.url} rel="noopener">{src.title}</a> : src.title}</>)})</span></li>
+        {list.map((t) => (
+          <li>{t.text} <span class="small muted">({t.sources.map((src, i) => <>{i > 0 && ', '}{src.url ? <a href={src.url} rel="noopener">{src.title}</a> : src.author ? `${src.author}, ${src.title}` : src.title}</>)})</span></li>
         ))}
       </ul>
     </section>
-  )}
+  ))}
 
   <MoreToExplore self={`/episodes/${e.id}/`} people={moreWith} themes={themes} cameFrom={cameFrom} after={{ n: legacy.length + radio.length + onStage.length, href: '#legacy' }} />
 

@@ -33,6 +33,26 @@ themes:
 - holocaust
 - justice
 - memory
+trivia:
+- text: "Serling wrote it as a statement on the Holocaust while Adolf Eichmann was on trial in Jerusalem."
+  about: making
+  sources:
+  - title: "Gordon Sander, Serling, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Deaths-Head_Revisited"
+- text: "The camp is a frontier fort, built at a cost of about $200,000 for a western pilot that never sold. It needed little change."
+  about: making
+  sources:
+  - title: "Buck Houghton, interviewed by Marc Scott Zicree, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Deaths-Head_Revisited"
+- text: "Don Medford was known for action. The producer, Buck Houghton, chose him for his shocks and for the way he let a scene of feeling run its course."
+  about: making
+  sources:
+  - title: "Buck Houghton, interviewed by Marc Scott Zicree, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Deaths-Head_Revisited"
+- text: "The title plays on Evelyn Waugh's novel Brideshead Revisited."
+  sources:
+  - title: "Deaths-Head Revisited (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Deaths-Head_Revisited"
 ids:
   wikidata: Q2770678
   imdb: tt0734563

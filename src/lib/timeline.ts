@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import { allEpisodes, episodeNumber, personUrl } from './data';
 import { filmHref } from './television';
 
-export interface Item { date: string; year: number; label: string; url?: string; kind: string; detail?: string }
+export interface Item { date: string; year: number; label: string; url?: string; kind: string; detail?: string; core?: boolean }
 const MONTHS: Record<string, string> = { jan: '01', feb: '02', mar: '03', apr: '04', may: '05', jun: '06', jul: '07', aug: '08', sep: '09', oct: '10', nov: '11', dec: '12' };
 
 /** Turn ISO dates, years, and loose text like "Apr 1981" or "February-April 1961" into a sortable YYYY[-MM[-DD]]. */
@@ -18,10 +18,10 @@ function parseDate(raw: unknown): string | undefined {
   const month = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?/i.exec(s);
   return month ? `${year[1]}-${MONTHS[month[1].toLowerCase()]}` : year[1];
 }
-function add(items: Item[], raw: unknown, kind: string, label: string, url?: string, detail?: string) {
+function add(items: Item[], raw: unknown, kind: string, label: string, url?: string, detail?: string, core?: boolean) {
   const date = parseDate(raw);
   if (!date) return;
-  items.push({ date, year: Number(date.slice(0, 4)), kind, label, url, detail });
+  items.push({ date, year: Number(date.slice(0, 4)), kind, label, url, detail, core });
 }
 async function safe<T extends string>(name: T) {
   try { return await getCollection(name as any); } catch { return []; }
@@ -54,7 +54,7 @@ export async function timelineItems(): Promise<Item[]> {
   }
   for (const f of (await safe('films')) as any[]) {
     const label = f.data.parent_series ? `${f.data.title} (${f.data.parent_series})` : f.data.title;
-    add(items, f.data.release_date, f.data.kind === 'film' ? 'Film' : 'Screen', label, filmHref(f.id), f.data.kind.replace(/-/g, ' '));
+    add(items, f.data.release_date, f.data.kind === 'film' ? 'Film' : 'Screen', label, filmHref(f.id), f.data.kind.replace(/-/g, ' '), /twilight zone/i.test(label) || f.data.writers.includes('Rod Serling') || f.data.cast.includes('Rod Serling'));
     for (const h of f.data.history ?? []) add(items, h.date, 'History', h.title, filmHref(f.id), f.data.title);
     for (const r of f.data.releases ?? []) add(items, r.date, 'Home media', r.title, filmHref(f.id), [r.format, r.publisher, r.region].filter(Boolean).join(', '));
   }
@@ -89,7 +89,8 @@ export async function timelineItems(): Promise<Item[]> {
 /** The page an entry's year belongs to: "1960s", or "before-1900" for everything earlier. */
 export const decadeSlug = (year: number) => (year < 1900 ? 'before-1900' : `${Math.floor(year / 10) * 10}s`);
 export const decadeLabel = (slug: string) => (slug === 'before-1900' ? 'Before 1900' : `The ${slug}`);
-/** Kinds shown on the /timeline/ overview: the franchise's own milestones. */
+/** Kinds shown on the /timeline/ overview: the franchise's own milestones. A film counts only when it is the franchise's or
+ *  Serling's own (`core`); the films it inspired are on the decade pages (round 7). */
 export const MILESTONE_KINDS = new Set(['Series', 'History', 'Film', 'Around the world']);
 export const fmtDay = (d: string) => {
   const [, m, day] = d.split('-');

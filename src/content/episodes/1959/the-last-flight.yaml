@@ -37,6 +37,26 @@ themes:
 - redemption
 - time travel
 - war
+trivia:
+- text: "It was Richard Matheson's first script for the series. Serling had already adapted two of his stories."
+  about: making
+  sources:
+  - title: "The Last Flight (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Last_Flight_(The_Twilight_Zone)"
+- text: "Norton Air Force Base in San Bernardino, California, stands in for the American base in France."
+  about: making
+  sources:
+  - title: "Twilight Zone Museum, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Last_Flight_(The_Twilight_Zone)"
+- text: "The biplane is a real Nieuport 28 of 1918. Its owner, Frank Tallman, flew it."
+  about: making
+  sources:
+  - title: "The Last Flight (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Last_Flight_(The_Twilight_Zone)"
+- text: "Martin Grams has pointed out its likeness to \"One for the Book\", a radio play of 1948 from the series Quiet, Please."
+  sources:
+  - title: "Martin Grams, The Twilight Zone: Unlocking the Door to a Television Classic (2008), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Last_Flight_(The_Twilight_Zone)"
 ids:
   wikidata: Q2657502
   imdb: tt0734651

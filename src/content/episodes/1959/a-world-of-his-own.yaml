@@ -28,6 +28,16 @@ themes:
 - creativity
 - imagination
 - marriage
+trivia:
+- text: "Richard Matheson built it from his own story \"And Now I'm Waiting\", which is much darker. He turned it into a comedy when he offered it to the series."
+  about: making
+  sources:
+  - title: "Bradley, Stuve and Wiater, The Twilight and Other Zones (2009), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_World_of_His_Own"
+- text: "The first, darker story was not printed until April 1983, in The Twilight Zone Magazine."
+  sources:
+  - title: "Bradley, Stuve and Wiater, The Twilight and Other Zones (2009), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_World_of_His_Own"
 ids:
   wikidata: Q4660820
   imdb: tt0734553

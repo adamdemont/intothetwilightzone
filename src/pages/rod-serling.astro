@@ -1,6 +1,7 @@
 ---
 import { filmHref } from '../lib/television';
 import Base from '../layouts/Base.astro';
+import RecordHeader from '../components/RecordHeader.astro';
 import Sources from '../components/Sources.astro';
 import { getCollection, getEntry } from 'astro:content';
 import { formatDate } from '../lib/data';
@@ -34,7 +35,7 @@ const list = [
 ---
 <Base title="Rod Serling, 1924–1975: life and work" description="Rod Serling's life and work beyond The Twilight Zone: live television, films, Night Gallery, The Loner, radio, books, honors and places.">
   <p class="breadcrumb" data-pagefind-ignore><a href="/people/rod-serling/">Rod Serling credits</a></p>
-  <h1>Rod Serling, 1924–1975</h1>
+  <RecordHeader type="Creator, host and writer" title="Rod Serling, 1924–1975" recKey="people/rod-serling" />
   {rec?.data.bio && <p class="lead">{rec.data.bio}</p>}
   <p>Jump to: {list.map(([h]) => <><a href={`#${h.toLowerCase().replace(/[^a-z]+/g, '-')}`}>{h}</a> · </>)}<a href="/night-gallery/">Night Gallery</a> · <a href="#radio">Radio</a> · <a href="#books">Books</a> · <a href="#honors">Honors</a> · <a href="#places">Places</a></p>
 

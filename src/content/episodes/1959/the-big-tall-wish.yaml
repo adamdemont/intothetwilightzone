@@ -35,6 +35,27 @@ themes:
 - boxing
 - childhood
 - hope
+trivia:
+- text: "Jerry Goldsmith wrote the score."
+  about: making
+  sources:
+  - title: "The Big Tall Wish (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Big_Tall_Wish"
+- text: "The boxer Archie Moore was first cast in the lead."
+  about: making
+  sources:
+  - title: "The Big Tall Wish (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Big_Tall_Wish"
+- text: "Its leading actors are Black, which was rare on American television then. Serling said that television had been guilty of \"the sin of omission\"."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Big_Tall_Wish"
+- text: "The series received a Unity Award for its contribution to better race relations in 1961."
+  about: reception
+  sources:
+  - title: "The Big Tall Wish (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Big_Tall_Wish"
 ids:
   wikidata: Q2754699
   imdb: tt0734632

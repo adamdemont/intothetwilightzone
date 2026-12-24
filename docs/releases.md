@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — The story first: episode pages, round 7
+
+Visitors can now:
+- Read what an episode is about at the top of its page, before the credits.
+- Read, with sources, how an episode was made and how it was received. 55 episodes of the original series have new notes, from "Where
+  Is Everybody?" to "The Bewitchin' Pool"; notes already on other episodes are sorted under the same headings.
+- See Rod Serling's picture at the top of the page about his life, with fifteen in its gallery.
+- Find the guessing game, the marathon planner, what episodes inspired and the quiz from the home page.
+- Follow the franchise's own milestones on the Timeline without scrolling past unrelated films, which stay on the decade pages.
+- See every column of the View table on a laptop screen.
+
+Known not to work yet:
+- Most episode pages still lack notes on how they were made. They are being written a batch at a time.
+
 ## 2026-12-24 — Twenty-four more people of Night Gallery
 
 Visitors can now:

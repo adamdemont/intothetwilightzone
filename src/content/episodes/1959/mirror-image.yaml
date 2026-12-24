@@ -32,6 +32,16 @@ themes:
 - doppelganger
 - identity
 - sanity
+trivia:
+- text: "Serling said the idea came from an airport, where he saw a man from behind who wore his clothes and carried his suitcase. When the man turned, he was younger, and better looking."
+  about: making
+  sources:
+  - title: "Rod Serling, sales film for the Netherlands, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Mirror_Image_(The_Twilight_Zone)"
+- text: "It helped inspire Jordan Peele's film Us (2019)."
+  sources:
+  - title: "The Verge (2019), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Mirror_Image_(The_Twilight_Zone)"
 ids:
   wikidata: Q2658668
   imdb: tt0734590

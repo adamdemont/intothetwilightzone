@@ -1033,3 +1033,5 @@ th.n { white-space: nowrap; }
 .cite summary { cursor: pointer; padding: 10px 0; }
 .cite p { max-width: 70ch; overflow-wrap: anywhere; }
 @media print { .cite { display: none; } }
+/* Round 7: a table of eight or more columns gives up some padding so its last column isn't cut off at 1280 px. */
+@media (min-width: 901px) { table.gt:has(th:nth-child(8)) :is(th, td) { padding-inline: 7px; } }

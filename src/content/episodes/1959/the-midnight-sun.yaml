@@ -38,6 +38,26 @@ themes:
 - climate
 - human nature
 - survival
+trivia:
+- text: "The paintings melt because they were painted in wax on a hot plate."
+  about: making
+  sources:
+  - title: "Mark Kneece, Rod Serling's The Twilight Zone: The Midnight Sun (2009), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Midnight_Sun_(The_Twilight_Zone)"
+- text: "It was filmed in summer on a set with no air conditioning, and the director turned up the heat for some scenes."
+  about: making
+  sources:
+  - title: "Mark Kneece, Rod Serling's The Twilight Zone: The Midnight Sun (2009), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Midnight_Sun_(The_Twilight_Zone)"
+- text: "Serling's first script also had a policeman and a refrigerator repairman. Neither is in the finished episode."
+  about: making
+  sources:
+  - title: "Mark Kneece, Rod Serling's The Twilight Zone: The Midnight Sun (2009), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Midnight_Sun_(The_Twilight_Zone)"
+- text: "It aired on the day the United States first launched a Minuteman missile from an underground silo."
+  sources:
+  - title: "J. Hoberman, in Arlen Schumer, Visions from the Twilight Zone, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Midnight_Sun_(The_Twilight_Zone)"
 ids:
   wikidata: Q2724416
   imdb: tt0734660

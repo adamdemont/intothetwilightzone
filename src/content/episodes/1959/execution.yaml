@@ -38,6 +38,16 @@ themes:
 - time travel
 - violence
 - western
+trivia:
+- text: "Serling adapted it from a story by George Clayton Johnson."
+  about: making
+  sources:
+  - title: "Execution (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Execution_(The_Twilight_Zone)"
+- text: "Albert Salmi came back to lead another story of time travel, \"Of Late I Think of Cliffordville\"."
+  sources:
+  - title: "Execution (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Execution_(The_Twilight_Zone)"
 ids:
   wikidata: Q2635645
   imdb: tt0734567
