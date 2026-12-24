@@ -16,7 +16,8 @@
 // 8. A biography or description has no word split after its hyphen ("science- fiction"), which a wrapped line causes.
 // 9. Every part in an episode's cast_roles belongs to someone in its cast.
 // 10. A credited name has one spelling ("H.M. Wynant" and "H. M. Wynant" would make two people pages).
-// 11. Our own prose uses American spelling (quoted words, capitalized names and source titles keep theirs).
+// 11. Our own prose uses American spelling (quoted words, capitalized names and source titles keep theirs),
+//     and dates put the month first (October 2, 1959).
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -26,6 +27,7 @@ const content = path.join(root, 'src/content');
 const slugify = (t) => t.replace(/['’‘]/g, '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'untitled';
 
+const DAY_FIRST = /\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+(?:18|19|20)\d\d\b/;
 const BRITISH = /(?<![\w-])(?:(?:colour|favourite|honour|behaviour|neighbour|rumour|humour|harbour|labour|flavour)(?:s|ed|ing|ful|hood|hoods)?|theatres?|centre[sd]?|programmes?|grey|travell(?:ed|ing|ers?)|licence[sd]?|labelled|cancelled|cancelling|modelled|ageing|towards|afterwards|sceptic(?:al|s)?|(?:organ|recogn|real|critic|apolog|special|summar|author)is(?:e|es|ed|ing))(?![\w-])/;
 const outsideQuotes = (t) => t.replace(/"[^"]*"|“[^”]*”|(?<![\w])'[^']*'(?!\w)/g, '');
 
@@ -62,6 +64,8 @@ for (const [key, d] of records) {
   const split = ['people', 'characters'].includes(col) && `${d.bio ?? ''} ${d.description ?? ''}`.match(/\S*[A-Za-z]- (?!and\b|or\b|to\b)[A-Za-z]\S*/);
   const british = BRITISH.exec(outsideQuotes([d.summary, d.description, d.bio].filter((x) => typeof x === 'string').join('\n')));
   if (british) findings.push(`${key}: "${british[0]}" is not American spelling`);
+  const dayFirst = DAY_FIRST.exec(outsideQuotes([d.summary, d.description, d.bio].filter((x) => typeof x === 'string').join('\n')));
+  if (dayFirst) findings.push(`${key}: "${dayFirst[0]}" should be written month first, like October 2, 1959`);
   if (split) findings.push(`${key}: word split after its hyphen: "${split[0]}"`);
   if (col === 'episodes') for (const n of Object.keys(d.cast_roles ?? {})) if (!d.cast?.includes(n)) findings.push(`${key}: cast_roles names ${n}, who is not in the cast`);
 }

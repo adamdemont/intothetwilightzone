@@ -1,6 +1,6 @@
 ---
-interface Props { sources: { title: string; url?: string; author?: string; publisher?: string; note?: string }[]; verified?: string }
-const { sources, verified } = Astro.props;
+interface Props { sources: { title: string; url?: string; author?: string; publisher?: string; note?: string }[]; verified?: string; fromRecords?: boolean }
+const { sources, verified, fromRecords } = Astro.props;
 import { correctionUrl } from '../lib/fan/contribute';
 import { correctionsAt } from '../lib/corrections';
 import { formatDate } from '../lib/data';
@@ -10,7 +10,7 @@ const corrections = await correctionsAt(Astro.url.pathname);
 ---
 <section class="sources link-icons" data-pagefind-ignore>
   <h2>Sources</h2>
-  {sources.length === 0 ? <p class="muted">No sources recorded yet.</p> : (
+  {sources.length === 0 ? <p class="muted">{fromRecords ? 'This page brings together what the records listed above say. Each of them names its sources.' : 'No sources recorded yet.'}</p> : (
     <ul class="small">
       {sources.map((s) => (
         <li>{s.author && <>{s.author}, </>}{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.publisher && !s.title.includes(s.publisher) && <span class="muted"> ({s.publisher})</span>}{s.note && <span class="muted"> · {s.note}</span>}</li>
@@ -20,5 +20,5 @@ const corrections = await correctionsAt(Astro.url.pathname);
   {corrections.map((c) => (
     <p class="small"><strong>Corrected {formatDate(c.date)}.</strong> Before: {c.was} Now: {c.now} <a href={c.source.url} rel="noopener">{c.source.title}</a>. <a href="/corrections/">All corrections</a></p>
   ))}
-  <p class="small muted">{verified ? `Last verified ${verified}.` : 'Not yet verified.'} <a href={correctionUrl(pageUrl, pageTitle)} rel="noopener">Suggest a correction</a> or <a href="/contribute/">send us something new</a>.</p>
+  <p class="small muted">{verified ? `Last verified ${verified}.` : fromRecords ? '' : 'Not yet verified.'} <a href={correctionUrl(pageUrl, pageTitle)} rel="noopener">Suggest a correction</a> or <a href="/contribute/">send us something new</a>.</p>
 </section>

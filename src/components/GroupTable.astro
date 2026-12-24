@@ -16,7 +16,7 @@ const filters = t.cols.filter((c) => c.filter);
 const sorts = t.cols.filter((c) => c.sort);
 const n = t.rows.length.toLocaleString('en-US');
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const fmtDate = (s: string) => { const [y, m, d] = s.split('-'); return d ? `${+d} ${MONTHS[+m - 1]} ${y}` : m ? `${MONTHS[+m - 1]} ${y}` : y; };
+const fmtDate = (s: string) => { const [y, m, d] = s.split('-'); return d ? `${MONTHS[+m - 1]} ${+d}, ${y}` : m ? `${MONTHS[+m - 1]} ${y}` : y; };
 // The first rows, sorted as the visitor first sees them.
 const val = (r: (typeof t.rows)[number]) => (t.def.key === 't' ? r.s : String(r.o[t.def.key] ?? (t.def.dir > 0 ? '9999' : '')));
 const first = [...t.rows].sort((a, b) => (val(a) < val(b) ? -1 : val(a) > val(b) ? 1 : 0) * t.def.dir || a.s.localeCompare(b.s)).slice(0, FIRST);
@@ -90,7 +90,7 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const sk = (s) => String(s).replace(/^["'“‘(\[.…]+/, '').trim().replace(/^(the|a|an)\s+/i, '').toLowerCase().replace(/\d+/g, (m) => m.padStart(6, '0')).replace(/[^a-z0-9 ]/g, '').trim();
     const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const fmtDate = (s) => { const [y, m, d] = String(s).split('-'); return d ? `${+d} ${M[+m - 1]} ${y}` : m ? `${M[+m - 1]} ${y}` : y; };
+    const fmtDate = (s) => { const [y, m, d] = String(s).split('-'); return d ? `${M[+m - 1]} ${+d}, ${y}` : m ? `${M[+m - 1]} ${y}` : y; };
     let rows = null, loading = null, limit = cfg.page, sort = cfg.def.key, dir = cfg.def.dir, fan = null;
     const p = new URLSearchParams(location.search);
     if (p.get('sort')) { const i = p.get('sort').lastIndexOf('-'); sort = p.get('sort').slice(0, i); dir = p.get('sort').slice(i + 1) === 'desc' ? -1 : 1; }

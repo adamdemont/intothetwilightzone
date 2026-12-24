@@ -16,6 +16,9 @@ const ROLE_LABEL: Record<string, string> = {
 /** A role word from a record's own role list ("actor", "fan"), in the page's spelling. */
 export const roleLabel = (r: string) => { const k = r.trim().toLowerCase(); return ROLE_LABEL[k] ?? r.trim().charAt(0).toUpperCase() + r.trim().slice(1); };
 
+/** The job behind a finer credit ("Radio writer", "Source story"), for the People table and the line under a person's name. */
+export const BROAD_ROLE: Record<string, string> = { Cast: 'Actor', 'Radio cast': 'Voice actor', 'Source story': 'Writer', 'Series creator': 'Producer', 'Radio adaptation': 'Writer', 'Original writer': 'Writer', 'Radio writer': 'Writer', 'Radio writer (never produced)': 'Writer', 'Radio host': 'Host', 'Comics writer': 'Writer', 'Comics artist': 'Artist', 'Cover artist': 'Illustrator' };
+
 // Words that name a job. A record's own credit list sometimes holds the character instead ("Woman", "Lou Bookman"),
 // or both ("actor (as Aunt Amy)"); those are acting credits, and the character is shown on the row.
 const JOB = /\b(act(or|ress)|cast|star|voice|narrat|host|writ|teleplay|story|screen|author|adapt|direct|produc|compos|music|orchestr|arrang|perform|violin|editor|edit|makeup|make-up|effects|design|art\b|artist|paint|animat|photograph|cinematograph|camera|sound|casting|costume|decorat|engineer|consult|supervis|manager|developer|programm|software|pilot|executive|president|family|characters|himself|herself|creator|title|layout|crew)/i;

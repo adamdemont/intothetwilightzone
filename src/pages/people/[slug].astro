@@ -11,7 +11,7 @@ import { getCollection } from 'astro:content';
 import { allPeople, formatDate, resolveRef, type Person } from '../../lib/data';
 import { slugify } from '../../lib/slug';
 import { filmographyOnly } from '../../lib/filmography';
-import { groupCredits, yearSpan, ageAt, workedWith, roleLabel } from '../../lib/people';
+import { groupCredits, yearSpan, ageAt, workedWith, roleLabel, BROAD_ROLE } from '../../lib/people';
 
 export async function getStaticPaths() {
   const people = await allPeople();
@@ -32,7 +32,10 @@ const works = groups.reduce((n, g) => n + g.rows.length, 0);
 const roleCounts = new Map<string, number>();
 for (const g of groups) for (const r of g.rows) for (const role of r.roles) roleCounts.set(role, (roleCounts.get(role) ?? 0) + 1);
 for (const r of rec?.roles ?? []) if (!roleCounts.has(roleLabel(r))) roleCounts.set(roleLabel(r), 0);
-const roles = [...roleCounts.entries()].sort((a, b) => b[1] - a[1]).map(([r]) => r);
+// The line under the name says what the person did ("Writer"), not how each credit words it ("Radio writer", "Original
+// story"); every credit below keeps its own wording.
+const LINE_ROLE: Record<string, string> = { ...BROAD_ROLE, 'Series creator': 'Creator', 'Original story': 'Writer', 'Teleplay printed': 'Writer' };
+const roles = [...new Set([...roleCounts.entries()].sort((a, b) => b[1] - a[1]).map(([r]) => LINE_ROLE[r] ?? r))];
 const roleLine = roles.map((r, i) => (i ? r.toLowerCase() : r)).join(', ');
 const span = yearSpan(p.credits);
 const age = ageAt(rec?.born, rec?.died);

@@ -26,8 +26,8 @@ export function watchFor(opts: { series?: string; show?: string; slug?: string; 
   return { name, w: all()[key], disc: discs()[key], search: { justwatch: opts.justwatch ?? `https://www.justwatch.com/us/search?q=${q}`, reelgood: `https://reelgood.com/search?q=${q}` } };
 }
 
-/** "21 November 2026" */
-export const longDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+/** "November 21, 2026" */
+export const longDate = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 /** One short phrase for a list row: "Stream on Netflix", "Free on Tubi", "Buy on Amazon, Apple TV". */
 export function watchShort(w?: Watch): string | undefined {
