@@ -9,7 +9,6 @@ description: >-
   "Where Is Everybody?" plus music for "The 100 Yards Over the Rim", "The Big Tall Wish" and "A Stop at Willoughby".
 details:
   medium: Physical
-  medium_note: 'LP (details.format).'
   tracks:
   - A1 Main Title Theme (Bernard Herrmann)
   - A2 Where Is Everybody? (Bernard Herrmann)
@@ -41,3 +40,7 @@ media:
   host: 45worlds
   rights: link-only
   subtype: listing
+episodes:
+- 1959/where-is-everybody
+- 1959/the-big-tall-wish
+- 1959/a-stop-at-willoughby

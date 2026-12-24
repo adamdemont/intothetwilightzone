@@ -9,7 +9,6 @@ description: >-
   "A World of Difference" and Herrmann's "The Lonely".
 details:
   medium: Physical
-  medium_note: 'LP (details.format).'
   format: LP
   series: The Twilight Zone (1959-64)
   catalog_no: STV 81185
@@ -33,3 +32,8 @@ media:
   host: 45worlds
   rights: link-only
   subtype: listing
+episodes:
+- 1959/back-there
+- 1959/and-when-the-sky-was-opened
+- 1959/a-world-of-difference
+- 1959/the-lonely

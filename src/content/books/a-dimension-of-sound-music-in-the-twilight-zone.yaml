@@ -5,14 +5,18 @@ publisher: Pendragon Press
 published: '2013'
 isbn: '9781576472163'
 kind: scholarly
-description: A musicological study of the original series' scores, covering composers such as Bernard
-  Herrmann and Nathan Van Cleave and the CBS stock music library whose cues were reused across episodes.
+description: Musicologist Reba A. Wissner on how the original series used music, both the scores written for it and the
+  cues reused from the CBS stock library, and how that music works with the picture and the rest of the sound. There are
+  chapters on Bernard Herrmann, Jerry Goldsmith, Fred Steiner and Nathan Van Cleave, sections on composers who wrote for
+  it less often, and appendices listing the music cues and recording sessions.
 ids:
   goodreads: '18443978'
   amazon_asin: '1576472167'
 relevance: core
 research_confidence: medium
 sources:
+- title: 'Blackwell''s: the publisher''s synopsis'
+  url: https://blackwells.co.uk/bookshop/product/A-Dimension-of-Sound-by-Reba-Wissner/9781576472163
 - title: 'Open Library: ISBN 9781576472163'
   url: https://openlibrary.org/books/OL27156794M
   note: Read 2026-12-01 for the publisher, date, binding and page count.
@@ -22,6 +26,6 @@ sources:
   url: https://eld.bl.uk/catalog/019389549
 - title: Cambridge Core chapter listing
   url: https://www.cambridge.org/core/books/dimension-of-sound/composing-and-recording-in-the-twilight-zone/FB1702A39C06B44D12717DB408D350A7
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 pages: 318
