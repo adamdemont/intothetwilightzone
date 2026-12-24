@@ -46,3 +46,15 @@ Finished 2026-12-24.
 | International sales historian | eiga.com (Japan), a Brazilian television blog, Infopédia (Portugal), British television chronologies | Dates and channels for Japan and Brazil; Portugal and the United Kingdom not listed | Added to the 1959 series page, each with its source named. Not found: a Swedish title, and first dates in Australia and Argentina |
 | Home-video cataloger | DVDCompare, a public library catalog | No release said whether it has captions | English captions noted on every season's Blu-ray and the complete set. No source mentions audio description |
 | Online-video viewer | Searches for video essays and rankings | Two well-known kinds of video were found, but YouTube could not be read today to confirm who made them | None added; the site has nine from earlier. Look again in round 6 |
+
+## R5 Understand it
+
+First pass 2026-12-24: the pages most linked from other pages, counted from the built site (guides and tables left out).
+
+| Expert | Looked at | Found | What we did |
+|---|---|---|---|
+| Newcomer who has seen no episode | Rod Serling, the four series, the first ten episodes, the main tables | Rod Serling's first line listed 16 credits, among them "teleplay printed" and "radio writer (never produced)" | One plain line of roles on every person's page |
+| Serling scholar | Doug James, the third most linked person (176 credits) | No page beyond the list | A short page; nothing more about him could be confirmed |
+| Documentary editor | Organizations linked from every original episode: networks, labels, streaming services | 320 of 432 said only how often they were named; networks were called home video labels; about 25 appeared twice | Each says what it did, with dates and notes from our own records; doubles merged, old addresses redirected |
+| Plain-language editor | Dates across the site | Two orders, sometimes on one page | Month first everywhere, kept by `check:data`; quoted words and article titles unchanged |
+| Teacher with no budget | Themes, "Mr. Denton on Doomsday" first | Westerns were filed under nostalgia, and anything violent under "War and the bomb" | The Old West is a theme of its own; violence sits with justice |

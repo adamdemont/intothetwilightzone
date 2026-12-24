@@ -3,6 +3,7 @@
 // Feeds. Each table has its own columns, chosen for what it holds: which columns filter, which headings sort, which
 // show a link. Every record is one row. GroupTable.astro renders the first rows into the page; the rest come from
 // /tables/<key>.json, built here, so pages stay small.
+import { BROAD_ROLE } from './people';
 import { getCollection } from 'astro:content';
 import { catalog, entityRows, type CatInfo, type Entry } from './catalog';
 import { VERBS, COLLECT_FROM, LEGACY_FROM, READ_ORDER, READ_COLLECTIONS, sortKey, storySeries } from './taxonomy.mjs';
@@ -192,7 +193,6 @@ export async function groupTables(): Promise<Map<string, Table>> {
     // People: real people, characters and fans in one table, by surname; roles each separate; where they appear.
     const c = get('people'); const b = new Builder();
     const ent = new Map((await entityRows('people')).map((r) => [r.key, r]));
-    const ROLE: Record<string, string> = { Cast: 'Actor', 'Radio cast': 'Voice actor', 'Source story': 'Writer', 'Series creator': 'Producer', 'Radio adaptation': 'Writer', 'Original writer': 'Writer', 'Radio writer': 'Writer', 'Radio writer (never produced)': 'Writer', 'Radio host': 'Host', 'Comics writer': 'Writer', 'Comics artist': 'Artist', 'Cover artist': 'Illustrator' };
     const SHELF_ROLE: Record<string, string[]> = { actors: ['Actor'], artists: ['Artist'], composers: ['Composer'], crew: ['Crew'], directors: ['Director'], 'game-makers': ['Game maker'], family: ['Family'], fans: ['Fan'], 'inspired-creators': ['Creator it inspired'], 'narrators-hosts': [], producers: ['Producer'], 'scholars-historians': [], 'voice-actors': ['Voice actor'], writers: ['Writer'] };
     // Characters have their own table, after People (Adam, 2026-11-29).
     for (const s of shelvesOf(c)) for (const e of s.entries.filter((x) => !x.key.startsWith('characters/'))) {
@@ -200,7 +200,7 @@ export async function groupTables(): Promise<Map<string, Table>> {
       const p = people.get(e.key.replace(/^people\//, ''));
       const d = rec(e)?.data ?? p?.record?.data ?? {};
       const roles = new Set<string>(SHELF_ROLE[s.slug] ?? []);
-      for (const cr of p?.credits ?? []) { const r = ROLE[cr.role] ?? cr.role; if (/^(Actor|Voice actor|Writer|Director|Producer|Composer|Narrator|Host)$/.test(r)) roles.add(r); }
+      for (const cr of p?.credits ?? []) { const r = BROAD_ROLE[cr.role] ?? cr.role; if (/^(Actor|Voice actor|Writer|Director|Producer|Composer|Narrator|Host)$/.test(r)) roles.add(r); }
       for (const r of list(d.roles)) { const x = r.toLowerCase(); for (const [re, v] of [[/narrat/, 'Narrator'], [/host/, 'Host'], [/scholar|professor|academic/, 'Scholar'], [/historian/, 'Historian'], [/illustrat/, 'Illustrator'], [/artist|painter/, 'Artist']] as [RegExp, string][]) if (re.test(x)) roles.add(v); }
       if (s.slug === 'narrators-hosts' && !roles.has('Narrator') && !roles.has('Host')) roles.add('Narrator or host');
       if (s.slug === 'scholars-historians' && !roles.has('Scholar') && !roles.has('Historian')) roles.add('Scholar or historian');

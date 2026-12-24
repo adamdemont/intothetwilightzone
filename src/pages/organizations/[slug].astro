@@ -8,6 +8,7 @@ import Media from '../../components/Media.astro';
 import Sources from '../../components/Sources.astro';
 import { allOrganizations, type Org } from '../../lib/catalog';
 import { sortKey, OFFICIAL_LABEL } from '../../lib/taxonomy.mjs';
+import { formatDate } from '../../lib/data';
 import { assess, TIER_LABEL } from '../../lib/assessments';
 
 export async function getStaticPaths() {
@@ -31,15 +32,26 @@ for (const l of o.links) {
   if (!roles.has(l.role)) roles.set(l.role, []);
   roles.get(l.role)!.push(l);
 }
-for (const list of roles.values()) list.sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
+for (const list of roles.values()) list.sort((a, b) => (list.some((l) => l.date) ? (a.date ?? '9999').localeCompare(b.date ?? '9999') : 0) || sortKey(a.title).localeCompare(sortKey(b.title)));
 const a = assess(key);
-const text: string = d.description ?? `${o.name} is named in ${o.links.length} ${o.links.length === 1 ? 'record' : 'records'} on this site, listed below.`;
+// No researched description yet: say what our records show it did, in a sentence, rather than only how often it is named.
+const DID: Record<string, string> = {
+  Broadcast: 'has broadcast', 'Released on home video': 'has released on disc or tape', 'Streamed or sold online': 'has offered online', Published: 'published',
+  'Made or released': 'made, released or put on', 'Named in': 'has a part in the story of', Holds: 'holds', Sponsored: 'sponsored', Advertised: 'advertised with', 'Hosts a page about': 'has a page on',
+};
+const list = new Intl.ListFormat('en-US', { type: 'conjunction' });
+const did = [...new Set(o.links.map((l) => l.role))].map((role) => {
+  const works = [...new Set(o.links.filter((l) => l.role === role).map((l) => l.work ?? l.title))];
+  const shown = works.length > 3 ? [...works.slice(0, 2), `${works.length - 2} more listed here`] : works;
+  return `${DID[role] ?? 'is named with'} ${list.format(shown)}`;
+});
+const text: string = d.description ?? `${o.name} ${list.format(did)}.`;
 const jsonld = { '@context': 'https://schema.org', '@type': 'Organization', name: o.name, ...(d.description ? { description: d.description.slice(0, 300) } : {}), url: new URL(Astro.url.pathname, 'https://intothetwilightzone.com').href };
 ---
 <Base title={`${o.name} (organization)`} description={text.slice(0, 155)} jsonld={jsonld}>
   <InCategories recKey={key} />
   <RecordHeader type={KIND[o.kind] ?? 'Organization'} title={o.name} recKey={key} />
-  <p class="muted">{o.official ? <span class="tag">{OFFICIAL_LABEL}</span> : <span class="tag">Related</span>}{!o.record && <span class="tag" title="Built from the records that name it; no researched record yet">from records</span>}</p>
+  <p class="muted">{o.official ? <span class="tag">{OFFICIAL_LABEL}</span> : <span class="tag">Related</span>}</p>
   <p class="lead">{text}</p>
   {(o.aka.length > 0 || d.founded || d.location || d.website || d.parent) && (
     <dl class="facts">
@@ -52,17 +64,17 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'Organization', name
   )}
   <aside class="tz-link">
     <h2>Twilight Zone connection</h2>
-    <p>{o.official ? 'Part of the official franchise: it made, broadcast, licensed, published or paid for Twilight Zone material.' : 'Related to the franchise: it holds, honors, studies or writes about it, or published work by others about the show.'}</p>
+    <p>{o.official ? 'It made, broadcast, licensed, published or paid for official Twilight Zone material.' : 'Related to the franchise: it holds, honors, studies or writes about it, or published work by others about the show.'}</p>
     {a?.tier && <p class="small muted">Relevance: {TIER_LABEL[a.tier]}. {a.tier_reason}</p>}
   </aside>
   {[...roles.entries()].sort((x, y) => y[1].length - x[1].length).map(([role, list]) => (
     <section>
       <h2>{role} <span class="muted small">({list.length})</span></h2>
-      <ul class={list.length > 12 ? 'columns plain' : 'plain'}>
-        {list.map((l) => <li>{l.href ? <a href={l.href}>{l.title}</a> : l.title}</li>)}
+      <ul class={list.length > 12 && !list.some((l) => l.note) ? 'columns plain' : 'plain'}>
+        {list.map((l) => <li>{l.href ? <a href={l.href}>{l.title}</a> : l.title}{l.date && <span class="muted"> · {formatDate(l.date)}</span>}{l.note && <><br /><span class="small">{l.note}</span></>}</li>)}
       </ul>
     </section>
   ))}
   <Media media={d.media} recKey={key} />
-  <Sources sources={d.sources ?? []} verified={d.last_verified} />
+  <Sources sources={d.sources ?? []} verified={d.last_verified} fromRecords={!o.record} />
 </Base>

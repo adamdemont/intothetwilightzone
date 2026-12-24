@@ -47,7 +47,11 @@
   - slug: nostalgia
     label: Nostalgia and the past
     desc: Longing for an earlier, simpler time or place, and the cost of trying to go home again.
-    aliases: [nostalgia, the past, home, hometown, longing, small town, rural life, 1950s, the old west, western, westerns]
+    aliases: [nostalgia, the past, home, hometown, longing, small town, rural life, 1950s]
+  - slug: old-west
+    label: The Old West
+    desc: Gunfighters, wagon trains and frontier towns, where the past keeps old accounts open.
+    aliases: [the old west, western, westerns, frontier, gunfighters]
   - slug: memory
     label: Memory
     desc: Remembering, forgetting and the stories people tell themselves about their lives.
@@ -97,7 +101,7 @@
   - slug: war
     label: War and the bomb
     desc: Soldiers, battlefields, the Cold War and the shadow of nuclear destruction.
-    aliases: [war, cold war, nuclear war, nuclear fear, soldiers, civil war, vietnam, vietnam war, holocaust, military experiments, soviet union, terrorism, guns, violence, peace, apocalypse, post-apocalypse]
+    aliases: [war, cold war, nuclear war, nuclear fear, soldiers, civil war, vietnam, vietnam war, holocaust, military experiments, soviet union, terrorism, peace, apocalypse, post-apocalypse]
   - slug: technology
     label: Technology and machines
     desc: Robots, computers and inventions that serve, replace or rule the people who made them.
@@ -127,8 +131,8 @@
     aliases: [wishes, be careful what you wish for, wish fulfillment]
   - slug: justice
     label: Justice and comeuppance
-    desc: Crime, punishment and the poetic justice the Twilight Zone hands out.
-    aliases: [justice, judgment, punishment, retribution, revenge, comeuppance, capital punishment, execution, injustice, crime, murder, hit-and-run, irony, morality, moral dilemma, good and evil, truth, honesty]
+    desc: Crime, violence, punishment and the poetic justice the Twilight Zone hands out.
+    aliases: [justice, judgment, punishment, retribution, revenge, comeuppance, capital punishment, execution, injustice, crime, murder, violence, guns, hit-and-run, irony, morality, moral dilemma, good and evil, truth, honesty]
   - slug: redemption
     label: Guilt and second chances
     desc: Conscience, regret and the chance to undo a mistake or make amends.
