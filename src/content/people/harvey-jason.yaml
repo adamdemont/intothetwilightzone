@@ -1,25 +1,44 @@
 name: Harvey Jason
-born: '1940'
-born_place: "London, United Kingdom"
 roles:
 - actor
-bio: >-
-  Harvey Jason appeared in "The Funeral," a second-season Night Gallery comedy segment in which a vampire arranges
-  a funeral attended by monsters. The English-born actor played many supporting roles in American film and television,
-  including The Lost World: Jurassic Park. With his wife, actress Pamela Franklin, he ran the Mystery Bookstore
-  in Los Angeles.
+born: "1940-02-29"
+born_place: "London, England"
 relevance: related
 ids:
   wikidata: Q1240407
   imdb: nm0419256
+bio: >-
+  Harvey Jason was Morrow in "The Funeral" (1972) on Night Gallery, Richard Matheson's comedy about a
+  vampire who books a lavish funeral. Born in London, he made his career in American films and television.
+  His films include Oklahoma Crude and Save the Tiger (both 1973), and The Gumball Rally (1976), as Lapchik.
+  On television he was in the miniseries Rich Man, Poor Man and Captains and the Kings, and in Star Trek:
+  The Next Generation (1988) as Felix Leech. He was the hunter Ajay in The Lost World: Jurassic Park (1997).
+  A year later he and his son Louis opened Mystery Pier Books in West Hollywood, a shop for first editions.
+timeline:
+- date: "1940-02-29"
+  text: "Born in London, England"
+- date: "1972-01-05"
+  text: "Night Gallery, \"The Funeral,\" as Morrow"
+- date: "1973"
+  text: "Save the Tiger, and Oklahoma Crude"
+- date: "1976"
+  text: "The Gumball Rally; Rich Man, Poor Man"
+- date: "1988"
+  text: "Star Trek: The Next Generation, as Felix Leech"
+- date: "1997"
+  text: "The Lost World: Jurassic Park, as Ajay Sidhu"
+- date: "1998"
+  text: "Opens Mystery Pier Books with his son"
 sources:
 - title: Harvey Jason - Wikipedia
   url: https://en.wikipedia.org/wiki/Harvey_Jason
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Harvey Jason"
   url: https://www.wikidata.org/wiki/Q1240407
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

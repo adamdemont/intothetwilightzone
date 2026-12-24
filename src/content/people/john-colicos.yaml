@@ -5,17 +5,44 @@ born: '1928-12-10'
 died: '2000-03-06'
 born_place: "Toronto, Canada"
 died_place: "Toronto, Canada"
-bio: >-
-  John Colicos appeared in "Lone Survivor" (1971), a first-season Night Gallery segment about a lifeboat survivor
-  picked up by a passing ocean liner. The Canadian actor is best known as the traitor Count Baltar on the original
-  Battlestar Galactica and as the Klingon commander Kor on Star Trek.
 relevance: related
 ids:
   wikidata: Q322399
   imdb: nm0171475
+bio: >-
+  John Colicos was the survivor in "Lone Survivor" (1971) on Night Gallery, written by Rod Serling: a man
+  found in a lifeboat from the Titanic three years after she sank, doomed to live through one disaster at
+  sea after another. Serling had sent a U-boat captain on such a voyage in "Judgment Night" on The Twilight
+  Zone. Born in Toronto, Colicos began on the stage in Canada, and at 22 was the youngest actor to play King
+  Lear at the Old Vic in London. Science fiction gave him two lasting parts: the Klingon commander Kor in
+  Star Trek, in "Errand of Mercy" (1967), and the traitor Baltar in Battlestar Galactica (1978–79). He was
+  also Thomas Cromwell in the film Anne of the Thousand Days (1969), and Mikkos Cassadine on General
+  Hospital in 1981.
+timeline:
+- date: "1928-12-10"
+  text: "Born in Toronto, Canada"
+- date: "1951"
+  text: "Best actor at the Dominion Drama Festival"
+- date: "1967"
+  text: "Star Trek, \"Errand of Mercy,\" as Kor"
+- date: "1969"
+  text: "Anne of the Thousand Days, as Thomas Cromwell"
+- date: "1971-01-13"
+  text: "Night Gallery, \"Lone Survivor\""
+- date: "1974"
+  text: "The National Dream, as William Cornelius Van Horne"
+- date: "1978"
+  text: "Battlestar Galactica, as Baltar"
+- date: "1981"
+  text: "General Hospital, as Mikkos Cassadine"
+- date: "1997"
+  text: "Order of Ontario"
+- date: "2000-03-06"
+  text: "Dies in Toronto, aged 71"
 sources:
 - title: John Colicos - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Colicos
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: John Colicos"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

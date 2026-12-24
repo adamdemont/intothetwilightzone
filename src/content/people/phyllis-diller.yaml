@@ -2,26 +2,52 @@ name: Phyllis Diller
 born: '1917-07-17'
 died: '2012-08-20'
 born_place: "Lima, Ohio"
-died_place: "Brentwood, California"
 roles:
 - actor
-bio: >-
-  Phyllis Diller starred in "Pamela's Voice" (1971), a short Night Gallery segment in which a murdered wife keeps
-  nagging her husband from beyond the grave. A stand-up pioneer of the 1950s and 60s with a trademark cackle and
-  wild hair, she made films with Bob Hope and starred in The Phyllis Diller Show.
+died_place: "Los Angeles, California"
 relevance: related
 ids:
   wikidata: Q230512
   imdb: nm0226887
+bio: >-
+  Phyllis Diller was the voice of the title in "Pamela's Voice" (1971) on Night Gallery, written by Rod
+  Serling: a nagging wife, murdered by her husband, whom death has not quieted. John Astin was the husband,
+  and they had the story to themselves. Born Phyllis Ada Driver in Lima, Ohio, she came to comedy late.
+  After some work in radio and local television near San Francisco she first appeared as a stand-up comic at
+  the Purple Onion on March 7, 1955, when she was 37. The Tonight Show and The Ed Sullivan Show made her
+  nationally known, and she made films with Bob Hope. She had her own series in 1966, and was a voice in Mad
+  Monster Party? (1967) and, thirty years later, in A Bug's Life (1998), as the queen. She was given the
+  American Comedy Award for lifetime achievement in 1992.
+timeline:
+- date: "1917-07-17"
+  text: "Born Phyllis Ada Driver in Lima, Ohio"
+- date: "1955-03-07"
+  text: "First night as a stand-up comic, at the Purple Onion in San Francisco"
+- date: "1961"
+  text: "Splendor in the Grass"
+- date: "1966"
+  text: "The Phyllis Diller Show"
+- date: "1967"
+  text: "Mad Monster Party?, as a voice"
+- date: "1971-01-13"
+  text: "Night Gallery, \"Pamela's Voice,\" as Pamela"
+- date: "1992"
+  text: "American Comedy Award for lifetime achievement"
+- date: "1998"
+  text: "A Bug's Life, as the voice of the queen"
+- date: "2012-08-20"
+  text: "Dies in Los Angeles, aged 95"
 sources:
 - title: Phyllis Diller - Wikipedia
   url: https://en.wikipedia.org/wiki/Phyllis_Diller
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Phyllis Diller"
   url: https://www.wikidata.org/wiki/Q230512
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

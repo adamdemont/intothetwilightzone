@@ -5,17 +5,42 @@ born: '1920-03-22'
 died: '2000-12-06'
 born_place: "Cologne, Germany"
 died_place: "New York City, New York"
-bio: >-
-  Werner Klemperer played the vampire client who books a funeral parlor for an unusual ceremony in Night Gallery's
-  comic "The Funeral" (1972), written by Richard Matheson. The son of conductor Otto Klemperer, he won two Emmys
-  as Colonel Klink on Hogan's Heroes.
 relevance: related
 ids:
   wikidata: Q77566
   imdb: nm0459252
+bio: >-
+  Werner Klemperer was Ludwig Asper in "The Funeral" (1972) on Night Gallery, Richard Matheson's comedy
+  about a vampire who books a lavish funeral, and whose monstrous friends all attend. Born in Cologne,
+  Germany, he was the son of the conductor Otto Klemperer. He studied acting at the Pasadena Playhouse, and
+  entertained American troops in the Pacific in the Second World War. Alfred Hitchcock's The Wrong Man
+  (1956) gave him an early film part, and in 1961 he was the lead of Operation Eichmann and Emil Hahn in
+  Judgment at Nuremberg. He won two Emmys as Colonel Klink of Hogan's Heroes (1965–71). Music was his other
+  career: he was a narrator with American orchestras, and appeared at the Metropolitan Opera. He was
+  nominated for a Tony for the revival of Cabaret in 1987.
+timeline:
+- date: "1920-03-22"
+  text: "Born in Cologne, Germany"
+- date: "1956"
+  text: "The Wrong Man"
+- date: "1961"
+  text: "Judgment at Nuremberg, as Emil Hahn"
+- date: "1965"
+  text: "Hogan's Heroes, as Colonel Klink"
+- date: "1968"
+  text: "First of two Emmys"
+- date: "1972-01-05"
+  text: "Night Gallery, \"The Funeral,\" as Ludwig Asper"
+- date: "1979"
+  text: "First season at the Metropolitan Opera, as Bassa Selim"
+- date: "1987"
+  text: "Cabaret, on Broadway, as Herr Schultz; Tony nomination"
+- date: "2000-12-06"
+  text: "Dies in New York City, aged 80"
 sources:
 - title: Werner Klemperer - Wikipedia
   url: https://en.wikipedia.org/wiki/Werner_Klemperer
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Werner Klemperer"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

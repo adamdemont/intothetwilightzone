@@ -5,23 +5,47 @@ born_place: "Johannesburg, South Africa"
 died_place: "Palm Springs, California"
 roles:
 - actor
-bio: >-
-  Louis Hayward played the doctor who slowly poisons his invalid sister in "Certain Shadows on the Wall," a first-season
-  Night Gallery segment with Agnes Moorehead and Grayson Hall. Born in South Africa, he was a dashing star of 1930s
-  and 1940s adventure films, playing the twin roles in The Man in the Iron Mask (1939) and Simon Templar in The
-  Saint in New York.
 relevance: related
 ids:
   wikidata: Q1279767
   imdb: nm0371775
+bio: >-
+  Louis Hayward was the brother in "Certain Shadows on the Wall" (1970) on Night Gallery: a doctor who has
+  poisoned his sister, and is tormented by her shadow, which stays on the parlor wall. Rod Serling wrote it,
+  with Agnes Moorehead as the sister. Born in Johannesburg and educated in France and England, Hayward was a
+  protégé of Noël Coward before he went to Hollywood. He was Simon Templar in The Saint in New York (1938),
+  and both the king and his twin in The Man in the Iron Mask (1939). He was also Philip Lombard in And Then
+  There Were None (1945). In the war he led a Marine Corps unit that filmed the battle of Tarawa. The
+  documentary made from it won an Academy Award, and he was given the Bronze Star.
+timeline:
+- date: "1909-03-19"
+  text: "Born in Johannesburg, in what is now South Africa"
+- date: "1936"
+  text: "Anthony Adverse"
+- date: "1938"
+  text: "The Saint in New York, as Simon Templar"
+- date: "1939"
+  text: "The Man in the Iron Mask, in two parts"
+- date: "1942-07"
+  text: "Joins the U.S. Marine Corps"
+- date: "1945"
+  text: "And Then There Were None"
+- date: "1950"
+  text: "Fortunes of Captain Blood"
+- date: "1970-12-30"
+  text: "Night Gallery, \"Certain Shadows on the Wall\""
+- date: "1985-02-21"
+  text: "Dies in Palm Springs, California, aged 75"
 sources:
 - title: Louis Hayward - Wikipedia
   url: https://en.wikipedia.org/wiki/Louis_Hayward
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Louis Hayward"
   url: https://www.wikidata.org/wiki/Q1279767
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

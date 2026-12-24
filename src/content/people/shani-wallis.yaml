@@ -4,22 +4,44 @@ born_place: "Tottenham, United Kingdom"
 roles:
 - actor
 - singer
-bio: >-
-  Shani Wallis appeared in "The Doll" (1971), the Night Gallery segment in which a colonel's niece receives a hideous
-  doll sent in revenge. The English singer-actress played Nancy in the Oscar-winning film Oliver! (1968).
 relevance: related
 ids:
   wikidata: Q3481413
   imdb: nm0908861
+bio: >-
+  Shani Wallis was Miss Danton in "The Doll" (1971) on Night Gallery, in which a retired colonel finds that
+  the hideous doll given to his niece was sent as an act of revenge. Born in Tottenham, London, she was on
+  stage at the age of four and won a scholarship to the Royal Academy of Dramatic Art. She was Lady Larken
+  in the television version of Once Upon a Mattress in 1964. Four years later she was Nancy in Oliver!, the
+  musical that won the Academy Award for best film. Her later work included American television, with parts
+  on Gunsmoke, Charlie's Angels, Murder, She Wrote and Columbo, and as a voice in The Great Mouse Detective
+  (1986).
+timeline:
+- date: "1933-04-14"
+  text: "Born in Tottenham, London"
+- date: "1964"
+  text: "Once Upon a Mattress, on television, as Lady Larken"
+- date: "1968"
+  text: "Oliver!, as Nancy"
+- date: "1971-01-13"
+  text: "Night Gallery, \"The Doll,\" as Miss Danton"
+- date: "1973"
+  text: "Gunsmoke"
+- date: "1986"
+  text: "The Great Mouse Detective, as a voice"
+- date: "1995"
+  text: "Columbo, \"Strange Bedfellows\""
 sources:
 - title: Shani Wallis - Wikipedia
   url: https://en.wikipedia.org/wiki/Shani_Wallis
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Shani Wallis"
   url: https://www.wikidata.org/wiki/Q3481413
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1933-04-05 to 1933-04-14: Wikidata and the Wikipedia article (revision 1383278605) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

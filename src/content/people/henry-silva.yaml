@@ -1,21 +1,44 @@
 name: Henry Silva
 roles:
 - actor
-born: '1926'
+born: "1926-09-23"
 died: '2022-09-14'
 born_place: "Brooklyn, New York"
 died_place: "Woodland Hills, California"
-bio: >-
-  Henry Silva appeared in "The Doll" (1971), the first-season Night Gallery segment in which a British colonel's
-  niece receives a sinister doll from India. A lean, intense character actor usually cast as villains, he played
-  Chunjin in The Manchurian Candidate and appeared in the original Ocean's 11 and Sharky's Machine.
 relevance: related
 ids:
   wikidata: Q1384373
   imdb: nm0798328
+bio: >-
+  Henry Silva was in "The Doll" (1971) on Night Gallery, in which a retired British colonel finds that the
+  hideous doll given to his niece was sent as an act of revenge. Born in Brooklyn, he left school at 13 to
+  take drama classes, and was accepted by the Actors Studio about 1955. He was one of the gang in Ocean's 11
+  (1960) and was in Sergeants 3 and The Manchurian Candidate (both 1962), as Chunjin. Johnny Cool (1963)
+  gave him the lead. Later he was in Alligator (1980), Sharky's Machine (1981), Dick Tracy (1990), as
+  Influence, and Ghost Dog: The Way of the Samurai (1999).
+timeline:
+- date: "1926-09-23"
+  text: "Born in Brooklyn, New York"
+- date: "1960"
+  text: "Ocean's 11"
+- date: "1962"
+  text: "The Manchurian Candidate, as Chunjin"
+- date: "1963"
+  text: "Johnny Cool, in the title part"
+- date: "1971-01-13"
+  text: "Night Gallery, \"The Doll\""
+- date: "1981"
+  text: "Sharky's Machine"
+- date: "1990"
+  text: "Dick Tracy, as Influence"
+- date: "1999"
+  text: "Ghost Dog: The Way of the Samurai"
+- date: "2022-09-14"
+  text: "Dies in Woodland Hills, California, aged 95"
 sources:
 - title: Henry Silva - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Silva
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Henry Silva"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -2,21 +2,45 @@ name: Richard Benedict
 roles:
 - director
 - actor
-born: '1920'
-died: '1984'
+born: "1920-01-08"
+died: "1984-04-29"
 born_place: "Palermo, Italy"
 died_place: "Studio City, California"
-bio: >-
-  Richard Benedict directed "Pamela's Voice" (1971), the Night Gallery two-hander in which John Astin's murderer
-  finds that his wife's nagging continues from the grave. As an actor he appeared in Billy Wilder's Ace in the Hole
-  and as one of the crew in Ocean's 11 (1960), then became a busy television director in the 1960s and 1970s.
 relevance: related
 ids:
   wikidata: Q3430523
   imdb: nm0070807
+bio: >-
+  Richard Benedict directed "Pamela's Voice" (1971) for Night Gallery, Rod Serling's short piece for two
+  players, in which a man who killed his nagging wife discovers that death has not quieted her. Phyllis
+  Diller and John Astin were the couple. Born Riccardo Benedetto in Palermo, Italy, he was first an actor in
+  American films. He was in Crossfire (1947), and in Ace in the Hole (1951) he was Leo Minosa. Science
+  fiction fans know him from It! The Terror from Beyond Space (1958), and he was one of the gang in Ocean's
+  11 (1960). Then he turned to directing, with the films Winter A-Go-Go (1965) and Impasse (1969), with Burt
+  Reynolds, and worked in television.
+timeline:
+- date: "1920-01-08"
+  text: "Born Riccardo Benedetto in Palermo, Italy"
+- date: "1947"
+  text: "Crossfire"
+- date: "1951"
+  text: "Ace in the Hole, as Leo Minosa"
+- date: "1958"
+  text: "It! The Terror from Beyond Space"
+- date: "1960"
+  text: "Ocean's 11"
+- date: "1965"
+  text: "Directs Winter A-Go-Go"
+- date: "1969"
+  text: "Directs Impasse"
+- date: "1971-01-13"
+  text: "Directs \"Pamela's Voice\" for Night Gallery"
+- date: "1984-04-29"
+  text: "Dies in Studio City, California, aged 64"
 sources:
 - title: Richard Benedict - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Benedict
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Richard Benedict"
@@ -24,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

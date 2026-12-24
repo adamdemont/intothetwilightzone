@@ -5,17 +5,38 @@ born: '1921-03-09'
 died: '1978-01-18'
 born_place: "Pittsburgh, Pennsylvania"
 died_place: "Los Angeles, California"
-bio: >-
-  Carl Betz played Dr. Max Redford, the doctor who brings a dead man to life through hypnosis, in "The Dead Man,"
-  a segment of Night Gallery's first episode (1970). He was Dr. Alex Stone on The Donna Reed Show and won an Emmy
-  as the lead of Judd, for the Defense.
 relevance: related
 ids:
   wikidata: Q1037071
   imdb: nm0079475
+bio: >-
+  Carl Betz was Dr. Max Redford in "The Dead Man" (1970), in the first regular episode of Night Gallery: a
+  doctor whose experiments in hypnotic suggestion on a willing patient go terribly wrong. Born in
+  Pittsburgh, he served in the Army in the Second World War and took a degree in drama at Carnegie Tech.
+  After early television in Love of Life and Gunsmoke he became well known as Dr. Alex Stone, the husband of
+  Donna Reed, in The Donna Reed Show (1958–66). He followed it with a very different part, the lawyer
+  Clinton Judd of Judd, for the Defense (1967–69), which won him an Emmy and a Golden Globe in 1969. Later
+  he was a guest on Mission: Impossible and Starsky & Hutch, and was in the television film Killdozer!
+  (1974).
+timeline:
+- date: "1921-03-09"
+  text: "Born in Pittsburgh, Pennsylvania"
+- date: "1958"
+  text: "The Donna Reed Show, as Dr. Alex Stone"
+- date: "1967"
+  text: "Judd, for the Defense, as Clinton Judd"
+- date: "1969"
+  text: "Emmy and Golden Globe for Judd, for the Defense"
+- date: "1970-12-16"
+  text: "Night Gallery, \"The Dead Man,\" as Dr. Max Redford"
+- date: "1974"
+  text: "Killdozer!"
+- date: "1978-01-18"
+  text: "Dies in Los Angeles, aged 56"
 sources:
 - title: Carl Betz - Wikipedia
   url: https://en.wikipedia.org/wiki/Carl_Betz
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Carl Betz"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

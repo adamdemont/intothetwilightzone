@@ -2,21 +2,45 @@ name: Edward M. Abroms
 roles:
 - director
 - editor
-born: '1935'
-died: '2018'
+born: "1935-05-06"
+died: "2018-02-13"
+died_place: "Los Angeles, California"
 born_place: "Los Angeles, California"
-died_place: "Thousand Oaks, California"
-bio: >-
-  Edward M. Abroms directed "Something in the Woodwork" (1973), a late Night Gallery hour about a lonely woman (Geraldine
-  Page) who befriends a ghost in her attic. An Emmy-winning editor, he cut Steven Spielberg's early work including
-  The Sugarland Express and was nominated for an Academy Award for editing Blue Thunder (1983).
 relevance: related
 ids:
   wikidata: Q15453655
   imdb: nm0002155
+bio: >-
+  Edward M. Abroms was an editor on the Night Gallery film of 1969 and on the series, and directed
+  "Something in the Woodwork" (1973), Rod Serling's story of a lonely woman who befriends the ghost in her
+  attic and asks it to help punish her former husband. Born in Hollywood, he won Emmys for My Sweet Charlie
+  (1970) and for Columbo (1972). He then cut The Sugarland Express (1974) for Steven Spielberg, one of the
+  directors of the Night Gallery film. In 1983 he shared an Academy Award nomination for Blue Thunder and
+  worked on Sam Peckinpah's The Osterman Weekend. As a director he made episodes of Columbo, Kojak, Nero
+  Wolfe and Murder, She Wrote.
+timeline:
+- date: "1935-05-06"
+  text: "Born in Hollywood, California"
+- date: "1969"
+  text: "Night Gallery, the television film, as an editor"
+- date: "1970"
+  text: "My Sweet Charlie; Emmy for editing"
+- date: "1972"
+  text: "Columbo; Emmy for editing"
+- date: "1973-01-14"
+  text: "Directs \"Something in the Woodwork\" for Night Gallery"
+- date: "1974"
+  text: "The Sugarland Express, as an editor"
+- date: "1983"
+  text: "Blue Thunder; nominated for an Academy Award"
+- date: "2006"
+  text: "Career achievement award of the American Cinema Editors"
+- date: "2018-02-13"
+  text: "Dies in Los Angeles, aged 82"
 sources:
 - title: Edward M. Abroms - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_M._Abroms
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Edward Abroms, Steven Spielberg's First Film Editor, Dies at 82 - Dead in a Decade
   url: https://deadinadecade.blogspot.com/2018/02/edward-m-abroms-obit.html
 - title: List of Night Gallery episodes - Wikipedia
@@ -26,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 tz_credits:

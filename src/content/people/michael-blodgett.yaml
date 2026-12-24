@@ -6,17 +6,40 @@ born: '1939-09-26'
 died: '2007-11-14'
 born_place: "Minneapolis, Minnesota"
 died_place: "Los Angeles, California"
-bio: >-
-  Michael Blodgett played John Fearing, the hypnotized subject whose doctor can make him die and return, in "The
-  Dead Man," a segment of Night Gallery's first episode (1970). He starred in Beyond the Valley of the Dolls, then
-  left acting to write novels and screenplays such as Rent-a-Cop.
 relevance: related
 ids:
   wikidata: Q6828698
   imdb: nm0088793
+bio: >-
+  Michael Blodgett was John Michael Fearing in "The Dead Man" (1970), in the first regular episode of Night
+  Gallery: the willing patient of a doctor who experiments with hypnotic suggestion. Born in Minneapolis, he
+  took a degree in political science in Los Angeles and spent a year at law school before he turned to
+  acting. In the same year as "The Dead Man" he played Lance Rocke in Beyond the Valley of the Dolls, the
+  part he is best known for, and was in the western There Was a Crooked Man... The Velvet Vampire (1971) and
+  The Carey Treatment (1972) came next. After Disco Fever (1978) he gave up acting to write. His novels
+  include Captain Blood, Hero and the Terror and The White Raven, and he was one of the writers of the films
+  Rent-a-Cop (1987) and Turner & Hooch (1989).
+timeline:
+- date: "1939-09-26"
+  text: "Born in Minneapolis, Minnesota"
+- date: "1970"
+  text: "Beyond the Valley of the Dolls, as Lance Rocke"
+- date: "1970-12-16"
+  text: "Night Gallery, \"The Dead Man,\" as John Michael Fearing"
+- date: "1971"
+  text: "The Velvet Vampire"
+- date: "1978"
+  text: "Disco Fever, his last film as an actor"
+- date: "1982"
+  text: "Captain Blood, and Hero and the Terror, novels"
+- date: "1989"
+  text: "Turner & Hooch, as one of the writers"
+- date: "2007-11-14"
+  text: "Dies in Los Angeles, aged 68"
 sources:
 - title: Michael Blodgett - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Blodgett
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Michael Blodgett"
@@ -24,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/writers

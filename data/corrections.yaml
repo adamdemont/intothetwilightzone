@@ -8,6 +8,46 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/paul-richards
+  kind: fact
+  was: "Born November 23, 1924."
+  now: "Born November 10, 1924."
+  source:
+    title: "Paul Richards (actor) (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Paul_Richards_(actor)
+- date: 2026-12-24
+  record: people/steve-franken
+  kind: fact
+  was: "Born in Brooklyn."
+  now: "Born in Queens, New York."
+  source:
+    title: "Steve Franken (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Steve_Franken
+- date: 2026-12-24
+  record: people/edward-m-abroms
+  kind: fact
+  was: "Died in Thousand Oaks, California."
+  now: "Died in Los Angeles."
+  source:
+    title: "Edward M. Abroms (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Edward_M._Abroms
+- date: 2026-12-24
+  record: people/harvey-jason
+  kind: fact
+  was: "Ran the Mystery Bookstore in Los Angeles with his wife."
+  now: "Opened Mystery Pier Books in West Hollywood with his son in 1998."
+  source:
+    title: "Harvey Jason (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Harvey_Jason
+- date: 2026-12-24
+  record: people/larry-hagman
+  kind: fact
+  was: "In The Housekeeper, his character puts his wife's mind into the body of a young housekeeper."
+  now: "He tries to move his housekeeper's soul into the body of his wife."
+  source:
+    title: "List of Night Gallery episodes (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- date: 2026-12-24
   record: people/e-j-peaker
   kind: fact
   was: "Died in 2019."
