@@ -19,10 +19,15 @@ Started and finished 2026-12-24. Every list we could read has been compared and 
 
 ## R2 What it inspired
 
-Started 2026-12-24. Not finished.
+Finished 2026-12-24. Further finds go in through the ordinary additions.
 
 | Expert | Compared with | Missing or wrong | What we did |
 |---|---|---|---|
 | World-cinema programmer | Web searches for anthology series in Mexico, Spain, Japan, Korea, India, Brazil, Argentina and Southeast Asia | Three gaps: La hora marcada (Mexico), Historias para no dormir (Spain), Twilight Q (Japan) | Added, each labeled "compared to". Left out because no source ties them to the show: SF8 (Korea, compared only with Black Mirror), X Zone (India, a version of The X-Files), Darr Sabko Lagta Hai (India) |
 | Television historian | American series the press ties to the show, checked against our title list | Two gaps: Tales from the Loop (its creator names the show as the closest reference) and Eerie, Indiana (The A.V. Club) | Added as "compared to". Gravity Falls: the interview read doesn't mention the show, so left out for now |
 | Comics editor | Horror anthology comics and manga | One gap: Ice Cream Man (Publishers Weekly and Screen Rant make the comparison). Junji Ito: the interview read doesn't mention the show | Ice Cream Man added |
+| Music historian | Interviews with musicians, and a 2014 feature asking artists for their favorite episodes | Seven people whose words on the show we lacked: Kirk Hammett, Rob Zombie, John 5, Aimee Bender, Samuel D. Hunter, Lin-Manuel Miranda, C Duncan | Seven quotations added, each on its episode's page |
+| Skeptical fact-checker | Den of Geek's list of shows and films it influenced (2017) | Lost: the article read on Lindelof's influences doesn't name the show. Welcome to Night Vale: only an interviewer brings it up | Both left out until a maker says so, as is Mad Men (Den of Geek's claim isn't in the Paris Review interview). Creeped Out (CBBC, 2017) added |
+| Games critic | Interviews about Oxenfree, Midnight Scenes and Asemblance; Den of Geek and Dread Central | Nothing new: Asemblance and Midnight Scenes are listed. The Oxenfree interview read doesn't name the show | A second source for Are You Afraid of the Dark? turned up on the way (SYFY Wire) |
+| World-cinema programmer, second pass | Folklore (HBO Asia), Moon and Source Code | The reviews and interviews read don't name the show | Left out |
+| Music historian and adaptation scholar, last pass | The fandom wiki's list of recordings, TV Tropes' list of references, XXL's list of television samples, and searches for fiction, dance and opera | Every recording on the fandom list is on the site. Ben Loory's words on the show (KQED, 2011) were missing | One quotation added. No dance or opera work with a stated tie was found |
