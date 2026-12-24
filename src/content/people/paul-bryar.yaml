@@ -1,21 +1,48 @@
 name: Paul Bryar
-born: '1910'
-died: '1985'
 born_place: "Manhattan, New York"
 died_place: "Van Nuys, California"
 roles:
 - actor
-bio: >-
-  Paul Bryar was in the cast of The Time Element (1958), the Desilu Playhouse drama by Rod Serling that led
-  directly to The Twilight Zone. A familiar face as policemen, bartenders and other small parts in hundreds
-  of films and TV episodes from the 1940s on, he was married to actress Claudia Bryar. He was the bartender in "And When the Sky Was Opened" (1959).
+born: "1910-02-21"
+died: "1985-08-30"
 relevance: core
 ids:
   wikidata: Q15122971
   imdb: nm0117269
+bio: >-
+  Paul Bryar was in the cast of Rod Serling's The Time Element (1958), the play that led to The Twilight
+  Zone, and was the bartender in "And When the Sky Was Opened" (1959), with Rod Taylor. Born Gabriel Paul
+  Barrere in Manhattan, New York, he was in nearly 220 films and about 150 television shows between 1938 and
+  1983, most often as policemen, bartenders and guards. Alfred Hitchcock used him in Notorious (1946), The
+  Wrong Man (1956) and Vertigo (1958), as Captain Hansen. He was the hangman in The Night of the Hunter
+  (1955), a desk sergeant in Rebel Without a Cause (1955) and a card player in the opening of Butch Cassidy
+  and the Sundance Kid (1969). He was Sheriff Harve Anders on the television series The Long, Hot Summer
+  (1965). His last film was Heart Like a Wheel (1983).
+timeline:
+- date: "1910-02-21"
+  text: "Born in Manhattan, New York"
+- date: "1938"
+  text: "Professor Beware, his first film"
+- date: "1946"
+  text: "Notorious"
+- date: "1955"
+  text: "The Night of the Hunter; Rebel Without a Cause"
+- date: "1958"
+  text: "Vertigo, as Captain Hansen"
+- date: "1958-11-24"
+  text: "The Time Element airs on the Desilu Playhouse"
+- date: "1959-12-11"
+  text: "\"And When the Sky Was Opened\" airs"
+- date: "1965"
+  text: "The Long, Hot Summer, on television, as Sheriff Anders"
+- date: "1983"
+  text: "Heart Like a Wheel, his last film"
+- date: "1985-08-30"
+  text: "Dies in Van Nuys, California, aged 75"
 sources:
 - title: Paul Bryar - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Bryar
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Time Element - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Time_Element
 - title: "Wikidata: Paul Bryar"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
+depth: A
 last_verified: '2026-12-24'
 categories:
 - people/actors

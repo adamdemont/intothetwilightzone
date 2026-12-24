@@ -3,21 +3,39 @@ born: '1936-10-30'
 died: '2011-03-28'
 roles:
 - actor
+born_place: "Honolulu, Hawaii"
+died_place: "West Hollywood, California"
 tz_credits:
 - series: The Twilight Zone (1959)
   work: Miniature
   role: actor (as Alice)
   ref: 1959/miniature
-bio: >-
-  Claire Griswold played Alice, the doll in a museum dollhouse who comes to life for Robert Duvall's lonely Charley
-  Parkes, in "Miniature" (1963). She acted on television in the late 1950s and early 1960s before leaving the profession.
-  She was married to the director Sydney Pollack from 1958 until his death in 2008.
 relevance: core
 ids:
   wikidata: Q140043635
+bio: >-
+  Claire Griswold was Alice, the figure in a museum dollhouse whom a lonely man falls in love with, in
+  Charles Beaumont's "Miniature" (1963), with Robert Duvall. Born in Honolulu, Hawaii, to a military family,
+  she grew up in Japan, Germany and Washington, D.C., and studied at the Neighborhood Playhouse in New York.
+  In 1958 she married Sydney Pollack, then an actor, who was himself in "The Trouble with Templeton" (1960)
+  before he became a director. She was on television in 77 Sunset Strip, Lawman and The Investigators, and
+  her work on The Alfred Hitchcock Hour in 1962 led to a personal contract with Alfred Hitchcock. She gave
+  up acting at the end of 1963.
+timeline:
+- date: "1936-10-30"
+  text: "Born in Honolulu, Hawaii"
+- date: "1958"
+  text: "77 Sunset Strip and Lawman, on television; marries Sydney Pollack"
+- date: "1962"
+  text: "The Alfred Hitchcock Hour; a contract with Hitchcock"
+- date: "1963-02-21"
+  text: "\"Miniature\" airs"
+- date: "2011-03-28"
+  text: "Dies in West Hollywood, California, aged 74"
 sources:
 - title: Claire Bradley Griswold - Wikipedia
   url: https://en.wikipedia.org/wiki/Claire_Bradley_Griswold
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Miniature (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Miniature_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
@@ -27,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

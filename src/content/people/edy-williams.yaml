@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1942-07-09'
 born_place: "Salt Lake City, Utah"
-bio: >-
-  Edy Williams made an early, small appearance in "The Dummy" (1962), the episode in which Cliff Robertson's ventriloquist
-  is gradually overtaken by his dummy Willy. She later became a cult figure through Russ Meyer's Beyond the Valley
-  of the Dolls (1970) and The Seven Minutes, and was married to Meyer for several years.
 relevance: core
 ids:
   wikidata: Q3720103
   imdb: nm0005557
+bio: >-
+  Edy Williams was one of the chorus girls at the nightclub in Rod Serling's "The Dummy" (1962), with Cliff
+  Robertson. It was one of her first parts on screen. Born in Salt Lake City, Utah, she had small parts in
+  Samuel Fuller's The Naked Kiss (1964), Harlow (1965), Nevada Smith (1966) and Good Times (1967), with
+  Sonny and Cher, and was a guest on Batman, The Beverly Hillbillies and Lost in Space. She is best known as
+  Ashley St. Ives in Russ Meyer's Beyond the Valley of the Dolls (1970), and was Faye Osborn in his next
+  film, The Seven Minutes (1971). Her later films include Dr. Minx (1975), Chained Heat (1983) and Hollywood
+  Hot Tubs (1984).
+timeline:
+- date: "1942-07-09"
+  text: "Born in Salt Lake City, Utah"
+- date: "1962-05-04"
+  text: "\"The Dummy\" airs"
+- date: "1964"
+  text: "The Naked Kiss, as Hatrack"
+- date: "1966"
+  text: "Batman, on television, three episodes"
+- date: "1970"
+  text: "Beyond the Valley of the Dolls, as Ashley St. Ives"
+- date: "1971"
+  text: "The Seven Minutes, as Faye Osborn"
+- date: "1983"
+  text: "Chained Heat"
 sources:
 - title: Edy Williams - Wikipedia
   url: https://en.wikipedia.org/wiki/Edy_Williams
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Edy Williams"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

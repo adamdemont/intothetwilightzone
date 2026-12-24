@@ -1,19 +1,39 @@
 name: Judy Strangis
 roles:
 - actor
-born: '1949'
+born: "1949-12-23"
 born_place: "Los Angeles County, California"
-bio: >-
-  Judy Strangis appeared as a child in "The Bard" (1963), the fourth-season comedy in which a hack writer conjures
-  up William Shakespeare. She is best known as the student Helen Loomis on Room 222 and as Dyna Girl in the Saturday-morning
-  series Electra Woman and Dyna Girl (1976).
 relevance: core
 ids:
   wikidata: Q6304611
   imdb: nm0833405
+bio: >-
+  Judy Strangis was Cora in Rod Serling's "The Bard" (1963), the comedy in which a bad writer has William
+  Shakespeare to work for him, with Jack Weston. She was 13. Born in Los Angeles County, California, she had
+  been in films since she was seven, first in Dragoon Wells Massacre (1957). From 1969 to 1974 she was Helen
+  Loomis, a student, in seventy episodes of Room 222, and in 1976 she was Dyna Girl in the Saturday-morning
+  series Electra Woman and Dyna Girl. She was also a guest on Batman, Bewitched, The Mod Squad and CHiPs. As
+  a voice actor she was Merilee in Butch Cassidy (1973), Rota Ree in Wheelie and the Chopper Bunch (1974)
+  and the lead in Goldie Gold and Action Jack (1981).
+timeline:
+- date: "1949-12-23"
+  text: "Born in Los Angeles County, California"
+- date: "1957"
+  text: "Dragoon Wells Massacre, her first film"
+- date: "1963-05-23"
+  text: "\"The Bard\" airs"
+- date: "1966"
+  text: "Batman, on television"
+- date: "1969"
+  text: "Room 222, as Helen Loomis"
+- date: "1976"
+  text: "Electra Woman and Dyna Girl, as Dyna Girl"
+- date: "1981"
+  text: "Goldie Gold and Action Jack, as the voice of Goldie Gold"
 sources:
 - title: Judy Strangis - Wikipedia
   url: https://en.wikipedia.org/wiki/Judy_Strangis
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Judy Strangis"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

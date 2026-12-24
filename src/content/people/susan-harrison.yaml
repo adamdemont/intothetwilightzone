@@ -1,21 +1,39 @@
 name: Susan Harrison
 born: '1938-08-26'
-died: '2019'
 born_place: "Leesburg, Florida"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Susan Harrison played the Ballerina, one of the five strangers trapped in a giant cylinder, in "Five Characters
-  in Search of an Exit" (1961). She made her name as Susan Hunsecker, the sister J.J. Hunsecker tries to control,
-  in Sweet Smell of Success (1957), and worked in television until the mid-1960s.
+died: "2019-03-05"
 relevance: core
 ids:
   wikidata: Q7647930
   imdb: nm0365893
+bio: >-
+  Susan Harrison was the ballerina, one of five strangers who wake in a great metal cylinder and do not know
+  who they are, in Rod Serling's "Five Characters in Search of an Exit" (1961). Born in Leesburg, Florida,
+  she went to the High School of Performing Arts in New York and studied acting at Boston University. In her
+  first film, Sweet Smell of Success (1957), she was Susan Hunsecker, the sister Burt Lancaster will not let
+  go. In the same year she was on Broadway in The Cave Dwellers, by William Saroyan. Her part in "In Lonely
+  Expectation", on Playhouse 90, brought her to Serling's notice. She was Ruby in Key Witness (1960), and a
+  guest on Bonanza and Alfred Hitchcock Presents. Her last credited part was on Breaking Point in 1963.
+timeline:
+- date: "1938-08-26"
+  text: "Born in Leesburg, Florida"
+- date: "1957"
+  text: "Sweet Smell of Success, as Susan Hunsecker; The Cave Dwellers, on Broadway"
+- date: "1960"
+  text: "Key Witness, as Ruby"
+- date: "1961-12-22"
+  text: "\"Five Characters in Search of an Exit\" airs"
+- date: "1963"
+  text: "Breaking Point, her last credited part"
+- date: "2019-03-05"
+  text: "Dies in Los Angeles, California, aged 80"
 sources:
 - title: Susan Harrison - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Harrison
+  note: "Career, dates and places. Read 2026-12-24."
 - title: 'Susan Harrison Dead: Sweet Smell of Success Actress Was 80 - The Hollywood Reporter'
   url: >-
     https://www.hollywoodreporter.com/news/susan-harrison-dead-sweet-smell-success-actress-was-80-1202087
@@ -26,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -1,31 +1,53 @@
 name: Rayford Barnes
 roles:
 - actor
+born_place: "Dallas, Texas"
 born: '1920-10-23'
 died: '2000-11-11'
-born_place: "Whitesboro, Texas"
 died_place: "Santa Monica, California"
-bio: >-
-  Rayford Barnes was a Dallas-born character actor, best known for Westerns, who appeared with Albert Salmi
-  in the original series episode "A Quality of Mercy". He played Ike Clanton on The Life and Legend of Wyatt
-  Earp and U.S. Marshal Ken Collins on The Dukes of Hazzard, and his films include Hondo and The Wild Bunch.
-  Before acting he had been a radio disc jockey and a Navy navigator in the Second World War.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Rayford_Barnes
 relevance: core
 ids:
   wikidata: Q2134019
   imdb: nm0055736
+bio: >-
+  Rayford Barnes was Watkins, one of the tired soldiers ordered to attack a cave in the last days of the
+  war, in Rod Serling's "A Quality of Mercy" (1961), with Dean Stockwell and Albert Salmi. Born in Dallas,
+  Texas, he studied journalism at the University of Texas and was a Navy navigator in the Second World War.
+  He was a disc jockey in San Antonio before he acted for a living. He is best known for westerns. On
+  television he was Ike Clanton on The Life and Legend of Wyatt Earp, and in films he was Buck in Sam
+  Peckinpah's The Wild Bunch (1969), Crimp in The Hunting Party (1971) and Sergeant Bellew in Breakheart
+  Pass (1975). He was a guest on Gunsmoke, Bonanza, Rawhide, The Untouchables and The Dukes of Hazzard. His
+  last part was on ER, in 1996.
+timeline:
+- date: "1920-10-23"
+  text: "Born in Dallas, Texas"
+- date: "1954"
+  text: "The Desperado, as Ray Novak"
+- date: "1958"
+  text: "Fort Massacre, as Moss"
+- date: "1961-12-29"
+  text: "\"A Quality of Mercy\" airs"
+- date: "1969"
+  text: "The Wild Bunch, as Buck"
+- date: "1975"
+  text: "Breakheart Pass, as Sergeant Bellew"
+- date: "1996"
+  text: "ER, his last part"
+- date: "2000-11-11"
+  text: "Dies in California, aged 80"
 sources:
 - title: Rayford Barnes - Wikipedia
   url: https://en.wikipedia.org/wiki/Rayford_Barnes
-  note: Names his appearance in "A Quality of Mercy" but not his character.
+  note: 'Names his appearance in "A Quality of Mercy" but not his character. Career, dates and places read 2026-12-24.'
 - title: "Wikidata: Rayford Barnes"
   url: https://www.wikidata.org/wiki/Q2134019
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 tags:

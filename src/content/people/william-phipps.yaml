@@ -2,20 +2,47 @@ name: William Phipps
 roles:
 - actor
 - voice actor
+died_place: "Santa Monica, California"
 born: '1922-02-04'
 died: '2018-06-01'
-bio: >-
-  William Phipps played a sergeant in Rod Serling's "The Purple Testament" (1960), about an infantry lieutenant
-  who sees a glow on the faces of men about to die. He was the speaking voice of Prince Charming in Disney's Cinderella
-  (1950) and appeared in 1950s science fiction films including Five and The War of the Worlds.
 relevance: core
+bio: >-
+  William Phipps was a sergeant in Rod Serling's "The Purple Testament" (1960), about a lieutenant who can
+  see which of his men will die. He grew up in St. Francisville, Illinois, and served in the Navy in the
+  Second World War, as a radio operator on ships in the Pacific. He trained at the Actors' Laboratory
+  Theatre in Hollywood, where Charles Laughton saw him and asked him to act in a play of his own. His first
+  film was Crossfire (1947). He was the speaking voice of Prince Charming in Walt Disney's Cinderella
+  (1950), and was in several of the science fiction films of the 1950s, among them The War of the Worlds and
+  Invaders from Mars, both in 1953. He was the painter Emile Bernard in Lust for Life (1956) and Theodore
+  Roosevelt in Eleanor and Franklin (1976). His last film was Sordid Lives (2000).
+timeline:
+- date: "1922-02-04"
+  text: "Born; grows up in St. Francisville, Illinois"
+- date: "1947"
+  text: "Crossfire, his first film"
+- date: "1950"
+  text: "Cinderella, as the voice of Prince Charming"
+- date: "1953"
+  text: "The War of the Worlds; Invaders from Mars"
+- date: "1956"
+  text: "Lust for Life, as Emile Bernard"
+- date: "1960-02-12"
+  text: "\"The Purple Testament\" airs"
+- date: "1976"
+  text: "Eleanor and Franklin, as Theodore Roosevelt"
+- date: "2000"
+  text: "Sordid Lives, his last film"
+- date: "2018-06-01"
+  text: "Dies in Santa Monica, California, aged 96"
 sources:
 - title: William Phipps - Wikipedia
-  url: https://en.wikipedia.org/wiki/William_Phipps
+  url: https://en.wikipedia.org/wiki/William_Edward_Phipps
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

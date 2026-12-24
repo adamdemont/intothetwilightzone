@@ -3,14 +3,41 @@ born: '1927-07-03'
 died: '2018-04-05'
 roles:
 - actor
-bio: >-
-  Tim O'Connor played Colonel Sloane, who arrives to rescue the colonists of a dying planet, in Serling's "On Thursday
-  We Leave for Home" (1963). He was Elliot Carson on Peyton Place and Dr. Huer on Buck Rogers in the 25th Century.
+born_place: "Chicago, Illinois"
+died_place: "Nevada City, California"
 relevance: core
+bio: >-
+  Tim O'Connor was Colonel Sloane, who comes to take a stranded colony back to Earth and finds that its
+  leader cannot let go, in Rod Serling's "On Thursday We Leave for Home" (1963), with James Whitmore. Born
+  in Chicago, Illinois, he moved to New York in 1953 and made his name in television, often as officials,
+  officers and policemen. He was in two episodes of The Outer Limits in 1964, and from 1965 to 1968 was
+  Elliot Carson on Peyton Place. He was Dr. Elias Huer on Buck Rogers in the 25th Century, and a guest on
+  Gunsmoke, Columbo, M*A*S*H and Wonder Woman. His films include The Groundstar Conspiracy (1972), Across
+  110th Street (1972) and Sssssss (1973). Later he directed plays for the Foothill Theater Company in Nevada
+  City, California.
+timeline:
+- date: "1927-07-03"
+  text: "Born in Chicago, Illinois"
+- date: "1963-05-02"
+  text: "\"On Thursday We Leave for Home\" airs"
+- date: "1964"
+  text: "The Outer Limits, two episodes"
+- date: "1965"
+  text: "Peyton Place, as Elliot Carson"
+- date: "1972"
+  text: "The Groundstar Conspiracy; Across 110th Street"
+- date: "1979"
+  text: "Buck Rogers in the 25th Century, as Dr. Huer"
+- date: "2011"
+  text: "Dreams Awake, his last film"
+- date: "2018-04-05"
+  text: "Dies in Nevada City, California, aged 90"
 sources:
 - title: Tim O'Connor - Wikipedia
-  url: https://en.wikipedia.org/wiki/Tim_O%27Connor
+  url: https://en.wikipedia.org/wiki/Tim_O%27Connor_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

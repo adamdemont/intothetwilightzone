@@ -2,20 +2,44 @@ name: Susan Cummings
 born: '1930-07-10'
 died: '2016-12-03'
 born_place: "Bavaria, Germany"
-died_place: "Sun Lakes, Arizona"
 roles:
 - actor
-bio: >-
-  Susan Cummings played Pat, the cryptographer's assistant who decodes the Kanamit book and shouts its famous warning,
-  in "To Serve Man" (1962). She co-starred in the western series Union Pacific and appeared in 1950s westerns before
-  retiring from acting.
+died_place: "Chandler, Arizona"
 relevance: core
 ids:
   wikidata: Q100220
   imdb: nm0191966
+bio: >-
+  Susan Cummings was Pat, who goes on working at the Kanamit book after everyone else has stopped, and runs
+  to the ship with what she has found, in Rod Serling's "To Serve Man" (1962), with Lloyd Bochner. Born
+  Gerda Susanne Tafel in Bavaria, Germany, she came to the United States at seven and grew up in Newark, New
+  Jersey, where her father had a bakery. As a girl she was on an early television show in New York, and in
+  1945 joined Carousel on Broadway. Her films include Security Risk (1954), Swamp Women (1956), Utah Blaine
+  (1957) and Samuel Fuller's Verboten! (1959). She was Georgia on the western series Union Pacific, in 1958
+  and 1959, and a guest on Perry Mason, Gunsmoke and Peter Gunn. Her last film was A Time for Love (1974).
+timeline:
+- date: "1930-07-10"
+  text: "Born in Bavaria, Germany"
+- date: "1938"
+  text: "Comes to the United States"
+- date: "1945"
+  text: "Carousel, on Broadway"
+- date: "1954"
+  text: "Security Risk"
+- date: "1958"
+  text: "Union Pacific, on television, as Georgia"
+- date: "1959"
+  text: "Verboten!"
+- date: "1962-03-02"
+  text: "\"To Serve Man\" airs"
+- date: "1974"
+  text: "A Time for Love, her last film"
+- date: "2016-12-03"
+  text: "Dies in Chandler, Arizona, aged 86"
 sources:
 - title: Susan Cummings (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Cummings_(actress)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: To Serve Man (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/To_Serve_Man_(The_Twilight_Zone)
 - title: "Wikidata: Susan Cummings (actress)"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

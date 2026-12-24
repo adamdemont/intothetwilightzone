@@ -2,21 +2,45 @@ name: Ralph Helfer
 roles:
 - animal trainer
 - crew
+born: "1931-04-09"
+born_place: "Chicago, Illinois"
 tz_credits:
 - series: The Twilight Zone (1959)
   work: series
   role: animal supervisor (uncredited)
 bio: >-
-  Ralph Helfer supplied and supervised animals for the original Twilight Zone, including the lion and leopard used
-  in the early 1960s episodes, through his company Nature's Haven Wild Animal Rental. He was known for training
-  wild animals through affection rather than fear, an approach he called affection training. His animals appeared
-  in many films and series, including Daktari and Clarence the Cross-Eyed Lion, and he later wrote books including
-  Modoc.
+  Ralph Helfer supplied and handled animals for The Twilight Zone, without a credit on screen. Born in
+  Chicago, Illinois, he moved to Hollywood as a boy. In 1955 he bought land at Vasquez Rocks in California
+  to train animals for films, and called it Nature's Haven. He taught by what he named affection training,
+  with kindness and respect in place of fear. His best-known animal was the lion Zamba. In the 1960s he
+  moved to Soledad Canyon and founded Africa U.S.A., home to 1,500 animals, among them Judy the chimpanzee
+  of Daktari and Ben, the bear of Gentle Ben. The Star Trek episode "Shore Leave" was also filmed there. A
+  flood in January 1969 did great damage. He later turned to writing, and his books include The Beauty of
+  the Beasts (1990), Modoc (1998) and Zamba (2005).
+timeline:
+- date: "1931-04-09"
+  text: "Born in Chicago, Illinois"
+- date: "1955"
+  text: "Buys land at Vasquez Rocks, California, for Nature's Haven"
+- date: "1963"
+  text: "Moves to Soledad Canyon and founds Africa U.S.A."
+- date: "1966"
+  text: "Daktari, a television series filmed at Africa U.S.A."
+- date: "1969"
+  text: "A flood damages Africa U.S.A."
+- date: "1981"
+  text: "Savage Harvest, a film he wrote and produced"
+- date: "1998"
+  text: "Modoc, a book about an elephant"
 sources:
+- title: "Ralph Helfer - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Ralph_Helfer
+  note: "Career, dates and places. Read 2026-12-24."
 - title: 'IMDb: The Twilight Zone (1959-1964) full credits'
   url: https://m.imdb.com/title/tt0052520/fullcredits/cast
 research_confidence: low
 relevance: core
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/crew

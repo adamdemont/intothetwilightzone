@@ -5,18 +5,44 @@ born: '1933-09-28'
 died: '2021-05-27'
 born_place: "Queens, New York"
 died_place: "Belfast, Maine"
-bio: >-
-  Robert Hogan was Robert Blake, the fiancé a young heiress runs from, in "Spur of the Moment" (1964), and
-  appeared in "Brenda" (1971), the second-season Night Gallery segment about a lonely girl who befriends a
-  shambling creature on an island. A busy television character actor, he had recurring roles on Peyton Place
-  and Days of Our Lives.
 relevance: core
 ids:
   wikidata: Q1928335
   imdb: nm0389611
+bio: >-
+  Robert Hogan was Robert Blake, the man a young heiress is engaged to and leaves, in Richard Matheson's
+  "Spur of the Moment" (1964). He was also in the Night Gallery segment "Brenda" (1971). Born in Queens, New
+  York, he served in the Army during the Korean War, began to study engineering and changed to the American
+  Academy of Dramatic Arts. Bernard Fein, his friend, gave his name to the hero of Hogan's Heroes, the
+  series Fein helped to create, and Hogan was a guest on it in 1965. On television he was the Reverend Tom
+  Winter on Peyton Place, Greg Stemple on Alice, Sam Haller on Operation Petticoat and Louis Sobotka on The
+  Wire. On Broadway he was in A Few Good Men (1989) as Captain Markinson, and he won an Outer Critics Circle
+  Award for Never the Sinner (1998).
+timeline:
+- date: "1933-09-28"
+  text: "Born in Queens, New York"
+- date: "1961"
+  text: "Call Me by My Rightful Name, off Broadway, with Robert Duvall"
+- date: "1964-02-21"
+  text: "\"Spur of the Moment\" airs"
+- date: "1967"
+  text: "Peyton Place, as Reverend Tom Winter"
+- date: "1971-11-03"
+  text: "Night Gallery, \"Brenda\""
+- date: "1978"
+  text: "Operation Petticoat, on television, as Sam Haller"
+- date: "1989"
+  text: "A Few Good Men, on Broadway, as Captain Markinson"
+- date: "1998"
+  text: "Never the Sinner; Outer Critics Circle Award"
+- date: "2003"
+  text: "The Wire, as Louis Sobotka"
+- date: "2021-05-27"
+  text: "Dies in Belfast, Maine, aged 87"
 sources:
 - title: Robert Hogan (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Hogan_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Robert Hogan (actor)"
@@ -24,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
+depth: A
 last_verified: '2026-12-24'
 categories:
 - people/actors

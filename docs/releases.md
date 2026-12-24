@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Twenty-five more people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for twenty-five more people, among them Susan Cummings ("To Serve Man"), Susan Harrison ("Five
+  Characters in Search of an Exit"), Sarah Marshall and Robert Sampson, the parents in "Little Girl Lost", Tim O'Connor ("On Thursday We
+  Leave for Home"), Tom Reese ("The Midnight Sun"), the writers John Furia Jr., Jerry McNeely and Robert Presnell Jr., the director Robert
+  Gist and the animal trainer Ralph Helfer.
+- See four corrected facts on the Corrections page.
+
+Known not to work yet:
+- About 65 people of the original series still have short pages or none. Most of them have left few published traces.
+
 ## 2026-12-24 — Seventeen more people of the original series
 
 Visitors can now:

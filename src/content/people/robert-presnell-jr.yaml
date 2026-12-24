@@ -1,25 +1,55 @@
 name: Robert Presnell Jr.
-born: '1914'
-died: '1986'
 born_place: "Chicago, Illinois"
 roles:
 - writer
-bio: >-
-  Robert Presnell Jr. wrote "The Chaser," the first-season episode adapted from John Collier's short story about
-  a lovesick man who buys a love potion and learns what the old pharmacist really sells. He was a Hollywood screenwriter
-  of 1950s and 1960s features and television. His father, Robert Presnell Sr., was also a screenwriter.
+born: "1914-07-21"
+died: "1986-06-14"
+died_place: "Sherman Oaks, California"
 relevance: core
 ids:
   wikidata: Q60830266
   imdb: nm0696189
+bio: >-
+  Robert Presnell Jr. wrote "The Chaser" (1960), about a man who buys a love potion that works too well,
+  from the short story by John Collier. Born in Chicago, Illinois, the son of a screenwriter, he was a
+  reporter for the Milwaukee Journal, and then went to New York to work in radio, where he directed I Love a
+  Mystery and The Orson Welles Show. In 1947 he was one of the writers of Hollywood Fights Back, a broadcast
+  against the hearings of the House Un-American Activities Committee. His films include Man in the Attic
+  (1953), Legend of the Lost (1957), Conspiracy of Hearts (1960), nominated for a Golden Globe, and The
+  Third Day (1965), and he wrote a novel, Edgell's Island (1951). For television he wrote Ritual of Evil
+  (1970) and episodes of The Virginian, McCloud and Banacek. He was married for forty years to Marsha Hunt,
+  who was in "Spur of the Moment" (1964).
+timeline:
+- date: "1914-07-21"
+  text: "Born in Chicago, Illinois"
+- date: "1941"
+  text: "The Orson Welles Show, on radio, as director"
+- date: "1946"
+  text: "Marries the actress Marsha Hunt"
+- date: "1951"
+  text: "Edgell's Island, a novel"
+- date: "1953"
+  text: "Man in the Attic"
+- date: "1957"
+  text: "Legend of the Lost"
+- date: "1960"
+  text: "Conspiracy of Hearts"
+- date: "1960-05-13"
+  text: "\"The Chaser\" airs"
+- date: "1970"
+  text: "Ritual of Evil, for television"
+- date: "1986-06-14"
+  text: "Dies in Sherman Oaks, California, aged 71"
 sources:
 - title: Robert Presnell Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Presnell_Jr.
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Robert Presnell Jr."
   url: https://www.wikidata.org/wiki/Q60830266
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/writers

@@ -1,21 +1,44 @@
 name: Jennifer Howard
-born: '1925'
-died: '1993'
 born_place: "Manhattan, New York"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Jennifer Howard played the nurse in "Eye of the Beholder" (1960), one of the hospital staff whose faces stay hidden
-  until the episode's famous reveal. The daughter of playwright Sidney Howard, she acted on stage and in television
-  in the 1950s and 60s and was the first wife of producer Samuel Goldwyn Jr.
+born: "1925-03-23"
+died: "1993-12-14"
 relevance: core
 ids:
   wikidata: Q6178451
   imdb: nm0397379
+bio: >-
+  Jennifer Howard was one of the nurses whose faces are kept in shadow in Rod Serling's "Eye of the
+  Beholder" (1960), with Maxine Stuart and Donna Douglas. Born in Manhattan, New York, the daughter of the
+  playwright Sidney Howard and the actress Clare Eames, she was a founding member of the Actors Studio in
+  1947. On Broadway she was in The Winter's Tale (1946), The Fatal Weakness and Sundown Beach (1948). On
+  television she was in five episodes of Perry Mason, and in Cheyenne, Checkmate, The Thin Man and "The
+  Foghorn" (1958) on Alfred Hitchcock Presents. Her films include House of Women (1962) and The Chapman
+  Report (1962). She was also a painter. She was the first wife of the producer Samuel Goldwyn Jr. and the
+  mother of the actor Tony Goldwyn.
+timeline:
+- date: "1925-03-23"
+  text: "Born in Manhattan, New York"
+- date: "1947"
+  text: "A founding member of the Actors Studio"
+- date: "1948"
+  text: "Sundown Beach, on Broadway"
+- date: "1958"
+  text: "Alfred Hitchcock Presents, \"The Foghorn\""
+- date: "1959"
+  text: "Perry Mason, the first of five episodes"
+- date: "1960-11-11"
+  text: "\"Eye of the Beholder\" airs"
+- date: "1962"
+  text: "House of Women; The Chapman Report"
+- date: "1993-12-14"
+  text: "Dies in Los Angeles, California, aged 68"
 sources:
 - title: Jennifer Howard (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jennifer_Howard_(actress)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Did you know two actresses played Janet Tyler in this popular Twilight Zone episode? - MeTV
   url: >-
     https://metv.com/stories/did-you-know-two-actresses-played-janet-tyler-in-this-popular-twilight-zone-episode
@@ -24,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

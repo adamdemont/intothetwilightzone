@@ -1,20 +1,44 @@
 name: Robert Sorrells
 roles:
 - actor
+born_place: "Dallas, Texas"
+died_place: "Vacaville, California"
 born: '1930-06-29'
 died: '2019-06-11'
-bio: >-
-  Robert Sorrells played Casey, the robot pitcher built to look human who joins a hapless minor-league team, in
-  "The Mighty Casey" (1960); the episode was reshot after the original lead, Paul Douglas, died before it aired.
-  A busy television character actor of the 1950s through the 1980s, he was convicted in 2004 of the murder of a
-  man in a Simi Valley bar.
 relevance: core
 ids:
   wikidata: Q7349923
   imdb: nm0815171
+bio: >-
+  Robert Sorrells was Casey, the pitcher who never loses because he is a robot, and who stops winning when
+  he is given a heart, in Rod Serling's "The Mighty Casey" (1960), with Jack Warden. Born in Dallas, Texas,
+  he acted from 1959 to 1990. He was a regular on the Navy comedy Ensign O'Toole (1962), and a guest on
+  Gunsmoke, Bonanza, The Outer Limits, Bewitched and The Fugitive. His films include Morituri (1965),
+  Gunfight in Abilene (1967), Death of a Gunfighter (1969), Bound for Glory (1976), as the father of Woody
+  Guthrie, and Fletch (1985), as Marvin Stanwyk. In 2004 he shot two men at a bar in Simi Valley,
+  California, and killed one of them, Arthur DeLong. He pleaded guilty, was sentenced in 2005 to 32 years to
+  life, and died in prison.
+timeline:
+- date: "1930-06-29"
+  text: "Born in Dallas, Texas"
+- date: "1960-06-17"
+  text: "\"The Mighty Casey\" airs"
+- date: "1962"
+  text: "Ensign O'Toole, on television"
+- date: "1965"
+  text: "Morituri"
+- date: "1976"
+  text: "Bound for Glory, as Woody Guthrie's father"
+- date: "1985"
+  text: "Fletch, as Marvin Stanwyk"
+- date: "2005"
+  text: "Pleads guilty to a murder committed in 2004 and is sentenced to 32 years to life"
+- date: "2019-06-11"
+  text: "Dies in prison in Vacaville, California, aged 88"
 sources:
 - title: Robert Sorrells - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Sorrells
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Robert Sorrells"
@@ -22,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, identifiers (Wikidata, IMDb). Corrects born from 1930-06-26 to 1930-06-29: Wikidata and the Wikipedia article (revision 1378779251) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

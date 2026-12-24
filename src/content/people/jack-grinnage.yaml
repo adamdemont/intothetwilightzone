@@ -3,17 +3,41 @@ born: '1931-01-20'
 born_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Jack Grinnage appeared in "The Mind and the Matter" (1961), the comic episode in which Shelley Berman's misanthropic
-  clerk uses a book on mind power to wish everyone else out of existence. He played Moose in Rebel Without a Cause
-  and the reporter Ron Updyke on Kolchak: The Night Stalker.
 relevance: core
 ids:
   wikidata: Q28147564
   imdb: nm0342466
+bio: >-
+  Jack Grinnage was Henry, the friendly, clumsy office boy who gets on a clerk's nerves, in Rod Serling's
+  "The Mind and the Matter" (1961), with Shelley Berman. Born Jack Eugene Stewart in Los Angeles,
+  California, he was one of the gang, Moose, in Rebel Without a Cause (1955), and was with Elvis Presley in
+  King Creole (1958), as Dummy. In 1961 he was on Broadway in the revue The Billy Barnes People. He is best
+  known as Ron Updyke, the fussy rival of Darren McGavin's reporter on Kolchak: The Night Stalker (1974). He
+  was a guest on Father Knows Best, Wagon Train, Gunsmoke, The Beverly Hillbillies and Lou Grant, and worked
+  on into his eighties, in Six Feet Under, Scrubs and The Kids Are Alright (2018).
+timeline:
+- date: "1931-01-20"
+  text: "Born in Los Angeles, California"
+- date: "1955"
+  text: "Rebel Without a Cause, as Moose"
+- date: "1958"
+  text: "King Creole, as Dummy"
+- date: "1961"
+  text: "The Billy Barnes People, on Broadway"
+- date: "1961-05-12"
+  text: "\"The Mind and the Matter\" airs"
+- date: "1965"
+  text: "The Monster"
+- date: "1974"
+  text: "Kolchak: The Night Stalker, as Ron Updyke"
+- date: "2009"
+  text: "Scrubs"
+- date: "2018"
+  text: "The Kids Are Alright"
 sources:
 - title: Jack Grinnage - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Grinnage
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Jack Grinnage"
@@ -21,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

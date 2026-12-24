@@ -1,22 +1,50 @@
 name: Sarah Marshall
 roles:
 - actor
+born_place: "London, England"
+died_place: "Los Angeles, California"
 born: '1933-05-25'
 died: '2014-01-18'
-bio: >-
-  Sarah Marshall played Ruth Miller, the mother whose daughter falls through a wall into another dimension, in "Little
-  Girl Lost" (1962), Richard Matheson's script that inspired parts of Poltergeist. The daughter of actor Herbert
-  Marshall, she played Dr. Helen Noel in Star Trek's "Dagger of the Mind."
 relevance: core
+bio: >-
+  Sarah Marshall was Ruth Miller, the mother who can hear her lost daughter but not find her, in Richard
+  Matheson's "Little Girl Lost" (1962). Born in London, she was the daughter of two actors, Edna Best and
+  Herbert Marshall, and moved to Los Angeles with her mother. She made her Broadway debut in Dream Girl
+  (1951), won a Theatre World Award as Bonnie Dee in The Ponder Heart (1956) and was nominated for a Tony
+  Award for Goodbye Charlie, in 1960. Her films include The Long, Hot Summer (1958), A Rage to Live (1965)
+  and Lord Love a Duck (1966). On television she was a guest in the Star Trek episode "The Deadly Years"
+  (1967), on Alfred Hitchcock Presents and on The Wild Wild West, and a regular on Miss Winslow & Son
+  (1979).
+timeline:
+- date: "1933-05-25"
+  text: "Born in London, England"
+- date: "1951"
+  text: "Dream Girl, her Broadway debut"
+- date: "1956"
+  text: "The Ponder Heart, on Broadway; Theatre World Award"
+- date: "1958"
+  text: "The Long, Hot Summer, as Agnes Stewart"
+- date: "1960"
+  text: "Tony nomination for Goodbye Charlie"
+- date: "1962-03-16"
+  text: "\"Little Girl Lost\" airs"
+- date: "1967"
+  text: "Star Trek, \"The Deadly Years\""
+- date: "1979"
+  text: "Miss Winslow & Son, on television"
+- date: "2014-01-18"
+  text: "Dies in Los Angeles, California, aged 80"
 sources:
 - title: Sarah Marshall (actress) - Wikipedia
-  url: https://en.wikipedia.org/wiki/Sarah_Marshall_(actress)
+  url: https://en.wikipedia.org/wiki/Sarah_Marshall_(British_actress)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Little Girl Lost (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Little_Girl_Lost_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:
