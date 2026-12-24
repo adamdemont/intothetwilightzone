@@ -1,33 +1,66 @@
 ---
+// "How we source" (docs/plan.md, T3): why a visitor or a rights holder can trust what is here. Same address as before.
 import Base from '../layouts/Base.astro';
 import { LINK_KINDS } from '../lib/link-kinds.mjs';
+import { allCorrections } from '../lib/corrections';
+import { HELP_EMAIL, DMCA_EMAIL } from '../lib/site-email';
+const corrections = await allCorrections();
 ---
-<Base title="Sources and policy" description="How IntoTheTwilightZone.com sources its facts and handles copyrighted material.">
-  <h1>Sources and policy</h1>
-  <p class="lead">This site hosts facts, original writing and short attributed excerpts. Everything else is linked, not copied.</p>
-  <h2>What the site publishes</h2>
+<Base title="How we source" description="How IntoTheTwilightZone.com finds, checks and corrects its facts, grades connections to the show, and handles copyrighted material.">
+  <h1>How we source</h1>
+  <p class="lead">Every record here names where its facts come from. This page explains what we accept as a source, how sure we are of each connection, what we host and what we only link to, and what happens when we are wrong.</p>
+
+  <h2 id="records">How a record is made</h2>
+  <ol>
+    <li><strong>It has a tie to the show.</strong> The Twilight Zone in any form, Night Gallery, Rod Serling, or a later work with a stated link to them.</li>
+    <li><strong>Its facts come from named sources.</strong> They are listed at the foot of its page, with a link wherever one exists.</li>
+    <li><strong>It is written in our own words.</strong> Quotations are short, marked and credited.</li>
+    <li><strong>Gaps stay gaps.</strong> If we can't find a source, we leave the fact out. If sources disagree, the page says so or keeps the better-supported one.</li>
+    <li><strong>It is dated.</strong> "Last verified" is the day its facts were last read against a source.</li>
+  </ol>
+  <p>To check any fact, scroll to Sources on its page and follow the link.</p>
+
+  <h2 id="sources">What counts as a source</h2>
+  <p>We prefer the first kind that exists, in this order.</p>
+  <dl class="facts">
+    <dt>First hand</dt><dd>The work itself and its on-screen credits, the people who made it speaking for themselves, studio and publisher pages, copyright records, and papers held by archives and universities.</dd>
+    <dt>Published</dt><dd>Newspapers, trade papers, books, museum and film-institute catalogs, and scholarly writing.</dd>
+    <dt>Reference</dt><dd>Wikipedia, Wikidata, IMDb and similar databases. Many dates and cast lists rest on these, and the page names which.</dd>
+    <dt>Fan research</dt><dd>Fan sites, wikis and podcasts, credited by name. They often know things nobody else wrote down, and we say when they are all we have.</dd>
+    <dt>Our own notes</dt><dd>A small number of records still rest only on the research spreadsheets this site grew from. Their source line says exactly that until a published source is found.</dd>
+  </dl>
+
+  <h2 id="grading">How connections are graded</h2>
+  <p>When we say a film, song or book is linked to an episode, the link carries one of three marks.</p>
+  <dl class="facts">
+    <dt><span class="tag confirmed-by-creator">Confirmed by its makers</span></dt><dd>The writer, director or studio behind the later work has said so publicly, and we cite where.</dd>
+    <dt><span class="tag documented">Documented</span></dt><dd>A published source (press, a book, a critic) makes the connection, and we cite it.</dd>
+    <dt><span class="tag fan-noted">Noted by fans</span></dt><dd>Fans have pointed it out (a fan wiki, a forum, a fan's suggestion here), but no published source confirms it yet. It is shown for completeness and clearly labeled. Only a source moves it up a level; fans who have one can send it with "Suggest a correction".</dd>
+  </dl>
+
+  <h2 id="corrections">When we are wrong</h2>
+  <p>We fix the page, note the change on it, and add it to the <a href="/corrections/">public corrections log</a>, which has {corrections.length} entries. To report a mistake, use "Suggest a correction" under any page's sources or <a href="/contribute/suggest/">send it here</a>. We name the person who reported it only if they ask us to.</p>
+
+  <h2 id="hosted">What the site hosts</h2>
   <ul>
-    <li>Facts: titles, air dates, credits, runtimes and production codes, organised in our own structure.</li>
+    <li>Facts: titles, air dates, credits, running times and production codes, organized in our own structure.</li>
     <li>Original writing: synopses, essays, lists and analysis written for this site.</li>
     <li>Short excerpts with citations: a sentence or two of narration, the single lyric line that mentions the show, or a brief public quote about its influence.</li>
-    <li>Public-domain and freely licensed material, with attribution.</li>
+    <li>Pictures and documents that are in the public domain or freely licensed, each with its maker, license and source on the <a href="/credits/images/">image credits</a> page.</li>
   </ul>
-  <h2>What the site links to instead</h2>
+  <h2 id="linked">What the site links to instead</h2>
   <ul>
-    <li>Episodes, clips, trailers and music: official channels and streaming services.</li>
+    <li>Episodes, clips, trailers and music: official channels and streaming services. Players on our pages play from the service that hosts the recording.</li>
     <li>Scripts, letters, academic essays, manuals and magazine scans: the archive, library or publisher that holds them.</li>
+    <li>Posters, covers, title cards, logos and episode frames are never copied here.</li>
   </ul>
+
+  <h2 id="rights">Rights holders</h2>
+  <p>This is an independent fan site with <a href="/about/#disclaimer">no affiliation</a> to CBS, Paramount or the Serling estate. It sells nothing and carries no advertising. To ask for something to be changed, credited or removed, use the <a href="/copyright/">copyright page</a> or write to <a href={`mailto:${DMCA_EMAIL}`}>{DMCA_EMAIL}</a>. For anything else, write to <a href={`mailto:${HELP_EMAIL}`}>{HELP_EMAIL}</a>.</p>
+
   <h2 id="link-icons">What the link icons mean</h2>
   <p>Lists of links and sources show a small icon for the kind of site each link goes to. The icons are drawn for this site; we never use another site's logo, which belongs to its owner.</p>
   <ul class="plain link-icons">
     {Object.entries(LINK_KINDS).map(([k, v]) => <li><span data-link={k}>{v.label}</span></li>)}
   </ul>
-  <h2 id="grading">How connections are graded</h2>
-  <dl class="facts">
-    <dt><span class="tag confirmed-by-creator">Confirmed by its makers</span></dt><dd>The writer, director or studio behind the later work has said so publicly, and we cite where.</dd>
-    <dt><span class="tag documented">Documented</span></dt><dd>A published source (press, a book, a critic) makes the connection, and we cite it.</dd>
-    <dt><span class="tag fan-noted">Noted by fans</span></dt><dd>Fans have pointed it out (a fan wiki, a forum, a fan's suggestion here), but no published source confirms it yet. It is shown for completeness and clearly labelled. Only a source moves it up a level; fans who have one can send it with "Suggest a correction".</dd>
-  </dl>
-  <h2>Corrections and takedown</h2>
-  <p>See <a href="/about/#contact">Contact and corrections</a>.</p>
 </Base>

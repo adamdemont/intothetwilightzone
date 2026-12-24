@@ -12,6 +12,7 @@
 // 5. Every record needs at least one source.
 // 6. Every hosted picture (data/images/images.yaml) has its file, alt text, a maker, an accepted license and a
 //    source page, and points at records that exist (people and organizations may be derived from credits).
+// 7. Every correction (data/corrections.yaml) is complete, dated, unique and points at a record that exists.
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -92,6 +93,22 @@ if (fs.existsSync(imagesFile)) {
   }
   console.log(`${imgs.length} pictures checked.`);
 }
+
+const corrections = YAML.parse(fs.readFileSync(path.join(root, 'data/corrections.yaml'), 'utf8')) ?? [];
+const seenCorrections = new Set();
+for (const c of corrections) {
+  const at = `corrections.yaml ${c.date} ${c.record}`;
+  const today = new Date().toISOString().slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(c.date ?? '') || Number.isNaN(Date.parse(c.date)) || c.date > today) findings.push(`${at}: date must be a past day, YYYY-MM-DD`);
+  if (!records.has(c.record)) findings.push(`${at}: record does not exist`);
+  if (!['fact', 'credit', 'link', 'rights'].includes(c.kind)) findings.push(`${at}: kind "${c.kind}" is not fact, credit, link or rights`);
+  for (const f of ['was', 'now']) if (typeof c[f] !== 'string' || !c[f].trim() || c[f].includes('\n')) findings.push(`${at}: ${f} must be one line of text`);
+  if (!c.source?.title || !/^https?:\/\//.test(c.source?.url ?? '')) findings.push(`${at}: source needs a title and a link`);
+  const id = `${c.record}|${c.date}|${c.now}`;
+  if (seenCorrections.has(id)) findings.push(`${at}: the same correction twice`);
+  seenCorrections.add(id);
+}
+console.log(`${corrections.length} corrections checked.`);
 
 console.log(`${records.size} records checked.`);
 for (const w of warnings) console.log('! ' + w);

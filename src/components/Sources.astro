@@ -2,8 +2,11 @@
 interface Props { sources: { title: string; url?: string; author?: string; publisher?: string; note?: string }[]; verified?: string }
 const { sources, verified } = Astro.props;
 import { correctionUrl } from '../lib/fan/contribute';
+import { correctionsAt } from '../lib/corrections';
+import { formatDate } from '../lib/data';
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const pageTitle = Astro.url.pathname.replace(/^\/|\/$/g, '');
+const corrections = await correctionsAt(Astro.url.pathname);
 ---
 <section class="sources link-icons" data-pagefind-ignore>
   <h2>Sources</h2>
@@ -14,5 +17,8 @@ const pageTitle = Astro.url.pathname.replace(/^\/|\/$/g, '');
       ))}
     </ul>
   )}
+  {corrections.map((c) => (
+    <p class="small"><strong>Corrected {formatDate(c.date)}.</strong> Before: {c.was} Now: {c.now} <a href={c.source.url} rel="noopener">{c.source.title}</a>. <a href="/corrections/">All corrections</a></p>
+  ))}
   <p class="small muted">{verified ? `Last verified ${verified}.` : 'Not yet verified.'} <a href={correctionUrl(pageUrl, pageTitle)} rel="noopener">Suggest a correction</a> or <a href="/contribute/">send us something new</a>.</p>
 </section>

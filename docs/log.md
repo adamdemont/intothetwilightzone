@@ -8,6 +8,8 @@ What visitors gained is in [releases.md](releases.md).
 | Date | Decision | Why |
 |---|---|---|
 | 2026-12-24 | Adam accepted all six recommendations, on condition that no unnecessary expense follows. GitHub Actions is fine; he has set a budget. | Working freely; Dec 4 and Dec 11 workbook presets approved; order of work; people tiers; three forums (mockup first); outreach waits for the exit checks. |
+| 2026-12-24 | December 4 and December 11 workbook presets applied. All but eight rows were "keep as it is". Each of the eight was read against a source first: Morgan, Laird, Andrews, Becker, Cole, Carradine and the Time Element actress changed; Kathleen Kennedy's segment was confirmed. | Adam accepted every preset. |
+| 2026-12-24 | The corrections log lists only changes whose old wording is known. | An entry that can't say what was wrong helps nobody and could mislead. |
 | 2026-12-24 | The charter, plan and log are the starting point for every new thread. | Adam ran the project-plan process; the expectations were spread over 25 decisions, 45 plans and chat. |
 | 2026-12-24 | Phases 0 to 6 count as finished except where plan.md names a gap; work resumes at hardening. | The site is live; restarting would redo approved work. |
 | 2026-12-24 | Bundle the search entries at build time with Pagefind's own setting; the function first planned is dropped. | 17,859 of 20,000 files used. Saves 7,114 files with identical results. A function would have used metered requests. |
@@ -38,6 +40,7 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 | 2 | Setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | **Before outreach** |
 | 3 | A postal address (PO box) and phone for the DMCA agent, never his home | **Before outreach** |
 | 4 | Add `VOTE_ALERT_EMAIL` in Cloudflare (row CF-12) | Nothing; alerts go to his admin address until then |
+| 6 | Whether "How we source" says that an AI tool helps research and write the records (recommended: yes) | Nothing; asked on a card 2026-12-24 |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
 
 ## Finished by Adam (never ask again)
