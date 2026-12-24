@@ -157,7 +157,7 @@ import { HELP_EMAIL } from '../../lib/site-email';
     function errorMessage(e: unknown) {
       if (e instanceof ApiError) return e.message;
       const name = (e as Error)?.name;
-      if (name === 'NotAllowedError' || name === 'AbortError') return 'The passkey request was cancelled or timed out.';
+      if (name === 'NotAllowedError' || name === 'AbortError') return 'The passkey request was canceled or timed out.';
       if (name === 'InvalidStateError') return 'This device already has a passkey for this account.';
       return 'Something went wrong with the passkey. Please try again.';
     }
@@ -166,7 +166,7 @@ import { HELP_EMAIL } from '../../lib/site-email';
     async function boot() {
       const m = await me(true);
       if (!m.config.features.accounts) return show('v-off');
-      if (hash.get('error')) flash({ google_cancelled: 'Google sign-in was cancelled.', expired: 'That took too long. Please try again.', google_failed: 'Google sign-in did not work. Please try again.', google_other_account: 'That Google account is linked to another member.', microsoft_cancelled: 'Microsoft sign-in was cancelled.', microsoft_failed: 'Microsoft sign-in did not work. Please try again.', microsoft_other_account: 'That Microsoft account is linked to another member.', suspended: 'This account is suspended.' }[hash.get('error')!] ?? 'Sign-in did not work. Please try again.');
+      if (hash.get('error')) flash({ google_cancelled: 'Google sign-in was canceled.', expired: 'That took too long. Please try again.', google_failed: 'Google sign-in did not work. Please try again.', google_other_account: 'That Google account is linked to another member.', microsoft_cancelled: 'Microsoft sign-in was canceled.', microsoft_failed: 'Microsoft sign-in did not work. Please try again.', microsoft_other_account: 'That Microsoft account is linked to another member.', suspended: 'This account is suspended.' }[hash.get('error')!] ?? 'Sign-in did not work. Please try again.');
       if (hash.get('signup') && !m.user) return finishView(hash.get('signup')!, hash.get('email'));
       if (m.user) return signedIn(m);
       signedOut(m);

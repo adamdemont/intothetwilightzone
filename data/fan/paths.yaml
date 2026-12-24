@@ -1,6 +1,6 @@
 # Curated viewing paths for /start/ and /paths/<slug>/.
 # Each step names an episode id (src/content/episodes/<series>/<id>.yaml) and a spoiler-free note in our own words.
-# Rankings and picks are the site's editorial opinion, labelled as such on the page.
+# Rankings and picks are the site's editorial opinion, labeled as such on the page.
 # ranked: true shows the steps as a numbered countdown. spoilers: true hides each ending behind the spoiler toggle.
 - slug: first-ten
   title: New to the Zone? Your first ten episodes
@@ -8,7 +8,7 @@
   intro: >-
     If you have never seen The Twilight Zone, start here. These ten episodes from the original 1959 to 1964 series
     cover its range: science fiction, fantasy, horror, comedy and quiet human drama, all under half an hour. Watch
-    them in this order and you will recognise the references that turn up everywhere else on this site. None of the
+    them in this order and you will recognize the references that turn up everywhere else on this site. None of the
     notes below gives away an ending.
   steps:
     - ref: 1959/where-is-everybody
@@ -18,7 +18,7 @@
     - ref: 1959/walking-distance
       note: Rod Serling's most personal script, about a tired man who walks back into his hometown. No monsters, just longing.
     - ref: 1959/the-monsters-are-due-on-maple-street
-      note: The power goes out on an ordinary street and the neighbours start looking at each other. Serling's sharpest parable about fear.
+      note: The power goes out on an ordinary street and the neighbors start looking at each other. Serling's sharpest parable about fear.
     - ref: 1959/eye-of-the-beholder
       note: A woman waits for her bandages to come off. Famous for its lighting and camera work as much as its story.
     - ref: 1959/nightmare-at-20-000-feet
@@ -30,7 +30,7 @@
     - ref: 1959/the-obsolete-man
       note: Burgess Meredith again, as a librarian on trial in a state that has banned books and God. Serling at his angriest.
     - ref: 1959/a-stop-at-willoughby
-      note: An exhausted ad man keeps dozing off on his commuter train and waking somewhere gentler. A favourite of Serling's own.
+      note: An exhausted ad man keeps dozing off on his commuter train and waking somewhere gentler. A favorite of Serling's own.
 
 - slug: essential-25
   title: The 25 essential episodes of the original series
@@ -52,7 +52,7 @@
     - ref: 1959/the-hitch-hiker
       note: A woman driving across the country keeps passing the same man thumbing a ride. Based on Lucille Fletcher's radio play.
     - ref: 1959/the-howling-man
-      note: A traveller seeks shelter at a remote monastery where the brothers keep a man locked in a cell. Charles Beaumont's gothic classic.
+      note: A traveler seeks shelter at a remote monastery where the brothers keep a man locked in a cell. Charles Beaumont's gothic classic.
     - ref: 1959/i-shot-an-arrow-into-the-air
       note: The crew of the first manned spaceflight crash on an unknown world with little water, and turn on one another.
     - ref: 1959/the-invaders
@@ -88,7 +88,7 @@
     - ref: 1959/long-live-walter-jameson
       note: A history professor who describes the Civil War a little too vividly. Charles Beaumont on the cost of living forever.
     - ref: 1959/the-big-tall-wish
-      note: An ageing boxer and the boy who believes in him. One of the first network dramas with a mostly Black cast, led by Ivan Dixon.
+      note: An aging boxer and the boy who believes in him. One of the first network dramas with a mostly Black cast, led by Ivan Dixon.
     - ref: 1959/the-silence
       note: A wealthy man bets a chatterbox a fortune that he cannot stay silent for a year.
 
@@ -106,13 +106,13 @@
     - ref: 1959/to-serve-man
       note: The one everyone quotes. The reveal is a single sentence, and it is perfect.
     - ref: 1959/time-enough-at-last
-      note: Cruel, simple and unforgettable. The prop at the centre of it has become an icon.
+      note: Cruel, simple and unforgettable. The prop at the center of it has become an icon.
     - ref: 1959/eye-of-the-beholder
       note: The whole episode is shot to keep one secret, and the reveal turns its meaning inside out.
     - ref: 1959/the-invaders
       note: Half an hour of near-silence pays off with one line of text.
     - ref: 1959/the-hitch-hiker
-      note: A slow realisation rather than a shock, which is why it lingers.
+      note: A slow realization rather than a shock, which is why it lingers.
     - ref: 1959/a-stop-at-willoughby
       note: A gentle fantasy with a final shot that changes everything that came before.
     - ref: 1959/the-after-hours
@@ -142,7 +142,7 @@
     - ref: 1959/number-12-looks-just-like-you
       note: The horror is in how happy everyone is.
     - ref: 1959/mirror-image
-      note: The sceptic gets the last scene.
+      note: The skeptic gets the last scene.
     - ref: 1985/examination-day
       note: The 1985 revival's most chilling ending, from Henry Slesar's short story.
     - ref: 1985/button-button
@@ -173,7 +173,7 @@
     - ref: 1959/the-obsolete-man
       note: Totalitarianism, books and the dignity of one man.
     - ref: 1959/the-shelter
-      note: Civil defence fears and how quickly civility breaks.
+      note: Civil defense fears and how quickly civility breaks.
     - ref: 1959/deaths-head-revisited
       note: Holocaust memory. Serling's closing narration argues that the camps must never be forgotten.
     - ref: 1959/the-midnight-sun

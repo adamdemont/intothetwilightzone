@@ -1,5 +1,5 @@
 # Approximate map positions for places whose record has no lat/lng yet, used only by /map/.
-# precision: site = the venue itself (from its well-known location); city = the town or city centre.
+# precision: site = the venue itself (from its well-known location); city = the town or city center.
 # Records' own lat/lng always win. Replace with exact coordinates in the location record when researched.
 wlw-radio-cincinnati-serling: { lat: 39.1031, lng: -84.5120, precision: city }
 wkrc-tv-cincinnati: { lat: 39.1031, lng: -84.5120, precision: city }

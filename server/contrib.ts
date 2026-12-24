@@ -58,8 +58,8 @@ export async function createUpload(ctx: Ctx) {
   const description = str(body, 'description', { max: 4000, label: 'the description' });
   const key = itemKey(body.itemKey);
   const rights = oneOf(body.rights, RIGHTS, 'rights statement');
-  const license = str(body, 'license', { max: 200, label: 'the licence' });
-  if (rights === 'licensed' && !license) throw new HttpError(400, 'missing_field', 'Please name the licence, for example CC BY 4.0.', { field: 'license' });
+  const license = str(body, 'license', { max: 200, label: 'the license' });
+  if (rights === 'licensed' && !license) throw new HttpError(400, 'missing_field', 'Please name the license, for example CC BY 4.0.', { field: 'license' });
   let text = '', link = '', filename = '', size = 0;
   if (kind === 'text') text = str(body, 'body', { max: 50000, min: 50, required: true, label: 'your piece' });
   if (kind === 'link') link = httpUrl(str(body, 'linkUrl', { max: 1000, required: true, label: 'the link' }), 'linkUrl');

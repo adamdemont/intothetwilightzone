@@ -159,7 +159,7 @@ export async function passkeyLoginVerify(ctx: Ctx) {
   if (!response || typeof response.id !== 'string') throw new HttpError(400, 'passkey_failed');
   const pk = await env.DB!.prepare('SELECT ID, CredentialID AS id, UserID AS user_id, PublicKey AS public_key, SignCount AS counter, Transports AS transports FROM UserPasskeys WHERE CredentialID = ?1')
     .bind(response.id).first<{ ID: number; id: string; user_id: number; public_key: string; counter: number; transports: string | null }>();
-  if (!pk) throw new HttpError(400, 'passkey_unknown', 'This site doesn\'t recognise that passkey. It may belong to an account that was deleted, or to another site.');
+  if (!pk) throw new HttpError(400, 'passkey_unknown', 'This site doesn\'t recognize that passkey. It may belong to an account that was deleted, or to another site.');
   const { rpID, origin } = rp(env, req);
   let v;
   try {
@@ -299,7 +299,7 @@ const OIDC: Record<Provider, {
     }),
   },
   microsoft: {
-    // "common" accepts personal Microsoft accounts and work or school accounts from any organisation.
+    // "common" accepts personal Microsoft accounts and work or school accounts from any organization.
     authorize: 'https://login.microsoftonline.com/common/oauth2/v2.0/authorize',
     token: 'https://login.microsoftonline.com/common/oauth2/v2.0/token',
     label: 'Microsoft',

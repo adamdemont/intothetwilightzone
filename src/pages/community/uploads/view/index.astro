@@ -37,7 +37,7 @@ import Base from '../../../../layouts/Base.astro';
           : u.kind === 'link' ? `<p><a class="btn primary" href='${esc(u.link_url)}' rel="nofollow ugc noopener" target="_blank">Open the link</a> <span class="small muted">${esc(new URL(u.link_url).hostname)}</span></p>`
           : `<div class="post"><div class="body">${renderText(u.body)}</div></div>`;
         $('desc').innerHTML = u.description ? renderText(u.description) : '';
-        $('rights').textContent = `${RIGHTS_LABEL[u.rights] ?? ''}${u.license ? ` · Licence: ${u.license}` : ''}. Shared by a member; IntoTheTwilightZone.com does not claim ownership.`;
+        $('rights').textContent = `${RIGHTS_LABEL[u.rights] ?? ''}${u.license ? ` · License: ${u.license}` : ''}. Shared by a member; IntoTheTwilightZone.com does not claim ownership.`;
         $('tools').innerHTML = u.mine ? `<button class="link-btn danger" id="withdraw">Withdraw this contribution</button>` : signedIn ? `<button class="link-btn" data-report-type="upload" data-report-id="${esc(u.id)}">Report</button>` : '';
         document.getElementById('withdraw')?.addEventListener('click', async (ev) => {
           const b = ev.target as HTMLButtonElement;

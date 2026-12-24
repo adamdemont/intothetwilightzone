@@ -27,7 +27,7 @@ export const CATEGORIES: Record<string, CategoryInfo> = {
       "Books are where The Twilight Zone has been studied, preserved and continued. Rod Serling turned his own teleplays into three bestselling story collections in 1960-1962, Marc Scott Zicree's The Twilight Zone Companion (1982) set the standard for episode guides, and Gauntlet Press later published Serling's complete Twilight Zone scripts in annotated volumes.",
       'Alongside them sit anthologies of the stories the show adapted, new fiction written under license, scholarship on the show\'s politics and craft, biographies of Serling and his writers, and a long tail of guides and puzzle books of very uneven quality.',
     ],
-    connection: 'Every book here is about the show, reprints or adapts its scripts and source stories, continues it in new fiction, or documents Rod Serling and Night Gallery. Self-published, unverified and duplicate titles are labelled rather than removed.',
+    connection: 'Every book here is about the show, reprints or adapts its scripts and source stories, continues it in new fiction, or documents Rod Serling and Night Gallery. Self-published, unverified and duplicate titles are labeled rather than removed.',
     subgroups: {
       'Art, poetry and puzzle books': 'Coloring, trivia, word-search, poetry and art books.',
       'Biography and memoir': 'Lives of Rod Serling and the show\'s writers.',
@@ -100,7 +100,7 @@ export const CATEGORIES: Record<string, CategoryInfo> = {
     description: 'Twilight Zone soundtracks, games, collectibles, artwork, stage shows, attractions, events, honors and fan communities.',
     intro: [
       "The show's afterlife off the screen is enormous: the 1993 Twilight Zone pinball machine designed by Pat Lawlor, Disney's Twilight Zone Tower of Terror rides, stage adaptations in London and across America, toys of Talky Tina and the Kanamit, soundtrack albums, conventions, and the honors Rod Serling received in his lifetime and after.",
-      'This is a reference catalogue: nothing here is for sale, and licensed and unlicensed items are labelled.',
+      'This is a reference catalog: nothing here is for sale, and licensed and unlicensed items are labeled.',
     ],
     connection: 'Each item is either an official Twilight Zone product or event, an honor to Rod Serling, or a resource about the show. Entries without a direct tie are marked tangential.',
   },
@@ -169,7 +169,7 @@ export const CATEGORIES: Record<string, CategoryInfo> = {
     description: 'Films, television, songs and books traced back to the Twilight Zone episodes that inspired them, with the evidence for each link.',
     intro: [
       'The Twilight Zone is one of the most borrowed-from works in popular culture. This page traces later films, shows, songs and books back to the specific episodes behind them, from official remakes and adaptations to homages, parodies and passing references.',
-      'Every link is labelled by its evidence: confirmed by the makers, documented by a published source, or noted by fans only. A resemblance is never presented as an influence.',
+      'Every link is labeled by its evidence: confirmed by the makers, documented by a published source, or noted by fans only. A resemblance is never presented as an influence.',
     ],
     connection: 'Each link names the later work, the episode it draws on, the kind of link and the evidence for it.',
   },

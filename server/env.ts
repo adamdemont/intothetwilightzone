@@ -18,7 +18,7 @@ export interface Env {
   /** Google sign-in (optional). */
   GOOGLE_CLIENT_ID?: string;
   GOOGLE_CLIENT_SECRET?: string;
-  /** Microsoft sign-in (optional): an app registration in Microsoft Entra for any organisation and personal accounts. */
+  /** Microsoft sign-in (optional): an app registration in Microsoft Entra for any organization and personal accounts. */
   MICROSOFT_CLIENT_ID?: string;
   MICROSOFT_CLIENT_SECRET?: string;
   /** Email sign-in links: either the EMAIL binding (Cloudflare Email Service) or a Resend API key. */
