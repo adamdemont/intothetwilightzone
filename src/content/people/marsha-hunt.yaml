@@ -5,18 +5,47 @@ born: '1917-10-17'
 died: '2022-09-07'
 born_place: "Chicago, Illinois"
 died_place: "Sherman Oaks, California"
-bio: >-
-  Marsha Hunt played the older Anne Henderson, the embittered woman in black who tries to stop her younger self
-  from making a fateful choice, in Richard Matheson's "Spur of the Moment" (1964). A 1940s MGM actress in Pride
-  and Prejudice and The Human Comedy, she was blacklisted in the McCarthy era and became a lifelong humanitarian
-  activist.
 relevance: core
 ids:
   wikidata: Q267814
   imdb: nm0402554
+bio: >-
+  Marsha Hunt was the mother, Mrs. Henderson, in "Spur of the Moment" (1964), Richard Matheson's story of a
+  young woman chased on horseback by a rider in black. Born in Chicago, Illinois, and raised in New York
+  City, she was a model before Paramount signed her at 17. She was Mary Bennet in Pride and Prejudice
+  (1940), and was in The Human Comedy (1943), Cry 'Havoc' (1943), None Shall Escape (1944) and Raw Deal
+  (1948). In 1947 she flew to Washington with other film people to protest the hearings on Communism in
+  Hollywood. She was named in Red Channels in 1950, and film work almost stopped. She turned to television,
+  and from 1955 to speaking about world hunger and the United Nations. She was in Johnny Got His Gun (1971)
+  and Star Trek: The Next Generation (1988). A documentary, Marsha Hunt's Sweet Adversity, appeared in 2015.
+  She lived to 104.
+timeline:
+- date: "1917-10-17"
+  text: "Born in Chicago, Illinois"
+- date: "1935-06"
+  text: "Signs with Paramount at 17"
+- date: "1940"
+  text: "Pride and Prejudice, as Mary Bennet"
+- date: "1947"
+  text: "Joins the Committee for the First Amendment and flies to Washington"
+- date: "1950"
+  text: "Named in Red Channels; film work almost stops"
+- date: "1955"
+  text: "Begins to speak around the country about world hunger"
+- date: "1964-02-21"
+  text: "\"Spur of the Moment\" airs"
+- date: "1971"
+  text: "Johnny Got His Gun"
+- date: "1988"
+  text: "Star Trek: The Next Generation, \"Too Short a Season\""
+- date: "2015"
+  text: "Marsha Hunt's Sweet Adversity, a documentary about her"
+- date: "2022-09-07"
+  text: "Dies in Sherman Oaks, California, aged 104"
 sources:
 - title: Marsha Hunt (actress, born 1917) - Wikipedia
   url: https://en.wikipedia.org/wiki/Marsha_Hunt_(actress,_born_1917)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Marsha Hunt (actress, born 1917)"
@@ -24,6 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

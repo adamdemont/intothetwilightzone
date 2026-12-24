@@ -5,17 +5,42 @@ born: '1922-05-05'
 died: '1992-09-04'
 born_place: "Amsterdam, Netherlands"
 died_place: "Cap d'Agde, France"
-bio: >-
-  John van Dreelen played Commissar Vassiloff, the KGB officer who traps a defector in a booby-trapped hotel room,
-  opposite Martin Landau in "The Jeopardy Room" (1964). The Dutch actor made a career of playing European officers
-  and diplomats in American television of the 1960s .
 relevance: core
 ids:
   wikidata: Q515064
   imdb: nm0886657
+bio: >-
+  John van Dreelen was Commissar Vassiloff, who prefers to kill with style and hides a bomb in his victim's
+  hotel room, in Rod Serling's "The Jeopardy Room" (1964), with Martin Landau. Born in Amsterdam, in the
+  Netherlands, the son of a Dutch actor, he studied at the Sorbonne in Paris and spoke several languages. In
+  the German occupation he was sent to a labor camp, and escaped from it dressed as a German officer. Later
+  he played a good many of them. His films include The Last Ten Days (1955), The Leech Woman, 13 Ghosts and
+  Beyond the Time Barrier (all 1960), Von Ryan's Express (1965), Hitchcock's Topaz (1969) and The Money Pit
+  (1986). He was Baron von Trapp for 40 weeks in the first American tour of The Sound of Music. On
+  television he was on The Man from U.N.C.L.E., The Wild Wild West and Mission: Impossible.
+timeline:
+- date: "1922-05-05"
+  text: "Born in Amsterdam, the Netherlands"
+- date: "1950"
+  text: "Takes the name John van Dreelen"
+- date: "1955"
+  text: "The Last Ten Days"
+- date: "1960"
+  text: "13 Ghosts, as Van Allen"
+- date: "1964-04-17"
+  text: "\"The Jeopardy Room\" airs"
+- date: "1965"
+  text: "Von Ryan's Express, as Colonel Gortz"
+- date: "1969"
+  text: "Topaz, as Claude Martin"
+- date: "1986"
+  text: "The Money Pit"
+- date: "1992-09-04"
+  text: "Dies in Cap d'Agde, France, aged 70"
 sources:
 - title: John van Dreelen - Wikipedia
   url: https://en.wikipedia.org/wiki/John_van_Dreelen
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: John van Dreelen"
@@ -23,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

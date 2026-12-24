@@ -5,17 +5,44 @@ born_place: "Toronto, Canada"
 died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  Lloyd Bochner played Michael Chambers, the government cryptographer who learns too late what the alien book To
-  Serve Man really is, in the 1962 episode "To Serve Man." The Canadian actor later played Cecil Colby on Dynasty
-  and appeared in The Naked Gun 2 1/2; his son is actor Hart Bochner.
 relevance: core
 ids:
   wikidata: Q602872
   imdb: nm0001957
+bio: >-
+  Lloyd Bochner was Michael Chambers, the code expert who learns the truth about a book too late, in Rod
+  Serling's "To Serve Man" (1962), one of the most famous endings on television. Born in Toronto, Canada, he
+  was on the radio there at 11 and served in the Royal Canadian Navy in the Second World War. He joined the
+  Stratford Festival in its first season, 1953, and stayed for six years, as Horatio in Hamlet and Orsino in
+  Twelfth Night, among others. In Hollywood he starred with Rod Taylor in Hong Kong (1960). His films
+  include Point Blank (1967) and Ulzana's Raid (1972), and on television he was Cecil Colby on Dynasty and
+  the voice of Hamilton Hill in Batman: The Animated Series. He was also in The Naked Gun 2½ (1991). The
+  actor Hart Bochner is his son.
+timeline:
+- date: "1924-07-29"
+  text: "Born in Toronto, Canada"
+- date: "1943"
+  text: "Joins the Royal Canadian Navy"
+- date: "1953"
+  text: "Joins the Stratford Festival in its first season"
+- date: "1960"
+  text: "Hong Kong, on television, with Rod Taylor"
+- date: "1962-03-02"
+  text: "\"To Serve Man\" airs"
+- date: "1967"
+  text: "Point Blank, as Frederick Carter"
+- date: "1981"
+  text: "Dynasty, as Cecil Colby"
+- date: "1991"
+  text: "The Naked Gun 2½: The Smell of Fear"
+- date: "1992"
+  text: "Batman: The Animated Series, as the voice of Hamilton Hill"
+- date: "2005-10-29"
+  text: "Dies in Santa Monica, California, aged 81"
 sources:
 - title: Lloyd Bochner - Wikipedia
   url: https://en.wikipedia.org/wiki/Lloyd_Bochner
+  note: "Career, dates and places. Read 2026-12-24."
 - title: To Serve Man (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/To_Serve_Man_(The_Twilight_Zone)
 - title: "Wikidata: Lloyd Bochner"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

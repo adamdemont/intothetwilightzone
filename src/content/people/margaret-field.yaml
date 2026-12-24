@@ -5,22 +5,46 @@ born_place: "Houston, Texas"
 died_place: "Malibu, California"
 roles:
 - actor
-bio: >-
-  Margaret Field played Emma Senescu, the wife of a wax-museum guard obsessed with his murderers' row of figures,
-  in "The New Exhibit." Her film work includes The Man from Planet X (1951), and she was a frequent television guest
-  actress. She was the mother of actress Sally Field.
 relevance: core
 ids:
   wikidata: Q511926
   imdb: nm0275992
+bio: >-
+  Margaret Field, billed in her later years as Maggie Mahoney, was Emma Senescu, whose husband keeps five
+  wax murderers in the basement, in "The New Exhibit" (1963), with Martin Balsam. Born in Houston, Texas,
+  she moved with her family to Pasadena, California. A talent scout saw her at the Pasadena Playhouse and
+  she signed with Paramount. Her best-known film is The Man from Planet X (1951), one of the first about a
+  visitor from space, in which she was Enid. She was also in Captive Women (1952), The Story of Will Rogers
+  (1952), Blackjack Ketchum, Desperado (1956) and Desire in the Dust (1960). On television she was on The
+  Lone Ranger, Wagon Train, Bonanza, The Virginian and Perry Mason. She was married for a time to the actor
+  Jock Mahoney. The actress Sally Field is her daughter.
+timeline:
+- date: "1922-05-10"
+  text: "Born in Houston, Texas"
+- date: "1949"
+  text: "My Friend Irma"
+- date: "1951"
+  text: "The Man from Planet X, as Enid Elliot"
+- date: "1952"
+  text: "The Story of Will Rogers"
+- date: "1956"
+  text: "Blackjack Ketchum, Desperado, as Nita Riordan"
+- date: "1960"
+  text: "Desire in the Dust, as Maude Wilson"
+- date: "1963-04-04"
+  text: "\"The New Exhibit\" airs"
+- date: "2011-11-06"
+  text: "Dies in Malibu, California, aged 89"
 sources:
 - title: Margaret Field - Wikipedia
   url: https://en.wikipedia.org/wiki/Margaret_Field
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Margaret Field"
   url: https://www.wikidata.org/wiki/Q511926
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

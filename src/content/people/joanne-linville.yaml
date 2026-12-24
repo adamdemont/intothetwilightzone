@@ -5,17 +5,42 @@ born_place: "Bakersfield, California"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Joanne Linville played Lavinia Godwin, the Southern widow who watches a procession of Civil War dead pass her
-  ruined home, in Serling's "The Passersby" (1961). She is remembered by Star Trek fans as the Romulan commander
-  in "The Enterprise Incident" and taught acting for decades after studying with Stella Adler.
 relevance: core
 ids:
   wikidata: Q433514
   imdb: nm0513269
+bio: >-
+  Joanne Linville was Lavinia Godwin, the widow who watches the soldiers of a lost war go by her ruined
+  house, in Rod Serling's "The Passersby" (1961). Star Trek viewers know her as the Romulan commander of
+  "The Enterprise Incident" (1968). Born in Bakersfield, California, she worked as an oral surgeon's
+  assistant before she took up acting, studied with Stella Adler, and danced professionally to pay for it.
+  On television she was in One Step Beyond, Bonanza, Hawaii Five-O, Columbo, Charlie's Angels, Dynasty and
+  L.A. Law. Her films include The Goddess (1958), Scorpio (1973), Gable and Lombard (1976) and A Star Is
+  Born (1976), and she was the columnist Hedda Hopper in James Dean (2001). In the 1980s she turned to
+  teaching, at the Stella Adler Academy in Los Angeles. Mark Ruffalo was one of her students.
+timeline:
+- date: "1928-01-15"
+  text: "Born in Bakersfield, California"
+- date: "1950"
+  text: "Copper Canyon, as a showgirl"
+- date: "1958"
+  text: "The Goddess, as Joanna"
+- date: "1961-10-06"
+  text: "\"The Passersby\" airs"
+- date: "1968"
+  text: "Star Trek, \"The Enterprise Incident\""
+- date: "1973"
+  text: "Scorpio, as Sarah Cross"
+- date: "1985"
+  text: "Teaches \"The Power of Language\" at the Stella Adler Academy"
+- date: "2001"
+  text: "James Dean, as Hedda Hopper"
+- date: "2021-06-20"
+  text: "Dies in Los Angeles, California, aged 93"
 sources:
 - title: Joanne Linville - Wikipedia
   url: https://en.wikipedia.org/wiki/Joanne_Linville
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Passersby - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Passersby
 - title: "Wikidata: Joanne Linville"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

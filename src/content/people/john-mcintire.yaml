@@ -5,17 +5,44 @@ born: '1907-06-27'
 died: '1991-01-30'
 born_place: "Spokane, Washington"
 died_place: "Pasadena, California"
-bio: >-
-  John McIntire played the shabby professor who sells a lovesick man a potion, and then a far costlier "glove cleaner,"
-  in "The Chaser" (1960), adapted from John Collier's story. A veteran of radio, he narrated and acted in Naked
-  City and succeeded Ward Bond as wagonmaster Chris Hale on Wagon Train; his film roles include the sheriff in Psycho.
 relevance: core
 ids:
   wikidata: Q1277934
   imdb: nm0570615
+bio: >-
+  John McIntire was Professor Daemon, who sells a love potion cheaply and its cure at a very high price, in
+  "The Chaser" (1960), from John Collier's story. In the same year he was Sheriff Chambers in Psycho. Born
+  in Spokane, Washington, he grew up mostly in Eureka, Montana, among ranchers. He was a radio actor first,
+  a narrator of The March of Time, the first star of Crime Doctor, and often on Suspense. His films include
+  The Asphalt Jungle (1950), Winchester '73 (1950), The Phenix City Story (1955), The Tin Star (1957) and
+  Elmer Gantry (1960). On television he twice stepped in for a star who had died: on Wagon Train, for Ward
+  Bond, as Chris Hale, and on The Virginian, for Charles Bickford, as Clay Grainger. He was married to the
+  actress Jeanette Nolan from 1935, and they often worked together. His last film was Turner & Hooch (1989).
+timeline:
+- date: "1907-06-27"
+  text: "Born in Spokane, Washington"
+- date: "1935-08-26"
+  text: "Marries the actress Jeanette Nolan"
+- date: "1947"
+  text: "The Hucksters, his first film"
+- date: "1950"
+  text: "The Asphalt Jungle, as Police Commissioner Hardy"
+- date: "1960"
+  text: "Psycho, as Sheriff Chambers"
+- date: "1960-05-13"
+  text: "\"The Chaser\" airs"
+- date: "1961"
+  text: "Wagon Train, as Chris Hale"
+- date: "1967"
+  text: "The Virginian, as Clay Grainger"
+- date: "1989"
+  text: "Turner & Hooch, his last film"
+- date: "1991-01-30"
+  text: "Dies in Pasadena, California, aged 83"
 sources:
 - title: John McIntire - Wikipedia
   url: https://en.wikipedia.org/wiki/John_McIntire
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: John McIntire"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

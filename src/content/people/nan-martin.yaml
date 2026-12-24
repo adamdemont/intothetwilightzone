@@ -5,22 +5,48 @@ born_place: "Decatur, Illinois"
 died_place: "Malibu, California"
 roles:
 - actor
-bio: >-
-  Nan Martin played Laura Ford, the wife of Pat Hingle's nostalgic toy designer, in "The Incredible World of Horace
-  Ford," and returned 23 years later for Theodore Sturgeon's "A Saucer of Loneliness" in the 1985 revival. She played
-  Ali MacGraw's mother in Goodbye, Columbus and was a familiar television guest star for half a century.
 relevance: core
 ids:
   wikidata: Q441207
   imdb: nm0552832
+bio: >-
+  Nan Martin was Laura Ford, whose husband cannot stop talking about his boyhood, in Reginald Rose's "The
+  Incredible World of Horace Ford" (1963), with Pat Hingle. She came back to the new series in "A Saucer of
+  Loneliness" (1986), with Shelley Duvall. Born in Decatur, Illinois, and raised in Santa Monica,
+  California, she was on Broadway from 1950, in J.B., Lysistrata, Henry IV and Tennessee Williams's The
+  Eccentricities of a Nightingale. Her films include The Man in the Gray Flannel Suit (1956), Goodbye,
+  Columbus (1969), as Mrs. Patimkin, All of Me (1984) and Shallow Hal (2001). Horror fans know her as the
+  ghostly nun, Freddy Krueger's mother, in A Nightmare on Elm Street 3: Dream Warriors (1987). On television
+  she was on The Golden Girls, and was Mrs. Louder on The Drew Carey Show.
+timeline:
+- date: "1927-07-15"
+  text: "Born in Decatur, Illinois"
+- date: "1950"
+  text: "A Story for a Sunday Evening, on Broadway"
+- date: "1958"
+  text: "J.B., on Broadway"
+- date: "1963-04-18"
+  text: "\"The Incredible World of Horace Ford\" airs"
+- date: "1969"
+  text: "Goodbye, Columbus, as Mrs. Patimkin"
+- date: "1986-09-27"
+  text: "\"A Saucer of Loneliness\" airs in the new series"
+- date: "1987"
+  text: "A Nightmare on Elm Street 3: Dream Warriors"
+- date: "1995"
+  text: "The Drew Carey Show, as Mrs. Louder"
+- date: "2010-03-04"
+  text: "Dies in Malibu, California, aged 82"
 sources:
 - title: Nan Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/Nan_Martin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Nan Martin"
   url: https://www.wikidata.org/wiki/Q441207
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1927-08-15 to 1927-07-15: Wikidata and the Wikipedia article (revision 1356874570) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

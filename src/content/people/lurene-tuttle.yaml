@@ -5,22 +5,51 @@ born_place: "Pleasant Lake, Indiana"
 died_place: "Encino, California"
 roles:
 - actor
-bio: >-
-  Lurene Tuttle appeared in "Sounds and Silences" (1964), the fifth-season comedy about a noise-loving ex-Navy
-  man who comes to fear every sound. A star of radio drama, she played Effie Perine opposite Howard Duff's Sam Spade
-  and was a sought-after acting coach; on screen she appeared in Psycho and the sitcom Julia.
 relevance: core
 ids:
   wikidata: Q456357
   imdb: nm0878354
+bio: >-
+  Lurene Tuttle was a secretary in "Sounds and Silences" (1964), Rod Serling's comedy about a man who loves
+  noise until it turns on him. Radio listeners had known her voice for a generation. She was Effie, the
+  secretary, on The Adventures of Sam Spade, Marjorie on The Great Gildersleeve, and was heard on Suspense,
+  The Whistler and Dragnet. Born in Pleasant Lake, Indiana, she acted at the Pasadena Playhouse and in
+  vaudeville before her radio career began in 1936. She helped to found the radio actors' union, and was the
+  first woman to be president of its Hollywood local. On film she was a witch in Orson Welles's Macbeth
+  (1948), Mrs. Chambers in Psycho (1960) and the title character of Ma Barker's Killer Brood (1960). On
+  television she was in Life with Father, and was Hannah Yarby on Julia. The composer John Williams was her
+  son-in-law.
+timeline:
+- date: "1907-08-29"
+  text: "Born in Pleasant Lake, Indiana"
+- date: "1936"
+  text: "Hollywood Hotel, her first radio work"
+- date: "1948"
+  text: "Macbeth, for Orson Welles, as a witch"
+- date: "1951"
+  text: "Joins the board of the Screen Actors Guild"
+- date: "1953"
+  text: "Life with Father, on television, as Vinnie Day"
+- date: "1960"
+  text: "Psycho, as Mrs. Chambers, and Ma Barker's Killer Brood"
+- date: "1964-04-03"
+  text: "\"Sounds and Silences\" airs"
+- date: "1968"
+  text: "Julia, as Hannah Yarby"
+- date: "1983"
+  text: "Testament, her last film"
+- date: "1986-05-28"
+  text: "Dies in Encino, California, aged 78"
 sources:
 - title: Lurene Tuttle - Wikipedia
   url: https://en.wikipedia.org/wiki/Lurene_Tuttle
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Lurene Tuttle"
   url: https://www.wikidata.org/wiki/Q456357
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -5,17 +5,42 @@ born: '1928-06-18'
 died: '1978-02-18'
 born_place: "New York City, New York"
 died_place: "New York City, New York"
-bio: >-
-  Maggie McNamara played Bunny Blake, the film star who receives a ring that shows her a premonition of disaster
-  in her hometown, in "Ring-a-Ding Girl" (1963), one of her last screen roles. She received an Academy Award nomination
-  for Otto Preminger's The Moon Is Blue (1953) and starred in Three Coins in the Fountain.
 relevance: core
 ids:
   wikidata: Q470139
   imdb: nm0573704
+bio: >-
+  Maggie McNamara was Bunny Blake, the movie star called home by the faces in a ring, in "Ring-a-Ding Girl"
+  (1963), by Earl Hamner Jr. Born in New York City, she was a teenage model for Life, Vogue and Harper's
+  Bazaar, and turned down a film contract with David O. Selznick, and went on modeling while she studied
+  acting. In 1951 she was on Broadway in The King of Friday's Men, and then in the comedy The Moon Is Blue,
+  on tour and in New York. She made the film of it in 1953, and it brought her an Academy Award nomination
+  for best actress. Two more films followed, Three Coins in the Fountain (1954) and Prince of Players
+  (1955). After a long gap she returned in The Cardinal (1963), and in 1963 and 1964 was on Ben Casey, The
+  Greatest Show on Earth and The Alfred Hitchcock Hour, her last parts.
+timeline:
+- date: "1928-06-18"
+  text: "Born in New York City"
+- date: "1951"
+  text: "The King of Friday's Men, her first Broadway play"
+- date: "1953"
+  text: "The Moon Is Blue, as Patty O'Neill"
+- date: "1954"
+  text: "Academy Award nomination for best actress; Three Coins in the Fountain"
+- date: "1955"
+  text: "Prince of Players, as Mary Devlin Booth"
+- date: "1962"
+  text: "Step on a Crack, on stage"
+- date: "1963"
+  text: "The Cardinal, as Florrie Fermoyle"
+- date: "1963-12-27"
+  text: "\"Ring-a-Ding Girl\" airs"
+- date: "1978-02-18"
+  text: "Dies in New York City, aged 49"
 sources:
 - title: Maggie McNamara - Wikipedia
   url: https://en.wikipedia.org/wiki/Maggie_McNamara
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Maggie McNamara"
@@ -23,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

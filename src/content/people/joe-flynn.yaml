@@ -3,16 +3,44 @@ born: '1924-11-08'
 died: '1974-07-19'
 roles:
 - actor
-bio: >-
-  Joe Flynn played a small part in "Escape Clause" (1959), the sixth episode of the original Twilight Zone, and
-  later appeared in "The Funeral," Richard Matheson's comic Night Gallery segment about a funeral director who takes
-  on monster clients. He is remembered as the blustering Captain Binghamton on McHale's Navy and as Dean Higgins
-  in Disney's Dexter Riley comedies.
+born_place: "Youngstown, Ohio"
+died_place: "Los Angeles, California"
 relevance: core
+bio: >-
+  Joe Flynn was the second insurance adjuster in "Escape Clause" (1959), Rod Serling's comedy about a man
+  who sells his soul to live forever and starts collecting on his accidents. He came back to Serling's world
+  in "The Funeral" (1972), on Night Gallery, Richard Matheson's story of an undertaker with a vampire for a
+  customer. In between he had become one of the great comic grumblers of television, as Captain Binghamton
+  on McHale's Navy (1962 to 1966) and in its two films. Born in Youngstown, Ohio, a doctor's son, he
+  entertained troops in the Army in the Second World War, studied at the University of Southern California,
+  and once ran for the Ohio Senate. For Disney he was Dean Higgins in The Computer Wore Tennis Shoes (1969)
+  and its sequels, and the voice of Mr. Snoops in The Rescuers, released after his death. In the 1970s he
+  led a campaign for fairer payments to actors for reruns.
+timeline:
+- date: "1924-11-08"
+  text: "Born in Youngstown, Ohio"
+- date: "1948"
+  text: "Yer Old Buddy, on local television in Los Angeles"
+- date: "1950"
+  text: "Runs for the Ohio Senate and loses"
+- date: "1959-11-06"
+  text: "\"Escape Clause\" airs"
+- date: "1962"
+  text: "McHale's Navy, as Captain Binghamton"
+- date: "1969"
+  text: "The Computer Wore Tennis Shoes, as Dean Higgins"
+- date: "1972-01-05"
+  text: "Night Gallery, \"The Funeral\""
+- date: "1974-07-19"
+  text: "Dies in Los Angeles, California, aged 49"
+- date: "1977"
+  text: "The Rescuers is released, with his voice as Mr. Snoops"
 sources:
 - title: Joe Flynn - Wikipedia
-  url: https://en.wikipedia.org/wiki/Joe_Flynn
+  url: https://en.wikipedia.org/wiki/Joe_Flynn_(American_actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

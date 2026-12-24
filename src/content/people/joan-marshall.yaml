@@ -1,18 +1,45 @@
 name: Joan Marshall
-born: '1931-06-23'
-died: '1992'
 roles:
 - actor
-bio: >-
-  Joan Marshall played Wilma, the former girlfriend of a murdered gangster whose shoes have taken over a derelict's
-  body, in "Dead Man's Shoes." She played Phoebe in the unaired pilot of The Munsters and, under the name Jean Arless,
-  the dual role at the center of William Castle's thriller Homicidal (1961). She was later married to director Hal
-  Ashby.
+born: "1931-06-06"
+died: "1992-06-28"
+born_place: "Chicago, Illinois"
+died_place: "Montego Bay, Jamaica"
 relevance: core
+bio: >-
+  Joan Marshall was Wilma, the girlfriend who sees a dead gangster come back in another man's body, in "Dead
+  Man's Shoes" (1962). Horror fans know her under a different name. As Jean Arless she had both of the
+  leading parts, a woman and a man, in William Castle's Homicidal (1961). Born in Chicago, Illinois, she had
+  polio at 17 and for a time could not speak. She recovered, danced in the clubs of Chicago, and was a
+  showgirl in Las Vegas. On television she starred in Bold Venture (1959), as Sailor Duval. She was Phoebe,
+  the mother, in the first pilot of The Munsters, before Yvonne De Carlo took over as Lily. Star Trek
+  viewers know her as Areel Shaw, the lawyer who has to prosecute Captain Kirk, in "Court Martial" (1967).
+  Her last film was Shampoo (1975).
+timeline:
+- date: "1931-06-06"
+  text: "Born in Chicago, Illinois"
+- date: "1958"
+  text: "Live Fast, Die Young"
+- date: "1959"
+  text: "Bold Venture, on television, as Sailor Duval"
+- date: "1961"
+  text: "Homicidal, as Jean Arless"
+- date: "1962-01-19"
+  text: "\"Dead Man's Shoes\" airs"
+- date: "1963"
+  text: "Tammy and the Doctor"
+- date: "1967"
+  text: "Star Trek, \"Court Martial\", as Areel Shaw"
+- date: "1975"
+  text: "Shampoo"
+- date: "1992-06-28"
+  text: "Dies in Montego Bay, Jamaica, aged 61"
 sources:
 - title: Joan Marshall - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Marshall
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

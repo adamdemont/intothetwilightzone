@@ -6,23 +6,49 @@ died_place: "Santiago, Chile"
 roles:
 - actor
 - voice actor
-bio: >-
-  Lennie Weinrib appeared in "Miniature," the fourth-season hour with Robert Duvall. A comic actor and writer, he
-  became a major voice performer, voicing H.R. Pufnstuf, the original Scrappy-Doo and many characters for Hanna-Barbera
-  and Sid and Marty Krofft.
 relevance: core
 ids:
   wikidata: Q4355500
   imdb: nm0918396
+bio: >-
+  Lennie Weinrib was Buddy Russell, the brother-in-law who tries to make a normal man of Robert Duvall, in
+  "Miniature" (1963), by Charles Beaumont. Born in the Bronx, New York, he began in show business with Spike
+  Jones and in the Billy Barnes Revue. A generation of children knew his voice without knowing his name. He
+  was H.R. Pufnstuf, and wrote every episode of that series. He was the first Scrappy-Doo, Timer in the
+  "Time for Timer" spots, Prince Lotor on Voltron, Bigmouth on The Smurfs, and Grimace in the McDonald's
+  commercials. He was the voice of Gomez on the cartoon of The Addams Family (1973). He also directed three
+  beach films, Beach Ball (1965), Wild Wild Winter and Out of Sight (both 1966), and was on The Dick Van
+  Dyke Show, Adam-12 and Happy Days. He retired to Santiago, Chile.
+timeline:
+- date: "1935-04-29"
+  text: "Born in the Bronx, New York"
+- date: "1961"
+  text: "The Dick Van Dyke Show"
+- date: "1963-02-21"
+  text: "\"Miniature\" airs"
+- date: "1965"
+  text: "Directs Beach Ball"
+- date: "1966"
+  text: "Directs Wild Wild Winter and Out of Sight"
+- date: "1969"
+  text: "H.R. Pufnstuf, as the voice of Pufnstuf and the writer"
+- date: "1971"
+  text: "Grimace, in the McDonald's commercials"
+- date: "1973"
+  text: "The Addams Family, as the voice of Gomez"
+- date: "2006-06-28"
+  text: "Dies in Santiago, Chile, aged 71"
 sources:
 - title: Lennie Weinrib - Wikipedia
   url: https://en.wikipedia.org/wiki/Lennie_Weinrib
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Lennie Weinrib"
   url: https://www.wikidata.org/wiki/Q4355500
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

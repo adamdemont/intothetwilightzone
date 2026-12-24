@@ -5,17 +5,44 @@ born_place: "Mexborough, United Kingdom"
 died_place: "London, United Kingdom"
 roles:
 - actor
-bio: >-
-  Kenneth Haigh starred in "The Last Flight" (1960), Richard Matheson's first Twilight Zone script, as Flight Lieutenant
-  Terry Decker, a World War I pilot who lands at a modern air base after deserting a comrade. On stage he created
-  the role of Jimmy Porter in John Osborne's Look Back in Anger.
 relevance: core
 ids:
   wikidata: Q15463577
   imdb: nm0354078
+bio: >-
+  Kenneth Haigh was Terry Decker, a British flier who takes off in 1917 and lands at an American air base in
+  1959, in "The Last Flight" (1960), Richard Matheson's first script for the series. Four years earlier
+  Haigh had helped to change British theater: he was the first Jimmy Porter in John Osborne's Look Back in
+  Anger, at the Royal Court in 1956 and then on Broadway. Born in Mexborough, Yorkshire, he studied at the
+  Central School of Speech and Drama in London. On stage he was also Caligula on Broadway (1960), and
+  Othello at the Young Vic (1982). His films include Saint Joan (1957), Cleopatra (1963), as Brutus, A Hard
+  Day's Night (1964), without a credit, and Robin and Marian (1976). On television he was Joe Lampton in Man
+  at the Top and the explorer Richard Burton in Search for the Nile (1971).
+timeline:
+- date: "1931-03-25"
+  text: "Born in Mexborough, Yorkshire"
+- date: "1956"
+  text: "Look Back in Anger, as the first Jimmy Porter"
+- date: "1958"
+  text: "Plays the part on Broadway"
+- date: "1960"
+  text: "Caligula, on Broadway"
+- date: "1960-02-05"
+  text: "\"The Last Flight\" airs"
+- date: "1963"
+  text: "Cleopatra, as Brutus"
+- date: "1964"
+  text: "A Hard Day's Night, without a credit"
+- date: "1971"
+  text: "Search for the Nile, as Richard Burton"
+- date: "1982"
+  text: "Othello, at the Young Vic"
+- date: "2018-02-04"
+  text: "Dies in London, aged 86"
 sources:
 - title: Kenneth Haigh - Wikipedia
   url: https://en.wikipedia.org/wiki/Kenneth_Haigh
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Last Flight (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Last_Flight_(The_Twilight_Zone)
 - title: "Wikidata: Kenneth Haigh"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

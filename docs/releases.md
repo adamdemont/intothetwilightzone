@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Thirty-eight more people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for thirty-eight more people, among them Mary Badham ("The Bewitchin' Pool"), Lloyd Bochner ("To
+  Serve Man"), Joseph Wiseman ("One More Pallbearer"), Josephine Hutchinson ("I Sing the Body Electric"), Leonard Strong ("The Hitch-Hiker"),
+  Larry Gates ("The Shelter"), Elizabeth Allen ("The After Hours"), Marsha Hunt, Joseph Sargent and the director Norman Z. McLeod.
+- See Jeff Morrow and Kenneth Tobey in the cast of "A Day in Beaumont" (1985 series), with everyone's part.
+- See five corrected facts on the Corrections page, among them that Marsha Hunt played the mother, not the rider in black, in "Spur of the Moment".
+
+Known not to work yet:
+- About 140 people of the original series still have short pages, and many of them have left few published traces.
+
 ## 2026-12-24 — Another twenty people of the original series
 
 Visitors can now:

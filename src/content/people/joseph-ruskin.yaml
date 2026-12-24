@@ -5,18 +5,42 @@ born: '1924-04-14'
 died: '2013-12-28'
 born_place: "Haverhill, Massachusetts"
 died_place: "Santa Monica, California"
-bio: >-
-  Joseph Ruskin played the genie who grants a struggling antique dealer four wishes in "The Man in the Bottle" (1960),
-  and he is also credited with providing the voice of the Kanamit in "To Serve Man" (1962). A character actor with
-  a distinctive voice, he made many Star Trek appearances across the franchise, starting as Galt in "The Gamesters
-  of Triskelion," and was a long-serving Screen Actors Guild board member.
 relevance: core
 ids:
   wikidata: Q15483637
   imdb: nm0750826
+bio: >-
+  Joseph Ruskin was the smooth genie of "The Man in the Bottle" (1960), who grants four wishes and warns
+  that every one has a price, in Rod Serling's script. He is also the voice of the Kanamit in "To Serve Man"
+  (1962), without a credit on screen. Born Joseph Schlafman in Haverhill, Massachusetts, he went to high
+  school in Cleveland, served in the Navy, studied drama at Carnegie Mellon University, and began at the
+  Pittsburgh Playhouse. He was in The Magnificent Seven (1960), Prizzi's Honor (1985) and Smokin' Aces
+  (2006). He was in Star Trek for more than thirty years, from Galt in "The Gamesters of Triskelion" (1968)
+  to Deep Space Nine, Insurrection, Voyager and Enterprise. He was on the board of the Screen Actors Guild
+  from 1976 to 1999, and the guild gave him its Ralph Morgan Award in 2011.
+timeline:
+- date: "1924-04-14"
+  text: "Born in Haverhill, Massachusetts"
+- date: "1960-10-07"
+  text: "\"The Man in the Bottle\" airs"
+- date: "1962-03-02"
+  text: "\"To Serve Man\" airs, with his voice as the Kanamit"
+- date: "1968"
+  text: "Star Trek, \"The Gamesters of Triskelion\", as Galt"
+- date: "1976"
+  text: "Joins the board of the Screen Actors Guild"
+- date: "1985"
+  text: "Prizzi's Honor, as Marxie Heller"
+- date: "2001"
+  text: "Star Trek: Enterprise, \"Broken Bow\""
+- date: "2011"
+  text: "Ralph Morgan Award, from the Screen Actors Guild"
+- date: "2013-12-28"
+  text: "Dies in Santa Monica, California, aged 89"
 sources:
 - title: Joseph Ruskin - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Ruskin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Joseph Ruskin"
@@ -24,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2013-05-28 to 2013-12-28: Wikidata and the Wikipedia article (revision 1381045600) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

@@ -1,19 +1,49 @@
 name: Dewey Martin
 roles:
 - actor
+born_place: "Katemcy, Texas"
+died_place: "Los Angeles, California"
 born: '1923-12-08'
 died: '2018-04-09'
-bio: >-
-  Dewey Martin played Corey, the astronaut who kills his crewmates to survive on what he believes is an alien world,
-  in "I Shot an Arrow into the Air" (1960). He appeared in The Thing from Another World and Howard Hawks's The Big
-  Sky and Land of the Pharaohs.
 relevance: core
+bio: >-
+  Dewey Martin was Corey, the astronaut who will do anything to live, in Rod Serling's "I Shot an Arrow into
+  the Air" (1960). Born in Katemcy, Texas, he joined the Navy in 1940, was a fighter pilot in the Pacific,
+  and ended the Second World War as a prisoner in Japanese hands. His first film was Knock on Any Door
+  (1949). Howard Hawks used him three times: in The Thing from Another World (1951), which Hawks produced,
+  as Bob, the crew chief, in The Big Sky (1952), with Kirk Douglas, and in Land of the Pharaohs (1955). He
+  was also in The Desperate Hours (1955), as one of the three convicts, and Savage Sam (1963). On television
+  he was Daniel Boone for Walt Disney (1960 to 1961), and starred in "The Premonition" (1965), on The Outer
+  Limits. His last film was Seven Alone (1974).
+timeline:
+- date: "1923-12-08"
+  text: "Born in Katemcy, Texas"
+- date: "1940"
+  text: "Joins the U.S. Navy"
+- date: "1949"
+  text: "Knock on Any Door, his first film"
+- date: "1951"
+  text: "The Thing from Another World, as Bob"
+- date: "1952"
+  text: "The Big Sky, as Boone Caudill"
+- date: "1955"
+  text: "Land of the Pharaohs and The Desperate Hours"
+- date: "1960"
+  text: "Daniel Boone, for Walt Disney Presents"
+- date: "1960-01-15"
+  text: "\"I Shot an Arrow into the Air\" airs"
+- date: "1965"
+  text: "The Outer Limits, \"The Premonition\""
+- date: "2018-04-09"
+  text: "Dies in Los Angeles, California, aged 94"
 sources:
 - title: Dewey Martin - Wikipedia
-  url: https://en.wikipedia.org/wiki/Dewey_Martin
+  url: https://en.wikipedia.org/wiki/Dewey_Martin_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -5,18 +5,44 @@ born: '1915-09-24'
 died: '1996-12-12'
 born_place: "Saint Paul, Minnesota"
 died_place: "Sharon, Connecticut"
-bio: >-
-  Larry Gates starred as Dr. Bill Stockton, the only man on his street with a fallout shelter, in "The Shelter"
-  (1961), Rod Serling's study of neighbors who turn on one another during a false nuclear alert. A stage-trained
-  character actor, he played the skeptical doctor in Invasion of the Body Snatchers (1956) and appeared in In the
-  Heat of the Night, and won a Daytime Emmy for playing H. B. Lewis on Guiding Light.
 relevance: core
 ids:
   wikidata: Q749735
   imdb: nm0309588
+bio: >-
+  Larry Gates was Dr. Bill Stockton, the only man on his street who has built a fallout shelter, in Rod
+  Serling's "The Shelter" (1961). When the alarm sounds, his friends come to the door. Born in Saint Paul,
+  Minnesota, he went to the University of Minnesota to study chemical engineering, acted in student plays,
+  and changed course. He was on Broadway in Bell, Book and Candle, The Teahouse of the August Moon and A
+  Case of Libel, which brought him a Tony nomination in 1964. His films include Invasion of the Body
+  Snatchers (1956), as Dr. Kauffman, Cat on a Hot Tin Roof (1958), The Sand Pebbles (1966) and In the Heat
+  of the Night (1967), as the landowner Endicott. On television he was Dean Rusk in The Missiles of October
+  (1974). He was H. B. Lewis on Guiding Light from 1983 to 1996, and won a Daytime Emmy for it in 1985.
+timeline:
+- date: "1915-09-24"
+  text: "Born in Saint Paul, Minnesota"
+- date: "1950"
+  text: "The Taming of the Shrew, on Broadway"
+- date: "1956"
+  text: "Invasion of the Body Snatchers, as Dr. Kauffman"
+- date: "1958"
+  text: "Cat on a Hot Tin Roof, as Dr. Baugh"
+- date: "1961-09-29"
+  text: "\"The Shelter\" airs"
+- date: "1964"
+  text: "Tony nomination, for A Case of Libel"
+- date: "1967"
+  text: "In the Heat of the Night, as Eric Endicott"
+- date: "1983"
+  text: "Guiding Light, as H. B. Lewis"
+- date: "1985"
+  text: "Daytime Emmy Award"
+- date: "1996-12-12"
+  text: "Dies in Sharon, Connecticut, aged 81"
 sources:
 - title: Larry Gates - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Gates
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Larry Gates"
@@ -24,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -4,16 +4,43 @@ died: '1995-08-24'
 roles:
 - actor
 - singer
-bio: >-
-  Gary Crosby starred in "Come Wander with Me" as Floyd Burney, a rockabilly singer who goes hunting for an authentic
-  folk song in the backwoods and finds a ballad that foretells his death. The eldest son of Bing Crosby, he recorded
-  with his father and brothers and later played Officer Ed Wells on Adam-12. His 1983 memoir Going My Own Way described
-  his father's harsh discipline.
+born_place: "Los Angeles, California"
+died_place: "Burbank, California"
 relevance: core
+bio: >-
+  Gary Crosby was Floyd Burney, "the Rock-A-Billy Kid", a singer who goes looking for a song in the
+  backwoods and finds one about himself, in "Come Wander with Me" (1964), with Bonnie Beecher. It was the
+  last episode of the original series to be filmed. Born in Los Angeles, California, the eldest son of Bing
+  Crosby, he was making records in his teens: "Sam's Song" and "Play a Simple Melody", duets with his
+  father, came out in 1950. He later recorded with Louis Armstrong and Sammy Davis Jr., had his own CBS
+  radio program in 1954, and served in the Army in Germany. His films include Mardi Gras (1958), Holiday for
+  Lovers (1959) and Girl Happy (1965), with Elvis Presley. On television he was Officer Ed Wells on Adam-12.
+  He wrote about his childhood in Going My Own Way (1983).
+timeline:
+- date: "1933-06-27"
+  text: "Born in Los Angeles, California"
+- date: "1950"
+  text: "\"Sam's Song\" and \"Play a Simple Melody\", with Bing Crosby"
+- date: "1954-06-06"
+  text: "The Gary Crosby Show begins on CBS radio"
+- date: "1958"
+  text: "Mardi Gras"
+- date: "1964-05-22"
+  text: "\"Come Wander with Me\" airs"
+- date: "1965"
+  text: "Girl Happy"
+- date: "1968"
+  text: "Adam-12, as Officer Ed Wells"
+- date: "1983"
+  text: "Going My Own Way, his autobiography"
+- date: "1995-08-24"
+  text: "Dies in Burbank, California, aged 62"
 sources:
 - title: Gary Crosby - Wikipedia
-  url: https://en.wikipedia.org/wiki/Gary_Crosby
+  url: https://en.wikipedia.org/wiki/Gary_Crosby_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

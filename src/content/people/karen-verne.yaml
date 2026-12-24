@@ -1,19 +1,49 @@
 name: Karen Verne
 roles:
 - actor
-born: '1918-03-05'
+born: "1918-04-06"
+born_place: "Berlin, Germany"
+died_place: "Los Angeles, California"
 died: '1967-12-23'
-bio: >-
-  Karen Verne played the innkeeper who recognizes the returning former SS officer Gunther Lutze in Rod Serling's
-  "Deaths-Head Revisited" (1961). The German-born actress fled the Nazis and worked in Hollywood, appearing in Kings
-  Row and Sherlock Holmes and the Secret Weapon and, late in her career, in Ship of Fools.
 relevance: core
+bio: >-
+  Karen Verne, also spelled Kaaren, was the innkeeper who slowly recognizes her guest as a captain of the
+  SS, in Rod Serling's "Deaths-Head Revisited" (1961). She had her own memory of those years. Born in
+  Berlin, Germany, and a member of the Berlin State Theatre, she fled the Nazis in 1938. She was in a
+  British film, Ten Days in Paris, and then went to Hollywood. There she was in the anti-Nazi films
+  Underground (1941), All Through the Night (1942), with Humphrey Bogart, and The Seventh Cross (1944), and
+  in Kings Row and Sherlock Holmes and the Secret Weapon (both 1942). She was married to Peter Lorre from
+  1945 to 1950. Her later films include Ship of Fools (1965) and Madame X (1966). On television she was on
+  The Untouchables, Kraft Suspense Theatre and 12 O'Clock High.
+timeline:
+- date: "1918-04-06"
+  text: "Born in Berlin, Germany"
+- date: "1938"
+  text: "Flees Germany"
+- date: "1940"
+  text: "Sky Murder, her first Hollywood film"
+- date: "1941"
+  text: "Underground, as Sylvia Helmuth"
+- date: "1942"
+  text: "All Through the Night, as Leda Hamilton"
+- date: "1944"
+  text: "The Seventh Cross, as Leni"
+- date: "1961-11-10"
+  text: "\"Deaths-Head Revisited\" airs"
+- date: "1965"
+  text: "Ship of Fools, as Frau Lutz"
+- date: "1966"
+  text: "Madame X, her last film"
+- date: "1967-12-23"
+  text: "Dies in Los Angeles, California, aged 49"
 sources:
 - title: Karen Verne - Wikipedia
   url: https://en.wikipedia.org/wiki/Karen_Verne
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

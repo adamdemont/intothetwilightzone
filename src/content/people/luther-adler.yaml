@@ -5,22 +5,50 @@ born_place: "New York City, New York"
 died_place: "Kutztown, Pennsylvania"
 roles:
 - actor
-bio: >-
-  Luther Adler starred as Arthur Castle, the struggling antiques dealer whose genie's wishes each come with a catch,
-  in "The Man in the Bottle" (1960). A star of the Group Theatre who originated Joe Bonaparte in Golden Boy, he
-  played villains in films such as D.O.A. and The Desert Fox.
 relevance: core
 ids:
   wikidata: Q1425739
   imdb: nm0012204
+bio: >-
+  Luther Adler was Arthur Castle, the antique dealer with a genie in his shop and four wishes to waste, in
+  Rod Serling's "The Man in the Bottle" (1960). He came from the first family of the American Yiddish
+  theater: his parents were the actors Jacob and Sara Adler, and the teacher Stella Adler was his sister. He
+  was on stage at five, on Broadway from 1921, and was one of the first members of the Group Theatre, in
+  Awake and Sing!, Johnny Johnson and Golden Boy. In 1946 he directed A Flag Is Born, with the young Marlon
+  Brando. In 1965 he took over as Tevye in Fiddler on the Roof. His films include D.O.A. (1949), House of
+  Strangers (1949), The Desert Fox (1951), as Hitler, The Last Angry Man (1959) and Absence of Malice
+  (1981).
+timeline:
+- date: "1903-05-04"
+  text: "Born in New York City"
+- date: "1908"
+  text: "On stage at five, in a Yiddish play in Manhattan"
+- date: "1931"
+  text: "Joins the new Group Theatre"
+- date: "1937"
+  text: "Golden Boy, on Broadway"
+- date: "1946"
+  text: "Directs A Flag Is Born"
+- date: "1949"
+  text: "D.O.A., as Majak"
+- date: "1960-10-07"
+  text: "\"The Man in the Bottle\" airs"
+- date: "1965"
+  text: "Takes over as Tevye in Fiddler on the Roof"
+- date: "1981"
+  text: "Absence of Malice, his last film"
+- date: "1984-12-08"
+  text: "Dies in Kutztown, Pennsylvania, aged 81"
 sources:
 - title: Luther Adler - Wikipedia
   url: https://en.wikipedia.org/wiki/Luther_Adler
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Luther Adler"
   url: https://www.wikidata.org/wiki/Q1425739
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

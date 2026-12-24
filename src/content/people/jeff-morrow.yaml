@@ -5,17 +5,42 @@ born: '1907-01-13'
 died: '1993-12-26'
 born_place: "New York City, New York"
 died_place: "San Fernando Valley, California"
-bio: >-
-  Jeff Morrow played Kurt Meyers, one of three stranded astronauts who land in a frozen replica of an Earth town,
-  in Charles Beaumont's "Elegy" (1960). A radio and stage actor, he became a 1950s science-fiction lead as the
-  alien Exeter in This Island Earth and starred in The Creature Walks Among Us and Kronos.
 relevance: core
 ids:
   wikidata: Q1686347
   imdb: nm0607504
+bio: >-
+  Jeff Morrow was Kurt Meyers, one of three astronauts who land in a town where everyone is perfectly still,
+  in Charles Beaumont's "Elegy" (1960). Few actors were more at home in science fiction. He was Exeter, the
+  troubled alien of This Island Earth (1955), and starred in The Creature Walks Among Us (1956), Kronos
+  (1957) and The Giant Claw (1957). Born Leslie Irving Morrow in New York City, he was a commercial artist
+  before he went on the stage. After Army service in the Second World War he was Dick Tracy on the radio,
+  and was on Broadway in Macbeth and Billy Budd. His first film was The Robe (1953). He starred in the
+  television western Union Pacific (1958 to 1959). He largely retired in the 1970s, but his last television
+  part brought him back to the Zone, as H.G. Orson in "A Day in Beaumont" (1986).
+timeline:
+- date: "1907-01-13"
+  text: "Born in New York City"
+- date: "1927"
+  text: "On stage as Irving Morrow"
+- date: "1953"
+  text: "The Robe, as Paulus"
+- date: "1955"
+  text: "This Island Earth, as Exeter"
+- date: "1957"
+  text: "Kronos and The Giant Claw"
+- date: "1958"
+  text: "Union Pacific, on television, as Bart McClelland"
+- date: "1960-02-19"
+  text: "\"Elegy\" airs"
+- date: "1986"
+  text: "\"A Day in Beaumont\", in the new Twilight Zone"
+- date: "1993-12-26"
+  text: "Dies in Canoga Park, California, aged 86"
 sources:
 - title: Jeff Morrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Morrow
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Jeff Morrow"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

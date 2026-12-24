@@ -5,17 +5,42 @@ born_place: "Binghamton, New York"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Jim Hutton played Major William Gart, one of three astronauts who vanish from existence one by one after returning
-  from space, in "And When the Sky Was Opened" (1959). He starred in Where the Boys Are and as the detective in
-  the series Ellery Queen; he was the father of actor Timothy Hutton.
 relevance: core
 ids:
   wikidata: Q1656814
   imdb: nm0001380
+bio: >-
+  Jim Hutton was Major William Gart, one of three astronauts whom the world begins to forget, in Rod
+  Serling's "And When the Sky Was Opened" (1959), with Rod Taylor and Charles Aidman. It was one of his
+  first parts. Born in Binghamton, New York, he served in the Army from 1956 to 1959, was in more than 40 of
+  its training films, and started an English-speaking theater in West Berlin. His first film was A Time to
+  Love and a Time to Die (1958). He became known for easygoing comedies, such as Where the Boys Are (1960),
+  Bachelor in Paradise (1961) and Walk, Don't Run (1966). He was also in Major Dundee (1965), and with John
+  Wayne in The Green Berets and Hellfighters (both 1968). He starred as the detective Ellery Queen on
+  television in 1975 and 1976. The actor Timothy Hutton is his son.
+timeline:
+- date: "1934-05-31"
+  text: "Born in Binghamton, New York"
+- date: "1956"
+  text: "Joins the U.S. Army, and later starts a theater in West Berlin"
+- date: "1958"
+  text: "A Time to Love and a Time to Die, his first film"
+- date: "1959-12-11"
+  text: "\"And When the Sky Was Opened\" airs"
+- date: "1960"
+  text: "Where the Boys Are"
+- date: "1966"
+  text: "Walk, Don't Run"
+- date: "1968"
+  text: "The Green Berets and Hellfighters"
+- date: "1975"
+  text: "Ellery Queen, on television"
+- date: "1979-06-02"
+  text: "Dies in Los Angeles, California, aged 45"
 sources:
 - title: Jim Hutton - Wikipedia
   url: https://en.wikipedia.org/wiki/Jim_Hutton
+  note: "Career, dates and places. Read 2026-12-24."
 - title: And When the Sky Was Opened - Wikipedia
   url: https://en.wikipedia.org/wiki/And_When_the_Sky_Was_Opened
 - title: "Wikidata: Jim Hutton"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
