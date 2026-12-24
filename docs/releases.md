@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Room for thousands more records
+
+Visitors can now:
+- Search exactly as before. Behind the scenes the search files are bundled, so the site uses 10,745 files instead of
+  17,859, well under the 20,000 its free hosting allows. It costs nothing.
+
+Known not to work yet:
+- Nothing known.
+
 ## 2026-12-24 — A charter, a plan and a log for the project
 
 Visitors can now:

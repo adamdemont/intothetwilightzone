@@ -38,8 +38,9 @@ Search engines are kept off preview builds three ways: a `noindex` meta tag on e
 | Node version | from `.node-version` (22) |
 | Environment variable (Production) | `REVIEW_MODE` = `public` (was `preview` until launch) |
 
-A build takes about a minute and produced 17,859 files on 2026-12-24. Pages allows 20,000 on the free plan, and a
-build over that can't deploy (docs/plan.md, module T1).
+A build takes about a minute and produces about 10,750 files (17,859 before search entries were bundled with
+Pagefind's `--max-fragments`, 2026-12-24). Pages allows 20,000 on the free plan and can't deploy more, so
+`npm run check:site` warns at 18,000 and fails at 19,500.
 
 ## Phase 1: preview site (no nameserver change)
 
