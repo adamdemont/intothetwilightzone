@@ -1,0 +1,46 @@
+name: "Pat O'Malley"
+roles:
+- actor
+born: "1890-09-03"
+died: "1966-05-21"
+born_place: "Forest City, Pennsylvania"
+died_place: "Van Nuys, California"
+relevance: core
+bio: >-
+  Pat O'Malley had small parts in three original-series episodes near the end of a career that began when
+  films were new. He was Mr. Wilson in "Walking Distance" (1959), the attendant of 1961 in "Back There"
+  (1961) and Mr. Llewellyn in "Static" (1961). He is easily confused with J. Pat O'Malley, the other actor
+  of that name who was in four others. Born Patrick Henry O'Malley Jr. in Forest City, Pennsylvania, he
+  worked in vaudeville and the circus and started in films at sixteen. In the silent era he was a leading
+  man, in Go and Get It (1920), Brothers Under the Skin (1922), The Virginian (1923) and Proud Flesh (1925).
+  When sound came he moved to supporting and bit parts, and went on to about 400 films, The Roaring Twenties
+  (1939) and The Wild One (1953) among them. His daughter Kathleen O'Malley was also an actress.
+timeline:
+- date: "1890-09-03"
+  text: "Born in Forest City, Pennsylvania"
+- date: "1920"
+  text: "Go and Get It"
+- date: "1923"
+  text: "The Virginian, as Steve"
+- date: "1939"
+  text: "The Roaring Twenties, uncredited"
+- date: "1959-10-30"
+  text: "\"Walking Distance\" airs"
+- date: "1961-01-13"
+  text: "\"Back There\" airs"
+- date: "1961-03-10"
+  text: "\"Static\" airs"
+- date: "1966-05-21"
+  text: "Dies in Van Nuys, California, aged 75"
+sources:
+- title: "Pat O'Malley - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Pat_O'Malley_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
+- title: "The Twilight Zone (1959) episode guide, CTVA"
+  url: https://ctva.biz/US/Anthology/TwilightZone.htm
+  note: "Episode cast lists. Read 2026-12-24."
+research_confidence: medium
+depth: A
+last_verified: '2026-12-24'
+categories:
+- people/actors

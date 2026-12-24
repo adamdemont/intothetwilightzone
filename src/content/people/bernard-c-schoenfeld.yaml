@@ -1,27 +1,48 @@
 name: Bernard C. Schoenfeld
-born: '1907'
-died: '1990'
 born_place: "Brooklyn, New York"
 died_place: "Guadalajara, Mexico"
 roles:
 - writer
-bio: >-
-  Bernard C. Schoenfeld wrote "From Agnes – With Love," the 1964 episode in which Wally Cox's computer programmer
-  finds that his machine has fallen in love with him; the radio drama series later remade it. A playwright and screenwriter,
-  he wrote the film noir Phantom Lady (1944) and Caged (1950), which earned an Academy Award nomination, and much
-  episodic television.
+born: "1907-08-17"
+died: "1990-04-25"
 relevance: core
 ids:
   wikidata: Q4068635
   imdb: nm0774441
+bio: >-
+  Bernard C. Schoenfeld wrote "From Agnes – With Love" (1964), in which a shy programmer takes advice on
+  romance from the most advanced computer in the world and learns that she has feelings of her own. It was
+  his only script for the series, and Richard Donner directed it. Born in Brooklyn, New York, Schoenfeld
+  wrote for more than twenty films and television series. His best-known screenplays belong to the 1940s and
+  1950s: Phantom Lady (1944), The Dark Corner (1946), Caged (1950), Macao (1952) and There's Always Tomorrow
+  (1956). He died in Guadalajara, Mexico.
+timeline:
+- date: "1907-08-17"
+  text: "Born in Brooklyn, New York"
+- date: "1944"
+  text: "Phantom Lady"
+- date: "1946"
+  text: "The Dark Corner"
+- date: "1950"
+  text: "Caged"
+- date: "1952"
+  text: "Macao"
+- date: "1956"
+  text: "There's Always Tomorrow"
+- date: "1964-02-14"
+  text: "\"From Agnes – With Love\" airs"
+- date: "1990-04-25"
+  text: "Dies in Guadalajara, Mexico, aged 82"
 sources:
 - title: Bernard C. Schoenfeld - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_C._Schoenfeld
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bernard C. Schoenfeld"
   url: https://www.wikidata.org/wiki/Q4068635
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/writers

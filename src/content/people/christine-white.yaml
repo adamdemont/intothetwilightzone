@@ -1,23 +1,49 @@
 name: Christine White
 roles:
 - actor
-born: '1926'
-died: '2013'
-bio: >-
-  Christine White was Kitty Cavanaugh, who loves a gambler with a lucky friend, in "The Prime Mover" (1961),
-  and played Julia Wilson, the wife of William Shatner's shaken passenger, in "Nightmare at 20,000 Feet"
-  (1963), Richard Matheson's story of the gremlin on the wing. A stage and television actress of the 1950s
-  and 1960s who worked often on anthologies such as Alfred Hitchcock Presents, she also had a featured part
-  in Clint Eastwood's Magnum Force (1973).
+born: "1926-05-04"
+died: "2013-04-14"
+born_place: "Washington, D.C."
+died_place: "Washington, D.C."
 relevance: core
+bio: >-
+  Christine White was Julia Wilson, the wife who cannot believe what her husband sees on the wing, in
+  Richard Matheson's "Nightmare at 20,000 Feet" (1963), opposite William Shatner. Two years earlier she was
+  Kitty Cavanaugh, the waitress who loves a gambler, in "The Prime Mover" (1961). Born in Washington, D.C.,
+  she took a degree in English at the University of North Carolina, where she acted with the Carolina
+  Playmakers, and a master's in speech and drama at Catholic University, and studied at the Actors Studio.
+  In 1956 she took over from Shelley Winters in A Hatful of Rain on Broadway after Winters broke her ankle.
+  She was in more than 50 television series, and was a regular as Abigail Adams on Ichabod and Me (1961 to
+  1962). Her films include Man Crazy (1953), William Castle's Macabre (1958) and Magnum Force (1973).
+timeline:
+- date: "1926-05-04"
+  text: "Born in Washington, D.C."
+- date: "1952"
+  text: "The Web, her first television part"
+- date: "1956"
+  text: "Takes over from Shelley Winters in A Hatful of Rain, on Broadway"
+- date: "1958"
+  text: "Macabre"
+- date: "1961"
+  text: "Ichabod and Me, as Abigail Adams"
+- date: "1961-03-24"
+  text: "\"The Prime Mover\" airs"
+- date: "1963-10-11"
+  text: "\"Nightmare at 20,000 Feet\" airs"
+- date: "1973"
+  text: "Magnum Force, as Carol McCoy"
+- date: "2013-04-14"
+  text: "Dies in Washington, D.C., aged 86"
 sources:
 - title: Christine White - Wikipedia
-  url: https://en.wikipedia.org/wiki/Christine_White
+  url: https://en.wikipedia.org/wiki/Christine_White_(actress)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Nightmare at 20,000 Feet - Wikipedia
   url: https://en.wikipedia.org/wiki/Nightmare_at_20,000_Feet
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: high
+depth: A
 last_verified: '2026-12-24'
 tags:
 - 1959-series

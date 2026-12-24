@@ -5,17 +5,40 @@ born: '1930-01-03'
 died: '2011-05-15'
 born_place: "Paris, Illinois"
 died_place: "St. George, Utah"
-bio: >-
-  Barbara Stuart played Edith Rogers, the secretary of Richard Haydn's machine-hating Bartlett Finchley, in "A Thing
-  About Machines" (1960). She later became familiar as Sergeant Carter's girlfriend Bunny on Gomer Pyle, U.S.M.C.
-  and worked steadily in television comedy for decades.
 relevance: core
 ids:
   wikidata: Q807657
   imdb: nm0835651
+bio: >-
+  Barbara Stuart was Edith Rogers, the secretary who has had enough of Bartlett Finchley and his temper, in
+  "A Thing About Machines" (1960). Born Barbara Ann McNeese in Paris, Illinois, and raised in Hume, she
+  studied acting in Cincinnati and then in New York with Uta Hagen and Stella Adler, and toured the country
+  in Lunatics and Lovers. On television she is best remembered as Bunny, Sergeant Carter's girlfriend on
+  Gomer Pyle, U.S.M.C. She was also on Peter Gunn, The Untouchables, The George Burns Show, The Andy
+  Griffith Show, The Dick Van Dyke Show, Batman and Three's Company, and played Peggy Ferguson on The McLean
+  Stevenson Show. Her films include Marines, Let's Go (1961), Hellfighters (1968), Airplane! (1980) and
+  Bachelor Party (1984).
+timeline:
+- date: "1930-01-03"
+  text: "Born in Paris, Illinois"
+- date: "1954"
+  text: "Begins acting"
+- date: "1960-10-28"
+  text: "\"A Thing About Machines\" airs"
+- date: "1961"
+  text: "Marines, Let's Go"
+- date: "1968"
+  text: "Hellfighters"
+- date: "1980"
+  text: "Airplane!"
+- date: "1984"
+  text: "Bachelor Party"
+- date: "2011-05-15"
+  text: "Dies in St. George, Utah, aged 81"
 sources:
 - title: Barbara Stuart - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Stuart
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Barbara Stuart"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -64,7 +64,7 @@ work: a changed expectation goes in the charter at once, a finished step in the 
 
 | Command | What must be true |
 |---|---|
-| `npm run check:data` | People files are named for their slug; every decision key has a record; duplicate_of targets exist; no two records share a title, year and maker; every record has a source; our own prose uses American spelling |
+| `npm run check:data` | People files are named for their slug; every decision key has a record; duplicate_of targets exist; no two records share a title, year and maker; every record has a source; our own prose uses American spelling and month-first dates |
 | `npm run tokens -- --check` | Every text color pair meets 4.5:1 contrast and every control border 3:1, in every theme |
 | `npm run build` and `npm run build:preview` | The schema accepts every record (public and preview modes) |
 | `npm run check:site` | External links open in a new tab and internal ones do not; no broken internal links, no duplicate page titles, one h1 and a description per page, headings that never skip a level, no repeated roles, no page over 1.5 MB (300 KB is the target) |

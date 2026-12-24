@@ -1,28 +1,51 @@
 name: Bernard Girard
-born: '1918'
-died: '1997'
-born_place: "Los Angeles, California"
-died_place: "Los Angeles, California"
 roles:
 - director
 - writer
-bio: >-
-  Bernard Girard directed "A Short Drink from a Certain Fountain" (1963), the fourth-season episode in which an
-  old man takes a youth serum and regresses past his young wife's reach, and an episode of The Sixth Sense. A writer-director
-  in films and television, he made the feature The Mad Room (1969).
+born: "1918-02-22"
+died: "1997-12-30"
+born_place: "Vallejo, California"
+died_place: "Woodland Hills, California"
 relevance: core
 ids:
   wikidata: Q2897974
   imdb: nm0320637
+bio: >-
+  Bernard Girard directed "A Short Drink from a Certain Fountain" (1963), in which an aging millionaire bets
+  everything on a youth serum. He also directed an episode of The Sixth Sense, the 1972 series whose reruns
+  were later joined to Night Gallery's. Born Bernard Goldstein in Vallejo, California, he served in the Army
+  Air Forces in the Second World War, and was nominated for an Emmy for You Are There. He wrote and produced
+  as well as directed. His films include Ride Out for Revenge (1957), The Rebel Set (1959), Dead Heat on a
+  Merry-Go-Round (1966), The Mad Room (1969) and The Happiness Cage (1972). He began What Ever Happened to
+  Aunt Alice? (1969) but was replaced.
+timeline:
+- date: "1918-02-22"
+  text: "Born in Vallejo, California"
+- date: "1957"
+  text: "Ride Out for Revenge"
+- date: "1959"
+  text: "The Rebel Set"
+- date: "1963-12-13"
+  text: "\"A Short Drink from a Certain Fountain\" airs"
+- date: "1966"
+  text: "Dead Heat on a Merry-Go-Round"
+- date: "1969"
+  text: "The Mad Room"
+- date: "1972"
+  text: "The Happiness Cage"
+- date: "1997-12-30"
+  text: "Dies in Woodland Hills, California, aged 79"
 sources:
 - title: Bernard Girard - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_Girard
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bernard Girard"
   url: https://www.wikidata.org/wiki/Q2897974
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors
 - people/writers

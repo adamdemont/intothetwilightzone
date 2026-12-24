@@ -16,6 +16,32 @@ Known not to work yet:
 - Marathon times leave out advertisements, so an ad-supported stream runs longer.
 - Sixteen works on the echoes page have no year in our records and are listed under "Date not recorded".
 
+## 2026-12-24 — The most-visited crossroads of the site
+
+Visitors can now:
+- Open the page of any network, label or publisher and read what it did for the show, with dates, instead of only how often it is named. About
+  300 organization pages gained this. Networks and streaming services are no longer called home video labels.
+- Find one page per organization: about 25 that appeared under two names are now one, and old links lead to the right page.
+- Browse a new theme, The Old West. Westerns are no longer filed under "Nostalgia" or "War and the bomb".
+- Read who Doug James is: the announcer in all 176 radio dramas.
+- See in one plain line what each person did ("Writer, narrator, actor") above their credits.
+- Read dates one way everywhere: October 2, 1959.
+
+Known not to work yet:
+- Dates in the titles of other people's articles and in quoted words stay as their authors wrote them.
+
+## 2026-12-24 — Nineteen more people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for nineteen more people: Christine White (the wife in "Nightmare at 20,000 Feet"), Bonnie Beecher
+  ("Come Wander with Me"), Bobby Diamond, Amzie Strickland, Barbara Stuart, Byron Morrow, Buddy Joe Hooker, Chuck Hicks, Barton Heyman, Billy
+  Booth, the directors Allen H. Miner and Bernard Girard, the writer Bernard C. Schoenfeld, and six actors who had only a name before: John
+  Harmon, Joseph V. Perry, William Challee, Wayne Heffley, Pat O'Malley and Morgan Jones.
+- See two corrections on the Corrections page: Bobby Diamond played the grown Pip, not the boy, and Bernard Girard was born in Vallejo.
+
+Known not to work yet:
+- About 230 people of the original series still have short pages.
+
 ## 2026-12-24 — The show in ordinary life
 
 Visitors can now:

@@ -49,7 +49,7 @@ Finished 2026-12-24.
 
 ## R4 Play with it
 
-Sketches shown to Adam 2026-12-24.
+Finished 2026-12-24. Sketches shown to Adam first; he chose all four.
 
 | Expert | Asked | Found | What we did |
 |---|---|---|---|
@@ -59,3 +59,15 @@ Sketches shown to Adam 2026-12-24.
 | Game designer | Where to play pinball? | Live locations need an outside service; Play already says how to play each game today | Not built |
 | Screen-reader user | Can each be done by keyboard? | Moving an episode lost the reader's place | Focus stays on the button used; results are announced |
 | Home page editor | Does "On this day" lead with what matters? | It showed the six oldest dates and repeated people | The five that matter most, one per person or page |
+
+## R5 Understand it
+
+First pass 2026-12-24: the pages most linked from other pages, counted from the built site (guides and tables left out).
+
+| Expert | Looked at | Found | What we did |
+|---|---|---|---|
+| Newcomer who has seen no episode | Rod Serling, the four series, the first ten episodes, the main tables | Rod Serling's first line listed 16 credits, among them "teleplay printed" and "radio writer (never produced)" | One plain line of roles on every person's page |
+| Serling scholar | Doug James, the third most linked person (176 credits) | No page beyond the list | A short page; nothing more about him could be confirmed |
+| Documentary editor | Organizations linked from every original episode: networks, labels, streaming services | 320 of 432 said only how often they were named; networks were called home video labels; about 25 appeared twice | Each says what it did, with dates and notes from our own records; doubles merged, old addresses redirected |
+| Plain-language editor | Dates across the site | Two orders, sometimes on one page | Month first everywhere, kept by `check:data`; quoted words and article titles unchanged |
+| Teacher with no budget | Themes, "Mr. Denton on Doomsday" first | Westerns were filed under nostalgia, and anything violent under "War and the bomb" | The Old West is a theme of its own; violence sits with justice |

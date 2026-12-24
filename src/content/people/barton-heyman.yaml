@@ -5,17 +5,38 @@ born: '1937-01-24'
 died: '1996-05-15'
 born_place: "Washington, D.C., District of Columbia"
 died_place: "New York City, New York"
-bio: >-
-  Barton Heyman appeared in "Probe 7, Over and Out" (1963), the fifth-season episode in which a stranded astronaut
-  (Richard Basehart) meets the last woman of another world, and the two turn out to be Adam and Eve. He played Dr.
-  Klein in The Exorcist (1973) and appeared in Valdez Is Coming and Dead Man Walking.
 relevance: core
 ids:
   wikidata: Q21027993
   imdb: nm0382263
+bio: >-
+  Barton Heyman was Lieutenant Blane in Rod Serling's "Probe 7, Over and Out" (1963), in which a stranded
+  astronaut (Richard Basehart) meets a woman from another world. Born in Washington, D.C., he studied
+  theater arts at UCLA, and later appeared in several New York Shakespeare Festival productions. He became a
+  dependable supporting actor in films over three decades: Valdez Is Coming and Let's Scare Jessica to Death
+  (both 1971), Bang the Drum Slowly (1973), Cruising (1980), The Secret of My Success (1987), Awakenings
+  (1990) and Billy Bathgate (1991). Horror fans know him as Dr. Klein, one of the doctors in The Exorcist
+  (1973). The part that brought him wide notice came near the end, as Captain Beliveau in Dead Man Walking
+  (1995).
+timeline:
+- date: "1937-01-24"
+  text: "Born in Washington, D.C."
+- date: "1963-11-29"
+  text: "\"Probe 7, Over and Out\" airs"
+- date: "1971"
+  text: "Valdez Is Coming and Let's Scare Jessica to Death"
+- date: "1973"
+  text: "The Exorcist, as Dr. Klein"
+- date: "1990"
+  text: "Awakenings"
+- date: "1995"
+  text: "Dead Man Walking, as Captain Beliveau"
+- date: "1996-05-15"
+  text: "Dies in New York City, aged 59"
 sources:
 - title: Barton Heyman - Wikipedia
   url: https://en.wikipedia.org/wiki/Barton_Heyman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Barton Heyman"
@@ -23,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

@@ -41,7 +41,7 @@ export interface Entry {
 }
 /** A content record (advertisement, holding, quote, link) shown on another record's page. */
 export interface Attachment { key: string; kind: string; label: string; title: string; href: string; meta?: string; desc?: string }
-export interface OrgLink { key: string; title: string; href?: string; role: string; official?: boolean }
+export interface OrgLink { key: string; title: string; href?: string; role: string; official?: boolean; date?: string; note?: string; work?: string }
 /** One item in the Media Library: a media[] item (merged by URL) or a content record. */
 export interface LibItem {
   id: string; type: string; typeLabel: string; subtype?: string; title: string; href: string; external: boolean;
@@ -52,6 +52,27 @@ export interface LibItem {
   embed?: Embed; uploader?: string; // a player the rights holder offers (src/lib/embeds.ts)
 }
 export interface Org { slug: string; name: string; aka: string[]; kind: string; official: boolean; record?: any; links: OrgLink[]; href: string }
+/** Organizations our sources name in more than one way, by the name their page carries. An organization with a record
+ *  lists its other names there (`aka`); these are the ones without a record. */
+const ORG_SAME_AS: Record<string, string> = {
+  'CBS/Fox': 'CBS/Fox Video',
+  'H&I': 'Heroes & Icons',
+  'Warner Archive Collection': 'Warner Archive',
+  'The Borgo Press': 'Borgo Press',
+  'The University Press of Kentucky': 'University Press of Kentucky',
+  'Beinecke Rare Book and Manuscript Library, Yale University': 'Beinecke Rare Book and Manuscript Library',
+  'Cumberland House Publishing': 'Cumberland House',
+  'First Row Software Publishing, Inc. (King of Prussia, PA)': 'First Row Software',
+  "Thomas Dunne Books (St. Martin's Press)": 'Thomas Dunne Books',
+  'Gold Medal Books': 'Fawcett Gold Medal',
+  'KL Studio Classics (Kino Lorber), under license from Universal': 'Kino Lorber Studio Classics',
+  'Silva Screen (Silva Treasury)': 'Silva Screen Records',
+  'Shout! Factory and Sony BMG Music': 'Shout! Factory',
+  'Organización Editorial Novaro': 'Editorial Novaro',
+  'Interlude (later Eko)': 'Eko',
+  Propstore: 'Prop Store',
+  Disney: 'Walt Disney Parks',
+};
 export interface SubInfo { slug: string; title: string; blurb: string; intro?: string; connection?: string; isNew?: boolean; keepEmpty?: boolean; order?: 'az' | 'chrono'; side?: 'official' | 'unofficial' | 'neither'; groups?: string[]; orderNote?: string; splitLabels?: [string, string]; entries: Entry[] }
 export interface CatInfo { slug: string; title: string; kind?: 'section' | 'category' | 'library'; split?: boolean; isNew?: boolean; description: string; intro: string[]; connection: string; seeAlso?: [string, string][]; subs: SubInfo[] }
 
@@ -225,10 +246,14 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
     orgs.set(r.id, o);
     for (const n of [o.name, ...o.aka]) orgAlias.set(orgNorm(n), r.id);
   }
+  // Remarks in brackets describe the credit, not the organization ("Trevco (CBS license)"), and are dropped from its name.
+  const ORG_REMARK = /\s*\((unconfirmed|reported|proposed|promotional|auction|collection|CBS license|user-generated|itch\.io|distributed by [^)]*)\)\s*$/i;
   const reserved = new Set(CATEGORY.organizations.subs.map((x: any) => x.slug));
   const orgFor = (name: string, kind: string): Org | undefined => {
-    const n = name.replace(/\s+/g, ' ').trim();
-    if (!n || /^(independently published|self-published|unknown|various)$/i.test(n)) return undefined;
+    const said = name.replace(/\s+/g, ' ').trim().replace(ORG_REMARK, '');
+    const n = ORG_SAME_AS[said] ?? said;
+    // Someone who published their own work is a person, credited on the record itself.
+    if (!n || /^(independently published|self-published|unknown|various)$|\((self-published|artist's own shop)\)$/i.test(n)) return undefined;
     const nk = orgNorm(n);
     let id = orgAlias.get(nk) ?? orgAlias.get(orgNorm(n.replace(/\s*\(.*\)\s*$/, '')));
     if (!id) {
@@ -241,7 +266,8 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
   const orgNames = (v: unknown): string[] => (Array.isArray(v) ? v : v ? [v] : []).flatMap((x: any) => String(x).split(/\s+\/\s+|;\s*/)).map((x) => x.trim()).filter(Boolean);
   const linkOrg = (name: string, kind: string, link: OrgLink) => {
     const o = orgFor(name, kind);
-    if (!o || o.links.some((l) => l.key === link.key && l.role === link.role)) return;
+    // Releases are told apart by title: one label can have put out many sets of the same show.
+    if (!o || o.links.some((l) => l.key === link.key && l.role === link.role && (!link.note || l.title === link.title))) return;
     if (o.kind === 'other' && kind !== 'other' && !o.record) o.kind = kind;
     o.links.push(link);
   };
@@ -354,14 +380,16 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
           // stay on the show's own page. Grouped by show, in the order the shows were made. A release is official only
           // where the work it releases is (Collect second pass, D1): another show's DVD is not a Twilight Zone product.
           if (PHYSICAL_RELEASE.test(rel.format)) put('merchandise', 'home-media', { key: `${key}#release:${rel.title}:${rel.date ?? ''}`, title: rel.title, href: `${e.href}#releases`, sort: sortKey(rel.title), meta: meta(rel.format, yearOf(rel.date), rel.publisher, rel.region), desc: rel.note, group: HOME_VIDEO_OF[key] ?? e.title, official: HOME_VIDEO_OF[key] ? true : first === true });
-          for (const n of orgNames(rel.publisher)) linkOrg(n, 'home-video', { key, title: `${rel.title} (${e.title})`, href: e.href, role: 'Released on home video', official: HOME_VIDEO_OF[key] ? true : first === true });
+          // A release on disc or tape, a broadcast and a streaming run are three different things for an organization to do.
+          const [rk, rrole] = PHYSICAL_RELEASE.test(rel.format) ? ['home-video', 'Released on home video'] : /stream|digital/i.test(rel.format) ? ['streamer', 'Streamed or sold online'] : ['network', 'Broadcast'];
+          for (const n of orgNames(rel.publisher)) linkOrg(n, rk, { key, title: `${rel.title} (${e.title})`, href: `${e.href}#releases`, date: rel.date, note: rel.note, work: e.title, role: rrole, official: HOME_VIDEO_OF[key] ? true : first === true });
         }
         for (const h of d.history ?? []) {
           put('events', 'production-history', { key: `${key}#history:${h.date}:${h.title}`, title: h.title, href: e.href, sort: `${h.date}`, meta: meta(h.date), desc: clamp(h.text), group: e.title, official: true });
         }
         for (const it of d.international_titles ?? []) {
           put('series', 'international', { key: `${key}#intl:${it.country}:${it.title}`, title: it.title, href: e.href, sort: sortKey(it.title), meta: meta(it.country, it.language, it.broadcaster, it.year && String(it.year)), desc: it.note, group: e.title, official: true });
-          for (const n of orgNames(it.broadcaster)) linkOrg(n, 'network', { key, title: `${it.title} (${it.country})`, href: e.href, role: 'Broadcast', official: true });
+          for (const n of orgNames(it.broadcaster)) linkOrg(n, 'network', { key, title: `${it.title} (${it.country})`, href: e.href, note: it.note, work: `${e.title} in ${it.country}`, role: 'Broadcast', official: true });
         }
       }
       // Cover art is artwork and content: listed under Artwork, and credited on the comic itself.

@@ -1,26 +1,45 @@
 name: Buddy Joe Hooker
-born: '1942'
 born_place: "Vallejo, California"
 roles:
 - actor
 - special effects
-bio: >-
-  Buddy Joe Hooker played one of the schoolboys in "The Changing of the Guard," the third-season episode in which
-  Donald Pleasence's retired teacher is visited by the ghosts of former students. He became one of Hollywood's best-known
-  stuntmen and stunt coordinators, with work on Hooper, To Live and Die in L.A. and many action films.
+born: "1942-05-30"
 relevance: core
 ids:
   wikidata: Q2927529
   imdb: nm0366179
+bio: >-
+  Buddy Joe Hooker was one of the boys in "The Changing of the Guard" (1962), in which a retiring teacher is
+  visited by the students he has lost. Born in Vallejo, California, he was the son of the stunt performer
+  Hugh Hooker and began as a child actor, on The Adventures of Rin Tin Tin and as Wally's friend Chester on
+  Leave It to Beaver. He then followed his father's trade and became one of the leading stuntmen in
+  Hollywood. He doubled for Jan-Michael Vincent in Hooper (1978), with its rocket-powered car jump, and was
+  stunt coordinator on Harold and Maude, The Outsiders, To Live and Die in L.A. and Death Proof. He was an
+  original member of Stunts Unlimited and its president for five terms.
+timeline:
+- date: "1942-05-30"
+  text: "Born in Vallejo, California"
+- date: "1957"
+  text: "Leave It to Beaver, as Chester"
+- date: "1962-06-01"
+  text: "\"The Changing of the Guard\" airs"
+- date: "1971"
+  text: "Clay Pigeon, with a motorcycle jump over a landing helicopter"
+- date: "1978"
+  text: "Hooper"
+- date: "2014"
+  text: "Lifetime Achievement Award at the World Stunt Awards"
 sources:
 - title: Buddy Joe Hooker - Wikipedia
   url: https://en.wikipedia.org/wiki/Buddy_Joe_Hooker
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Buddy Joe Hooker"
   url: https://www.wikidata.org/wiki/Q2927529
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/crew
