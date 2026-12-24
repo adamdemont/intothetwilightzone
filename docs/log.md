@@ -18,6 +18,8 @@ What visitors gained is in [releases.md](releases.md).
 | 2026-12-24 | Backups of member data never go to GitHub's build files, as the December 11 workbook suggested. | The repository is public, so its build files can be downloaded by others; the database holds email addresses. |
 | 2026-12-24 | No separate database backup until there are 25 members. | One member on 2026-12-15. Cloudflare can already restore the last 7 days on the free plan, 30 on Workers Paid ([limits](https://developers.cloudflare.com/d1/platform/limits/)); the workbook said 30 days for free, which is wrong. |
 | 2026-12-24 | The "protect main" setup check (GH-2) is on hold. | The posts job saves straight to `main` several times a day; the rule as written would block it. |
+| 2026-12-24 | Adam approves whatever the expert teams decide; money still needs his specific yes. Rounds go on until most experts are satisfied: at least 15 of 18 seats at 8 or more, none under 6. Met with 16 after round 17. | His message of 17:20 UTC. The scores are our own, each with its evidence in rounds.md. |
+| 2026-12-24 | The single Community page was built after all (pull request 234). | The experts chose it under that approval; Adam was told and it is easy to undo. |
 
 ## Money
 
@@ -43,6 +45,7 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 | 3 | A postal address (PO box) and phone for the DMCA agent, never his home | **Before outreach** |
 | 4 | Add `VOTE_ALERT_EMAIL` in Cloudflare (row CF-12) | Nothing; alerts go to his admin address until then |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
+| 6 | A free TMDB read token, saved in GitHub as the Actions secret `TMDB_TOKEN` (asked 2026-12-24) | A monthly refresh of "Where to watch" |
 
 ## Finished by Adam (never ask again)
 

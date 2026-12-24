@@ -175,3 +175,7 @@ accessibility, performance, security, rights and newcomer (11 seats).
 | Community host | 6 | 6 | No change | People, which only time and Adam's outreach bring |
 
 **Satisfied: 16 of 18, and none under 6.** That meets the rule set in R7. The work goes on with the biographer's list, because it is the widest gap left.
+
+## R18 Leading people of the revivals
+
+2026-12-24. Twenty people who led revival episodes have full biographies; two mistakes corrected. The biographer stays at 7 until most of the other 300 or so are done.
