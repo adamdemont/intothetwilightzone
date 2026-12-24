@@ -5,17 +5,42 @@ born: '1939-11-15'
 died: '1991-10-09'
 born_place: "Miami, Florida"
 died_place: "Albuquerque, New Mexico"
-bio: >-
-  Thalmus Rasulala appeared in "The Brain Center at Whipple's" (1964), Rod Serling's parable of automation, credited
-  under his birth name, Jack Crowder. He took the name Thalmus Rasulala in the late 1960s and became known for Blacula
-  (1972), Cool Breeze and Roots, and played Rerun's father on What's Happening!!
 relevance: core
 ids:
   wikidata: Q371943
   imdb: nm0711560
+bio: >-
+  Thalmus Rasulala was a technician in "The Brain Center at Whipple's" (1964), Rod Serling's story of a
+  factory owner who replaces his workers with machines. He was credited as Jack Crowder, the name he was
+  born with in Miami, Florida. He graduated from the University of Redlands. In 1967 he was Cornelius Hackl
+  on Broadway in the production of Hello, Dolly! with Pearl Bailey and Cab Calloway, and from 1968 he was
+  Lt. Jack Neal in the first cast of One Life to Live. He took the name Thalmus Rasulala after he became a
+  Muslim. He was Sidney Lord Jones in Cool Breeze (1972), Dr. Gordon Thomas in Blacula (1972) and Omoro
+  Kinte, the father of Kunta Kinte, in Roots (1977). On television he was also Bill Thomas on What's
+  Happening!! and Captain Donald Varley in the Star Trek: The Next Generation episode "Contagion" (1989).
+timeline:
+- date: "1939-11-15"
+  text: "Born Jack Crowder in Miami, Florida"
+- date: "1964-05-15"
+  text: "\"The Brain Center at Whipple's\" airs"
+- date: "1967"
+  text: "Hello, Dolly!, on Broadway, as Cornelius Hackl"
+- date: "1968"
+  text: "One Life to Live, as Lt. Jack Neal"
+- date: "1972"
+  text: "Blacula, as Dr. Gordon Thomas; Cool Breeze, as Sidney Lord Jones"
+- date: "1977"
+  text: "Roots, as Omoro Kinte"
+- date: "1989"
+  text: "Star Trek: The Next Generation, \"Contagion\", as Captain Varley"
+- date: "1991"
+  text: "New Jack City, as Police Commissioner Fred Price"
+- date: "1991-10-09"
+  text: "Dies in Albuquerque, New Mexico, aged 51"
 sources:
 - title: Thalmus Rasulala - Wikipedia
   url: https://en.wikipedia.org/wiki/Thalmus_Rasulala
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Thalmus Rasulala"
@@ -23,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - credited-under-other-name
 categories:

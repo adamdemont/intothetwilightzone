@@ -5,22 +5,47 @@ born_place: "Brooklyn, New York"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  Walter Burke played Joe Mizell, the manager of Ivan Dixon's washed-up boxer, in "The Big Tall Wish," one of the
-  early network dramas to cast a Black actor in the lead without making race the subject. A small, wiry character
-  actor, he appeared in All the King's Men and dozens of television series from the 1950s through the 1970s.
 relevance: core
 ids:
   wikidata: Q7964422
   imdb: nm0121900
+bio: >-
+  Walter Burke was Joe Mizell, who manages an aging boxer on the night of what may be his last fight, in Rod
+  Serling's "The Big Tall Wish" (1960), with Ivan Dixon. Born in Brooklyn, New York, he was on Broadway at
+  17 in Dearest Enemy, and in more than a dozen productions after it, among them The Eve of St. Mark (1942),
+  Up in Central Park (1945) and Billy Budd (1951). His best-known film part is Sugar Boy, the governor's
+  bodyguard, in All the King's Men (1949). He was also in M (1951), Jack the Giant Killer (1962), The
+  President's Analyst (1967) and Support Your Local Sheriff! (1969). On television he was the Toymaker on
+  Lost in Space and Zeno the Great on Bewitched, and played several parts on Perry Mason and Gunsmoke.
+timeline:
+- date: "1908-08-25"
+  text: "Born in Brooklyn, New York"
+- date: "1925"
+  text: "Dearest Enemy, his Broadway debut"
+- date: "1942"
+  text: "The Eve of St. Mark, on Broadway"
+- date: "1949"
+  text: "All the King's Men, as Sugar Boy"
+- date: "1951"
+  text: "M; Billy Budd, on Broadway"
+- date: "1960-04-08"
+  text: "\"The Big Tall Wish\" airs"
+- date: "1967"
+  text: "Lost in Space, as the Toymaker"
+- date: "1969"
+  text: "Support Your Local Sheriff!, as Fred Johnson"
+- date: "1984-08-04"
+  text: "Dies in Woodland Hills, California, aged 75"
 sources:
 - title: Walter Burke - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Burke
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Walter Burke"
   url: https://www.wikidata.org/wiki/Q7964422
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1909-08-25 to 1908-08-25: Wikidata and the Wikipedia article (revision 1378398704) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

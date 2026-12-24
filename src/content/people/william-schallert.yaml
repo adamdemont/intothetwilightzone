@@ -5,23 +5,51 @@ born_place: "Los Angeles, California"
 died_place: "Pacific Palisades, California"
 roles:
 - actor
-bio: >-
-  William Schallert played a policeman in "Mr. Bevis," Serling's 1960 comedy about a lovable eccentric and his guardian
-  angel. He is best known as Martin Lane, the father on The Patty Duke Show, and as Nilz Baris in Star Trek's "The
-  Trouble with Tribbles." He served as president of the Screen Actors Guild from 1979 to 1981 and worked into his
-  nineties.
 relevance: core
 ids:
   wikidata: Q1332676
   imdb: nm0769974
+bio: >-
+  William Schallert was a policeman in Rod Serling's "Mr. Bevis" (1960), and in Twilight Zone: The Movie
+  (1983) he was the father in Joe Dante's segment, "It's a Good Life". Born in Los Angeles, the son of a
+  drama critic of the Los Angeles Times, he was an Army fighter pilot in the Second World War, graduated
+  from UCLA in 1946 and helped to found the Circle Theatre in Hollywood, where Charlie Chaplin directed him
+  in Rain. He became one of the most familiar faces on television: the teacher Leander Pomfritt on The Many
+  Loves of Dobie Gillis, Martin Lane, the father on The Patty Duke Show, and Nilz Baris in the Star Trek
+  episode "The Trouble with Tribbles" (1967). His films include The Incredible Shrinking Man (1957), from
+  Richard Matheson's novel, In the Heat of the Night (1967) and Innerspace (1987). He was president of the
+  Screen Actors Guild from 1979 to 1981.
+timeline:
+- date: "1922-07-06"
+  text: "Born in Los Angeles, California"
+- date: "1946"
+  text: "Graduates from UCLA; helps to found the Circle Theatre"
+- date: "1957"
+  text: "The Incredible Shrinking Man, as Dr. Bramson"
+- date: "1959"
+  text: "The Many Loves of Dobie Gillis, as Leander Pomfritt"
+- date: "1960-06-03"
+  text: "\"Mr. Bevis\" airs"
+- date: "1963"
+  text: "The Patty Duke Show, as Martin Lane"
+- date: "1967"
+  text: "Star Trek, \"The Trouble with Tribbles\"; In the Heat of the Night, as Mayor Schubert"
+- date: "1979"
+  text: "Elected president of the Screen Actors Guild"
+- date: "1983"
+  text: "Twilight Zone: The Movie"
+- date: "2016-05-08"
+  text: "Dies in Pacific Palisades, California, aged 93"
 sources:
 - title: William Schallert - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Schallert
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: William Schallert"
   url: https://www.wikidata.org/wiki/Q1332676
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -5,17 +5,44 @@ born: '1920-03-05'
 died: '1996-07-24'
 born_place: "Stanton, Iowa"
 died_place: "Los Angeles, California"
-bio: >-
-  Virginia Christine played Ethel Bedeker, the long-suffering wife of hypochondriac Walter Bedeker, in the first-season
-  episode "Escape Clause" (1959). She appeared in Invasion of the Body Snatchers and Guess Who's Coming to Dinner
-  and was famous for two decades as Mrs. Olson in Folgers coffee commercials.
 relevance: core
 ids:
   wikidata: Q275543
   imdb: nm0160417
+bio: >-
+  Virginia Christine was Ethel Bedeker, the patient wife of a man who fears every illness and then cannot
+  die, in Rod Serling's "Escape Clause" (1959), with David Wayne. Born Virginia Christine Ricketts in
+  Stanton, Iowa, she began in radio while she was a student at UCLA, and was on stage in Hedda Gabler in Los
+  Angeles in 1942. She was Lilly Lubinsky in The Killers (1946) and had another part in the 1964 version.
+  She was Wilma Lentz, who says her uncle is not her uncle, in Invasion of the Body Snatchers (1956), Mrs.
+  Halbestadt in Judgment at Nuremberg (1961) and Hilary St. George in Guess Who's Coming to Dinner (1967).
+  From 1965 she was Mrs. Olson in more than a hundred commercials for Folgers coffee. In 1971 Stanton turned
+  its water tower into a giant Swedish coffee pot in her honor.
+timeline:
+- date: "1920-03-05"
+  text: "Born in Stanton, Iowa"
+- date: "1943"
+  text: "Edge of Darkness, her first film"
+- date: "1946"
+  text: "The Killers, as Lilly Lubinsky"
+- date: "1956"
+  text: "Invasion of the Body Snatchers, as Wilma Lentz"
+- date: "1959-11-06"
+  text: "\"Escape Clause\" airs"
+- date: "1961"
+  text: "Judgment at Nuremberg, as Mrs. Halbestadt"
+- date: "1965"
+  text: "Begins as Mrs. Olson in commercials for Folgers coffee"
+- date: "1967"
+  text: "Guess Who's Coming to Dinner, as Hilary St. George"
+- date: "1971"
+  text: "Stanton, Iowa, makes its water tower a coffee pot in her honor"
+- date: "1996-07-24"
+  text: "Dies in Los Angeles, California, aged 76"
 sources:
 - title: Virginia Christine - Wikipedia
   url: https://en.wikipedia.org/wiki/Virginia_Christine
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Virginia Christine"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

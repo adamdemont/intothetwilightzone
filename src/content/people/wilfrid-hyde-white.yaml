@@ -5,17 +5,44 @@ born: '1903-05-12'
 died: '1991-05-06'
 born_place: "Bourton-on-the-Water, United Kingdom"
 died_place: "Woodland Hills, California"
-bio: >-
-  Wilfrid Hyde-White played McKenzie, one of the elderly couples on the final voyage of an old liner, in Charles
-  Beaumont's "Passage on the Lady Anne" (1963). The English character actor is best known as Colonel Pickering in
-  My Fair Lady (1964), and also appeared in The Third Man and on Buck Rogers in the 25th Century.
 relevance: core
 ids:
   wikidata: Q1334296
   imdb: nm0405035
+bio: >-
+  Wilfrid Hyde-White was Toby McKenzie, one of the elderly passengers who want a young couple off an old
+  liner, in Charles Beaumont's "Passage on the Lady Anne" (1963). Gladys Cooper was his wife; a year later
+  both were in My Fair Lady, with Hyde-White as Colonel Pickering. Born in Bourton-on-the-Water, England, he
+  went to Marlborough College and the Royal Academy of Dramatic Art, and was on the London stage from 1925.
+  He was Philo Vance in The Scarab Murder Case (1936), Crabbin in The Third Man (1949) and Soapy Stevens in
+  Two-Way Stretch (1960). He was nominated for two Tony Awards, for The Reluctant Debutante and The Jockey
+  Club Stakes. On television he was in Columbo, in the first episode of Battlestar Galactica, and a regular
+  as Dr. Goodfellow on Buck Rogers in the 25th Century.
+timeline:
+- date: "1903-05-12"
+  text: "Born in Bourton-on-the-Water, England"
+- date: "1925"
+  text: "Beggar on Horseback, his first play in London's West End"
+- date: "1936"
+  text: "The Scarab Murder Case, as Philo Vance"
+- date: "1949"
+  text: "The Third Man, as Crabbin"
+- date: "1960"
+  text: "Let's Make Love, his first Hollywood film"
+- date: "1963-05-09"
+  text: "\"Passage on the Lady Anne\" airs"
+- date: "1964"
+  text: "My Fair Lady, as Colonel Pickering"
+- date: "1973"
+  text: "The Jockey Club Stakes, on Broadway; Tony nomination"
+- date: "1981"
+  text: "Buck Rogers in the 25th Century, as Dr. Goodfellow"
+- date: "1991-05-06"
+  text: "Dies in Woodland Hills, California, aged 87"
 sources:
 - title: Wilfrid Hyde-White - Wikipedia
   url: https://en.wikipedia.org/wiki/Wilfrid_Hyde-White
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Wilfrid Hyde-White"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

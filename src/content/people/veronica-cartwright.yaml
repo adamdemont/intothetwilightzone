@@ -3,17 +3,44 @@ born: '1949-04-20'
 born_place: "Bristol, United Kingdom"
 roles:
 - actor
-bio: >-
-  Veronica Cartwright played Anne, one of the children cared for by a robot grandmother, in Ray Bradbury's "I Sing
-  the Body Electric" (1962). A child actress who appeared in Hitchcock's The Birds, she went on to Invasion of the
-  Body Snatchers (1978), Alien and The Witches of Eastwick; her sister is actress Angela Cartwright.
 relevance: core
 ids:
   wikidata: Q283872
   imdb: nm0001021
+bio: >-
+  Veronica Cartwright was Anne Rogers, the eldest girl, who will not accept a robot grandmother in her
+  mother's place, in Ray Bradbury's "I Sing the Body Electric" (1962). Born in Bristol, England, she grew up
+  in Los Angeles and acted from childhood, as did her sister, Angela Cartwright. She was Rosalie Wells in
+  The Children's Hour (1961) and Cathy Brenner in Alfred Hitchcock's The Birds (1963), and Jemima Boone on
+  Daniel Boone. As an adult she was Nancy Bellicec in Invasion of the Body Snatchers (1978) and Lambert, the
+  navigator, in Alien (1979), which won her a Saturn Award. She was Betty Grissom in The Right Stuff (1983)
+  and Felicia Alden in The Witches of Eastwick (1987). She was nominated for three Emmy Awards, one for ER
+  and two for her part as Cassandra Spender on The X-Files.
+timeline:
+- date: "1949-04-20"
+  text: "Born in Bristol, England"
+- date: "1958"
+  text: "In Love and War, her first film"
+- date: "1961"
+  text: "The Children's Hour, as Rosalie Wells"
+- date: "1962-05-18"
+  text: "\"I Sing the Body Electric\" airs"
+- date: "1963"
+  text: "The Birds, as Cathy Brenner"
+- date: "1964"
+  text: "Daniel Boone, as Jemima Boone"
+- date: "1978"
+  text: "Invasion of the Body Snatchers, as Nancy Bellicec"
+- date: "1979"
+  text: "Alien, as Lambert; Saturn Award"
+- date: "1983"
+  text: "The Right Stuff, as Betty Grissom"
+- date: "1998"
+  text: "The X-Files, as Cassandra Spender; Emmy nomination"
 sources:
 - title: Veronica Cartwright - Wikipedia
   url: https://en.wikipedia.org/wiki/Veronica_Cartwright
+  note: "Career, dates and places. Read 2026-12-24."
 - title: I Sing the Body Electric (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/I_Sing_the_Body_Electric_(The_Twilight_Zone)
 - title: "Wikidata: Veronica Cartwright"
@@ -21,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

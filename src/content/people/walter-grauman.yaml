@@ -5,23 +5,44 @@ born_place: "Milwaukee, Wisconsin"
 died_place: "Los Angeles, California"
 roles:
 - director
-bio: >-
-  Walter Grauman directed "Miniature," the fourth-season hour in which Robert Duvall falls in love with a figure
-  in a museum dollhouse. A World War II bomber pilot, he became a prolific television director on The Untouchables
-  and later Murder, She Wrote, which he also produced. His features include Lady in a Cage with Olivia de Havilland
-  and the RAF drama 633 Squadron.
 relevance: core
 ids:
   wikidata: Q3565774
   imdb: nm0336139
+bio: >-
+  Walter Grauman directed "Miniature" (1963), Charles Beaumont's story of a shy man who falls in love with a
+  figure in a museum dollhouse, with Robert Duvall. Born in Milwaukee, Wisconsin, he went to the University
+  of Arizona. In the Second World War he flew 56 combat missions over Europe in a B-25 bomber and received
+  the Distinguished Flying Cross, and he later directed a film about the war in the air, 633 Squadron
+  (1964). His other features are The Disembodied (1957), Lady in a Cage (1964), with Olivia de Havilland, A
+  Rage to Live (1965), I Deal in Danger (1966) and The Last Escape (1970). For television he directed The
+  Untouchables, Route 66, Naked City and Columbo, the first episodes of The Fugitive and The Streets of San
+  Francisco, the film Crowhaven Farm (1970) and 53 episodes of Murder, She Wrote.
+timeline:
+- date: "1922-03-17"
+  text: "Born in Milwaukee, Wisconsin"
+- date: "1957"
+  text: "The Disembodied, his first feature film"
+- date: "1963-02-21"
+  text: "\"Miniature\" airs"
+- date: "1964"
+  text: "633 Squadron; Lady in a Cage"
+- date: "1965"
+  text: "A Rage to Live"
+- date: "1970"
+  text: "Crowhaven Farm, for television; The Last Escape"
+- date: "2015-03-20"
+  text: "Dies in Los Angeles, California, aged 93"
 sources:
 - title: Walter Grauman - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Grauman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Walter Grauman"
   url: https://www.wikidata.org/wiki/Q3565774
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

@@ -5,17 +5,37 @@ born: '1936-07-01'
 died: '2022-10-20'
 born_place: "Chicago, Illinois"
 died_place: "Thousand Oaks, California"
-bio: >-
-  Ron Masak had an early role as one of the soldiers in "The Purple Testament" (1960), Rod Serling's story of a
-  World War II lieutenant who can see death in the faces of the men around him. He became known as Sheriff Mort
-  Metzger on Murder, She Wrote and as a prolific commercial spokesman. He died in October 2022.
 relevance: core
 ids:
   wikidata: Q971257
   imdb: nm0556041
+bio: >-
+  Ron Masak had his first screen part in "The Purple Testament" (1960), as the soldier with the harmonica in
+  Rod Serling's story of a lieutenant who can see who is about to die. Born in Chicago, Illinois, he was
+  then in the Army, and toured the world in its show Rolling Along, doing impressions. He was Paul
+  Zabrinczski in Ice Station Zebra (1968) and Lt. Laurence Ruff in Tora! Tora! Tora! (1970), and was in the
+  short film Second Effort (1968) with Vince Lombardi. He is best known as Sheriff Mort Metzger on Murder,
+  She Wrote, from 1988 to 1996. He made so many commercials in the 1980s that he was called the King of
+  Commercials. For 35 years he was honorary sheriff of Tarzana, California.
+timeline:
+- date: "1936-07-01"
+  text: "Born in Chicago, Illinois"
+- date: "1960-02-12"
+  text: "\"The Purple Testament\" airs, his first screen part"
+- date: "1968"
+  text: "Ice Station Zebra; Second Effort, with Vince Lombardi"
+- date: "1970"
+  text: "Tora! Tora! Tora!, as Lt. Laurence Ruff"
+- date: "1988"
+  text: "Murder, She Wrote, as Sheriff Mort Metzger"
+- date: "2006"
+  text: "The Benchwarmers"
+- date: "2022-10-20"
+  text: "Dies in Thousand Oaks, California, aged 86"
 sources:
 - title: Ron Masak - Wikipedia
   url: https://en.wikipedia.org/wiki/Ron_Masak
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: Ron Masak (1936-2022) - Legacy.com
@@ -25,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
