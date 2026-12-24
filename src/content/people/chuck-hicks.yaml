@@ -2,18 +2,52 @@ name: Chuck Hicks
 roles:
 - actor
 - stunt performer
-bio: >-
-  Chuck Hicks played the robot boxer Maynard Flash, the opponent of Lee Marvin's disguised fighter, in Richard Matheson's
-  "Steel" (1963), and also appeared in "Ninety Years Without Slumbering" (1963). A former boxer and long-time stuntman,
-  he worked on The Untouchables, Star Trek and many westerns and action films.
+born: "1927-12-26"
+died: "2021-05-04"
+born_place: "Stockton, California"
+died_place: "Las Vegas, Nevada"
 relevance: core
+bio: >-
+  Chuck Hicks was Maynard Flash, the new-model robot boxer that Lee Marvin's desperate manager climbs into
+  the ring to face, in Richard Matheson's "Steel" (1963). He was well cast: he had boxed at Loyola Marymount
+  University and been champion of the Fifth Fleet while in the Navy. He came back as a mover in "Ninety
+  Years Without Slumbering" (1963). Born in Stockton, California, he served in the Merchant Marine during
+  the Second World War and played semi-professional football before a career as an actor and stuntman that
+  ran for almost sixty years. He was LaMarr Kane on The Untouchables, Corporal Doskis in Merrill's Marauders
+  (1962), and worked with Clint Eastwood on Dirty Harry, The Enforcer, Every Which Way but Loose and Bronco
+  Billy. He was The Brow in Dick Tracy (1990). His last part was in Legion (2010).
+timeline:
+- date: "1927-12-26"
+  text: "Born in Stockton, California"
+- date: "1952"
+  text: "She's Working Her Way Through College, his first listed film, uncredited"
+- date: "1959"
+  text: "The Untouchables, as LaMarr Kane"
+- date: "1962"
+  text: "Merrill's Marauders, as Corporal Doskis"
+- date: "1963-10-04"
+  text: "\"Steel\" airs"
+- date: "1963-12-20"
+  text: "\"Ninety Years Without Slumbering\" airs"
+- date: "1976"
+  text: "The Enforcer, as Huey"
+- date: "1990"
+  text: "Dick Tracy, as The Brow"
+- date: "2010"
+  text: "Legion, his last part"
+- date: "2021-05-04"
+  text: "Dies in Las Vegas, Nevada, aged 93"
 sources:
+- title: Chuck Hicks - Wikipedia
+  url: https://en.wikipedia.org/wiki/Chuck_Hicks
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Steel (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Steel_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

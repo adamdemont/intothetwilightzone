@@ -1,27 +1,42 @@
 name: Allen H. Miner
-born: '1917'
-died: '2004'
 roles:
 - director
 - writer
-bio: >-
-  Allen H. Miner directed "The Gift" (1962), the original-series episode about a stranger from space taken in by
-  a Mexican village, and directed several episodes of Rod Serling's western The Loner, among them "The Lonely Calico
-  Queen" and "Mantrap." A writer-director of the 1950s, he made the film The Ride Back and worked across television
-  westerns and anthologies.
+born: "1917-10-18"
+died: "2004-01-04"
+born_place: "Philadelphia, Pennsylvania"
+died_place: "San Marcos, California"
 relevance: core
 ids:
   wikidata: Q106270873
   imdb: nm0591142
+bio: >-
+  Allen H. Miner directed "The Gift" (1962), Rod Serling's story of a stranger from the sky who is met with
+  fear in a Mexican border village. He was back with Serling on the western The Loner (1965 to 1966),
+  directing several of its episodes, among them "The Lonely Calico Queen" and "Mantrap". Born in
+  Philadelphia, he studied at Yale University and served as a photographer in the Second World War. His
+  television work, as director and writer, was wide: Wagon Train, Riverboat, Tales of Wells Fargo, The
+  Lawless Years, The Jane Wyman Show, Colgate Theatre, Route 66, Perry Mason and Mission: Impossible.
+timeline:
+- date: "1917-10-18"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1962-04-27"
+  text: "\"The Gift\" airs"
+- date: "1965"
+  text: "Directs episodes of The Loner"
+- date: "2004-01-04"
+  text: "Dies in San Marcos, California, aged 86"
 sources:
 - title: Allen H. Miner - Wikipedia
   url: https://en.wikipedia.org/wiki/Allen_H._Miner
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Allen H. Miner"
   url: https://www.wikidata.org/wiki/Q106270873
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors
 - people/writers

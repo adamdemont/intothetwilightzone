@@ -2,19 +2,32 @@ name: Bonnie Beecher
 roles:
 - actor
 - singer
-born: '1941'
+born: "1941-04-25"
 born_place: "Minneapolis, Minnesota"
-bio: >-
-  Bonnie Beecher played Mary Rachel, the backwoods girl whose haunting ballad lures a rockabilly singer to his doom,
-  in "Come Wander with Me" (1964); she sang the title song herself. A Minneapolis folk singer and early girlfriend
-  of Bob Dylan, she later married the activist Wavy Gravy and co-founded the Seva Foundation.
 relevance: core
 ids:
   wikidata: Q11898550
   imdb: nm1502201
+bio: >-
+  Bonnie Beecher was Mary Rachel, the girl in the woods whose song a traveling singer wants to buy, in "Come
+  Wander with Me" (1964). She sang the title song herself, and the recording was heard again in the film The
+  Brown Bunny. It was her first television part. Born in Minneapolis, Minnesota, she acted on television
+  until 1968: Mr. Novak, Burke's Law, Peyton Place, The Fugitive, Gunsmoke, The Outsider and Star Trek,
+  where she was Sylvia in "Spectre of the Gun". Since 1983 she has been administrative director of Camp
+  Winnarainbow, the circus and performing arts camp in Northern California.
+timeline:
+- date: "1941-04-25"
+  text: "Born in Minneapolis, Minnesota"
+- date: "1964-05-22"
+  text: "\"Come Wander with Me\" airs, her first television part"
+- date: "1968"
+  text: "Star Trek, \"Spectre of the Gun\", as Sylvia"
+- date: "1983"
+  text: "Becomes administrative director of Camp Winnarainbow"
 sources:
 - title: Bonnie Beecher - Wikipedia
   url: https://en.wikipedia.org/wiki/Bonnie_Beecher
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Bonnie Beecher"
@@ -22,6 +35,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
