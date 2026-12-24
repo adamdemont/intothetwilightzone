@@ -2,19 +2,39 @@ name: Pat Boone
 roles:
 - actor
 - singer
+born_place: "Jacksonville, Florida"
 born: '1934-06-01'
-bio: >-
-  Pat Boone starred as the pop singer Andy Paxton, whose baby is kidnapped, in The Yellow Canary (1963), a thriller
-  with a screenplay by Rod Serling, and later appeared in the Night Gallery segment "The Academy" (1971), about
-  a military school no student ever leaves. One of the best-selling pop singers of the 1950s, he starred in April
-  Love and Journey to the Center of the Earth (1959).
 relevance: related
 ids:
   wikidata: Q342778
   imdb: nm0004769
+bio: >-
+  Pat Boone played two of Rod Serling's scripts: The Yellow Canary (1963), a film in which he is a
+  self-centered pop singer whose baby is kidnapped, and "The Academy" (1971) on Night Gallery, as a father
+  who visits a strict military school and slowly realizes that no cadet ever graduates. Born in
+  Jacksonville, Florida, and raised in Nashville, he had his first big hit in 1955 with a cover of Fats
+  Domino's "Ain't That a Shame." "I Almost Lost My Mind," "Don't Forbid Me" and "Love Letters in the Sand"
+  followed, and he was on the charts for 220 weeks in a row. From 1957 to 1960 he had his own show on ABC.
+  His films include April Love (1957) and Journey to the Center of the Earth (1959).
+timeline:
+- date: "1934-06-01"
+  text: "Born in Jacksonville, Florida"
+- date: "1955"
+  text: "\"Ain't That a Shame\""
+- date: "1957"
+  text: "\"Love Letters in the Sand\"; April Love; The Pat Boone Chevy Showroom begins"
+- date: "1959"
+  text: "Journey to the Center of the Earth"
+- date: "1961"
+  text: "\"Moody River\""
+- date: "1963-05-15"
+  text: "The Yellow Canary, written by Rod Serling"
+- date: "1971-10-06"
+  text: "Night Gallery, \"The Academy\""
 sources:
 - title: Pat Boone - Wikipedia
   url: https://en.wikipedia.org/wiki/Pat_Boone
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Pat Boone"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - serling-films
 - night-gallery

@@ -6,18 +6,41 @@ born: '1943-12-23'
 died: '1987-06-10'
 born_place: "Youngstown, Ohio"
 died_place: "Pittsburgh, Pennsylvania"
-bio: >-
-  Elizabeth Hartman starred as Tess Mills, a young schoolteacher in a remote frontier town who is visited by the
-  ghost of a drowned boy, in "The Dark Boy" (1971), a second-season Night Gallery segment. She was nominated for
-  the Academy Award for her first film, A Patch of Blue (1965), and appeared in The Group, You're a Big Boy Now
-  and The Beguiled. Her last major role was voicing Mrs. Brisby in The Secret of NIMH (1982).
 relevance: related
 ids:
   wikidata: Q266451
   imdb: nm0366946
+bio: >-
+  Elizabeth Hartman was Judith Timm in "The Dark Boy" (1971) on Night Gallery, a young widow teaching in a
+  frontier town who is visited by a silent, pale boy whom nobody else can see. Born in Youngstown, Ohio, she
+  acted at the Youngstown Playhouse, studied at Carnegie Mellon and spent summers with the Kenley Players.
+  Her first film, A Patch of Blue (1965) with Sidney Poitier, brought her an Academy Award nomination and a
+  Golden Globe as a new star. She was in The Group and You're a Big Boy Now (both 1966), The Fixer (1968),
+  The Beguiled (1971) and Walking Tall (1973). Her last film part was a voice: Mrs. Brisby in The Secret of
+  NIMH (1982).
+timeline:
+- date: "1943-12-23"
+  text: "Born in Youngstown, Ohio"
+- date: "1965"
+  text: "A Patch of Blue; nominated for an Academy Award"
+- date: "1966"
+  text: "The Group, and You're a Big Boy Now"
+- date: "1968"
+  text: "The Fixer"
+- date: "1971"
+  text: "The Beguiled"
+- date: "1971-11-24"
+  text: "Night Gallery, \"The Dark Boy,\" as Judith Timm"
+- date: "1973"
+  text: "Walking Tall"
+- date: "1982"
+  text: "The Secret of NIMH, as the voice of Mrs. Brisby"
+- date: "1987-06-10"
+  text: "Dies in Pittsburgh, Pennsylvania, aged 43"
 sources:
 - title: Elizabeth Hartman - Wikipedia
   url: https://en.wikipedia.org/wiki/Elizabeth_Hartman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Elizabeth Hartman"
@@ -25,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

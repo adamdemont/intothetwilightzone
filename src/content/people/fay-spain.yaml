@@ -5,23 +5,46 @@ born_place: "Phoenix, Arizona"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Fay Spain appeared in "Rare Objects" (1972), the Night Gallery segment in which a gangster becomes part of a collection
-  of vanished celebrities. She worked often in 1950s and 60s westerns and crime films and played Mrs. Marcia Roth
-  in The Godfather Part II.
 relevance: related
 ids:
   wikidata: Q638495
   imdb: nm0816670
+bio: >-
+  Fay Spain was Molly Mitchell in "Rare Objects" (1972) on Night Gallery, written by Rod Serling, about a
+  hunted mobster, played by Mickey Rooney, who accepts a mysterious doctor's offer of perfect safety. Born
+  in Phoenix, Arizona, she turned down a college scholarship to act. At 17 she was dealing cards in a casino
+  in Reno, and then she joined a stock company in the Catskills and learned the work by doing it. The films
+  came quickly in the late 1950s: The Crooked Circle (1957), God's Little Acre (1958), as Darlin' Jill, Al
+  Capone (1959) and The Beat Generation (1959). In Italy she was the queen of Atlantis in Hercules and the
+  Conquest of Atlantis (1961). She was also in The Godfather Part II (1974), as Mrs. Marcia Roth.
+timeline:
+- date: "1932-10-06"
+  text: "Born in Phoenix, Arizona"
+- date: "1957"
+  text: "The Crooked Circle"
+- date: "1958"
+  text: "God's Little Acre, as Darlin' Jill"
+- date: "1959"
+  text: "Al Capone"
+- date: "1961"
+  text: "Hercules and the Conquest of Atlantis, as Queen Antinea"
+- date: "1972-10-22"
+  text: "Night Gallery, \"Rare Objects,\" as Molly Mitchell"
+- date: "1974"
+  text: "The Godfather Part II"
+- date: "1983-05-08"
+  text: "Dies in Los Angeles, aged 50"
 sources:
 - title: Fay Spain - Wikipedia
   url: https://en.wikipedia.org/wiki/Fay_Spain
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Fay Spain"
   url: https://www.wikidata.org/wiki/Q638495
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

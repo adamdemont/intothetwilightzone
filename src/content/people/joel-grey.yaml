@@ -3,18 +3,41 @@ roles:
 - actor
 born: '1932-04-11'
 born_place: "Cleveland, Ohio"
-bio: >-
-  Joel Grey starred in "There Aren't Any More MacBanes" (1972), a Night Gallery segment about a spoiled young man
-  who uses a sorcerer's book from his family's past to rid himself of his uncle. He won both a Tony Award (1967)
-  and an Academy Award (1972) as the Master of Ceremonies in Cabaret, and later originated the Wizard in the Broadway
-  musical Wicked.
 relevance: related
 ids:
   wikidata: Q316641
   imdb: nm0001297
+bio: >-
+  Joel Grey was Andrew MacBane in "There Aren't Any More MacBanes" (1972) on Night Gallery, a spoiled
+  student of the occult who conjures an ancient creature to deal with his uncle. Born Joel David Katz in
+  Cleveland, he was in the children's company of the Cleveland Play House at ten. In 1966 he created the
+  Emcee in Cabaret on Broadway, which won him a Tony, and the film brought him an Academy Award, a Golden
+  Globe and a BAFTA. On Broadway he was also George M. Cohan in George M! (1968) and the Wizard in Wicked
+  (2003). His later screen parts include Chiun in Remo Williams (1985), Doc on Buffy the Vampire Slayer
+  (2001) and Morgan Bote in The Old Man (2022–24). He received a Tony for lifetime achievement in 2023.
+timeline:
+- date: "1932-04-11"
+  text: "Born Joel David Katz in Cleveland, Ohio"
+- date: "1966"
+  text: "Cabaret, on Broadway, as the Emcee"
+- date: "1968"
+  text: "George M!, on Broadway"
+- date: "1972"
+  text: "Cabaret, the film"
+- date: "1972-02-16"
+  text: "Night Gallery, \"There Aren't Any More MacBanes,\" as Andrew MacBane"
+- date: "1973"
+  text: "Academy Award for Cabaret"
+- date: "1985"
+  text: "Remo Williams: The Adventure Begins"
+- date: "2003"
+  text: "Wicked, on Broadway, as the Wizard"
+- date: "2023"
+  text: "Tony for lifetime achievement"
 sources:
 - title: Joel Grey - Wikipedia
   url: https://en.wikipedia.org/wiki/Joel_Grey
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Joel Grey"
@@ -22,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

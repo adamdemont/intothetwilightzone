@@ -4,17 +4,34 @@ roles:
 - director
 born: '1934-01-23'
 born_place: "Oklahoma City, Oklahoma"
-bio: >-
-  Lou Antonio appeared in the third-season Night Gallery segment "Death on a Barge" (1973), Leonard Nimoy's directorial
-  episode about a young vampire played by Lesley Ann Warren. An actor remembered as Koko in Cool Hand Luke, he became
-  a prolific Emmy-winning television director.
 relevance: related
 ids:
   wikidata: Q3260112
   imdb: nm0031398
+bio: >-
+  Lou Antonio was Jake in "Death on a Barge" (1973) on Night Gallery, directed by Leonard Nimoy. Born in
+  Oklahoma City, he went to the University of Oklahoma on a journalism scholarship and studied acting in New
+  York with Lee Strasberg. His first films include America, America (1963) and Cool Hand Luke (1967), as
+  Koko. In Star Trek's "Let That Be Your Last Battlefield" (1969) he was Lokai. He went on to a long career
+  as a director of television, with episodes of The Partridge Family, The Rockford Files, Picket Fences,
+  Dawson's Creek, CSI and The West Wing among his credits.
+timeline:
+- date: "1934-01-23"
+  text: "Born in Oklahoma City, Oklahoma"
+- date: "1963"
+  text: "America, America"
+- date: "1967"
+  text: "Cool Hand Luke, as Koko"
+- date: "1969"
+  text: "Star Trek, \"Let That Be Your Last Battlefield,\" as Lokai"
+- date: "1973-03-04"
+  text: "Night Gallery, \"Death on a Barge,\" as Jake"
+- date: "1979"
+  text: "Makin' It, as Joseph Manucci"
 sources:
 - title: Lou Antonio - Wikipedia
   url: https://en.wikipedia.org/wiki/Lou_Antonio
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Lou Antonio"
@@ -22,7 +39,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/directors

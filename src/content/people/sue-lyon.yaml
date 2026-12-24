@@ -5,23 +5,47 @@ born_place: "Davenport, Iowa"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Sue Lyon played the babysitter who takes a job with a vampire in "Miss Lovecraft Sent Me," a second-season Night
-  Gallery comedy segment with Joseph Campanella. At 14 she was cast as the title character of Stanley Kubrick's
-  Lolita (1962), winning a Golden Globe as most promising newcomer, and she followed it with John Huston's The Night
-  of the Iguana.
 relevance: related
 ids:
   wikidata: Q436722
   imdb: nm0528987
+bio: >-
+  Sue Lyon was Betsy in "Miss Lovecraft Sent Me" (1971) on Night Gallery, a comic sketch about a gum-chewing
+  babysitter who does not notice that her employer, played by Joseph Campanella, is a vampire. Born in
+  Davenport, Iowa, she had been on television in Letter to Loretta before Stanley Kubrick gave her the title
+  part in Lolita (1962). It won her a Golden Globe as the most promising newcomer. She followed it with John
+  Huston's The Night of the Iguana (1964), John Ford's 7 Women (1966), and The Flim-Flam Man and Tony Rome
+  (both 1967). Later she was in Evel Knievel (1971) and episodes of The Virginian, Police Story and Fantasy
+  Island. Her last film was Alligator (1980), as a television reporter.
+timeline:
+- date: "1946-07-10"
+  text: "Born in Davenport, Iowa"
+- date: "1962"
+  text: "Lolita; Golden Globe as most promising newcomer"
+- date: "1964"
+  text: "The Night of the Iguana"
+- date: "1966"
+  text: "7 Women"
+- date: "1967"
+  text: "The Flim-Flam Man, and Tony Rome"
+- date: "1971"
+  text: "Evel Knievel"
+- date: "1971-09-15"
+  text: "Night Gallery, \"Miss Lovecraft Sent Me,\" as Betsy"
+- date: "1980"
+  text: "Alligator, her last film"
+- date: "2019-12-26"
+  text: "Dies in West Hollywood, California, aged 73"
 sources:
 - title: Sue Lyon - Wikipedia
   url: https://en.wikipedia.org/wiki/Sue_Lyon
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Sue Lyon"
   url: https://www.wikidata.org/wiki/Q436722
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

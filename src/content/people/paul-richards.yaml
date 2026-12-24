@@ -1,26 +1,47 @@
 name: Paul Richards
-born: '1924-11-23'
 died: '1974-12-10'
 born_place: "Hollywood, California"
 died_place: "Culver City, California"
 roles:
 - actor
-bio: >-
-  Paul Richards appeared in "The House," a first-season Night Gallery segment about a woman who dreams of a house
-  she later finds for sale, and guest-starred in "One of the Wounded" on Serling's western The Loner. He starred
-  as a psychiatrist in the series Breaking Point (1963-1964) and was a busy guest actor on 1950s and 1960s television.
+born: "1924-11-10"
 relevance: related
 ids:
   wikidata: Q7153213
   imdb: nm0724268
+bio: >-
+  Paul Richards was twice in work by Rod Serling: in "One of the Wounded" (1965) on Serling's western series
+  The Loner, with Anne Baxter, and in "The House" (1970) on Night Gallery, about a woman who finds the house
+  that has filled her recurring dream. Born Paul Richard Levitt in Hollywood, he took degrees in psychology
+  and drama at UCLA. He was Dr. McKinley Thompson, a psychiatrist, in the series Breaking Point (1963–64).
+  In 1955 he was a near-sighted gunfighter in "Matt Gets It," an early episode of Gunsmoke. In films he was
+  in Kiss Me Deadly (1955) and The St. Valentine's Day Massacre (1967), and he was Mendez in Beneath the
+  Planet of the Apes (1970).
+timeline:
+- date: "1924-11-10"
+  text: "Born Paul Richard Levitt in Hollywood, California"
+- date: "1955"
+  text: "Kiss Me Deadly; Gunsmoke, \"Matt Gets It\""
+- date: "1963"
+  text: "Breaking Point, as Dr. McKinley Thompson"
+- date: "1965-10-16"
+  text: "The Loner, \"One of the Wounded,\" written by Rod Serling"
+- date: "1970"
+  text: "Beneath the Planet of the Apes, as Mendez"
+- date: "1970-12-30"
+  text: "Night Gallery, \"The House\""
+- date: "1974-12-10"
+  text: "Dies in Culver City, California, aged 50"
 sources:
 - title: Paul Richards (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Richards_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Paul Richards (actor)"
   url: https://www.wikidata.org/wiki/Q7153213
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

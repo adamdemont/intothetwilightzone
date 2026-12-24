@@ -3,21 +3,43 @@ roles:
 - director
 - writer
 - producer
-born: '1920'
-died: '1999'
+born: "1920-05-28"
+died: "1999-11-15"
 born_place: "New York City, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Gene Levitt directed "Lone Survivor" (1971), the Night Gallery segment about a woman pulled from a Titanic lifeboat
-  who may be doomed to drift from disaster to disaster. A writer-producer of radio and television, he produced and
-  wrote for the war series Combat! and later directed TV movies.
 relevance: related
 ids:
   wikidata: Q3100458
   imdb: nm0506215
+bio: >-
+  Gene Levitt directed "Lone Survivor" (1971) for Night Gallery, Rod Serling's story of a ship that picks up
+  a lifeboat from the Titanic in 1915, with one survivor in it. Born in Brooklyn, he went to the University
+  of Wyoming, was a newspaper reporter in Chicago and served in the Marine Corps. In the 1940s he wrote for
+  radio, including The Adventures of Philip Marlowe. In television he was a writer and producer of
+  Adventures in Paradise (1959–62) and then of the war series Combat! (1962–66), where he worked on 88
+  episodes. He is best known as the creator of Fantasy Island (1977–84). He also directed for Kolchak: The
+  Night Stalker and produced Hawaii Five-O.
+timeline:
+- date: "1920-05-28"
+  text: "Born in Brooklyn, New York"
+- date: "1959"
+  text: "Adventures in Paradise, as writer and producer"
+- date: "1962"
+  text: "Combat!, as writer and producer"
+- date: "1971-01-13"
+  text: "Directs \"Lone Survivor\" for Night Gallery"
+- date: "1975"
+  text: "Directs for Kolchak: The Night Stalker"
+- date: "1977"
+  text: "Creates Fantasy Island"
+- date: "1979"
+  text: "Hawaii Five-O, as producer"
+- date: "1999-11-15"
+  text: "Dies in Los Angeles, aged 79"
 sources:
 - title: Gene Levitt - Wikipedia
   url: https://en.wikipedia.org/wiki/Gene_Levitt
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Gene Levitt"
@@ -25,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

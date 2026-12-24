@@ -1,27 +1,54 @@
 name: Elsa Lanchester
 born: '1902-10-28'
 died: '1986-12-26'
-born_place: "Metropolitan Borough of Lewisham, United Kingdom"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  Elsa Lanchester starred in "Green Fingers" (1972), the Night Gallery segment about an old woman whose garden thrives
-  no matter what is done to her. She played the title role in Bride of Frankenstein, earned Oscar nominations for
-  Come to the Stable and Witness for the Prosecution, and was married to Charles Laughton.
+born_place: "Lewisham, London, England"
 relevance: related
 ids:
   wikidata: Q233009
   imdb: nm0006471
+bio: >-
+  Elsa Lanchester was Lydia Bowen in "Green Fingers" (1972) on Night Gallery, written by Rod Serling and
+  directed by John Badham: an elderly widow who will not leave her land, and for whom anything she plants
+  will grow. Horror already owed her one of its great images, for she had the title role in Bride of
+  Frankenstein (1935). Born in Lewisham, London, she studied dance as a child in Paris under Isadora Duncan.
+  She was Anne of Cleves in The Private Life of Henry VIII (1933), with her husband, Charles Laughton. Come
+  to the Stable (1949) and Witness for the Prosecution (1957) brought her Academy Award nominations, and the
+  second a Golden Globe. Later she was in Mary Poppins (1964), Willard (1971) and Murder by Death (1976).
+timeline:
+- date: "1902-10-28"
+  text: "Born in Lewisham, London"
+- date: "1933"
+  text: "The Private Life of Henry VIII, as Anne of Cleves"
+- date: "1935"
+  text: "Bride of Frankenstein"
+- date: "1949"
+  text: "Come to the Stable; nominated for an Academy Award"
+- date: "1957"
+  text: "Witness for the Prosecution; nominated again"
+- date: "1964"
+  text: "Mary Poppins, as Katie Nanna"
+- date: "1971"
+  text: "Willard"
+- date: "1972-01-05"
+  text: "Night Gallery, \"Green Fingers,\" as Lydia Bowen"
+- date: "1976"
+  text: "Murder by Death"
+- date: "1986-12-26"
+  text: "Dies in Woodland Hills, California, aged 84"
 sources:
 - title: Elsa Lanchester - Wikipedia
   url: https://en.wikipedia.org/wiki/Elsa_Lanchester
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Elsa Lanchester"
   url: https://www.wikidata.org/wiki/Q233009
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

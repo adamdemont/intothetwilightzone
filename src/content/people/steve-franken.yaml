@@ -1,26 +1,50 @@
 name: Steve Franken
 born: '1932-05-27'
 died: '2012-08-24'
-born_place: "Brooklyn, New York"
 died_place: "Canoga Park, California"
 roles:
 - actor
-bio: >-
-  Steve Franken appeared in "The House" (1970), the Night Gallery segment about a woman who dreams of a house she
-  later finds is real. He was a familiar comic face on The Many Loves of Dobie Gillis and in The Party.
+born_place: "Queens, New York"
 relevance: related
 ids:
   wikidata: Q1346639
   imdb: nm0291266
+bio: >-
+  Steve Franken was Dr. Peter Mitchell in "The House" (1970) on Night Gallery, directed by John Astin, about
+  a woman released from a sanitarium who finds the house that has filled her recurring dream. Born in
+  Queens, New York, he took a degree at Cornell, and chose acting over the career in medicine that his
+  parents had hoped for. A producer saw him in a play in Los Angeles and cast him as Chatsworth Osborne Jr.
+  in The Many Loves of Dobie Gillis (1960–63). Film comedy remembers him as Levinson in The Party (1968). He
+  was in Which Way to the Front? (1970), and in several parts on Bewitched, and was still being heard in the
+  1990s, in Batman: The Animated Series.
+timeline:
+- date: "1932-05-27"
+  text: "Born in Queens, New York"
+- date: "1960"
+  text: "The Many Loves of Dobie Gillis, as Chatsworth Osborne Jr."
+- date: "1968"
+  text: "The Party, as Levinson"
+- date: "1970-12-30"
+  text: "Night Gallery, \"The House,\" as Dr. Peter Mitchell"
+- date: "1975"
+  text: "Barney Miller"
+- date: "1980"
+  text: "The Fiendish Plot of Dr. Fu Manchu"
+- date: "1993"
+  text: "Batman: The Animated Series, as a voice"
+- date: "2012-08-24"
+  text: "Dies in Canoga Park, California, aged 80"
 sources:
 - title: Steve Franken - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Franken
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Steve Franken"
   url: https://www.wikidata.org/wiki/Q1346639
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

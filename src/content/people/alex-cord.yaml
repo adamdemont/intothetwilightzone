@@ -5,17 +5,38 @@ born: '1933-05-03'
 died: '2021-08-09'
 born_place: "Floral Park, New York"
 died_place: "Valley View, Texas"
-bio: >-
-  Alex Cord starred in the Night Gallery segment "Keep in Touch - We'll Think of Something" (1971), playing a man
-  obsessed with a woman he has seen only in dreams. He played the Ringo Kid in the 1966 remake of Stagecoach and
-  was Michael Archangel, the eye-patched intelligence chief, on Airwolf (1984-86). He later wrote western novels.
 relevance: related
 ids:
   wikidata: Q949100
   imdb: nm0179376
+bio: >-
+  Alex Cord was Erik Sutton in "Keep in Touch – We'll Think of Something" (1971) on Night Gallery, a
+  musician obsessed with a woman he has only dreamed of. The woman was Joanna Pettet. Born in Floral Park, New York, he had polio at 12, and took up riding to recover.
+  He studied at New York University and at the American Shakespeare Theatre in Stratford, Connecticut. For a
+  few years he was a leading man in films, as the Ringo Kid in the new Stagecoach (1966) and in The
+  Brotherhood (1968). On television he was Dylan Hunt in Genesis II (1973), and Archangel in 55 episodes of
+  Airwolf (1984–86). He also wrote two novels, Sandsong and A Feather in the Rain.
+timeline:
+- date: "1933-05-03"
+  text: "Born in Floral Park, New York"
+- date: "1966"
+  text: "Stagecoach, as the Ringo Kid"
+- date: "1968"
+  text: "The Brotherhood"
+- date: "1971-11-24"
+  text: "Night Gallery, \"Keep in Touch – We'll Think of Something,\" as Erik Sutton"
+- date: "1973"
+  text: "Genesis II, as Dylan Hunt"
+- date: "1976"
+  text: "Sandsong, a novel"
+- date: "1984"
+  text: "Airwolf begins, with Cord as Archangel"
+- date: "2021-08-09"
+  text: "Dies in Valley View, Texas, aged 88"
 sources:
 - title: Alex Cord - Wikipedia
   url: https://en.wikipedia.org/wiki/Alex_Cord
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Alex Cord"
@@ -23,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

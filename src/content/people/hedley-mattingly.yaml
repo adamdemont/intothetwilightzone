@@ -5,23 +5,46 @@ born_place: "London, United Kingdom"
 died_place: "Encino, California"
 roles:
 - actor
-bio: >-
-  Hedley Mattingly appeared in "Lone Survivor" (1971), the Night Gallery segment in which a ship picks up a lone
-  survivor of the Titanic who turns out to be adrift in time. The English actor played District Officer Hedley on
-  Daktari and appeared in many American TV series of the 1960s.
 relevance: related
 ids:
   wikidata: Q5697485
   imdb: nm0560321
+bio: >-
+  Hedley Mattingly was in "Lone Survivor" (1971) on Night Gallery, Rod Serling's story of a ship that picks
+  up a lifeboat from the Titanic in 1915, with one survivor in it. Born in London, he was on the stage
+  before the Second World War, and served in the Royal Air Force. In the early 1950s he moved to Canada,
+  where he was in dramas for the Canadian Broadcasting Corporation, and in the 1960s to California. Viewers
+  knew him best as the district officer in the series Daktari (1966–69), a character who shared his first
+  name. In films he was Dr. Prudhomme in King Rat (1965), and had smaller parts in Lost Horizon (1973),
+  Cleopatra Jones (1973) and All of Me (1984). On television he was also in Thriller and Columbo.
+timeline:
+- date: "1915-05-07"
+  text: "Born in London, England"
+- date: "1962"
+  text: "Thriller, on television"
+- date: "1965"
+  text: "King Rat, as Dr. Prudhomme"
+- date: "1966"
+  text: "Daktari, as District Officer Hedley"
+- date: "1971-01-13"
+  text: "Night Gallery, \"Lone Survivor\""
+- date: "1973"
+  text: "Lost Horizon, and Cleopatra Jones"
+- date: "1984"
+  text: "All of Me"
+- date: "1998-03-03"
+  text: "Dies in Encino, California, aged 82"
 sources:
 - title: Hedley Mattingly - Wikipedia
   url: https://en.wikipedia.org/wiki/Hedley_Mattingly
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Hedley Mattingly"
   url: https://www.wikidata.org/wiki/Q5697485
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

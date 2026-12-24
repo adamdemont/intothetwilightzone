@@ -5,19 +5,45 @@ born: '1899-02-15'
 died: '1985-08-14'
 born_place: "Litchfield, Minnesota"
 died_place: "Woodland Hills, California"
-bio: >-
-  Gale Sondergaard appeared in "The Dark Boy" (1971), the Night Gallery ghost story set in a frontier schoolhouse,
-  during the late-career return that followed her blacklisting. She won the first Academy Award for Best Supporting
-  Actress, for Anthony Adverse (1936), and played memorable villains in The Cat and the Canary and The Letter. Her
-  career stalled after her husband, director Herbert Biberman, was jailed as one of the Hollywood Ten and she refused
-  to testify before HUAC.
 relevance: related
 ids:
   wikidata: Q233845
   imdb: nm0814216
+bio: >-
+  Gale Sondergaard was Abigail Moore in "The Dark Boy" (1971) on Night Gallery, a ghost story set in a
+  frontier town. It came soon after her return to the screen from some twenty years of exile. Born in
+  Litchfield, Minnesota, to Danish immigrants, she studied drama in Minneapolis, toured in Shakespeare and
+  joined the Theatre Guild in New York. Her first film, Anthony Adverse (1936), won her the first Academy
+  Award ever given for a supporting actress. Sinister women became her specialty, in The Cat and the Canary
+  (1939), The Letter and The Mark of Zorro (both 1940) and The Spider Woman (1943), and she was nominated
+  again for Anna and the King of Siam (1946). When her husband, the director Herbert Biberman, was
+  blacklisted as one of the Hollywood Ten, her film career stopped too. She worked in the theater until film
+  and television took her back in 1969.
+timeline:
+- date: "1899-02-15"
+  text: "Born in Litchfield, Minnesota"
+- date: "1936"
+  text: "Anthony Adverse; wins the first Academy Award for a supporting actress"
+- date: "1939"
+  text: "The Cat and the Canary"
+- date: "1940"
+  text: "The Letter, and The Mark of Zorro"
+- date: "1943"
+  text: "The Spider Woman"
+- date: "1946"
+  text: "Anna and the King of Siam; nominated again"
+- date: "1949"
+  text: "East Side, West Side"
+- date: "1969"
+  text: "Returns to film and television"
+- date: "1971-11-24"
+  text: "Night Gallery, \"The Dark Boy,\" as Abigail Moore"
+- date: "1985-08-14"
+  text: "Dies in Woodland Hills, California, aged 86"
 sources:
 - title: Gale Sondergaard - Wikipedia
   url: https://en.wikipedia.org/wiki/Gale_Sondergaard
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Gale Sondergaard"
@@ -25,7 +51,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

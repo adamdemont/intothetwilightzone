@@ -5,17 +5,39 @@ born_place: "Dublin, Ireland"
 died_place: "Thousand Oaks, California"
 roles:
 - actor
-bio: >-
-  Charles Davis appeared in "Lone Survivor" (1971), the Night Gallery segment in which a passenger plucked from
-  a Titanic lifeboat turns out to be doomed to drift from one maritime disaster to the next. An Irish-born character
-  actor, he worked steadily in American film and television from the 1950s on.
 relevance: related
 ids:
   wikidata: Q5076760
   imdb: nm0204332
+bio: >-
+  Charles Davis was in "Lone Survivor" (1971) on Night Gallery, Rod Serling's story of a ship that picks up
+  a lifeboat from the Titanic in 1915, with one survivor in it. Born in Dublin, he began at the Abbey
+  Theatre there before he came to America. In Hollywood he was in more than 20 films and more than 100
+  television programs. The films include The Desert Fox (1951) and The Desert Rats (1953), as well as The
+  Student Prince (1954), The King's Thief (1955), The Young Stranger (1957) and The Wreck of the Mary Deare
+  (1959). On television he was in three episodes of Alfred Hitchcock Presents, as a detective, and in three
+  of The Wild Wild West as the hero's butler. Later he wrote, directed and produced films of his own.
+timeline:
+- date: "1925-08-31"
+  text: "Born in Dublin, Ireland"
+- date: "1953"
+  text: "The Desert Rats"
+- date: "1954"
+  text: "The Student Prince"
+- date: "1957"
+  text: "Alfred Hitchcock Presents, as Detective Raines"
+- date: "1959"
+  text: "The Wreck of the Mary Deare"
+- date: "1966"
+  text: "The Wild Wild West"
+- date: "1971-01-13"
+  text: "Night Gallery, \"Lone Survivor\""
+- date: "2009-12-12"
+  text: "Dies in Thousand Oaks, California, aged 84"
 sources:
 - title: Charles Davis (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Davis_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Charles Davis (actor)"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

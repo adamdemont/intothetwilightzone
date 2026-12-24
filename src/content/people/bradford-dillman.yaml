@@ -5,17 +5,43 @@ born: '1930-04-14'
 died: '2018-01-16'
 born_place: "San Francisco, California"
 died_place: "Santa Barbara, California"
-bio: >-
-  Bradford Dillman played the reclusive painter Richard Pickman in Night Gallery's adaptation of H. P. Lovecraft's
-  "Pickman's Model" (1971). He shared the Cannes best-actor award for Compulsion (1959) and worked prolifically
-  in film and television, from Escape from the Planet of the Apes to Piranha.
 relevance: related
 ids:
   wikidata: Q896953
   imdb: nm0226947
+bio: >-
+  Bradford Dillman was Richard Pickman in "Pickman's Model" (1971) on Night Gallery, the painter of H. P.
+  Lovecraft's story whose ghouls look too real. Born in San Francisco, he studied English at Yale, served in
+  the Marine Corps from 1951 to 1953 and trained at the Actors Studio. In 1956 he was the first Edmund
+  Tyrone on Broadway in Eugene O'Neill's Long Day's Journey into Night, for 390 performances, and won a
+  Theatre World Award. For Compulsion (1959) he shared the acting prize at Cannes. His later films include
+  Escape from the Planet of the Apes (1971), The Way We Were (1973), Piranha (1978) and Sudden Impact
+  (1983). He won a Daytime Emmy in 1975, and called his memoir Are You Anybody? (1997).
+timeline:
+- date: "1930-04-14"
+  text: "Born in San Francisco, California"
+- date: "1956"
+  text: "Long Day's Journey into Night, on Broadway, as Edmund Tyrone"
+- date: "1959"
+  text: "Compulsion; shares the acting prize at Cannes"
+- date: "1971"
+  text: "Escape from the Planet of the Apes"
+- date: "1971-12-01"
+  text: "Night Gallery, \"Pickman's Model,\" as Richard Pickman"
+- date: "1973"
+  text: "The Way We Were"
+- date: "1975"
+  text: "Daytime Emmy"
+- date: "1978"
+  text: "Piranha"
+- date: "1997"
+  text: "Are You Anybody?: An Actor's Life, a memoir"
+- date: "2018-01-16"
+  text: "Dies in Santa Barbara, California, aged 87"
 sources:
 - title: Bradford Dillman - Wikipedia
   url: https://en.wikipedia.org/wiki/Bradford_Dillman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Bradford Dillman"
@@ -23,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

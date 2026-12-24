@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Fifty more people of Night Gallery
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 51 people who acted in or directed Night Gallery, each opening with the part they had. Among them are Elsa Lanchester, Carl Reiner, Larry Hagman, Phyllis Diller, Joel Grey, Gale Sondergaard and Rudy Vallée.
+- See ten more mistakes we have put right, mostly dates and places of birth and death, on the Corrections page.
+
+Known not to work yet:
+- About thirty Night Gallery guest stars still have a short page. They are next.
+
 ## 2026-12-24 — Clearer reasons behind the inspired works
 
 Visitors can now:

@@ -5,17 +5,41 @@ born: '1902-06-07'
 died: '1979-06-22'
 born_place: "Mattoon, Illinois"
 died_place: "Woodland Hills, California"
-bio: >-
-  Hope Summers acted in "The Dark Boy" (1971), the Night Gallery ghost story set in a frontier schoolhouse. A prolific
-  character actress, she is best known as Clara Edwards, Aunt Bee's friend and rival, on The Andy Griffith Show,
-  and played one of the Bramford's elderly residents, Mrs. Gilmore, in Rosemary's Baby (1968).
 relevance: related
 ids:
   wikidata: Q442374
   imdb: nm0814064
+bio: >-
+  Hope Summers was in "The Dark Boy" (1971) on Night Gallery, a ghost story set in a frontier town. Born in
+  Mattoon, Illinois, she graduated from Northwestern University's School of Speech in 1923, and taught
+  speech for years: from 1926 she was head of the department at Bradley University in Peoria, where she also
+  directed local theater. She was nearly 50 when she reached network television, in the serial Hawkins Falls
+  (1951). Viewers came to know her as the shopkeeper Hattie Denton on The Rifleman, and above all as Clara
+  Edwards, on The Andy Griffith Show and Mayberry R.F.D. In films she was Mrs. Gilmore in Rosemary's Baby
+  (1968). From 1961 until she died she was the voice of Mrs. Butterworth in the syrup commercials.
+timeline:
+- date: "1902-06-07"
+  text: "Born in Mattoon, Illinois"
+- date: "1923"
+  text: "Graduates from Northwestern University"
+- date: "1951"
+  text: "Hawkins Falls, her first network television"
+- date: "1958"
+  text: "The Rifleman, as Hattie Denton"
+- date: "1961"
+  text: "The Andy Griffith Show, as Clara Edwards"
+- date: "1968"
+  text: "Rosemary's Baby, as Mrs. Gilmore"
+- date: "1971-11-24"
+  text: "Night Gallery, \"The Dark Boy\""
+- date: "1973"
+  text: "Charley Varrick"
+- date: "1979-06-22"
+  text: "Dies in Woodland Hills, California, aged 77"
 sources:
 - title: Hope Summers - Wikipedia
   url: https://en.wikipedia.org/wiki/Hope_Summers
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Hope Summers"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1979-07-22 to 1979-06-22: Wikidata and the Wikipedia article (revision 1388348809) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

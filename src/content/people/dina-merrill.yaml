@@ -5,22 +5,50 @@ born_place: "New York City, New York"
 died_place: "East Hampton, New York"
 roles:
 - actor
-bio: >-
-  Dina Merrill starred in "Hatred unto Death" (1973), a late Night Gallery segment about a couple hunted by a gorilla
-  in Africa. An heiress to the Post cereal fortune, she appeared in Butterfield 8, Operation Petticoat and The Player.
 relevance: related
 ids:
   wikidata: Q51703
   imdb: nm0581277
+bio: >-
+  Dina Merrill was Ruth Wilson in "Hatred unto Death" (1973) on Night Gallery, the wife of an anthropologist
+  who captures a gorilla that seems to hate him personally. Born in New York City, she left George
+  Washington University after one term to study at the American Academy of Dramatic Arts, and later studied
+  with Uta Hagen. She was first on stage in The Mermaids Singing in 1945. Her films include Desk Set (1957),
+  Operation Petticoat (1959) BUtterfield 8 (1960) and The Courtship of Eddie's Father (1963). In 1959 she
+  was called Hollywood's new Grace Kelly. On television she was Calamity Jan on Batman, and she was still
+  working in the 1990s, in The Player and Murder, She Wrote.
+timeline:
+- date: "1923-12-29"
+  text: "Born in New York City"
+- date: "1945"
+  text: "The Mermaids Singing, on stage"
+- date: "1957"
+  text: "Desk Set"
+- date: "1959"
+  text: "Operation Petticoat"
+- date: "1960"
+  text: "BUtterfield 8"
+- date: "1963"
+  text: "The Courtship of Eddie's Father"
+- date: "1968"
+  text: "Batman, as Calamity Jan"
+- date: "1973-05-27"
+  text: "Night Gallery, \"Hatred unto Death,\" as Ruth Wilson"
+- date: "1992"
+  text: "The Player"
+- date: "2017-05-22"
+  text: "Dies in East Hampton, New York, aged 93"
 sources:
 - title: Dina Merrill - Wikipedia
   url: https://en.wikipedia.org/wiki/Dina_Merrill
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Dina Merrill"
   url: https://www.wikidata.org/wiki/Q51703
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

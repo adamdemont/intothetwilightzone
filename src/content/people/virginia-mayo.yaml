@@ -5,18 +5,39 @@ born: '1920-11-30'
 died: '2005-01-17'
 born_place: "St. Louis, Missouri"
 died_place: "Thousand Oaks, California"
-bio: >-
-  Virginia Mayo appeared in "The Diary" (1971), the Night Gallery segment in which a cruel television gossip (Patty
-  Duke) receives a diary that writes the future. A Warner Bros. and Goldwyn star of the 1940s, she played the faithless
-  wife in The Best Years of Our Lives (1946) and James Cagney's moll in White Heat (1949), and co-starred with Danny
-  Kaye in several comedies.
 relevance: related
 ids:
   wikidata: Q232245
   imdb: nm0562920
+bio: >-
+  Virginia Mayo was Carrie Crane in "The Diary" (1971) on Night Gallery, written by Rod Serling: the fading
+  actress who gives a cruel gossip columnist a diary that writes tomorrow's events in advance. Born Virginia
+  Clara Jones in St. Louis, she went to her aunt's acting school from the age of six and toured in
+  vaudeville for three years. Her first starring part was opposite Bob Hope in The Princess and the Pirate
+  (1944). Wonder Man (1945) followed. She was praised as Marie Derry in The Best Years of Our Lives (1946),
+  and as Verna in White Heat (1949). Her other films include Captain Horatio Hornblower (1951), as Lady
+  Barbara Wellesley, and The Iron Mistress (1952).
+timeline:
+- date: "1920-11-30"
+  text: "Born Virginia Clara Jones in St. Louis, Missouri"
+- date: "1944"
+  text: "The Princess and the Pirate, her first starring part"
+- date: "1946"
+  text: "The Best Years of Our Lives, as Marie Derry"
+- date: "1949"
+  text: "White Heat, as Verna Jarrett"
+- date: "1951"
+  text: "Captain Horatio Hornblower"
+- date: "1952"
+  text: "The Iron Mistress"
+- date: "1971-11-10"
+  text: "Night Gallery, \"The Diary,\" as Carrie Crane"
+- date: "2005-01-17"
+  text: "Dies in Thousand Oaks, California, aged 84"
 sources:
 - title: Virginia Mayo - Wikipedia
   url: https://en.wikipedia.org/wiki/Virginia_Mayo
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Virginia Mayo"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -5,17 +5,40 @@ born: '1922-09-18'
 died: '1985-08-07'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "New York City, New York"
-bio: >-
-  Grayson Hall appeared in "Certain Shadows on the Wall" (1970), the Night Gallery segment in which a murdered woman's
-  shadow remains on the wall of the house, alongside Agnes Moorehead and Louis Hayward. She earned an Academy Award
-  nomination for The Night of the Iguana (1964) and played Dr. Julia Hoffman on the gothic soap Dark Shadows.
 relevance: related
 ids:
   wikidata: Q468426
   imdb: nm0355621
+bio: >-
+  Grayson Hall was Ann Brigham in "Certain Shadows on the Wall" (1970) on Night Gallery, one of two sisters
+  who watch the shadow of a third, whom their brother has poisoned, stay on the parlor wall. Viewers of the
+  day knew her from another haunted house: she was Dr. Julia Hoffman, among other parts, in the daily gothic
+  serial Dark Shadows (1967–71), and in the film made from it, House of Dark Shadows (1970). Born Shirley
+  Grossman in Philadelphia, she made her name off Broadway, in plays such as Six Characters in Search of an
+  Author. As Judith Fellowes in The Night of the Iguana (1964) she was nominated for an Academy Award and a
+  Golden Globe. She was also in That Darn Cat! (1965), and later in the daytime serials All My Children and
+  One Life to Live.
+timeline:
+- date: "1922-09-18"
+  text: "Born Shirley Grossman in Philadelphia, Pennsylvania"
+- date: "1955"
+  text: "Six Characters in Search of an Author, off Broadway"
+- date: "1964"
+  text: "The Night of the Iguana; nominated for an Academy Award"
+- date: "1967"
+  text: "Dark Shadows, as Dr. Julia Hoffman"
+- date: "1970"
+  text: "House of Dark Shadows"
+- date: "1970-12-30"
+  text: "Night Gallery, \"Certain Shadows on the Wall,\" as Ann Brigham"
+- date: "1982"
+  text: "One Life to Live, as Euphemia Ralston"
+- date: "1985-08-07"
+  text: "Dies in New York City, aged 62"
 sources:
 - title: Grayson Hall - Wikipedia
   url: https://en.wikipedia.org/wiki/Grayson_Hall
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Grayson Hall"
@@ -23,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

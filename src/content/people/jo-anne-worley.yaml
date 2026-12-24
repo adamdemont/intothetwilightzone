@@ -3,17 +3,41 @@ roles:
 - actor
 born: '1937-09-06'
 born_place: "Lowell, Indiana"
-bio: >-
-  Jo Anne Worley appeared in Night Gallery's comic ghost story "House – with Ghost" (1971), opposite Bob Crane.
-  A brassy comedienne and singer, she became famous in the original cast of Rowan & Martin's Laugh-In and later
-  did much voice work, including the Wardrobe in Disney's Beauty and the Beast.
 relevance: related
 ids:
   wikidata: Q3179371
   imdb: nm0941506
+bio: >-
+  Jo Anne Worley was Iris Travers in "House – with Ghost" (1971) on Night Gallery, the wife whom Bob Crane
+  hopes to be rid of with the help of an English country house and its ghost. Born in Lowell, Indiana, she
+  had a drama scholarship in Texas and studied at Los Angeles City College and the Pasadena Playhouse. She
+  was on Broadway in Billy Barnes People in 1961 and was the standby for the lead of Hello, Dolly! in 1964.
+  From 1968 to 1970 she was a regular on Rowan & Martin's Laugh-In. Much of her later work was heard rather
+  than seen, as in Beauty and the Beast (1991), as the wardrobe, and A Goofy Movie (1995). She returned to
+  Broadway in The Drowsy Chaperone in 2007, and was Madame Morrible in Wicked in Los Angeles.
+timeline:
+- date: "1937-09-06"
+  text: "Born in Lowell, Indiana"
+- date: "1961"
+  text: "Billy Barnes People, on Broadway"
+- date: "1964"
+  text: "Hello, Dolly!, as standby for the lead"
+- date: "1968"
+  text: "Joins Rowan & Martin's Laugh-In"
+- date: "1971-11-17"
+  text: "Night Gallery, \"House – with Ghost,\" as Iris Travers"
+- date: "1976"
+  text: "The Shaggy D.A."
+- date: "1991"
+  text: "Beauty and the Beast, as the voice of the wardrobe"
+- date: "2007"
+  text: "The Drowsy Chaperone, on Broadway"
+- date: "2008"
+  text: "Wicked, in Los Angeles, as Madame Morrible"
 sources:
 - title: Jo Anne Worley - Wikipedia
   url: https://en.wikipedia.org/wiki/Jo_Anne_Worley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Jo Anne Worley"
@@ -21,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

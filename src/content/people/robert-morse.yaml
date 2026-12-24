@@ -5,23 +5,48 @@ born_place: "Newton, Massachusetts"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Robert Morse appeared in "Marmalade Wine," a second-season Night Gallery segment with Rudy Vallée, and later in
-  "Ye Gods" in the 1985 revival. He won a Tony Award for How to Succeed in Business Without Really Trying and another
-  for playing Truman Capote in Tru, which also brought him an Emmy. Late in his career he played Bert Cooper on
-  Mad Men.
 relevance: core
 ids:
   wikidata: Q218122
   imdb: nm0607666
+bio: >-
+  Robert Morse was in both of Rod Serling's worlds: as Roger Blacker, the boastful guest of a retired
+  surgeon, in "Marmalade Wine" (1971) on Night Gallery, and as Cupid in "Ye Gods" (1985) in the first
+  revival of The Twilight Zone. Born in Newton, Massachusetts, he studied at the Neighborhood Playhouse in
+  New York. In 1961 he was J. Pierrepont Finch in How to Succeed in Business Without Really Trying on
+  Broadway. It won him a Tony, and he repeated the part in the film of 1967 with Rudy Vallée, his partner in
+  "Marmalade Wine." He was also in the film The Loved One (1965). A second Tony came for Tru, in which he
+  was Truman Capote, and an Emmy for its television version. From 2007 to 2015 he was Bertram Cooper in Mad
+  Men.
+timeline:
+- date: "1931-05-18"
+  text: "Born in Newton, Massachusetts"
+- date: "1961"
+  text: "How to Succeed in Business Without Really Trying, on Broadway, as Finch"
+- date: "1965"
+  text: "The Loved One"
+- date: "1967"
+  text: "How to Succeed in Business Without Really Trying, the film"
+- date: "1971-10-06"
+  text: "Night Gallery, \"Marmalade Wine,\" as Roger Blacker"
+- date: "1985-10-25"
+  text: "The Twilight Zone, \"Ye Gods,\" as Cupid"
+- date: "1992"
+  text: "Tru, on television, as Truman Capote"
+- date: "2007"
+  text: "Mad Men, as Bertram Cooper"
+- date: "2022-04-20"
+  text: "Dies in Los Angeles, aged 90"
 sources:
 - title: Robert Morse - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Morse
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Robert Morse"
   url: https://www.wikidata.org/wiki/Q218122
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

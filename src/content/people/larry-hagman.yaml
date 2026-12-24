@@ -5,23 +5,48 @@ born_place: "Fort Worth, Texas"
 died_place: "Dallas, Texas"
 roles:
 - actor
-bio: >-
-  Larry Hagman starred in "The Housekeeper," a darkly comic first-season Night Gallery segment in which a man uses
-  a magic formula to put his ugly wife's mind into the body of a beautiful young housekeeper. He was then starring
-  as Major Tony Nelson on I Dream of Jeannie and later became world-famous as the oil baron J.R. Ewing on Dallas.
-  He was the son of Broadway star Mary Martin.
 relevance: related
 ids:
   wikidata: Q100440
   imdb: nm0001306
+bio: >-
+  Larry Hagman was Cedric Acton in "The Housekeeper" (1970), in the first regular episode of Night Gallery:
+  a man who dabbles in black magic and tries to move his kindly housekeeper's soul into the body of his
+  cold, beautiful wife. Born in Fort Worth, Texas, he was the son of the Broadway star Mary Martin. He began
+  in theater in Dallas, and was in the London production of South Pacific in 1951. "The Housekeeper" was
+  shown in the year that I Dream of Jeannie ended, after five years in which he was Major Tony Nelson. In
+  1978 he became J. R. Ewing in Dallas, and he played him until 1991, and again when the series was revived
+  in 2012. His films include Fail Safe (1964) Harry and Tonto (1974), Nixon (1995) and Primary Colors
+  (1998).
+timeline:
+- date: "1931-09-21"
+  text: "Born in Fort Worth, Texas"
+- date: "1951"
+  text: "South Pacific, in London"
+- date: "1964"
+  text: "Fail Safe"
+- date: "1965"
+  text: "I Dream of Jeannie, as Major Tony Nelson"
+- date: "1970-12-16"
+  text: "Night Gallery, \"The Housekeeper,\" as Cedric Acton"
+- date: "1978"
+  text: "Dallas, as J. R. Ewing"
+- date: "1998"
+  text: "Primary Colors"
+- date: "2012"
+  text: "The new Dallas, again as J. R. Ewing"
+- date: "2012-11-23"
+  text: "Dies in Dallas, Texas, aged 81"
 sources:
 - title: Larry Hagman - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Hagman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Larry Hagman"
   url: https://www.wikidata.org/wiki/Q100440
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

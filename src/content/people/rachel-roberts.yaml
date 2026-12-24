@@ -2,26 +2,49 @@ name: Rachel Roberts
 born: '1927-09-20'
 died: '1980-11-26'
 born_place: "Llanelli, United Kingdom"
-died_place: "Hollywood, California"
 roles:
 - actor
-bio: >-
-  Rachel Roberts played one of four siblings in "Certain Shadows on the Wall," a first-season Night Gallery segment
-  with Agnes Moorehead and Louis Hayward. The Welsh actress won BAFTA awards for Saturday Night and Sunday Morning
-  and This Sporting Life, the second also earning her an Academy Award nomination. Her later work included Picnic
-  at Hanging Rock, Murder on the Orient Express and Yanks. She was married to Rex Harrison.
+died_place: "Los Angeles, California"
 relevance: related
 ids:
   wikidata: Q254828
   imdb: nm0731499
+bio: >-
+  Rachel Roberts was Rebecca Brigham in "Certain Shadows on the Wall" (1970) on Night Gallery, one of two
+  sisters who watch the shadow of a third, whom their brother has poisoned, stay on the parlor wall. Born in
+  Llanelli, Wales, she studied at the University of Wales and the Royal Academy of Dramatic Art. Her films
+  include two landmarks of the British cinema of the 1960s, with parts as Brenda in Saturday Night and
+  Sunday Morning (1960) and the widow Mrs. Hammond in This Sporting Life (1963). Each won her a BAFTA award,
+  and the second an Academy Award nomination. Later she was Mrs. Appleyard in Picnic at Hanging Rock (1975),
+  Hildegarde Schmidt in Murder on the Orient Express (1974), and a regular on The Tony Randall Show
+  (1976–78). A third BAFTA came for Yanks (1979).
+timeline:
+- date: "1927-09-20"
+  text: "Born in Llanelli, Wales"
+- date: "1960"
+  text: "Saturday Night and Sunday Morning, as Brenda"
+- date: "1963"
+  text: "This Sporting Life; nominated for an Academy Award"
+- date: "1970-12-30"
+  text: "Night Gallery, \"Certain Shadows on the Wall,\" as Rebecca Brigham"
+- date: "1974"
+  text: "Murder on the Orient Express"
+- date: "1975"
+  text: "Picnic at Hanging Rock, as Mrs. Appleyard"
+- date: "1979"
+  text: "Yanks"
+- date: "1980-11-26"
+  text: "Dies in Los Angeles, aged 53"
 sources:
 - title: Rachel Roberts (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Rachel_Roberts_(actress)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Rachel Roberts (actress)"
   url: https://www.wikidata.org/wiki/Q254828
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
