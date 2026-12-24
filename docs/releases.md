@@ -3,6 +3,22 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — 45 more people of the original series
+
+Visitors can now:
+- Read full accounts, each with a dated timeline, of 45 more people from the original series, 15 of whom had no page of their
+  own words before: Brian Aherne, Ann Blyth, Barry Morse, Barry Nelson, Raymond Bailey, Burt Mustin, Percy Helton, Vito Scotti,
+  director Alan Crosland Jr. and others.
+- Find H. M. Wynant, Alan Crosland Jr. and J.D. Feigelson on one page each. Two spellings of a name had split their credits,
+  and a new check stops that from happening again.
+- Find the original-series episodes that 26 other pages left out: John Williams's page now opens with his Shakespeare in "The
+  Bard", John Lasell's with his John Wilkes Booth in "Back There" and George Grizzard's with "The Chaser".
+- See what we had wrong: John McLiam was the policeman, not the superintendent, in "The Midnight Sun", and James Flavin the
+  truck driver, not the club owner, in "A Passage for Trumpet".
+
+Known not to work yet:
+- About 270 people of the original series still have a short page or only a list of credits.
+
 ## 2026-12-24 — Full casts, and 35 fuller people pages
 
 Visitors can now:

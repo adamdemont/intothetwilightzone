@@ -5,23 +5,45 @@ born_place: "Denver, Colorado"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Barry Atwater played Les Goodman, the first neighbor accused of being an alien in "The Monsters Are Due on Maple
-  Street," and returned for "The Cemetery" in the 1969 Night Gallery pilot film and the third-season Night Gallery
-  segment "The Doll of Death." He is best remembered as Janos Skorzeny, the silent vampire hunted by Darren McGavin
-  in The Night Stalker (1972), and as the Vulcan philosopher Surak in Star Trek's "The Savage Curtain."
 relevance: core
 ids:
   wikidata: Q4863977
   imdb: nm0041136
+bio: >-
+  Barry Atwater was Les Goodman, whose car starts by itself and makes him the first neighbor under
+  suspicion, in Rod Serling's "The Monsters Are Due on Maple Street" (1960). He came back for Serling twice:
+  in "The Cemetery", the first story of the Night Gallery pilot film (1969), and in the segment "The Doll of
+  Death" (1973). Born in Denver, Colorado, he headed the sound department at UCLA before he took up acting.
+  He was in Pork Chop Hill (1959) and was a guest on Perry Mason six times. Science fiction and horror fans
+  know him as Surak, the father of Vulcan philosophy, in Star Trek's "The Savage Curtain" (1969) and as the
+  vampire Janos Skorzeny in The Night Stalker (1972).
+timeline:
+- date: "1918-05-16"
+  text: "Born in Denver, Colorado"
+- date: "1959"
+  text: "Pork Chop Hill"
+- date: "1960-03-04"
+  text: "\"The Monsters Are Due on Maple Street\" airs"
+- date: "1969"
+  text: "Star Trek: \"The Savage Curtain\", as Surak"
+- date: "1969-11-08"
+  text: "The Night Gallery pilot film airs"
+- date: "1972"
+  text: "The Night Stalker, as Janos Skorzeny"
+- date: "1973-05-20"
+  text: "Night Gallery: \"The Doll of Death\" airs"
+- date: "1978-05-24"
+  text: "Dies in Los Angeles"
 sources:
 - title: Barry Atwater - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Atwater
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Barry Atwater"
   url: https://www.wikidata.org/wiki/Q4863977
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

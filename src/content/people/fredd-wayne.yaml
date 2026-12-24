@@ -1,20 +1,41 @@
 name: Fredd Wayne
 roles:
 - actor
-born: '1924'
-died: '2018'
+born: "1924-10-17"
+died: "2018-08-27"
+died_place: "Santa Monica, California"
 born_place: "Akron, Ohio"
-bio: >-
-  Fredd Wayne appeared in "The Arrival" (1961), the third-season opener in which an empty airliner lands with no
-  passengers or crew and an investigator's certainty begins to crack. A character actor on television from the 1950s
-  to the 1980s, he was known for playing Benjamin Franklin in one-man shows and television portrayals.
 relevance: core
 ids:
   wikidata: Q16089999
   imdb: nm0915557
+bio: >-
+  Fredd Wayne was in two original-series episodes in 1961: "Twenty-Two", as Barney, the agent of a dancer
+  troubled by a recurring nightmare, and "The Arrival", as Paul Malloy, one of the airline men puzzled by a
+  plane that lands with no one aboard. Born Frederick Wiener in Akron, Ohio, he was drafted into the Army
+  and wrote, produced and starred in the soldier show G.I. Carmen (1945). He was in Texas, Li'l Darlin' on
+  Broadway (1949) and was Luther Billis in South Pacific in London (1952). He became best known as Benjamin
+  Franklin, in his own one-man play Benjamin Franklin, Citizen (1964) and on television in Bewitched, Daniel
+  Boone, Voyagers! and Simon & Simon.
+timeline:
+- date: "1924-10-17"
+  text: "Born in Akron, Ohio"
+- date: "1945"
+  text: "Writes and stars in G.I. Carmen"
+- date: "1952"
+  text: "South Pacific in London, as Luther Billis"
+- date: "1961-02-10"
+  text: "\"Twenty-Two\" airs"
+- date: "1961-09-22"
+  text: "\"The Arrival\" airs"
+- date: "1964"
+  text: "Benjamin Franklin, Citizen"
+- date: "2018-08-27"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Fredd Wayne - Wikipedia
   url: https://en.wikipedia.org/wiki/Fredd_Wayne
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Fredd Wayne"
@@ -22,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

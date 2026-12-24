@@ -1,0 +1,43 @@
+name: "John Mitchum"
+roles:
+- actor
+born: "1919-09-06"
+died: "2001-11-29"
+born_place: "Bridgeport, Connecticut"
+died_place: "Los Angeles, California"
+relevance: core
+bio: >-
+  John Mitchum was Erbie, one of four gold thieves who sleep away a century in a desert cave, in "The Rip
+  Van Winkle Caper" (1961), and Ace in "Mr. Garrity and the Graves" (1964). Born in Bridgeport, Connecticut,
+  he was the younger brother of the actor Robert Mitchum and served in the Army in the Second World War. He
+  was Hoffenmueller on F Troop, Hermann Goering in Hitler (1962) and, best known of all, Clint Eastwood's
+  partner Frank DiGiorgio in Dirty Harry (1971), Magnum Force (1973) and The Enforcer (1976). He also sang,
+  played guitar and wrote verse: John Wayne recorded his "America, Why I Love Her". His book about the
+  brothers, Them Ornery Mitchum Boys, came out in 1998.
+timeline:
+- date: "1919-09-06"
+  text: "Born in Bridgeport, Connecticut"
+- date: "1961-04-21"
+  text: "\"The Rip Van Winkle Caper\" airs"
+- date: "1964-05-08"
+  text: "\"Mr. Garrity and the Graves\" airs"
+- date: "1965"
+  text: "F Troop, as Hoffenmueller (to 1967)"
+- date: "1971"
+  text: "Dirty Harry, as Frank DiGiorgio"
+- date: "1998"
+  text: "Publishes Them Ornery Mitchum Boys"
+- date: "2001-11-29"
+  text: "Dies in Los Angeles"
+sources:
+- title: "John Mitchum - Wikipedia"
+  url: https://en.wikipedia.org/wiki/John_Mitchum
+  note: "Career, dates and places. Read 2026-12-24."
+- title: "The Twilight Zone (1959) episode guide, CTVA"
+  url: https://ctva.biz/US/Anthology/TwilightZone_02_(1960-61).htm
+  note: "Episode cast lists. Read 2026-12-24."
+research_confidence: medium
+depth: A
+last_verified: '2026-12-24'
+categories:
+- people/actors

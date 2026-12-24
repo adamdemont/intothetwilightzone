@@ -6,23 +6,44 @@ died_place: "Burbank, California"
 roles:
 - actor
 - voice actor
-bio: >-
-  Bob Hastings appeared in "I Dream of Genie" (1963), the original series' comedy about a mousy office worker who
-  finds a lamp. He played Lt. Carpenter on McHale's Navy and Kelsey on All in the Family, starred as Archie Andrews
-  on radio, and voiced Commissioner Gordon in Batman: The Animated Series.
 relevance: core
 ids:
   wikidata: Q2617640
   imdb: nm0368561
+bio: >-
+  Bob Hastings was Sam, one of the office colleagues of the timid man who finds a lamp, in "I Dream of
+  Genie" (1963). Born in Brooklyn, he sang on radio as a boy, and after wartime service as a navigator on
+  B-29 bombers he was Archie Andrews on NBC Radio from 1945 to 1953. On television he was the eager
+  Lieutenant Carpenter on McHale's Navy, the bar owner Tommy Kelsey on All in the Family and Captain Ramsey
+  on General Hospital, and he was in the film The Poseidon Adventure (1972). His voice had a second career
+  in comic-book cartoons: he was Superboy in the 1960s and Commissioner Gordon in Batman: The Animated
+  Series (from 1992).
+timeline:
+- date: "1925-04-18"
+  text: "Born in Brooklyn, New York"
+- date: "1945"
+  text: "Radio's Archie Andrews (to 1953)"
+- date: "1963-03-21"
+  text: "\"I Dream of Genie\" airs"
+- date: "1964"
+  text: "McHale's Navy, as Lieutenant Carpenter"
+- date: "1971"
+  text: "All in the Family, as Tommy Kelsey (to 1976)"
+- date: "1992"
+  text: "Batman: The Animated Series, as Commissioner Gordon"
+- date: "2014-06-30"
+  text: "Dies in Burbank, California"
 sources:
 - title: Bob Hastings - Wikipedia
   url: https://en.wikipedia.org/wiki/Bob_Hastings
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bob Hastings"
   url: https://www.wikidata.org/wiki/Q2617640
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

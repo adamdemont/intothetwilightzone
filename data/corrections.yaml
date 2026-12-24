@@ -8,6 +8,46 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/barry-morse
+  kind: fact
+  was: 'Born in Shoreditch.'
+  now: 'Born in London; birth records say Hammersmith, though he named Shoreditch.'
+  source:
+    title: "Barry Morse (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Barry_Morse
+- date: 2026-12-24
+  record: people/h-m-wynant
+  kind: credit
+  was: 'Two people pages, "H.M. Wynant" and "H. M. Wynant", each with part of the credits.'
+  now: 'One page. The same was fixed for Alan Crosland Jr. and J.D. Feigelson.'
+  source:
+    title: "H. M. Wynant (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/H._M._Wynant
+- date: 2026-12-24
+  record: people/john-mcliam
+  kind: fact
+  was: 'Played the apartment superintendent in "The Midnight Sun".'
+  now: 'Played a policeman in "The Midnight Sun".'
+  source:
+    title: "The Twilight Zone (1959) episode guide, CTVA"
+    url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
+- date: 2026-12-24
+  record: people/james-flavin
+  kind: fact
+  was: 'Played Baron, the club owner, in "A Passage for Trumpet".'
+  now: 'Played the truck driver; Frank Wolff was Baron.'
+  source:
+    title: "The Twilight Zone (1959) episode guide, CTVA"
+    url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+- date: 2026-12-24
+  record: people/mary-laroche
+  kind: fact
+  was: "Born in New York City."
+  now: "Born in Rochester, New York."
+  source:
+    title: "Mary LaRoche (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Mary_LaRoche
+- date: 2026-12-24
   record: people/paul-comi
   kind: fact
   was: "Born in Boston, Massachusetts."

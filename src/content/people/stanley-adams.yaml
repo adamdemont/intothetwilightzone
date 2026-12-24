@@ -5,18 +5,39 @@ born: '1915-04-07'
 died: '1977-04-27'
 born_place: "New York City, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Stanley Adams played one of the townspeople of a dusty western town visited by a man who can raise the dead in
-  "Mr. Garrity and the Graves" (1964), one of the last episodes of the original series. A heavyset character actor,
-  he is best known as the trader Cyrano Jones in Star Trek's "The Trouble with Tribbles" and appeared in Lilies
-  of the Field and Breakfast at Tiffany's.
 relevance: core
 ids:
   wikidata: Q7599424
   imdb: nm0011366
+bio: >-
+  Stanley Adams was Rollo, the scientist who follows Buster Keaton's janitor back to 1890, in "Once Upon a
+  Time" (1961), and Jensen, the bartender in a western town whose dead are about to return, in "Mr. Garrity
+  and the Graves" (1964). He had already worked with Rod Serling's writing: he was in the Playhouse 90
+  production of Requiem for a Heavyweight (1956) and played Perelli in the film (1962). Born Stanley
+  Abramowitz in New York City, he was Rusty Trawler in Breakfast at Tiffany's (1961) and Cyrano Jones, the
+  trader who brings the tribbles aboard, on Star Trek (1967). He also wrote for television, and shared the
+  script of Star Trek's "The Mark of Gideon".
+timeline:
+- date: "1915-04-07"
+  text: "Born in New York City"
+- date: "1956"
+  text: "Requiem for a Heavyweight on Playhouse 90"
+- date: "1961"
+  text: "Breakfast at Tiffany's, as Rusty Trawler"
+- date: "1961-12-15"
+  text: "\"Once Upon a Time\" airs"
+- date: "1962"
+  text: "Requiem for a Heavyweight, the film"
+- date: "1964-05-08"
+  text: "\"Mr. Garrity and the Graves\" airs"
+- date: "1967"
+  text: "Star Trek: \"The Trouble with Tribbles\", as Cyrano Jones"
+- date: "1977-04-27"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Stanley Adams (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Stanley_Adams_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Stanley Adams (actor)"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

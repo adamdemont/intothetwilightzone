@@ -1,21 +1,45 @@
 name: Mary LaRoche
 born: '1920-07-20'
 died: '1999-02-09'
-born_place: "New York City, New York"
 died_place: "Rochester, New York"
 roles:
 - actor
-bio: >-
-  Mary LaRoche played Annabelle Streator, the mother whose daughter's new doll Talky Tina declares war on her stepfather
-  (Telly Savalas), in "Living Doll" (1963). A film and television actress of the 1950s and 1960s, she appeared in
-  Gidget and played the mother of the star-struck teenager in Bye Bye Birdie (1963).
+born_place: "Rochester, New York"
 relevance: core
 ids:
   wikidata: Q22998657
   imdb: nm0488427
+bio: >-
+  Mary LaRoche was Annabelle Streator, whose daughter's new doll, Talky Tina, takes a dislike to her
+  stepfather, in "Living Doll" (1963). Three years earlier she was Mary, the gentle companion a playwright
+  brings to life by describing her into his dictating machine, in "A World of His Own" (1960), the
+  first-season finale. Born in Rochester, New York, she trained in piano and voice at the Eastman School of
+  Music and began in musicals, singing in The Merry Widow (1942) and playing Nellie Forbush in South Pacific
+  in Australia (1953). On film she was the mother of Sandra Dee in Gidget (1959) and of Ann-Margret in Bye
+  Bye Birdie (1963).
+timeline:
+- date: "1920-07-20"
+  text: "Born in Rochester, New York"
+- date: "1942"
+  text: "The Merry Widow"
+- date: "1953"
+  text: "South Pacific in Australia, as Nellie Forbush"
+- date: "1958"
+  text: "Run Silent, Run Deep"
+- date: "1959"
+  text: "Gidget"
+- date: "1960-07-01"
+  text: "\"A World of His Own\" airs"
+- date: "1963"
+  text: "Bye Bye Birdie"
+- date: "1963-11-01"
+  text: "\"Living Doll\" airs"
+- date: "1999-02-09"
+  text: "Dies in Rochester, New York"
 sources:
 - title: Mary LaRoche - Wikipedia
   url: https://en.wikipedia.org/wiki/Mary_LaRoche
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Living Doll (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Living_Doll_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
@@ -25,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

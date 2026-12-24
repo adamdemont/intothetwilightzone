@@ -5,23 +5,45 @@ born_place: "Griffin, Georgia"
 died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  Edward Andrews played Carling, the government official in "Third from the Sun" (1960), and starred in "You Drive"
-  (1964) as Oliver Pope, a hit-and-run driver whose own car will not let him forget what he did. A bespectacled
-  character actor, he played bankers and officials in films such as Elmer Gantry, The Thrill of It All and Sixteen
-  Candles.
 relevance: core
 ids:
   wikidata: Q3048431
   imdb: nm0028647
+bio: >-
+  Edward Andrews had two parts in the original series, and neither was a man to trust. In "Third from the
+  Sun" (1960) he was Carling, the official who suspects two families of planning to flee a coming war. In
+  "You Drive" (1964) he was Oliver Pope, a hit-and-run driver whose own car won't let him forget. Born in
+  Griffin, Georgia, he was on stage at 12 and reached Broadway in 1935, and as an Army artillery captain in
+  the Second World War he received the Bronze Star. His films include Elmer Gantry (1960), as George
+  Babbitt, Advise & Consent (1962), The Thrill of It All (1963), Tora! Tora! Tora! (1970), Sixteen Candles
+  (1984) and Gremlins (1984), his last.
+timeline:
+- date: "1914-10-09"
+  text: "Born in Griffin, Georgia"
+- date: "1935"
+  text: "Broadway debut"
+- date: "1945"
+  text: "Receives the Bronze Star"
+- date: "1960"
+  text: "Elmer Gantry, as George Babbitt"
+- date: "1960-01-08"
+  text: "\"Third from the Sun\" airs"
+- date: "1964-01-03"
+  text: "\"You Drive\" airs"
+- date: "1984"
+  text: "Sixteen Candles and Gremlins, his last films"
+- date: "1985-03-08"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Edward Andrews - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_Andrews
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Edward Andrews"
   url: https://www.wikidata.org/wiki/Q3048431
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

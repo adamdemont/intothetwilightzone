@@ -2,19 +2,47 @@ name: Ben Wright
 roles:
 - actor
 - voice actor
+born_place: "London, England"
+died_place: "Burbank, California"
 born: '1915-05-05'
 died: '1989-07-02'
-bio: >-
-  Ben Wright played the doctor in "Deaths-Head Revisited" (1961), Rod Serling's episode in which a former SS captain
-  returns to Dachau and is tried by the ghosts of his victims. The English actor worked prolifically in American
-  radio and television and is best known as a Disney voice: Roger Radcliffe in One Hundred and One Dalmatians, Rama
-  the wolf in The Jungle Book and Grimsby in The Little Mermaid.
 relevance: core
+bio: >-
+  Ben Wright was in three original-series episodes: "Judgment Night" (1959), as Captain Wilbur of the
+  freighter Queen of Glasgow; "Deaths-Head Revisited" (1961), as the doctor; and "Dead Man's Shoes" (1962),
+  as Chips. Born in London, he entered the Royal Academy of Dramatic Art at 16, acted in the West End and
+  served in the King's Royal Rifle Corps in the Second World War. He came to the United States in 1946 for a
+  cousin's wedding and stayed. On radio he was Sherlock Holmes (1949 to 1950) and a regular on Escape and
+  Suspense. He was Herr Zeller in The Sound of Music (1965) and a Disney voice: Roger in One Hundred and One
+  Dalmatians, Rama in The Jungle Book and Grimsby in The Little Mermaid.
+timeline:
+- date: "1915-05-05"
+  text: "Born in London, England"
+- date: "1946"
+  text: "Settles in Hollywood"
+- date: "1949"
+  text: "Radio's Sherlock Holmes (to 1950)"
+- date: "1959-12-04"
+  text: "\"Judgment Night\" airs"
+- date: "1961"
+  text: "One Hundred and One Dalmatians, as the voice of Roger"
+- date: "1961-11-10"
+  text: "\"Deaths-Head Revisited\" airs"
+- date: "1962-01-19"
+  text: "\"Dead Man's Shoes\" airs"
+- date: "1965"
+  text: "The Sound of Music, as Herr Zeller"
+- date: "1989-07-02"
+  text: "Dies in Burbank, California"
 sources:
+- title: "Ben Wright (English actor) - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Ben_Wright_(English_actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

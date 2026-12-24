@@ -1,21 +1,41 @@
 name: Ann Blyth
 born: '1927-08-16'
-died: '2026'
 born_place: "Mount Kisco, New York"
 died_place: "Rancho Santa Fe, California"
 roles:
 - actor
-bio: >-
-  Ann Blyth played Pamela Morris, the ageless film star who keeps herself young by draining the life from her husbands,
-  in "Queen of the Nile" (1964). She earned an Academy Award nomination at sixteen as Joan Crawford's scheming daughter
-  Veda in Mildred Pierce and starred in musicals such as The Student Prince and Kismet. She died in 2026 at 98.
+died: "2026-06-24"
 relevance: core
 ids:
   wikidata: Q255378
   imdb: nm0001955
+bio: >-
+  Ann Blyth was Pamela Morris, the film star who never seems to age and guards the reason closely, in "Queen
+  of the Nile" (1964). Born in Mount Kisco, New York, she was on Broadway at 14 in Watch on the Rhine
+  (1941). She was still a teenager when she played Veda, Joan Crawford's ungrateful daughter, in Mildred
+  Pierce (1945), which brought her an Academy Award nomination. Her other films include Brute Force (1947),
+  Mr. Peabody and the Mermaid (1948), as the mermaid, and the musicals The Great Caruso (1951), The Student
+  Prince (1954) and Kismet (1955). She finished in films with The Helen Morgan Story (1957). She then turned
+  to stage musicals and television, and died in 2026 at 98.
+timeline:
+- date: "1927-08-16"
+  text: "Born in Mount Kisco, New York"
+- date: "1941"
+  text: "Watch on the Rhine on Broadway"
+- date: "1945"
+  text: "Mildred Pierce, as Veda; an Academy Award nomination follows"
+- date: "1955"
+  text: "Kismet"
+- date: "1957"
+  text: "The Helen Morgan Story"
+- date: "1964-03-06"
+  text: "\"Queen of the Nile\" airs"
+- date: "2026-06-24"
+  text: "Dies in Rancho Santa Fe, California"
 sources:
 - title: Ann Blyth - Wikipedia
   url: https://en.wikipedia.org/wiki/Ann_Blyth
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Ann Blyth, teen star of 'Mildred Pierce,' dead at 98 - WTOP
   url: https://wtop.com/national/2026/06/ann-blyth-teen-star-of-mildred-pierce-dead-at-98/
 - title: "Wikidata: Ann Blyth"
@@ -23,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1928-08-16 to 1927-08-16: Wikidata and the Wikipedia article (revision 1388244131) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

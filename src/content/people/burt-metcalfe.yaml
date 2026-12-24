@@ -6,17 +6,36 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 - producer
-bio: >-
-  Burt Metcalfe played one of the residents in Serling's "The Monsters Are Due on Maple Street" (1960). He moved
-  from acting to casting and producing, and became a producer of M*A*S*H, running the series after its co-creators
-  left.
 relevance: core
 ids:
   wikidata: Q2928625
   imdb: nm0582401
+bio: >-
+  Burt Metcalfe was Don Martin, one of the frightened neighbors, in Rod Serling's "The Monsters Are Due on
+  Maple Street" (1960). Born in Saskatoon, Canada, he took a theater degree at UCLA in 1955 and served two
+  years in the U.S. Navy. As a young actor he was in Gidget (1959), was the bridegroom in the television
+  series Father of the Bride (1961 to 1962) and appeared in The Outer Limits. His larger career was behind
+  the camera. He was with M*A*S*H for its whole run, from 1972 to 1983, the only producer who was, and was
+  its executive producer from 1977. He was nominated for 13 Emmys for his work on the series.
+timeline:
+- date: "1935-03-19"
+  text: "Born in Saskatoon, Canada"
+- date: "1959"
+  text: "Gidget"
+- date: "1960-03-04"
+  text: "\"The Monsters Are Due on Maple Street\" airs"
+- date: "1961"
+  text: "Father of the Bride (to 1962)"
+- date: "1972"
+  text: "M*A*S*H begins; he stays for the whole run"
+- date: "1977"
+  text: "Executive producer of M*A*S*H (to 1983)"
+- date: "2022-07-27"
+  text: "Dies in Los Angeles"
 sources:
 - title: Burt Metcalfe - Wikipedia
   url: https://en.wikipedia.org/wiki/Burt_Metcalfe
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Monsters Are Due on Maple Street - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Monsters_Are_Due_on_Maple_Street
 - title: "Wikidata: Burt Metcalfe"
@@ -24,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2022-08-19 to 2022-07-27: Wikidata and the Wikipedia article (revision 1360476877) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/producers

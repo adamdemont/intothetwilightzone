@@ -4,19 +4,34 @@ roles:
 - voice actor
 born: '1927'
 born_place: "Detroit, Michigan"
-bio: >-
-  H. M. Wynant voiced roles in three Twilight Zone Radio Dramas adaptations: "Of Late I Think of Cliffordville,"
-  "The Trade-Ins" and "Death's Head Revisited." A character actor with more than five decades of television credits,
-  he was a frequent face in 1950s and 1960s westerns and crime shows and later appeared in Dallas and Star Trek:
-  The Next Generation.
-relevance: related
+relevance: core
 ids:
   wikidata: Q5627977
   imdb: nm0943894
+bio: >-
+  H. M. Wynant was David Ellington, the lost traveler who hears a prisoner howling in a European monastery
+  and has to decide whether to believe him, in Charles Beaumont's "The Howling Man" (1960). More than forty
+  years later he returned to the material as a voice in three of the Twilight Zone Radio Dramas: "Of Late I
+  Think of Cliffordville", "The Trade-Ins" and "Deaths-Head Revisited". Born in Detroit, Michigan, he became
+  a familiar character actor in westerns and crime shows. His films include Run of the Arrow (1957), Run
+  Silent, Run Deep (1958), Tonka (1958), It Happened at the World's Fair (1963), Marlowe (1969) and Conquest
+  of the Planet of the Apes (1972), and he was a guest on Get Smart, The Virginian and The Rockford Files.
+timeline:
+- date: "1927"
+  text: "Born in Detroit, Michigan"
+- date: "1957"
+  text: "Run of the Arrow, as Crazy Wolf"
+- date: "1960-11-04"
+  text: "\"The Howling Man\" airs"
+- date: "1969"
+  text: "Marlowe, as Sonny Steelgrave"
+- date: "1972"
+  text: "Conquest of the Planet of the Apes"
 sources:
 - title: H. M. Wynant - Wikipedia
   url: https://en.wikipedia.org/wiki/H._M._Wynant
-- title: Character Actor H.M. Wynant - Boomer Magazine
+  note: "Career, dates and places. Read 2026-12-24."
+- title: Character Actor H. M. Wynant - Boomer Magazine
   url: https://www.boomermagazine.com/h-m-wynant-character-actor/
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
@@ -25,7 +40,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - radio-dramas
 categories:

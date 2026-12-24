@@ -1,17 +1,44 @@
 name: John McLiam
 roles:
 - actor
+born_place: "Alberta, Canada"
+died_place: "Woodland Hills, California"
 born: '1918-01-24'
 died: '1994-04-16'
-bio: >-
-  John McLiam played the apartment superintendent who abandons the building as the Earth falls toward the sun in
-  Rod Serling's "The Midnight Sun" (1961). A Canadian-born character actor and playwright, he played the murdered
-  farmer Herbert Clutter in In Cold Blood (1967) and appeared in First Blood and many westerns.
 relevance: core
+bio: >-
+  John McLiam was in four original-series episodes: "The Shelter" (1961), as a neighbor; "The Midnight Sun"
+  (1961), as a policeman; "Miniature" (1963), as a museum guard; and "Uncle Simon" (1963), as another
+  policeman. Born John Williams in Alberta, Canada, he took the Gaelic form of his surname for the stage. He
+  was a U.S. Navy intelligence officer in the Second World War and received the Bronze Star, then a San
+  Francisco newspaperman before he turned to acting in 1946. His play The Sin of Pat Muldoon reached
+  Broadway in 1957. On film he was the farmer Herbert Clutter in In Cold Blood (1967), Boss Kean in Cool
+  Hand Luke (1967), Jimmy Tomorrow in The Iceman Cometh (1973) and Orval in First Blood (1982).
+timeline:
+- date: "1918-01-24"
+  text: "Born in Alberta, Canada"
+- date: "1957"
+  text: "His play The Sin of Pat Muldoon on Broadway"
+- date: "1961-09-29"
+  text: "\"The Shelter\" airs"
+- date: "1961-11-17"
+  text: "\"The Midnight Sun\" airs"
+- date: "1963-02-21"
+  text: "\"Miniature\" airs"
+- date: "1963-11-15"
+  text: "\"Uncle Simon\" airs"
+- date: "1967"
+  text: "In Cold Blood and Cool Hand Luke"
+- date: "1994-04-16"
+  text: "Dies in Woodland Hills, California"
 sources:
+- title: "John McLiam - Wikipedia"
+  url: https://en.wikipedia.org/wiki/John_McLiam
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

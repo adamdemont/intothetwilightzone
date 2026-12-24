@@ -1,24 +1,43 @@
 name: Noah Keen
-born: '1920'
-died: '2019'
 born_place: "Cincinnati, Ohio"
 roles:
 - actor
-bio: >-
-  Noah Keen appeared in "The Trade-Ins" (1962), Serling's episode about an elderly couple who can afford to move
-  only one of them into a young body. He was a busy television character actor and a regular on Arrest and Trial.
+born: "1920-10-10"
+died: "2019-03-24"
 relevance: core
 ids:
   wikidata: Q13420678
   imdb: nm0444607
+bio: >-
+  Noah Keen was in two third-season episodes, each time as a man with a smooth answer. In "The Arrival"
+  (1961) he was the airline executive Bengston, trying to explain an airliner that lands empty. In "The
+  Trade-Ins" (1962) he was Mr. Vance, who sells an elderly couple the promise of young bodies, though they
+  can pay for only one. Born in Cincinnati, he was an Army Air Forces bombardier in the Second World War.
+  His films include A Big Hand for the Little Lady (1966), Tom Sawyer (1973), as Judge Thatcher, and Battle
+  for the Planet of the Apes (1973), as Abe the teacher.
+timeline:
+- date: "1920-10-10"
+  text: "Born in Cincinnati, Ohio"
+- date: "1961-09-22"
+  text: "\"The Arrival\" airs"
+- date: "1962-04-20"
+  text: "\"The Trade-Ins\" airs"
+- date: "1966"
+  text: "A Big Hand for the Little Lady"
+- date: "1973"
+  text: "Tom Sawyer and Battle for the Planet of the Apes"
+- date: "2019-03-24"
+  text: "Dies, aged 98"
 sources:
 - title: Noah Keen - Wikipedia
   url: https://en.wikipedia.org/wiki/Noah_Keen
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Noah Keen"
   url: https://www.wikidata.org/wiki/Q13420678
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

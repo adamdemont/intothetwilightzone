@@ -5,23 +5,45 @@ born_place: "Gloucester, Massachusetts"
 died_place: "Los Angeles County, California"
 roles:
 - actor
-bio: >-
-  Milton Parsons, a gaunt, undertaker-faced character actor, appeared in "Camera Obscura" (1971), the Night Gallery
-  segment adapted from Basil Copper's story about a moneylender drawn into a ghostly version of his town. He played
-  hundreds of small roles from the 1930s on, often as butlers, morticians and eccentrics.
 relevance: related
 ids:
   wikidata: Q16749855
   imdb: nm0663875
+bio: >-
+  Milton Parsons, a gaunt character actor often cast as an undertaker, was in two original-series episodes:
+  "Once Upon a Time" (1961), as Professor Gilbert, whose time helmet Buster Keaton's janitor tries on, and
+  "The New Exhibit" (1963), as the wax figure of the murderer Landru. He was also in Night Gallery's "Camera
+  Obscura" (1971). Born Ernest Milton Parsons in Gloucester, Massachusetts, he toured with the Strolling
+  Players of Boston in 1927 and was on Broadway from 1933. In films he was Deathridge the undertaker in Dick
+  Tracy (1945) and had parts in two of its sequels, and was Jabez Hutchinson in The Haunted Palace (1963).
+timeline:
+- date: "1904-05-19"
+  text: "Born in Gloucester, Massachusetts"
+- date: "1927"
+  text: "Acts with the Strolling Players of Boston"
+- date: "1933"
+  text: "Unto the Third on Broadway"
+- date: "1945"
+  text: "Dick Tracy, as Deathridge the undertaker"
+- date: "1961-12-15"
+  text: "\"Once Upon a Time\" airs"
+- date: "1963"
+  text: "The Haunted Palace"
+- date: "1963-04-04"
+  text: "\"The New Exhibit\" airs"
+- date: "1980-05-15"
+  text: "Dies in Los Angeles County, California"
 sources:
 - title: Milton Parsons - Wikipedia
   url: https://en.wikipedia.org/wiki/Milton_Parsons
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Milton Parsons"
   url: https://www.wikidata.org/wiki/Q16749855
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

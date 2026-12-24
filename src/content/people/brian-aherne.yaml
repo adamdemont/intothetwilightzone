@@ -1,27 +1,49 @@
 name: Brian Aherne
 born: '1902-05-02'
 died: '1986-02-10'
-born_place: "Worcestershire, United Kingdom"
 died_place: "Venice, Florida"
 roles:
 - actor
-bio: >-
-  Brian Aherne starred as Booth Templeton, an aging Broadway star who wanders back into the 1920s and the company
-  of his late wife, in "The Trouble with Templeton." English-born, he became a polished Hollywood leading man of
-  the 1930s and 1940s in films such as Sylvia Scarlett, The Great Garrick and Hitchcock's I Confess. He was nominated
-  for the Academy Award for best supporting actor as Emperor Maximilian in Juarez (1939).
+born_place: "Kings Norton, England"
 relevance: core
 ids:
   wikidata: Q911766
   imdb: nm0000731
+bio: >-
+  Brian Aherne was Booth Templeton, an aging Broadway star who walks through a stage door into 1927 and
+  finds his dead wife waiting, in "The Trouble with Templeton" (1960). It was close to his own world. Born
+  in Kings Norton, England, he was a child actor, first on stage in 1910, and came to Broadway in 1931 as
+  Robert Browning in The Barretts of Wimpole Street, opposite Katharine Cornell. He was Mercutio and Iago
+  there, and later George Bernard Shaw in Dear Liar (1960). His films include Sylvia Scarlett (1935), The
+  Great Garrick (1937), Juarez (1939), which brought him an Academy Award nomination, Titanic (1953), as the
+  captain, and Alfred Hitchcock's I Confess (1953).
+timeline:
+- date: "1902-05-02"
+  text: "Born in Kings Norton, England"
+- date: "1910"
+  text: "First appears on stage"
+- date: "1931"
+  text: "The Barretts of Wimpole Street on Broadway"
+- date: "1937"
+  text: "The Great Garrick"
+- date: "1939"
+  text: "Juarez; an Academy Award nomination follows"
+- date: "1953"
+  text: "Titanic and I Confess"
+- date: "1960-12-09"
+  text: "\"The Trouble with Templeton\" airs"
+- date: "1986-02-10"
+  text: "Dies in Venice, Florida"
 sources:
 - title: Brian Aherne - Wikipedia
   url: https://en.wikipedia.org/wiki/Brian_Aherne
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Brian Aherne"
   url: https://www.wikidata.org/wiki/Q911766
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

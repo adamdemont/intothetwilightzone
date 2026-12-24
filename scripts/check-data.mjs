@@ -15,6 +15,7 @@
 // 7. Every correction (data/corrections.yaml) is complete, dated, unique and points at a record that exists.
 // 8. A biography or description has no word split after its hyphen ("science- fiction"), which a wrapped line causes.
 // 9. Every part in an episode's cast_roles belongs to someone in its cast.
+// 10. A credited name has one spelling ("H.M. Wynant" and "H. M. Wynant" would make two people pages).
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -98,6 +99,18 @@ if (fs.existsSync(imagesFile)) {
   }
   console.log(`${imgs.length} pictures checked.`);
 }
+
+const spellings = new Map();
+for (const [key, d] of records) {
+  const names = key.startsWith('people/') ? [d.name] : ['cast', 'directors', 'writers', 'director', 'writer'].flatMap((f) => d[f] ?? []);
+  for (const n of names) {
+    if (typeof n !== 'string') continue;
+    const plain = n.toLowerCase().replace(/[^\p{L}]/gu, '');
+    if (!spellings.has(plain)) spellings.set(plain, new Map());
+    if (!spellings.get(plain).has(n)) spellings.get(plain).set(n, key);
+  }
+}
+for (const s of spellings.values()) if (s.size > 1) findings.push(`one name, ${s.size} spellings: ${[...s].map(([n, k]) => `"${n}" (${k})`).join(', ')}`);
 
 const corrections = YAML.parse(fs.readFileSync(path.join(root, 'data/corrections.yaml'), 'utf8')) ?? [];
 const seenCorrections = new Set();
