@@ -1,0 +1,184 @@
+---
+// New Year's marathon planner (expert round 4). The visitor picks the episode that ends at midnight; the start time is
+// worked out from the running times in the episode records. Everything happens in the browser: the plan lives in the
+// address, so it can be bookmarked or sent, and nothing is stored on the server.
+import Base from '../layouts/Base.astro';
+import { SERIES_LABEL } from '../lib/fan';
+---
+<Base title="Plan your New Year's marathon" description="Plan a Twilight Zone marathon for New Year's Eve: pick the episode that ends as the clock strikes twelve, get the start time, then print the program or share it.">
+  <p class="breadcrumb" data-pagefind-ignore><a href="/play/">Play</a></p>
+  <h1>Plan your New Year's marathon</h1>
+  <p class="lead">Pick the episode that should end as the clock strikes twelve. The start time works itself out, and the program is ready to print or send to a friend.</p>
+  <div class="marathon" data-pagefind-ignore>
+    <form class="mar-controls" id="mar-form" data-no-submit>
+      <label>Series
+        <select name="series">{Object.entries(SERIES_LABEL).map(([v, l]) => <option value={v}>{l}</option>)}<option value="">All four series</option></select>
+      </label>
+      <label>Ends at midnight <select name="pin" id="mar-pin"></select></label>
+      <label>Theme <select name="theme" id="mar-theme"><option value="">A bit of everything</option></select></label>
+      <label>Episodes before midnight
+        <select name="n"><option>4</option><option selected>6</option><option>10</option><option>16</option><option>24</option></select>
+      </label>
+      <label>Break between episodes
+        <select name="gap"><option value="0">None</option><option value="5" selected>5 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option></select>
+      </label>
+      <button type="submit" class="btn primary">Choose for me</button>
+      <label>Add an episode yourself <select id="mar-add"></select></label>
+      <div class="mar-actions">
+        <button type="button" class="btn" id="mar-print">Print the program</button>
+        <button type="button" class="btn" id="mar-copy">Copy a link to it</button>
+      </div>
+      <p class="small" id="mar-copied" role="status"></p>
+    </form>
+    <section class="mar-paper" aria-labelledby="mar-title">
+      <h2 id="mar-title">A New Year's Eve in the Twilight Zone</h2>
+      <p id="mar-sum" role="status">Loading the episodes…</p>
+      <ol id="mar-list"></ol>
+      <p class="mar-foot">intothetwilightzone.com, a non-commercial fan site</p>
+    </section>
+  </div>
+  <noscript><p>The planner needs JavaScript. The <a href="/finder/">Episode finder</a> lists every episode.</p></noscript>
+  <p class="small muted">Times use the running times in the episode records, without advertisements, so a broadcast or an advertising-supported stream will run longer. Television has its own tradition: see the <a href="/works/syfy-new-years-marathon/">Syfy New Year's marathon</a> and the <a href="/works/wpix-new-years-marathon/">WPIX marathon</a>. Where to watch each episode is on its page.</p>
+
+  <script>
+    type Ep = { id: string; t: string; s: string; se: number; d: string; w: string[]; th: string[]; rt?: number };
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const form = $<HTMLFormElement>('mar-form');
+    const field = (n: string) => (form.elements.namedItem(n) as HTMLSelectElement);
+    const shuffle = <T,>(l: T[]) => { const a = [...l]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const key = (t: string) => t.replace(/^(The|An?) /, '');
+    const MIDNIGHT = 24 * 60;
+    const run = (e: Ep) => e.rt ?? 25;
+    const gap = () => +field('gap').value;
+    const clock = (m: number) => { const x = ((m % 1440) + 1440) % 1440; const h = Math.floor(x / 60); return `${h % 12 || 12}:${String(x % 60).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+    const option = (v: string, t: string) => new Option(t, v);
+
+    let all: Ep[] = [];
+    let by = new Map<string, Ep>();
+    let list: string[] = [];
+    let pin = '1959/nightmare-at-20-000-feet';
+
+    const inSeries = () => all.filter((e) => !field('series').value || e.s === field('series').value);
+
+    function fillMenus() {
+      const eps = [...inSeries()].sort((a, b) => key(a.t).localeCompare(key(b.t)));
+      const many = !field('series').value;
+      const name = (e: Ep) => (many ? `${e.t} (${e.s})` : e.t);
+      if (!eps.some((e) => e.id === pin)) pin = eps[0].id;
+      $('mar-pin').replaceChildren(...eps.map((e) => option(e.id, name(e))));
+      $<HTMLSelectElement>('mar-pin').value = pin;
+      $('mar-add').replaceChildren(option('', 'Choose an episode'), ...eps.map((e) => option(e.id, name(e))));
+      const count = new Map<string, number>();
+      eps.forEach((e) => e.th.forEach((t) => count.set(t, (count.get(t) ?? 0) + 1)));
+      const was = field('theme').value;
+      $('mar-theme').replaceChildren(option('', 'A bit of everything'), ...[...count].filter(([, n]) => n >= 4).sort((a, b) => a[0].localeCompare(b[0])).map(([t, n]) => option(t, `${t} (${n})`)));
+      field('theme').value = was;
+      if (field('theme').selectedIndex < 0) field('theme').value = '';
+    }
+
+    // Episodes on the chosen theme first; when there are too few, others from the same series fill the evening.
+    function choose() {
+      const n = +field('n').value;
+      const rest = inSeries().filter((e) => e.id !== pin);
+      const theme = field('theme').value;
+      const fits = shuffle(rest.filter((e) => !theme || e.th.includes(theme)));
+      const pool = [...fits, ...shuffle(rest.filter((e) => !fits.includes(e)))].slice(0, n + 2).map((e) => e.id);
+      list = [...pool.slice(0, n), pin, ...pool.slice(n)];
+      draw();
+    }
+
+    function button(sign: string, label: string, act: string, id: string, off: boolean) {
+      const b = Object.assign(document.createElement('button'), { type: 'button', textContent: sign, disabled: off });
+      b.setAttribute('aria-label', `${label} ${by.get(id)!.t}`);
+      b.dataset.act = act; b.dataset.id = id;
+      return b;
+    }
+
+    function draw(focus?: [string, string]) {
+      const at = list.indexOf(pin);
+      let t = MIDNIGHT - list.slice(0, at + 1).reduce((s, id) => s + run(by.get(id)!), 0) - at * gap();
+      const start = t;
+      let end = t;
+      const rows: HTMLElement[] = [];
+      list.forEach((id, i) => {
+        const e = by.get(id)!;
+        const li = document.createElement('li');
+        if (id === pin) li.className = 'pin';
+        const time = Object.assign(document.createElement('span'), { className: 'mar-time', textContent: clock(t) });
+        const what = document.createElement('div');
+        what.append(Object.assign(document.createElement('a'), { href: `/episodes/${id}/`, textContent: e.t }),
+          Object.assign(document.createElement('span'), { className: 'mar-meta', textContent: `${e.s} series, season ${e.se} · ${run(e)} min` }));
+        const tools = Object.assign(document.createElement('div'), { className: 'mar-tools' });
+        tools.append(button('↑', 'Move up', 'up', id, i === 0), button('↓', 'Move down', 'down', id, i === list.length - 1), button('✕', 'Remove', 'remove', id, id === pin));
+        li.append(time, what, tools);
+        if (id === pin) li.append(Object.assign(document.createElement('p'), { className: 'mar-midnight', textContent: 'Midnight. Happy New Year.' }));
+        rows.push(li);
+        end = t + run(e);
+        t = end + gap();
+      });
+      $('mar-list').replaceChildren(...rows);
+      const day = start < 0 ? ' the day before' : '';
+      $('mar-sum').textContent = `${list.length} episode${list.length === 1 ? '' : 's'}. Press play at ${clock(start)}${day}; finish at ${clock(end)}.`;
+      history.replaceState(null, '', `?${new URLSearchParams({ e: list.join(','), at: pin, gap: String(gap()) })}`);
+      $('mar-copied').textContent = '';
+      if (focus) {
+        const same = [...$('mar-list').querySelectorAll<HTMLButtonElement>('button')].filter((b) => b.dataset.id === focus[1] && !b.disabled);
+        (same.find((b) => b.dataset.act === focus[0]) ?? same[0])?.focus();
+      }
+    }
+
+    $('mar-list').addEventListener('click', (ev) => {
+      const b = (ev.target as HTMLElement).closest<HTMLButtonElement>('button');
+      if (!b) return;
+      const id = b.dataset.id!; const i = list.indexOf(id);
+      if (b.dataset.act === 'remove') {
+        list.splice(i, 1);
+        draw(['remove', list[Math.min(i, list.length - 1)]]);
+        return;
+      }
+      const j = b.dataset.act === 'up' ? i - 1 : i + 1;
+      [list[i], list[j]] = [list[j], list[i]];
+      draw([b.dataset.act!, id]);
+    });
+    form.addEventListener('submit', (ev) => { ev.preventDefault(); choose(); });
+    field('series').addEventListener('change', () => { fillMenus(); choose(); });
+    field('theme').addEventListener('change', choose);
+    field('n').addEventListener('change', choose);
+    field('gap').addEventListener('change', () => draw());
+    $('mar-pin').addEventListener('change', () => {
+      const was = list.indexOf(pin);
+      const next = $<HTMLSelectElement>('mar-pin').value;
+      list[was] = next;
+      list = list.filter((id, i) => id !== next || i === was);
+      pin = next;
+      draw();
+    });
+    $('mar-add').addEventListener('change', () => {
+      const sel = $<HTMLSelectElement>('mar-add');
+      if (list.includes(sel.value)) $('mar-copied').textContent = `${by.get(sel.value)!.t} is already in the program.`;
+      else if (sel.value) { list.unshift(sel.value); draw(); }
+      sel.value = '';
+    });
+    $('mar-print').addEventListener('click', () => window.print());
+    $('mar-copy').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(location.href); $('mar-copied').textContent = 'Link copied. Anyone who opens it sees this program.'; }
+      catch { $('mar-copied').textContent = 'Copying was blocked. The address of this page is the link.'; }
+    });
+
+    fetch('/fan/episodes.json').then((r) => r.json()).then((rows: Ep[]) => {
+      all = rows; by = new Map(rows.map((e) => [e.id, e]));
+      const q = new URLSearchParams(location.search);
+      const saved = [...new Set((q.get('e') ?? '').split(','))].filter((id) => by.has(id));
+      const at = q.get('at') ?? '';
+      const open = saved.includes(at);
+      if (open) {
+        pin = at;
+        if (saved.some((id) => by.get(id)!.s !== by.get(at)!.s)) field('series').value = '';
+        else field('series').value = by.get(at)!.s;
+        if ([...field('gap').options].some((o) => o.value === q.get('gap'))) field('gap').value = q.get('gap')!;
+      }
+      fillMenus();
+      if (open) { list = saved; draw(); } else choose();
+    }).catch(() => { $('mar-sum').textContent = 'The episodes could not be loaded. Reload the page to try again.'; });
+  </script>
+</Base>

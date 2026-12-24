@@ -942,3 +942,40 @@ th.n { white-space: nowrap; }
 .qs-results mark { background: none; color: inherit; font-weight: 600; text-decoration: underline; }
 .ep-pager { align-items: baseline; margin-bottom: var(--space-4); font-size: var(--step--1); }
 @media (max-width: 520px) { .ep-pager > .muted { order: -1; flex-basis: 100%; } }
+
+/* Marathon planner (/marathon/): the choices beside a printed program, in the theme's light color. */
+.marathon { display: grid; grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); gap: var(--space-6); align-items: start; margin: var(--space-5) 0; }
+.mar-controls { display: grid; gap: var(--space-4); }
+.mar-controls label { display: grid; gap: var(--space-1); }
+.mar-controls select { width: 100%; }
+.mar-controls .btn { margin: 0; }
+.mar-controls .btn:not(.primary) { border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--text); font-weight: 500; }
+.mar-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.mar-paper { min-height: 48rem; background: var(--brass); color: var(--on-brass); border-radius: var(--radius-sm); padding: var(--space-6) clamp(var(--space-4), 4vw, var(--space-7)); }
+.mar-paper h2 { margin: 0 0 var(--space-2); color: inherit; }
+.mar-paper ol { list-style: none; margin: var(--space-4) 0; padding: 0; border-top: 2px solid; }
+.mar-paper li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr) auto; gap: var(--space-1) var(--space-3); align-items: center; margin: 0; padding: var(--space-2) 0; border-bottom: 1px solid; }
+.mar-paper a { color: inherit; font-weight: 600; text-decoration-thickness: 1px; }
+.mar-time { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mar-meta { display: block; font-size: var(--step--1); }
+.mar-tools { display: flex; }
+.mar-tools button { width: 44px; height: 44px; padding: 0; border: 0; border-radius: var(--radius-sm); background: none; color: inherit; font: inherit; cursor: pointer; }
+.mar-tools button:hover:not(:disabled) { outline: 1px solid; outline-offset: -4px; }
+.mar-tools button:disabled { opacity: .35; cursor: default; }
+.mar-paper :focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.mar-paper li.pin { background: var(--on-brass); color: var(--brass); margin-inline: calc(-1 * var(--space-3)); padding: var(--space-3); }
+.mar-midnight { grid-column: 1 / -1; margin: var(--space-2) 0 0; text-align: center; font-family: var(--font-display); font-size: var(--step-2); }
+.mar-foot { margin: 0; font-size: var(--step--1); }
+@media (max-width: 860px) {
+  .marathon { grid-template-columns: minmax(0, 1fr); }
+  .mar-paper li { grid-template-columns: 5.2rem minmax(0, 1fr); }
+  .mar-tools { grid-column: 2; margin-left: -14px; }
+}
+@media print {
+  .marathon { display: block; margin: 0; }
+  .mar-controls, .mar-tools, body:has(.marathon) :is(h1, .lead, .breadcrumb, main > .small) { display: none !important; }
+  .mar-paper { min-height: 0; padding: 0; background: none; color: var(--text); }
+  .mar-paper a { text-decoration: none; }
+  .mar-paper li { break-inside: avoid; grid-template-columns: 5.5rem minmax(0, 1fr); }
+  .mar-paper li.pin { background: none; color: inherit; margin-inline: 0; border: 2px solid; }
+}
