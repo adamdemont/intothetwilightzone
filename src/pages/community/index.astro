@@ -1,33 +1,73 @@
 ---
+// One page for everything a visitor can give or say (docs/plan.md, T4). /contribute/ redirects here.
 import Base from '../../layouts/Base.astro';
+import { FORUMS } from '../../lib/forums';
+import { HELP_EMAIL } from '../../lib/site-email';
+import { REPO_URL } from '../../lib/fan/contribute';
 ---
-<Base title="Community forums" description="Talk about The Twilight Zone with other fans: episodes, Rod Serling, Night Gallery, the revivals, collecting, fan creations and the places where it was made.">
-  <div class="community" data-pagefind-ignore>
-    <p class="breadcrumb">Community</p>
-    <h1>Community forums</h1>
-    <p class="lead">Talk with other fans about the episodes, the people who made them and everything the Zone inspired. Anyone can read. <a href="/account/">Sign in</a> to post.</p>
-    <p><a class="btn primary" href="/community/new/">Start a topic</a> <a class="btn" href="/community/uploads/">Fan contributions</a> <a class="btn subtle" href="/community/guidelines/">Community guidelines</a></p>
-    <div id="state" class="muted">Loading…</div>
-    <h2>Forums</h2>
-    <ul class="forum-list" id="cats"></ul>
-    <h2>Latest activity</h2>
-    <ul class="forum-list" id="latest"></ul>
+<Base title="Community" description="Correct a mistake, send something new, share your own work, or talk about The Twilight Zone with other fans.">
+  <h1>Community</h1>
+  <p class="lead">Fans know things no database does. Tell us something, or talk it over with other people who love the Zone.</p>
+
+  <h2 id="tell">Tell us something</h2>
+  <div class="grid community-tell">
+    <a class="card" href="/contribute/suggest/"><h3>Suggest or correct</h3><p>A wrong date, a missing credit, a film or song we don't have, or an idea for the site.</p></a>
+    <a class="card" href="/contribute/share/"><h3>Share your work</h3><p>Fan art, photos of filming locations or memorabilia, recordings, short films and memories.</p></a>
+    <a class="card" href={`mailto:${HELP_EMAIL}`}><h3>Send an email</h3><p>No account needed. Write to {HELP_EMAIL} about anything on the site.</p></a>
   </div>
-  <script>
-    import { api, esc, when, authorHtml } from '../../lib/account/client';
-    const state = document.getElementById('state')!;
-    (async () => {
-      try {
-        const [c, t] = await Promise.all([api('/api/forum/categories'), api('/api/forum/topics')]);
-        state.hidden = true;
-        document.getElementById('cats')!.innerHTML = c.categories.map((x: any) => `<li><div><h3><a href='/community/forum/?c=${esc(x.id)}'>${esc(x.title)}</a></h3><p class="muted small">${esc(x.description)}</p></div><div class="stats">${x.topics} topic${x.topics === 1 ? '' : 's'} · ${x.posts} post${x.posts === 1 ? '' : 's'}${x.last_post_at ? `<br>last ${when(x.last_post_at)}` : ''}</div></li>`).join('');
-        const cat = Object.fromEntries(c.categories.map((x: any) => [x.id, x.title]));
-        document.getElementById('latest')!.innerHTML = t.topics.length
-          ? t.topics.slice(0, 15).map((x: any) => `<li><div><h3><a href='/community/topic/?id=${esc(x.id)}'>${esc(x.title)}</a></h3><p class="small">${authorHtml(x)} · in ${esc(cat[x.category_id] ?? '')}</p></div><div class="stats">${x.post_count} post${x.post_count === 1 ? '' : 's'}<br>${when(x.last_post_at)}</div></li>`).join('')
-          : '<li class="muted">No topics yet. Be the first to start one.</li>';
-      } catch (e: any) {
-        state.textContent = e?.status === 503 ? 'The forums open when member accounts are switched on.' : (e?.message ?? 'The forums could not load.');
-      }
-    })();
-  </script>
+  <p class="small muted">Suggesting and sharing use a <a href="/account/">free account</a>, so you can follow what happens. See what others have sent in <a href="/community/uploads/">Fan contributions</a>.</p>
+
+  <h2 id="talk">Talk about it</h2>
+  <ul class="forum-list">
+    {FORUMS.map((f) => (
+      <li><div><h3><a href={`/community/forum/?c=${f.id}`}>{f.title}</a></h3><p class="muted small">{f.about}</p></div><div class="stats" data-forum={f.id}></div></li>
+    ))}
+  </ul>
+  <p class="community-act"><a class="btn primary" href="/community/new/">Start a topic</a> <a class="btn subtle" href="/community/guidelines/">Community guidelines</a></p>
+  <p class="small muted">Anyone can read. <a href="/account/">Sign in</a> to post.</p>
+  <section id="latest" data-pagefind-ignore hidden>
+    <h3>Latest topics</h3>
+    <ul class="forum-list"></ul>
+  </section>
+
+  <h2 id="next">What happens to what you send</h2>
+  <ol>
+    <li><strong>It goes to the editor.</strong> Suggestions are private between you and the editor.</li>
+    <li><strong>It is researched.</strong> Every fact here needs a source, so we look for one. If you have one, send it along. <a href="/policy/">How we source</a>.</li>
+    <li><strong>You get an answer.</strong> What is accepted becomes a page or a <a href="/corrections/">correction</a>, credited to you if you ask. What isn't gets a short reason.</li>
+  </ol>
+
+  <h2 id="accept">What we can and can't take</h2>
+  <ul>
+    <li><strong>Links, not copies.</strong> Uploads must be your own work, in the public domain, openly licensed, or shared with permission. For anything else, send a link to where it is legitimately available.</li>
+    <li><strong>Your own words.</strong> Short quotations with their source are fine.</li>
+    <li><strong>Honest connections.</strong> Say whether a link to the Zone comes from the people who made something or is a likeness you noticed. Both are welcome; we label them differently.</li>
+    <li><strong>No advertising.</strong> No shop links, affiliate codes or promotions.</li>
+  </ul>
+
+  <h2 id="rights">Rights holders</h2>
+  <p>If something here concerns your work, use the <a href="/copyright/">copyright page</a>. We take down or correct what is in question while we review it.</p>
+  <p class="small muted">Prefer to work in public? <a href={`${REPO_URL}/issues`} rel="noopener">Corrections and submissions on GitHub</a>.</p>
 </Base>
+<script>
+  import { api, esc, when, authorHtml } from '../../lib/account/client';
+  import { forumTitle } from '../../lib/forums';
+  const count = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
+  (async () => {
+    try {
+      const [c, t] = await Promise.all([api('/api/forum/categories'), api('/api/forum/topics')]);
+      const names = Object.fromEntries(c.categories.map((x: any) => [x.id, forumTitle(x.id, x.title)]));
+      for (const x of c.categories) {
+        const el = document.querySelector(`[data-forum="${CSS.escape(x.id)}"]`);
+        if (el && x.topics) el.textContent = count(x.topics, 'topic');
+      }
+      if (!t.topics.length) return;
+      const latest = document.getElementById('latest')!;
+      latest.querySelector('ul')!.innerHTML = t.topics.slice(0, 5).map((x: any) => `<li><div><h4 class="h3"><a href='/community/topic/?id=${esc(x.id)}'>${esc(x.title)}</a></h4><p class="small">${authorHtml(x)} · in ${esc(names[x.category_id] ?? '')}</p></div><div class="stats">${count(x.post_count, 'post')}<br>${when(x.last_post_at)}</div></li>`).join('');
+      latest.hidden = false;
+    } catch { /* The page is whole without counts and latest topics. */ }
+  })();
+</script>
+<style>
+  .community-act { margin-top: var(--space-4); }
+</style>

@@ -21,7 +21,7 @@ export const FOOTER_COLUMNS: { title: string; links: [string, string][] }[] = [
   // 2026-12-10: every guide and game in one column, the reference pages in the next, the site itself last; no link twice.
   { title: 'Start here', links: [['New to the Zone?', '/start/'], ['Viewing paths', '/start/#paths'], ['Episode finder', '/finder/'], ['Themes', '/themes/'], ['Episode of the day', '/today/'], ['Map', '/map/'], ['Six degrees', '/degrees/'], ['Trivia quiz', '/quiz/'], ['Guess the episode', '/guess/'], ['Marathon planner', '/marathon/'], ['What episodes inspired', '/echoes/']] },
   { title: 'Reference', links: [['Rod Serling', '/rod-serling/'], ['Night Gallery', '/night-gallery/'], ['Timeline', '/timeline/'], ['Media Library', '/media/'], ['Site map', '/categories/'], ['Search', '/search/']] },
-  { title: 'This site', links: [['About', '/about/'], ['How we source', '/policy/'], ['Corrections', '/corrections/'], ['Contribute', '/contribute/'], ['Community', '/community/'], ['Support hosting', '/support/'], ['My Zone', '/my-zone/']] },
+  { title: 'This site', links: [['About', '/about/'], ['How we source', '/policy/'], ['Corrections', '/corrections/'], ['Community', '/community/'], ['Support hosting', '/support/'], ['My Zone', '/my-zone/']] },
 ];
 
 /** Extra footer links (terms, privacy, image credits). The accounts work adds its pages here. */
