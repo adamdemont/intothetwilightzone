@@ -5,18 +5,42 @@ born: '1925-11-30'
 died: '2015-12-07'
 born_place: "The Bronx, New York"
 died_place: "Studio City, California"
-bio: >-
-  Martin E. Brooks appeared in "The Last Laurel" (1971), a first-season Night Gallery segment about a paralyzed
-  former athlete who uses astral projection to spy on his wife. He is best known as Dr. Rudy Wells, the scientist
-  who oversees the bionic agents in The Six Million Dollar Man and The Bionic Woman, and played Arthur Cogswell
-  on Dallas.
 relevance: related
 ids:
   wikidata: Q3850056
   imdb: nm0112138
+bio: >-
+  Martin E. Brooks was Dr. Armstrong in "The Last Laurel" (1971) on Night Gallery, written by Rod Serling,
+  about a paralyzed former athlete who uses astral projection to try to murder his wife's lover. Born Martin
+  Baum in the Bronx, he went to Penn State and to the Dramatic Workshop of the New School in New York. On
+  Broadway he won a Theatre World Award and a Donaldson Award for Burning Bright. He often played doctors:
+  in the daytime serials Search for Tomorrow (1962–64) and General Hospital (1981), in the film Colossus:
+  The Forbin Project (1970), and best known, as Dr. Rudy Wells in The Six Million Dollar Man and The Bionic
+  Woman (1975–78). He was also the deputy district attorney in McMillan & Wife, and Edgar Randolph in ten
+  episodes of Dallas.
+timeline:
+- date: "1925-11-30"
+  text: "Born Martin Baum in the Bronx, New York"
+- date: "1962"
+  text: "Search for Tomorrow, as Dr. Everett Moore"
+- date: "1970"
+  text: "Colossus: The Forbin Project"
+- date: "1971-01-20"
+  text: "Night Gallery, \"The Last Laurel,\" as Dr. Armstrong"
+- date: "1972"
+  text: "McMillan & Wife"
+- date: "1975"
+  text: "The Six Million Dollar Man, as Dr. Rudy Wells"
+- date: "1976"
+  text: "The Bionic Woman, again as Dr. Wells"
+- date: "1983"
+  text: "Dallas, as Edgar Randolph"
+- date: "2015-12-07"
+  text: "Dies in Studio City, California, aged 90"
 sources:
 - title: Martin E. Brooks - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_E._Brooks
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Martin E. Brooks"
@@ -24,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -1,0 +1,10 @@
+from: films/the-sopranos
+to: series/1959
+kind: reference
+confidence: documented
+evidence: "Serling's biographer Alan Sepinwall says that The Twilight Zone is \"quoted a few times in the show,\" and that its creator, David Chase, wanted to be a writer partly because of Rod Serling. Chase told Mark Dawidziak that The Twilight Zone is his favorite show."
+sources:
+- title: "TV never left \"The Twilight Zone\" (Salon, interview with Alan Sepinwall by Melanie McFarland, October 10, 2026)"
+  url: https://www.salon.com/2026/10/10/tv-never-left-the-twilight-zone/
+- title: "Everything I Need to Know I Learned in the Twilight Zone, by Mark Dawidziak (St. Martin's Press, 2017)"
+last_verified: "2026-12-24"

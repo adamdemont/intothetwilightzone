@@ -1,27 +1,46 @@
 name: Bern Hoffman
-born: '1913'
-died: '1979'
 born_place: "Baltimore, Maryland"
 died_place: "Sherman Oaks, California"
 roles:
 - actor
-bio: >-
-  Bern Hoffman appeared in "She'll Be Company for You," a third-season Night Gallery segment adapted from a story
-  by Andrew Benedict about a widower and the unwanted companion his late wife's friend leaves with him. A burly
-  character actor, he created the brawler Earthquake McGoon in the Broadway musical Li'l Abner and repeated the
-  role in the 1959 film, and played Sam the bartender in many episodes of Bonanza.
+born: "1913-02-17"
+died: "1979-12-15"
 relevance: related
 ids:
   wikidata: Q21283229
   imdb: nm0388822
+bio: >-
+  Bern Hoffman was in "She'll Be Company for You" (1972) on Night Gallery, with Leonard Nimoy as a widower
+  who is unsettled by the cat that a friend leaves with him. Born in Maryland, Hoffman was in the first
+  production of Guys and Dolls, as Joey Biltmore and in Annie Get Your Gun, as Pawnee Bill. In Li'l Abner he
+  was Earthquake McGoon, and he repeated the part in the film of 1959. On television he was in Bonanza,
+  Rawhide, Wagon Train and Death Valley Days, and also in The Phil Silvers Show, Ironside and The Streets of
+  San Francisco.
+timeline:
+- date: "1913-02-17"
+  text: "Born in Maryland"
+- date: "1944"
+  text: "Catherine Was Great, on Broadway"
+- date: "1959"
+  text: "Li'l Abner, the film, as Earthquake McGoon"
+- date: "1961"
+  text: "Rawhide"
+- date: "1965"
+  text: "Wagon Train"
+- date: "1972-12-24"
+  text: "Night Gallery, \"She'll Be Company for You\""
+- date: "1979-12-15"
+  text: "Dies in Sherman Oaks, California, aged 66"
 sources:
 - title: Bern Hoffman - Wikipedia
   url: https://en.wikipedia.org/wiki/Bern_Hoffman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bern Hoffman"
   url: https://www.wikidata.org/wiki/Q21283229
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

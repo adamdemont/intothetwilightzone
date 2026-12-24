@@ -5,22 +5,48 @@ born_place: "Racine, Wisconsin"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  Ellen Corby appeared in "Fright Night," a third-season Night Gallery segment about a couple who inherit a house
-  and the trunk its late owner wants left alone. She won three Emmy Awards as Grandma Esther Walton on The Waltons,
-  Earl Hamner Jr.'s series, and was nominated for an Academy Award for I Remember Mama (1948).
 relevance: related
 ids:
   wikidata: Q368794
   imdb: nm0179289
+bio: >-
+  Ellen Corby was in "Fright Night" (1972) on Night Gallery, about a couple who inherit a farmhouse on the
+  condition that a locked trunk is never opened. Born Ellen Hansen in Racine, Wisconsin, she worked for
+  about 12 years as a script girl, at RKO and at the Hal Roach studio, before she was given a credited part,
+  as a maid, in Cornered (1945). Three years later she was nominated for an Academy Award, and won a Golden
+  Globe, as Aunt Trina in I Remember Mama. She was Lurch's mother on The Addams Family, and a crooked dealer
+  in used cars on The Andy Griffith Show. In 1971 she was Grandma Walton in The Homecoming, by Earl Hamner
+  Jr., who had written eight episodes of The Twilight Zone. It became The Waltons (1972–81), and she won
+  three Emmys for it.
+timeline:
+- date: "1911-06-03"
+  text: "Born Ellen Hansen in Racine, Wisconsin"
+- date: "1945"
+  text: "Cornered, her first credited part"
+- date: "1948"
+  text: "I Remember Mama; nominated for an Academy Award"
+- date: "1965"
+  text: "Please Don't Eat the Daisies"
+- date: "1971"
+  text: "The Homecoming: A Christmas Story, as Grandma Walton"
+- date: "1972"
+  text: "The Waltons"
+- date: "1972-12-10"
+  text: "Night Gallery, \"Fright Night\""
+- date: "1973"
+  text: "First of three Emmys for The Waltons"
+- date: "1999-04-14"
+  text: "Dies in Woodland Hills, California, aged 87"
 sources:
 - title: Ellen Corby - Wikipedia
   url: https://en.wikipedia.org/wiki/Ellen_Corby
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Ellen Corby"
   url: https://www.wikidata.org/wiki/Q368794
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

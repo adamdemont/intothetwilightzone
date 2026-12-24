@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — The rest of Night Gallery's guest stars, and three shows that owe Serling a debt
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 31 more people of Night Gallery, among them Ozzie and Harriet Nelson, Barbara Rush, René Auberjonois, Ellen Corby and Sondra Locke. Every guest star with a published biography now has one here.
+- See three more shows whose makers look up to Rod Serling: It's Always Sunny in Philadelphia, Mythic Quest and The Sopranos.
+
+Known not to work yet:
+- A few people behind the cameras of Night Gallery have no published biography we could find. Their pages list their work only.
+
 ## 2026-12-24 — Fifty more people of Night Gallery
 
 Visitors can now:

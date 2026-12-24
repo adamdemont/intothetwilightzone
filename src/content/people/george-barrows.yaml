@@ -1,21 +1,42 @@
 name: George Barrows
 roles:
 - actor
-born: '1914'
-died: '1994'
+born: "1914-02-07"
+died: "1994-10-17"
 born_place: "New York City, New York"
 died_place: "Oxnard, California"
-bio: >-
-  George Barrows played the gorilla in Night Gallery's "Hatred unto Death" (1973), about a couple who bring an African
-  gorilla home. He was Hollywood's best-known gorilla-suit performer, owning his own costume, and played Ro-Man
-  in Robot Monster (1953).
 relevance: related
 ids:
   wikidata: Q5536768
   imdb: nm0057887
+bio: >-
+  George Barrows was the gorilla in "Hatred unto Death" (1973) on Night Gallery, the animal that seems to
+  hate an anthropologist personally. Born in New York City, he built his own gorilla suit and wore it in
+  film after film. In 1953 he was Ro-Man, the invader in Robot Monster. After that he was Goliath in Gorilla
+  at Large (1954), Victor in Black Zoo (1963), Gorgo on The Addams Family (1964), Monstro in The Ghost in
+  the Invisible Bikini (1966) and Elliot on The Incredible Hulk (1978). He also acted without it, as in
+  Peter Gunn. The suit is now in the collection of the Natural History Museum of Los Angeles County.
+timeline:
+- date: "1914-02-07"
+  text: "Born in New York City"
+- date: "1953"
+  text: "Robot Monster, as Ro-Man"
+- date: "1954"
+  text: "Gorilla at Large"
+- date: "1958"
+  text: "Peter Gunn, on television"
+- date: "1964"
+  text: "The Addams Family, as Gorgo"
+- date: "1973-05-27"
+  text: "Night Gallery, \"Hatred unto Death,\" as the gorilla"
+- date: "1978"
+  text: "The Incredible Hulk"
+- date: "1994-10-17"
+  text: "Dies in Oxnard, California, aged 80"
 sources:
 - title: George Barrows - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Barrows
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: George Barrows"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

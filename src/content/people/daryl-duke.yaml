@@ -5,17 +5,39 @@ born: '1929-03-08'
 died: '2006-10-21'
 born_place: "Vancouver, Canada"
 died_place: "West Vancouver, Canada"
-bio: >-
-  Daryl Duke directed "The Last Laurel" (1971), a first-season Night Gallery segment about a paralyzed man who uses
-  astral projection to try to kill his wife's lover. The Canadian director made the thriller The Silent Partner
-  (1978) and the miniseries The Thorn Birds.
 relevance: related
 ids:
   wikidata: Q3016658
   imdb: nm0241174
+bio: >-
+  Daryl Duke directed "The Last Laurel" (1971) for Night Gallery, Rod Serling's story of a paralyzed former
+  athlete who uses astral projection to try to murder his wife's lover. Born in Vancouver, he was one of the
+  first producers there for the Canadian Broadcasting Corporation, and later produced This Hour Has Seven
+  Days in Toronto. In 1971 he won an Emmy for directing The Bold Ones: The Senator. He made the feature film
+  Payday in 1972. The Silent Partner (1978), a thriller, won him the Canadian Film Award as best director.
+  He also made the miniseries The Thorn Birds (1983) and the film Tai-Pan (1986). At home in Vancouver he
+  helped to found the television station CKVU.
+timeline:
+- date: "1929-03-08"
+  text: "Born in Vancouver, British Columbia"
+- date: "1971"
+  text: "Emmy for The Bold Ones: The Senator"
+- date: "1971-01-20"
+  text: "Directs \"The Last Laurel\" for Night Gallery"
+- date: "1972"
+  text: "Payday"
+- date: "1978"
+  text: "The Silent Partner"
+- date: "1983"
+  text: "The Thorn Birds"
+- date: "1986"
+  text: "Tai-Pan"
+- date: "2006-10-21"
+  text: "Dies in West Vancouver, British Columbia, aged 77"
 sources:
 - title: Daryl Duke - Wikipedia
   url: https://en.wikipedia.org/wiki/Daryl_Duke
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Daryl Duke"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2006-11-21 to 2006-10-21: Wikidata and the Wikipedia article (revision 1340823784) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

@@ -23039,6 +23039,18 @@
   "subcategory": "References",
   "sort": "twilight zone 000003cd  wongs lost and found emporium 001985"
  },
+ "connections/its-always-sunny-in-philadelphia--1959": {
+  "connection": "It's Always Sunny in Philadelphia is inspired by The Twilight Zone (original series).",
+  "tier": "related",
+  "tier_reason": "Inspired by link, a published source makes the link.",
+  "recommendation": "include",
+  "reason": "A published source documents the link.",
+  "source_title": "TV never left \"The Twilight Zone\" (Salon, interview with Alan Sepinwall by Melanie McFarland, October 10, 2026)",
+  "source_url": "https://www.salon.com/2026/10/10/tv-never-left-the-twilight-zone/",
+  "title": "It's Always Sunny in Philadelphia → The Twilight Zone (original series)",
+  "subcategory": "Inspired by an episode",
+  "sort": "its always sunny in philadelphia  the twilight zone original series"
+ },
  "connections/ivan-campo-and-when-the-sky-was-opened--and-when-the-sky-was-opened": {
   "connection": "“And When the Sky Was Opened” is a reference to “And When the Sky Was Opened” (1959).",
   "tier": "tangential",
@@ -23818,6 +23830,18 @@
   "title": "The Incredibly Strange Creatures Who Stopped Living and Became Mixed-Up Zombies → The Twilight Zone (original series)",
   "subcategory": "Parodies",
   "sort": "incredibly strange creatures who stopped living and became mixedup zombies  the twilight zone original series"
+ },
+ "connections/mythic-quest--1959": {
+  "connection": "Mythic Quest is inspired by The Twilight Zone (original series).",
+  "tier": "related",
+  "tier_reason": "Inspired by link, a published source makes the link.",
+  "recommendation": "include",
+  "reason": "A published source documents the link.",
+  "source_title": "TV never left \"The Twilight Zone\" (Salon, interview with Alan Sepinwall by Melanie McFarland, October 10, 2026)",
+  "source_url": "https://www.salon.com/2026/10/10/tv-never-left-the-twilight-zone/",
+  "title": "Mythic Quest → The Twilight Zone (original series)",
+  "subcategory": "Inspired by an episode",
+  "sort": "mythic quest  the twilight zone original series"
  },
  "connections/national-lampoon-the-twilight-zone-pants-on-fire--twilight-zone-the-movie": {
   "connection": "A National Lampoon comic satirizing the fatal helicopter crash on the film's set.",
@@ -25894,6 +25918,18 @@
   "title": "The Sixth Sense → “An Occurrence at Owl Creek Bridge” (1959)",
   "subcategory": "Inspired by an episode",
   "sort": "sixth sense  an occurrence at owl creek bridge 001959"
+ },
+ "connections/the-sopranos--1959": {
+  "connection": "The Sopranos is a reference to The Twilight Zone (original series).",
+  "tier": "tangential",
+  "tier_reason": "Reference link, a published source makes the link.",
+  "recommendation": "include",
+  "reason": "A published source documents the link.",
+  "source_title": "TV never left \"The Twilight Zone\" (Salon, interview with Alan Sepinwall by Melanie McFarland, October 10, 2026)",
+  "source_url": "https://www.salon.com/2026/10/10/tv-never-left-the-twilight-zone/",
+  "title": "The Sopranos → The Twilight Zone (original series)",
+  "subcategory": "References",
+  "sort": "sopranos  the twilight zone original series"
  },
  "connections/the-stepford-wives-number-12-looks-just-like-you": {
   "connection": "The Stepford Wives and “Number 12 Looks Just Like You” (1959): both are about enforced conformity through physical transformation, though the stories differ.",
@@ -38315,6 +38351,18 @@
   "subcategory": "Rod Serling's other screen work",
   "sort": "ironside bubble bubble toil and murder"
  },
+ "films/its-always-sunny-in-philadelphia": {
+  "connection": "Its creator, Rob McElhenney, says that Rod Serling is a huge influence on him.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A published source makes the link, so it is a well-founded influence record.",
+  "source_title": "TV never left \"The Twilight Zone\" (Salon, interview with Alan Sepinwall by Melanie McFarland, October 10, 2026)",
+  "source_url": "https://www.salon.com/2026/10/10/tv-never-left-the-twilight-zone/",
+  "title": "It's Always Sunny in Philadelphia",
+  "subcategory": "Television series",
+  "sort": "its always sunny in philadelphia"
+ },
  "films/its-mental-work": {
   "connection": "Rod Serling's work beyond The Twilight Zone: Serling's adaptation of a John O'Hara story about a bartender and the dying owner of his saloon.",
   "tier": "related",
@@ -39118,6 +39166,18 @@
   "title": "Mystery Science Theater 3000",
   "subcategory": "Television series",
   "sort": "mystery science theater 003000"
+ },
+ "films/mythic-quest": {
+  "connection": "Rob McElhenney, one of its creators, says that Rod Serling is a huge influence on him.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "include",
+  "reason": "A published source makes the link, so it is a well-founded influence record.",
+  "source_title": "TV never left \"The Twilight Zone\" (Salon, interview with Alan Sepinwall by Melanie McFarland, October 10, 2026)",
+  "source_url": "https://www.salon.com/2026/10/10/tv-never-left-the-twilight-zone/",
+  "title": "Mythic Quest",
+  "subcategory": "Television series",
+  "sort": "mythic quest"
  },
  "films/next-of-kin-1953-teleplay": {
   "connection": "A television play by Rod Serling for Kraft Television Theatre, 1953, from the career that led to The Twilight Zone.",
@@ -42226,6 +42286,18 @@
   "title": "The Sixth Sense (1972 TV series)",
   "subcategory": "Fellow anthology series",
   "sort": "sixth sense 001972 tv series"
+ },
+ "films/the-sopranos": {
+  "connection": "It quotes The Twilight Zone a few times, and its creator, David Chase, calls that his favorite show.",
+  "tier": "related",
+  "tier_reason": "One step from the show: Rod Serling's other work, Night Gallery, the show's writers, or a work that adapts or is documented as drawing on a specific episode.",
+  "recommendation": "maybe",
+  "reason": "A documented but passing reference; useful for completeness in the Influence section.",
+  "source_title": "TV never left \"The Twilight Zone\" (Salon, interview with Alan Sepinwall by Melanie McFarland, October 10, 2026)",
+  "source_url": "https://www.salon.com/2026/10/10/tv-never-left-the-twilight-zone/",
+  "title": "The Sopranos",
+  "subcategory": "Television series",
+  "sort": "sopranos"
  },
  "films/the-stepford-wives": {
   "connection": "Suggested link to “Number 12 Looks Just Like You” (1959): both are about enforced conformity through physical transformation, though the stories differ.",
