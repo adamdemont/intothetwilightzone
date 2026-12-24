@@ -5,18 +5,42 @@ born: '1923-04-15'
 died: '1989-01-03'
 born_place: "Los Angeles, California"
 died_place: "Van Nuys, California"
-bio: >-
-  Jean Willes played one of the stranded bus passengers suspected of being a Martian in "Will the Real Martian Please
-  Stand Up?" (1961). A character actress of the 1950s, she appeared in Invasion of the Body Snatchers (1956), From
-  Here to Eternity and Ocean's 11 (1960), the heist film that grew from a story by Twilight Zone writer George Clayton
-  Johnson.
 relevance: core
 ids:
   wikidata: Q6171678
   imdb: nm0929795
+bio: >-
+  Jean Willes was Ethel McConnell, one of the bus passengers in a snowbound diner. One person there is not
+  from Earth, in Rod Serling's "Will the Real Martian Please Stand Up?" (1961). Born in Los Angeles,
+  California, she grew up partly in Seattle and Salt Lake City, began in a little theater group, and signed
+  with Columbia Pictures in 1946. There she was in comedies and short films, such as A Snitch in Time
+  (1950). Admirers of science fiction know her as Nurse Sally in Invasion of the Body Snatchers (1956). She
+  was also in The King and Four Queens (1956), Ocean's 11 (1960), Gypsy (1962) and Bite the Bullet (1975).
+  On television she was Belle Starr on Maverick, and a guest on Bat Masterson, The Alfred Hitchcock Hour,
+  The Beverly Hillbillies, Death Valley Days and Bonanza.
+timeline:
+- date: "1923-04-15"
+  text: "Born in Los Angeles, California"
+- date: "1943"
+  text: "So Proudly We Hail!"
+- date: "1946"
+  text: "Signs with Columbia Pictures"
+- date: "1956"
+  text: "Invasion of the Body Snatchers, as Nurse Sally Withers"
+- date: "1960"
+  text: "Ocean's 11"
+- date: "1961-05-26"
+  text: "\"Will the Real Martian Please Stand Up?\" airs"
+- date: "1962"
+  text: "Gypsy"
+- date: "1975"
+  text: "Bite the Bullet"
+- date: "1989-01-03"
+  text: "Dies in California, aged 65"
 sources:
 - title: Jean Willes - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_Willes
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Jean Willes"
@@ -24,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

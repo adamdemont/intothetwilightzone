@@ -5,17 +5,40 @@ born: '1898-06-30'
 died: '1985-06-10'
 born_place: "Waukegan, Illinois"
 died_place: "Panorama City, California"
-bio: >-
-  George Chandler played Luther Grimbley, the old man who sells used-car dealer Harvey Hunnicut a haunted Model
-  A that compels its owner to tell the truth, in "The Whole Truth" (1961). He appeared in hundreds of films, played
-  Uncle Petrie on Lassie, and served as president of the Screen Actors Guild.
 relevance: core
 ids:
   wikidata: Q3101481
   imdb: nm0151370
+bio: >-
+  George Chandler was the old man who sells a used car dealer a haunted Model A, one that makes its owner
+  tell the truth, in Rod Serling's "The Whole Truth" (1961). At the time he was president of the Screen
+  Actors Guild. He had followed Ronald Reagan in 1960, and served until 1963. Born in Waukegan, Illinois,
+  and raised in Hinsdale, he toured in vaudeville as "George Chandler, the Musical Nut", with a violin and
+  jokes. He was in films from 1929, usually in small parts: Chester in The Fatal Glass of Beer (1933), a
+  druggist in Footlight Parade (1933), a cameraman in Hellzapoppin' (1941). On television he was Uncle
+  Petrie Martin on Lassie, and starred in the comedy Ichabod and Me (1961 to 1962). He was on Bonanza in
+  1967.
+timeline:
+- date: "1898-06-30"
+  text: "Born in Waukegan, Illinois"
+- date: "1929"
+  text: "First film"
+- date: "1933"
+  text: "The Fatal Glass of Beer, as Chester"
+- date: "1960-06-12"
+  text: "Becomes president of the Screen Actors Guild"
+- date: "1961-01-20"
+  text: "\"The Whole Truth\" airs"
+- date: "1961-09"
+  text: "Ichabod and Me, on television"
+- date: "1963-08-08"
+  text: "His term as guild president ends"
+- date: "1985-06-10"
+  text: "Dies in Panorama City, California, aged 86"
 sources:
 - title: George Chandler - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Chandler
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: George Chandler"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

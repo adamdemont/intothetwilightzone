@@ -5,21 +5,44 @@ born_place: "Clarksville, Tennessee"
 died_place: "Shreveport, Louisiana"
 roles:
 - actor
-bio: >-
-  Frank Sutton appeared in "The Dummy" (1962), the episode about a ventriloquist (Cliff Robertson) who fears his
-  dummy is alive. He became famous as the bellowing Sgt. Vince Carter on Gomer Pyle, U.S.M.C.
 relevance: core
 ids:
   wikidata: Q2388158
   imdb: nm0840308
+bio: >-
+  Frank Sutton was Frank, the agent who thinks his ventriloquist is only drinking too much, in Rod Serling's
+  "The Dummy" (1962), with Cliff Robertson. Two years later he became one of the most recognizable men on
+  television, as Gunnery Sergeant Vince Carter, forever bellowing at Jim Nabors, on Gomer Pyle – USMC (1964
+  to 1969). Born in Clarksville, Tennessee, he was a radio announcer when the war came. The Marines turned
+  him down because he was color blind. He served in the Army in the Philippines instead, and earned a Bronze
+  Star and a Purple Heart. He took a degree in drama at Columbia University in 1952. He was Cadet Eric
+  Rattison on Tom Corbett, Space Cadet, and his films include Marty (1955), Town Without Pity (1961) and The
+  Satan Bug (1965). He was about to go on in the comedy Luv when he died.
+timeline:
+- date: "1923-10-23"
+  text: "Born in Clarksville, Tennessee"
+- date: "1943"
+  text: "Joins the U.S. Army and serves in the Philippines"
+- date: "1950"
+  text: "Tom Corbett, Space Cadet"
+- date: "1955"
+  text: "Marty, as Ralph"
+- date: "1962-05-04"
+  text: "\"The Dummy\" airs"
+- date: "1964"
+  text: "Gomer Pyle – USMC, as Sergeant Carter"
+- date: "1974-06-28"
+  text: "Dies in Shreveport, Louisiana, aged 50"
 sources:
 - title: Frank Sutton - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_Sutton
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Frank Sutton"
   url: https://www.wikidata.org/wiki/Q2388158
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

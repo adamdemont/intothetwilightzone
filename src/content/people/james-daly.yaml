@@ -5,17 +5,40 @@ born: '1918-10-23'
 died: '1978-07-03'
 born_place: "Wisconsin Rapids, Wisconsin"
 died_place: "Nyack, New York"
-bio: >-
-  James Daly starred as Gart Williams, the burned-out advertising executive who dreams of a peaceful 1888 town where
-  he can escape, in Rod Serling's "A Stop at Willoughby" (1960). He played Dr. Paul Lochner on Medical Center and
-  the ape Honorious in Planet of the Apes, and was the father of actors Tyne Daly and Tim Daly.
 relevance: core
 ids:
   wikidata: Q1287406
   imdb: nm0198446
+bio: >-
+  James Daly was Gart Williams, the advertising man who falls asleep on his train and wakes at a small town
+  in the summer of 1888, in Rod Serling's "A Stop at Willoughby" (1960), one of the best-loved episodes of
+  the first season. He was in Planet of the Apes (1968) too, from a script Serling began, as Honorius. Born
+  in Wisconsin Rapids, Wisconsin, he served in the Army and the Navy in the Second World War and began on
+  Broadway in 1946, understudying Gary Merrill in Born Yesterday. He later starred there in J.B. and in
+  Tennessee Williams's Period of Adjustment. He won an Emmy for "Eagle in a Cage" (1966), on Hallmark Hall
+  of Fame, was the ageless Flint on Star Trek (1969), and was Dr. Paul Lochner on Medical Center (1969 to
+  1976). The actors Tyne Daly and Tim Daly are his children.
+timeline:
+- date: "1918-10-23"
+  text: "Born in Wisconsin Rapids, Wisconsin"
+- date: "1946"
+  text: "Born Yesterday, on Broadway, as an understudy"
+- date: "1951"
+  text: "Theatre World Award, for Major Barbara"
+- date: "1960-05-06"
+  text: "\"A Stop at Willoughby\" airs"
+- date: "1966"
+  text: "Emmy Award, for \"Eagle in a Cage\""
+- date: "1968"
+  text: "Planet of the Apes, as Honorius"
+- date: "1969"
+  text: "Star Trek, \"Requiem for Methuselah\"; Medical Center begins"
+- date: "1978-07-03"
+  text: "Dies in Nyack, New York, aged 59"
 sources:
 - title: James Daly (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Daly_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: James Daly (actor)"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

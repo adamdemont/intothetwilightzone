@@ -7,24 +7,49 @@ roles:
 - actor
 - voice actor
 - director
-bio: >-
-  Howard Morris starred in "I Dream of Genie" as George P. Hanley, a meek office clerk who finds a lamp and agonizes
-  over his one wish. He was one of Sid Caesar's sketch partners on Your Show of Shows and Caesar's Hour, played
-  the hillbilly Ernest T. Bass on The Andy Griffith Show, and voiced Atom Ant, Mr. Peebles and many other cartoon
-  characters. He also directed films and television episodes.
 relevance: core
 ids:
   wikidata: Q322266
   imdb: nm0606593
+bio: >-
+  Howard Morris was George P. Hanley, the timid clerk who thinks hard before he uses his one wish, in "I
+  Dream of Genie" (1963). Born in the Bronx, New York, he won a drama scholarship to New York University,
+  and in the Second World War was in an Army entertainment unit in the Pacific, with Carl Reiner and Maurice
+  Evans. He became famous beside Sid Caesar on Your Show of Shows (1950 to 1954), and later as Ernest T.
+  Bass, the wild mountain man, on The Andy Griffith Show. Children knew his voice as Atom Ant, Jet Screamer
+  on The Jetsons, Mr. Peebles and Jughead. He was also a director, of the pilot of Get Smart and of films
+  such as Who's Minding the Mint? (1967) and With Six You Get Eggroll (1968). Later films include High
+  Anxiety (1977), Splash (1984) and Life Stinks (1991).
+timeline:
+- date: "1919-09-04"
+  text: "Born in the Bronx, New York"
+- date: "1950"
+  text: "Your Show of Shows"
+- date: "1960"
+  text: "Finian's Rainbow, on Broadway, as Og"
+- date: "1963"
+  text: "The Andy Griffith Show, as Ernest T. Bass"
+- date: "1963-03-21"
+  text: "\"I Dream of Genie\" airs"
+- date: "1965"
+  text: "Atom Ant, as the hero's voice"
+- date: "1967"
+  text: "Directs Who's Minding the Mint?"
+- date: "1977"
+  text: "High Anxiety, as Professor Lilloman"
+- date: "2005-05-21"
+  text: "Dies in Los Angeles, California, aged 85"
 sources:
 - title: Howard Morris - Wikipedia
   url: https://en.wikipedia.org/wiki/Howard_Morris
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Howard Morris"
   url: https://www.wikidata.org/wiki/Q322266
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

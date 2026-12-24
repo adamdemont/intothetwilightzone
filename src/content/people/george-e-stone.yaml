@@ -5,17 +5,41 @@ born: '1903-05-18'
 died: '1967-05-26'
 born_place: "Łódź, Poland"
 died_place: "Woodland Hills, California"
-bio: >-
-  George E. Stone played Professor Gilbert, the scientist whose time-travel helmet sends Buster Keaton's janitor
-  from 1890 to 1962, in "Once Upon a Time" (1961). Born in Poland, he was a fixture of Warner Bros. gangster pictures,
-  as Otero in Little Caesar (1931), and played the Runt in the Boston Blackie film series.
 relevance: core
 ids:
   wikidata: Q554443
   imdb: nm0831889
+bio: >-
+  George E. Stone was Fenwick in "Once Upon a Time" (1961), Richard Matheson's tribute to silent film, with
+  Buster Keaton. Stone had come from that world himself. Born Gerschon Lichtenstein in Łódź, Poland, he was
+  the Sewer Rat in 7th Heaven (1927). He became one of the faces of the gangster film: Otero in Little
+  Caesar (1931), and Wires Kagel in Bullets or Ballots (1936). He was also Andy Lee in 42nd Street (1933).
+  In the 1940s he was the Runt in most of the Boston Blackie films. Later he was Society Max in Guys and
+  Dolls (1955) and Toothpick Charlie in Some Like It Hot (1959), and the court clerk in 44 episodes of Perry
+  Mason. He has a star on the Hollywood Walk of Fame.
+timeline:
+- date: "1903-05-18"
+  text: "Born in Łódź, Poland"
+- date: "1927"
+  text: "7th Heaven, as the Sewer Rat"
+- date: "1931"
+  text: "Little Caesar, as Otero"
+- date: "1933"
+  text: "42nd Street, as Andy Lee"
+- date: "1941"
+  text: "The Boston Blackie films begin; he becomes the Runt"
+- date: "1959"
+  text: "Some Like It Hot, as Toothpick Charlie"
+- date: "1960-02-08"
+  text: "Star on the Hollywood Walk of Fame"
+- date: "1961-12-15"
+  text: "\"Once Upon a Time\" airs"
+- date: "1967-05-26"
+  text: "Dies in California, aged 64"
 sources:
 - title: George E. Stone - Wikipedia
   url: https://en.wikipedia.org/wiki/George_E._Stone
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: George E. Stone"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

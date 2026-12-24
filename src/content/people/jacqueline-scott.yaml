@@ -5,23 +5,46 @@ born_place: "Sikeston, Missouri"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Jacqueline Scott played Helen Gaines, the wife of Steve Forrest's astronaut, who returns from orbit to a world
-  that is almost, but not quite, his own in "The Parallel." She was one of the busiest guest actresses of 1960s
-  television and is best remembered as Donna Kimble Taft, Richard Kimble's sister, on The Fugitive. Her films include
-  Charley Varrick and Duel.
 relevance: core
 ids:
   wikidata: Q6120204
   imdb: nm0779261
+bio: >-
+  Jacqueline Scott was Helen Gaines, whose husband comes back from space to a life that is almost his, in
+  Rod Serling's "The Parallel" (1963). In the same year she was in "The Galaxy Being", on The Outer Limits.
+  Born in Sikeston, Missouri, and raised in part in Neosho, she had her first stage experience with a tent
+  show. In New York she was Rachel Brown in the long Broadway run of Inherit the Wind (1955 to 1957). Her
+  first film was William Castle's Macabre (1958). She was a guest on more than 100 television programs, and
+  viewers of The Fugitive knew her as the sister of the hunted Dr. Kimble, in five episodes. On film she was
+  the wife of James Stewart in Firecreek (1968) and of Walter Matthau in Charley Varrick (1973). She worked
+  until 2009.
+timeline:
+- date: "1931-06-25"
+  text: "Born in Sikeston, Missouri"
+- date: "1955"
+  text: "Inherit the Wind, on Broadway, as Rachel Brown"
+- date: "1958"
+  text: "Macabre, her first film"
+- date: "1963"
+  text: "The Outer Limits, \"The Galaxy Being\""
+- date: "1963-03-14"
+  text: "\"The Parallel\" airs"
+- date: "1964"
+  text: "The Fugitive, as Dr. Kimble's sister"
+- date: "1973"
+  text: "Charley Varrick"
+- date: "2020-07-23"
+  text: "Dies in Los Angeles, California, aged 89"
 sources:
 - title: Jacqueline Scott - Wikipedia
   url: https://en.wikipedia.org/wiki/Jacqueline_Scott
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Jacqueline Scott"
   url: https://www.wikidata.org/wiki/Q6120204
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1931-11-25 to 1931-06-25: Wikidata and the Wikipedia article (revision 1381809653) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

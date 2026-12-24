@@ -5,17 +5,40 @@ born: '1914-03-19'
 died: '1968-12-05'
 born_place: "Lincoln, California"
 died_place: "Santa Monica, California"
-bio: >-
-  Fred Clark played Chester Diedrich, the small-time crook who steals a camera that photographs events five minutes
-  in the future, in "A Most Unusual Camera" (1960). A balding comic foil, he appeared in Sunset Boulevard, Auntie
-  Mame and Daddy Long Legs and was neighbor Harry Morton on The George Burns and Gracie Allen Show.
 relevance: core
 ids:
   wikidata: Q2484213
   imdb: nm0163939
+bio: >-
+  Fred Clark was Chester Diedrich, the thief whose stolen camera takes pictures of the near future, in Rod
+  Serling's comedy "A Most Unusual Camera" (1960). Bald, sour and exact, he was one of the best comic foils
+  in films. Born in Lincoln, California, he went to Stanford University to become a doctor, until a part in
+  a college play changed his mind, and he won a scholarship to the American Academy of Dramatic Arts. His
+  films include White Heat (1949), Sunset Boulevard (1950), as the producer Sheldrake, How to Marry a
+  Millionaire (1953) and Auntie Mame (1958), as Dwight Babcock. On television he was Harry Morton, the
+  neighbor, on The George Burns and Gracie Allen Show until 1953. He was often on Broadway too, in plays
+  such as Romanoff and Juliet (1957). He has a star on the Hollywood Walk of Fame.
+timeline:
+- date: "1914-03-19"
+  text: "Born in Lincoln, California"
+- date: "1938"
+  text: "What a Life, on Broadway"
+- date: "1950"
+  text: "Sunset Boulevard, as Sheldrake"
+- date: "1953"
+  text: "How to Marry a Millionaire"
+- date: "1957"
+  text: "Romanoff and Juliet, on Broadway"
+- date: "1958"
+  text: "Auntie Mame, as Dwight Babcock"
+- date: "1960-12-16"
+  text: "\"A Most Unusual Camera\" airs"
+- date: "1968-12-05"
+  text: "Dies in Santa Monica, California, aged 54"
 sources:
 - title: Fred Clark - Wikipedia
   url: https://en.wikipedia.org/wiki/Fred_Clark
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Fred Clark"
@@ -23,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

@@ -5,22 +5,45 @@ born_place: "Charleston, West Virginia"
 died_place: "Palm Springs, California"
 roles:
 - actor
-bio: >-
-  Jean Carson played Paula Diedrich, one half of a pair of small-time thieves who steal a camera that takes pictures
-  of the future, in "A Most Unusual Camera" (1960). She was one of the "fun girls" from Mount Pilot on The Andy
-  Griffith Show and co-starred on Broadway and in early TV comedy.
 relevance: core
 ids:
   wikidata: Q6170380
   imdb: nm0141255
+bio: >-
+  Jean Carson was Paula Diedrich, who helps her husband steal a camera with a view of the future, in Rod
+  Serling's "A Most Unusual Camera" (1960), with Fred Clark. Born in Charleston, West Virginia, she began
+  with the Kanawha Players there. She won a Theatre World Award for her first Broadway part, in George S.
+  Kaufman's Bravo (1948), and was also in The Bird Cage and Anniversary Waltz. She is best remembered from
+  The Andy Griffith Show, where she was Daphne, one of the "fun girls" from Mount Pilot. Her films include
+  The Phenix City Story (1955), I Married a Monster from Outer Space (1958) and The Party (1968). She was a
+  regular on The Betty Hutton Show, and a guest on Studio One, Wagon Train, Peter Gunn and Perry Mason.
+timeline:
+- date: "1923-02-28"
+  text: "Born in Charleston, West Virginia"
+- date: "1948"
+  text: "Bravo, on Broadway; wins a Theatre World Award"
+- date: "1955"
+  text: "The Phenix City Story"
+- date: "1958"
+  text: "I Married a Monster from Outer Space"
+- date: "1960-12-16"
+  text: "\"A Most Unusual Camera\" airs"
+- date: "1962"
+  text: "The Andy Griffith Show, as Daphne"
+- date: "1977"
+  text: "Fun with Dick and Jane, her last film"
+- date: "2005-11-02"
+  text: "Dies in Palm Springs, California, aged 82"
 sources:
 - title: Jean Carson - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_Carson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Jean Carson"
   url: https://www.wikidata.org/wiki/Q6170380
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1923-12-28 to 1923-02-28: Wikidata and the Wikipedia article (revision 1354441284) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
