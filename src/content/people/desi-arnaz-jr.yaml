@@ -4,17 +4,39 @@ roles:
 - musician
 born: '1953-01-19'
 born_place: "Los Angeles, California"
-bio: >-
-  Desi Arnaz Jr. played Doran, a fugitive who hides out with a strange mortician, in Night Gallery's "Death in the
-  Family" (1971). The son of Lucille Ball and Desi Arnaz, he was a teen pop star with Dino, Desi & Billy and acted
-  in Red Sky at Morning and Marco.
 relevance: related
 ids:
   wikidata: Q324882
   imdb: nm0036107
+bio: >-
+  Desi Arnaz Jr. was Doran in Rod Serling's "Death in the Family" (1971) on Night Gallery, a fugitive who
+  hides in a small-town mortuary and meets the undertaker's family. The son of Lucille Ball and Desi Arnaz,
+  whose company Desilu made Serling's "The Time Element" in 1958, he was born in Los Angeles. At 12 he was
+  the drummer of Dino, Desi & Billy, who had two hits in 1965. He grew up on screen in Here's Lucy, as Craig
+  Carter, and then was in Red Sky at Morning (1971), Marco (1973), as Marco Polo, and the series Automan
+  (1983). He played his own father in The Mambo Kings (1992), and restored the Boulder Theatre in Boulder
+  City, Nevada.
+timeline:
+- date: "1953-01-19"
+  text: "Born in Los Angeles"
+- date: "1965"
+  text: "Two hit records with Dino, Desi & Billy"
+- date: "1968"
+  text: "Here's Lucy, as Craig Carter"
+- date: "1971"
+  text: "Red Sky at Morning"
+- date: "1971-09-22"
+  text: "Night Gallery, \"Death in the Family,\" as Doran"
+- date: "1973"
+  text: "Marco, as Marco Polo"
+- date: "1983"
+  text: "Automan begins, with Arnaz as Walter Nebicher"
+- date: "1992"
+  text: "The Mambo Kings, as Desi Arnaz Sr."
 sources:
 - title: Desi Arnaz Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Desi_Arnaz_Jr.
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Desi Arnaz Jr."
@@ -22,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/composers

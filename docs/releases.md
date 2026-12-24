@@ -9,7 +9,7 @@ Visitors can now:
 - Read what the makers said about four more ties to the show: Frank Darabont on the ending of The Mist, Charlie Brooker on "USS Callister", Darin Morgan on The X-Files, and PBS on Mel Brooks and Blazing Saddles.
 - Read shorter, plainer notes on about 150 films, shows and songs that nod to the series, each saying who made the link and whether a published source backs it.
 - Find the published sources for 38 films on the film's own page.
-- Read fuller biographies of more of the guest stars of Night Gallery.
+- Read fuller biographies of 19 guest stars of Night Gallery, among them Imogene Coca, E. G. Marshall, George Maharis and Ruth Buzzi.
 
 Known not to work yet:
 - Many passing references on television rest on a fan wiki alone. Their pages say so.

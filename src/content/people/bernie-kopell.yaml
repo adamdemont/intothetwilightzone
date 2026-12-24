@@ -3,22 +3,44 @@ born: '1933-06-21'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Bernie Kopell appeared in "The Boy Who Predicted Earthquakes" (1971), the Night Gallery segment about a boy whose
-  TV forecasts come true. He played Doc Adam Bricker on The Love Boat and the KAOS agent Siegfried on Get Smart.
 relevance: related
 ids:
   wikidata: Q2354691
   imdb: nm0465728
+bio: >-
+  Bernie Kopell was Reed in Rod Serling's "The Boy Who Predicted Earthquakes" (1971) on Night Gallery, about
+  a ten-year-old whose television forecasts always come true. Born in Brooklyn, New York, he took a fine
+  arts degree at New York University in 1955 and then served two years in the Navy, part of it teaching
+  aboard the battleship USS Iowa. He was the KAOS villain Siegfried on Get Smart, from 1966 to 1969, and was
+  a regular face as Jerry Bauman on That Girl and Louie Pallucci on The Doris Day Show. In 1975 he was
+  Alan-a-Dale in Mel Brooks's When Things Were Rotten. From 1977 he was the ship's doctor, Adam Bricker, in
+  250 episodes of The Love Boat.
+timeline:
+- date: "1933-06-21"
+  text: "Born in Brooklyn, New York"
+- date: "1955"
+  text: "Fine arts degree, New York University"
+- date: "1966"
+  text: "Get Smart, as Siegfried"
+- date: "1970"
+  text: "The Doris Day Show, as Louie Pallucci"
+- date: "1971-09-15"
+  text: "Night Gallery, \"The Boy Who Predicted Earthquakes,\" as Reed"
+- date: "1975"
+  text: "When Things Were Rotten, as Alan-a-Dale"
+- date: "1977"
+  text: "The Love Boat begins, with Kopell as Dr. Adam Bricker"
 sources:
 - title: Bernie Kopell - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernie_Kopell
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bernie Kopell"
   url: https://www.wikidata.org/wiki/Q2354691
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

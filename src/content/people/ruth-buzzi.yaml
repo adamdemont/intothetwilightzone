@@ -5,17 +5,41 @@ born: '1936-07-24'
 died: '2025-05-01'
 born_place: "Westerly, Rhode Island"
 died_place: "Stephenville, Texas"
-bio: >-
-  Ruth Buzzi played one of the witches in "Witches' Feast" (1971), a comic Night Gallery vignette. She was a star
-  of Rowan & Martin's Laugh-In, where her hairnetted spinster Gladys Ormphby earned her a Golden Globe, and was
-  a long-time voice and Sesame Street performer.
 relevance: related
 ids:
   wikidata: Q442250
   imdb: nm0125651
+bio: >-
+  Ruth Buzzi was the hungry witch in "Witches' Feast" (1971) on Night Gallery, a comic sketch in which three
+  witches wait at their cauldron for a guest. Born in Westerly, Rhode Island, she graduated from the
+  Pasadena Playhouse in 1957 and went straight into the first of 19 stage revues. She was in the original
+  Broadway cast of Sweet Charity in 1966. She became famous on Rowan & Martin's Laugh-In, in 141 episodes
+  from 1967 to 1973, and won a Golden Globe for it in 1973. Children knew her voice, as Mama Bear in The
+  Berenstain Bears and Suzie Kabloozie on Sesame Street, where she was also Ruthie from 1993. She had five
+  Emmy nominations.
+timeline:
+- date: "1936-07-24"
+  text: "Born in Westerly, Rhode Island"
+- date: "1957"
+  text: "Graduates from the Pasadena Playhouse"
+- date: "1966"
+  text: "Sweet Charity, on Broadway"
+- date: "1967"
+  text: "Rowan & Martin's Laugh-In begins"
+- date: "1971-09-22"
+  text: "Night Gallery, \"Witches' Feast\""
+- date: "1973"
+  text: "Golden Globe for Laugh-In"
+- date: "1985"
+  text: "The Berenstain Bears, as the voice of Mama Bear"
+- date: "1993"
+  text: "Joins Sesame Street as Ruthie"
+- date: "2025-05-01"
+  text: "Dies in Stephenville, Texas, aged 88"
 sources:
 - title: Ruth Buzzi - Wikipedia
   url: https://en.wikipedia.org/wiki/Ruth_Buzzi
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Ruth Buzzi"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
