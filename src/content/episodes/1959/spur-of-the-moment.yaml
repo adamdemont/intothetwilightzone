@@ -12,7 +12,17 @@ directors:
 cast:
 - Diana Hyland
 - Marsha Hunt
+- Philip Ober
 - Roger Davis
+- Robert Hogan
+- Jack Raine
+cast_roles:
+  Diana Hyland: Anne Henderson
+  Marsha Hunt: Mrs. Henderson
+  Philip Ober: Mr. Henderson
+  Roger Davis: David Mitchell
+  Robert Hogan: Robert Blake
+  Jack Raine: Reynolds
 narrator: Rod Serling
 synopsis: On the eve of her engagement in 1939, young heiress Anne Henderson is chased on horseback across the countryside
   by a screaming woman in black. The mystery of the rider spans twenty-five years of choices and regrets.
@@ -33,7 +43,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

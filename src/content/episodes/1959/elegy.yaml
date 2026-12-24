@@ -14,8 +14,14 @@ directors:
 - Douglas Heyes
 cast:
 - Cecil Kellaway
-- Jeff Morrow
 - Kevin Hagen
+- Jeff Morrow
+- Don Dubbins
+cast_roles:
+  Cecil Kellaway: Jeremy Wickwire
+  Kevin Hagen: James Webber
+  Jeff Morrow: Kurt Meyers
+  Don Dubbins: Peter Kirby
 narrator: Rod Serling
 synopsis: Three astronauts, low on fuel in the far future, land on an asteroid that looks exactly like mid-20th-century
   Earth. They find people frozen in place everywhere, and one courteous caretaker who can explain.
@@ -38,7 +44,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 music:
   score: original

@@ -5,18 +5,38 @@ born_place: "Brooklyn, New York"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Richard Karlan appeared twice in the original series: in "Execution" (1960), about an 1880s outlaw yanked forward
-  in time from the gallows, and as one of the revolutionary dictator's lieutenants in "The Mirror" (1961), opposite
-  Peter Falk. A character actor in film and television from the 1940s to the 1970s, he often played heavies and
-  foreign officials in crime dramas and westerns.
 relevance: core
 ids:
   wikidata: Q21283234
   imdb: nm0439463
+bio: >-
+  Richard Karlan was in two original-series episodes: "Execution" (1960), about an outlaw snatched from the
+  gallows into the present, and "The Mirror" (1961), as D'Alessandro, one of the revolutionaries whom Peter
+  Falk's new dictator comes to fear. Born in Brooklyn, he played police and crooks alike in films of the
+  1950s: Detective George Stein in Union Station (1950), Breeze Enright in The Racket (1951), Rosnov in
+  Tangier Incident (1953), Hetsut in Abbott and Costello Meet the Mummy (1955) and Santoni in The Man Who
+  Died Twice (1958). He was the producer David Holtzmann in Star! (1968). He died in Los Angeles in 2004.
+timeline:
+- date: "1919-04-24"
+  text: "Born in Brooklyn, New York"
+- date: "1950"
+  text: "Union Station"
+- date: "1951"
+  text: "The Racket"
+- date: "1955"
+  text: "Abbott and Costello Meet the Mummy"
+- date: "1960-04-01"
+  text: "\"Execution\" airs"
+- date: "1961-10-20"
+  text: "\"The Mirror\" airs"
+- date: "1968"
+  text: "Star!"
+- date: "2004-09-10"
+  text: "Dies in Los Angeles"
 sources:
 - title: Richard Karlan - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Karlan
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Richard Karlan"
@@ -24,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

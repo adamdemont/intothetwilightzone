@@ -12,6 +12,9 @@ directors:
 cast:
 - Jack Klugman
 - Jonathan Winters
+cast_roles:
+  Jack Klugman: Jesse Cardiff
+  Jonathan Winters: Fats Brown
 narrator: Rod Serling
 synopsis: A brilliant pool hustler is haunted by comparisons to a legendary champion who died years earlier. Alone in
   the hall one night, he wishes aloud for a chance to beat the master, and the late champion arrives to accept a game
@@ -33,9 +36,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: A Game of Pool (The Twilight Zone, 1985) - Wikipedia
   url: https://en.wikipedia.org/wiki/A_Game_of_Pool_(The_Twilight_Zone,_1985)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

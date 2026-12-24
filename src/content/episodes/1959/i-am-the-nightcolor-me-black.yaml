@@ -12,10 +12,24 @@ directors:
 cast:
 - Michael Constantine
 - Paul Fix
+- Terry Becker
 - George Lindsey
 - Ivan Dixon
+- Eve McVeagh
+- Elizabeth Harrower
+- Douglas Bank
+- Ward Wood
 - Calvin Brown
-- Terry Becker
+cast_roles:
+  Michael Constantine: Sheriff Charlie Koch
+  Paul Fix: Colbey
+  Terry Becker: Jagger
+  George Lindsey: Deputy Pierce
+  Ivan Dixon: Reverend Anderson
+  Eve McVeagh: Ella Koch
+  Elizabeth Harrower: Woman
+  Douglas Bank: Townsman
+  Ward Wood: Townsman
 narrator: Rod Serling
 synopsis: In a small town, a man convicted of killing a bigot is set to be hanged at dawn, but on the day of the execution
   the sun fails to rise. Darkness lingers over the town as residents confront their own hatred.
@@ -36,7 +50,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

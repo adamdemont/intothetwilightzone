@@ -14,10 +14,38 @@ directors:
 - Buzz Kulik
 cast:
 - Dean Jagger
-- Stephen Talbot
-- Bob Crane
-- Eddie Marr
 - Carmen Mathews
+- Robert Emhardt
+- Alice Pearce
+- Arch Johnson
+- Stephen Talbot
+- "Lillian O'Malley"
+- "Pat O'Malley"
+- Clegg Hoyt
+- Jerry Fuller
+- Eddie Marr
+- Diane Strom
+- Bob Crane
+- Roy Rowan
+- Bob Duggan
+- Jay Overholts
+cast_roles:
+  Dean Jagger: Ed Lindsay
+  Carmen Mathews: Vinnie Broun
+  Robert Emhardt: Professor Ackerman
+  Alice Pearce: Mrs. Nielson
+  Arch Johnson: Roscoe Bragg
+  Stephen Talbot: Boy
+  "Lillian O'Malley": Miss Meredith
+  "Pat O'Malley": Mr. Llewellyn
+  Clegg Hoyt: Junk dealer
+  Jerry Fuller: Singer
+  Eddie Marr: Pitchman
+  Diane Strom: Commercial girl
+  Bob Crane: Disc jockey
+  Roy Rowan: Television announcer
+  Bob Duggan: Man
+  Jay Overholts: Man
 narrator: Rod Serling
 synopsis: Ed Lindsay, a grouchy bachelor in a boarding house, hates the television everyone else watches. He digs his
   old radio out of the basement, and it begins playing programs from decades earlier that only he can hear.
@@ -44,9 +72,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_2)
 - title: 'CTVA: The Twilight Zone Season 2 (1960-61)'
   url: https://ctva.biz/US/Anthology/TwilightZone_02_(1960-61).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

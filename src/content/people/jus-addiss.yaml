@@ -1,21 +1,43 @@
 name: Jus Addiss
 roles:
 - director
-born: '1917'
-died: '1979'
-born_place: "New York City, New York"
+born: "1917-06-23"
+died: "1979-10-26"
 died_place: "Hollywood, California"
-bio: >-
-  Jus Addiss directed two second-season episodes: "The Odyssey of Flight 33" (1961), about an airliner thrown back
-  in time to the age of dinosaurs, and "The Rip Van Winkle Caper" (1961). Born Justus Addiss, he directed episodic
-  television and later the 1965 film The Cat.
+born_place: "New York City, New York"
 relevance: core
 ids:
   wikidata: Q3190224
   imdb: nm0011727
+bio: >-
+  Jus Addiss, credited in full as Justus Addiss, directed three original-series episodes, all from Rod
+  Serling's scripts: "The Odyssey of Flight 33" (1961), about an airliner thrown back in time to the age of
+  dinosaurs; "The Rip Van Winkle Caper" (1961), about gold thieves who sleep for a century; and the
+  hour-long "No Time Like the Past" (1963), with Dana Andrews as a scientist who tries to change history.
+  Born in New York City, he directed for television, Mister Ed among other shows. He was the longtime
+  partner of the actor Hayden Rorke, who was in "A Penny for Your Thoughts" (1961), and they shared a home
+  in Studio City until Addiss died in 1979.
+timeline:
+- date: "1917-06-23"
+  text: "Born in New York City"
+- date: "1961-02-24"
+  text: "\"The Odyssey of Flight 33\" airs"
+- date: "1961-04-21"
+  text: "\"The Rip Van Winkle Caper\" airs"
+- date: "1963-03-07"
+  text: "\"No Time Like the Past\" airs"
+- date: "1979-10-26"
+  text: "Dies in Hollywood, California"
 sources:
-- title: Jus Addiss - Wikipedia
+- title: Hayden Rorke - Wikipedia
+  url: https://en.wikipedia.org/wiki/Hayden_Rorke
+  note: "Career, dates and places. Read 2026-12-24."
+- title: 'CTVA: The Twilight Zone Season 4 (1962-63)'
+  url: https://ctva.biz/US/Anthology/TwilightZone_04_(1962-63).htm
+  note: Credits him as Justus Addiss on "No Time Like the Past". The season 2 page does the same for his other two.
+- title: Jus Addiss - Wikipedia (version of 31 August 2016)
   url: https://en.wikipedia.org/wiki/Jus_Addiss
+  note: Birth date and place of death. The article has since been folded into Hayden Rorke's.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Jus Addiss"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

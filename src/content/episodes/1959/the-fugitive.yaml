@@ -11,9 +11,22 @@ directors:
 - Richard L. Bare
 cast:
 - Susan Gordon
-- J. Pat O'Malley
-- Stephen Talbot
+- "J. Pat O'Malley"
 - Nancy Kulp
+- Wesley Lau
+- Paul Tripp
+- Stephen Talbot
+- Johnny Eiman
+- Russ Bender
+cast_roles:
+  Susan Gordon: Jenny
+  "J. Pat O'Malley": Old Ben
+  Nancy Kulp: Mrs. Gann
+  Wesley Lau: "Man from Ben's planet"
+  Paul Tripp: "Man from Ben's planet"
+  Stephen Talbot: Howie
+  Johnny Eiman: Pitcher
+  Russ Bender: Doctor
 narrator: Rod Serling
 synopsis: A kindly old man who can change his shape and perform small wonders is the best friend of a lonely girl
   with a leg brace. When two strangers in dark suits arrive looking for him, he must decide whether to run.
@@ -34,5 +47,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

@@ -5,17 +5,39 @@ born: '1922-11-26'
 died: '2006-12-04'
 born_place: "Wall Lake, Iowa"
 died_place: "Los Angeles, California"
-bio: >-
-  Adam Williams played the friendly sailor whom the frightened driver Nan Adams picks up in "The Hitch-Hiker" (1960),
-  and appeared in "A Most Unusual Camera" the same year. A dependable heavy of 1950s films, he is best remembered
-  as Valerian, one of the thugs pursuing Cary Grant in North by Northwest (1959).
 relevance: core
 ids:
   wikidata: Q4679979
   imdb: nm0929965
+bio: >-
+  Adam Williams was the sailor on leave whom the frightened Nan Adams picks up in "The Hitch-Hiker" (1960),
+  and he returned later that year in "A Most Unusual Camera". Born Adam William Berg in Wall Lake, Iowa, he
+  flew a dive bomber from the carrier Wasp in the Second World War and received the Navy Cross for valor in
+  June 1944. On screen he was usually a heavy: the killer Carl Martin in Without Warning! (1952), the car
+  bomber Larry Gordon in The Big Heat (1953) and Valerian, one of the men after Cary Grant, in North by
+  Northwest (1959). He had a rare lead as a father and rocket scientist in The Space Children (1958). He
+  died in Los Angeles in 2006.
+timeline:
+- date: "1922-11-26"
+  text: "Born in Wall Lake, Iowa"
+- date: "1944"
+  text: "Awarded the Navy Cross"
+- date: "1952"
+  text: "Without Warning!, as Carl Martin"
+- date: "1953"
+  text: "The Big Heat"
+- date: "1959"
+  text: "North by Northwest, as Valerian"
+- date: "1960-01-22"
+  text: "\"The Hitch-Hiker\" airs"
+- date: "1960-12-16"
+  text: "\"A Most Unusual Camera\" airs"
+- date: "2006-12-04"
+  text: "Dies in Los Angeles"
 sources:
 - title: Adam Williams (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Adam_Williams_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Adam Williams (actor)"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

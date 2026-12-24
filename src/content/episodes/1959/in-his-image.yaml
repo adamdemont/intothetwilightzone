@@ -12,7 +12,21 @@ directors:
 cast:
 - George Grizzard
 - Gail Kobe
+- Katherine Squire
 - Wallace Rooney
+- George Petrie
+- James Seay
+- Jamie Forster
+- Sherry Granato
+cast_roles:
+  George Grizzard: Alan Talbot and Walter Ryder Jr.
+  Gail Kobe: Jessica Connelly
+  Katherine Squire: Old woman
+  Wallace Rooney: Man
+  George Petrie: Driver
+  James Seay: Sheriff
+  Jamie Forster: Hotel clerk
+  Sherry Granato: Girl
 narrator: Rod Serling
 synopsis: Alan Talbot brings his new fiancée home to Coeurville, but the town does not match his memories and he is troubled
   by violent urges and gaps in his past. He sets out to discover who he really is.
@@ -38,9 +52,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_4)
 - title: 'CTVA: The Twilight Zone Season 4 (1962-63)'
   url: https://ctva.biz/US/Anthology/TwilightZone_04_(1962-63).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

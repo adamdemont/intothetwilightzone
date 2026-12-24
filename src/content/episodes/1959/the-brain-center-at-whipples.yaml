@@ -11,10 +11,21 @@ directors:
 - Richard Donner
 cast:
 - Richard Deacon
-- Thalmus Rasulala
-- Robby the Robot
 - Paul Newlan
 - Ted de Corsia
+- Thalmus Rasulala
+- Shawn Michaels
+- Burt Conroy
+- Dion Hansen
+- Robby the Robot
+cast_roles:
+  Richard Deacon: Wallace V. Whipple
+  Paul Newlan: Hanley
+  Ted de Corsia: Dickerson
+  Thalmus Rasulala: Technician
+  Shawn Michaels: Bartender
+  Burt Conroy: Watchman
+  Dion Hansen: Robot
 narrator: Rod Serling
 synopsis: Factory owner Wallace V. Whipple replaces his workers, one department after another, with a massive automated
   machine in the name of efficiency, dismissing the pleas of his plant manager and the men he lays off.
@@ -35,5 +46,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

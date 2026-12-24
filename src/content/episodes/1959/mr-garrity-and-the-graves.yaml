@@ -15,8 +15,24 @@ directors:
 cast:
 - John Dehner
 - Stanley Adams
-- J. Pat O'Malley
+- "J. Pat O'Malley"
+- Norman Leavitt
+- Percy Helton
+- John Mitchum
+- Edgar Dearing
+- "Patrick O'Moore"
+- John Cliff
 - Kate Murtagh
+cast_roles:
+  John Dehner: Jared Garrity
+  Stanley Adams: Jensen
+  "J. Pat O'Malley": Gooberman
+  Norman Leavitt: Sheriff Gilchrist
+  Percy Helton: Lapham
+  John Mitchum: Ace
+  "Patrick O'Moore": Man
+  John Cliff: Lightning Peterson
+  Kate Murtagh: Zelda Gooberman
 narrator: Rod Serling
 synopsis: In an Arizona frontier town in 1890, a traveling stranger named Jared Garrity announces he can raise the
   dead from the local cemetery. The townspeople have to decide whether they truly want their departed back.
@@ -37,5 +53,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

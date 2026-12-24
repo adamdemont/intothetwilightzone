@@ -15,7 +15,21 @@ directors:
 cast:
 - John McIntire
 - Patricia Barry
-- J. Pat O'Malley
+- George Grizzard
+- "J. Pat O'Malley"
+- Marjorie Bennett
+- Barbara Perry
+- Rusty Wescoatt
+- Duane Grey
+cast_roles:
+  John McIntire: Professor Daemon
+  Patricia Barry: Leila
+  George Grizzard: Roger Shackleforth
+  "J. Pat O'Malley": Homburg
+  Marjorie Bennett: Big lady
+  Barbara Perry: Woman
+  Rusty Wescoatt: Man
+  Duane Grey: Bartender
 narrator: Rod Serling
 synopsis: Roger Shackleforth is desperately in love with a woman who wants nothing to do with him. A mysterious old professor
   sells him a love potion that works perfectly, perhaps too perfectly.
@@ -35,7 +49,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

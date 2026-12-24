@@ -12,8 +12,17 @@ directors:
 cast:
 - Janice Rule
 - Shepperd Strudwick
-- Morgan Brittany
 - Terry Burnham
+- Michael Fox
+- Joseph V. Perry
+- Morgan Brittany
+cast_roles:
+  Janice Rule: Helen Foley
+  Shepperd Strudwick: Peter Selden
+  Terry Burnham: Markie
+  Michael Fox: Doctor
+  Joseph V. Perry: Police lieutenant
+  Morgan Brittany: Girl
 narrator: Rod Serling
 synopsis: Schoolteacher Helen Foley finds a serious little girl waiting in her apartment building who seems to know
   her strangely well. The same day, a man from her past appears, stirring a memory she has long buried.
@@ -33,5 +42,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

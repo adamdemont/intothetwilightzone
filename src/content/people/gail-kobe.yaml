@@ -2,21 +2,45 @@ name: Gail Kobe
 roles:
 - actor
 - producer
-born: '1931'
-died: '2013'
-bio: >-
-  Gail Kobe appeared in two original-series episodes: as Leah Maitland, the woman Salvadore Ross remakes himself
-  to win, in "The Self-Improvement of Salvadore Ross" (1964), and as Jessica, the fiancée of the android Alan Talbot,
-  in "In His Image" (1963). After a busy acting career in 1950s and 1960s television, including Peyton Place, she
-  became a daytime producer, notably of Guiding Light.
+born: "1932-03-19"
+died: "2013-08-01"
+born_place: "Hamtramck, Michigan"
+died_place: "Woodland Hills, California"
 relevance: core
+bio: >-
+  Gail Kobe was in three original-series episodes: "A World of Difference" (1960), as Sally; "In His Image"
+  (1963), as Jessica Connelly, engaged to a man who turns out to be a machine; and "The Self-Improvement of
+  Salvadore Ross" (1964), as Leah Maitland, the woman Ross remakes himself to win. Born Gabriella
+  Kieliszewski in Hamtramck, Michigan, she studied theater and dance at UCLA. She was Penny Adams on the
+  western Trackdown, Doris Schuster on Peyton Place (1965) and Ann Boyd Jones on Bright Promise (1970 to
+  1972). She then moved behind the camera as executive producer of the daytime dramas Texas and Guiding
+  Light, and a producer of The Bold and the Beautiful.
+timeline:
+- date: "1932-03-19"
+  text: "Born in Hamtramck, Michigan"
+- date: "1957"
+  text: "Trackdown, as Penny Adams"
+- date: "1960-03-11"
+  text: "\"A World of Difference\" airs"
+- date: "1963-01-03"
+  text: "\"In His Image\" airs"
+- date: "1964-01-17"
+  text: "\"The Self-Improvement of Salvadore Ross\" airs"
+- date: "1965"
+  text: "Peyton Place, as Doris Schuster"
+- date: "1983"
+  text: "Becomes executive producer of Guiding Light (to 1986)"
+- date: "2013-08-01"
+  text: "Dies in Woodland Hills, California"
 sources:
 - title: Gail Kobe - Wikipedia
   url: https://en.wikipedia.org/wiki/Gail_Kobe
+  note: "Career, dates and places. It explains why 1932 is the right birth year where other sources say 1929 or 1931. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/producers

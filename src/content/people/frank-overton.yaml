@@ -5,18 +5,39 @@ born: '1918-03-12'
 died: '1967-04-24'
 born_place: "Babylon, New York"
 died_place: "Pacific Palisades, California"
-bio: >-
-  Frank Overton played Robert Sloan, the father who gently tells his grown son Martin that he cannot stay in the
-  past, in "Walking Distance" (1959), and returned as the small-town sheriff Harry Wheaton, who takes in a telepathic
-  orphan, in the hour-long "Mute" (1963). He is best known as Sheriff Heck Tate in To Kill a Mockingbird (1962)
-  and also appeared in Fail-Safe and in Star Trek's "This Side of Paradise."
 relevance: core
 ids:
   wikidata: Q2695500
   imdb: nm0653942
+bio: >-
+  Frank Overton played Robert Sloan, the father who gently tells his grown son that he can't stay in the
+  past, in "Walking Distance" (1959). He returned as Harry Wheeler, the sheriff who takes in a telepathic
+  orphan, in "Mute" (1963). Born in Babylon, New York, he was on Broadway in The Trip to Bountiful (1953)
+  and The Desperate Hours (1954). He is best known as Sheriff Heck Tate in To Kill a Mockingbird (1962), and
+  was General Bogan in Fail Safe (1964) and Major Harvey Stovall in 61 episodes of 12 O'Clock High (1964 to
+  1967). He was Elias Sandoval in Star Trek's "This Side of Paradise" (1967), the year he died of a heart
+  attack at 49.
+timeline:
+- date: "1918-03-12"
+  text: "Born in Babylon, New York"
+- date: "1953"
+  text: "The Trip to Bountiful on Broadway"
+- date: "1959-10-30"
+  text: "\"Walking Distance\" airs"
+- date: "1962"
+  text: "To Kill a Mockingbird, as Sheriff Heck Tate"
+- date: "1963-01-31"
+  text: "\"Mute\" airs"
+- date: "1964"
+  text: "Fail Safe; 12 O'Clock High begins"
+- date: "1967"
+  text: "Star Trek: \"This Side of Paradise\""
+- date: "1967-04-24"
+  text: "Dies in Pacific Palisades, California"
 sources:
 - title: Frank Overton - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_Overton
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Walking Distance - Wikipedia
   url: https://en.wikipedia.org/wiki/Walking_Distance
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
@@ -26,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

@@ -11,7 +11,24 @@ directors:
 - William F. Claxton
 cast:
 - Kenneth Haigh
+- Simon Scott
+- Alexander Scourby
 - Robert Warwick
+- Harry Raybould
+- Jerry Catron
+- Paul Baxley
+- Jack Perkins
+- Frank Gifford Tallman
+cast_roles:
+  Kenneth Haigh: Terry Decker
+  Simon Scott: Major Wilson
+  Alexander Scourby: General Harper
+  Robert Warwick: Mackaye
+  Harry Raybould: Corporal
+  Jerry Catron: Guard
+  Paul Baxley: Jeep driver
+  Jack Perkins: Truck driver
+  Frank Gifford Tallman: Stunt pilot
 narrator: Rod Serling
 synopsis: A British World War I pilot flies into a strange white cloud over France in 1917 and lands at a modern
   American air base decades later. Confused officers question him while he wrestles with what he left behind.
@@ -32,5 +49,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

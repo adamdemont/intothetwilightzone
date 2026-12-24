@@ -5,23 +5,45 @@ born_place: "New York City, New York"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Sandy Kenyon appeared in three original-series episodes: "The Odyssey of Flight 33" (1961), about an airliner
-  lost in time; Serling's "The Shelter" (1961), about neighbors who turn on each other during an air-raid alert;
-  and "Valley of the Shadow" (1963). A versatile character actor, he worked steadily in television from the 1950s
-  to the 1990s.
 relevance: core
 ids:
   wikidata: Q2763760
   imdb: nm0449017
+bio: >-
+  Sandy Kenyon was in three original-series episodes: "The Odyssey of Flight 33" (1961), as the navigator,
+  Hatch; "The Shelter" (1961), as Frank Henderson, one of the neighbors who break down the door; and "Valley
+  of the Shadow" (1963), as the attendant. Born Sanford Klein in New York City, he was an Army Air Forces
+  pilot in the Second World War. He played Des Smith in Crunch and Des (1956), had a regular part in the
+  Civil War series The Americans (1961) and was Shep Baggott in The Travels of Jaimie McPheeters (1963 to
+  1964). On film he was General Wainwright in MacArthur (1977), and he was the voice of Jon Arbuckle in the
+  first Garfield special, Here Comes Garfield (1982).
+timeline:
+- date: "1922-08-05"
+  text: "Born in New York City"
+- date: "1956"
+  text: "Crunch and Des, as Des Smith"
+- date: "1961-02-24"
+  text: "\"The Odyssey of Flight 33\" airs"
+- date: "1961-09-29"
+  text: "\"The Shelter\" airs"
+- date: "1963-01-17"
+  text: "\"Valley of the Shadow\" airs"
+- date: "1977"
+  text: "MacArthur, as General Wainwright"
+- date: "1982"
+  text: "Voices Jon Arbuckle in Here Comes Garfield"
+- date: "2010-02-20"
+  text: "Dies in Los Angeles"
 sources:
 - title: Sandy Kenyon - Wikipedia
   url: https://en.wikipedia.org/wiki/Sandy_Kenyon
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Sandy Kenyon"
   url: https://www.wikidata.org/wiki/Q2763760
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

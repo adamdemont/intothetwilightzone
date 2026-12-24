@@ -5,18 +5,37 @@ born: '1924-08-21'
 died: '1996-05-03'
 born_place: "Cleveland, Ohio"
 died_place: "New York City, New York"
-bio: >-
-  Jack Weston played Charlie Farnsworth, the jittery neighbor who fires the first fatal shot, in "The Monsters Are
-  Due on Maple Street" (1960), and Julius Moomer, the hack writer who conjures William Shakespeare to write a TV
-  script, in "The Bard" (1963). His film work included Wait Until Dark, The Thomas Crown Affair and The Ritz, and
-  he earned a Tony nomination for Neil Simon's The Floating Light Bulb.
 relevance: core
 ids:
   wikidata: Q957754
   imdb: nm0922967
+bio: >-
+  Jack Weston was Charlie Farnsworth, the jittery neighbor who fires the fatal shot in "The Monsters Are Due
+  on Maple Street" (1960), and Julius Moomer, the hopeless writer who conjures up William Shakespeare, in
+  the hour-long comedy "The Bard" (1963). Born Morris Weinstein in Cleveland, he trained at the Cleveland
+  Play House and joined the American Theatre Wing in New York. He was the con man Carlino in Wait Until Dark
+  (1967) and Erwin Weaver in The Thomas Crown Affair (1968), and The Ritz (1976) brought him a Golden Globe
+  nomination. In 1981 he was nominated for a Tony for Woody Allen's play The Floating Light Bulb and starred
+  in the film The Four Seasons.
+timeline:
+- date: "1924-08-21"
+  text: "Born in Cleveland, Ohio"
+- date: "1960-03-04"
+  text: "\"The Monsters Are Due on Maple Street\" airs"
+- date: "1963-05-23"
+  text: "\"The Bard\" airs"
+- date: "1967"
+  text: "Wait Until Dark, as Carlino"
+- date: "1976"
+  text: "The Ritz; a Golden Globe nomination follows"
+- date: "1981"
+  text: "Tony nomination for The Floating Light Bulb"
+- date: "1996-05-03"
+  text: "Dies in New York City"
 sources:
 - title: Jack Weston - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Weston
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Jack Weston"
@@ -24,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

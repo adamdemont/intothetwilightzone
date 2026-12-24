@@ -13,8 +13,27 @@ cast:
 - David Wayne
 - Thomas Gomez
 - Virginia Christine
+- Raymond Bailey
+- Dick Wilson
 - Joe Flynn
+- George Baxter
+- Wendell Holmes
+- Nesdon Booth
+- Allan Lurie
+- Paul E. Burns
 - Robert McCord
+cast_roles:
+  David Wayne: Walter Bedeker
+  Thomas Gomez: Cadwallader
+  Virginia Christine: Ethel Bedeker
+  Raymond Bailey: Doctor
+  Dick Wilson: Adjuster
+  Joe Flynn: Second adjuster
+  George Baxter: Judge
+  Wendell Holmes: Cooper
+  Nesdon Booth: Guard
+  Allan Lurie: Subway guard
+  Paul E. Burns: Janitor
 narrator: Rod Serling
 synopsis: Walter Bedeker, a hypochondriac terrified of death, accepts a visitor's offer of immortality in exchange
   for his soul, with an escape clause attached. Freed from fear, he soon finds that endless life grows dull.
@@ -34,5 +53,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

@@ -11,8 +11,16 @@ directors:
 - John Brahm
 cast:
 - Edward Andrews
-- Helen Westcott
 - Kevin Hagen
+- Helen Westcott
+- John Hanek
+- Totty Ames
+cast_roles:
+  Edward Andrews: Oliver Pope
+  Kevin Hagen: Pete Radcliff
+  Helen Westcott: Lillian Pope
+  John Hanek: Policeman
+  Totty Ames: Woman
 narrator: Rod Serling
 synopsis: Office manager Oliver Pope strikes a boy on a bicycle and flees the scene, then lets another man take the blame.
   His own car, however, begins behaving as though it has a conscience of its own.
@@ -33,7 +41,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

@@ -4,17 +4,37 @@ roles:
 - producer
 born: '1949-02-28'
 born_place: "Los Angeles, California"
-bio: >-
-  Stephen Talbot appeared as a boy in two original Twilight Zone episodes, "Static" (1961) and "The Fugitive" (1962).
-  He was best known as a child actor for playing Gilbert Bates, Beaver's friend, on Leave It to Beaver. As an adult
-  he became a journalist and documentary producer, making many films for PBS series including Frontline.
 relevance: core
 ids:
   wikidata: Q7610649
   imdb: nm0847972
+bio: >-
+  Stephen Talbot was a child actor when he appeared in two original-series episodes: "Static" (1961), as the
+  boy, and "The Fugitive" (1962), as Howie, one of the children who play with a kindly old shape-changer. He
+  was Gilbert Bates, Beaver's friend, on Leave It to Beaver (1959 to 1963). After graduating from Wesleyan
+  University in 1970 he became a journalist and documentary maker. He reported and co-produced Broken Arrow
+  (1980) for public television, wrote and produced The Case of Dashiell Hammett (1982), and was series
+  editor of Frontline World from 2002 to 2008. He directed The Movement and the "Madman" (2023) for American
+  Experience. His work has won two national news and documentary Emmys and three Peabody Awards.
+timeline:
+- date: "1959"
+  text: "Leave It to Beaver, as Gilbert Bates (to 1963)"
+- date: "1961-03-10"
+  text: "\"Static\" airs"
+- date: "1962-03-09"
+  text: "\"The Fugitive\" airs"
+- date: "1970"
+  text: "Graduates from Wesleyan University"
+- date: "1982"
+  text: "The Case of Dashiell Hammett"
+- date: "2002"
+  text: "Series editor of Frontline World (to 2008)"
+- date: "2023"
+  text: "The Movement and the \"Madman\""
 sources:
 - title: Stephen Talbot - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_Talbot
+  note: "Career facts only (living person). Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Stephen Talbot"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/producers

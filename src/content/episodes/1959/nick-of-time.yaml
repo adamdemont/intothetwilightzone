@@ -12,8 +12,17 @@ directors:
 cast:
 - William Shatner
 - Patricia Breslin
+- Guy Wilkerson
 - Stafford Repp
 - Walter Reed
+- Dee Carroll
+cast_roles:
+  William Shatner: Don Carter
+  Patricia Breslin: Pat Carter
+  Guy Wilkerson: Counterman
+  Stafford Repp: Mechanic
+  Walter Reed: Man in the couple
+  Dee Carroll: Woman in the couple
 narrator: Rod Serling
 synopsis: Newlyweds stranded in a small Ohio town while their car is repaired pass the time at a diner. The husband grows
   fixated on a tabletop fortune-telling machine whose answers seem to match his life a little too well.
@@ -34,9 +43,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_2)
 - title: 'CTVA: The Twilight Zone Season 2 (1960-61)'
   url: https://ctva.biz/US/Anthology/TwilightZone_02_(1960-61).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

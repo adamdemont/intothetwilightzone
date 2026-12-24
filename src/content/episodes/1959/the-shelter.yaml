@@ -11,8 +11,26 @@ directors:
 - Lamont Johnson
 cast:
 - Larry Gates
+- Peggy Stewart
 - Jack Albertson
+- Joseph Bernard
 - Sandy Kenyon
+- Michael Burns
+- Mary Gregory
+- John McLiam
+- Jo Helton
+- Moria Turner
+cast_roles:
+  Larry Gates: Dr. Stockton
+  Peggy Stewart: Grace Stockton
+  Jack Albertson: Jerry Harlowe
+  Joseph Bernard: Marty Weiss
+  Sandy Kenyon: Frank Henderson
+  Michael Burns: Paul Stockton
+  Mary Gregory: Mrs. Henderson
+  John McLiam: Neighbor
+  Jo Helton: Mrs. Harlowe
+  Moria Turner: Mrs. Weiss
 narrator: Rod Serling
 synopsis: During a friendly suburban birthday party, a radio bulletin warns of incoming missiles. Only the local
   doctor has built a fallout shelter, and as panic spreads his longtime neighbors begin pounding on its door, their
@@ -34,5 +52,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

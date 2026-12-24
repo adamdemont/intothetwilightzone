@@ -13,6 +13,10 @@ cast:
 - Gladys Cooper
 - Robert Redford
 - R.G. Armstrong
+cast_roles:
+  Gladys Cooper: Wanda Dunn
+  Robert Redford: Harold Beldon
+  R.G. Armstrong: Contractor
 narrator: Rod Serling
 synopsis: An elderly woman has barricaded herself for years in a basement apartment, convinced that Death will take her
   at the first touch of a stranger. When a wounded young policeman collapses outside her door, she must decide whether
@@ -34,7 +38,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

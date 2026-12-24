@@ -14,8 +14,24 @@ directors:
 - John Rich
 cast:
 - Richard Erdman
-- Herbie Faye
 - Leon Belasco
+- Roy Roberts
+- Herbie Faye
+- Doris Singleton
+- Ray Kellogg
+- Sam Balter
+- Dick Wessel
+- Ken Drake
+cast_roles:
+  Richard Erdman: Patrick McNulty
+  Leon Belasco: Potts
+  Roy Roberts: Mr. Cooper
+  Herbie Faye: Joe Palucci
+  Doris Singleton: Secretary
+  Ray Kellogg: Attendant
+  Sam Balter: Announcer
+  Dick Wessel: Charlie
+  Ken Drake: Man
 narrator: Rod Serling
 synopsis: Patrick McNulty, a tiresome blowhard fired for pestering his boss with suggestions, is given a stopwatch
   by a stranger at a bar. He soon learns it can freeze the world around him, and he begins planning how to profit
@@ -36,5 +52,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

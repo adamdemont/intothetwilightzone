@@ -15,9 +15,21 @@ directors:
 cast:
 - Albert Salmi
 - Russell Johnson
-- George Mitchell
+- Than Wyenn
 - Jon Lormer
+- Fay Roope
+- George Mitchell
 - Richard Karlan
+- Joe Haworth
+cast_roles:
+  Albert Salmi: Joe Caswell
+  Russell Johnson: Professor Manion
+  Than Wyenn: Johnson
+  Jon Lormer: Reverend
+  Fay Roope: Judge
+  George Mitchell: Old man
+  Richard Karlan: Bartender
+  Joe Haworth: Cowboy
 narrator: Rod Serling
 synopsis: In 1880, cowboy killer Joe Caswell is seconds from being hanged when he vanishes from the noose. He reappears
   in a 20th-century scientist's laboratory, pulled forward in time by an experimental machine.
@@ -38,7 +50,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

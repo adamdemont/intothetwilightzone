@@ -13,9 +13,13 @@ source_authors:
 directors:
 - Bernard Girard
 cast:
-- Patrick O'Neal
+- "Patrick O'Neal"
 - Ruta Lee
 - Walter Brooke
+cast_roles:
+  "Patrick O'Neal": Harmon Gordon
+  Ruta Lee: Flora Gordon
+  Walter Brooke: Dr. Raymond Gordon
 narrator: Rod Serling
 synopsis: Harmon Gordon, an aging millionaire married to a much younger, contemptuous wife, begs his doctor brother
   to inject him with an experimental youth serum. The treatment works, though not quite as anyone planned.
@@ -36,7 +40,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: A Short Drink from a Certain Fountain - Wikipedia
   url: https://en.wikipedia.org/wiki/A_Short_Drink_from_a_Certain_Fountain
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

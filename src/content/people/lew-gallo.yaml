@@ -6,17 +6,39 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 - producer
-bio: >-
-  Lew Gallo appeared in three original series episodes: "The Hitch-Hiker" (1960), "The Rip Van Winkle Caper" (1961),
-  as one of the gold thieves who sleep for a century, and "On Thursday We Leave for Home" (1963), the hour-long
-  story of a space colony's leader who cannot give up power. He later moved behind the camera as a television producer.
 relevance: core
 ids:
   wikidata: Q6535982
   imdb: nm0303056
+bio: >-
+  Lew Gallo was in three original-series episodes: "The Hitch-Hiker" (1960), "The Rip Van Winkle Caper"
+  (1961), as Brooks, one of the gold thieves who sleep for a century, and "On Thursday We Leave for Home"
+  (1963), as Lieutenant Engle, one of the crew who come to take a stranded colony home. Born Lewis D. Gallo
+  in Mount Kisco, New York, he served as an Army infantryman in the Korean War, and played soldiers often.
+  His films include Pork Chop Hill (1959), Ocean's 11 (1960), PT 109 (1963) and Soldier in the Rain (1963),
+  and he was Major Joseph Cobb on Twelve O'Clock High. He died in Los Angeles in 2000, the day before his
+  72nd birthday.
+timeline:
+- date: "1928-06-12"
+  text: "Born in Mount Kisco, New York"
+- date: "1959"
+  text: "Pork Chop Hill"
+- date: "1960"
+  text: "Ocean's 11"
+- date: "1960-01-22"
+  text: "\"The Hitch-Hiker\" airs"
+- date: "1961-04-21"
+  text: "\"The Rip Van Winkle Caper\" airs"
+- date: "1963"
+  text: "PT 109 and Soldier in the Rain"
+- date: "1963-05-02"
+  text: "\"On Thursday We Leave for Home\" airs"
+- date: "2000-06-11"
+  text: "Dies in Los Angeles"
 sources:
 - title: Lew Gallo - Wikipedia
   url: https://en.wikipedia.org/wiki/Lew_Gallo
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Lew Gallo"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

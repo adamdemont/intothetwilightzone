@@ -12,7 +12,17 @@ directors:
 cast:
 - Robert Lansing
 - Mariette Hartley
+- George Macready
 - Edward Binns
+- Donald Spruance
+- William Swan
+cast_roles:
+  Robert Lansing: Douglas Stansfield
+  Mariette Hartley: Sandra Horn
+  George Macready: Dr. Bixler
+  Edward Binns: General Walters
+  Donald Spruance: Technician
+  William Swan: Technician
 narrator: Rod Serling
 synopsis: Astronaut Douglas Stansfield is chosen for a forty-year voyage to a distant star, kept in suspended animation
   so he will not age. Days before launch he falls in love, and the long separation weighs on them both.
@@ -33,5 +43,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

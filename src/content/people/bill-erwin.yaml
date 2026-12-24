@@ -6,24 +6,47 @@ died_place: "Studio City, California"
 roles:
 - actor
 - voice actor
-bio: >-
-  Bill Erwin appeared in three original-series episodes: "Walking Distance," "Mr. Denton on Doomsday" and "Will
-  the Real Martian Please Stand Up?" Decades later he voiced a role in the radio drama version of "Ninety Years
-  without Slumbering." A character actor for more than sixty years, he earned an Emmy nomination for playing the
-  cranky retiree Sid Fields on Seinfeld and was also in Somewhere in Time and Home Alone.
 relevance: core
 ids:
   wikidata: Q183101
   imdb: nm0259984
+bio: >-
+  Bill Erwin was in four original-series episodes: "Mr. Denton on Doomsday" (1959), "Walking Distance"
+  (1959), "Will the Real Martian Please Stand Up?" (1961), as the bus passenger Peter Kramer, and,
+  uncredited, "Mute" (1963). Decades later he took a role in the radio drama of "Ninety Years without
+  Slumbering". Born William Lindsey Erwin in Honey Grove, Texas, he earned a journalism degree at the
+  University of Texas at Austin, served as a captain in the Army Air Forces in the Second World War and took
+  a master's degree in theater arts at the Pasadena Playhouse. Later parts include the bellman Arthur Biehl
+  in Somewhere in Time (1980) and Dr. Quaice in Star Trek: The Next Generation (1990). His cranky Sid Fields
+  on Seinfeld (1993) brought an Emmy nomination.
+timeline:
+- date: "1914-12-02"
+  text: "Born in Honey Grove, Texas"
+- date: "1959-10-16"
+  text: "\"Mr. Denton on Doomsday\" airs"
+- date: "1959-10-30"
+  text: "\"Walking Distance\" airs"
+- date: "1961-05-26"
+  text: "\"Will the Real Martian Please Stand Up?\" airs"
+- date: "1963-01-31"
+  text: "\"Mute\" airs, with Erwin uncredited"
+- date: "1980"
+  text: "Somewhere in Time, as Arthur Biehl"
+- date: "1993"
+  text: "Seinfeld, as Sid Fields; an Emmy nomination follows"
+- date: "2010-12-29"
+  text: "Dies in Studio City, California"
 sources:
 - title: Bill Erwin - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Erwin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bill Erwin"
   url: https://www.wikidata.org/wiki/Q183101
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

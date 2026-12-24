@@ -16,9 +16,21 @@ directors:
 cast:
 - Ed Wynn
 - Carolyn Kearney
-- Dick Wilson
-- Chuck Hicks
 - James T. Callahan
+- Carol Byron
+- Dick Wilson
+- John Pickard
+- William Sargent
+- Chuck Hicks
+cast_roles:
+  Ed Wynn: Sam Forstmann
+  Carolyn Kearney: Marnie Kirk
+  James T. Callahan: Doug Kirk
+  Carol Byron: Carol Chase
+  Dick Wilson: Mover
+  John Pickard: Policeman
+  William Sargent: Dr. Mel Avery
+  Chuck Hicks: Mover
 narrator: Rod Serling
 synopsis: Elderly Sam Forstmann is convinced that he will die if his beloved grandfather clock ever stops. When his worried
   granddaughter and her husband decide the clock must go, Sam's fixation turns into a battle with time itself.
@@ -49,9 +61,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: Ninety Years Without Slumbering - Wikipedia
   url: https://en.wikipedia.org/wiki/Ninety_Years_Without_Slumbering
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

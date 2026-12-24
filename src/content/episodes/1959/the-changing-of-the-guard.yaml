@@ -12,7 +12,33 @@ directors:
 cast:
 - Donald Pleasence
 - Liam Sullivan
+- Philippa Bevans
+- Tom Lowell
+- Russell Horton
 - Buddy Joe Hooker
+- Robert Biheller
+- "Kevin O'Neal"
+- Jimmy Baird
+- Kevin Jones
+- Darryl Richard
+- James Browning
+- Pat Close
+- Dennis Kerlee
+cast_roles:
+  Donald Pleasence: Ellis Fowler
+  Liam Sullivan: Headmaster
+  Philippa Bevans: Mrs. Landers
+  Tom Lowell: Student
+  Russell Horton: Student
+  Buddy Joe Hooker: Student
+  Robert Biheller: Graham
+  "Kevin O'Neal": Butler
+  Jimmy Baird: Student
+  Kevin Jones: Student
+  Darryl Richard: Student
+  James Browning: Student
+  Pat Close: Student
+  Dennis Kerlee: Student
 narrator: Rod Serling
 synopsis: An elderly teacher at a New England boys' school is told just before Christmas that he is being retired.
   Convinced his decades of teaching meant nothing, he walks out into the snowy night in despair.
@@ -33,5 +59,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

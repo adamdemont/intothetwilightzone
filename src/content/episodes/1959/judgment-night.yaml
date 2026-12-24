@@ -11,9 +11,31 @@ directors:
 - John Brahm
 cast:
 - Nehemiah Persoff
+- Ben Wright
 - Patrick Macnee
-- Robert McCord
 - James Franciscus
+- Hugh Sanders
+- Deirdre Owen
+- Leslie Bradley
+- Kendrick Huxham
+- Richard Peel
+- Donald Journeaux
+- Debbie Joyce
+- Barry Bernard
+- Robert McCord
+cast_roles:
+  Nehemiah Persoff: Carl Lanser
+  Ben Wright: Captain Wilbur
+  Patrick Macnee: First officer
+  James Franciscus: Lieutenant Mueller
+  Hugh Sanders: Potter
+  Deirdre Owen: Barbara
+  Leslie Bradley: Major Devereaux
+  Kendrick Huxham: Bartender
+  Richard Peel: Steward
+  Donald Journeaux: Second steward
+  Debbie Joyce: Girl
+  Barry Bernard: Engineer
 narrator: Rod Serling
 synopsis: In 1942 a German-born passenger aboard a British freighter crossing the Atlantic cannot remember how he
   got there. He is gripped by a sense that the ship is in danger and that he knows exactly when it will strike.
@@ -34,7 +56,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 music:
   score: stock

@@ -11,12 +11,30 @@ directors:
 - Walter Grauman
 cast:
 - Robert Duvall
-- Pert Kelton
-- William Windom
-- Lennie Weinrib
-- Barney Phillips
-- Barbara Barrie
 - Claire Griswold
+- Barbara Barrie
+- William Windom
+- Pert Kelton
+- Lennie Weinrib
+- John McLiam
+- Nina Roman
+- Barney Phillips
+- Richard Angarola
+- Joan Chambers
+- Chet Stratton
+cast_roles:
+  Robert Duvall: Charley Parkes
+  Claire Griswold: Alice, the doll
+  Barbara Barrie: Myra Russell
+  William Windom: Dr. Wallman
+  Pert Kelton: Mrs. Parkes
+  Lennie Weinrib: Buddy Russell
+  John McLiam: Guard
+  Nina Roman: Maid
+  Barney Phillips: Mr. Diemel
+  Richard Angarola: Suitor
+  Joan Chambers: Harriet
+  Chet Stratton: Guide
 narrator: Rod Serling
 synopsis: Charley Parkes, a shy misfit who lives with his mother, wanders into a museum and becomes captivated by
   a dollhouse. He insists that the tiny woman inside it is alive, and his family begins to fear for his sanity.
@@ -37,9 +55,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_4)
 - title: 'CTVA: The Twilight Zone Season 4 (1962-63)'
   url: https://ctva.biz/US/Anthology/TwilightZone_04_(1962-63).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 trivia:
 - text: After its single broadcast in February 1963, "The Miniature" was the subject of a suit by writer Clyde Ware,

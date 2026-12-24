@@ -12,10 +12,19 @@ directors:
 cast:
 - Robert Keith
 - Milton Selzer
-- Bill Walker
-- Alan Sues
 - Brooke Hayward
 - Virginia Gregg
+- Alan Sues
+- Willis Bouchey
+- Bill Walker
+cast_roles:
+  Robert Keith: Jason Foster
+  Milton Selzer: Wilfred Harper
+  Brooke Hayward: Paula Harper
+  Virginia Gregg: Emily Harper
+  Alan Sues: Wilfred Harper Jr.
+  Willis Bouchey: Dr. Samuel Thorne
+  Bill Walker: Butler
 narrator: Rod Serling
 synopsis: On Mardi Gras night, dying millionaire Jason Foster gathers his greedy daughter's family and insists that
   they wear grotesque masks he has chosen until midnight, as a condition of inheriting his fortune.
@@ -41,5 +50,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

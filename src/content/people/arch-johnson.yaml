@@ -2,26 +2,48 @@ name: Arch Johnson
 born: '1922-03-14'
 died: '1997-10-09'
 born_place: "Minneapolis, Minnesota"
-died_place: "Snow Hill, Maryland"
 roles:
 - actor
-bio: >-
-  Arch Johnson played the real Jesse James, who shows up to put a cowardly TV-western star in his place, in Serling's
-  comedy "Showdown with Rance McGrew." A burly character actor, he created the role of Lieutenant Schrank in the
-  original Broadway production of West Side Story. On screen he appeared in Somebody Up There Likes Me and G.I.
-  Blues, and he was a regular on the sitcom Camp Runamuck.
+died_place: "Berlin, Maryland"
 relevance: core
 ids:
   wikidata: Q4785309
   imdb: nm0424516
+bio: >-
+  Arch Johnson was Roscoe Bragg in "Static" (1961) and the real Jesse James, who comes back to put a
+  cowardly television cowboy in his place, in Serling's comedy "Showdown with Rance McGrew" (1962). Born in
+  Minneapolis, he served in the Marine Corps in the Pacific in the Second World War and studied at the
+  Neighborhood Playhouse in New York. He was in the original Broadway production of West Side Story (1957)
+  and was the only member of that cast to return for the 1980 revival. On television he was a regular on The
+  Asphalt Jungle (1961) and Camp Runamuck (1965 to 1966). His films include The Sting (1973) and The Buddy
+  Holly Story (1978), as Holly's father.
+timeline:
+- date: "1922-03-14"
+  text: "Born in Minneapolis, Minnesota"
+- date: "1957"
+  text: "West Side Story on Broadway"
+- date: "1961-03-10"
+  text: "\"Static\" airs"
+- date: "1962-02-02"
+  text: "\"Showdown with Rance McGrew\" airs"
+- date: "1965"
+  text: "Camp Runamuck, as Commander Wivenhoe (to 1966)"
+- date: "1973"
+  text: "The Sting"
+- date: "1980"
+  text: "Returns to West Side Story on Broadway"
+- date: "1997-10-09"
+  text: "Dies in Berlin, Maryland"
 sources:
 - title: Arch Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/Arch_Johnson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Arch Johnson"
   url: https://www.wikidata.org/wiki/Q4785309
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

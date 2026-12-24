@@ -13,6 +13,8 @@
 // 6. Every hosted picture (data/images/images.yaml) has its file, alt text, a maker, an accepted license and a
 //    source page, and points at records that exist (people and organizations may be derived from credits).
 // 7. Every correction (data/corrections.yaml) is complete, dated, unique and points at a record that exists.
+// 8. A biography or description has no word split after its hyphen ("science- fiction"), which a wrapped line causes.
+// 9. Every part in an episode's cast_roles belongs to someone in its cast.
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -48,6 +50,9 @@ for (const [key, d] of records) {
   if (col !== 'connections' && col !== 'series' && !(d.sources?.length) && !d.duplicate_of) {
     findings.push(`${key}: no sources`);
   }
+  const split = ['people', 'characters'].includes(col) && `${d.bio ?? ''} ${d.description ?? ''}`.match(/\S*[A-Za-z]- (?!and\b|or\b|to\b)[A-Za-z]\S*/);
+  if (split) findings.push(`${key}: word split after its hyphen: "${split[0]}"`);
+  if (col === 'episodes') for (const n of Object.keys(d.cast_roles ?? {})) if (!d.cast?.includes(n)) findings.push(`${key}: cast_roles names ${n}, who is not in the cast`);
 }
 
 const seen = new Map();

@@ -5,24 +5,47 @@ born_place: "Canton, Ohio"
 died_place: "Burbank, California"
 roles:
 - actor
-bio: >-
-  Jon Lormer appeared in three original-series episodes: "Execution," in which a condemned outlaw is snatched forward
-  in time, "The Last Rites of Jeff Myrtlebank" and Charles Beaumont's backwoods witch tale "Jess- Belle." A gaunt
-  character actor often cast as old men, preachers and doctors, he was a regular presence on Perry Mason as an autopsy
-  surgeon and appeared in the Star Trek pilot "The Cage." He also played the elderly man in Creepshow's "Father's
-  Day" segment.
 relevance: core
 ids:
   wikidata: Q6271158
   imdb: nm0521070
+bio: >-
+  Jon Lormer was in four original-series episodes: "Execution" (1960), "Dust" (1961), "The Last Rites of
+  Jeff Myrtlebank" (1962), as Strauss, and Earl Hamner's "Jess-Belle" (1963), as the minister. Born in
+  Canton, Ohio, he was often cast as doctors, judges and clergymen. He was the postman Silas Huff on Lassie
+  (1953 to 1954), a medical examiner in 12 episodes of Perry Mason (1959 to 1963) and Judge Chester on
+  Peyton Place (1966 to 1968). On Star Trek he played three parts, starting with Dr. Theodore Haskins in the
+  first pilot, "The Cage". Horror fans know him as Nathan Grantham, the father who comes back for his cake,
+  in Creepshow (1982).
+timeline:
+- date: "1906-05-07"
+  text: "Born in Canton, Ohio"
+- date: "1953"
+  text: "Lassie, as the postman Silas Huff"
+- date: "1959"
+  text: "Perry Mason, as a medical examiner (to 1963)"
+- date: "1960-04-01"
+  text: "\"Execution\" airs"
+- date: "1961-01-06"
+  text: "\"Dust\" airs"
+- date: "1962-02-23"
+  text: "\"The Last Rites of Jeff Myrtlebank\" airs"
+- date: "1963-02-14"
+  text: "\"Jess-Belle\" airs"
+- date: "1982"
+  text: "Creepshow"
+- date: "1986-03-19"
+  text: "Dies in Burbank, California"
 sources:
 - title: Jon Lormer - Wikipedia
   url: https://en.wikipedia.org/wiki/Jon_Lormer
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Jon Lormer"
   url: https://www.wikidata.org/wiki/Q6271158
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1906-05-03 to 1906-05-07: Wikidata and the Wikipedia article (revision 1382961648) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

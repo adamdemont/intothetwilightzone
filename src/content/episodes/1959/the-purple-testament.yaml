@@ -12,11 +12,27 @@ directors:
 cast:
 - William Reynolds
 - Dick York
-- William Phipps
 - Barney Phillips
+- Warren Oates
+- Michael Vandever
+- William Phipps
+- Paul Mazursky
 - Ron Masak
+- S. John Launer
+- Marc Cavell
 - Robert McCord
 - Gordon Mitchell
+cast_roles:
+  William Reynolds: Lieutenant Fitzgerald
+  Dick York: Captain Riker
+  Barney Phillips: Captain Gunther
+  Warren Oates: Driver
+  Michael Vandever: Smitty
+  William Phipps: Sergeant
+  Paul Mazursky: Orderly
+  Ron Masak: Harmonica player
+  S. John Launer: Colonel
+  Marc Cavell: Freeman
 narrator: Rod Serling
 synopsis: In the Philippines during World War II, infantry lieutenant William Fitzgerald discovers he can see a strange
   light on the faces of men who are about to die. The gift becomes an unbearable burden.
@@ -36,10 +52,11 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: 'Wikipedia: William Reynolds (actor)'
   url: https://en.wikipedia.org/wiki/William_Reynolds_(actor)
   note: Names him as the episode's star (Lt. Fitzgerald). Read 2026-12-12.
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

@@ -15,8 +15,23 @@ directors:
 cast:
 - Inger Stevens
 - Adam Williams
-- Lew Gallo
 - Leonard Strong
+- Lew Gallo
+- George Mitchell
+- Dwight Townsend
+- Russ Bender
+- Eleanor Audley
+- Mitzi McCall
+cast_roles:
+  Inger Stevens: Nan Adams
+  Adam Williams: Sailor
+  Leonard Strong: The hitch-hiker
+  Lew Gallo: Mechanic
+  George Mitchell: Gas station man
+  Dwight Townsend: Flag man
+  Russ Bender: Counterman
+  Eleanor Audley: Mrs. Whitney
+  Mitzi McCall: Waitress
 narrator: Rod Serling
 synopsis: Nan Adams is driving cross-country alone when she spots a drab man thumbing for a ride beside the highway.
   Mile after mile, state after state, the same figure keeps appearing ahead of her.
@@ -36,7 +51,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 music:
   score: stock

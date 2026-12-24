@@ -7,18 +7,38 @@ born: '1916-04-26'
 died: '1989-07-04'
 born_place: "Menomonee Falls, Wisconsin"
 died_place: "Los Angeles, California"
-bio: >-
-  Vic Perrin appeared in "People Are Alike All Over" (1960), in which an astronaut finds the Martians have built
-  him a zoo cage, and in "Ring-a-Ding Girl" (1963). He is best known as the Control Voice that opened every episode
-  of The Outer Limits ("There is nothing wrong with your television set"), and did extensive radio, cartoon and
-  dubbing work, including the voice of Nomad on Star Trek.
 relevance: core
 ids:
   wikidata: Q3556847
   imdb: nm0674775
+bio: >-
+  Vic Perrin was one of the Martians in "People Are Alike All Over" (1960), where an astronaut finds that he
+  is an exhibit, and the trooper Jim in "Ring-a-Ding Girl" (1963). His voice is better known than his face:
+  he was the Control Voice that took over the viewer's television in 49 episodes of The Outer Limits (1963
+  to 1965). Born Victor Herbert Perrin in Menomonee Falls, Wisconsin, he graduated from the University of
+  Wisconsin and was an NBC staff announcer by 1941. He narrated Sergeant Preston of the Yukon, voiced Dr.
+  Zin on Jonny Quest, and in 1967 was Metron and the voice of Nomad on Star Trek.
+timeline:
+- date: "1916-04-26"
+  text: "Born in Menomonee Falls, Wisconsin"
+- date: "1941"
+  text: "Staff announcer at NBC"
+- date: "1960-03-25"
+  text: "\"People Are Alike All Over\" airs"
+- date: "1963"
+  text: "The Outer Limits, as the Control Voice (to 1965)"
+- date: "1963-12-27"
+  text: "\"Ring-a-Ding Girl\" airs"
+- date: "1964"
+  text: "Jonny Quest, as the voice of Dr. Zin"
+- date: "1967"
+  text: "Star Trek, in three parts"
+- date: "1989-07-04"
+  text: "Dies in Los Angeles"
 sources:
 - title: Vic Perrin - Wikipedia
   url: https://en.wikipedia.org/wiki/Vic_Perrin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Vic Perrin"
@@ -26,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

@@ -11,9 +11,23 @@ directors:
 - Ted Post
 cast:
 - Howard Duff
-- David White
+- Frank Maxwell
 - Eileen Ryan
+- David White
+- Gail Kobe
+- Peter Walker
+- William Idelson
+- Susan Dorn
 - Robert McCord
+cast_roles:
+  Howard Duff: Arthur Curtis
+  Frank Maxwell: Marty
+  Eileen Ryan: Nora Raigan
+  David White: Brinkley
+  Gail Kobe: Sally
+  Peter Walker: Endicott
+  William Idelson: Kelly
+  Susan Dorn: Marian Curtis
 narrator: Rod Serling
 synopsis: Businessman Arthur Curtis picks up his office phone and finds the line dead. A voice shouts "Cut!" and he discovers
   he is standing on a film set, where everyone insists he is an actor named Gerald Raigan.
@@ -33,7 +47,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

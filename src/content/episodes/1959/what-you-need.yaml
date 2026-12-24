@@ -14,10 +14,27 @@ source_authors:
 directors:
 - Alvin Ganzer
 cast:
-- Ernest Truex
 - Steve Cochran
+- Ernest Truex
 - Arlene Martel
+- Read Morgan
 - William Edmonson
+- Judy Ellis
+- Fred Kruger
+- Norman Sturgis
+- Frank Allocca
+- Mark Sunday
+cast_roles:
+  Steve Cochran: Fred Renard
+  Ernest Truex: Pedott
+  Arlene Martel: Woman in the bar
+  Read Morgan: Lefty
+  William Edmonson: Bartender
+  Judy Ellis: Woman
+  Fred Kruger: Man
+  Norman Sturgis: Clerk
+  Frank Allocca: Waiter
+  Mark Sunday: Photographer
 narrator: Rod Serling
 synopsis: A gentle street peddler named Pedott seems to know exactly what each customer will need before they do. A down-and-out
   hustler named Fred Renard notices the old man's gift and decides to exploit it.
@@ -37,9 +54,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: Wikipedia - What You Need (The Twilight Zone)
   url: https://en.wikipedia.org/wiki/What_You_Need_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: video

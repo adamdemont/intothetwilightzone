@@ -11,9 +11,26 @@ directors:
 - Robert Parrish
 cast:
 - James Daly
-- Jason Wingreen
-- Billy Booth
 - Howard Smith
+- Patricia Donahue
+- Jason Wingreen
+- Mavis Neal
+- James Maloney
+- Billy Booth
+- Butch Hengen
+- Ryan Hayes
+- Max Slaten
+cast_roles:
+  James Daly: Gart Williams
+  Howard Smith: Misrell
+  Patricia Donahue: Jane Williams
+  Jason Wingreen: Conductor
+  Mavis Neal: Helen
+  James Maloney: Second conductor
+  Billy Booth: Boy
+  Butch Hengen: Second boy
+  Ryan Hayes: Trainman
+  Max Slaten: Man
 narrator: Rod Serling
 synopsis: Gart Williams, an exhausted Madison Avenue executive, dozes off on his commuter train and wakes to find it
   pulled into Willoughby, a sunny 1888 village where life moves at a gentle pace.
@@ -33,7 +50,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

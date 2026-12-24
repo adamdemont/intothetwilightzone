@@ -11,10 +11,34 @@ directors:
 - Ronald Winston
 cast:
 - Claude Akins
-- Barry Atwater
 - Jack Weston
-- Jan Handzlik
+- Barry Atwater
 - Burt Metcalfe
+- Jan Handzlik
+- Mary Gregory
+- Anne Barton
+- Lea Waggner
+- Ben Erway
+- Lyn Guild
+- Joan Sudlow
+- Jason Johnson
+- Amzie Strickland
+- Sheldon Allman
+cast_roles:
+  Claude Akins: Steve Brand
+  Jack Weston: Charlie Farnsworth
+  Barry Atwater: Les Goodman
+  Burt Metcalfe: Don Martin
+  Jan Handzlik: Tommy
+  Mary Gregory: "Tommy's mother"
+  Anne Barton: Myra Brand
+  Lea Waggner: Ethel Goodman
+  Ben Erway: Pete Van Horn
+  Lyn Guild: "Charlie's wife"
+  Joan Sudlow: Neighbor
+  Jason Johnson: Neighbor
+  Amzie Strickland: Neighbor
+  Sheldon Allman: Alien
 narrator: Rod Serling
 synopsis: After a flash streaks across the sky, power and cars die on a quiet suburban street. When a boy suggests
   that invaders may be living among them, neighbors begin to eye one another with suspicion.
@@ -35,7 +59,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: Wikipedia - The Monsters Are Due on Maple Street
   url: https://wikipedia.com/wiki/The_Monsters_Are_on_Maple_Street
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

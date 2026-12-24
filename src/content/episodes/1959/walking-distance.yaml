@@ -12,9 +12,29 @@ directors:
 cast:
 - Gig Young
 - Frank Overton
+- Irene Tedrow
+- Michael Montgomery
+- Byron Foulger
+- Joe Corey
+- "Pat O'Malley"
 - Ron Howard
 - Bill Erwin
-- Irene Tedrow
+- Buzz Martin
+- Nan Peterson
+- Sheridan Comerate
+cast_roles:
+  Gig Young: Martin Sloan
+  Frank Overton: "Robert Sloan, Martin's father"
+  Irene Tedrow: "Martin's mother"
+  Michael Montgomery: Young Martin Sloan
+  Byron Foulger: Charlie
+  Joe Corey: Soda jerk
+  "Pat O'Malley": Mr. Wilson
+  Ron Howard: Boy
+  Bill Erwin: Wilcox
+  Buzz Martin: Teenager
+  Nan Peterson: Woman
+  Sheridan Comerate: Attendant
 narrator: Rod Serling
 synopsis: Burned-out advertising executive Martin Sloan stops near his hometown and walks back into it on a whim. He
   finds the town exactly as it was in his boyhood summers, including the people he left behind.
@@ -35,10 +55,11 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: 'Wikipedia: Irene Tedrow'
   url: https://en.wikipedia.org/wiki/Irene_Tedrow
   note: Lists her as Martin Sloan's mother in this episode. Read 2026-12-12.
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

@@ -12,9 +12,23 @@ directors:
 cast:
 - Brian Aherne
 - Pippa Scott
+- Charles S. Carlson
 - Sydney Pollack
-- Dave Willock
 - Larry J. Blake
+- King Calder
+- Dave Willock
+- John Kroger
+- David Thursby
+cast_roles:
+  Brian Aherne: Booth Templeton
+  Pippa Scott: Laura Templeton
+  Charles S. Carlson: Barney Flueger
+  Sydney Pollack: Willis
+  Larry J. Blake: Freddie
+  King Calder: Sid Sperry
+  Dave Willock: Marcel
+  John Kroger: Ed Page
+  David Thursby: Eddie
 narrator: Rod Serling
 synopsis: Booth Templeton, an aging stage actor unhappy in his marriage and his new production, still mourns his first
   wife. Walking onto the theater stage, he suddenly finds himself back in 1927 and given a chance to see her again.
@@ -35,9 +49,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_2)
 - title: 'CTVA: The Twilight Zone Season 2 (1960-61)'
   url: https://ctva.biz/US/Anthology/TwilightZone_02_(1960-61).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

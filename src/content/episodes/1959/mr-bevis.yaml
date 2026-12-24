@@ -12,7 +12,27 @@ directors:
 cast:
 - Orson Bean
 - Henry Jones
+- Charles Lane
+- Horace McMahon
 - William Schallert
+- Florence MacMichael
+- Dorothy Neumann
+- Vito Scotti
+- House Peters Jr.
+- "Colleen O'Sullivan"
+- Timmy Cletro
+cast_roles:
+  Orson Bean: James B. W. Bevis
+  Henry Jones: J. Hardy Hempstead
+  Charles Lane: Mr. Peckinpaugh
+  Horace McMahon: Bartender
+  William Schallert: Policeman
+  Florence MacMichael: Margaret
+  Dorothy Neumann: Landlady
+  Vito Scotti: Peddler
+  House Peters Jr.: Second policeman
+  "Colleen O'Sullivan": Woman
+  Timmy Cletro: Boy
 narrator: Rod Serling
 synopsis: Lovable eccentric James B. W. Bevis loses his job, his car, and his apartment in a single morning. His
   guardian angel offers to straighten out his life, but the improvements come at the cost of who he is.
@@ -33,5 +53,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

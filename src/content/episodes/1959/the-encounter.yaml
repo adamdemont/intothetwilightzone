@@ -12,6 +12,9 @@ directors:
 cast:
 - Neville Brand
 - George Takei
+cast_roles:
+  Neville Brand: Fenton
+  George Takei: Arthur Takamori
 narrator: Rod Serling
 synopsis: World War II veteran Fenton invites a young Japanese-American gardener, Arthur Takamori, up to his attic for
   a beer. A samurai sword Fenton brought home from the war stirs tension and guilt between the two men.
@@ -37,9 +40,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: The Encounter (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Encounter_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

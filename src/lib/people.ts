@@ -5,7 +5,7 @@
 import { getCollection } from 'astro:content';
 import { allPeople, type Credit } from './data';
 
-export interface WorkRow { title: string; url: string; date?: string; detail?: string; roles: string[]; characters: { name: string; url?: string }[] }
+export interface WorkRow { title: string; url: string; date?: string; detail?: string; roles: string[]; characters: { name: string; url?: string }[]; part?: string }
 export interface WorkGroup { key: string; title: string; rows: WorkRow[] }
 
 // Role words, one spelling each: the episode lists say "Cast", a record's own credit list may say "actor".
@@ -65,6 +65,7 @@ export function groupCredits(credits: Credit[], played: { name: string; url: str
     // An episode's segment detail ("Segment: The Little Black Bag") is more specific than the show name: keep it.
     if (c.detail && (!row.detail || c.detail.startsWith('Segment'))) row.detail = c.detail;
     row.date ??= c.date;
+    row.part ??= c.part;
     const { label, character } = parseRole(c.role);
     if (!row.roles.includes(label)) row.roles.push(label);
     if (character && !row.characters.some((x) => x.name === character)) row.characters.push({ name: character });
@@ -79,6 +80,8 @@ export function groupCredits(credits: Credit[], played: { name: string; url: str
     if (plain >= 0) row.characters[plain] = { name: p.name, url: p.url };
     else row.characters.push({ name: p.name, url: p.url });
   }
+  // The episode's cast list names the part where neither a character page nor the person's own credit does.
+  for (const row of byUrl.values()) if (row.part && !row.characters.length) row.characters.push({ name: row.part });
   return [...groups.entries()]
     .sort((a, b) => a[1].order - b[1].order)
     .map(([key, g]) => ({ key, title: g.title, rows: [...g.rows.values()].sort((a, b) => (a.date ?? '9999').localeCompare(b.date ?? '9999') || a.title.localeCompare(b.title)) }));

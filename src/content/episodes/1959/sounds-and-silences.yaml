@@ -12,7 +12,18 @@ directors:
 cast:
 - John McGiver
 - Penny Singleton
+- Michael Fox
+- William Benedict
+- Francis De Sales
+- Renee Aubry
 - Lurene Tuttle
+cast_roles:
+  John McGiver: Roswell G. Flemington
+  Penny Singleton: Mrs. Flemington
+  Michael Fox: Psychiatrist
+  William Benedict: Conklin
+  Francis De Sales: Doctor
+  Renee Aubry: Secretary
 narrator: Rod Serling
 synopsis: Roswell Flemington, a loud, navy-obsessed businessman, fills every room with noise until his long-suffering
   wife finally leaves him. Then ordinary sounds begin to torment him unbearably.
@@ -39,7 +50,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: Sounds and Silences - Wikipedia
   url: https://en.wikipedia.org/wiki/Sounds_and_Silences
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

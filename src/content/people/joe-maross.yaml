@@ -5,18 +5,39 @@ born: '1923-02-07'
 died: '2009-11-07'
 born_place: "Barnesboro, Pennsylvania"
 died_place: "Glendale, California"
-bio: >-
-  Joe Maross played Jerry Riden, the test pilot who helps his friend's family escape their planet before nuclear
-  war, in "Third from the Sun" (1960), and Peter Craig, the gentler of two astronauts who find a miniature civilization,
-  in "The Little People" (1962). A busy television guest actor of the 1950s through the 1980s, he had a regular
-  role on Peyton Place.
 relevance: core
 ids:
   wikidata: Q2305099
   imdb: nm0549557
+bio: >-
+  Joe Maross had a leading part in two original-series episodes. In "Third from the Sun" (1960) he was Jerry
+  Riden, the test pilot who helps two families steal a ship and flee a coming war. In "The Little People"
+  (1962) he was Peter Craig, the astronaut who finds a race small enough to rule. Born in Barnesboro,
+  Pennsylvania, he took a theater degree at Yale in 1947. His films include Run Silent, Run Deep (1958),
+  Elmer Gantry (1960), Sometimes a Great Notion (1971) and Rich and Famous (1981), and he was a guest on
+  Alfred Hitchcock Presents, Perry Mason and Mission: Impossible. He played Captain Mike Benton on Code Red
+  (1981 to 1982).
+timeline:
+- date: "1923-02-07"
+  text: "Born in Barnesboro, Pennsylvania"
+- date: "1947"
+  text: "Graduates from Yale"
+- date: "1958"
+  text: "Run Silent, Run Deep"
+- date: "1960-01-08"
+  text: "\"Third from the Sun\" airs"
+- date: "1962-03-30"
+  text: "\"The Little People\" airs"
+- date: "1971"
+  text: "Sometimes a Great Notion"
+- date: "1981"
+  text: "Code Red, as Captain Benton"
+- date: "2009-11-07"
+  text: "Dies in Glendale, California"
 sources:
 - title: Joe Maross - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Maross
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Joe Maross"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

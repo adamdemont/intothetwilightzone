@@ -76,7 +76,7 @@ const description = rec?.bio
   <div class="person-layout">
     <div class="person-intro">
       {rec?.bio && <p class="lead">{rec.bio}</p>}
-      {!rec?.bio && works > 0 && <p class="lead">{p.name} is credited on {works === 1 ? 'one work' : `${works} works`} connected to The Twilight Zone{span && <>, from {span}</>}. Each is listed below with a link to its page and its sources.</p>}
+      {!rec?.bio && works > 0 && <p class="lead">{p.name} is credited on {works === 1 ? 'one work' : `${works} works`} connected to The Twilight Zone{span && <>, from {span}</>}. {works === 1 ? 'It is' : 'Each is'} listed below with a link to its page and its sources.</p>}
       {p.slug === 'rod-serling' && <p><a href="/rod-serling/">Rod Serling's life and work beyond The Twilight Zone</a></p>}
     </div>
     <aside class="person-glance" aria-labelledby="glance-h">
