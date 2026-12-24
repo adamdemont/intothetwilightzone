@@ -81,6 +81,10 @@ for (const file of htmlFiles) {
   if (rel.startsWith('/pagefind/')) continue;
 
   const title = /<title>([^<]*)<\/title>/.exec(html)?.[1]?.trim();
+  // Dates are written out (integrations/plain-dates.mjs). The words of links to other sites are theirs.
+  const words = html.slice(html.indexOf('<main'), html.lastIndexOf('</main>')).replace(/<(script|style|code|option)\b[\s\S]*?<\/\1>|<a\b[^>]*target="_blank"[\s\S]*?<\/a>/g, ' ').replace(/<[^>]+>/g, '\n');
+  const raw = /(?<![\w/.-])(?:19|20)\d\d-[01]\d-[0-3]\d(?![\w/-])/.exec(words);
+  if (raw) findings.structure.push(`${pageUrl}: computer-style date in the text (${raw[0]})`);
   if (!title) findings.structure.push(`${pageUrl}: no <title>`);
   else titles.set(title, [...(titles.get(title) ?? []), pageUrl]);
   const h1s = (html.match(/<h1[\s>]/g) ?? []).length;

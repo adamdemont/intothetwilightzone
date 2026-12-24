@@ -71,3 +71,15 @@ First pass 2026-12-24: the pages most linked from other pages, counted from the 
 | Documentary editor | Organizations linked from every original episode: networks, labels, streaming services | 320 of 432 said only how often they were named; networks were called home video labels; about 25 appeared twice | Each says what it did, with dates and notes from our own records; doubles merged, old addresses redirected |
 | Plain-language editor | Dates across the site | Two orders, sometimes on one page | Month first everywhere, kept by `check:data`; quoted words and article titles unchanged |
 | Teacher with no budget | Themes, "Mr. Denton on Doomsday" first | Westerns were filed under nostalgia, and anything violent under "War and the bomb" | The Old West is a theme of its own; violence sits with justice |
+
+## R6 Fresh eyes
+
+First pass 2026-12-24, by a different team, on the pages as a visitor meets them.
+
+| Expert | Tried | Found | What we did |
+|---|---|---|---|
+| Lapsed fan aged 70 | Searching the way people remember: "the one with the gremlin", "broken glasses", "Rod Sterling" | Search ranked pages by how often the words appear: a mug came before "To Serve Man", and "Rod Sterling" gave Robert Sterling | Best matches come first in both search boxes: by name, with a slip of spelling, or by story (`public/search-best.js`, `data/fan/remembered-as.yaml`), kept by `check:play` |
+| Teenager on a phone | Play, the episode finder | The site's own games were far down a 14,000-pixel page; ten filters stood before the first episode | Four games one tap from the top of Play; the finder shows three choices and folds the rest |
+| Librarian | An episode page for a student | No way to cite a page | "Cite this page" on every record page, with the date read filled in |
+| Rival fan-site editor | Small print across record pages | "Last verified 2026-12-24" and other computer dates on about 6,300 pages | Every visible date is written out at build (`integrations/plain-dates.mjs`), kept by `check:site` |
+| Studio franchise manager | Footer, copyright page, Collect | The disclaimer, the trademark line, the takedown address and "nothing here is for sale" are where they should be | Nothing to change |

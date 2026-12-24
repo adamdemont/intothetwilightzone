@@ -1,6 +1,6 @@
 // The things to do on the site really work (npm run check:play, against `astro preview`): the marathon ends its chosen
 // episode at midnight and its link reopens the same program; the guessing game scores a right answer and hides the title
-// from its clues; every episode in /echoes/ shows its works.
+// from its clues; every episode in /echoes/ shows its works; search puts the thing itself first.
 const { chromium } = require('playwright');
 const base = process.argv[2] ?? 'http://localhost:4321';
 const fails = [];
@@ -55,6 +55,22 @@ async function guess(browser) {
   await ctx.close();
 }
 
+// Search puts the thing itself first, by name, with a slip of spelling, or as people remember it.
+async function search(browser) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const p = await ctx.newPage();
+  for (const [q, want] of [['to serve man', 'To Serve Man'], ['rod sterling', 'Rod Serling'], ['the one with the gremlin', 'Nightmare at 20,000 Feet'], ['broken glasses', 'Time Enough at Last'], ['shatner', 'William Shatner'], ['twilight zone movie', 'Twilight Zone: The Movie']]) {
+    await p.goto(`${base}/search/?q=${encodeURIComponent(q)}`);
+    const got = await p.locator('.best strong').first().textContent({ timeout: 10000 }).catch(() => 'nothing');
+    ok(`search: "${q}" puts ${want} first`, got === want, got);
+  }
+  // The episode finder opens its extra filters when the address uses one.
+  await p.goto(`${base}/finder/?season=2&series=1959`);
+  await p.waitForSelector('#finder-results li');
+  ok('finder: a shared filter is applied and shown', (await p.locator('#finder-results li').count()) === 29 && (await p.locator('#finder-more').getAttribute('open')) !== null, await p.textContent('#finder-count'));
+  await ctx.close();
+}
+
 async function echoes(browser) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
   const p = await ctx.newPage();
@@ -69,9 +85,9 @@ async function echoes(browser) {
 
 (async () => {
   const browser = await chromium.launch();
-  await Promise.all([marathon(browser), guess(browser), echoes(browser)]);
+  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser)]);
   await browser.close();
   fails.forEach((f) => console.log(`✗ ${f}`));
-  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game and the echoes page work.');
+  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search and the finder work.');
   process.exit(fails.length ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });

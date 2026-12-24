@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Search that knows what you mean
+
+Visitors can now:
+- Find an episode the way they remember it. "The one with the gremlin", "broken glasses" or "pig faces" gives the episode first, in the header
+  search and on the search page. So does a name with a slip of spelling ("Rod Sterling").
+- Start a game from the top of Play: guess the episode, the trivia quiz, six degrees or the marathon planner.
+- Reach the first result of the episode finder sooner. It opens with three choices; season, decade, writer, director, actor and theme are under
+  "More filters", which opens by itself when a shared link uses one.
+- Cite a page. Every record page ends with a ready-made citation.
+- Read every date in words (December 24, 2026) on about 6,300 pages that showed computer dates.
+
+Known not to work yet:
+- Sixty-nine episodes of the original series have extra "remembered as" words; the others are found by title, cast and story.
+
 ## 2026-12-24 — Twenty more people of the original series
 
 Visitors can now:

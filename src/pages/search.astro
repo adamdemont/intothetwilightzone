@@ -20,7 +20,8 @@ const TRY = ['Time Enough at Last', 'Rod Serling', 'Night Gallery', 'Talky Tina'
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>
     window.addEventListener('DOMContentLoaded', () => {
-      const ui = new PagefindUI({ element: '#search', showSubResults: true, showImages: true, resetStyles: false });
+      // "the one with the gremlin" searches for "gremlin": the opening words match thousands of pages.
+      const ui = new PagefindUI({ element: '#search', processTerm: (t) => t.replace(/^(that |the )?(twilight zone )?(one|episode|show) (with|where|about|when|in which) (the |a |an )?/i, ''), showSubResults: true, showImages: true, resetStyles: false });
       const start = document.getElementById('search-start');
       // Pagefind's box has a placeholder but no label; give it a name for screen readers and voice control.
       const name = () => document.querySelector('.pagefind-ui__search-input:not([aria-label])')?.setAttribute('aria-label', 'Search the site');
@@ -58,7 +59,22 @@ const TRY = ['Time Enough at Last', 'Rod Serling', 'Night Gallery', 'Talky Tina'
         toggle.textContent = open ? 'Hide filters' : 'Filters';
       });
       sbox.classList.add('filters-closed');
-      const place = () => { const d = sbox.querySelector('.pagefind-ui__drawer'); if (d && toggle.nextElementSibling !== d) d.before(toggle); };
+      // Best matches (public/search-best.js): the episode, person or place itself, above the pages that mention it.
+      const box = document.createElement('section');
+      box.className = 'best'; box.hidden = true; box.setAttribute('aria-labelledby', 'best-h');
+      const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      const bm = import('/search-best.js').catch(() => null);
+      let asked = '', turn = 0;
+      const showBest = async () => {
+        const v = (sbox.querySelector('.pagefind-ui__search-input')?.value ?? '').trim();
+        if (v === asked) return;
+        asked = v; const me = ++turn;
+        const found = (await (await bm)?.best(v)) ?? [];
+        if (me !== turn) return;
+        box.hidden = !found.length;
+        box.innerHTML = found.length ? `<h2 id="best-h">${found.length === 1 ? 'Best match' : 'Best matches'}</h2><ul>${found.map((b) => `<li><a href="${esc(b.href)}"><strong>${esc(b.t)}</strong> <span class="small muted">${esc(b.what)}</span></a></li>`).join('')}</ul>` : '';
+      };
+      const place = () => { const d = sbox.querySelector('.pagefind-ui__drawer'); if (d && toggle.nextElementSibling !== d) d.before(box, toggle); showBest(); };
       new MutationObserver(place).observe(sbox, { childList: true, subtree: true });
       start.addEventListener('click', (e) => {
         const a = e.target.closest('a[data-q]'); if (!a) return;
@@ -75,6 +91,13 @@ const TRY = ['Time Enough at Last', 'Rod Serling', 'Night Gallery', 'Talky Tina'
   .chips a { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 14px; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); text-decoration: none; color: var(--text); }
   .chips a:hover { border-color: var(--brass); color: var(--brass); }
   .chips .n { color: var(--muted); font-size: var(--step--2); }
+  :global(#search .best) { margin-top: var(--space-4); }
+  :global(#search .best[hidden]) { display: none; }
+  :global(#search .best h2) { font-size: var(--step-0); margin: 0 0 var(--space-2); }
+  :global(#search .best ul) { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+  :global(#search .best a) { display: block; padding: var(--space-3) var(--space-4); border: 1px solid var(--line-strong); border-radius: var(--radius-md); background: var(--surface); color: var(--text); text-decoration: none; }
+  :global(#search .best a:hover) { background: var(--surface-2); }
+  :global(#search .best strong) { color: var(--link); }
   :global(.filters-toggle) { display: none; }
   /* Pagefind resets the buttons inside its box, so the button's look is restated here (it matches .btn). */
   :global(#search .filters-toggle) { align-items: center; gap: 8px; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); padding: 8px 18px; min-height: 42px; background: var(--surface); color: var(--text); font: inherit; font-weight: 500; cursor: pointer; }
