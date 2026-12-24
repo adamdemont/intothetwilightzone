@@ -5,23 +5,48 @@ born_place: "San Francisco, California"
 died_place: "Encinitas, California"
 roles:
 - actor
-bio: >-
-  Ralph Manza was the doorkeeper at the nightclub in "The Dummy" (1962), and later appeared in "The Ring
-  with the Red Velvet Ropes," a third-season Night Gallery segment about a boxer pitted in a fight to the
-  death. A familiar character actor for four decades, he played chauffeur Jay Drury on Banacek and appeared
-  on AfterMASH and many other series.
 relevance: core
 ids:
   wikidata: Q16014926
   imdb: nm0544382
+bio: >-
+  Ralph Manza was the doorkeeper at the nightclub in Rod Serling's "The Dummy" (1962). Eleven years later he
+  was on Night Gallery, in "The Ring with the Red Velvet Ropes" (1973), a story of a boxer and a very
+  private fight. Born in San Francisco, California, he was a medical student at Berkeley until the Army
+  drafted him in the Second World War, made him a medic, and then sent him to Iceland in a troop of actors.
+  He never went back to medicine. He was on television for more than forty years. He was Al Bonacorsi on The
+  D.A.'s Man, Mike Costello on General Hospital, Jay Drury, the chauffeur, on Banacek, and Bud on Newhart,
+  and a guest on The Untouchables, Get Smart, Barney Miller, The Golden Girls, Night Court, Seinfeld and
+  Friends. His films include Blazing Saddles (1974) and Godzilla (1998).
+timeline:
+- date: "1921-12-01"
+  text: "Born in San Francisco, California"
+- date: "1959"
+  text: "The D.A.'s Man, as Al Bonacorsi"
+- date: "1962-05-04"
+  text: "\"The Dummy\" airs"
+- date: "1963"
+  text: "General Hospital, as Mike Costello"
+- date: "1972"
+  text: "Banacek, as Jay Drury"
+- date: "1973-01-07"
+  text: "Night Gallery, \"The Ring with the Red Velvet Ropes\""
+- date: "1985"
+  text: "Newhart, as Bud"
+- date: "1998"
+  text: "Godzilla, as Joe"
+- date: "2000-01-31"
+  text: "Dies in Encinitas, California, aged 78"
 sources:
 - title: Ralph Manza - Wikipedia
   url: https://en.wikipedia.org/wiki/Ralph_Manza
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Ralph Manza"
   url: https://www.wikidata.org/wiki/Q16014926
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
+depth: A
 last_verified: '2026-12-24'
 categories:
 - people/actors

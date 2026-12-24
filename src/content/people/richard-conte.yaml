@@ -5,17 +5,44 @@ born: '1910-03-24'
 died: '1975-04-15'
 born_place: "Jersey City, New Jersey"
 died_place: "Los Angeles, California"
-bio: >-
-  Richard Conte played Edward Hall, a man with a heart condition who fears that if he falls asleep a dream woman
-  will lure him to his death, in Charles Beaumont's "Perchance to Dream" (1959). A film-noir mainstay in Call Northside
-  777 and The Big Combo, he played Barzini in The Godfather and appeared in the original Ocean's 11.
 relevance: core
 ids:
   wikidata: Q734043
   imdb: nm0002017
+bio: >-
+  Richard Conte was Edward Hall, who has been awake for days because he is sure that his next dream will
+  kill him, in "Perchance to Dream" (1959), Charles Beaumont's first script for the series to be broadcast.
+  He was also in Assault on a Queen (1966), from a screenplay by Rod Serling. Born Nicholas Conte in Jersey
+  City, New Jersey, a barber's son, he drove a truck, sold shoes and was a singing waiter before a
+  scholarship took him to the Neighborhood Playhouse in New York. He was on Broadway from 1939, and became
+  one of the strong faces of the crime film, in Call Northside 777 (1948), Cry of the City (1948), Thieves'
+  Highway (1949) and The Big Combo (1955). Later films include I'll Cry Tomorrow (1955), Ocean's 11 (1960),
+  Tony Rome (1967) and The Godfather (1972), as Don Barzini.
+timeline:
+- date: "1910-03-24"
+  text: "Born in Jersey City, New Jersey"
+- date: "1939"
+  text: "My Heart's in the Highlands, his first Broadway play"
+- date: "1943"
+  text: "Guadalcanal Diary, as Captain Davis"
+- date: "1948"
+  text: "Call Northside 777 and Cry of the City"
+- date: "1955"
+  text: "The Big Combo, as Mr. Brown"
+- date: "1959-11-27"
+  text: "\"Perchance to Dream\" airs"
+- date: "1960"
+  text: "Ocean's 11"
+- date: "1966"
+  text: "Assault on a Queen, from Rod Serling's screenplay"
+- date: "1972"
+  text: "The Godfather, as Don Barzini"
+- date: "1975-04-15"
+  text: "Dies in Los Angeles, California, aged 65"
 sources:
 - title: Richard Conte - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Conte
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Richard Conte"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

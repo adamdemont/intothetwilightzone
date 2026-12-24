@@ -6,18 +6,42 @@ born: '1927-04-16'
 died: '2021-01-14'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Los Angeles, California"
-bio: >-
-  Peter Mark Richman starred as Trooper Robert Franklin, who investigates strange sightings with a nervous New York
-  fashion editor, in "The Fear" (1964), a fifth-season two-hander, and decades later voiced parts in the Twilight
-  Zone Radio Dramas "Uncle Simon" and "He's Alive." A Method-trained stage actor, he played the lawyer Andrew Laird
-  on Dynasty and appeared in hundreds of television episodes, and was also a painter and playwright.
 relevance: core
 ids:
   wikidata: Q591205
   imdb: nm0725052
+bio: >-
+  Peter Mark Richman was Trooper Robert Franklin, who finds a giant footprint outside a lonely cabin, in Rod
+  Serling's "The Fear" (1964). He and Hazel Court are the only actors in it. He came back for The Twilight
+  Zone Radio Dramas, as Simon Polk in "Uncle Simon" and in "He's Alive". Born in Philadelphia, Pennsylvania,
+  he was a licensed pharmacist before he was an actor. He became a member of the Actors Studio, and was in A
+  Hatful of Rain on stage. His first film was Friendly Persuasion (1956). On television he starred in Cain's
+  Hundred (1961 to 1962), was Andrew Laird on Dynasty, C.C. Capwell on Santa Barbara for a time, and a
+  millionaire woken from the deep freeze on Star Trek: The Next Generation (1988). Later films include
+  Friday the 13th Part VIII (1989) and The Naked Gun 2½ (1991).
+timeline:
+- date: "1927-04-16"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1956"
+  text: "Friendly Persuasion, his first film"
+- date: "1957"
+  text: "A Hatful of Rain, on stage"
+- date: "1961"
+  text: "Cain's Hundred, as Nicholas Cain"
+- date: "1964-05-29"
+  text: "\"The Fear\" airs"
+- date: "1971"
+  text: "Longstreet, as Duke Paige"
+- date: "1981"
+  text: "Dynasty, as Andrew Laird"
+- date: "1988"
+  text: "Star Trek: The Next Generation, \"The Neutral Zone\""
+- date: "2021-01-14"
+  text: "Dies in Woodland Hills, California, aged 93"
 sources:
 - title: Peter Mark Richman - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Mark_Richman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Peter Mark Richman"
@@ -25,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - radio
 categories:

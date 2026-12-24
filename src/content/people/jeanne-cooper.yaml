@@ -5,23 +5,48 @@ born_place: "Taft, California"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Jeanne Cooper played Liz, the saloon woman who looks after Dan Duryea's broken-down gunfighter, in "Mr. Denton
-  on Doomsday," the third episode ever broadcast, and later guest-starred in "The Lonely Calico Queen" on Serling's
-  western The Loner. She became a daytime television legend as Katherine Chancellor on The Young and the Restless,
-  a role she played from 1973 until her death and which won her a Daytime Emmy. Her son is actor Corbin Bernsen.
 relevance: core
 ids:
   wikidata: Q446937
   imdb: nm0178137
+bio: >-
+  Jeanne Cooper was Liz, the saloon woman who has not given up on the town drunk, in Rod Serling's "Mr.
+  Denton on Doomsday" (1959), with Dan Duryea. She worked for Serling again on his western The Loner. Born
+  in Taft, California, she was in films from 1953, among them The Redhead from Wyoming (1953), The Houston
+  Story (1956), The Intruder (1962), from Charles Beaumont's novel, Tony Rome (1967) and Kansas City Bomber
+  (1972). On television she was on Perry Mason five times, The Untouchables, Bonanza and The Big Valley. In
+  1973 she joined The Young and the Restless as Katherine Chancellor, and she stayed for forty years. She
+  won a Daytime Emmy in 2008, after a lifetime achievement award in 2004. The actor Corbin Bernsen is her
+  son.
+timeline:
+- date: "1928-10-25"
+  text: "Born in Taft, California"
+- date: "1953"
+  text: "The Redhead from Wyoming"
+- date: "1959-10-16"
+  text: "\"Mr. Denton on Doomsday\" airs"
+- date: "1962"
+  text: "The Intruder, from Charles Beaumont's novel; Emmy nomination, for Ben Casey"
+- date: "1973"
+  text: "The Young and the Restless, as Katherine Chancellor"
+- date: "1987"
+  text: "Emmy nomination, for L.A. Law"
+- date: "2004"
+  text: "Daytime Emmy award for lifetime achievement"
+- date: "2008"
+  text: "Daytime Emmy Award as best leading actress"
+- date: "2013-05-08"
+  text: "Dies in Los Angeles, California, aged 84"
 sources:
 - title: Jeanne Cooper - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeanne_Cooper
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Jeanne Cooper"
   url: https://www.wikidata.org/wiki/Q446937
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

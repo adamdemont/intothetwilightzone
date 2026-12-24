@@ -5,18 +5,42 @@ born: '1927-09-18'
 died: '2006-10-19'
 born_place: "Syracuse, New York"
 died_place: "Woodland Hills, California"
-bio: >-
-  Phyllis Kirk played Mary, the wife whom Keenan Wynn's playwright created by dictating her into existence, in "A
-  World of His Own" (1960), the first-season finale in which Rod Serling himself is written out of the story. She
-  co-starred with Vincent Price in House of Wax (1953) and played Nora Charles on the television series The Thin
-  Man.
 relevance: core
 ids:
   wikidata: Q509385
   imdb: nm0456533
+bio: >-
+  Phyllis Kirk was Victoria West, who finds another woman with her husband and then learns where the woman
+  came from, in "A World of His Own" (1960), by Richard Matheson, with Keenan Wynn. It closed the first
+  season, and is the episode in which Rod Serling himself is made to vanish. Born in Syracuse, New York, and
+  raised in Elizabeth, New Jersey, she had polio as a child. She began on Broadway. Her best-known film is
+  House of Wax (1953), with Vincent Price, in which she was the girl who sees what the wax figures are made
+  of. She was also in Johnny Concho (1956), with Frank Sinatra, and The Sad Sack (1957). From 1957 to 1959
+  she was Nora Charles, with Peter Lawford as Nick, on The Thin Man, and had an Emmy nomination for it. She
+  left acting in 1970 for public relations, and was a publicist for CBS News until 1992.
+timeline:
+- date: "1927-09-18"
+  text: "Born in Syracuse, New York"
+- date: "1949"
+  text: "My Name Is Aquilon, on stage in New York"
+- date: "1950"
+  text: "Two Weeks with Love"
+- date: "1953"
+  text: "House of Wax, as Sue Allen"
+- date: "1957"
+  text: "The Thin Man, on television, as Nora Charles"
+- date: "1959"
+  text: "Emmy nomination, for The Thin Man"
+- date: "1960-07-01"
+  text: "\"A World of His Own\" airs"
+- date: "1970"
+  text: "Leaves acting for public relations"
+- date: "2006-10-19"
+  text: "Dies in Woodland Hills, California, aged 79"
 sources:
 - title: Phyllis Kirk - Wikipedia
   url: https://en.wikipedia.org/wiki/Phyllis_Kirk
+  note: "Career, dates and places. Read 2026-12-24."
 - title: A World of His Own - Wikipedia
   url: https://en.wikipedia.org/wiki/A_World_of_His_Own
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
@@ -26,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

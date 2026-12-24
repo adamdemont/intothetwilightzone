@@ -3,17 +3,42 @@ roles:
 - director
 born: '1902-08-01'
 died: '1986-07-19'
-bio: >-
-  Harold Schuster directed "The Hunt" (1962), Earl Hamner Jr.'s story of an old hunter and his dog who find themselves
-  at the gates of the afterlife. A former film editor, he directed features including My Friend Flicka (1943) before
-  moving to television in the 1950s.
 relevance: core
+bio: >-
+  Harold Schuster directed "The Hunt" (1962), in which an old man and his dog come to a gate and only one of
+  them is welcome. Earl Hamner Jr. wrote it. Schuster was a natural choice, because he had made some of
+  Hollywood's best-loved films about animals. He directed My Friend Flicka (1943), about a boy and a horse,
+  and worked on Walt Disney's So Dear to My Heart (1949), about a boy and a lamb. A film editor before he
+  was a director, he also made Wings of the Morning (1937), Marine Raiders (1944), The Tender Years (1948),
+  Loophole (1954), Dragoon Wells Massacre (1957) and Courage of Black Beauty (1958). For television he
+  directed Lassie, Zane Grey Theater, Death Valley Days, Surfside 6 and The Legend of Jesse James.
+timeline:
+- date: "1902-08-01"
+  text: "Born"
+- date: "1937"
+  text: "Wings of the Morning"
+- date: "1943"
+  text: "My Friend Flicka"
+- date: "1944"
+  text: "Marine Raiders"
+- date: "1949"
+  text: "So Dear to My Heart, for Walt Disney"
+- date: "1957"
+  text: "Dragoon Wells Massacre"
+- date: "1959"
+  text: "Directs Lassie, on television"
+- date: "1962-01-26"
+  text: "\"The Hunt\" airs"
+- date: "1986-07-19"
+  text: "Dies, aged 83"
 sources:
 - title: Harold D. Schuster - Wikipedia
   url: https://en.wikipedia.org/wiki/Harold_D._Schuster
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

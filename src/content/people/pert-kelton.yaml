@@ -5,18 +5,40 @@ born: '1907-10-14'
 died: '1968-10-30'
 born_place: "Great Falls, Montana"
 died_place: "Ridgewood, New Jersey"
-bio: >-
-  Pert Kelton played Mrs. Grinstead, the worried mother of Robert Duvall's lonely clerk who falls for a figure in
-  a museum dollhouse, in the hour-long "Miniature" (1963). She was the first Alice Kramden in The Honeymooners sketches
-  on DuMont's Cavalcade of Stars before being blacklisted, and played Mrs. Paroo in The Music Man on Broadway and
-  film.
 relevance: core
 ids:
   wikidata: Q7170789
   imdb: nm0447125
+bio: >-
+  Pert Kelton was Mrs. Parkes, the smothering mother of Robert Duvall's shy clerk, in "Miniature" (1963), by
+  Charles Beaumont. She was the first Alice Kramden, opposite Jackie Gleason, in the sketches on Cavalcade
+  of Stars that became The Honeymooners. Then her name was printed in Red Channels, the blacklist, and she
+  lost the part. The public was told that she had a bad heart. Born in Great Falls, Montana, to a family of
+  vaudeville players, she was on stage at three, in Cape Town, and on Broadway at 17, in Jerome Kern's
+  Sunny. Her films of the 1930s include The Bowery and Bed of Roses (both 1933). In 1957 she came back in
+  triumph as Mrs. Paroo, the librarian's mother, in The Music Man, and she played the part again in the film
+  (1962). In the 1960s she was on The Honeymooners once more, as Alice's mother.
+timeline:
+- date: "1907-10-14"
+  text: "Born in Great Falls, Montana"
+- date: "1910"
+  text: "On stage at three, in Cape Town"
+- date: "1925"
+  text: "Sunny, her first Broadway show"
+- date: "1933"
+  text: "The Bowery and Bed of Roses"
+- date: "1957"
+  text: "The Music Man, on Broadway, as Mrs. Paroo"
+- date: "1962"
+  text: "The Music Man, on film"
+- date: "1963-02-21"
+  text: "\"Miniature\" airs"
+- date: "1968-10-30"
+  text: "Dies in Ridgewood, New Jersey, aged 61"
 sources:
 - title: Pert Kelton - Wikipedia
   url: https://en.wikipedia.org/wiki/Pert_Kelton
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Pert Kelton"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

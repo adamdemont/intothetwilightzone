@@ -5,17 +5,42 @@ born: '1901-03-13'
 died: '1983-10-14'
 born_place: "Dobbs Ferry, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Paul Fix appeared in Rod Serling's "I Am the Night—Color Me Black" (1964), set in a town where the sun fails to
-  rise on the morning of an execution. A long-time member of John Wayne's stock company, he played Marshal Micah
-  Torrance on The Rifleman and the judge in To Kill a Mockingbird.
 relevance: core
 ids:
   wikidata: Q744357
   imdb: nm0280707
+bio: >-
+  Paul Fix was Colbey, the newspaper editor, in "I Am the Night—Color Me Black" (1964), Rod Serling's story
+  of a town where the dark will not lift. Born in Dobbs Ferry, New York, the son of a brewer, he was a
+  hospital corpsman in the Navy in the First World War, and was in films from the 1920s. He was Marshal
+  Micah Torrance on The Rifleman (1958 to 1963), and Judge Taylor in To Kill a Mockingbird (1962). On Star
+  Trek he was Dr. Piper, the doctor of the Enterprise before Dr. McCoy, in "Where No Man Has Gone Before"
+  (1966). He was often in the films of John Wayne, among them Red River (1948), Hondo (1953), The Sons of
+  Katie Elder (1965) and El Dorado (1966). His other films include Giant (1956), as Elizabeth Taylor's
+  father, The Bad Seed (1956) and Pat Garrett and Billy the Kid (1973).
+timeline:
+- date: "1901-03-13"
+  text: "Born in Dobbs Ferry, New York"
+- date: "1919-09-05"
+  text: "Discharged from the Navy after the First World War"
+- date: "1948"
+  text: "Red River"
+- date: "1956"
+  text: "Giant, as Dr. Horace Lynnton"
+- date: "1958"
+  text: "The Rifleman, as Marshal Micah Torrance"
+- date: "1962"
+  text: "To Kill a Mockingbird, as Judge Taylor"
+- date: "1964-03-27"
+  text: "\"I Am the Night—Color Me Black\" airs"
+- date: "1966"
+  text: "Star Trek, \"Where No Man Has Gone Before\", as Dr. Piper"
+- date: "1983-10-14"
+  text: "Dies in Los Angeles, California, aged 82"
 sources:
 - title: Paul Fix - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Fix
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Paul Fix"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

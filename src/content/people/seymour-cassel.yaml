@@ -5,22 +5,48 @@ born_place: "Detroit, Michigan"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Seymour Cassel had a small part in "The Self-Improvement of Salvadore Ross" (1964), the fifth-season episode about
-  a man who discovers he can trade traits with other people. He was a key member of John Cassavetes' company, nominated
-  for an Academy Award for Faces, and later worked often with Wes Anderson.
 relevance: core
 ids:
   wikidata: Q708153
   imdb: nm0001025
+bio: >-
+  Seymour Cassel was Jerry in "The Self-Improvement of Salvadore Ross" (1964), about a man who can trade
+  what he is for what he wants. It was one of his early parts on television. Born in Detroit, Michigan, the
+  son of a performer and a nightclub owner, he joined the Navy at 17 to stay out of jail. His name belongs
+  with that of John Cassavetes. He was in Too Late Blues (1961), Faces (1968), Minnie and Moskowitz (1971),
+  The Killing of a Chinese Bookie (1976) and Love Streams (1984). Faces brought him an Academy Award
+  nomination. A new generation of directors sought him out, above all Wes Anderson, for Rushmore (1998), The
+  Royal Tenenbaums (2001) and The Life Aquatic with Steve Zissou (2004). He was also in Convoy (1978), Dick
+  Tracy (1990) and In the Soup (1992), and on Star Trek: The Next Generation.
+timeline:
+- date: "1935-01-22"
+  text: "Born in Detroit, Michigan"
+- date: "1961"
+  text: "Too Late Blues, for John Cassavetes"
+- date: "1964-01-17"
+  text: "\"The Self-Improvement of Salvadore Ross\" airs"
+- date: "1968"
+  text: "Faces; Academy Award nomination"
+- date: "1971"
+  text: "Minnie and Moskowitz"
+- date: "1984"
+  text: "Love Streams"
+- date: "1992"
+  text: "In the Soup"
+- date: "1998"
+  text: "Rushmore, for Wes Anderson"
+- date: "2019-04-07"
+  text: "Dies in Los Angeles, California, aged 84"
 sources:
 - title: Seymour Cassel - Wikipedia
   url: https://en.wikipedia.org/wiki/Seymour_Cassel
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Seymour Cassel"
   url: https://www.wikidata.org/wiki/Q708153
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

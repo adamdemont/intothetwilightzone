@@ -5,23 +5,48 @@ born_place: "Indianapolis, Indiana"
 died_place: "Ojai, California"
 roles:
 - actor
-bio: >-
-  Robert Emhardt was Professor Ackerman, one of the boarders in the house with the old radio, in "Static"
-  (1961). He later guest-starred on Rod Serling's western The Loner in "A Little Stroll to the End of the
-  Line" (1966). A heavyset stage-trained character actor, he appeared in 3:10 to Yuma, The Intruder and
-  Hostile Witness and in many television dramas.
 relevance: core
 ids:
   wikidata: Q933312
   imdb: nm0256364
+bio: >-
+  Robert Emhardt was Professor Ackerman, one of the boarders who cannot hear what an old radio is playing,
+  in "Static" (1961), by Charles Beaumont. In 1966 he was in an episode of Rod Serling's western The Loner.
+  Born in Indianapolis, Indiana, he studied at the Royal Academy of Dramatic Art in London, began on
+  Broadway as an understudy to Sydney Greenstreet, and was a founding member of the Actors Studio. He won a
+  critics' award for Life with Mother, and was in the first Broadway production of The Seven Year Itch
+  (1952). On film he was often a heavy man with power: Mr. Butterfield in 3:10 to Yuma (1957), the crime
+  boss in Underworld U.S.A. (1961), and the town's rich man in The Intruder (1962), from Charles Beaumont's
+  novel. On television he was the first Mac Cory on Another World.
+timeline:
+- date: "1914-07-24"
+  text: "Born in Indianapolis, Indiana"
+- date: "1942"
+  text: "The Pirate, on Broadway"
+- date: "1952"
+  text: "The Seven Year Itch, on Broadway"
+- date: "1957"
+  text: "3:10 to Yuma, as Mr. Butterfield"
+- date: "1961"
+  text: "Underworld U.S.A., as Earl Connors"
+- date: "1961-03-10"
+  text: "\"Static\" airs"
+- date: "1962"
+  text: "The Intruder, from Charles Beaumont's novel"
+- date: "1973"
+  text: "Another World, as Mac Cory"
+- date: "1994-12-26"
+  text: "Dies in Ojai, California, aged 80"
 sources:
 - title: Robert Emhardt - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Emhardt
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Robert Emhardt"
   url: https://www.wikidata.org/wiki/Q933312
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
+depth: A
 last_verified: '2026-12-24'
 categories:
 - people/actors

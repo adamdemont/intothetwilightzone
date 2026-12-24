@@ -3,17 +3,40 @@ roles:
 - actor
 born: '1935-05-30'
 born_place: "Montreal, Canada"
-bio: >-
-  Ruta Lee played Flora Gordon, the young wife whose aging husband takes a youth serum that works too well, in Rod
-  Serling's "A Short Drink from a Certain Fountain" (1963). She danced in Seven Brides for Seven Brothers, appeared
-  in Witness for the Prosecution and Sergeants 3, and co-hosted the game show High Rollers.
 relevance: core
 ids:
   wikidata: Q459211
   imdb: nm0498181
+bio: >-
+  Ruta Lee is Flora Gordon, the unkind young wife who gets a lifelong job when her old husband grows young,
+  in Rod Serling's "A Short Drink from a Certain Fountain" (1963). Born Ruta Mary Kilmonis in Montreal,
+  Canada, to parents from Lithuania, she moved to Los Angeles in 1948 and went to Hollywood High School. She
+  was one of the brides in Seven Brides for Seven Brothers (1954), and was in Funny Face and Witness for the
+  Prosecution (both 1957), and Sergeants 3 (1962), with Frank Sinatra and his friends. On television she was
+  on The Lineup, Maverick, Perry Mason and The Lucy Show, and with Alex Trebek on the game show High Rollers
+  (1974 to 1976). On stage she has been Peter Pan. She worked for more than fifty years for the Thalians, a
+  show business charity, with Debbie Reynolds.
+timeline:
+- date: "1935-05-30"
+  text: "Born in Montreal, Canada"
+- date: "1954"
+  text: "Seven Brides for Seven Brothers, as Ruth"
+- date: "1957"
+  text: "Witness for the Prosecution and Funny Face"
+- date: "1962"
+  text: "Sergeants 3"
+- date: "1963-12-13"
+  text: "\"A Short Drink from a Certain Fountain\" airs"
+- date: "1974"
+  text: "High Rollers, with Alex Trebek"
+- date: "2006"
+  text: "Star on the Hollywood Walk of Fame"
+- date: "2008"
+  text: "Steel Magnolias, on stage in Fort Worth"
 sources:
 - title: Ruta Lee - Wikipedia
   url: https://en.wikipedia.org/wiki/Ruta_Lee
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Ruta Lee"
@@ -21,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

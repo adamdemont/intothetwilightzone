@@ -5,23 +5,50 @@ born_place: "London, United Kingdom"
 died_place: "Pacific Palisades, California"
 roles:
 - actor
-bio: >-
-  Richard Haydn played Bartlett Finchley, a fussy, misanthropic writer whose household machines turn against him,
-  in "A Thing About Machines." The English comic actor is best remembered as Max Detweiler, the von Trapps' worldly
-  friend, in The Sound of Music and as the record-keeping Herr Falkstein in Young Frankenstein. He also voiced the
-  Caterpillar in Disney's Alice in Wonderland.
 relevance: core
 ids:
   wikidata: Q1355379
   imdb: nm0370821
+bio: >-
+  Richard Haydn was Bartlett Finchley, the bad-tempered writer whose razor, typewriter and car have had
+  enough of him, in Rod Serling's "A Thing About Machines" (1960). Born in London, he was a music hall
+  performer and an overseer on a banana plantation in Jamaica before he joined a touring theater company. He
+  came to Broadway in Set to Music (1939), and to Hollywood for Ball of Fire (1941). His nasal, exact voice
+  and his comic character Edwin Carp made him famous on the radio. He was in And Then There Were None
+  (1945), Sitting Pretty (1948) and The Lost World (1960), was Max Detweiler in The Sound of Music (1965)
+  and Herr Falkstein in Young Frankenstein (1974), and was the voice of the Caterpillar in Alice in
+  Wonderland (1951). He also directed three films, among them Miss Tatlock's Millions (1948).
+timeline:
+- date: "1905-03-10"
+  text: "Born in London"
+- date: "1939"
+  text: "Set to Music, his first Broadway show"
+- date: "1941"
+  text: "Ball of Fire, as Professor Oddley"
+- date: "1948"
+  text: "Directs Miss Tatlock's Millions"
+- date: "1951"
+  text: "Alice in Wonderland, as the voice of the Caterpillar"
+- date: "1960"
+  text: "The Lost World, as Professor Summerlee"
+- date: "1960-10-28"
+  text: "\"A Thing About Machines\" airs"
+- date: "1965"
+  text: "The Sound of Music, as Max Detweiler"
+- date: "1974"
+  text: "Young Frankenstein, his last film"
+- date: "1985-04-25"
+  text: "Dies in Pacific Palisades, California, aged 80"
 sources:
 - title: Richard Haydn - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Haydn
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Richard Haydn"
   url: https://www.wikidata.org/wiki/Q1355379
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

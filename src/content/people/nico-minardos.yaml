@@ -1,26 +1,52 @@
 name: Nico Minardos
-born: '1930'
-died: '2011'
-born_place: "Athens"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  Nico Minardos played Manuel, the village doctor who tries to protect a stranded visitor from another world, in
-  "The Gift." The Greek-born actor was a frequent Hollywood guest star of the 1950s and 1960s and appeared in the
-  film Cannon for Cordoba.
+born: "1930-02-15"
+died: "2011-08-27"
+born_place: "Athens, Greece"
 relevance: core
 ids:
   wikidata: Q530808
   imdb: nm0590956
+bio: >-
+  Nico Minardos was the village doctor, one of the few who are kind to a wounded stranger from space, in Rod
+  Serling's "The Gift" (1962). Born in Athens, Greece, he was in small parts in films from 1952, came to the
+  United States for good in 1954, and became a citizen in 1960. He was in Desert Sands (1955), Istanbul
+  (1957), Holiday for Lovers (1959), Twelve Hours to Kill (1960), It Happened in Athens (1962), Day of the
+  Evil Gun (1968) and Cannon for Cordoba (1970). He starred in and produced Assault on Agathon (1977). On
+  television he was anything from a thief to a bandit chief, on Maverick, Have Gun – Will Travel, Perry
+  Mason, Mission: Impossible, Alias Smith and Jones and Barnaby Jones. His last part was on The A-Team, in
+  1983.
+timeline:
+- date: "1930-02-15"
+  text: "Born in Athens, Greece"
+- date: "1952"
+  text: "Monkey Business, in a small part"
+- date: "1954"
+  text: "Moves to the United States for good"
+- date: "1960"
+  text: "Becomes a U.S. citizen; Twelve Hours to Kill"
+- date: "1962-04-27"
+  text: "\"The Gift\" airs"
+- date: "1966"
+  text: "Mission: Impossible, \"Odds on Evil\""
+- date: "1977"
+  text: "Assault on Agathon, which he also produced"
+- date: "1983"
+  text: "The A-Team, his last part"
+- date: "2011-08-27"
+  text: "Dies in Woodland Hills, California, aged 81"
 sources:
 - title: Nico Minardos - Wikipedia
   url: https://en.wikipedia.org/wiki/Nico_Minardos
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Nico Minardos"
   url: https://www.wikidata.org/wiki/Q530808
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

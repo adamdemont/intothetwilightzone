@@ -5,23 +5,48 @@ born_place: "Eureka, California"
 died_place: "Guatemala"
 roles:
 - actor
-bio: >-
-  Steve Cochran played Fred Renard, a small-time crook who bullies a peddler who always knows what people need,
-  in the first-season episode "What You Need," based on a Henry Kuttner and C. L. Moore story. A rugged Warner Bros.
-  heavy, he appeared in White Heat, The Best Years of Our Lives and Michelangelo Antonioni's Il Grido. He died aboard
-  his yacht off Guatemala at 48.
 relevance: core
 ids:
   wikidata: Q2094606
   imdb: nm0168215
+bio: >-
+  Steve Cochran was Fred Renard, the bully who will not leave a street peddler alone once he sees what the
+  old man can do, in "What You Need" (1959), which Rod Serling wrote from a story by Henry Kuttner and C. L.
+  Moore. Born in Eureka, California, he was a cowhand and a railroad worker, and went to the University of
+  Wyoming before he tried Hollywood. He was one of the great screen heels of his day: Cliff in The Best
+  Years of Our Lives (1946), Big Ed in White Heat (1949), and in Storm Warning and Inside the Walls of
+  Folsom Prison (both 1951). On Broadway he was in Diamond Lil with Mae West. He had gentler parts in Come
+  Next Spring (1956), which he produced himself, and in Michelangelo Antonioni's Il Grido (1957). He wrote,
+  directed and starred in Tell Me in the Sunlight, which came out after he died on a sailing trip.
+timeline:
+- date: "1917-05-25"
+  text: "Born in Eureka, California"
+- date: "1946"
+  text: "The Best Years of Our Lives, as Cliff"
+- date: "1949"
+  text: "White Heat, as Big Ed; Diamond Lil, on Broadway, with Mae West"
+- date: "1951"
+  text: "Storm Warning"
+- date: "1956"
+  text: "Come Next Spring, which he also produced"
+- date: "1957"
+  text: "Il Grido, for Michelangelo Antonioni"
+- date: "1959-12-25"
+  text: "\"What You Need\" airs"
+- date: "1961"
+  text: "The Deadly Companions"
+- date: "1965-06-15"
+  text: "Dies at sea off Guatemala, aged 48"
 sources:
 - title: Steve Cochran - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Cochran
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Steve Cochran"
   url: https://www.wikidata.org/wiki/Q2094606
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

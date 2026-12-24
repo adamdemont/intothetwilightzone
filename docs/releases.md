@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Thirty-two more people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for thirty-two more people, among them Ted Knight ("The Lonely"), Richard
+  Conte ("Perchance to Dream"), Richard Haydn ("A Thing About Machines"), Richard Deacon ("The Brain Center at Whipple's"), Penny Singleton ("Sounds and Silences"), Pert Kelton
+  ("Miniature"), Paul Stewart, who directed "Little Girl Lost", Pat Crowley ("Printer's Devil"), Phyllis Kirk ("A World of His Own"), Mike
+  Kellin, Paul Fix, Jeanne Cooper and John A. Alonzo.
+- See eight corrected facts on the Corrections page.
+
+Known not to work yet:
+- About 105 people of the original series still have short pages, and many of them have left few published traces.
+
 ## 2026-12-24 — Thirty-eight more people of the original series
 
 Visitors can now:

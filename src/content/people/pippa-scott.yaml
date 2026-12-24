@@ -2,21 +2,47 @@ name: Pippa Scott
 roles:
 - actor
 - producer
+born_place: "Los Angeles, California"
 born: '1934-11-10'
 died: '2025-05-22'
-born_place: "New York City, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Pippa Scott played Laura Templeton, the late wife whose ghostly 1927 party shocks an aging actor (Brian Aherne),
-  in "The Trouble with Templeton" (1960). She played Lucy Edwards in John Ford's The Searchers and co-starred in
-  the series Mr. Lucky, and later produced documentaries.
 relevance: core
 ids:
   wikidata: Q3905521
   imdb: nm0779673
+bio: >-
+  Pippa Scott was Laura Templeton, the young wife an old actor has mourned for years and meets again in
+  1927, in "The Trouble with Templeton" (1960), with Brian Aherne. Born Philippa Scott in Los Angeles,
+  California, the daughter of the screenwriter Allan Scott, she studied at Radcliffe, UCLA and the Royal
+  Academy of Dramatic Art in London. She won a Theatre World Award for her first Broadway play, Child of
+  Fortune (1956). In the same year she was Lucy Edwards in John Ford's The Searchers, and in 1958 Pegeen
+  Ryan in Auntie Mame. On television she was Maggie on Mr. Lucky and Molly Wood on The Virginian, and a
+  guest on Maverick, Gunsmoke, The Dick Van Dyke Show, The Waltons and Columbo. From the 1990s she supported
+  the United Nations experts who studied war crimes in Bosnia. She wrote, produced and directed the
+  documentary King Leopold's Ghost (2006).
+timeline:
+- date: "1934-11-10"
+  text: "Born in Los Angeles, California"
+- date: "1956"
+  text: "Child of Fortune, on Broadway; Theatre World Award; The Searchers, as Lucy Edwards"
+- date: "1958"
+  text: "Auntie Mame, as Pegeen Ryan"
+- date: "1959"
+  text: "Mr. Lucky, on television, as Maggie"
+- date: "1960-12-09"
+  text: "\"The Trouble with Templeton\" airs"
+- date: "1962"
+  text: "The Virginian, as Molly Wood"
+- date: "1971"
+  text: "Cold Turkey, as Natalie Brooks"
+- date: "2006"
+  text: "King Leopold's Ghost, a documentary she directed"
+- date: "2025-05-22"
+  text: "Dies in Santa Monica, California, aged 90"
 sources:
 - title: Pippa Scott - Wikipedia
   url: https://en.wikipedia.org/wiki/Pippa_Scott
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Pippa Scott"
@@ -24,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/producers
