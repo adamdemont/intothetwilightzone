@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Seventeen more people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for seventeen more people, among them Robert Lansing ("The Long Morrow"), Veronica Cartwright
+  ("I Sing the Body Electric"), Virginia Christine ("Escape Clause"), Warren Stevens ("Dead Man's Shoes"), Wilfrid Hyde-White ("Passage on
+  the Lady Anne"), William Schallert ("Mr. Bevis"), and the directors Richard C. Sarafian ("Living Doll"), Walter Grauman ("Miniature"),
+  William Asher and Robert Ellis Miller.
+- See William Schallert in the cast of Twilight Zone: The Movie, and one corrected fact, about who grows old in "The Long Morrow".
+
+Known not to work yet:
+- About 90 people of the original series still have short pages, and many of them have left few published traces.
+
 ## 2026-12-24 — Thirty-two more people of the original series
 
 Visitors can now:

@@ -5,22 +5,44 @@ born_place: "Saint Paul, Minnesota"
 died_place: "Teaneck, New Jersey"
 roles:
 - actor
-bio: >-
-  Susan Gordon played Jenny, the lame little girl befriended by an old man with strange powers, in Charles Beaumont's
-  "The Fugitive" (1962). The daughter of director Bert I. Gordon, she was a child actress in The Five Pennies and
-  her father's Tormented and Attack of the Puppet People.
 relevance: core
 ids:
   wikidata: Q2368876
   imdb: nm0330629
+bio: >-
+  Susan Gordon was Jenny, the lonely girl with a leg brace whose best friend is a kindly old man from
+  another world, in Charles Beaumont's "The Fugitive" (1962), with J. Pat O'Malley. Born in Saint Paul,
+  Minnesota, she was the daughter of the film director Bert I. Gordon, and began at eight in his Attack of
+  the Puppet People (1958), as a last-minute replacement. In The Five Pennies (1959) she was the daughter of
+  Danny Kaye, who played the bandleader Red Nichols. For her father she was also in Tormented (1960), The
+  Boy and the Pirates (1960) and Picture Mommy Dead (1966), her last film. On television she was in a live
+  broadcast of Miracle on 34th Street on NBC in 1959, and on Alfred Hitchcock Presents, Gunsmoke, My Three
+  Sons and Route 66. She later lived in Teaneck, New Jersey.
+timeline:
+- date: "1949-07-27"
+  text: "Born in Saint Paul, Minnesota"
+- date: "1958"
+  text: "Attack of the Puppet People, her first film"
+- date: "1959"
+  text: "The Five Pennies; Miracle on 34th Street, live on NBC"
+- date: "1960"
+  text: "Tormented; The Boy and the Pirates"
+- date: "1962-03-09"
+  text: "\"The Fugitive\" airs"
+- date: "1966"
+  text: "Picture Mommy Dead, her last film"
+- date: "2011-12-11"
+  text: "Dies in Teaneck, New Jersey, aged 62"
 sources:
 - title: Susan Gordon - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Gordon
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Susan Gordon"
   url: https://www.wikidata.org/wiki/Q2368876
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

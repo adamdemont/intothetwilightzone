@@ -3,16 +3,43 @@ born: '1928-06-05'
 died: '1994-10-23'
 roles:
 - actor
-bio: >-
-  Robert Lansing starred in "The Long Morrow" as Commander Douglas Stansfield, an astronaut who spends 40 years
-  in suspended animation and returns to find the woman he loves has aged while he has not. He also guest-starred
-  in "The Trial in Paradise" on Serling's western The Loner. He headlined the series 87th Precinct and Twelve O'Clock
-  High, played the mysterious Gary Seven in Star Trek's "Assignment: Earth," and was Control on The Equalizer.
+born_place: "San Diego, California"
+died_place: "The Bronx, New York"
 relevance: core
+bio: >-
+  Robert Lansing was Commander Douglas Stansfield, the astronaut who falls in love days before a voyage of
+  forty years, in Rod Serling's "The Long Morrow" (1964), with Mariette Hartley. He was also in "The Trial
+  in Paradise" (1966), an episode of Serling's western The Loner. Born Robert Brown in San Diego,
+  California, he took the name Lansing from a stock company in Michigan, because another actor was already
+  called Robert Brown. He was in Stalag 17 on Broadway in 1951. His films include 4D Man (1959), Namu, the
+  Killer Whale (1966) and Empire of the Ants (1977). On television he was Detective Steve Carella on 87th
+  Precinct, General Frank Savage on Twelve O'Clock High, Gary Seven in the Star Trek episode "Assignment:
+  Earth" (1968) and Control on The Equalizer. His last part was Captain Paul Blaisdell on Kung Fu: The Legend Continues.
+timeline:
+- date: "1928-06-05"
+  text: "Born in San Diego, California"
+- date: "1951"
+  text: "Stalag 17, on Broadway"
+- date: "1959"
+  text: "4D Man, as Dr. Scott Nelson"
+- date: "1961"
+  text: "87th Precinct, on television, as Detective Steve Carella"
+- date: "1964"
+  text: "Twelve O'Clock High, as General Frank Savage"
+- date: "1964-01-10"
+  text: "\"The Long Morrow\" airs"
+- date: "1968"
+  text: "Star Trek, \"Assignment: Earth\", as Gary Seven"
+- date: "1985"
+  text: "The Equalizer, as Control"
+- date: "1994-10-23"
+  text: "Dies in the Bronx, New York, aged 66"
 sources:
 - title: Robert Lansing - Wikipedia
-  url: https://en.wikipedia.org/wiki/Robert_Lansing
+  url: https://en.wikipedia.org/wiki/Robert_Lansing_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

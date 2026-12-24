@@ -5,18 +5,42 @@ born: '1878-10-09'
 died: '1964-06-06'
 born_place: "Sacramento, California"
 died_place: "West Los Angeles, California"
-bio: >-
-  Robert Warwick played Air Vice Marshal Alexander Mackaye, the aged officer whose life was saved by a time-displaced
-  World War I pilot, in Richard Matheson's first Twilight Zone script, "The Last Flight" (1960). A Broadway and
-  silent-film star, he became a stalwart character actor in Preston Sturges's Sullivan's Travels and The Palm Beach
-  Story.
 relevance: core
 ids:
   wikidata: Q555672
   imdb: nm0913094
+bio: >-
+  Robert Warwick was Alexander Mackaye, the old air marshal who owes his life to a pilot he has not seen
+  since 1917, in "The Last Flight" (1960), the first script Richard Matheson wrote for the series to be
+  broadcast. He was 81. Born Robert Taylor Bien, he trained in Paris as a singer and made his Broadway debut
+  in Glad of It (1903). He was a star of silent films such as The Man of the Hour (1914) and Alias Jimmy
+  Valentine (1915), and served in France as an infantry captain in the First World War, as a liaison officer
+  with the French Army. In sound films he played officers, judges and men of business: Sir Geoffrey in The
+  Adventures of Robin Hood (1938), Mr. LeBrand in Sullivan's Travels (1941), Mr. Hinch in The Palm Beach
+  Story (1942) and the aging actor Charlie Waterman in In a Lonely Place (1950).
+timeline:
+- date: "1878-10-09"
+  text: "Born; most records say in Sacramento, California, and some say in England"
+- date: "1903"
+  text: "Glad of It, his Broadway debut"
+- date: "1914"
+  text: "The Man of the Hour, a silent film, as Henry Garrison"
+- date: "1915"
+  text: "Alias Jimmy Valentine, as Jimmy Valentine"
+- date: "1938"
+  text: "The Adventures of Robin Hood, as Sir Geoffrey"
+- date: "1941"
+  text: "Sullivan's Travels, as Mr. LeBrand"
+- date: "1950"
+  text: "In a Lonely Place, as Charlie Waterman"
+- date: "1960-02-05"
+  text: "\"The Last Flight\" airs"
+- date: "1964-06-06"
+  text: "Dies in West Los Angeles, California, aged 85"
 sources:
 - title: Robert Warwick - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Warwick
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Robert Warwick"
@@ -24,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

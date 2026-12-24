@@ -6,17 +6,42 @@ born: '1930-04-28'
 died: '2013-09-18'
 born_place: "New York City, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Richard C. Sarafian directed "Living Doll" (1963), in which Telly Savalas battles his stepdaughter's doll Talky
-  Tina, one of the series' most famous episodes. He later directed the cult road movie Vanishing Point (1971) and
-  Man in the Wilderness, and acted in Bugsy and The Crossing Guard.
 relevance: core
 ids:
   wikidata: Q743907
   imdb: nm0764781
+bio: >-
+  Richard C. Sarafian directed "Living Doll" (1963), in which Telly Savalas is threatened by his
+  stepdaughter's doll, Talky Tina. Born in New York City, he studied law and medicine at New York University
+  before he turned to film, and left to join the Army as a reporter for its news service. In Kansas City,
+  Missouri, he met Robert Altman. For television he directed 22 episodes of Lawman, eight of I Spy, and
+  others of Maverick, Bonanza, Ben Casey, Gunsmoke and Batman. His best-known film is Vanishing Point
+  (1971), a car chase across the West that has become a cult favorite. He also made Run Wild, Run Free
+  (1969), Man in the Wilderness (1971) and The Man Who Loved Cat Dancing (1973). Later he acted, as Jack
+  Dragna in Bugsy (1991) and Paul Castellano in Gotti (1996).
+timeline:
+- date: "1930-04-28"
+  text: "Born in New York City"
+- date: "1961"
+  text: "Lawman, on television"
+- date: "1963-11-01"
+  text: "\"Living Doll\" airs"
+- date: "1969"
+  text: "Run Wild, Run Free"
+- date: "1971"
+  text: "Vanishing Point; Man in the Wilderness"
+- date: "1973"
+  text: "The Man Who Loved Cat Dancing"
+- date: "1991"
+  text: "Bugsy, as Jack Dragna"
+- date: "1996"
+  text: "Gotti, as Paul Castellano"
+- date: "2013-09-18"
+  text: "Dies in Santa Monica, California, aged 83"
 sources:
 - title: Richard C. Sarafian - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_C._Sarafian
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Richard C. Sarafian"
@@ -24,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors
 - people/actors

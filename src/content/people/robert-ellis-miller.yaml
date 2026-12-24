@@ -5,22 +5,48 @@ born_place: "New York City, New York"
 died_place: "Woodland Hills, California"
 roles:
 - director
-bio: >-
-  Robert Ellis Miller directed "The Changing of the Guard" (1962), Serling's Christmas episode about an aging prep-school
-  teacher (Donald Pleasence) who believes his life has meant nothing. He went on to direct feature films including
-  The Heart Is a Lonely Hunter, Sweet November (1968) and Reuben, Reuben.
 relevance: core
 ids:
   wikidata: Q2157005
   imdb: nm0589228
+bio: >-
+  Robert Ellis Miller directed "The Changing of the Guard" (1962), Rod Serling's Christmas story of an old
+  teacher who thinks his life has come to nothing, with Donald Pleasence. Born in New York City, he directed
+  for television before films, and was nominated for an Emmy for Alcoa Premiere in 1961 and by the Directors
+  Guild of America for Breaking Point in 1963. His first feature was Any Wednesday (1966). In 1968 he made
+  both Sweet November and The Heart Is a Lonely Hunter, from the novel by Carson McCullers, which was
+  nominated for a Golden Globe as best picture. The Buttercup Chain (1970) was in the competition at Cannes.
+  His later films include Reuben, Reuben (1983), Hawks (1988) and Brenda Starr (1989), and for television he
+  directed The Angel of Pennsylvania Avenue (1996).
+timeline:
+- date: "1927-07-18"
+  text: "Born in New York City"
+- date: "1961"
+  text: "Alcoa Premiere, on television; Emmy nomination"
+- date: "1962-06-01"
+  text: "\"The Changing of the Guard\" airs"
+- date: "1966"
+  text: "Any Wednesday, his first feature film"
+- date: "1968"
+  text: "The Heart Is a Lonely Hunter; Sweet November"
+- date: "1970"
+  text: "The Buttercup Chain, in competition at Cannes"
+- date: "1983"
+  text: "Reuben, Reuben"
+- date: "1989"
+  text: "Brenda Starr"
+- date: "2017-01-27"
+  text: "Dies in Woodland Hills, California, aged 89"
 sources:
 - title: Robert Ellis Miller - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Ellis_Miller
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Robert Ellis Miller"
   url: https://www.wikidata.org/wiki/Q2157005
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

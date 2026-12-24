@@ -1,17 +1,41 @@
 name: Roger Davis
-born: '1939'
 roles:
 - actor
-bio: >-
-  Roger Davis appeared in "Spur of the Moment" (1964), Richard Matheson's late-series episode about a bride pursued
-  by a mysterious horsewoman, and in the Night Gallery segment "You Can Come Up Now, Mrs. Millikan" (1972). He played
-  several roles on Dark Shadows and replaced Pete Duel as Hannibal Heyes on Alias Smith and Jones, which he had
-  narrated.
+born: "1939-04-05"
+born_place: "Louisville, Kentucky"
 relevance: core
+bio: >-
+  Roger Davis was David Mitchell, the young man an heiress loves, in Richard Matheson's "Spur of the Moment"
+  (1964), with Diana Hyland. He was also in the Night Gallery segment "You Can Come Up Now, Mrs. Millikan"
+  (1972). Born in Louisville, Kentucky, he graduated from Columbia College in 1961 and was a regular on the
+  television series The Gallant Men (1962) and Redigo (1963). On Dark Shadows, from 1968 to 1970, he played
+  Peter Bradford, Jeff Clark and Charles Delaware Tate, among others. He spoke the introduction to Alias
+  Smith and Jones, and took over the part of Hannibal Heyes after the death of Pete Duel. His films include
+  Ride the Wild Surf (1964), Killer Bees (1974) and Ruby (1977), and he has been the voice of thousands of
+  radio and television commercials.
+timeline:
+- date: "1939-04-05"
+  text: "Born in Louisville, Kentucky"
+- date: "1961"
+  text: "Graduates from Columbia College"
+- date: "1962"
+  text: "The Gallant Men, on television, as Roger Gibson"
+- date: "1964-02-21"
+  text: "\"Spur of the Moment\" airs"
+- date: "1968"
+  text: "Dark Shadows, as Peter Bradford and others"
+- date: "1972"
+  text: "Alias Smith and Jones, as Hannibal Heyes"
+- date: "1972-11-12"
+  text: "Night Gallery, \"You Can Come Up Now, Mrs. Millikan\""
+- date: "1977"
+  text: "Ruby"
 sources:
 - title: Roger Davis (actor) - Wikipedia
-  url: https://en.wikipedia.org/wiki/Roger_Davis_(actor)
+  url: https://en.wikipedia.org/wiki/Roger_Davis_(television_actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

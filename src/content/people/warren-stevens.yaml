@@ -5,17 +5,42 @@ born: '1919-11-02'
 died: '2012-03-27'
 born_place: "Clarks Summit, Pennsylvania"
 died_place: "Sherman Oaks, California"
-bio: >-
-  Warren Stevens played Nate Bledsoe, the derelict who puts on a dead gangster's shoes and is taken over by him,
-  in "Dead Man's Shoes" (1962); he returned for the 1980s revival's "A Day in Beaumont" (1986) and guest-starred
-  on Rod Serling's The Loner. He played Doc Ostrow in Forbidden Planet.
 relevance: core
 ids:
   wikidata: Q1892408
   imdb: nm0828838
+bio: >-
+  Warren Stevens was Nate Bledsoe, a drifter who takes the shoes of a murdered gangster and is taken over by
+  their owner, in "Dead Man's Shoes" (1962). He was also in "The Oath" (1965), an episode of Rod Serling's
+  western The Loner, and came back to The Twilight Zone as Major Whitmore in "A Day in Beaumont" (1986).
+  Born in Clarks Summit, Pennsylvania, he entered the Naval Academy in 1937, left it for medical reasons,
+  and was a pilot in the Army Air Forces in the Second World War. He was a founding member of the Actors
+  Studio, and was on Broadway in Galileo (1947). In films he was Kirk Edwards in The Barefoot Contessa
+  (1954) and "Doc" Ostrow in Forbidden Planet (1956). On television he was Lt. William Storm on Tales of the
+  77th Bengal Lancers and the voice of John Bracken on Bracken's World.
+timeline:
+- date: "1919-11-02"
+  text: "Born in Clarks Summit, Pennsylvania"
+- date: "1947"
+  text: "Galileo, on Broadway"
+- date: "1951"
+  text: "The Frogmen, his first film part"
+- date: "1954"
+  text: "The Barefoot Contessa, as Kirk Edwards"
+- date: "1956"
+  text: "Forbidden Planet, as \"Doc\" Ostrow; Tales of the 77th Bengal Lancers, on television"
+- date: "1962-01-19"
+  text: "\"Dead Man's Shoes\" airs"
+- date: "1965-12-04"
+  text: "The Loner, \"The Oath\""
+- date: "1986-04-11"
+  text: "\"A Day in Beaumont\" airs"
+- date: "2012-03-27"
+  text: "Dies in Sherman Oaks, California, aged 92"
 sources:
 - title: Warren Stevens - Wikipedia
   url: https://en.wikipedia.org/wiki/Warren_Stevens
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
@@ -27,6 +52,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

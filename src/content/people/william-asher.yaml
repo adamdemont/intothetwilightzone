@@ -6,24 +6,48 @@ died_place: "Palm Desert, California"
 roles:
 - director
 - producer
-bio: >-
-  William Asher directed "Mr. Bevis," the 1960 Serling comedy starring Orson Bean as a lovable misfit with a guardian
-  angel, which was also a trial run for a series that never sold. Asher directed more than a hundred episodes of
-  I Love Lucy and produced and directed Bewitched, starring his then-wife Elizabeth Montgomery. He also directed
-  the Beach Party films for American International.
 relevance: core
 ids:
   wikidata: Q2662683
   imdb: nm0038906
+bio: >-
+  William Asher directed "Mr. Bevis" (1960), Rod Serling's comedy about an eccentric and his guardian angel,
+  with Orson Bean. Born in New York City, the son of a film producer and a stage actress, he was in the Army
+  Signal Corps in the Second World War, as a photographer. His first film as a director was Leather Gloves
+  (1948). He directed 110 of the 179 episodes of I Love Lucy. From 1964 he directed Bewitched, which starred
+  Elizabeth Montgomery, who was then his wife and had been in "Two" (1961) on The Twilight Zone, and won an
+  Emmy for it in 1966. He later produced the show as well. For the cinema he directed the beach party films,
+  from Beach Party (1963) to How to Stuff a Wild Bikini (1965), and the crime film Johnny Cool (1963).
+timeline:
+- date: "1921-08-08"
+  text: "Born in New York City"
+- date: "1948"
+  text: "Leather Gloves, his first film as a director"
+- date: "1952"
+  text: "I Love Lucy, on television"
+- date: "1957"
+  text: "The 27th Day"
+- date: "1960-06-03"
+  text: "\"Mr. Bevis\" airs"
+- date: "1963"
+  text: "Beach Party; Johnny Cool"
+- date: "1964"
+  text: "Bewitched, on television"
+- date: "1966"
+  text: "Emmy Award for Bewitched"
+- date: "2012-07-16"
+  text: "Dies in Palm Desert, California, aged 90"
 sources:
 - title: William Asher - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Asher
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: William Asher"
   url: https://www.wikidata.org/wiki/Q2662683
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors
 - people/producers

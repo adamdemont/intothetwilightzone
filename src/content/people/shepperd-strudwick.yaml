@@ -5,17 +5,43 @@ born: '1907-09-22'
 died: '1983-01-15'
 born_place: "Hillsborough, North Carolina"
 died_place: "New York City, New York"
-bio: >-
-  Shepperd Strudwick played Peter Selden, the man whose return stirs a schoolteacher's buried memory of her mother's
-  murder, in "Nightmare as a Child" (1960). His films include All the King's Men, A Place in the Sun and Joan of
-  Arc, and he worked extensively in television and on daytime soap operas.
 relevance: core
 ids:
   wikidata: Q2278200
   imdb: nm0791805
+bio: >-
+  Shepperd Strudwick was Peter Selden, the man whose return stirs a memory a schoolteacher has buried since
+  childhood, in Rod Serling's "Nightmare as a Child" (1960), with Janice Rule. Born in Hillsborough, North
+  Carolina, he went to the University of North Carolina, where he played football and basketball. He was in
+  at least thirty Broadway plays, from The Yellow Jacket (1929) to To Grandmother's House We Go (1981),
+  which brought him a Tony nomination at 73. In films he was sometimes billed as John Shepperd, as when he
+  played the lead in The Loves of Edgar Allan Poe (1942). After Navy service in the Second World War he was
+  Father Massieu in Joan of Arc (1948), Adam Stanton in All the King's Men (1949) and Anthony Vickers in A
+  Place in the Sun (1951). In daytime serials he was Jim Matthews on Another World and Victor Lord on One
+  Life to Live.
+timeline:
+- date: "1907-09-22"
+  text: "Born in Hillsborough, North Carolina"
+- date: "1929"
+  text: "The Yellow Jacket, on Broadway"
+- date: "1942"
+  text: "The Loves of Edgar Allan Poe, as Poe, billed as John Shepperd"
+- date: "1948"
+  text: "Joan of Arc, as Father Massieu"
+- date: "1949"
+  text: "All the King's Men, as Adam Stanton"
+- date: "1951"
+  text: "A Place in the Sun, as Anthony Vickers"
+- date: "1960-04-29"
+  text: "\"Nightmare as a Child\" airs"
+- date: "1981"
+  text: "To Grandmother's House We Go, on Broadway; Tony nomination"
+- date: "1983-01-15"
+  text: "Dies in New York City, aged 75"
 sources:
 - title: Shepperd Strudwick - Wikipedia
   url: https://en.wikipedia.org/wiki/Shepperd_Strudwick
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Shepperd Strudwick"
@@ -23,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:
