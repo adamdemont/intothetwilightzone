@@ -2,26 +2,51 @@ name: Royal Dano
 born: '1922-11-16'
 died: '1994-05-15'
 born_place: "New York City, New York"
-died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Royal Dano appeared in "I'll Never Leave You – Ever" (1972), a Night Gallery segment set in a rural household
-  where a wife seeks a witch's help against her husband. A lanky, gravel-voiced character actor, he worked in Johnny
-  Guitar, The Red Badge of Courage and The Outlaw Josey Wales, and voiced the Audio-Animatronic Lincoln at Disneyland.
+died_place: "Santa Monica, California"
 relevance: related
 ids:
   wikidata: Q1344213
   imdb: nm0200455
+bio: >-
+  Royal Dano was in "I'll Never Leave You – Ever" (1972) on Night Gallery, about a wife who goes to a witch
+  to be rid of her invalid husband. Born in New York City, he entertained troops in the Second World War and
+  seemed about to break through in The Red Badge of Courage (1951), but his death scene was cut after
+  preview audiences took it badly. He was Elijah in Moby Dick (1956). He was one of the faces of the
+  western, in Johnny Guitar (1954), The Outlaw Josey Wales (1976), Wagon Train and thirteen episodes of
+  Gunsmoke. He was also the voice of Abraham Lincoln in Disney's Great Moments with Mr. Lincoln. Near the
+  end he was Judge Sternwood in Twin Peaks (1990), and Digger Holt in The Dark Half (1993).
+timeline:
+- date: "1922-11-16"
+  text: "Born in New York City"
+- date: "1951"
+  text: "The Red Badge of Courage"
+- date: "1954"
+  text: "Johnny Guitar"
+- date: "1956"
+  text: "Moby Dick, as Elijah"
+- date: "1972-02-16"
+  text: "Night Gallery, \"I'll Never Leave You – Ever\""
+- date: "1976"
+  text: "The Outlaw Josey Wales"
+- date: "1990"
+  text: "Twin Peaks, as Judge Clinton Sternwood"
+- date: "1993"
+  text: "The Dark Half"
+- date: "1994-05-15"
+  text: "Dies in Santa Monica, California, aged 71"
 sources:
 - title: Royal Dano - Wikipedia
   url: https://en.wikipedia.org/wiki/Royal_Dano
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Royal Dano"
   url: https://www.wikidata.org/wiki/Q1344213
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

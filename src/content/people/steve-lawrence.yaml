@@ -2,20 +2,46 @@ name: Steve Lawrence
 roles:
 - actor
 - singer
+born_place: "Brooklyn, New York"
+died_place: "Los Angeles, California"
 born: '1935-07-08'
 died: '2024-03-07'
-bio: >-
-  Steve Lawrence starred in "The Dear Departed" (1971), a Night Gallery segment about a fake medium whose staged
-  séances bring in more than he planned. With his wife Eydie Gormé he formed one of the best-loved nightclub and
-  television singing duos, and he earned a Tony nomination for What Makes Sammy Run?
 relevance: related
+bio: >-
+  Steve Lawrence had the lead in "The Dear Departed" (1971) on Night Gallery, written by Rod Serling: a fake
+  medium who plans to be rid of his partner and keep the partner's wife. Born Sidney Liebowitz in Brooklyn,
+  he signed with King Records in 1952 and joined Steve Allen's late-night show in New York a year later. It
+  became The Tonight Show, and he stayed until 1957. His hits include "Party Doll," "Pretty Blue Eyes,"
+  "Footsteps" and the number-one record "Go Away Little Girl." On Broadway he was Sammy Glick in What Makes
+  Sammy Run? (1964) (a Tony nomination), and he and his wife, Eydie Gormé, starred together in Golden
+  Rainbow (1968). As a duo they won a Grammy for "We Got Us" and an Emmy in 1979. Film audiences know him as
+  Maury Sline in The Blues Brothers (1980).
+timeline:
+- date: "1935-07-08"
+  text: "Born Sidney Liebowitz in Brooklyn, New York"
+- date: "1953"
+  text: "Joins Steve Allen's late-night show, which becomes The Tonight Show"
+- date: "1964"
+  text: "What Makes Sammy Run?, on Broadway, as Sammy Glick"
+- date: "1968"
+  text: "Golden Rainbow, on Broadway, with Eydie Gormé"
+- date: "1971-12-01"
+  text: "Night Gallery, \"The Dear Departed\""
+- date: "1979"
+  text: "Emmy, with Eydie Gormé"
+- date: "1980"
+  text: "The Blues Brothers, as Maury Sline"
+- date: "2024-03-07"
+  text: "Dies in Los Angeles, aged 88"
 sources:
 - title: Steve Lawrence (singer) - Wikipedia
-  url: https://en.wikipedia.org/wiki/Steve_Lawrence_(singer)
+  url: https://en.wikipedia.org/wiki/Steve_Lawrence
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

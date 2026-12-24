@@ -6,18 +6,41 @@ born: '1915-01-09'
 died: '1982-10-08'
 born_place: "Buenos Aires, Argentina"
 died_place: "Los Angeles, California"
-bio: >-
-  Fernando Lamas appeared in "Hatred unto Death" (1973), one of the last Night Gallery segments, about a safari
-  couple and a vengeful gorilla. The Argentine leading man starred in MGM musicals such as The Merry Widow (1952),
-  directed episodes of television series, and inspired Billy Crystal's "You look marvelous" impression. He was the
-  father of actor Lorenzo Lamas.
 relevance: related
 ids:
   wikidata: Q1146217
   imdb: nm0482881
+bio: >-
+  Fernando Lamas was Dr. Ramirez in "Hatred unto Death" (1973) on Night Gallery, one of the last segments
+  shown, about an anthropologist and the gorilla that hates him. Born in Buenos Aires, he was already a
+  leading man in Argentina when MGM signed him in 1949. The studio put him in musicals: he was Count Danilo
+  in The Merry Widow (1952), and was in Dangerous When Wet (1953) and Rose Marie (1954). Later he worked
+  mostly in television, with a recurring part as Ramon De Vega in Run for Your Life (1965–68) and guest
+  appearances on Mission: Impossible and Charlie's Angels. He had a second career as a director, with a
+  feature film, The Violent Ones (1967), and episodes of Run for Your Life, Switch and Falcon Crest.
+timeline:
+- date: "1915-01-09"
+  text: "Born in Buenos Aires, Argentina"
+- date: "1949"
+  text: "Signs with MGM"
+- date: "1952"
+  text: "The Merry Widow, as Count Danilo"
+- date: "1953"
+  text: "Dangerous When Wet"
+- date: "1954"
+  text: "Rose Marie"
+- date: "1965"
+  text: "Run for Your Life, as Ramon De Vega"
+- date: "1967"
+  text: "Directs The Violent Ones"
+- date: "1973-05-27"
+  text: "Night Gallery, \"Hatred unto Death,\" as Dr. Ramirez"
+- date: "1982-10-08"
+  text: "Dies in Los Angeles, aged 67"
 sources:
 - title: Fernando Lamas - Wikipedia
   url: https://en.wikipedia.org/wiki/Fernando_Lamas
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Fernando Lamas"
@@ -25,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1916-01-09 to 1915-01-09: Wikidata and the Wikipedia article (revision 1388237198) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -1,19 +1,43 @@
 name: E. J. Peaker
 roles:
 - actor
+died: "2026-05-16"
+born_place: "Tulsa, Oklahoma"
 born: '1944-02-22'
-died: '2019'
-bio: >-
-  E. J. Peaker appeared in Night Gallery's comic blackout "A Matter of Semantics" (1971), set in a blood bank visited
-  by Count Dracula. She played Minnie Fay in the film of Hello, Dolly! (1969) and was a regular on the sitcom That's
-  Life.
 relevance: related
+bio: >-
+  E. J. Peaker was the nurse in "A Matter of Semantics" (1971) on Night Gallery, a short comic sketch in
+  which Count Dracula, played by Cesar Romero, tries to make a withdrawal at a blood bank. Born Edra Jean
+  Peaker in Tulsa, Oklahoma, she went to high school in Pueblo, Colorado, and studied at the universities of
+  New Mexico and Vienna. She became known in That's Life (1968), a weekly musical comedy with Robert Morse
+  in which she was Gloria Quigley. A year later she was Minnie Fay in the film of Hello, Dolly!. Television
+  kept her busy after that, with guest parts on Police Woman, The Rockford Files, Charlie's Angels and The
+  Greatest American Hero.
+timeline:
+- date: "1944-02-22"
+  text: "Born Edra Jean Peaker in Tulsa, Oklahoma"
+- date: "1968"
+  text: "That's Life, as Gloria Quigley"
+- date: "1969"
+  text: "Hello, Dolly!, as Minnie Fay"
+- date: "1971-11-10"
+  text: "Night Gallery, \"A Matter of Semantics,\" as the nurse"
+- date: "1975"
+  text: "The Rockford Files"
+- date: "1978"
+  text: "Charlie's Angels"
+- date: "1982"
+  text: "Madame's Place"
+- date: "2026-05-16"
+  text: "Dies, aged 82"
 sources:
 - title: E. J. Peaker - Wikipedia
   url: https://en.wikipedia.org/wiki/E._J._Peaker
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

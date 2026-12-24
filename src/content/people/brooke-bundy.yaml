@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1944-08-08'
 born_place: "New York City, New York"
-bio: >-
-  Brooke Bundy appeared in "Death on a Barge" (1973), the Night Gallery segment directed by Leonard Nimoy about
-  a young man who falls for a vampire living on a canal barge. She played Elaine Parker in A Nightmare on Elm Street
-  3 and 4 and appeared on General Hospital.
 relevance: related
 ids:
   wikidata: Q529961
   imdb: nm0120401
+bio: >-
+  Brooke Bundy was in "Death on a Barge" (1973) on Night Gallery, the first work Leonard Nimoy directed,
+  about a young man who falls for a beautiful girl who never comes out by day. As a teenager she worked as a
+  model in New York and went to the Professional Children's School. She came to Hollywood on vacation, and
+  stayed to act. She was soon a familiar guest on television, in Voyage to the Bottom of the Sea and
+  Bonanza, and had a part on Lassie. In the 1970s she had long parts in two daytime serials, as Rebecca
+  North on Days of Our Lives and the nurse Diana Taylor on General Hospital. Horror fans know her as Elaine
+  Parker in the third and fourth films of A Nightmare on Elm Street.
+timeline:
+- date: "1944-08-08"
+  text: "Born"
+- date: "1965"
+  text: "Voyage to the Bottom of the Sea, and Bonanza"
+- date: "1973-03-04"
+  text: "Night Gallery, \"Death on a Barge\""
+- date: "1975"
+  text: "Days of Our Lives, as Rebecca North"
+- date: "1977"
+  text: "General Hospital, as Diana Taylor"
+- date: "1987"
+  text: "A Nightmare on Elm Street 3: Dream Warriors, as Elaine Parker"
+- date: "1988"
+  text: "A Nightmare on Elm Street 4: The Dream Master"
 sources:
 - title: Brooke Bundy - Wikipedia
   url: https://en.wikipedia.org/wiki/Brooke_Bundy
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Brooke Bundy"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

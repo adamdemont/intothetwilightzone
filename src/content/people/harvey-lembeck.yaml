@@ -1,27 +1,49 @@
 name: Harvey Lembeck
 born: '1923-04-15'
-died: '1982-01-05'
 born_place: "Brooklyn, New York"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Harvey Lembeck appeared in "The Dear Departed," a second-season Night Gallery segment about a fake medium and
-  his scheming partners. He played Corporal Rocco Barbella on The Phil Silvers Show and the inept biker Eric Von
-  Zipper in American International's Beach Party films, and appeared in Stalag 17 on stage and screen. He also ran
-  a well-known comedy improvisation workshop in Los Angeles.
+died: "1982-01-06"
 relevance: related
 ids:
   wikidata: Q1587920
   imdb: nm0501183
+bio: >-
+  Harvey Lembeck was in "The Dear Departed" (1971) on Night Gallery, Rod Serling's story of a fake medium
+  whose plan to be rid of his partner backfires from beyond the grave. Born in Brooklyn, he danced at the
+  New York World's Fair of 1939 and took a degree in radio arts at New York University in 1947. Soon
+  afterward he was Sam Insigna in Mister Roberts on Broadway. He was Sergeant Harry Shapiro in the film of
+  Stalag 17 (1953), and then spent four years as Corporal Rocco Barbella on The Phil Silvers Show (1955–59).
+  He is as fondly remembered for Eric Von Zipper in Beach Party (1963) and Beach Blanket Bingo (1965). One
+  of his last parts was on Mork & Mindy.
+timeline:
+- date: "1923-04-15"
+  text: "Born in Brooklyn, New York"
+- date: "1947"
+  text: "Graduates from New York University"
+- date: "1953"
+  text: "Stalag 17, as Sergeant Harry Shapiro"
+- date: "1955"
+  text: "The Phil Silvers Show begins, with Lembeck as Corporal Barbella"
+- date: "1963"
+  text: "Beach Party, as Eric Von Zipper"
+- date: "1965"
+  text: "Beach Blanket Bingo"
+- date: "1971-12-01"
+  text: "Night Gallery, \"The Dear Departed\""
+- date: "1982-01-06"
+  text: "Dies in Los Angeles, aged 58"
 sources:
 - title: Harvey Lembeck - Wikipedia
   url: https://en.wikipedia.org/wiki/Harvey_Lembeck
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Harvey Lembeck"
   url: https://www.wikidata.org/wiki/Q1587920
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

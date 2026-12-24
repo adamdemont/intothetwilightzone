@@ -6,23 +6,48 @@ died_place: "Napa, California"
 roles:
 - actor
 - voice actor
-bio: >-
-  Peggy Webber appeared in the Night Gallery segment "I'll Never Leave You – Ever" (1972) and, decades later, voiced
-  a role in the Twilight Zone Radio Dramas adaptation of "The Trade-Ins." A radio actress from her teens, she worked
-  extensively with Jack Webb on Dragnet and later founded the California Artists Radio Theatre.
 relevance: related
 ids:
   wikidata: Q5479872
   imdb: nm0916423
+bio: >-
+  Peggy Webber was an old crone in "I'll Never Leave You – Ever" (1972) on Night Gallery, about a wife who
+  goes to a witch to be rid of her husband. Decades later she had a voice part in the Twilight Zone radio
+  drama of "The Trade-Ins." Radio was where she began, at 12, on a station in San Antonio. Born in Laredo,
+  Texas, she was heard on Dragnet, Pete Kelly's Blues and The Man Called X, and was on the television
+  Dragnet from 1952. In films she was Lady Macduff in Macbeth (1948), and was in The Wrong Man (1956) and
+  The Screaming Skull (1958). She founded the California Artists Radio Theatre, and in 2014 was the first
+  woman to receive the Norman Corwin Award for audio theater. She lived to be 100.
+timeline:
+- date: "1925-09-15"
+  text: "Born in Laredo, Texas"
+- date: "1948"
+  text: "Macbeth, as Lady Macduff"
+- date: "1952"
+  text: "Dragnet, on television"
+- date: "1956"
+  text: "The Wrong Man"
+- date: "1958"
+  text: "The Screaming Skull"
+- date: "1972-02-16"
+  text: "Night Gallery, \"I'll Never Leave You – Ever\""
+- date: "1983"
+  text: "The Smurfs, as the voice of Elderberry"
+- date: "2014"
+  text: "Norman Corwin Award for Excellence in Audio Theatre"
+- date: "2026-08-15"
+  text: "Dies in Napa, California, aged 100"
 sources:
 - title: Peggy Webber - Wikipedia
   url: https://en.wikipedia.org/wiki/Peggy_Webber
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Peggy Webber"
   url: https://www.wikidata.org/wiki/Q5479872
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2023 to 2026-08-15: Wikidata and the Wikipedia article (revision 1377251575) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

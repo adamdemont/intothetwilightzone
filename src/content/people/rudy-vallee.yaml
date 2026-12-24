@@ -2,22 +2,43 @@ name: Rudy Vallée
 roles:
 - actor
 - singer
+died_place: "Los Angeles, California"
 born: '1901-07-28'
 died: '1986-07-03'
 born_place: "Island Pond, Vermont"
-died_place: "North Hollywood, California"
-bio: >-
-  Rudy Vallée appeared with Robert Morse in "Marmalade Wine" (1971), the Night Gallery segment written and directed
-  by Jerrold Freedman from Joan Aiken's story about a man who claims to see the future. One of the first crooners
-  and radio stars of the 1920s and 1930s, he later won new fame as the company president J. B. Biggley in How to
-  Succeed in Business Without Really Trying on stage and film.
 relevance: related
 ids:
   wikidata: Q973228
   imdb: nm0884964
+bio: >-
+  Rudy Vallée was Dr. Francis Deeking in "Marmalade Wine" (1971) on Night Gallery, a retired surgeon with a
+  guest who claims that he can see the future. The guest was Robert Morse, his partner in the film of How to
+  Succeed in Business Without Really Trying (1967), where Vallée was the company president, J. B. Biggley.
+  Born Hubert Prior Vallée in Island Pond, Vermont, he was one of the first crooners and an early idol of
+  teenagers. He was on radio from 1928, had his own hour on NBC from 1929, and had hits with "The Stein
+  Song" and "Vieni, Vieni." In films he turned the fame into comedy, as John D. Hackensacker III in The Palm
+  Beach Story (1942). In 1967 he was a villain on Batman, Lord Marmaduke Ffogg.
+timeline:
+- date: "1901-07-28"
+  text: "Born Hubert Prior Vallée in Island Pond, Vermont"
+- date: "1928"
+  text: "Begins on radio in New York"
+- date: "1929"
+  text: "The Fleischmann's Yeast Hour begins on NBC; The Vagabond Lover"
+- date: "1942"
+  text: "The Palm Beach Story"
+- date: "1948"
+  text: "I Remember Mama, and Unfaithfully Yours"
+- date: "1967"
+  text: "How to Succeed in Business Without Really Trying, as J. B. Biggley"
+- date: "1971-10-06"
+  text: "Night Gallery, \"Marmalade Wine,\" as Dr. Francis Deeking"
+- date: "1986-07-03"
+  text: "Dies in Los Angeles, aged 84"
 sources:
 - title: Rudy Vallée - Wikipedia
   url: https://en.wikipedia.org/wiki/Rudy_Vallée
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Rudy Vallée"
@@ -25,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

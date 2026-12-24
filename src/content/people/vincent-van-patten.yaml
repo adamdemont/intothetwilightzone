@@ -3,18 +3,37 @@ roles:
 - actor
 born: '1957-10-17'
 born_place: "Bellerose, New York"
-bio: >-
-  Vincent Van Patten appeared as a boy in "Big Surprise" (1971), the Night Gallery segment written by Richard Matheson
-  in which an old man (John Carradine) tells three children to dig for a surprise in a field. The son of Dick Van
-  Patten, he acted in Rock 'n' Roll High School, became a professional tennis player and later co-hosted the World
-  Poker Tour on television.
 relevance: related
 ids:
   wikidata: Q3559869
   imdb: nm0887701
+bio: >-
+  Vincent Van Patten was Chris, one of the three boys sent to dig in a field, in "Big Surprise" (1971) on
+  Night Gallery, written by Richard Matheson. Born in Bellerose, New York, the son of the actor Dick Van
+  Patten, he worked steadily on television as a boy, in Bonanza, as Paul Apple in Apple's Way (1974–75) and
+  in Three for the Road (1975). His films include Rock 'n' Roll High School and Hell Night. In 1978 he
+  became a professional tennis player. He was named rookie of the year in 1979, won a tournament in Tokyo in
+  1981, and rose to number 26 in the world before he retired in 1987. Since 2003 he has been a commentator
+  on the World Poker Tour.
+timeline:
+- date: "1957-10-17"
+  text: "Born in Bellerose, New York"
+- date: "1970"
+  text: "Bonanza"
+- date: "1971-11-10"
+  text: "Night Gallery, \"Big Surprise,\" as Chris"
+- date: "1974"
+  text: "Apple's Way, as Paul Apple"
+- date: "1978"
+  text: "Turns professional in tennis"
+- date: "1981"
+  text: "Wins the Seiko World Super Tennis event in Tokyo; Hell Night"
+- date: "2003"
+  text: "Becomes a commentator on the World Poker Tour"
 sources:
 - title: Vincent Van Patten - Wikipedia
   url: https://en.wikipedia.org/wiki/Vincent_Van_Patten
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Vincent Van Patten"
@@ -22,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 - child-actor

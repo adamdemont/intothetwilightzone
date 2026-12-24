@@ -8,6 +8,38 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/e-j-peaker
+  kind: fact
+  was: "Died in 2019."
+  now: "Died May 16, 2026."
+  source:
+    title: "E. J. Peaker (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/E._J._Peaker
+- date: 2026-12-24
+  record: people/harvey-lembeck
+  kind: fact
+  was: "Died January 5, 1982."
+  now: "Died January 6, 1982. Some sources say January 7."
+  source:
+    title: "Harvey Lembeck (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Harvey_Lembeck
+- date: 2026-12-24
+  record: people/royal-dano
+  kind: fact
+  was: "Died in Los Angeles."
+  now: "Died in Santa Monica, California."
+  source:
+    title: "Royal Dano (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Royal_Dano
+- date: 2026-12-24
+  record: people/lou-antonio
+  kind: fact
+  was: "An Emmy-winning director."
+  now: "No source we read names an Emmy, so the claim is gone."
+  source:
+    title: "Lou Antonio (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Lou_Antonio
+- date: 2026-12-24
   record: people/jack-bannon
   kind: fact
   was: "Died December 25, 2017."

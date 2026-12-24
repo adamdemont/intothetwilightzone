@@ -5,22 +5,43 @@ born_place: "Ojai, California"
 died_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Larry Linville appeared in the Night Gallery segment "The Academy," about a military school for troubled boys,
-  and in an episode of The Sixth Sense, the supernatural series later folded into Night Gallery's syndication package.
-  He is best known as the pompous surgeon Major Frank Burns on M*A*S*H (1972-1977).
 relevance: related
 ids:
   wikidata: Q1347106
   imdb: nm0513271
+bio: >-
+  Larry Linville was Sloane in "The Academy" (1971) on Night Gallery, written by Rod Serling, about a
+  military school that no cadet ever leaves. Born in Ojai, California, he studied aeronautical engineering
+  at the University of Colorado, then won a scholarship to the Royal Academy of Dramatic Art in London. He
+  began at the Barter Theatre in Virginia, and was soon on television in Mannix and Mission: Impossible. A
+  year after "The Academy" he was cast as Major Frank Burns in M*A*S*H, an overzealous and inept surgeon. He
+  played him in 120 episodes and left in 1977, after five seasons. He was also in both the television film
+  The Night Stalker (1972) and the series that followed it, and later in Paper Dolls and Murder, She Wrote.
+timeline:
+- date: "1939-09-29"
+  text: "Born in Ojai, California"
+- date: "1968"
+  text: "Mannix"
+- date: "1971-10-06"
+  text: "Night Gallery, \"The Academy,\" as Sloane"
+- date: "1972"
+  text: "The Night Stalker; M*A*S*H begins, with Linville as Major Frank Burns"
+- date: "1977"
+  text: "Leaves M*A*S*H after five seasons"
+- date: "1984"
+  text: "Paper Dolls"
+- date: "2000-04-10"
+  text: "Dies in New York City, aged 60"
 sources:
 - title: Larry Linville - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Linville
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Larry Linville"
   url: https://www.wikidata.org/wiki/Q1347106
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

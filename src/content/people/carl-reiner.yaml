@@ -7,17 +7,43 @@ born: '1922-03-20'
 died: '2020-06-29'
 born_place: "The Bronx, New York"
 died_place: "Beverly Hills, California"
-bio: >-
-  Carl Reiner played the skeptical lecturer in "Professor Peabody's Last Lecture" (1971), Night Gallery's comic
-  send-up of H. P. Lovecraft's Cthulhu mythos. He created The Dick Van Dyke Show, partnered with Mel Brooks on The
-  2000 Year Old Man, directed The Jerk and All of Me, and won numerous Emmys; he was the father of Rob Reiner.
 relevance: related
 ids:
   wikidata: Q287793
   imdb: nm0005348
+bio: >-
+  Carl Reiner was the lecturer in "Professor Peabody's Last Lecture" (1971) on Night Gallery, as a professor
+  who mocks the elder gods of H. P. Lovecraft in front of a class whose names should have warned him. Born
+  in the Bronx, he wrote and performed on Your Show of Shows in the 1950s, and won two Emmys for supporting
+  parts. He then created The Dick Van Dyke Show (1961–66), wrote for it, and now and then appeared as Alan
+  Brady. As a director he made Oh, God! (1977) and The Jerk, Dead Men Don't Wear Plaid, The Man with Two
+  Brains and All of Me. He was given the Mark Twain Prize in 2000. One of his later parts was Saul in
+  Ocean's Eleven (2001).
+timeline:
+- date: "1922-03-20"
+  text: "Born in the Bronx, New York"
+- date: "1950"
+  text: "Joins Your Show of Shows"
+- date: "1961"
+  text: "The Dick Van Dyke Show, which he created"
+- date: "1967"
+  text: "Enter Laughing, his first film as director"
+- date: "1971-11-10"
+  text: "Night Gallery, \"Professor Peabody's Last Lecture\""
+- date: "1977"
+  text: "Directs Oh, God!"
+- date: "1979"
+  text: "Directs The Jerk"
+- date: "2000"
+  text: "Mark Twain Prize"
+- date: "2001"
+  text: "Ocean's Eleven, as Saul Bloom"
+- date: "2020-06-29"
+  text: "Dies in Beverly Hills, California, aged 98"
 sources:
 - title: Carl Reiner - Wikipedia
   url: https://en.wikipedia.org/wiki/Carl_Reiner
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Carl Reiner"
@@ -25,7 +51,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/writers
