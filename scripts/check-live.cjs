@@ -8,14 +8,24 @@ const { chromium } = require('playwright');
 const base = (process.argv[2] ?? 'https://intothetwilightzone.com').replace(/\/$/, '');
 const PAGES = ['/', '/search/?q=serling', '/episodes/1959/time-enough-at-last/', '/people/rod-serling/', '/songs/iron-maiden-twilight-zone/', '/media/', '/map/', '/quiz/', '/community/', '/account/', '/copyright/', '/about/'];
 
+// Cloudflare adds its visitor-counting script to every page unless Web Analytics is turned off in the dashboard. The
+// privacy notice promises no analytics, so the policy blocks it on purpose: reported, but not a failure.
+const BLOCKED_ON_PURPOSE = 'https://static.cloudflareinsights.com/';
+
 (async () => {
   const browser = await chromium.launch();
   const page = await browser.newPage();
   const findings = [];
+  const onPurpose = new Set();
   await page.addInitScript(() => {
     addEventListener('securitypolicyviolation', (e) => console.log(`BLOCKED ${e.effectiveDirective} ${e.blockedURI} ${e.sourceFile}:${e.lineNumber} ${e.sample}`));
   });
-  page.on('console', (m) => { if (m.text().startsWith('BLOCKED ')) findings.push(`${new URL(page.url()).pathname}: ${m.text()}`); });
+  page.on('console', (m) => {
+    if (!m.text().startsWith('BLOCKED ')) return;
+    const where = new URL(page.url()).pathname;
+    if (m.text().includes(` ${BLOCKED_ON_PURPOSE}`)) onPurpose.add(where);
+    else findings.push(`${where}: ${m.text()}`);
+  });
   for (const p of PAGES) {
     const res = await page.goto(base + p, { waitUntil: 'load', timeout: 30000 });
     const h = res.headers();
@@ -33,6 +43,7 @@ const PAGES = ['/', '/search/?q=serling', '/episodes/1959/time-enough-at-last/',
   if (findings.length === before) findings.push('An injected script raised no violation, so this check saw nothing');
   else findings.length = before;
   await browser.close();
+  if (onPurpose.size) console.log(`Cloudflare Web Analytics tried to load on ${onPurpose.size} pages; the policy covers it (docs/log.md, task 6).`);
   for (const f of findings) console.log(`✗ ${f}`);
   console.log(findings.length ? `${findings.length} findings.` : `✓ ${PAGES.length} live pages, nothing unexpected.`);
   process.exit(findings.length ? 1 : 0);

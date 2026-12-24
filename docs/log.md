@@ -43,6 +43,7 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 | 3 | A postal address (PO box) and phone for the DMCA agent, never his home | **Before outreach** |
 | 4 | Add `VOTE_ALERT_EMAIL` in Cloudflare (row CF-12) | Nothing; alerts go to his admin address until then |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
+| 6 | Turn off Web Analytics: [Cloudflare dashboard](https://dash.cloudflare.com/?to=/:account/web-analytics), **Manage site** beside intothetwilightzone.com, **Disable** (1 minute, free) | Nothing. Cloudflare adds a visitor-counting script by default, and our privacy notice says there is none. Our policy blocks it from 2026-12-24; this stops it at the source |
 
 ## Finished by Adam (never ask again)
 
