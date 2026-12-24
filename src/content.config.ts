@@ -296,6 +296,8 @@ const songs = defineCollection({
     // show's own theme), sample, tribute or title-reference. songConnection() in src/lib/taxonomy.mjs reads it.
     subtype: z.enum(['main-title', 'sample', 'tribute', 'title-reference']).optional(),
     lyric_excerpt: z.string().max(200).optional(),
+    // Why a song has only one source (or none published), said on its page. Required by check:data when it has one.
+    single_source: z.string().optional(),
     description: z.string().optional(),
     ...common,
   }),

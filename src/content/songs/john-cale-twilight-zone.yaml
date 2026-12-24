@@ -8,6 +8,9 @@ tz_connection: lyric-mention
 ids:
   amazon_asin: B0736B8HVQ
 sources:
+- title: "Wikipedia: Twilight Zone (disambiguation)"
+  url: https://en.wikipedia.org/wiki/Twilight_Zone_(disambiguation)
+  note: "Lists the song, its album and year."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 research_confidence: low

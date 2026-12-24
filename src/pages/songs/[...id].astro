@@ -15,8 +15,9 @@ const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '');
 const want = norm(`${d.title} (${d.artist ?? ''})`);
 const videos = (await getCollection('films')).filter((f) => !f.data.duplicate_of && f.data.kind === 'music-video' && norm(f.data.title) === want);
 ---
-<RecordPage col="songs" entry={entry} skip={['tz_connection', 'subtype']}>
+<RecordPage col="songs" entry={entry} skip={['tz_connection', 'subtype', 'single_source']}>
   <Fragment slot="facts"><dt>Connection</dt><dd>{how.label}</dd></Fragment>
+  {d.single_source && <p class="small muted">{d.single_source}</p>}
   {videos.length > 0 && (
     <section>
       <h2>Music video</h2>
