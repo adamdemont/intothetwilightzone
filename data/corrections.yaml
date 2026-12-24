@@ -8,6 +8,14 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: songs/ariana-grande-twilight-zone
+  kind: fact
+  was: "From the 2019 album thank u, next."
+  now: "A 2025 single, from Eternal Sunshine Deluxe: Brighter Days Ahead."
+  source:
+    title: "Wikipedia: Twilight Zone (Ariana Grande song)"
+    url: https://en.wikipedia.org/wiki/Twilight_Zone_(Ariana_Grande_song)
+- date: 2026-12-24
   record: people/ron-glass
   kind: credit
   was: "Played the mathematics professor in \"I of Newton\"."

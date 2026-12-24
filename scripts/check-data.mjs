@@ -58,6 +58,7 @@ for (const [key, d] of records) {
     findings.push(`${key}: no sources`);
   }
   // Plan P1: every licensed game says whether it can be played today, and when that was checked.
+  if (col === 'songs' && !d.duplicate_of && (d.sources?.length ?? 0) < 2 && !d.single_source) findings.push(`${key}: a song with one source needs a second, or single_source saying why not`);
   if (col === 'works' && d.kind === 'game' && !d.duplicate_of && d.details?.licensed && !d.availability) findings.push(`${key}: a licensed game needs an availability`);
   if (d.availability && !d.availability_checked) findings.push(`${key}: availability needs availability_checked, the day it was looked up`);
   if (col === 'works' && d.kind === 'game' && !d.duplicate_of && (d.sources?.length ?? 0) < 2 && !d.single_source) findings.push(`${key}: a game with one source needs a second, or single_source saying why not`);

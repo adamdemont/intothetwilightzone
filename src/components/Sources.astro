@@ -10,7 +10,8 @@ const pageTitle = Astro.url.pathname.replace(/^\/|\/$/g, '');
 // caveat, so the "not yet verified" note shows only where they stand alone (round 7).
 const SHEET = /research spreadsheets/i;
 const published = sources.filter((s) => !SHEET.test(s.title));
-const shown = published.length ? [...published, ...sources.filter((s) => SHEET.test(s.title)).map((s) => ({ ...s, note: 'Where this record began. The published sources are listed above.' }))] : sources;
+const shown = published.length ? [...published, ...sources.filter((s) => SHEET.test(s.title)).map((s) => ({ ...s, note: 'Where this record began. The published sources are listed above.' }))]
+  : sources.map((s) => (SHEET.test(s.title) ? { ...s, note: 'Where this record began. We have not found a published source for it yet.' } : s));
 const corrections = await correctionsAt(Astro.url.pathname);
 ---
 <section class="sources link-icons" data-pagefind-ignore>

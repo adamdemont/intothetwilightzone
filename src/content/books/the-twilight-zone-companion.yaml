@@ -4,15 +4,22 @@ authors:
 publisher: Bantam Books
 published: '1982'
 kind: reference
-description: The standard episode-by-episode guide to the original series, combining production history
-  with interviews of cast and crew. A second edition (1989) added the 1985 revival, and Silman-James later
-  issued a third edition.
+description: 'The standard guide to the original series: season overviews, an entry on every one of the 156 episodes in
+  production order, and the story of the show''s making and its battles with sponsors and executives. Marc Scott Zicree
+  built it on interviews with many of the writers and directors who worked on the series, Richard Matheson among them. Bantam
+  published it in 1982 at 447 pages. A second edition (1989) added the 1985 revival. The third, from Silman-James Press
+  in 2018, runs to more than 500 pages and adds new interviews, including George Takei and Serling''s daughter Jodi, and
+  a look at the Jordan Peele revival.'
 ids:
   goodreads: '183663'
   amazon_asin: '1935247174'
 relevance: core
 research_confidence: medium
 sources:
+- title: 'Wikipedia: The Twilight Zone Companion'
+  url: https://en.wikipedia.org/wiki/The_Twilight_Zone_Companion
+- title: 'SFFWorld: review of the third edition'
+  url: https://www.sffworld.com/?p=10980
 - title: 'openlibrary.org: The Twilight Zone Companion'
   url: https://openlibrary.org/works/OL13402428W/editions.json
   note: Read 2026-12-01 for its publisher, date, ISBN or page count.
@@ -29,7 +36,7 @@ sources:
   url: https://www.silmanjamespress.com/shop/tv/the-twilight-zone-companion-3rd-edition/
 - title: RodSerling.com books page
   url: https://rodserling.com/?p=2240
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 isbn: '0553014161'
 pages: 447
@@ -37,9 +44,25 @@ editions:
 - published: '1982'
   publisher: Bantam Books
   note: First edition.
-- publisher: Silman-James Press
+- published: '2018'
+  publisher: Silman-James Press
   format: paperback
   isbn: '9781935247173'
   pages: 504
-  note: Third edition, "revised, expanded, and completely redesigned", with new interviews and over 500 photographs. The publisher's page gives no year.
+  note: Third edition, "revised, expanded, and completely redesigned", with new interviews and over 500 photographs. SFFWorld's review dates it May 2018.
   source: https://www.silmanjamespress.com/shop/tv/the-twilight-zone-companion-3rd-edition/
+press:
+- by: Dave Pringle
+  where: Imagine, no. 9
+  date: 1983-12
+  says: Excellent value for anyone who holds the series in high esteem.
+  url: https://en.wikipedia.org/wiki/The_Twilight_Zone_Companion
+- by: Mark Yon
+  where: SFFWorld
+  says: 'On the third edition: "an essential reference work", though the production-order layout is a misstep.'
+  url: https://www.sffworld.com/?p=10980
+- by: George Spencer
+  where: Notre Dame Magazine
+  date: '2025-05-13'
+  says: 'Read beside a rewatch of every episode: Zicree often praises episodes that have aged badly.'
+  url: https://magazine.nd.edu/stories/what-im-reading-the-twilight-zone-companion-marc-scott-zicree/

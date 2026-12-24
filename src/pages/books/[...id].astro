@@ -37,12 +37,22 @@ const find: [string, string][] = isStory || d.kind === 'teleplay' ? [] : [
   ...(d.links?.publisher ? [["The publisher's page", d.links.publisher] as [string, string]] : []),
 ];
 ---
-<RecordPage col="books" entry={entry} skip={['editions', 'contents', 'contents_source', 'announced', 'pages', 'isbn']}>
+<RecordPage col="books" entry={entry} skip={['editions', 'contents', 'contents_source', 'announced', 'pages', 'isbn', 'press']}>
   <Fragment slot="facts">
     {d.announced && <><dt>Status</dt><dd>Announced by its publisher, not yet published</dd></>}
     {d.isbn && <><dt>ISBN</dt><dd>{d.isbn}</dd></>}
     {d.pages && <><dt>Pages</dt><dd>{d.pages}</dd></>}
   </Fragment>
+  {(d.press ?? []).length > 0 && (
+    <section>
+      <h2>What reviewers said</h2>
+      <ul class="plain">
+        {d.press.map((v: any) => (
+          <li>{v.says} <span class="small muted">{[v.by, v.where, v.date && date(v.date)].filter(Boolean).join(' · ')} (<a href={v.url}>{site(v.url)}</a>)</span></li>
+        ))}
+      </ul>
+    </section>
+  )}
   {contents.length > 0 && (
     <section>
       <h2>Contents</h2>

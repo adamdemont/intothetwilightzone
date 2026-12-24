@@ -4,14 +4,17 @@ authors:
 publisher: DAW Books
 published: '1993'
 kind: anthology
-description: The first of Carol Serling's DAW anthologies of new Twilight Zone-style stories by contemporary
-  writers. It also includes Rod Serling's previously unpublished story 'Suggestion'.
+description: The first of Carol Serling's DAW anthologies of new stories in the spirit of the show, sixteen in all, by writers
+  including Alan Dean Foster and W. Warren Wagar. It also prints Rod Serling's previously unpublished story "Suggestion",
+  about hypnotism at a cocktail party.
 ids:
   goodreads: '1456799'
   amazon_asin: '0886775256'
 relevance: core
 research_confidence: medium
 sources:
+- title: Publishers Weekly review
+  url: https://publishersweekly.com/9780886775254
 - title: 'Open Library: Journeys to the Twilight Zone (all editions)'
   url: https://openlibrary.org/works/OL1674720W
   note: 'Read 2026-12-01 for its editions: dates, publishers, ISBNs and page counts.'
@@ -24,7 +27,7 @@ sources:
   url: https://biblio.co.uk/book/journeys-twilight-zone-daw-book-collectors/d/200825399
 - title: Worlds Without End
   url: https://www.worldswithoutend.com/novel.asp?id=36711
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 isbn: '0886775256'
 pages: 287
@@ -103,3 +106,8 @@ contents:
   note: first published 1972
   story: suggestion-serling-story
 contents_source: https://fantlab.ru/edition364650
+press:
+- where: Publishers Weekly
+  date: '1993-01-04'
+  says: 'Unimpressed: readers are "transported into ennui", though Serling''s own dialogue is praised.'
+  url: https://publishersweekly.com/9780886775254

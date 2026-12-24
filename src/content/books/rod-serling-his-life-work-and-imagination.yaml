@@ -4,14 +4,17 @@ authors:
 publisher: University Press of Mississippi
 published: '2018'
 kind: biography
-description: A full-length critical biography covering Serling's whole career, including radio, live television,
-  The Twilight Zone, Night Gallery and his film work, drawing on archival papers.
+description: 'Nicholas Parisi''s study is part biography, part videography and part criticism, and it covers the whole career:
+  radio, live television, The Twilight Zone, Night Gallery and the films. It draws on Serling''s correspondence, speeches,
+  unpublished writing and scripts that were never produced. Anne Serling wrote the foreword.'
 ids:
   goodreads: '40003994'
   amazon_asin: 149684646X
 relevance: core
 research_confidence: high
 sources:
+- title: 'Learning on Screen: review by Sergio Angelini'
+  url: https://learningonscreen.ac.uk/viewfinder/reviews/rod-serling-his-life-work-and-imagination-nicholas-parisi
 - title: 'Google Books: Rod Serling: His Life, Work, and Imagination'
   url: https://books.google.com/books?vid=ISBN9781496817501
   note: Read 2026-12-01 for its isbn, pages.
@@ -22,7 +25,16 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: University Press of Mississippi
   url: https://www.upress.state.ms.us/Books/R/Rod-Serling
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 isbn: '9781496817501'
 pages: 541
+press:
+- by: Charles de Lint
+  where: The Magazine of Fantasy & Science Fiction
+  says: Clear, readable prose "that's never pedantic".
+  url: https://www.upress.state.ms.us/Books/R/Rod-Serling
+- by: Sergio Angelini
+  where: Learning on Screen (Viewfinder)
+  says: Close to definitive on credits and career details, but the structure is confusing and the synopses run long.
+  url: https://learningonscreen.ac.uk/viewfinder/reviews/rod-serling-his-life-work-and-imagination-nicholas-parisi

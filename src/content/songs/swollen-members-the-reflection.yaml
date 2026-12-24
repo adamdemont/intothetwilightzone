@@ -5,6 +5,7 @@ tz_connection: reference
 description: The Vancouver group samples Jerry Goldsmith's score for the Spielberg-directed "Kick the Can" segment
   of the 1983 film.
 subtype: sample
+single_source: "One source: WhoSampled, where listeners log samples. Samples like this are seldom credited in print."
 sources:
 - title: whosampled.com
   url: https://www.whosampled.com/sample/27663/Swollen-Members-The-Reflection-Jerry-Goldsmith-Kick-the-Can/

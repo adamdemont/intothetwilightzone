@@ -8,8 +8,12 @@ tz_connection: reference
 ids:
   amazon_asin: B07R57CX3T
 sources:
+- title: "Wikipedia: Twilight Zone (Iron Maiden song)"
+  url: https://en.wikipedia.org/wiki/Twilight_Zone_(Iron_Maiden_song)
+  note: "Release, writers and chart. It does not mention the show."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 research_confidence: medium
 description: Iron Maiden's 1981 single (added to the US edition of Killers), sung by the ghost of a man trying to
-  reach the woman he loved. It borrows the show's name for its title.
+  reach the woman he loved. Dave Murray and Steve Harris wrote it, and it
+  reached No. 31 in the UK. It borrows the show's name for its title.

@@ -5,8 +5,10 @@ publisher: Citadel Press
 published: '2013-04-30'
 isbn: '9780806536156'
 kind: memoir
-description: Anne Serling's memoir of growing up with her father, mixing family recollections with her
-  grief after his death in 1975 and an account of his career.
+description: Anne Serling's memoir of her father. Away from work she remembers a caring, playful man and family summers
+  in upstate New York. She also follows the war wound he carried home and the writing that helped him cope with it, his
+  fights with CBS and later with Universal over Night Gallery, his turn to teaching at Antioch College, and her own long
+  grief after his death in 1975, at 50.
 ids:
   goodreads: '15815000'
   amazon_asin: '1948986310'
@@ -22,6 +24,15 @@ sources:
   url: https://kirkusreviews.com/book-reviews/anne-serling/as-i-knew-him
 - title: Publishers Weekly
   url: https://publishersweekly.com/978-0-8065-3615-6
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 pages: 296
+press:
+- where: Kirkus Reviews
+  date: '2013-04-15'
+  says: '"A piquant memoir" that pairs memories of a remarkable father with an able reading of his work.'
+  url: https://kirkusreviews.com/book-reviews/anne-serling/as-i-knew-him
+- where: Publishers Weekly
+  date: '2013-05-13'
+  says: 'Favorable: it shows a man "remembered fondly" in both life and art.'
+  url: https://publishersweekly.com/978-0-8065-3615-6
