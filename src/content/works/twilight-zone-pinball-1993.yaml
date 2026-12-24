@@ -45,6 +45,9 @@ ids:
   ipdb: '2684'
   wikipedia: Twilight_Zone_(pinball)
 sources:
+- title: 'Arcade Club: Twilight Zone pinball'
+  url: https://www.arcadeclub.co.uk/games/pinball-twilight-zone/
+  note: 'Lists a machine at all three branches and warns that machines rotate (read 2026-12-24).'
 - title: Wikipedia
   url: https://en.wikipedia.org/wiki/Twilight_Zone_(pinball)
 - title: Wikipedia
@@ -58,7 +61,7 @@ sources:
 - title: 'Arcade History: Twilight Zone [Model 50020]'
   url: https://www.arcade-history.com/game/5286/
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-24'
 relevance: core
 media:
 - type: document
@@ -81,3 +84,6 @@ media:
   url: https://cgmusic.net/TZ/TwilightZonePinballSoundtrackOriginalVersion.mp3
   host: cgmusic.net (composer's own site)
   rights: licensed
+availability: at a venue
+availability_checked: '2026-12-24'
+availability_note: 'No longer made. Pinball arcades and museums still run them: Arcade Club in England lists one at Bury, Leeds and Blackpool, but machines rotate, so ask first. Used machines are sold privately, and Pinball FX sells a digital version.'

@@ -11,6 +11,7 @@ import { allPeople } from './data';
 import { slugify } from './slug';
 import { THEME, themesOfTags } from './themes';
 import { watchFor, watchShort } from './watch';
+import { AVAILABILITY } from './works';
 import { podcastIndex } from './podcast-episodes';
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -573,7 +574,7 @@ export async function groupTables(): Promise<Map<string, Table>> {
     for (const s of shelvesOf(get('games'))) for (const e of s.entries) {
       const d = rec(e)?.data ?? {};
       const cat = s.slug === 'pinball-arcade' ? (e.group === 'Slot machines' ? 'Slot machine' : 'Pinball') : s.slug === 'game-homages' && e.group === 'Fan-made games' ? 'Fan-made game' : SHELF[s.slug] ?? s.title;
-      const status = /unreleased|unmade|never|cancel/i.test(`${e.group ?? ''}`) ? 'Unreleased or unmade' : /proposed/i.test(`${e.group ?? ''}`) ? 'Proposed, never made' : /rumou?red/i.test(`${e.title} ${e.group ?? ''}`) ? 'Rumored' : 'Released';
+      const status = d.availability ? AVAILABILITY[d.availability] : /unreleased|unmade|never|cancel/i.test(`${e.group ?? ''}`) ? 'Unreleased or unmade' : /proposed/i.test(`${e.group ?? ''}`) ? 'Proposed, never made' : /rumou?red/i.test(`${e.title} ${e.group ?? ''}`) ? 'Rumored' : 'Released';
       b.add(e, { v: { cat, platform: d.details?.platform ?? d.details?.platforms, maker: d.publisher ?? d.creator, status }, o: { year: yearIn(d.year ?? e.meta) } });
     }
     for (const e of get('homages').subs.find((s) => s.slug === 'fan-made')?.entries.filter((x) => x.group === 'Fan games') ?? []) { const d = rec(e)?.data ?? {}; b.add(e, { v: { cat: 'Fan-made game', maker: d.creator, status: 'Released' }, o: { year: yearIn(d.year ?? e.meta) } }); }

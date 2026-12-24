@@ -38,3 +38,14 @@ export function detailText(v: unknown): string {
   if (typeof v === 'boolean') return v ? 'Yes' : 'No';
   return String(v);
 }
+
+/** Can a game be played today? The wording used in the Play table's Status column and on each game's page. */
+export const AVAILABILITY: Record<string, string> = {
+  'on sale': 'On sale',
+  free: 'Free',
+  'at a venue': 'At a venue',
+  'second-hand only': 'Second-hand only',
+  'no longer sold': 'No longer sold',
+  'not found': 'Not found on sale',
+  'never released': 'Never released',
+};

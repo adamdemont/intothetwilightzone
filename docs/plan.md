@@ -63,7 +63,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | | Essays | [essays](plans/research-essays.md) | Complete | |
 | | Magazines | [magazines](plans/research-magazines.md) | Complete | 17 cover artists unknown |
 | | Scripts, Short stories | [scripts](plans/research-scripts.md), [short stories](plans/research-short-stories.md) | Complete | |
-| Play | Games | [games](plans/research-games.md) | First pass only | Module P1 below |
+| Play | Games | [games](plans/research-games.md) | Complete | 17 games rest on one source, each says why |
 | Collect | Everything to own | [second pass](plans/collect-second-pass-2026-12-04.md) | Complete | Undated releases with no non-shop source |
 | Legacy | Everything it inspired | [discover](plans/research-discover.md) | Complete | About 200 links are fan-noted, labelled so |
 | Trust and members | Accounts, lists, votes | [accounts](plans/fan-accounts.md), [votes](plans/fan-votes.md) | Complete | |
@@ -80,7 +80,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | 3 | **T3 How we source, and corrections** | The page a rights holder would read first. | Built 2026-12-24 |
 | 4 | **T4 One Community page** | Approved 2026-12-10; ten empty forums look abandoned. **On hold:** Adam skipped the mockup card on 2026-12-24. | 1 pull request |
 | 5 | **D1 People in depth** | The biggest content gap. | Batches of about 40 people |
-| 6 | **P1 Play, second pass** | The thinnest group: 23 of 45 games have one source. | 2 pull requests |
+| 6 | **P1 Play, second pass** | Built 2026-12-24: availability on all 17 licensed games, second sources or a stated reason for the rest. `ages`, `contents` and `playtime` were left out: the details already hold them. | Done |
 | 7 | **R1 to R6 Expert rounds** | Adam, 2026-12-24: cover the whole franchise and all it influenced, and make each section worth playing with. R1 runs beside D1. | 6 rounds |
 
 Fitted in alongside: a published source for each of the 128 records that rest only on Adam's spreadsheets, the "Not filmed" list for Night Gallery, splitting the three heavy pages, the gap before Favorite while vote counts load, and one spelling style throughout.

@@ -21,6 +21,12 @@ ids:
   mobygames: '193897'
   imdb: tt16288668
 sources:
+- title: 'QuestStoreDB: The Twilight Zone'
+  url: https://queststoredb.com/game/the-twilight-zonetm/3508802139177629
+  note: 'Player modes: standing, sitting and room-scale; comfort rating: comfortable (read 2026-12-24).'
+- title: 'Fun Train: FAQ'
+  url: https://www.funtrainvr.com/faq
+  note: 'Says one purchase includes all chapters (read 2026-12-24).'
 - title: 'IMDbPro: The Twilight Zone VR, tt16288668'
   url: https://pro.imdb.com/title/tt16288668
   note: IMDb id from Adam's notes (2026-12-11), confirmed 2026-12-11.
@@ -56,7 +62,7 @@ sources:
 - title: 'Fun Train VR: History of The Twilight Zone'
   url: https://funtrainvr.com/updates/2023/9/12/history-of-the-twilight-zone
 research_confidence: medium
-last_verified: '2026-11-20'
+last_verified: '2026-12-24'
 relevance: core
 media:
 - type: video
@@ -75,3 +81,7 @@ media:
   url: https://funtrainvr.com/updates/2023/9/12/history-of-the-twilight-zone
   host: Fun Train (developer)
   rights: licensed
+availability: on sale
+availability_checked: '2026-12-24'
+availability_url: https://www.funtrainvr.com/faq
+availability_note: 'One purchase includes every chapter. It needs a Meta Quest or PlayStation VR2 headset; the Quest version can be played sitting or standing.'
