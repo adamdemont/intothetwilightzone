@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1970-09-30'
 born_place: "West Point, New York"
-bio: >-
-  Tony Hale appeared in "Downtime" (2020), a second-season episode of Jordan Peele's revival in which a hotel manager
-  discovers her world is a virtual simulation. He won two Emmys as Gary Walsh on Veep, played Buster Bluth on Arrested
-  Development and voiced Forky in Toy Story 4.
 relevance: core
 ids:
   wikidata: Q601032
   imdb: nm0355024
+bio: >-
+  Tony Hale was Tom in "Downtime" (2020), an episode of the 2019 series written by Jordan Peele, in which a
+  newly promoted hotel manager is told that her life is not what she believed. Born in West Point, New York,
+  he took a degree in journalism at Samford University, then studied acting in New York at the Barrow Group
+  and the William Esper Studio. He became known as Buster Bluth in Arrested Development, which began in
+  2003. As Gary Walsh, the devoted aide in Veep (2012–19), he won Emmys in 2013 and 2015. He was the voice
+  of Forky in Toy Story 4 and of Fear in Inside Out 2. He won a Children's and Family Emmy for The
+  Mysterious Benedict Society.
+timeline:
+- date: "1970-09-30"
+  text: "Born in West Point, New York"
+- date: "2003"
+  text: "Arrested Development, as Buster Bluth"
+- date: "2012"
+  text: "Veep, as Gary Walsh"
+- date: "2013"
+  text: "First Emmy for Veep"
+- date: "2019"
+  text: "Toy Story 4, voice of Forky"
+- date: "2020-06-25"
+  text: "The Twilight Zone (2019), \"Downtime,\" as Tom"
+- date: "2024"
+  text: "Inside Out 2, voice of Fear"
 sources:
 - title: Tony Hale - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Hale
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: Tony Hale"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 2019-series
 categories:

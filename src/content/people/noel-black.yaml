@@ -5,23 +5,49 @@ born_place: "Chicago, Illinois"
 died_place: "Santa Barbara, California"
 roles:
 - director
-bio: >-
-  Noel Black directed two episodes of the 1985 Twilight Zone revival, "To See the Invisible Man" (1986), from Robert
-  Silverberg's story, and "Song of the Younger World" (1987). He is best known for the cult thriller Pretty Poison
-  (1968), with Anthony Perkins and Tuesday Weld.
 relevance: core
 ids:
   wikidata: Q3342653
   imdb: nm0085457
+bio: >-
+  Noel Black directed two episodes of the 1985 series: "To See the Invisible Man" (1986), from Robert
+  Silverberg's story of a man sentenced to a year in which nobody may notice him, and "Song of the Younger
+  World" (1987). Critics have ranked the first among the best of the series. Born in Chicago, Black took two
+  degrees in film at UCLA. His short film Skaterdater (1965), told without dialogue, won the top prize for a
+  short at Cannes and was nominated for an Academy Award. His first feature was Pretty Poison (1968), with
+  Anthony Perkins and Tuesday Weld, which won a New York Film Critics Circle award for its screenplay. He
+  went on to direct for Kojak, Quincy, M.E., McCloud and Hawaii Five-O, and made A Man, a Woman, and a Bank
+  and Private School.
+timeline:
+- date: "1937-06-30"
+  text: "Born in Chicago, Illinois"
+- date: "1965"
+  text: "Skaterdater"
+- date: "1966"
+  text: "Skaterdater wins at Cannes"
+- date: "1968"
+  text: "First feature, Pretty Poison"
+- date: "1979"
+  text: "A Man, a Woman, and a Bank"
+- date: "1983"
+  text: "Private School"
+- date: "1986-01-31"
+  text: "Directs \"To See the Invisible Man\" for The Twilight Zone"
+- date: "1987-07-17"
+  text: "Directs \"Song of the Younger World\" for The Twilight Zone"
+- date: "2014-07-05"
+  text: "Dies in Santa Barbara, California, aged 77"
 sources:
 - title: Noel Black - Wikipedia
   url: https://en.wikipedia.org/wiki/Noel_Black
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Noel Black"
   url: https://www.wikidata.org/wiki/Q3342653
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1985-series
 categories:

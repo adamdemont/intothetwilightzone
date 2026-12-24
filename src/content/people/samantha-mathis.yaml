@@ -3,22 +3,48 @@ born: '1970-05-12'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Samantha Mathis appeared in "Into the Light" (2003), an episode of the 2002 Twilight Zone revival. She starred
-  in Pump Up the Volume, The Thing Called Love, Little Women (1994) and American Psycho.
 relevance: core
 ids:
   wikidata: Q237190
   imdb: nm0000526
+bio: >-
+  Samantha Mathis was Rachel Stark in "Into the Light" (2003), an episode of the 2002 series directed by Lou
+  Diamond Phillips. She is a teacher who can see in a face that someone is about to die, an idea that goes
+  back to Rod Serling's "The Purple Testament." Born in Brooklyn, she made her film debut in Pump Up the
+  Volume (1990), and was the voice of Crysta in FernGully (1992). She led The Thing Called Love (1993), and
+  was in Little Women, The American President, Broken Arrow, American Psycho and The Punisher. On television
+  she has been in Under the Dome, The Strain and Billions. From 2015 to 2019 she was a national vice
+  president of the actors' union SAG-AFTRA.
+timeline:
+- date: "1970-05-12"
+  text: "Born in Brooklyn, New York"
+- date: "1990"
+  text: "First film, Pump Up the Volume"
+- date: "1993"
+  text: "The Thing Called Love"
+- date: "1994"
+  text: "Little Women"
+- date: "1996"
+  text: "Broken Arrow"
+- date: "2000"
+  text: "American Psycho"
+- date: "2003-02-12"
+  text: "The Twilight Zone (2002), \"Into the Light,\" as Rachel Stark"
+- date: "2013"
+  text: "Under the Dome"
+- date: "2015"
+  text: "National vice president of SAG-AFTRA"
 sources:
 - title: Samantha Mathis - Wikipedia
   url: https://en.wikipedia.org/wiki/Samantha_Mathis
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Samantha Mathis"
   url: https://www.wikidata.org/wiki/Q237190
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 2002-series
 categories:

@@ -1,25 +1,44 @@
 name: Tim Thomerson
-born: '1946'
 born_place: "Coronado, California"
 roles:
 - actor
-bio: >-
-  Tim Thomerson appeared in "Take My Life...Please!" (1986), a 1985-revival segment about a dead comedian who finds
-  himself performing for an afterlife audience. A stand-up comic turned actor, he is best known as Jack Deth in
-  the Trancers films and for Near Dark.
+born: "1946-04-08"
 relevance: core
 ids:
   wikidata: Q2434326
   imdb: nm0859772
+bio: >-
+  Tim Thomerson was Billy Diamond in "Take My Life...Please!" (1986), a segment of the 1985 series about a
+  self-centered comedian who dies and finds himself performing in the afterlife. He knew the work: he had
+  been a stand-up comedian himself. Born in Coronado, California, he served as an Army National Guard cook,
+  and decided to act while building sets at the Old Globe Theatre in San Diego. On television he was
+  Gene/Jean in the space comedy Quark (1977–78). He is best known as Jack Deth, the time-traveling policeman
+  of Trancers (1985) and its sequels. He was also in Zone Troopers, Near Dark, Dollman and Fear and Loathing
+  in Las Vegas.
+timeline:
+- date: "1946-04-08"
+  text: "Born in Coronado, California"
+- date: "1977"
+  text: "Quark, as Gene/Jean"
+- date: "1985"
+  text: "Trancers, as Jack Deth"
+- date: "1986-03-28"
+  text: "The Twilight Zone, \"Take My Life...Please!\" as Billy Diamond"
+- date: "1987"
+  text: "Near Dark"
+- date: "1991"
+  text: "Dollman"
 sources:
 - title: Tim Thomerson - Wikipedia
   url: https://en.wikipedia.org/wiki/Tim_Thomerson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Tim Thomerson"
   url: https://www.wikidata.org/wiki/Q2434326
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1985-series
 categories:

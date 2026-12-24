@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1968-03-06'
 born_place: "Queens, New York"
-bio: >-
-  Moira Kelly guest-starred in "Found and Lost" (2002), an episode of the UPN revival. She starred in The Cutting
-  Edge and Chaplin, voiced the adult Nala in The Lion King, and played Mandy Hampton on The West Wing and Karen
-  Roe on One Tree Hill.
 relevance: core
 ids:
   wikidata: Q237537
   imdb: nm0446702
+bio: >-
+  Moira Kelly was Elizabeth Wicker in "Found and Lost" (2002), an episode of the 2002 series about a
+  businessman given the chance to go back and win the woman he let slip away. Bill Mumy, the boy of "It's a
+  Good Life," wrote it with Frederick Rappaport. Born in Queens, New York, Kelly went to Marymount Manhattan
+  College. In 1992 she was in Twin Peaks: Fire Walk with Me and Chaplin, and starred as the figure skater in
+  The Cutting Edge. She was the voice of the grown Nala in The Lion King (1994), and played Dorothy Day in
+  Entertaining Angels (1996). On television she was Mandy Hampton in the first season of The West Wing and
+  Karen Roe in One Tree Hill (2003–09).
+timeline:
+- date: "1968-03-06"
+  text: "Born in Queens, New York"
+- date: "1992"
+  text: "The Cutting Edge, Chaplin and Twin Peaks: Fire Walk with Me"
+- date: "1994"
+  text: "The Lion King, voice of Nala"
+- date: "1996"
+  text: "Entertaining Angels, as Dorothy Day"
+- date: "1999"
+  text: "The West Wing, as Mandy Hampton"
+- date: "2002-11-27"
+  text: "The Twilight Zone (2002), \"Found and Lost,\" as Elizabeth Wicker"
+- date: "2003"
+  text: "One Tree Hill, as Karen Roe"
 sources:
 - title: Moira Kelly - Wikipedia
   url: https://en.wikipedia.org/wiki/Moira_Kelly
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Moira Kelly"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

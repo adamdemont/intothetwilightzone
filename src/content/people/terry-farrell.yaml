@@ -3,16 +3,35 @@ roles:
 - actor
 born: '1963-11-19'
 born_place: "Cedar Rapids, Iowa"
-bio: >-
-  Terry Farrell starred as Marsha White, a shopper trapped after hours among department-store mannequins, in the
-  1986 remake of "The After Hours." She went on to play Jadzia Dax on Star Trek: Deep Space Nine and Reggie on Becker.
 relevance: core
 ids:
   wikidata: Q258612
   imdb: nm0000395
+bio: >-
+  Terry Farrell was Marsha Cole in the 1986 version of Rod Serling's "The After Hours," the shopper who is
+  locked in a department store after closing, where the mannequins seem to know her. Rockne S. O'Bannon
+  rewrote it for the 1985 series; Anne Francis had played the part in 1960. Born in Cedar Rapids, Iowa,
+  Farrell began as a model and studied acting on the side, later with Stella Adler. She had a leading part
+  in the series Paper Dolls (1984), and her first film was Back to School (1986). She is best known as
+  Jadzia Dax, the science officer of Star Trek: Deep Space Nine, for its first six seasons (1993–98). She
+  was then Reggie in 94 episodes of the comedy Becker.
+timeline:
+- date: "1963-11-19"
+  text: "Born in Cedar Rapids, Iowa"
+- date: "1984"
+  text: "Paper Dolls"
+- date: "1986"
+  text: "First film, Back to School"
+- date: "1986-10-18"
+  text: "The Twilight Zone, \"The After Hours,\" as Marsha Cole"
+- date: "1993"
+  text: "Star Trek: Deep Space Nine, as Jadzia Dax"
+- date: "1998"
+  text: "Becker, as Reggie"
 sources:
 - title: Terry Farrell (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_Farrell_(actress)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Terry Farrell (actress)"
@@ -20,6 +39,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
