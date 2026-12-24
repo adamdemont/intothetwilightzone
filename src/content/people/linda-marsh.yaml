@@ -3,18 +3,37 @@ roles:
 - actor
 born: '1939-02-08'
 born_place: "New York City, New York"
-bio: >-
-  Linda Marsh played Pamela, the strange young woman who draws a psychiatrist to a mysterious farmhouse, in Night
-  Gallery's "The Phantom Farmhouse" (1971), adapted from Seabury Quinn's werewolf story. She made her film debut
-  in Elia Kazan's America America (1963) and worked in theater and television, later becoming a writer and story
-  editor.
 relevance: related
 ids:
   wikidata: Q6551797
   imdb: nm0550604
+bio: >-
+  Linda Marsh played Pamela in "The Phantom Farmhouse" (1971) on Night Gallery, the mysterious woman from a
+  house in the woods with whom a psychiatrist falls in love. Born Linda Cracovaner in New York City, she
+  spent two years at Bennington College. Her first film was Elia Kazan's America, America (1963), which
+  brought her a Golden Globe nomination. In 1964 she was Ophelia to Richard Burton's Hamlet on Broadway, in
+  the production directed by John Gielgud that was also filmed. She was later in Che! (1969), Homebodies and
+  Freebie and the Bean (both 1974). On television she was a guest on Perry Mason, Hawaii Five-O, Gunsmoke
+  and The Waltons, and was in The Dark Secret of Harvest Home (1978).
+timeline:
+- date: "1939-02-08"
+  text: "Born Linda Cracovaner in New York City"
+- date: "1963"
+  text: "America, America, her first film"
+- date: "1964"
+  text: "Hamlet, on Broadway, as Ophelia"
+- date: "1969"
+  text: "Che!"
+- date: "1971-10-20"
+  text: "Night Gallery, \"The Phantom Farmhouse,\" as Pamela"
+- date: "1974"
+  text: "Homebodies, and Freebie and the Bean"
+- date: "1978"
+  text: "The Dark Secret of Harvest Home"
 sources:
 - title: Linda Marsh - Wikipedia
   url: https://en.wikipedia.org/wiki/Linda_Marsh
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Linda Marsh"
@@ -22,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

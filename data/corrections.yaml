@@ -8,6 +8,14 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/kathryn-hays
+  kind: fact
+  was: "Born July 26, 1933."
+  now: "Born July 26, 1934."
+  source:
+    title: "Kathryn Hays (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Kathryn_Hays
+- date: 2026-12-24
   record: songs/ariana-grande-twilight-zone
   kind: fact
   was: "From the 2019 album thank u, next."

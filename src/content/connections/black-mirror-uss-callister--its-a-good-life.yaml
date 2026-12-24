@@ -1,13 +1,16 @@
 from: films/black-mirror-uss-callister
 to: 1959/its-a-good-life
 kind: inspired-by
-confidence: documented
-evidence: 'Wikipedia, citing an Entertainment Weekly interview with the makers, says the episode was conceived largely
-  with ''It''s a Good Life'' in mind: a man with godlike control over the people trapped in his world.'
+confidence: confirmed-by-creator
+evidence: 'Asked by Entertainment Weekly in 2017 whether "It''s a Good Life" inspired the episode, Charlie Brooker
+  said "You may well be right!", called it "still utterly terrifying" and added: "That was the starting point." Both
+  have someone with godlike control over the people trapped in his world.'
 sources:
+- title: How Black Mirror Outdid a Classic Twilight Zone Episode (/Film, Michael Boyle, March 31, 2024)
+  url: https://www.slashfilm.com/1546850/black-mirror-uss-callister-episode-twilight-zone-good-life
 - title: USS Callister (Wikipedia)
   url: https://en.wikipedia.org/wiki/USS_Callister
 - title: It's a Good Life (The Twilight Zone) (Wikipedia)
   url: https://en.wikipedia.org/wiki/It%27s_a_Good_Life_(The_Twilight_Zone)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

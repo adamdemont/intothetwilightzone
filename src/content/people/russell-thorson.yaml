@@ -5,17 +5,41 @@ born: '1906-10-14'
 died: '1982-07-06'
 born_place: "Eau Claire, Wisconsin"
 died_place: "California, United States"
-bio: >-
-  Russell Thorson appeared in "Spectre in Tap-Shoes" (1972), a third-season Night Gallery hour about a woman haunted
-  by her dead twin sister. A radio veteran of One Man's Family and I Love a Mystery, he later worked steadily as
-  a character actor in film and television.
 relevance: related
 ids:
   wikidata: Q7381823
   imdb: nm0861776
+bio: >-
+  Russell Thorson was in "Spectre in Tap-Shoes" (1972) on Night Gallery, with Sandra Dee as a woman haunted
+  by the sound of her dead twin's dancing. Born in Eau Claire, Wisconsin, he moved to Montana at 12 and took
+  a journalism degree at the University of Montana in 1930. Radio made his name: he was Jack Packard, who
+  led the adventures in I Love a Mystery, from 1949 to 1952, and Paul Barbour in One Man's Family. He came
+  to films with Double Dynamite (1951) and was later in Johnny Concho (1956), The Stalking Moon (1968) and
+  Walking Tall (1973). On television he was Lieutenant Otto Lindstrom in The Detectives, from 1959 to 1961,
+  and a guest on Perry Mason, Hawaii Five-O and The Rockford Files.
+timeline:
+- date: "1906-10-14"
+  text: "Born in Eau Claire, Wisconsin"
+- date: "1930"
+  text: "Journalism degree, University of Montana"
+- date: "1949"
+  text: "I Love a Mystery, on the radio, as Jack Packard"
+- date: "1951"
+  text: "Double Dynamite, his first film"
+- date: "1959"
+  text: "The Detectives, as Lieutenant Otto Lindstrom"
+- date: "1968"
+  text: "The Stalking Moon"
+- date: "1972-10-29"
+  text: "Night Gallery, \"Spectre in Tap-Shoes\""
+- date: "1973"
+  text: "Walking Tall"
+- date: "1982-07-06"
+  text: "Dies aged 75"
 sources:
 - title: Russell Thorson - Wikipedia
   url: https://en.wikipedia.org/wiki/Russell_Thorson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Russell Thorson"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1906-10-10 to 1906-10-14: Wikidata and the Wikipedia article (revision 1379137183) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

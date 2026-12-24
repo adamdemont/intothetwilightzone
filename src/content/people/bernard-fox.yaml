@@ -1,27 +1,55 @@
 name: Bernard Fox
 born: '1927-05-11'
 died: '2016-12-14'
-born_place: "Port Talbot, United Kingdom"
 died_place: "Van Nuys, California"
 roles:
 - actor
-bio: >-
-  Bernard Fox appeared in "House – with Ghost" (1971), a comic Night Gallery segment about a man who wants a haunted
-  house to scare off his wife. The Welsh-born actor is best remembered as the warlock Dr. Bombay on Bewitched and
-  as Colonel Crittendon on Hogan's Heroes, and appeared in Titanic (1997).
+born_place: "Port Talbot, Wales"
 relevance: related
 ids:
   wikidata: Q707734
   imdb: nm0288882
+bio: >-
+  Bernard Fox was in "House – with Ghost" (1971) on Night Gallery as Mr. Canby and as the ghost, in a comedy
+  about a husband who buys an English country house hoping its ghost will scare off his wife. Born Bernard
+  Lawson in Port Talbot, Wales, he was the fifth generation of a family of performers and the nephew of the
+  actor Wilfrid Lawson. By 14 he was an apprentice assistant theater manager, and he served in the Royal
+  Navy in the Second World War and in Korea. American viewers knew him as the warlock Dr. Bombay on
+  Bewitched, Colonel Crittendon on Hogan's Heroes and Malcolm Merriweather on The Andy Griffith Show. He
+  sailed on the Titanic twice, as the lookout Frederick Fleet in A Night to Remember (1958) and as Colonel
+  Archibald Gracie in Titanic (1997).
+timeline:
+- date: "1927-05-11"
+  text: "Born Bernard Lawson in Port Talbot, Wales"
+- date: "1958"
+  text: "A Night to Remember, as the lookout Frederick Fleet"
+- date: "1963"
+  text: "The Andy Griffith Show, as Malcolm Merriweather"
+- date: "1965"
+  text: "Hogan's Heroes, as Colonel Crittendon"
+- date: "1966"
+  text: "Bewitched, as Dr. Bombay"
+- date: "1971-11-17"
+  text: "Night Gallery, \"House – with Ghost,\" as Mr. Canby and the ghost"
+- date: "1977"
+  text: "The Rescuers, as the voice of the Chairman"
+- date: "1997"
+  text: "Titanic, as Colonel Archibald Gracie"
+- date: "1999"
+  text: "The Mummy, as Captain Winston Havelock"
+- date: "2016-12-14"
+  text: "Dies in Van Nuys, California, aged 89"
 sources:
 - title: Bernard Fox (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_Fox_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bernard Fox (actor)"
   url: https://www.wikidata.org/wiki/Q707734
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

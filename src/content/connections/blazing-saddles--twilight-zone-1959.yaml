@@ -1,0 +1,10 @@
+from: films/blazing-saddles
+to: series/1959
+kind: reference
+confidence: documented
+evidence: PBS American Masters (Cristiana Lombardo, October 19, 2022) says Mel Brooks, a longtime fan of the show,
+  parodied the plot of an episode in a scene of the film. It does not say which one.
+sources:
+- title: 9 Storytellers Influenced by The Twilight Zone (PBS American Masters)
+  url: https://www.pbs.org/wnet/americanmasters/9-storytellers-influenced-by-the-twilight-zone/23564
+last_verified: '2026-12-24'
