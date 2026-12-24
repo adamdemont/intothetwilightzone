@@ -1,0 +1,41 @@
+name: "Jay Adler"
+roles:
+- actor
+born: "1896-08-04"
+died: "1978-09-24"
+born_place: "New York City"
+died_place: "Woodland Hills, California"
+relevance: core
+bio: >-
+  Jay Adler was the tramp who meets Alan Richards on his walk home through the night in "The Jungle" (1961),
+  and Gibbons in "He's Alive" (1963). He was the eldest son of Jacob and Sara Adler, the great names of New
+  York's Yiddish theater, and a brother of the acting teacher Stella Adler and of Luther Adler, who had his
+  own Twilight Zone episode as the antique dealer of "The Man in the Bottle". On Broadway he was in Man
+  Bites Dog (1933), Blind Alley and Cafe Crown (1942). From 1938 he appeared in more than 40 films, mostly
+  in small parts, among them The Big Combo (1955) and Stanley Kubrick's The Killing (1956), in which he was
+  Leo the loan shark.
+timeline:
+- date: "1896-08-04"
+  text: "Born in New York City"
+- date: "1933"
+  text: "Man Bites Dog, on Broadway"
+- date: "1956"
+  text: "The Killing, as Leo"
+- date: "1961-12-01"
+  text: "\"The Jungle\" airs"
+- date: "1963-01-24"
+  text: "\"He's Alive\" airs"
+- date: "1978-09-24"
+  text: "Dies in Woodland Hills, California"
+sources:
+- title: "Jay Adler - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Jay_Adler
+  note: "Career, dates and places. Read 2026-12-24."
+- title: "The Twilight Zone (1959) episode guide, CTVA"
+  url: https://ctva.biz/US/Anthology/TwilightZone.htm
+  note: "Episode cast lists. Read 2026-12-24."
+research_confidence: medium
+depth: A
+last_verified: '2026-12-24'
+categories:
+- people/actors

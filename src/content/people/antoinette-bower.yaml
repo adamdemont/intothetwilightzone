@@ -1,26 +1,50 @@
 name: Antoinette Bower
-born: '1932'
 died: '2026-04-30'
 born_place: "Baden-Baden, Germany"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Antoinette Bower played Eve Norda, the woman an astronaut meets on an unknown planet after his own world is destroyed,
-  in "Probe 7, Over and Out," one of the series' Adam-and-Eve stories. A German-born, English-raised actress, she
-  was a busy 1960s television guest star, including the alien Sylvia in Star Trek's "Catspaw."
+born: "1932-09-30"
 relevance: core
 ids:
   wikidata: Q4775576
   imdb: nm0100949
+bio: >-
+  Antoinette Bower was Eve Norda, the stranger an astronaut meets after both have lost their worlds, in
+  "Probe 7, Over and Out" (1963). Born in Baden-Baden, Germany, to a German mother and an English father,
+  she was educated in England and moved in 1953 to Canada, where she worked as a disc jockey before she
+  became an actress in Toronto. For CBC Radio she wrote and narrated a profile of Barry Morse, another actor
+  who passed through the Twilight Zone. American television followed from 1960, with Star Trek's "Catspaw"
+  (1967), in which she was the enchantress Sylvia, the best remembered. Later parts included Mrs. Hammond in
+  Prom Night (1980), Sarah McQueen in The Thorn Birds (1983) and Fox Devlin on the Canadian series Neon
+  Rider.
+timeline:
+- date: "1932-09-30"
+  text: "Born in Baden-Baden, Germany"
+- date: "1953"
+  text: "Moves to Canada"
+- date: "1958"
+  text: "First television parts, for the CBC"
+- date: "1963-11-29"
+  text: "\"Probe 7, Over and Out\" airs"
+- date: "1967"
+  text: "Star Trek, \"Catspaw\", as Sylvia"
+- date: "1980"
+  text: "Prom Night"
+- date: "1983"
+  text: "The Thorn Birds, as Sarah McQueen"
+- date: "2026-04-30"
+  text: "Dies in Los Angeles, aged 93"
 sources:
 - title: Antoinette Bower - Wikipedia
   url: https://en.wikipedia.org/wiki/Antoinette_Bower
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Antoinette Bower"
   url: https://www.wikidata.org/wiki/Q4775576
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -1,18 +1,45 @@
 name: Milton Selzer
 roles:
 - actor
-born: '1918-02-25'
-died: '2006-01-21'
-bio: >-
-  Milton Selzer appeared in two original Twilight Zone episodes: as one of the aliens who kidnap the tall-tale-telling
-  gas station owner in "Hocus-Pocus and Frisby" (1962), and as Wilfred Harper, one of the greedy heirs forced to
-  wear grotesque masks, in "The Masks" (1964). A stage-trained character actor, he worked steadily in film and television
-  from the 1950s into the 1980s.
+born: "1918-10-25"
+died: "2006-10-21"
+born_place: "Lowell, Massachusetts"
+died_place: "Oxnard, California"
 relevance: core
+bio: >-
+  Milton Selzer was Wilfred Harper, one of the greedy heirs made to wear a grotesque face until midnight in
+  "The Masks" (1964). Two years earlier he was one of the visitors who take a gas station owner's tall tales
+  at their word in "Hocus-Pocus and Frisby". Born in Lowell, Massachusetts, and raised in Portsmouth, New
+  Hampshire, he attended the University of New Hampshire, served in the Second World War and began in small
+  parts on Broadway, among them Julius Caesar and Arms and the Man in 1950. He moved to Hollywood in 1960.
+  His films include The Young Savages (1961), A Big Hand for the Little Lady (1966), Capricorn One (1978)
+  and Sid and Nancy (1986). On television he made seven episodes of Get Smart and was a regular on Needles
+  and Pins and The Famous Teddy Z.
+timeline:
+- date: "1918-10-25"
+  text: "Born in Lowell, Massachusetts"
+- date: "1950"
+  text: "Julius Caesar and Arms and the Man, on Broadway"
+- date: "1960"
+  text: "Moves to Hollywood"
+- date: "1962-04-13"
+  text: "\"Hocus-Pocus and Frisby\" airs"
+- date: "1964-03-20"
+  text: "\"The Masks\" airs"
+- date: "1973"
+  text: "Needles and Pins, as Julius Singer"
+- date: "1995"
+  text: "Cagney & Lacey: Together Again, his last screen part"
+- date: "2006-10-21"
+  text: "Dies in Oxnard, California"
 sources:
+- title: "Milton Selzer - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Milton_Selzer
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

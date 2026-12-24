@@ -5,17 +5,39 @@ born: '1923-01-01'
 died: '1990-06-07'
 born_place: "Porterville, California"
 died_place: "Manhattan, New York"
-bio: >-
-  Barbara Baxley played Cora Wheeler, the sheriff's wife who tries to replace her own lost child with a telepathic
-  orphan girl, in the hour-long "Mute" (1963), Richard Matheson's script. A Broadway actress, she is remembered
-  on film as Lady Pearl in Robert Altman's Nashville (1975).
 relevance: core
 ids:
   wikidata: Q4858739
   imdb: nm0062642
+bio: >-
+  Barbara Baxley was Cora Wheeler, the sheriff's wife who has lost a daughter and wants to keep the silent
+  girl left in her care, in Richard Matheson's "Mute" (1963). Born in Porterville, California, she studied
+  with Sanford Meisner at the Neighborhood Playhouse in New York and was a life member of the Actors Studio.
+  She was nominated for a Tony Award in 1961 for Tennessee Williams's Period of Adjustment, and was also on
+  Broadway in She Loves Me and Plaza Suite. Her first film was East of Eden (1955). She carried The Savage
+  Eye (1960) without speaking a line on screen, and was Lady Pearl in Robert Altman's Nashville (1975) and
+  Sally Field's mother in Norma Rae (1979).
+timeline:
+- date: "1923-01-01"
+  text: "Born in Porterville, California"
+- date: "1955"
+  text: "East of Eden, her first film"
+- date: "1960"
+  text: "The Savage Eye"
+- date: "1961"
+  text: "Tony nomination for Period of Adjustment"
+- date: "1963-01-31"
+  text: "\"Mute\" airs"
+- date: "1975"
+  text: "Nashville, as Lady Pearl"
+- date: "1979"
+  text: "Norma Rae, as Leona"
+- date: "1990-06-07"
+  text: "Dies in Manhattan, aged 67"
 sources:
 - title: Barbara Baxley - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Baxley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Barbara Baxley"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

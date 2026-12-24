@@ -5,7 +5,7 @@ happened. The experts are viewpoints taken on in turn, not real people.
 
 ## R1 The franchise
 
-Not finished. Started 2026-12-24.
+Started and finished 2026-12-24. Every list we could read has been compared and each gap filled or explained.
 
 | Expert | Compared with | Missing or wrong | What we did |
 |---|---|---|---|
@@ -15,4 +15,12 @@ Not finished. Started 2026-12-24.
 | Licensing manager | Wikipedia's lists of books, comics, songs named for the show and Tower of Terror versions; IDW's 2025 to 2027 issues and collections | One gap: Disney's Tower of Terror feature in development | Page added |
 | Theme-park and games historian | Tower of Terror versions; web searches for licensed attractions and games, 2018 to 2026 | Nothing missing: all four towers, the Las Vegas mini golf, the escape room, pinball tables, slot machine and video games have pages | None needed |
 | Stage producer | Web searches for productions of the Anne Washburn play and other stage versions | Nothing missing: Almeida (2017), Ambassadors (2019) and Citadel (2025) are here | None needed |
-| International sales historian | Titles and broadcast notes on the four series pages | 13 foreign titles for 1959, 6 for 1985, 1 for 2002, 7 for 2019. The 2002 list is thin | Look for more 2002 titles in R1's last pass |
+| International sales historian | Titles and broadcast notes on the four series pages | 13 foreign titles for 1959, 6 for 1985, 1 for 2002, 7 for 2019 | Added Germany for 2002 (RTL II, 2005). Italian and Brazilian guides name no local title or channel, so none is given. Round 1 comparison finished 2026-12-24 |
+
+## R2 What it inspired
+
+Started 2026-12-24. Not finished.
+
+| Expert | Compared with | Missing or wrong | What we did |
+|---|---|---|---|
+| World-cinema programmer | Web searches for anthology series in Mexico, Spain, Japan, Korea, India, Brazil, Argentina and Southeast Asia | To read next: La hora marcada (Mexico, 1988 to 1990, and its 2022 remake), Historias para no dormir (Spain), Twilight Q (Japan), X Zone and Darr Sabko Lagta Hai (India). Ultra Q and Tales of the Unusual are here | In progress. Korea's SF8 is compared only with Black Mirror in the reports found, so it stays out |

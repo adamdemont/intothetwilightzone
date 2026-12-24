@@ -3,6 +3,19 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — 25 more people of the original series
+
+Visitors can now:
+- Read full accounts, each with a dated timeline, of 25 more people from the original series. Sixteen had no page of their
+  own words before, among them Jay Overholts, who appeared in more episodes than any other performer, Peter Brocco, Paul
+  Langton, Ross Elliott, Marcel Hillaire and Jim Boles.
+- See two dates put right: Josip Elic died in 2019, not 2007, and Milton Selzer's birthday and date of death each had the
+  wrong month.
+- See when the 2002 series reached Germany: May 18, 2005, on RTL II.
+
+Known not to work yet:
+- About 245 people of the original series still have a short page or only a list of credits.
+
 ## 2026-12-24 — Can I play it today?
 
 Visitors can now:

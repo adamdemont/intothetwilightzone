@@ -199,7 +199,7 @@ and checks. None writes to the live database, and any later step that would stop
 | B | Supporting cast with a published biography or obituary | 50 to 100 words, dates, one source beyond the credit |
 | C | Everyone else, including the 889 credit-only names | Role, episode and source of the credit. Short on purpose, and counted as finished |
 
-- **Progress:** batches 1 to 5 (80 people) 2026-12-24.
+- **Progress:** batches 1 to 6 (105 people) 2026-12-24.
 - **Order:** the original-series people still short, most credited first, then Night Gallery, 1985, 2002, 2019, then other works.
 - **Records:** existing people fields; one added, `depth` (A, B or C; required once a person is reviewed). It drives the progress
   count and is never shown. A tier C page never becomes thinner than today.

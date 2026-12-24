@@ -6,17 +6,39 @@ born: '1916-01-20'
 died: '2001-07-29'
 born_place: "Ossining, New York"
 died_place: "Montecito, California"
-bio: >-
-  Alex Nicol played Alex Walker, the new husband who cannot escape his dead mother's hold in Richard Matheson's
-  "Young Man's Fancy" (1962). A Universal contract player in westerns such as The Man from Laramie, he also directed
-  the low-budget horror film The Screaming Skull (1958).
 relevance: core
 ids:
   wikidata: Q2622125
   imdb: nm0630132
+bio: >-
+  Alex Nicol was Alex Walker, the bridegroom who can't leave his late mother's house, in Richard Matheson's
+  "Young Man's Fancy" (1962). Born in Ossining, New York, where his father was arms keeper at Sing Sing
+  prison, he made his Broadway debut in 1939 with Maurice Evans and spent five years in the army. After the
+  war he joined the Actors Studio, understudied Henry Fonda in Mister Roberts and took over from Ben Gazzara
+  as Brick in Cat on a Hot Tin Roof (1956). Universal signed him in 1950. His best-remembered film part is
+  the vicious son in The Man from Laramie (1955). He directed the horror film The Screaming Skull (1958),
+  and later episodes of Daniel Boone, The Wild Wild West and Tarzan.
+timeline:
+- date: "1916-01-20"
+  text: "Born in Ossining, New York"
+- date: "1939"
+  text: "Broadway debut, in Henry IV, Part 1"
+- date: "1950"
+  text: "The Sleeping City, his first film"
+- date: "1955"
+  text: "The Man from Laramie"
+- date: "1956"
+  text: "Cat on a Hot Tin Roof, on Broadway, as Brick"
+- date: "1958"
+  text: "Directs The Screaming Skull"
+- date: "1962-05-11"
+  text: "\"Young Man's Fancy\" airs"
+- date: "2001-07-29"
+  text: "Dies in Montecito, California, aged 85"
 sources:
 - title: Alex Nicol - Wikipedia
   url: https://en.wikipedia.org/wiki/Alex_Nicol
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Alex Nicol"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/directors
