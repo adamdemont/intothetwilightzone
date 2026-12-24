@@ -25,5 +25,5 @@ const corrections = await correctionsAt(Astro.url.pathname);
   {corrections.map((c) => (
     <p class="small"><strong>Corrected {formatDate(c.date)}.</strong> Before: {c.was} Now: {c.now} <a href={c.source.url} rel="noopener">{c.source.title}</a>. <a href="/corrections/">All corrections</a></p>
   ))}
-  <p class="small muted">{verified ? `Last verified ${verified}.` : fromRecords ? '' : 'Not yet verified.'} <a href={correctionUrl(pageUrl, pageTitle)} rel="noopener">Suggest a correction</a> or <a href="/contribute/">send us something new</a>.</p>
+  <p class="small muted">{verified ? `Last verified ${verified}.` : fromRecords ? '' : 'Not yet verified.'} <a href={correctionUrl(pageUrl, pageTitle)} rel="noopener">Suggest a correction</a> or <a href="/community/#tell">send us something new</a>.</p>
 </section>

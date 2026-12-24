@@ -23,6 +23,7 @@ import Base from '../../../layouts/Base.astro';
   </div>
   <script>
     import { api, me, esc, when, renderText, authorHtml, showError, clearError, busy, itemLabel } from '../../../lib/account/client';
+    import { forumTitle } from '../../../lib/forums';
     import { wireReports } from '../../../lib/account/community';
     const id = new URLSearchParams(location.search).get('id') ?? '';
     const $ = (x: string) => document.getElementById(x)!;
@@ -46,7 +47,7 @@ import Base from '../../../layouts/Base.astro';
       document.title = `${t.title} · Community · IntoTheTwilightZone.com`;
       $('title').textContent = t.title;
       const crumb = $('crumb') as HTMLAnchorElement;
-      crumb.textContent = t.category_title; crumb.href = `/community/forum/?c=${encodeURIComponent(t.category_id)}`;
+      crumb.textContent = forumTitle(t.category_id, t.category_title); crumb.href = `/community/forum/?c=${encodeURIComponent(t.category_id)}`;
       const about = t.item_key ? await itemLabel(t.item_key) : null;
       $('meta').innerHTML = `Started by ${authorHtml(t)} · ${when(t.created_at)}${about ? ` · about <a href='${esc(about.href)}'>${esc(about.title)}</a>` : ''}${t.status === 'pending' ? ' · <span class="status s-pending">Waiting for review</span>' : ''}${signedIn && !t.mine ? ` · <button class="link-btn" data-report-type="topic" data-report-id="${esc(t.id)}">Report topic</button>` : ''}`;
       $('posts').innerHTML = r.posts.map(postHtml).join('');

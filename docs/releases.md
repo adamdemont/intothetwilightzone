@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — One page for the community
+
+Visitors can now:
+- Find everything they can give or say on one page: suggest or correct something, share their own work, send an email without an account, or
+  talk with other fans. The Contribute page is part of it, and old links lead there.
+- Choose from three forums instead of ten: The original series, Everything after it, and Collecting and making. Topics in the others can still
+  be read and answered at their addresses.
+
+Known not to work yet:
+- The forums are new and nearly empty.
+
 ## 2026-12-24 — Picture credits, a letter at a time
 
 Visitors can now:

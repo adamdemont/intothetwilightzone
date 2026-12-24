@@ -19,6 +19,7 @@ import Base from '../../../layouts/Base.astro';
   </div>
   <script>
     import { api, me, esc, turnstile, resetTurnstile, showError, clearError, busy, formData, itemLabel } from '../../../lib/account/client';
+    import { FORUMS } from '../../../lib/forums';
     const q = new URLSearchParams(location.search);
     const item = q.get('item') ?? '';
     const f = document.getElementById('f') as HTMLFormElement;
@@ -26,11 +27,10 @@ import Base from '../../../layouts/Base.astro';
       const m = await me();
       if (!m.user) { document.getElementById('signin-hint')!.hidden = false; return; }
       f.hidden = false;
-      const c = await api('/api/forum/categories');
       const sel = f.elements.namedItem('category') as HTMLSelectElement;
-      sel.innerHTML = c.categories.map((x: any) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('');
-      sel.value = q.get('c') ?? (item.startsWith('episodes/') ? 'original-series' : 'general');
-      if (!sel.value) sel.value = 'general';
+      sel.innerHTML = FORUMS.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('');
+      sel.value = q.get('c') ?? (/^episodes\/1959\//.test(item) || !item ? 'original-series' : 'later-series');
+      if (!sel.value) sel.value = 'original-series';
       if (item) {
         const l = await itemLabel(item);
         const a = document.getElementById('about')!;
