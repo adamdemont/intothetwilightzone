@@ -3,6 +3,19 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Four things to do in the Zone
+
+Visitors can now:
+- Plan a New Year's marathon: pick the episode that ends exactly at midnight, get the time to press play, then print the program or
+  send its link (/marathon/).
+- Guess the episode from six clues, the hardest first. Everyone gets the same episode each day, with as many more as they like (/guess/).
+- Choose an episode and see everything it set in motion, decade by decade, with the reason for each link (/echoes/).
+- See the five dates that matter most under "On this day" on the home page, instead of the six oldest, with no person listed twice.
+
+Known not to work yet:
+- Marathon times leave out advertisements, so an ad-supported stream runs longer.
+- Sixteen works on the echoes page have no year in our records and are listed under "Date not recorded".
+
 ## 2026-12-24 — The show in ordinary life
 
 Visitors can now:

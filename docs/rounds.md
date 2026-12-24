@@ -46,3 +46,16 @@ Finished 2026-12-24.
 | International sales historian | eiga.com (Japan), a Brazilian television blog, Infopédia (Portugal), British television chronologies | Dates and channels for Japan and Brazil; Portugal and the United Kingdom not listed | Added to the 1959 series page, each with its source named. Not found: a Swedish title, and first dates in Australia and Argentina |
 | Home-video cataloger | DVDCompare, a public library catalog | No release said whether it has captions | English captions noted on every season's Blu-ray and the complete set. No source mentions audio description |
 | Online-video viewer | Searches for video essays and rankings | Two well-known kinds of video were found, but YouTube could not be read today to confirm who made them | None added; the site has nine from earlier. Look again in round 6 |
+
+## R4 Play with it
+
+Sketches shown to Adam 2026-12-24.
+
+| Expert | Asked | Found | What we did |
+|---|---|---|---|
+| Museum exhibit designer | What would a visitor do with their hands? | Nothing let a visitor make something to take away | The marathon planner, with a program to print |
+| Puzzle and trivia editor | Is there a reason to come back tomorrow? | The quiz is the same every day | Guess the episode, one a day. Clues come from our records: Serling's narrations are copyrighted, so the first idea (guess from the narration) was dropped |
+| Interaction designer | Can the links between works be explored, not only read? | They were in tables and lists | The echoes page, decade by decade, linked from each episode with more than six |
+| Game designer | Where to play pinball? | Live locations need an outside service; Play already says how to play each game today | Not built |
+| Screen-reader user | Can each be done by keyboard? | Moving an episode lost the reader's place | Focus stays on the button used; results are announced |
+| Home page editor | Does "On this day" lead with what matters? | It showed the six oldest dates and repeated people | The five that matter most, one per person or page |
