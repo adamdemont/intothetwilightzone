@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — The security policy now blocks
+
+Visitors can now:
+- Browse with the list of allowed places enforced: a script slipped into a page no longer runs. Search, the map, the players,
+  signing in and voting work as before.
+
+Known not to work yet:
+- Nothing known.
+
 ## 2026-12-24 — How we source, and a public corrections log
 
 Visitors can now:

@@ -14,7 +14,7 @@ https://:version.:project.pages.dev/*
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=15552000
-  Content-Security-Policy-Report-Only: __POLICY__
+  Content-Security-Policy: __POLICY__
 
 # Astro fingerprints these file names, so they can be cached for a year.
 /_astro/*

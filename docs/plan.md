@@ -76,7 +76,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | # | Module | Why now | Size |
 |---|---|---|---|
 | 1 | **T1 Room to grow** | Built 2026-12-24 | Done |
-| 2 | **T2 Security headers** | First of two pull requests built 2026-12-24; enforcing comes next | In progress |
+| 2 | **T2 Security headers** | Built and enforced 2026-12-24 | Done |
 | 3 | **T3 How we source, and corrections** | The page a rights holder would read first. | Built 2026-12-24 |
 | 4 | **T4 One Community page** | Approved 2026-12-10; ten empty forums look abandoned. | 1 pull request |
 | 5 | **D1 People in depth** | The biggest content gap. | Batches of about 40 people |
@@ -133,7 +133,8 @@ and checks. None writes to the live database, and any later step that would stop
   enforce. *Browser security engineer* (policy syntax, hashes) counted the scripts. *Incident responder* objected to adding
   preload to HSTS: it is slow to undo. *Fan with an old tablet* needs the players to keep working.
 - **Features, first version:** `Strict-Transport-Security` for six months, this host only, no preload. A content security policy
-  in report-only mode, checked in a real browser on one page of every type, then enforced in a second pull request.
+  in report-only mode, checked in a real browser on one page of every type, then enforced in a second pull request once
+  `npm run check:live` found nothing unexpected on the live site.
 - **Measured:** 55 distinct inline scripts, two of them on every page. Those two are named by fingerprint; the other 53 move to
   files at build time (`integrations/security-policy.mjs`), because a header line holds only 2,000 characters. `npm run check:csp`
   opens 75 page types under the enforced policy, tries search and five players, and proves an injected script is blocked.
@@ -241,7 +242,7 @@ and checks. None writes to the live database, and any later step that would stop
 The site is ready to show to the Rod Serling Memorial Foundation and, later, CBS/Paramount when:
 
 - [x] File count under 15,000 and guarded by a check (T1).
-- [ ] Both headers live, sign-in and players tested under them (T2).
+- [x] Both headers live, sign-in and players tested under them (T2).
 - [x] How we source and Corrections are public (T3).
 - [ ] Every tier A person is finished (D1).
 - [ ] No published fact rests only on Adam's spreadsheets (128 records do today): confirmed elsewhere or labelled "unverified".
