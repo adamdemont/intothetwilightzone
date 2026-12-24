@@ -3,18 +3,40 @@ roles:
 - actor
 born: '1950-10-01'
 born_place: "Houston, Texas"
-bio: >-
-  Randy Quaid made one of his first screen appearances in the Night Gallery segment "The Late Mr. Peddington" (1972),
-  about a woman who calmly arranges the funeral of a husband who is not yet dead. He earned an Academy Award nomination
-  for The Last Detail and a Golden Globe for playing Lyndon Johnson in LBJ: The Early Years, and is known as Cousin
-  Eddie in the National Lampoon's Vacation films.
 relevance: related
 ids:
   wikidata: Q316647
   imdb: nm0001642
+bio: >-
+  Randy Quaid was in "The Late Mr. Peddington" (1972) on Night Gallery, in which a thrifty widow, played by
+  Kim Hunter, shops for the cheapest possible funeral for a husband who is not quite dead. It was only
+  months after his first film, The Last Picture Show (1971). Born in Houston, he was nominated for an
+  Academy Award two years later as Larry Meadows in The Last Detail (1973). He won a Golden Globe for LBJ:
+  The Early Years (1987), as Lyndon Johnson, and was nominated for an Emmy as Colonel Parker in Elvis
+  (2005). Audiences know him best as Cousin Eddie in National Lampoon's Vacation (1983), and as Russell
+  Casse in Independence Day (1996). He was also in Midnight Express (1978), Kingpin (1996) and Brokeback
+  Mountain (2005).
+timeline:
+- date: "1950-10-01"
+  text: "Born in Houston, Texas"
+- date: "1971"
+  text: "The Last Picture Show, his first film"
+- date: "1972-01-12"
+  text: "Night Gallery, \"The Late Mr. Peddington\""
+- date: "1973"
+  text: "The Last Detail; nominated for an Academy Award"
+- date: "1983"
+  text: "National Lampoon's Vacation, as Cousin Eddie"
+- date: "1987"
+  text: "LBJ: The Early Years; wins a Golden Globe"
+- date: "1996"
+  text: "Independence Day, and Kingpin"
+- date: "2005"
+  text: "Brokeback Mountain; Elvis, on television"
 sources:
 - title: Randy Quaid - Wikipedia
   url: https://en.wikipedia.org/wiki/Randy_Quaid
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Randy Quaid"
@@ -22,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

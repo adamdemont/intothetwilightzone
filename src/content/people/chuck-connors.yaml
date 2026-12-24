@@ -5,23 +5,49 @@ born_place: "Brooklyn, New York"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Chuck Connors appeared in "The Ring with the Red Velvet Ropes," a third-season Night Gallery segment about a boxer
-  who finds himself in a fight with no exit. A former professional athlete who played for both the Brooklyn Dodgers
-  organization and the Boston Celtics, he became a star as Lucas McCain on The Rifleman (1958-1963). He later earned
-  an Emmy nomination as the slave owner Tom Moore in Roots.
 relevance: related
 ids:
   wikidata: Q705738
   imdb: nm0168035
+bio: >-
+  Chuck Connors was Roderick Blanco in "The Ring with the Red Velvet Ropes" (1973) on Night Gallery, the
+  mysterious opponent whom a new boxing champion must fight for the real title. He knew the world of sport
+  from the inside. Born in Brooklyn, he played basketball for the Boston Celtics (1946–48) and baseball for
+  the Brooklyn Dodgers (1949) and the Chicago Cubs (1951), one of 13 athletes to have played in both the NBA
+  and the major leagues. He was in the film Pat and Mike (1952). After Old Yeller (1957) and The Big Country
+  (1958) he won the lead in The Rifleman (1958–63), as the widowed rancher Lucas McCain, over 40 other
+  actors. Later he was Tab Fielding in Soylent Green (1973), and the slave owner Tom Moore in Roots (1977).
+timeline:
+- date: "1921-04-10"
+  text: "Born in Brooklyn, New York"
+- date: "1946"
+  text: "Joins the Boston Celtics"
+- date: "1949"
+  text: "Plays for the Brooklyn Dodgers"
+- date: "1952"
+  text: "Pat and Mike"
+- date: "1958"
+  text: "The Rifleman, as Lucas McCain; The Big Country"
+- date: "1973"
+  text: "Soylent Green"
+- date: "1973-01-07"
+  text: "Night Gallery, \"The Ring with the Red Velvet Ropes,\" as Roderick Blanco"
+- date: "1977"
+  text: "Roots, as Tom Moore"
+- date: "1982"
+  text: "Airplane II: The Sequel"
+- date: "1992-11-10"
+  text: "Dies in Los Angeles, aged 71"
 sources:
 - title: Chuck Connors - Wikipedia
   url: https://en.wikipedia.org/wiki/Chuck_Connors
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Chuck Connors"
   url: https://www.wikidata.org/wiki/Q705738
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

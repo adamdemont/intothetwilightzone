@@ -6,23 +6,44 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 - bandleader
-bio: >-
-  Ozzie Nelson starred in "You Can Come Up Now, Mrs. Millikan" (1972), the Night Gallery segment about an inventor
-  whose experiments keep resurrecting his wife (Harriet Nelson). A bandleader of the 1930s, he created and starred
-  with his family in The Adventures of Ozzie and Harriet on radio and television.
 relevance: related
 ids:
   wikidata: Q794871
   imdb: nm0625651
+bio: >-
+  Ozzie Nelson was Henry Millikan in "You Can Come Up Now, Mrs. Millikan" (1972) on Night Gallery, written
+  by Rod Serling and directed by John Badham: a failed inventor who at last finds a formula for bringing the
+  dead back to life. His own wife, Harriet, was Mrs. Millikan. The two had been a married couple on
+  television, too, through 14 years of The Adventures of Ozzie and Harriet (1952–66), which he also
+  directed, produced and wrote for. Born in Jersey City, he had been a bandleader first. The Ozzie Nelson
+  Band recorded all through the 1930s and 1940s, had a number-one record with "And Then Some" in 1935, and
+  had Harriet as its singer. He tried again with Ozzie's Girls in 1973.
+timeline:
+- date: "1906-03-20"
+  text: "Born in Jersey City, New Jersey"
+- date: "1935"
+  text: "\"And Then Some,\" a number-one record"
+- date: "1941"
+  text: "Sweetheart of the Campus"
+- date: "1952"
+  text: "Here Come the Nelsons; The Adventures of Ozzie and Harriet begins on television"
+- date: "1972-11-12"
+  text: "Night Gallery, \"You Can Come Up Now, Mrs. Millikan,\" as Henry Millikan"
+- date: "1973"
+  text: "Ozzie's Girls"
+- date: "1975-06-03"
+  text: "Dies in Los Angeles, aged 69"
 sources:
 - title: Ozzie Nelson - Wikipedia
   url: https://en.wikipedia.org/wiki/Ozzie_Nelson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Ozzie Nelson"
   url: https://www.wikidata.org/wiki/Q794871
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

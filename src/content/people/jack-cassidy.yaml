@@ -2,27 +2,51 @@ name: Jack Cassidy
 born: '1927-03-05'
 died: '1976-12-12'
 born_place: "Queens, New York"
-died_place: "Hollywood, California"
 roles:
 - actor
-bio: >-
-  Jack Cassidy starred in "The Last Laurel" (1971), the Night Gallery segment about an invalid who uses astral projection
-  to spy on his wife. A Tony-winning Broadway leading man (She Loves Me), he played the vain actor Oscar North on
-  He & She, a role often cited as a model for Ted Baxter, and was a Columbo murderer three times; he was the father
-  of David and Shaun Cassidy.
+died_place: "West Hollywood, California"
 relevance: related
 ids:
   wikidata: Q1350489
   imdb: nm0144197
+bio: >-
+  Jack Cassidy was Marius Davis in "The Last Laurel" (1971) on Night Gallery, written by Rod Serling: a
+  paralyzed former athlete who uses astral projection to try to murder his wife's lover. Born in New York
+  City, he made his name in Broadway musicals, in Wish You Were Here (1952) and Shangri-La, and won a Tony
+  and a Grammy for She Loves Me (1963). In It's a Bird... It's a Plane... It's Superman (1966) he was Max
+  Mencken. He was nominated for Emmys for He & She (1968) and The Andersonville Trial (1971), and was the
+  killer in "Murder by the Book" (1971) on Columbo. His last films include The Eiger Sanction (1975) and
+  W.C. Fields and Me (1976), as John Barrymore.
+timeline:
+- date: "1927-03-05"
+  text: "Born in New York City"
+- date: "1952"
+  text: "Wish You Were Here, on Broadway"
+- date: "1963"
+  text: "She Loves Me, on Broadway, as Steven Kodaly; wins a Tony"
+- date: "1966"
+  text: "It's a Bird... It's a Plane... It's Superman, on Broadway"
+- date: "1971"
+  text: "Columbo, \"Murder by the Book,\" as Ken Franklin"
+- date: "1971-01-20"
+  text: "Night Gallery, \"The Last Laurel,\" as Marius Davis"
+- date: "1975"
+  text: "The Eiger Sanction"
+- date: "1976"
+  text: "W.C. Fields and Me, as John Barrymore"
+- date: "1976-12-12"
+  text: "Dies in a fire at his home in West Hollywood, California, aged 49"
 sources:
 - title: Jack Cassidy - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Cassidy
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Jack Cassidy"
   url: https://www.wikidata.org/wiki/Q1350489
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

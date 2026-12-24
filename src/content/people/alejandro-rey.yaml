@@ -5,17 +5,40 @@ born: '1930-02-08'
 died: '1987-05-21'
 born_place: "Buenos Aires, Argentina"
 died_place: "Los Angeles, California"
-bio: >-
-  Alejandro Rey starred in "The Doll of Death" (1973), a late Night Gallery hour about a jilted lover's voodoo revenge.
-  The Argentine actor played the playboy Carlos Ramirez on The Flying Nun and also appeared in Fun in Acapulco and
-  Moscow on the Hudson.
 relevance: related
 ids:
   wikidata: Q2832466
   imdb: nm0721031
+bio: >-
+  Alejandro Rey was Raphael in "The Doll of Death" (1973) on Night Gallery, one of the last episodes, in
+  which a jilted man in the Caribbean uses voodoo to take revenge on the rival who stole his bride. Born in
+  Buenos Aires, he was in American films from the beginning of the 1960s, in Battle at Bloody Beach (1961)
+  and Fun in Acapulco (1963). He became best known as Carlos Ramirez in The Flying Nun (1967–70). His later
+  films include Mr. Majestyk (1974), The Swarm (1978), The Ninth Configuration (1980) and Moscow on the
+  Hudson (1984), as Orlando Ramirez. On television he was also in Days of Our Lives and Dallas.
+timeline:
+- date: "1930-02-08"
+  text: "Born in Buenos Aires, Argentina"
+- date: "1961"
+  text: "Battle at Bloody Beach"
+- date: "1963"
+  text: "Fun in Acapulco"
+- date: "1967"
+  text: "The Flying Nun, as Carlos Ramirez"
+- date: "1973-05-20"
+  text: "Night Gallery, \"The Doll of Death,\" as Raphael"
+- date: "1974"
+  text: "Mr. Majestyk"
+- date: "1976"
+  text: "Days of Our Lives, as Karl Duval"
+- date: "1984"
+  text: "Moscow on the Hudson"
+- date: "1987-05-21"
+  text: "Dies in Los Angeles, aged 57"
 sources:
 - title: Alejandro Rey - Wikipedia
   url: https://en.wikipedia.org/wiki/Alejandro_Rey
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Alejandro Rey"
@@ -23,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

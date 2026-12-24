@@ -6,17 +6,37 @@ born: '1907-04-21'
 died: '1986-11-08'
 born_place: "New York City, New York"
 died_place: "North Hollywood, California"
-bio: >-
-  Beatrice Kay appeared in "Cool Air" (1971), Night Gallery's adaptation of H. P. Lovecraft's story about a doctor
-  who keeps his apartment refrigerated to stay alive. A vaudeville and radio singer famous for her renditions of
-  Gay Nineties songs, she also acted in films such as Underworld U.S.A.
 relevance: related
 ids:
   wikidata: Q4877166
   imdb: nm0443000
+bio: >-
+  Beatrice Kay was Mrs. Gibbons in "Cool Air" (1971) on Night Gallery, Rod Serling's version of H. P.
+  Lovecraft's story about a reclusive doctor who must keep his rooms bitterly cold. Born Hannah Beatrice
+  Kuper in New York City, she was a singer known for songs of the 1890s. She was in the musical Diamond
+  Horseshoe (1945), and she was also in Underworld U.S.A. (1961), as Sandy. On television she was a guest on
+  Bonanza, as Clementine Hawkins, and on The Rifleman and Ironside, and was the voice of Sue in the cartoon
+  series Calvin and the Colonel (1961–62). Her other films include A Time for Dying (1969) and Ginger in the
+  Morning (1974), her last.
+timeline:
+- date: "1907-04-21"
+  text: "Born Hannah Beatrice Kuper in New York City"
+- date: "1945"
+  text: "Diamond Horseshoe"
+- date: "1961"
+  text: "Underworld U.S.A., as Sandy; Calvin and the Colonel, as a voice"
+- date: "1963"
+  text: "The Rifleman"
+- date: "1971-12-08"
+  text: "Night Gallery, \"Cool Air,\" as Mrs. Gibbons"
+- date: "1974"
+  text: "Ginger in the Morning, her last film"
+- date: "1986-11-08"
+  text: "Dies in North Hollywood, California, aged 79"
 sources:
 - title: Beatrice Kay - Wikipedia
   url: https://en.wikipedia.org/wiki/Beatrice_Kay
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Beatrice Kay"
@@ -24,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

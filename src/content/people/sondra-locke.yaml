@@ -6,24 +6,50 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 - director
-bio: >-
-  Sondra Locke starred in "A Feast of Blood," a second-season Night Gallery segment in which a woman is given a
-  brooch that turns out to be a ravenous creature. She received an Academy Award nomination for her debut in The
-  Heart Is a Lonely Hunter (1968). She co-starred with Clint Eastwood in six films, including The Outlaw Josey Wales
-  and Every Which Way but Loose, and directed Ratboy and Impulse.
 relevance: related
 ids:
   wikidata: Q284166
   imdb: nm0516800
+bio: >-
+  Sondra Locke was Sheila Gray in "A Feast of Blood" (1972) on Night Gallery, a woman who turns down a
+  suitor, played by Norman Lloyd, but accepts his parting gift: a fur brooch with a life of its own. Born
+  Sandra Louise Smith in Shelbyville, Tennessee, she was nominated for an Academy Award for her first film,
+  The Heart Is a Lonely Hunter (1968). Horror followed in Willard (1971). Beginning with The Outlaw Josey
+  Wales (1976) she was in six films with Clint Eastwood, among them The Gauntlet (1977), Every Which Way but
+  Loose (1978), Bronco Billy (1980) and Sudden Impact (1983). She then became a director, of Ratboy (1986),
+  Impulse (1990), Death in Small Doses (1995) and Trading Favors (1997).
+timeline:
+- date: "1944-05-28"
+  text: "Born Sandra Louise Smith in Shelbyville, Tennessee"
+- date: "1968"
+  text: "The Heart Is a Lonely Hunter; nominated for an Academy Award"
+- date: "1971"
+  text: "Willard"
+- date: "1972-01-12"
+  text: "Night Gallery, \"A Feast of Blood,\" as Sheila Gray"
+- date: "1976"
+  text: "The Outlaw Josey Wales"
+- date: "1977"
+  text: "The Gauntlet"
+- date: "1983"
+  text: "Sudden Impact"
+- date: "1986"
+  text: "Ratboy, her first film as director"
+- date: "1990"
+  text: "Impulse, as director"
+- date: "2018-11-03"
+  text: "Dies in Los Angeles, aged 74"
 sources:
 - title: Sondra Locke - Wikipedia
   url: https://en.wikipedia.org/wiki/Sondra_Locke
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Sondra Locke"
   url: https://www.wikidata.org/wiki/Q284166
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/directors

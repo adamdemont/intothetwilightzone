@@ -5,17 +5,41 @@ born: '1904-01-04'
 died: '1995-09-12'
 born_place: "London, United Kingdom"
 died_place: "Longboat Key, Florida"
-bio: >-
-  Tom Helmore appeared in "The Caterpillar" (1972), the Night Gallery segment in which a planter in Borneo plots
-  to have an earwig crawl into his rival's ear, with Laurence Harvey. The English actor is best remembered as Gavin
-  Elster, the old friend who sets up James Stewart in Alfred Hitchcock's Vertigo (1958).
 relevance: related
 ids:
   wikidata: Q919651
   imdb: nm0375738
+bio: >-
+  Tom Helmore was in "The Caterpillar" (1972) on Night Gallery, Rod Serling's story of colonial Borneo, in
+  which a man who covets a colleague's wife pays to have an earwig placed in the husband's ear. Born in
+  London, he had a small part for Alfred Hitchcock early in his career, in Secret Agent (1936). More than 20
+  years later Hitchcock gave him the part he is remembered for: Gavin Elster in Vertigo (1958). In between
+  he was in the comedies The Tender Trap (1955) and Designing Woman (1957). Later he was in The Man in the
+  Net (1959), The Time Machine (1960), as Anthony Bridewell, Advise & Consent (1962), as the British
+  ambassador, and Flipper's New Adventure (1964).
+timeline:
+- date: "1904-01-04"
+  text: "Born in London, England"
+- date: "1936"
+  text: "Secret Agent"
+- date: "1955"
+  text: "The Tender Trap"
+- date: "1957"
+  text: "Designing Woman"
+- date: "1958"
+  text: "Vertigo, as Gavin Elster"
+- date: "1960"
+  text: "The Time Machine"
+- date: "1962"
+  text: "Advise & Consent"
+- date: "1972-03-01"
+  text: "Night Gallery, \"The Caterpillar\""
+- date: "1995-09-12"
+  text: "Dies in Longboat Key, Florida, aged 91"
 sources:
 - title: Tom Helmore - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Helmore
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Tom Helmore"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

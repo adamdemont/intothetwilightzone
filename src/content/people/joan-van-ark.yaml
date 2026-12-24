@@ -3,23 +3,48 @@ born: '1943-06-16'
 born_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Joan Van Ark appeared in "The Ring with the Red Velvet Ropes," the third-season Night Gallery segment in which
-  a boxer wakes up in a mysterious mansion and faces a fight to the death. She is best known as Valene Ewing, a
-  role she began on Dallas and played for 13 seasons on its spinoff Knots Landing. She earned a Tony nomination
-  for The School for Wives and voiced Spider-Woman in the 1979 cartoon.
 relevance: related
 ids:
   wikidata: Q272007
   imdb: nm0005521
+bio: >-
+  Joan Van Ark was Sondra Blanco in "The Ring with the Red Velvet Ropes" (1973) on Night Gallery, in a story
+  of a new boxing champion who must fight a mysterious opponent for the real title. Born in New York City,
+  she went to the Yale School of Drama on a scholarship. On Broadway she won a Theatre World Award and a
+  Tony nomination in 1971 for The School for Wives. Her early screen work includes the horror film Frogs
+  (1972), Temperatures Rising, M*A*S*H and three parts on The Rockford Files. In 1978 she was first seen as
+  Valene Ewing in Dallas. The character moved to Knots Landing a year later, and Van Ark played her there
+  until the 1990s, and once more in the new Dallas in 2013. She was also in The Young and the Restless
+  (2004–05).
+timeline:
+- date: "1943-06-16"
+  text: "Born in New York City"
+- date: "1964"
+  text: "Studies at the Yale School of Drama"
+- date: "1971"
+  text: "The School for Wives; Tony nomination"
+- date: "1972"
+  text: "Frogs; Temperatures Rising"
+- date: "1973-01-07"
+  text: "Night Gallery, \"The Ring with the Red Velvet Ropes,\" as Sondra Blanco"
+- date: "1978"
+  text: "Dallas, as Valene Ewing"
+- date: "1979"
+  text: "Knots Landing"
+- date: "2004"
+  text: "The Young and the Restless"
+- date: "2013"
+  text: "The new Dallas, again as Valene"
 sources:
 - title: Joan Van Ark - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Van_Ark
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Joan Van Ark"
   url: https://www.wikidata.org/wiki/Q272007
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

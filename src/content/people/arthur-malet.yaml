@@ -5,17 +5,42 @@ born: '1927-09-24'
 died: '2013-05-18'
 born_place: "Lee-on-the-Solent, United Kingdom"
 died_place: "Vigeois, France"
-bio: >-
-  Arthur Malet appeared in "Camera Obscura" (1971), the Night Gallery adaptation of Basil Copper's story about a
-  moneylender lured into a hellish version of his town. The English character actor played the younger Mr. Dawes
-  in Mary Poppins, the cemetery keeper in John Carpenter's Halloween (1978) and Tootles in Hook (1991).
 relevance: related
 ids:
   wikidata: Q2865227
   imdb: nm0539395
+bio: >-
+  Arthur Malet was twice on Night Gallery: as Ennis in "The Little Black Bag" (1970), about a disgraced
+  doctor and a medical bag from the future, and as Abel Joyce in "Camera Obscura" (1971), about a heartless
+  moneylender. Rod Serling wrote both. Born in Lee-on-the-Solent, England, he won two Drama Desk Awards in
+  New York in 1957. He was the younger Mr. Dawes in Mary Poppins (1964), Ulam in In the Heat of the Night
+  (1967), a village elder in Young Frankenstein (1974) and the graveyard keeper in Halloween (1978). He was
+  Tootles in Hook (1991). He was also a voice in The Secret of NIMH (1982) and The Black Cauldron (1985).
+timeline:
+- date: "1927-09-24"
+  text: "Born in Lee-on-the-Solent, England"
+- date: "1957"
+  text: "Two Drama Desk Awards"
+- date: "1964"
+  text: "Mary Poppins, as Mr. Dawes Jr."
+- date: "1967"
+  text: "In the Heat of the Night"
+- date: "1970-12-23"
+  text: "Night Gallery, \"The Little Black Bag,\" as Ennis"
+- date: "1971-12-08"
+  text: "Night Gallery, \"Camera Obscura,\" as Abel Joyce"
+- date: "1974"
+  text: "Young Frankenstein"
+- date: "1978"
+  text: "Halloween, as the graveyard keeper"
+- date: "1991"
+  text: "Hook, as Tootles"
+- date: "2013-05-18"
+  text: "Dies, aged 85"
 sources:
 - title: Arthur Malet - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_Malet
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Arthur Malet"
@@ -23,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2013-07-18 to 2013-05-18: Wikidata and the Wikipedia article (revision 1383644768) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

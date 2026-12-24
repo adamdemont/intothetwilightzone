@@ -2,16 +2,40 @@ name: Barbara Anderson
 born: '1945-11-27'
 roles:
 - actor
-bio: >-
-  Barbara Anderson starred in "Fright Night" (1972), the Night Gallery segment about a couple who inherit a house
-  and a trunk they must never open. She won an Emmy as Officer Eve Whitfield on Ironside and later appeared on Mission:
-  Impossible.
+born_place: "Brooklyn, New York"
 relevance: related
+bio: >-
+  Barbara Anderson was Leona Ogilvy in "Fright Night" (1972) on Night Gallery, the wife of a writer who
+  inherits a farmhouse on the condition that a locked trunk is never opened. Born in Brooklyn, she had one
+  of her first television parts in Star Trek in 1966, in "The Conscience of the King," as Lenore. A year
+  later she became Officer Eve Whitfield in Ironside. She was in 105 episodes in four seasons, won an Emmy
+  in 1968, and was nominated in each of the next two years. She then joined Mission: Impossible for seven
+  episodes as Mimi Davis (1972), and was a guest on The Six Million Dollar Man, Harry O, Wonder Woman and
+  The Love Boat. Her last part was Eve Whitfield again, in The Return of Ironside (1993).
+timeline:
+- date: "1945-11-27"
+  text: "Born in Brooklyn, New York"
+- date: "1966"
+  text: "Star Trek, \"The Conscience of the King,\" as Lenore"
+- date: "1967"
+  text: "Ironside, as Officer Eve Whitfield"
+- date: "1968"
+  text: "Emmy for Ironside"
+- date: "1972"
+  text: "Mission: Impossible, as Mimi Davis"
+- date: "1972-12-10"
+  text: "Night Gallery, \"Fright Night,\" as Leona Ogilvy"
+- date: "1977"
+  text: "Wonder Woman"
+- date: "1993"
+  text: "The Return of Ironside"
 sources:
 - title: Barbara Anderson - Wikipedia
-  url: https://en.wikipedia.org/wiki/Barbara_Anderson
+  url: https://en.wikipedia.org/wiki/Barbara_Anderson_(actress)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

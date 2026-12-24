@@ -5,24 +5,51 @@ born_place: "St. Louis, Missouri"
 died_place: "Brentwood, California"
 roles:
 - actor
-bio: >-
-  Bert Convy appeared in Serling's own Night Gallery segment "They're Tearing Down Tim Riley's Bar" (1971), the
-  Emmy-nominated story of an aging salesman, played by William Windom, who cannot let go of the past. A Broadway
-  actor (the original Cabaret) and singer, Convy became best known as a game-show host of Tattletales, Super Password
-  and Win, Lose or Draw.
 relevance: related
 ids:
   wikidata: Q4895019
   imdb: nm0176622
+bio: >-
+  Bert Convy was Harvey Doane in "They're Tearing Down Tim Riley's Bar" (1971) on Night Gallery, Rod
+  Serling's story of a lonely, aging salesman who clings to his memories of a bar. Born in St. Louis, he was
+  offered a contract by the Philadelphia Phillies at 17 and played two seasons in the minor leagues. Then he
+  sang: he was in The Cheers, who had a hit in 1955 with "Black Denim Trousers and Motorcycle Boots." On
+  Broadway he was in the first productions of two great musicals, as Perchik in Fiddler on the Roof (1964)
+  and Cliff Bradshaw in Cabaret (1966). His films include A Bucket of Blood (1959), Semi-Tough (1977) and
+  The Cannonball Run (1981). Most people knew him as the host of game shows, above all Tattletales, for
+  which he won an Emmy in 1977.
+timeline:
+- date: "1933-07-23"
+  text: "Born in St. Louis, Missouri"
+- date: "1951"
+  text: "Plays minor league baseball"
+- date: "1955"
+  text: "\"Black Denim Trousers and Motorcycle Boots,\" with The Cheers"
+- date: "1959"
+  text: "A Bucket of Blood"
+- date: "1964"
+  text: "Fiddler on the Roof, on Broadway, as Perchik"
+- date: "1966"
+  text: "Cabaret, on Broadway, as Cliff Bradshaw"
+- date: "1971-01-20"
+  text: "Night Gallery, \"They're Tearing Down Tim Riley's Bar,\" as Harvey Doane"
+- date: "1977"
+  text: "Daytime Emmy for Tattletales"
+- date: "1981"
+  text: "The Cannonball Run"
+- date: "1991-07-15"
+  text: "Dies in Los Angeles, aged 57"
 sources:
 - title: Bert Convy - Wikipedia
   url: https://en.wikipedia.org/wiki/Bert_Convy
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bert Convy"
   url: https://www.wikidata.org/wiki/Q4895019
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

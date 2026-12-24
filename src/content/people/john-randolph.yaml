@@ -5,23 +5,51 @@ born_place: "New York City, New York"
 died_place: "Hollywood, California"
 roles:
 - actor
-bio: >-
-  John Randolph appeared in Serling's own Night Gallery segment "They're Tearing Down Tim Riley's Bar" (1971). Blacklisted
-  in the 1950s, he returned to films in Seconds (1966) and later appeared in Serpico and Prizzi's Honor, won a Tony
-  for Broadway Bound, and played Roseanne's father on Roseanne.
 relevance: related
 ids:
   wikidata: Q532715
   imdb: nm0709907
+bio: >-
+  John Randolph was in "They're Tearing Down Tim Riley's Bar" (1971) on Night Gallery, Rod Serling's story
+  of a lonely, aging salesman who clings to his memories of a bar that is about to be torn down. Born
+  Emanuel Hirsch Cohen in New York City, he was first on Broadway in Coriolanus in 1938. He and his wife,
+  the actress Sarah Cunningham, were blacklisted after 1948, and both refused to answer the House
+  Un-American Activities Committee in 1955. John Frankenheimer's Seconds (1966) helped to bring him back to
+  Hollywood. After it came Serpico (1973), Earthquake (1974) and Prizzi's Honor (1985), as Angelo "Pop"
+  Partanna. He won a Tony for Broadway Bound in 1987, and was Clark Griswold's father in National Lampoon's
+  Christmas Vacation (1989).
+timeline:
+- date: "1915-06-01"
+  text: "Born Emanuel Hirsch Cohen in New York City"
+- date: "1938"
+  text: "Coriolanus, his first Broadway play"
+- date: "1955"
+  text: "Refuses to answer the House Un-American Activities Committee"
+- date: "1966"
+  text: "Seconds"
+- date: "1971-01-20"
+  text: "Night Gallery, \"They're Tearing Down Tim Riley's Bar\""
+- date: "1973"
+  text: "Serpico"
+- date: "1985"
+  text: "Prizzi's Honor"
+- date: "1987"
+  text: "Tony for Broadway Bound"
+- date: "1989"
+  text: "National Lampoon's Christmas Vacation"
+- date: "2004-02-24"
+  text: "Dies in Hollywood, California, aged 88"
 sources:
 - title: John Randolph (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Randolph_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: John Randolph (actor)"
   url: https://www.wikidata.org/wiki/Q532715
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:
