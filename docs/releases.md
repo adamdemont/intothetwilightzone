@@ -3,20 +3,28 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — What artists say about the show
+
+Visitors can now:
+- Read what Kirk Hammett, Rob Zombie, John 5, Aimee Bender, Samuel D. Hunter, Lin-Manuel Miranda, C Duncan and Ben Loory have said about The
+  Twilight Zone. Where they named a favorite episode, their words are on its page.
+- Find Creeped Out, the British and Canadian anthology for children whose creators had The Twilight Zone in mind.
+
+Known not to work yet:
+- Three shows often called heirs of the series, Lost, Mad Men and Welcome to Night Vale, are left out until we find a maker saying so.
+
 ## 2026-12-24 — Anthologies from Mexico, Spain and Japan
 
 Visitors can now:
 - Find three foreign series that critics or reference works compare with The Twilight Zone: La hora marcada (Mexico, 1988 to 1990),
   where Guillermo del Toro and Alfonso Cuarón directed early in their careers; Historias para no dormir (Spain, 1966 to 1982); and
   Twilight Q (Japan, 1987). Each is labeled "compared to", because no maker's statement of a debt was found.
-- Read what Kirk Hammett, Rob Zombie, John 5, Aimee Bender, Samuel D. Hunter, Lin-Manuel Miranda and C Duncan have said about the
-  show, on the pages of their favorite episodes, and find the children's anthology Creeped Out.
 - Find Tales from the Loop, whose creator named The Twilight Zone as its closest reference, the 1991 series Eerie, Indiana, and
   the comic Ice Cream Man.
 - Read the whole site in one spelling, American. Titles, names and quoted words keep their own.
 
 Known not to work yet:
-- Round 2, what the show inspired, is still going: comics, games and music come next.
+- Some of the series above rest on critics' comparisons alone; each says so.
 
 ## 2026-12-24 — 25 more people of the original series
 
