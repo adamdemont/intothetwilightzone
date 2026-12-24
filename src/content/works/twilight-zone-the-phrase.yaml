@@ -2,15 +2,30 @@ title: '"Twilight zone" as an everyday phrase'
 kind: other
 subtype: language
 relevance: core
-description: The show turned "twilight zone" into ordinary English for a strange, dreamlike or in-between state,
-  or a situation where normal rules seem suspended. Dictionaries record the sense, headline writers reach for it,
-  and the four-note guitar figure from the 1960s theme is hummed as shorthand for anything uncanny. Collecting dated
-  examples of the phrase and the theme as a meme in news, politics and pop culture is an open project for this site.
+description: >-
+  The words are older than the show. "Twilight zone" meant the part of the sky lit by twilight by 1901, and by 1908, when
+  the Chicago Daily Tribune printed it, a matter where the rules are unclear. In 1952 a Supreme Court justice, Robert Jackson, wrote
+  of a "zone of twilight" between the powers of president and Congress. Serling's series, from 1959, gave them the sense most people now hear first: a
+  strange, dreamlike state where normal rules seem suspended. Headline writers reach for the phrase, and the guitar figure
+  from the show's theme is hummed as shorthand for anything uncanny. Older senses live on: dictionaries still list the
+  deepest layer of the ocean that light can reach.
 links:
   merriam_webster: https://www.merriam-webster.com/dictionary/twilight%20zone
 sources:
 - title: 'Merriam-Webster: twilight zone'
   url: https://www.merriam-webster.com/dictionary/twilight%20zone
-research_confidence: medium
-last_verified: '2026-11-19'
+- title: 'Online Etymology Dictionary: twilight'
+  url: https://www.etymonline.com/word/twilight
+  note: Dates the literal sense to 1901, the figurative sense to 1909 and the television series to 1959.
+- title: 'American Dialect Society mailing list: Antedating of "Twilight Zone"'
+  url: https://listserv.linguistlist.org/pipermail/ads-l/2004-May/038274.html
+  note: Fred Shapiro, May 21, 2004, citing the Chicago Daily Tribune of May 16, 1908, page 7.
+- title: 'Dictionary.com: twilight zone'
+  url: https://www.dictionary.com/browse/twilight-zone
+  note: First recorded in 1905 to 1910; gives the ocean sense and the indefinite boundary.
+- title: 'Fox News: What "The Twilight Zone" has to do with one of the most important Supreme Court decisions in history'
+  url: https://www.foxnews.com/politics/what-the-twilight-zone-has-to-do-with-one-of-the-most-important-supreme-court-decisions-in-history
+  note: On Justice Jackson's "zone of twilight" in Youngstown Sheet & Tube Co. v. Sawyer (1952). No one claims the show took its name from it.
+research_confidence: high
+last_verified: '2026-12-24'
 locked: true
