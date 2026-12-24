@@ -5,23 +5,45 @@ born_place: "Waterloo, Iowa"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Julie Adams appeared in "The Miracle at Camafeo," a second-season Night Gallery segment about an insurance fraud
-  at a Mexican shrine. She is forever linked to Creature from the Black Lagoon (1954), as the scientist Kay Lawrence
-  whom the Gill-man pursues. She also starred in Bend of the River and The Man from the Alamo, and later had recurring
-  roles on Murder, She Wrote.
 relevance: related
 ids:
   wikidata: Q41034
   imdb: nm0011105
+bio: >-
+  Julie Adams was the wife of a swindler who goes to a shrine in Mexico to stage a cure, in Rod Serling's
+  "The Miracle at Camafeo" (1972) on Night Gallery, with Harry Guardino. Born Betty May Adams in Waterloo,
+  Iowa, she was in a run of westerns and dramas for Universal, among them Bright Victory (1951), Bend of the
+  River (1952), with James Stewart, and The Man from the Alamo (1953). She is remembered around the world as
+  Kay Lawrence, the swimmer watched from below in Creature from the Black Lagoon (1954). Later films include
+  The Private War of Major Benson (1955) and Tickle Me (1965), with Elvis Presley. On television she was the
+  wife of James Stewart on The Jimmy Stewart Show, and Eve Simpson in ten episodes of Murder, She Wrote.
+timeline:
+- date: "1926-10-17"
+  text: "Born in Waterloo, Iowa"
+- date: "1951"
+  text: "Bright Victory"
+- date: "1952"
+  text: "Bend of the River"
+- date: "1954"
+  text: "Creature from the Black Lagoon, as Kay Lawrence"
+- date: "1965"
+  text: "Tickle Me"
+- date: "1971"
+  text: "The Jimmy Stewart Show, on television"
+- date: "1972-01-19"
+  text: "Night Gallery, \"The Miracle at Camafeo\""
+- date: "2019-02-03"
+  text: "Dies in Los Angeles, California, aged 92"
 sources:
 - title: Julie Adams - Wikipedia
   url: https://en.wikipedia.org/wiki/Julie_Adams
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Julie Adams"
   url: https://www.wikidata.org/wiki/Q41034
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

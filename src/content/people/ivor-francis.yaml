@@ -1,27 +1,48 @@
 name: Ivor Francis
 born: '1918'
-died: '1986'
 born_place: "Toronto, Canada"
 died_place: "Sherman Oaks, California"
 roles:
 - actor
-bio: >-
-  Ivor Francis appeared in two Night Gallery segments, "The Phantom Farmhouse" (1971) and "Little Girl Lost" (1972).
-  A character actor often cast as academics and officials, he appeared in many 1960s and 70s TV series; his daughter
-  is General Hospital star Genie Francis.
+died: "1986-10-22"
 relevance: related
 ids:
   wikidata: Q15455578
   imdb: nm0290179
+bio: >-
+  Ivor Francis was in two stories on Night Gallery, "The Phantom Farmhouse" (1971), with David McCallum, and
+  "Little Girl Lost" (1972), about a scientist who believes that his dead daughter is alive. Born in
+  Toronto, Canada, he served in the Royal Air Force in the Second World War. On Broadway he was in J.B., The
+  Devil's Advocate and Gideon. On television he often played teachers and officials: he was in 18 episodes
+  of Room 222, and was the banker Carson Brookhaven on the western comedy Dusty's Trail (1973). His films
+  include Pieces of Dreams (1970), The World's Greatest Athlete (1973) and The North Avenue Irregulars
+  (1979). He was also an acting teacher. The actress Genie Francis is his daughter.
+timeline:
+- date: "1918"
+  text: "Born in Toronto, Canada"
+- date: "1969"
+  text: "Room 222, on television"
+- date: "1970"
+  text: "Pieces of Dreams, as Father Schaeffer"
+- date: "1971-10-20"
+  text: "Night Gallery, \"The Phantom Farmhouse\""
+- date: "1972-03-01"
+  text: "Night Gallery, \"Little Girl Lost\""
+- date: "1973"
+  text: "Dusty's Trail, on television, as Carson Brookhaven"
+- date: "1986-10-22"
+  text: "Dies in Sherman Oaks, California"
 sources:
 - title: Ivor Francis - Wikipedia
   url: https://en.wikipedia.org/wiki/Ivor_Francis
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Ivor Francis"
   url: https://www.wikidata.org/wiki/Q15455578
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

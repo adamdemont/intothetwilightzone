@@ -5,23 +5,49 @@ born_place: "New York City, New York"
 died_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Susan Strasberg appeared in the Night Gallery segments "Midnight Never Ends" (1971) and "The Doll of Death" (1973).
-  The daughter of acting teacher Lee Strasberg, she originated the title role in The Diary of Anne Frank on Broadway
-  and starred in Picnic and the Hammer thriller Taste of Fear.
 relevance: related
 ids:
   wikidata: Q265706
   imdb: nm0001782
+bio: >-
+  Susan Strasberg was in two stories on Night Gallery: Rod Serling's "Midnight Never Ends" (1971), as a
+  woman who has lived the same night before, and "The Doll of Death" (1973). Born in New York City, she was
+  the daughter of Lee Strasberg, the teacher of the Actors Studio. In 1955, at 17, she was the first to play
+  the title part in The Diary of Anne Frank on Broadway, for 717 performances, and was nominated for a Tony
+  Award. Her films include Picnic (1955), Stage Struck (1958), Kapo (1960), for which she won a prize at Mar
+  del Plata, Taste of Fear (1961) and The Trip (1967). She was a regular on the television series Toma
+  (1973). She wrote a memoir, Bittersweet (1980), and Marilyn and Me (1992), about her friendship with
+  Marilyn Monroe.
+timeline:
+- date: "1938-05-22"
+  text: "Born in New York City"
+- date: "1955"
+  text: "The Diary of Anne Frank, on Broadway; Picnic"
+- date: "1958"
+  text: "Stage Struck, as Eva Lovelace"
+- date: "1960"
+  text: "Kapo"
+- date: "1961"
+  text: "Taste of Fear"
+- date: "1971-11-03"
+  text: "Night Gallery, \"Midnight Never Ends\""
+- date: "1973-05-20"
+  text: "Night Gallery, \"The Doll of Death\""
+- date: "1980"
+  text: "Bittersweet, a memoir"
+- date: "1999-01-21"
+  text: "Dies in New York City, aged 60"
 sources:
 - title: Susan Strasberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Susan_Strasberg
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Susan Strasberg"
   url: https://www.wikidata.org/wiki/Q265706
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

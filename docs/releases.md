@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Twenty-four people of Night Gallery
+
+Visitors can now:
+- Read a full page, with a dated timeline, for twenty-four people of Rod Serling's Night Gallery, among them Joanna Pettet, Patty Duke,
+  Sandra Dee, Tom Bosley, Susan Strasberg, Victor Buono, Brock Peters, Carol Lynley, Julie Adams and the directors Don Taylor ("They're
+  Tearing Down Tim Riley's Bar"), Theodore J. Flicker and William Hale.
+
+Known not to work yet:
+- About 130 more people of Night Gallery still have short pages; they are next.
+
 ## 2026-12-24 — Twenty-five more people of the original series
 
 Visitors can now:

@@ -5,17 +5,41 @@ born: '1925-12-23'
 died: '1995-07-17'
 born_place: "New York City, New York"
 died_place: "Palm Springs, California"
-bio: >-
-  Harry Guardino starred in Rod Serling's Night Gallery segment "The Miracle at Camafeo" (1972), as a con man faking
-  an injury who visits a Mexican shrine of healing. A tough-guy character actor, he played Lieutenant Bressler in
-  Dirty Harry and The Enforcer, and was twice nominated for a Tony Award.
 relevance: related
 ids:
   wikidata: Q1034128
   imdb: nm0345340
+bio: >-
+  Harry Guardino was the swindler who goes to a shrine in Mexico to stage a cure, in Rod Serling's "The
+  Miracle at Camafeo" (1972) on Night Gallery, with Julie Adams and Ray Danton. Born in New York City, he
+  served in the Navy in the Second World War and then went to sea as a merchant sailor. On Broadway he was
+  in A Hatful of Rain, Anyone Can Whistle and Woman of the Year, and was nominated for a Tony Award for One
+  More River. He was nominated for Golden Globes for Houseboat (1958) and The Pigeon That Took Rome (1962).
+  He was Barabbas in King of Kings (1961), and Lt. Bressler, the superior of Clint Eastwood, in Dirty Harry
+  (1971) and The Enforcer (1976). On television he was Hamilton Burger in The New Perry Mason (1973).
+timeline:
+- date: "1925-12-23"
+  text: "Born in New York City"
+- date: "1958"
+  text: "Houseboat, as Angelo Donatello"
+- date: "1959"
+  text: "Pork Chop Hill"
+- date: "1961"
+  text: "King of Kings, as Barabbas"
+- date: "1971"
+  text: "Dirty Harry, as Lt. Bressler"
+- date: "1972-01-19"
+  text: "Night Gallery, \"The Miracle at Camafeo\""
+- date: "1973"
+  text: "The New Perry Mason, as Hamilton Burger"
+- date: "1976"
+  text: "The Enforcer"
+- date: "1995-07-17"
+  text: "Dies in Palm Springs, California, aged 69"
 sources:
 - title: Harry Guardino - Wikipedia
   url: https://en.wikipedia.org/wiki/Harry_Guardino
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Harry Guardino"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

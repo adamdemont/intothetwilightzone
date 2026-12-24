@@ -5,18 +5,39 @@ born: '1942-02-13'
 died: '2019-09-03'
 born_place: "Manhattan, New York"
 died_place: "Pacific Palisades, California"
-bio: >-
-  Carol Lynley starred in the Night Gallery segment "Last Rites for a Dead Druid" (1972), as a wife whose husband
-  is gradually taken over by a statue of a druid. A teenage model and Broadway actress, she became a film star in
-  Blue Denim (1959) and The Cardinal, and is best remembered for Bunny Lake Is Missing (1965) and as the singer
-  Nonnie in The Poseidon Adventure (1972). She also appeared in The Night Stalker (1972).
 relevance: related
 ids:
   wikidata: Q447426
   imdb: nm0528595
+bio: >-
+  Carol Lynley was Jenny Tarraday, who buys an old statue that begins to look like her husband, in "Last
+  Rites for a Dead Druid" (1972) on Night Gallery, with Bill Bixby. Born Carole Ann Jones in Manhattan, New
+  York, she was a model at 14 and on the cover of Life at 15. In the same year, 1957, she won a Theatre
+  World Award for The Potting Shed on Broadway. She was in The Light in the Forest (1958), Blue Denim (1959)
+  and The Cardinal (1963), and had the lead in Bunny Lake Is Missing (1965), as a mother whose child has
+  vanished. In 1972 she was also in the television film The Night Stalker, written by Richard Matheson, and
+  in The Poseidon Adventure, as the singer Nonnie Parry. She was in eleven episodes of Fantasy Island.
+timeline:
+- date: "1942-02-13"
+  text: "Born in Manhattan, New York"
+- date: "1957"
+  text: "The Potting Shed, on Broadway; Theatre World Award"
+- date: "1959"
+  text: "Blue Denim, as Janet Willard"
+- date: "1963"
+  text: "The Cardinal"
+- date: "1965"
+  text: "Bunny Lake Is Missing, as Ann Lake"
+- date: "1972"
+  text: "The Poseidon Adventure, as Nonnie Parry; The Night Stalker"
+- date: "1972-01-26"
+  text: "Night Gallery, \"Last Rites for a Dead Druid\""
+- date: "2019-09-03"
+  text: "Dies in Pacific Palisades, California, aged 77"
 sources:
 - title: Carol Lynley - Wikipedia
   url: https://en.wikipedia.org/wiki/Carol_Lynley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Carol Lynley"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -5,23 +5,50 @@ born_place: "San Francisco, California"
 died_place: "Montecito, California"
 roles:
 - actor
-bio: >-
-  Stuart Whitman starred in two Night Gallery segments, "Lindemann's Catch," as a sea captain who nets a mermaid,
-  and "Fright Night." He was nominated for an Academy Award for The Mark (1961) and appeared in The Comancheros,
-  The Longest Day and Those Magnificent Men in Their Flying Machines. He starred in the western series Cimarron
-  Strip.
 relevance: related
 ids:
   wikidata: Q470998
   imdb: nm0926183
+bio: >-
+  Stuart Whitman was the lead in two stories on Night Gallery in 1972: Rod Serling's "Lindemann's Catch", as
+  a hard sea captain who nets a mermaid, and "Fright Night", as a writer told never to open a trunk. Born in
+  San Francisco, California, he spent three years in the Army engineers, where he boxed and won 31 of 32
+  bouts. He had small parts in When Worlds Collide and The Day the Earth Stood Still, both in 1951, and was
+  a regular on Highway Patrol. He was nominated for an Academy Award for The Mark (1961). His other films
+  include The Comancheros (1961), The Longest Day (1962), Those Magnificent Men in Their Flying Machines
+  (1965) and Night of the Lepus (1972). On television he was the lead of Cimarron Strip (1967), and Jonathan
+  Kent on Superboy.
+timeline:
+- date: "1928-02-01"
+  text: "Born in San Francisco, California"
+- date: "1951"
+  text: "When Worlds Collide; The Day the Earth Stood Still"
+- date: "1961"
+  text: "The Mark; Academy Award nomination"
+- date: "1962"
+  text: "The Longest Day"
+- date: "1965"
+  text: "Those Magnificent Men in Their Flying Machines"
+- date: "1967"
+  text: "Cimarron Strip, on television"
+- date: "1972-01-12"
+  text: "Night Gallery, \"Lindemann's Catch\""
+- date: "1972-12-10"
+  text: "Night Gallery, \"Fright Night\""
+- date: "1988"
+  text: "Superboy, on television, as Jonathan Kent"
+- date: "2020-03-16"
+  text: "Dies in Montecito, California, aged 92"
 sources:
 - title: Stuart Whitman - Wikipedia
   url: https://en.wikipedia.org/wiki/Stuart_Whitman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Stuart Whitman"
   url: https://www.wikidata.org/wiki/Q470998
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

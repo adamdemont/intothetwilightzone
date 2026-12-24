@@ -5,18 +5,42 @@ born: '1938-02-24'
 died: '2012-01-24'
 born_place: "Brooklyn, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  James Farentino starred in two Night Gallery segments: "Since Aunt Ada Came to Stay" (1971), as a young husband
-  whose wife's elderly aunt is a witch, and "The Girl with the Hungry Eyes" (1972), as the photographer who makes
-  a mysterious model famous, adapted from Fritz Leiber's story. He won a Golden Globe as a promising newcomer, co-starred
-  in The Bold Ones and played Simon Peter in Jesus of Nazareth (1977), and was later Dr. Nick Toscanni on Dynasty.
 relevance: related
 ids:
   wikidata: Q723404
   imdb: nm0267232
+bio: >-
+  James Farentino was the lead in two stories on Night Gallery: "Since Aunt Ada Came to Stay" (1971), as a
+  professor who suspects that his wife's aunt is a witch, and "The Girl with the Hungry Eyes" (1972), as the
+  photographer of a deadly model. His wife in the first was played by Michele Lee, to whom he was then
+  married. Born in Brooklyn, New York, he won a Golden Globe as a newcomer for The Pad and How to Use It
+  (1966). On television he was one of the lawyers on The Bold Ones and the lead of Cool Million, and he was
+  nominated for an Emmy as Simon Peter in Jesus of Nazareth (1977). He was Commander Owens in The Final
+  Countdown (1980), directed by Don Taylor, the sheriff in Dead & Buried (1981) and Dr. Nick Toscanni on
+  Dynasty.
+timeline:
+- date: "1938-02-24"
+  text: "Born in Brooklyn, New York"
+- date: "1966"
+  text: "The Pad and How to Use It; Golden Globe"
+- date: "1969"
+  text: "The Bold Ones, on television"
+- date: "1971-09-29"
+  text: "Night Gallery, \"Since Aunt Ada Came to Stay\""
+- date: "1972-10-01"
+  text: "Night Gallery, \"The Girl with the Hungry Eyes\""
+- date: "1977"
+  text: "Jesus of Nazareth, as Simon Peter"
+- date: "1980"
+  text: "The Final Countdown"
+- date: "1982"
+  text: "Dynasty, as Dr. Nick Toscanni"
+- date: "2012-01-24"
+  text: "Dies in Los Angeles, California, aged 73"
 sources:
 - title: James Farentino - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Farentino
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: James Farentino"
@@ -24,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

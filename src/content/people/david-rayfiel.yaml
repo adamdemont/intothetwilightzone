@@ -5,23 +5,51 @@ born_place: "New York City, New York"
 died_place: "New York City, New York"
 roles:
 - writer
-bio: >-
-  David Rayfiel wrote the Night Gallery segments "She'll Be Company for You" (1972), adapted from Andrew Benedict's
-  story, and "Whisper" (1973). He is best known as Sydney Pollack's longtime screenwriting collaborator on Three
-  Days of the Condor, Out of Africa, The Firm and other films.
 relevance: related
 ids:
   wikidata: Q526181
   imdb: nm0713128
+bio: >-
+  David Rayfiel wrote two scripts for Night Gallery, "She'll Be Company for You" (1972), with Leonard Nimoy,
+  and "Whisper" (1973), with Sally Field as a wife who hears the dead. Born in New York City, he went to
+  Brooklyn College and took a master's degree in playwriting at Yale. His play P.S. 193 was staged in 1962.
+  He is best known for his long work with the director Sydney Pollack, who had acted in "The Trouble with
+  Templeton" (1960) on The Twilight Zone. For Pollack he wrote or rewrote This Property Is Condemned (1966),
+  Castle Keep (1969), Three Days of the Condor (1975), which won an Edgar Award, Havana (1990) and The Firm
+  (1993), and other films without a credit. He also wrote Death Watch (1980), which won a Cesar Award in
+  France, and Round Midnight (1986), both for Bertrand Tavernier.
+timeline:
+- date: "1923-09-09"
+  text: "Born in New York City"
+- date: "1962"
+  text: "P.S. 193, a play"
+- date: "1966"
+  text: "This Property Is Condemned"
+- date: "1969"
+  text: "Castle Keep"
+- date: "1972-12-24"
+  text: "Night Gallery, \"She'll Be Company for You\""
+- date: "1973-05-13"
+  text: "Night Gallery, \"Whisper\""
+- date: "1975"
+  text: "Three Days of the Condor; Edgar Award"
+- date: "1986"
+  text: "Round Midnight"
+- date: "1993"
+  text: "The Firm"
+- date: "2011-06-22"
+  text: "Dies in New York City, aged 87"
 sources:
 - title: David Rayfiel - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Rayfiel
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: David Rayfiel"
   url: https://www.wikidata.org/wiki/Q526181
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

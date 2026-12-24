@@ -3,23 +3,45 @@ born: '1940-08-06'
 born_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Louise Sorel appeared in "The Dead Man" (1970), the first-season Night Gallery segment about a doctor who can
-  induce disease and death by suggestion, and in "Pickman's Model" (1971), from H.P. Lovecraft's story. She is best
-  known as Vivian Alamain on Days of Our Lives.
 relevance: related
 ids:
   wikidata: Q2802996
   imdb: nm0814798
+bio: >-
+  Louise Sorel was in the first story of the Night Gallery series, "The Dead Man" (1970), about a doctor's
+  experiments with hypnosis, and was Mavis Goldsmith, the student drawn to a painter of ghouls, in
+  "Pickman's Model" (1971), from the story by H. P. Lovecraft. Born in Los Angeles, California, the daughter
+  of a film producer and a concert pianist, she studied at the Neighborhood Playhouse in New York and was on
+  Broadway in Take Her, She's Mine and Man and Boy. She was Rayna in the Star Trek episode "Requiem for
+  Methuselah" (1969). Her films include The Party's Over (1965), Plaza Suite (1971) and Airplane II: The
+  Sequel (1982). In daytime drama she was Augusta Lockridge on Santa Barbara and, from 1992, Vivian Alamain
+  on Days of Our Lives.
+timeline:
+- date: "1940-08-06"
+  text: "Born in Los Angeles, California"
+- date: "1965"
+  text: "The Party's Over, her first film"
+- date: "1969"
+  text: "Star Trek, \"Requiem for Methuselah\", as Rayna"
+- date: "1970-12-16"
+  text: "Night Gallery, \"The Dead Man\""
+- date: "1971-12-01"
+  text: "Night Gallery, \"Pickman's Model\""
+- date: "1984"
+  text: "Santa Barbara, as Augusta Lockridge"
+- date: "1992"
+  text: "Days of Our Lives, as Vivian Alamain"
 sources:
 - title: Louise Sorel - Wikipedia
   url: https://en.wikipedia.org/wiki/Louise_Sorel
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Louise Sorel"
   url: https://www.wikidata.org/wiki/Q2802996
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -7,19 +7,44 @@ roles:
 - writer
 - director
 - actor
-bio: >-
-  Theodore J. Flicker directed "Act Break" for the 1985 Twilight Zone revival, and earlier wrote and directed segments
-  of Night Gallery, among them "Hell's Bells" and the teleplay for "A Question of Fear," and directed "Junior."
-  He began in improvisational theater, founding the Premise company in Greenwich Village, before moving into film.
-  He wrote and directed the cult political satire The President's Analyst (1967) with James Coburn. In television
-  he co-created Barney Miller with Danny Arnold.
 relevance: core
 ids:
   wikidata: Q7781843
   imdb: nm0282291
+bio: >-
+  Theodore J. Flicker worked on both of Rod Serling's anthologies. For Night Gallery he wrote "A Question of
+  Fear" (1971), directed the sketch "Junior", and wrote and directed "Hell's Bells", in which he also played
+  the Devil. For the 1985 series of The Twilight Zone he directed "Act Break". Born in Freehold, New Jersey,
+  he studied at the Royal Academy of Dramatic Art in London, joined the Compass Theater in Chicago in 1954,
+  and in 1960 opened The Premise, a theater of improvised comedy in a basement in Greenwich Village. He
+  directed the Broadway musical The Nervous Set (1959), and wrote and directed the film The President's
+  Analyst (1967), a satire with James Coburn. With Danny Arnold he created the television comedy Barney
+  Miller (1975). He moved to Santa Fe, New Mexico, in 1986.
+timeline:
+- date: "1930-06-06"
+  text: "Born in Freehold, New Jersey"
+- date: "1954"
+  text: "Joins the Compass Theater in Chicago"
+- date: "1959"
+  text: "The Nervous Set, on Broadway"
+- date: "1960"
+  text: "Opens The Premise in Greenwich Village"
+- date: "1967"
+  text: "The President's Analyst"
+- date: "1971-10-27"
+  text: "Night Gallery, \"A Question of Fear\""
+- date: "1971-11-17"
+  text: "Night Gallery, \"Hell's Bells\""
+- date: "1975"
+  text: "Barney Miller, a series he helped to create"
+- date: "1985-11-15"
+  text: "\"Act Break\" airs"
+- date: "2014-09-12"
+  text: "Dies in Santa Fe, New Mexico, aged 84"
 sources:
 - title: Theodore J. Flicker - Wikipedia
   url: https://en.wikipedia.org/wiki/Theodore_J._Flicker
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Theodore J. Flicker"
@@ -27,7 +52,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/writers
 - people/directors

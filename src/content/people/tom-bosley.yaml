@@ -5,18 +5,43 @@ born: '1927-10-01'
 died: '2010-10-19'
 born_place: "Chicago, Illinois"
 died_place: "Rancho Mirage, California"
-bio: >-
-  Tom Bosley appeared in "Eyes," the Steven Spielberg-directed segment of the 1969 Night Gallery pilot film, as
-  the debt-ridden Sidney Resnick, who sells his eyesight to Joan Crawford's character, and returned in the series
-  segment "Make Me Laugh" (1971). He won a Tony Award playing Fiorello La Guardia in the musical Fiorello! and became
-  a television fixture as Howard Cunningham on Happy Days, later starring in Father Dowling Mysteries.
 relevance: related
 ids:
   wikidata: Q333755
   imdb: nm0098014
+bio: >-
+  Tom Bosley was Sidney Resnick, the gambler who sells his eyes to a blind woman, in "Eyes", the story by
+  Rod Serling that Steven Spielberg directed for the first Night Gallery film (1969), with Joan Crawford. He
+  was in Serling's "Make Me Laugh" (1971), again for Spielberg, as Jules Kettleman, the manager of a failing
+  comedian. Born in Chicago, Illinois, he served in the Navy and studied at DePaul University. He won a Tony
+  Award as Mayor La Guardia in the musical Fiorello! (1959). For ten years he was Howard Cunningham, the
+  father on Happy Days, and he went on to Sheriff Amos Tupper on Murder, She Wrote and the lead of Father
+  Dowling Mysteries. In 1994 he was the first Maurice in Beauty and the Beast on Broadway.
+timeline:
+- date: "1927-10-01"
+  text: "Born in Chicago, Illinois"
+- date: "1959"
+  text: "Fiorello!, on Broadway; Tony Award the next year"
+- date: "1963"
+  text: "Love with the Proper Stranger"
+- date: "1969-11-08"
+  text: "Night Gallery, the first film: \"Eyes\""
+- date: "1971-01-06"
+  text: "Night Gallery, \"Make Me Laugh\""
+- date: "1974"
+  text: "Happy Days, as Howard Cunningham"
+- date: "1984"
+  text: "Murder, She Wrote, as Sheriff Amos Tupper"
+- date: "1989"
+  text: "Father Dowling Mysteries"
+- date: "1994"
+  text: "Beauty and the Beast, on Broadway, as Maurice"
+- date: "2010-10-19"
+  text: "Dies in Rancho Mirage, California, aged 83"
 sources:
 - title: Tom Bosley - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Bosley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Night Gallery - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_Gallery
 - title: List of Night Gallery episodes - Wikipedia
@@ -26,7 +51,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

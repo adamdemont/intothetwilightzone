@@ -5,18 +5,42 @@ born: '1938-02-03'
 died: '1982-01-01'
 born_place: "San Diego, California"
 died_place: "Apple Valley, California"
-bio: >-
-  Victor Buono appeared in two short comic Night Gallery segments, "A Midnight Visit to the Neighborhood Blood Bank"
-  (1971) and "Satisfaction Guaranteed" (1972). He was nominated for an Academy Award at twenty-four for What Ever
-  Happened to Baby Jane? (1962), played King Tut on the Batman television series, and appeared in Hush... Hush,
-  Sweet Charlotte and Beneath the Planet of the Apes.
 relevance: related
 ids:
   wikidata: Q557601
   imdb: nm0120658
+bio: >-
+  Victor Buono was in two of the comic sketches on Night Gallery, as a vampire in "A Midnight Visit to the
+  Neighborhood Blood Bank" (1971) and as the hungry customer of an employment agency in "Satisfaction
+  Guaranteed" (1972). Born in San Diego, California, he joined the Globe Theater there at 18, and was seen
+  by a talent scout as Falstaff. He was nominated for an Academy Award for What Ever Happened to Baby Jane?
+  (1962), as Edwin Flagg. He was Big Sam in Hush...Hush, Sweet Charlotte (1964) and was in Beneath the
+  Planet of the Apes (1970). On television he was King Tut on Batman, Count Manzeppi on The Wild Wild West
+  and Mr. Schubert on Man from Atlantis. He also made a comedy record, Heavy!, and wrote a book of comic
+  verse, It Could Be Verse.
+timeline:
+- date: "1938-02-03"
+  text: "Born in San Diego, California"
+- date: "1962"
+  text: "What Ever Happened to Baby Jane?, as Edwin Flagg; Academy Award nomination"
+- date: "1964"
+  text: "Hush...Hush, Sweet Charlotte; The Strangler"
+- date: "1966"
+  text: "Batman, on television, as King Tut"
+- date: "1970"
+  text: "Beneath the Planet of the Apes"
+- date: "1971-11-17"
+  text: "Night Gallery, \"A Midnight Visit to the Neighborhood Blood Bank\""
+- date: "1972-03-01"
+  text: "Night Gallery, \"Satisfaction Guaranteed\""
+- date: "1977"
+  text: "Man from Atlantis, as Mr. Schubert"
+- date: "1982-01-01"
+  text: "Dies in Apple Valley, California, aged 43"
 sources:
 - title: Victor Buono - Wikipedia
   url: https://en.wikipedia.org/wiki/Victor_Buono
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Victor Buono"
@@ -24,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:
