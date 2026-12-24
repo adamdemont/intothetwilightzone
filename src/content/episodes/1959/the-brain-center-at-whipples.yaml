@@ -34,6 +34,16 @@ themes:
 - greed
 - labor
 - progress
+trivia:
+- text: "The machine that takes the job at the end is Robby the Robot, from Forbidden Planet (1956)."
+  about: making
+  sources:
+  - title: "The Brain Center at Whipple's (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Brain_Center_at_Whipple%27s"
+- text: "The rock band Melvins named a piece of music after the episode."
+  sources:
+  - title: "The Brain Center at Whipple's (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Brain_Center_at_Whipple%27s"
 ids:
   wikidata: Q2260818
   imdb: tt0734633

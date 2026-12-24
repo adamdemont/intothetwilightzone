@@ -27,6 +27,26 @@ themes:
 - fate
 - folklore
 - music
+trivia:
+- text: "It was the last episode filmed."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Come_Wander_with_Me"
+- text: "Liza Minnelli tried out for Mary Rachel. The director, Richard Donner, chose Bonnie Beecher."
+  about: making
+  sources:
+  - title: "Stewart T. Stanyard, Dimensions Behind the Twilight Zone (2007), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Come_Wander_with_Me"
+- text: "Jeff Alexander and Anthony Wilson wrote the song."
+  about: making
+  sources:
+  - title: "Come Wander with Me (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Come_Wander_with_Me"
+- text: "The song is heard again in the film The Brown Bunny (2003) and the series Baby Reindeer (2024)."
+  sources:
+  - title: "Come Wander with Me (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Come_Wander_with_Me"
 ids:
   wikidata: Q3006755
   imdb: tt0734560

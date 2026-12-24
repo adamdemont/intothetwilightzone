@@ -38,6 +38,21 @@ themes:
 - perspective
 - prejudice
 - war
+trivia:
+- text: "It was filmed on a sound stage at Hal Roach Studios, not at MGM, where the series was usually made."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Quality_of_Mercy"
+- text: "Serling worked from an idea by Sam Rolfe. He had served in the Philippines himself, as a paratrooper with the 11th Airborne Division."
+  about: making
+  sources:
+  - title: "A Quality of Mercy (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/A_Quality_of_Mercy"
+- text: "The title is from The Merchant of Venice, and Serling quotes the speech at the end."
+  sources:
+  - title: "A Quality of Mercy (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/A_Quality_of_Mercy"
 ids:
   wikidata: Q2616495
   imdb: tt0734548

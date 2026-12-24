@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — How the original episodes were made, round 8
+
+Visitors can now:
+- Read sourced notes on 150 of the 156 original episodes: who had the idea, what the network or a sponsor changed, where it was filmed, whose
+  prop or music it borrows, and what people said of it. 126 of them had nothing before today.
+
+Known not to work yet:
+- Six episodes have no notes, because no free published source we could check says anything beyond the credits: "One More Pallbearer", "The
+  Fugitive", "The 7th Is Made Up of Phantoms", "What's in the Box", "Stopover in a Quiet Town" and "The Fear".
+
 ## 2026-12-24 — The story first: episode pages, round 7
 
 Visitors can now:

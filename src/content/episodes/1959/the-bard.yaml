@@ -42,6 +42,22 @@ themes:
 - comedy
 - satire
 - television
+trivia:
+- text: "Serling was making fun of how television is written. He was no fan of the hour-long season, and called its episodes \"too padded\"."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Bard_(The_Twilight_Zone)"
+- text: "Burt Reynolds got his part because he looked like Marlon Brando and could imitate him."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Bard_(The_Twilight_Zone)"
+- text: "David Chase, who made The Sopranos, has called it one of his favorites."
+  about: reception
+  sources:
+  - title: "Baldwin (2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Bard_(The_Twilight_Zone)"
 ids:
   wikidata: Q2623147
   imdb: tt0734630

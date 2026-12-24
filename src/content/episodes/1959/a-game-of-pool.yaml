@@ -24,6 +24,12 @@ themes:
 - competition
 - death
 - legacy
+trivia:
+- text: "George Clayton Johnson first wrote a different ending. The version made in 1985 uses it."
+  about: making
+  sources:
+  - title: "A Game of Pool (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/A_Game_of_Pool_(The_Twilight_Zone,_1959)"
 ids:
   wikidata: Q2616091
   imdb: tt0734540

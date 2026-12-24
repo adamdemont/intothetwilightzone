@@ -28,6 +28,20 @@ themes:
 - marriage
 - science
 - youth
+trivia:
+- text: "In Serling's script Raymond Gordon was a family doctor. CBS asked for a research scientist, and Serling agreed."
+  about: making
+  sources:
+  - title: "Hal Erickson, The Twilight Zone Magazine (1985), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Short_Drink_from_a_Certain_Fountain"
+- text: "It was kept out of reruns until 1984 because of a lawsuit over who had the idea first."
+  sources:
+  - title: "A Short Drink from a Certain Fountain (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/A_Short_Drink_from_a_Certain_Fountain"
+- text: "Patrick O'Neal, the elderly husband, was only eight years older than Ruta Lee."
+  sources:
+  - title: "A Short Drink from a Certain Fountain (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/A_Short_Drink_from_a_Certain_Fountain"
 ids:
   wikidata: Q2638976
   imdb: tt0734549

@@ -29,6 +29,17 @@ themes:
 - guilt
 - loneliness
 - the past
+trivia:
+- text: "It was to be shown on November 22, 1963. President Kennedy was killed that day, and it was put off until February."
+  about: making
+  sources:
+  - title: "The New York Times, television listings (November 22, 1963), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Night_Call_(The_Twilight_Zone)"
+- text: "Richard Matheson's story was called \"Long Distance Call\". The series had already used that title in 1961."
+  about: making
+  sources:
+  - title: "Night Call (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Night_Call_(The_Twilight_Zone)"
 ids:
   wikidata: Q4026902
   imdb: tt0734598

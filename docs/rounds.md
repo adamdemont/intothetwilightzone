@@ -112,3 +112,9 @@ satisfied and none is under 6.** A score rises only when its evidence changes, a
 | Community host | 4 | Ten empty forums | The single Community page (T4), or topics to talk about |
 
 **Satisfied: 4 of 18.** Next: R8 is episode depth, the widest gap; R9 the revivals; R10 long pages, guides and the home page.
+
+## R8 Episode by episode
+
+2026-12-24. The archivist's gap was the widest. Notes went from 30 of the 156 original episodes to 150, each with its source. The other six have
+none that a free published source supports; they are named in the release notes. Two sources disagree about who made the dummy in "The Dummy",
+so the page says only what the fuller account does. The archivist scores again once this is live.

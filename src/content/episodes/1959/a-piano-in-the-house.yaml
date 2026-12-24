@@ -31,6 +31,11 @@ themes:
 - marriage
 - music
 - secrets
+trivia:
+- text: "The piano plays Khachaturian's \"Sabre Dance\", Debussy's \"Clair de lune\" and Brahms's Lullaby, among others."
+  sources:
+  - title: "A Piano in the House (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/A_Piano_in_the_House"
 ids:
   wikidata: Q2630381
   imdb: tt0734547

@@ -38,6 +38,17 @@ themes:
 - nostalgia
 - progress
 - time travel
+trivia:
+- text: "Richard Matheson met Buster Keaton through a friend and wanted him in the series. He wrote this as a tribute to Keaton's silent films."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Once_Upon_a_Time_(The_Twilight_Zone)"
+- text: "The scenes in 1890 are made like a silent film, with title cards and a saloon piano played by Ray Turner."
+  about: making
+  sources:
+  - title: "Once Upon a Time (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Once_Upon_a_Time_(The_Twilight_Zone)"
 ids:
   wikidata: Q2685341
   imdb: tt0734607

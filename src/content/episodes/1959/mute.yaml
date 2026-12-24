@@ -43,6 +43,12 @@ themes:
 - communication
 - family
 - telepathy
+trivia:
+- text: "Richard Matheson adapted his own story, printed in 1962 in the collection The Fiend in You. The child in the story is a boy."
+  about: making
+  sources:
+  - title: "Mute (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Mute_(The_Twilight_Zone)"
 ids:
   wikidata: Q2749057
   imdb: tt0734595
