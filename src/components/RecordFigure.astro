@@ -1,7 +1,7 @@
 ---
 // One credited picture: the image, a caption, and a credit line naming the creator, the license and the
 // source page (credit where credit is due, CLAUDE.md), with a link to its full credit on /credits/images/.
-import { licenseHref, type SiteImage } from '../lib/images';
+import { creditHref, licenseHref, type SiteImage } from '../lib/images';
 // `view` is the picture's place in its page's gallery (public/media-players.js): the picture becomes a link that opens
 // the viewer, or, without JavaScript, the picture itself.
 interface Props { img: SiteImage; eager?: boolean; size?: 'header' | 'thumb'; view?: number }
@@ -25,6 +25,6 @@ const srcset = img.width > 320 ? `${img.small} 320w, ${img.src} ${Math.min(img.w
   )}
   <figcaption data-pagefind-ignore>
     <span class="tz-figure-title">{img.title}{img.date && !img.title.includes(img.date) ? `, ${img.date}` : ''}</span>
-    <span class="tz-figure-credit">{img.creator} · <a href={licenseHref(img)}>{img.license}</a> · <a href={img.source_url}>{img.source_name}</a> · <a href={`/credits/images/#${img.id}`}>Credit</a></span>
+    <span class="tz-figure-credit">{img.creator} · <a href={licenseHref(img)}>{img.license}</a> · <a href={img.source_url}>{img.source_name}</a> · <a href={creditHref(img.id)}>Credit</a></span>
   </figcaption>
 </figure>

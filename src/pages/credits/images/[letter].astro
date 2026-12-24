@@ -1,0 +1,43 @@
+---
+// Full credits for pictures of people whose first name starts with one letter.
+import Base from '../../../layouts/Base.astro';
+import CreditList from '../../../components/CreditList.astro';
+import { creditLetters, imagesOfLetter } from '../../../lib/images';
+import { sortKey } from '../../../lib/taxonomy.mjs';
+export const getStaticPaths = () => creditLetters().map((letter) => ({ params: { letter } }));
+const { letter } = Astro.params as { letter: string };
+const L = letter.toUpperCase();
+const list = [...imagesOfLetter(letter)].sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
+const letters = creditLetters();
+---
+<Base title={`Image credits: people, ${L}`} description={`Pictures of people whose first name starts with ${L}, each with its photographer or maker, its license and the page it came from.`}>
+  <header class="verb-head">
+    <p class="breadcrumb" data-pagefind-ignore><a href="/about/">About</a> / <a href="/credits/images/">Image credits</a></p>
+    <p class="kicker">{list.length} {list.length === 1 ? 'picture' : 'pictures'}</p>
+    <h1>Image credits: {L}</h1>
+    <p class="lead">Pictures of people whose first name starts with {L}, each credited in full.</p>
+  </header>
+  <nav class="az-nav" aria-label="Other letters" data-pagefind-ignore>{letters.map((l) => <a href={`/credits/images/${l}/`} aria-current={l === letter ? 'page' : undefined}>{l.toUpperCase()}</a>)}</nav>
+  <h2 class="visually-hidden">Pictures</h2>
+  <CreditList list={list} />
+  <script is:inline>
+    // ?for=people/rod-serling shows only the pictures of one record (linked from its page).
+    (() => {
+      const k = new URLSearchParams(location.search).get('for');
+      if (!k) return;
+      const items = [...document.querySelectorAll('.credit-list li')];
+      const keep = items.filter((li) => li.dataset.records.includes(`|${k}|`));
+      if (!keep.length) return;
+      items.forEach((li) => { li.hidden = !keep.includes(li); });
+      const note = document.createElement('p');
+      note.className = 'small';
+      note.innerHTML = `Showing the ${keep.length} pictures of one record. <a href="/credits/images/">All image credits</a>`;
+      document.querySelector('main .verb-head').append(note);
+    })();
+  </script>
+</Base>
+<style>
+  .az-nav { display: flex; flex-wrap: wrap; gap: 4px var(--space-2); margin: 0 0 var(--space-5); }
+  .az-nav a { min-width: 28px; padding: 6px 4px; text-align: center; font-weight: 600; }
+  .az-nav a[aria-current] { color: var(--text); text-decoration: none; }
+</style>

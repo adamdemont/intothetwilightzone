@@ -29,7 +29,7 @@ const all = img ? [img, ...more] : [];
   {more.length > 0 && (
     <section class="record-gallery" aria-label="More pictures">
       {more.slice(0, GALLERY).map((m, i) => <RecordFigure img={m} size="thumb" view={i + 1} />)}
-      {more.length > GALLERY && <p class="small record-gallery-more"><button type="button" class="btn record-gallery-all" data-view="0" hidden>View all {all.length} pictures</button> <a href={`/credits/images/?for=${encodeURIComponent(recKey!)}`}>Credits for all {all.length}</a></p>}
+      {more.length > GALLERY && <p class="small record-gallery-more"><button type="button" class="btn record-gallery-all" data-view="0" hidden>View all {all.length} pictures</button> <a href={`/credits/images/${recKey!.startsWith('people/') ? `${recKey!.slice(7, 8)}/` : ''}?for=${encodeURIComponent(recKey!)}`}>Credits for all {all.length}</a></p>}
     </section>
   )}
 </header>

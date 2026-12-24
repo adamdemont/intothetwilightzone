@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Picture credits, a letter at a time
+
+Visitors can now:
+- Open the image credits quickly. Pictures of people are on a page for each letter, by first name, and places, organizations and publicity
+  photographs stay on the first page. It was one page of 1,091 KB; the largest is now under 200 KB. Older links still find their picture.
+
+Known not to work yet:
+- The Media Library's table of pictures and the page of the 1959 series are still long (775 and 392 KB before compression, about 90 KB each as sent).
+
 ## 2026-12-24 — How the original episodes were made, round 8
 
 Visitors can now:

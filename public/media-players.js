@@ -90,7 +90,7 @@
   function credit(it) {
     const p = el('p', { class: 'tz-viewer-credit' });
     const a = (href, text) => el('a', { href, text });
-    p.append(`${it.creator} · `, a(it.licenseHref, it.license), ' · ', a(it.sourceUrl, it.sourceName), ' · ', a(`/credits/images/#${it.id}`, 'Full credit'));
+    p.append(`${it.creator} · `, a(it.licenseHref, it.license), ' · ', a(it.sourceUrl, it.sourceName), ' · ', a(`/credits/images/${/^people-[a-z]/.test(it.id) ? `${it.id[7]}/` : ''}#${it.id}`, 'Full credit'));
     return p;
   }
   function open(list, n, from) {

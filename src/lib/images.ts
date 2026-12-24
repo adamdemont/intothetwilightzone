@@ -56,6 +56,14 @@ export function imagesFor(key: string | undefined): SiteImage[] {
 /** "Public domain" licenses are linked to the source page that explains them; CC ones to the license deed. */
 export const licenseHref = (i: SiteImage) => i.license_url ?? i.source_url;
 
+/** Credits for pictures filed under a person are split by the first letter of the file name (their first name); the rest
+ *  stay on /credits/images/. public/media-players.js works out the same address from the id. */
+export const creditLetter = (id: string) => /^people-([a-z])/.exec(id)?.[1];
+export const creditHref = (id: string) => `/credits/images/${creditLetter(id) ? `${creditLetter(id)}/` : ''}#${id}`;
+/** Letters that have a page, and what is on each: its own pictures, and others that show a person of that letter. */
+export const creditLetters = () => [...new Set(allImages().map((i) => creditLetter(i.id)).filter((l): l is string => !!l))].sort();
+export const imagesOfLetter = (l: string) => allImages().filter((i) => creditLetter(i.id) === l || i.records.some((k) => k.startsWith(`people/${l}`)));
+
 /** The page of a record key: "locations/x" lives at /places/x/. */
 export const recordHref = (k: string) => {
   const [c, ...rest] = k.split('/');
