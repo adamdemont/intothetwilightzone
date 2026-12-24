@@ -5,17 +5,41 @@ born: '1926-11-13'
 died: '2017-04-24'
 born_place: "Los Angeles, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Don Gordon starred as Salvadore Ross, the brutish man who discovers he can trade anything, including youth and
-  character, in "The Self-Improvement of Salvadore Ross" (1964). A close friend of Steve McQueen, he appeared with
-  him in Bullitt, Papillon and The Towering Inferno, and made memorable appearances in The Outer Limits.
 relevance: core
 ids:
   wikidata: Q1649350
   imdb: nm0330150
+bio: >-
+  Don Gordon had the title role in "The Self-Improvement of Salvadore Ross" (1964), as a brutish man who
+  finds he can trade anything, even his youth and character. He was already known to the show: in "The Four
+  of Us Are Dying" (1960) he was Andy Marshak, one of the faces a con man borrows, and the one that gets him
+  killed. Born Donald Walter Guadagno in Los Angeles, he joined the Navy at 15 and served on the carriers
+  Yorktown and Saratoga. His part as Joey Tassili on The Defenders brought an Emmy nomination in 1962. He
+  made three films with Steve McQueen: Bullitt (1968), as Detective Delgetti, Papillon (1973) and The
+  Towering Inferno (1974).
+timeline:
+- date: "1926-11-13"
+  text: "Born in Los Angeles"
+- date: "1960"
+  text: "The Blue Angels, in a starring role (to 1961)"
+- date: "1960-01-01"
+  text: "\"The Four of Us Are Dying\" airs"
+- date: "1962"
+  text: "Emmy nomination for The Defenders"
+- date: "1964-01-17"
+  text: "\"The Self-Improvement of Salvadore Ross\" airs"
+- date: "1968"
+  text: "Bullitt, as Delgetti"
+- date: "1973"
+  text: "Papillon"
+- date: "1974"
+  text: "The Towering Inferno"
+- date: "2017-04-24"
+  text: "Dies in Los Angeles"
 sources:
 - title: Don Gordon (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Gordon_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Don Gordon (actor)"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

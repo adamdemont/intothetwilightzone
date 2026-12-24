@@ -1,21 +1,44 @@
 name: Betty Garde
 roles:
 - actor
+died_place: "Sherman Oaks, California"
 born: '1905-09-19'
 died: '1989-12-25'
 born_place: "Philadelphia, Pennsylvania"
-died_place: "Los Angeles, California"
-bio: >-
-  Betty Garde played Mrs. Bronson, the landlady who stays behind with artist Norma (Lois Nettleton) as the Earth
-  falls toward the sun, in "The Midnight Sun" (1961). A radio and Broadway veteran, she created the role of Aunt
-  Eller in the original production of Oklahoma! and appeared in Call Northside 777.
 relevance: core
 ids:
   wikidata: Q772581
   imdb: nm0306608
+bio: >-
+  Betty Garde was Mrs. Bronson, the landlady who stays behind with a young painter as the Earth falls toward
+  the sun, in "The Midnight Sun" (1961), and an anxious passenger in "The Odyssey of Flight 33" (1961). Born
+  in Philadelphia, she made her Broadway debut in Easy Come, Easy Go (1925) and was the first Aunt Eller in
+  Oklahoma! (1943). She joined CBS radio in 1933, worked on about three dozen programs and was often in
+  Orson Welles's productions, among them The Mercury Theatre on the Air. On screen she played hard cases:
+  Wanda Skutnik in Call Northside 777 (1948) and the prisoner Kitty Stark in Caged (1950).
+timeline:
+- date: "1905-09-19"
+  text: "Born in Philadelphia"
+- date: "1925"
+  text: "Broadway debut in Easy Come, Easy Go"
+- date: "1933"
+  text: "Joins CBS radio"
+- date: "1943"
+  text: "Oklahoma!, as the first Aunt Eller"
+- date: "1948"
+  text: "Call Northside 777"
+- date: "1950"
+  text: "Caged, as Kitty Stark"
+- date: "1961-02-24"
+  text: "\"The Odyssey of Flight 33\" airs"
+- date: "1961-11-17"
+  text: "\"The Midnight Sun\" airs"
+- date: "1989-12-25"
+  text: "Dies in Sherman Oaks, California"
 sources:
 - title: Betty Garde - Wikipedia
   url: https://en.wikipedia.org/wiki/Betty_Garde
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Betty Garde"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

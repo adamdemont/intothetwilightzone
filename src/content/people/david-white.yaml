@@ -5,17 +5,39 @@ born: '1916-04-04'
 died: '1990-11-27'
 born_place: "Denver, Colorado"
 died_place: "North Hollywood, California"
-bio: >-
-  David White played Brinkley, one of the film crew in the movie-set world that Howard Duff's businessman discovers
-  he is living in, in "A World of Difference" (1960). He is best remembered as the ad-agency boss Larry Tate on
-  Bewitched and also appeared in Sweet Smell of Success and The Apartment.
 relevance: core
 ids:
   wikidata: Q535967
   imdb: nm0924668
+bio: >-
+  David White was Brinkley, one of the film crew in the movie-set world where a businessman finds himself,
+  in "A World of Difference" (1960), and the widowed father who buys his children an electric grandmother in
+  Ray Bradbury's "I Sing the Body Electric" (1962). Born in Denver, he graduated from Los Angeles City
+  College, acted at the Pasadena Playhouse and the Cleveland Play House, served in the Marine Corps in the
+  Second World War and reached Broadway in Leaf and Bough (1949). He was in Sweet Smell of Success (1957)
+  and The Apartment (1960). From 1964 to 1972 he was Larry Tate, Darrin's boss at the advertising agency, on
+  Bewitched, and in 1977 he was J. Jonah Jameson in the pilot of The Amazing Spider-Man.
+timeline:
+- date: "1916-04-04"
+  text: "Born in Denver, Colorado"
+- date: "1949"
+  text: "Broadway debut in Leaf and Bough"
+- date: "1960"
+  text: "The Apartment, as Mr. Eichelberger"
+- date: "1960-03-11"
+  text: "\"A World of Difference\" airs"
+- date: "1962-05-18"
+  text: "\"I Sing the Body Electric\" airs"
+- date: "1964"
+  text: "Bewitched, as Larry Tate (to 1972)"
+- date: "1977"
+  text: "The Amazing Spider-Man, as J. Jonah Jameson"
+- date: "1990-11-27"
+  text: "Dies in North Hollywood, California"
 sources:
 - title: David White (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/David_White_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: David White (actor)"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

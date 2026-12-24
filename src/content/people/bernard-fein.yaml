@@ -1,30 +1,47 @@
 name: Bernard Fein
-born: '1926'
-died: '1980'
 born_place: "New York City, New York"
 died_place: "Los Angeles, California"
 roles:
 - actor
 - writer
 - producer
-bio: >-
-  Bernard Fein had a supporting role in "He's Alive," the original-series episode in which Dennis Hopper plays a
-  young neo-Nazi guided by the shadowy figure of Hitler. As an actor he was a regular on The Phil Silvers Show,
-  playing Private Gomez. His lasting mark on television came as co-creator, with Albert S. Ruddy, of Hogan's Heroes
-  (1965-1971).
+born: "1926-11-13"
+died: "1980-09-10"
 relevance: core
 ids:
   wikidata: Q2897895
   imdb: nm0270640
+bio: >-
+  Bernard Fein was Penell, one of the gangsters after a man who can change his face, in "The Four of Us Are
+  Dying" (1960), and the heckler in "He's Alive" (1963), in which Dennis Hopper's young neo-Nazi takes
+  advice from the shadow of Hitler. Born in New York City, he was Private Gomez in Sergeant Bilko's platoon
+  on The Phil Silvers Show (1955 to 1959), and had small parts in films including Robin and the 7 Hoods
+  (1964). His lasting mark came behind the camera: he created Hogan's Heroes (1965) with Albert S. Ruddy,
+  was its associate producer and wrote for it, starting with the pilot.
+timeline:
+- date: "1926-11-13"
+  text: "Born in New York City"
+- date: "1955"
+  text: "The Phil Silvers Show, as Private Gomez (to 1959)"
+- date: "1960-01-01"
+  text: "\"The Four of Us Are Dying\" airs"
+- date: "1963-01-24"
+  text: "\"He's Alive\" airs"
+- date: "1965"
+  text: "Hogan's Heroes, which he co-created, begins"
+- date: "1980-09-10"
+  text: "Dies in Los Angeles"
 sources:
 - title: Bernard Fein - Wikipedia
   url: https://en.wikipedia.org/wiki/Bernard_Fein
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Bernard Fein"
   url: https://www.wikidata.org/wiki/Q2897895
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/writers

@@ -1,20 +1,39 @@
 name: Arthur Batanides
 roles:
 - actor
+died: "2000-01-10"
 born: '1923-04-09'
-died: '2000'
 born_place: "Tacoma, Washington"
 died_place: "Los Angeles, California"
-bio: >-
-  Arthur Batanides played one of the revolutionaries around Peter Falk's dictator in "The Mirror" (1961). A character
-  actor with hundreds of television credits, he later played Mr. Kirkland in the first Police Academy films.
 relevance: core
 ids:
   wikidata: Q708595
   imdb: nm0060701
+bio: >-
+  Arthur Batanides was the leader of the men who torment a drunken former gunfighter in "Mr. Denton on
+  Doomsday" (1959), and Tabal, one of the revolutionaries whom Peter Falk's new dictator comes to fear, in
+  "The Mirror" (1961). Born in Tacoma, Washington, he did stand-up comedy for fellow soldiers in Europe
+  during the Second World War and trained at the Actors' Lab in Los Angeles. He was the geologist D'Amato in
+  Star Trek's "That Which Survives" (1969), played several parts each on The Dick Van Dyke Show and Happy
+  Days, and was Mr. Kirkland in Police Academy 2 (1985). His last role was in another film of that series,
+  City Under Siege (1989).
+timeline:
+- date: "1923-04-09"
+  text: "Born in Tacoma, Washington"
+- date: "1959-10-16"
+  text: "\"Mr. Denton on Doomsday\" airs"
+- date: "1961-10-20"
+  text: "\"The Mirror\" airs"
+- date: "1969"
+  text: "Star Trek: \"That Which Survives\", as D'Amato"
+- date: "1985"
+  text: "Police Academy 2, as Mr. Kirkland"
+- date: "2000-01-10"
+  text: "Dies in Los Angeles"
 sources:
 - title: Arthur Batanides - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_Batanides
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Arthur Batanides"
@@ -22,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1923-10-14 to 1923-04-09: Wikidata and the Wikipedia article (revision 1371636710) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

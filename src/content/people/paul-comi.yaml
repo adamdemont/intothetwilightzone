@@ -1,22 +1,43 @@
 name: Paul Comi
 roles:
 - actor
+born_place: "Brookline, Massachusetts"
 born: '1932-02-11'
 died: '2016-08-26'
-born_place: "Boston, Massachusetts"
 died_place: "Pasadena, California"
-bio: >-
-  Paul Comi played a member of the flight crew whose airliner slips back to the age of dinosaurs in "The Odyssey
-  of Flight 33" (1961), and he also appeared in "People Are Alike All Over" (1960). A frequent television guest
-  actor, he played Lieutenant Stiles in Star Trek's "Balance of Terror" and co-starred in the western Two Faces
-  West.
 relevance: core
 ids:
   wikidata: Q2059180
   imdb: nm0173815
+bio: >-
+  Paul Comi was in three original-series episodes: "People Are Alike All Over" (1960), as Warren Marcusson,
+  the astronaut who dies after a crash on Mars; "The Odyssey of Flight 33" (1961), as First Officer Craig,
+  on the airliner that slips back to the age of dinosaurs; and "The Parallel" (1963), as a psychiatrist.
+  Born in Brookline, Massachusetts, he served in the Army in the Korean War and received three Purple
+  Hearts, then graduated from the University of Southern California in 1958. His films include Pork Chop
+  Hill (1959), Cape Fear (1962) and The Towering Inferno (1974). He was Deputy Johnny Evans in the western
+  Two Faces West (1960 to 1961) and Lieutenant Stiles in Star Trek's "Balance of Terror" (1966).
+timeline:
+- date: "1932-02-11"
+  text: "Born in Brookline, Massachusetts"
+- date: "1958"
+  text: "Graduates from the University of Southern California"
+- date: "1960"
+  text: "Two Faces West, as Deputy Johnny Evans (to 1961)"
+- date: "1960-03-25"
+  text: "\"People Are Alike All Over\" airs"
+- date: "1961-02-24"
+  text: "\"The Odyssey of Flight 33\" airs"
+- date: "1963-03-14"
+  text: "\"The Parallel\" airs"
+- date: "1966"
+  text: "Star Trek: \"Balance of Terror\", as Lieutenant Stiles"
+- date: "2016-08-26"
+  text: "Dies in Pasadena, California"
 sources:
 - title: Paul Comi - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Comi
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Paul Comi"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1932-02-23 to 1932-02-11: Wikidata and the Wikipedia article (revision 1387230108) agree. Corrects died from 2016-11-26 to 2016-08-26: Wikidata and the Wikipedia article (revision 1387230108) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

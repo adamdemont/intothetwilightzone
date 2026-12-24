@@ -8,6 +8,22 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/paul-comi
+  kind: fact
+  was: "Born in Boston, Massachusetts."
+  now: "Born in Brookline, Massachusetts."
+  source:
+    title: "Paul Comi (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Paul_Comi
+- date: 2026-12-24
+  record: people/arch-johnson
+  kind: fact
+  was: "Died in Snow Hill, Maryland."
+  now: "Died in Berlin, Maryland, at Atlantic General Hospital."
+  source:
+    title: "Arch Johnson (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Arch_Johnson
+- date: 2026-12-24
   record: characters/william-gart
   kind: credit
   was: "Played by Charles Aidman."
