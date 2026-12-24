@@ -8,6 +8,14 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/jack-bannon
+  kind: fact
+  was: "Died December 25, 2017."
+  now: "Died October 25, 2017."
+  source:
+    title: "Jack Bannon (American actor) (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Jack_Bannon_(American_actor)
+- date: 2026-12-24
   record: people/kathryn-hays
   kind: fact
   was: "Born July 26, 1933."

@@ -1,21 +1,44 @@
 name: Eric Christmas
 roles:
 - actor
+born_place: "London, England"
 born: '1916-03-19'
 died: '2000-07-22'
-born_place: "London, United Kingdom"
 died_place: "Camarillo, California"
-bio: >-
-  Eric Christmas appeared in "House - with Ghost" (1971), a Night Gallery comedy about a philanderer who buys an
-  English country house in hopes its ghost will scare off his wife. The English-born character actor was the priest
-  in Harold and Maude and appeared in the Porky's films.
 relevance: related
 ids:
   wikidata: Q3056247
   imdb: nm0160452
+bio: >-
+  Eric Christmas was in "House – with Ghost" (1971) on Night Gallery, a comedy about a husband who buys an
+  English country house in the hope that its ghost will scare off his wife. Born in London, he made his name
+  on stage in Canada: he ran a repertory company in Ottawa in 1954 and was in 21 Shakespeare productions at
+  the Stratford Festival between 1957 and 1970. He also acted and directed at the Old Globe in San Diego. He
+  was the priest in Harold and Maude (1971) and was in The Andromeda Strain (1971), and he was Mr. Carter in
+  the three Porky's films. On television he was in Bonanza, Columbo, Cheers and Seinfeld.
+timeline:
+- date: "1916-03-19"
+  text: "Born in London, England"
+- date: "1954"
+  text: "Artistic director of the Ottawa Repertory Company"
+- date: "1957"
+  text: "First season at the Stratford Festival, Ontario"
+- date: "1971"
+  text: "Harold and Maude, as the priest"
+- date: "1971-11-17"
+  text: "Night Gallery, \"House – with Ghost\""
+- date: "1981"
+  text: "Porky's, as Mr. Carter"
+- date: "1984"
+  text: "The Philadelphia Experiment"
+- date: "1997"
+  text: "Air Bud"
+- date: "2000-07-22"
+  text: "Dies in Camarillo, California, aged 84"
 sources:
 - title: Eric Christmas - Wikipedia
   url: https://en.wikipedia.org/wiki/Eric_Christmas
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Eric Christmas"
@@ -23,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2000-07-14 to 2000-07-22: Wikidata and the Wikipedia article (revision 1368008358) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:
