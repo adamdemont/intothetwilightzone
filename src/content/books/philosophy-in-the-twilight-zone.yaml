@@ -8,16 +8,31 @@ relevance: core
 pages: 194
 isbn: '9781405149051'
 kind: scholarly
-description: Collection of essays by philosophers using specific Twilight Zone episodes to explore questions
-  of ethics, personal identity, time and knowledge.
+description: 'Twelve essays by philosophers, edited by Noël Carroll and Lester H. Hunt, who each wrote one. They ask what
+  makes the show frightening, how its surprise endings work and where the Twilight Zone is. Others take a single idea or
+  episode: knowledge at 20,000 feet, choice in "Nick of Time," power in "The Little People," death in "Nothing in the Dark,"
+  fact and fiction in "The Odyssey of Flight 33." Lewis R. Gordon writes on race in the series.'
 ids:
   goodreads: '6309071'
   amazon_asin: '1405149051'
 research_confidence: high
+episodes:
+- 1959/nick-of-time
+- 1959/the-little-people
+- 1959/nothing-in-the-dark
+- 1959/the-odyssey-of-flight-33
+- 1959/nightmare-at-20-000-feet
 sources:
+- title: 'Wiley: Philosophy in The Twilight Zone, table of contents'
+  url: https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1405149051,descCd-tableOfContents.html
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Texas A&M library catalog
   url: https://libcat.library.tamu.edu/Record/in00002420740/Description
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
+press:
+- where: Journal of the Fantastic in the Arts, quoted by the publisher
+  date: '2011-03-21'
+  says: '"Rigorous, lucid, and stylistically polished arguments about one of the best dramas."'
+  url: https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1405149051,descCd-reviews.html
