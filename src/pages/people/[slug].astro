@@ -11,7 +11,7 @@ import { getCollection } from 'astro:content';
 import { allPeople, formatDate, resolveRef, type Person } from '../../lib/data';
 import { slugify } from '../../lib/slug';
 import { filmographyOnly } from '../../lib/filmography';
-import { groupCredits, yearSpan, ageAt, workedWith, roleLabel, BROAD_ROLE } from '../../lib/people';
+import { groupCredits, yearSpan, ageAt, workedWith, roleLabel, creditLine, BROAD_ROLE } from '../../lib/people';
 
 export async function getStaticPaths() {
   const people = await allPeople();
@@ -38,6 +38,7 @@ const LINE_ROLE: Record<string, string> = { ...BROAD_ROLE, 'Series creator': 'Cr
 const roles = [...new Set([...roleCounts.entries()].sort((a, b) => b[1] - a[1]).map(([r]) => LINE_ROLE[r] ?? r))];
 const roleLine = roles.map((r, i) => (i ? r.toLowerCase() : r)).join(', ');
 const span = yearSpan(p.credits);
+const intro = rec?.bio ? undefined : creditLine(p.name, groups);
 const age = ageAt(rec?.born, rec?.died);
 const colleagues = await workedWith(p.slug);
 const wikipedia = rec?.links?.wikipedia ?? rec?.sources.find((s) => /en\.wikipedia\.org\/wiki\//.test(s.url ?? ''))?.url;
@@ -69,7 +70,7 @@ const jsonld = {
 };
 const description = rec?.bio
   ? rec.bio.replace(/\s+/g, ' ').slice(0, 155).replace(/\s\S*$/, '') + '…'
-  : `${p.name}: ${roleLine.toLowerCase() || 'credits'} connected to The Twilight Zone.`;
+  : intro && intro.length < 155 ? intro : `${p.name}: ${roleLine.toLowerCase() || 'credits'} connected to The Twilight Zone.`;
 ---
 <Base title={p.name} description={description} jsonld={jsonld}>
   <InCategories recKey={`people/${p.slug}`} />
@@ -79,7 +80,7 @@ const description = rec?.bio
   <div class="person-layout">
     <div class="person-intro">
       {rec?.bio && <p class="lead">{rec.bio}</p>}
-      {!rec?.bio && works > 0 && <p class="lead">{p.name} is credited on {works === 1 ? 'one work' : `${works} works`} connected to The Twilight Zone{span && <>, from {span}</>}. {works === 1 ? 'It is' : 'Each is'} listed below with a link to its page and its sources.</p>}
+      {!rec?.bio && works > 0 && <p class="lead">{intro} <span class="muted small">Each credit below links to its page and its sources.</span></p>}
       {p.slug === 'rod-serling' && <p><a href="/rod-serling/">Rod Serling's life and work beyond The Twilight Zone</a></p>}
     </div>
     <aside class="person-glance" aria-labelledby="glance-h">

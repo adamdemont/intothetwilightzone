@@ -118,3 +118,36 @@ satisfied and none is under 6.** A score rises only when its evidence changes, a
 2026-12-24. The archivist's gap was the widest. Notes went from 30 of the 156 original episodes to 150, each with its source. The other six have
 none that a free published source supports; they are named in the release notes. Two sources disagree about who made the dummy in "The Dummy",
 so the page says only what the fuller account does. The archivist scores again once this is live.
+
+## R9 The revivals, R10 Places to begin, R11 A first line for everyone
+
+2026-12-24. **R9:** all 173 revival episodes name the parts their casts played, from three published lists, and 17 have sourced notes. Nine parts or
+character names were wrong and are in the corrections list. **R10:** a home page section for people who have never seen the show, eight Serling works to
+begin with, a collector's first shelf, one Community page with three forums (plan T4). **R11:** the 2,164 people without a biography open with a
+sentence saying what they did; about 1,000 credits of inkers, letterers, colorists and columnists had been labeled "Actor".
+
+### The scorecard, second time (2026-12-24, live site after pull request 235)
+
+| Seat | Was | Now | Evidence | What is left |
+|---|---|---|---|---|
+| Television archivist | 5 | 8 | 150 of 156 original episodes say how they were made or received; every part named | The other six, if a source appears |
+| Revival-series historian | 4 | 6 | Parts on all 173 (was 1); notes on 17 | Notes wherever something is published |
+| Biographer | 6 | 6 | 836 of 1,876 records still under 60 words; everyone else now has a first line | Night Gallery and the revivals' leading people |
+| Serling scholar | 6 | 8 | Portrait, timeline, eight works to begin with, 72 live plays | Satisfied |
+| Night Gallery specialist | 7 | 7 | 105 guest actors with a published biography still have a short page | Those people; a "Not filmed" list |
+| Radio and music editor | 7 | 7 | 135 of 224 songs rest on one source and do not say why | Second sources, or a stated reason |
+| Bibliographer | 7 | 7 | The leading books still have notes of 20 to 40 words | Fuller notes on the 30 that matter most |
+| Collector | 7 | 8 | "Where to begin" on Collect | Satisfied |
+| Games curator | 8 | 8 | No change | Satisfied |
+| Adaptation scholar | 7 | 7 | No change | More links the makers have confirmed |
+| Information architect | 6 | 8 | The new features are on the home page, Contribute and Community are one, the timeline no longer lists 100 unrelated films | Satisfied |
+| Visual designer | 6 | 8 | Tables stay in their frames; episode pages open with the story; full-page views at 390 and 1280 px after every round | Satisfied |
+| Accessibility specialist | 8 | 8 | No violations in any run | Satisfied |
+| Performance engineer | 7 | 8 | Image credits went from one page of 1,091 KB to 25 under 200 KB; the two long pages left send about 90 KB each | Satisfied |
+| Security and privacy engineer | 8 | 8 | No change | Satisfied |
+| Rights and licensing manager | 8 | 8 | No change | Satisfied |
+| Newcomer | 7 | 8 | The home page says what an episode is like and offers four | Satisfied |
+| Community host | 4 | 6 | One page, three forums, no empty shelves; still almost no members | People, which only time and Adam's outreach bring |
+
+**Satisfied: 11 of 18, and none under 6.** Four more are needed. Next, in this order: the bibliographer, the radio and music editor, Night Gallery's
+people, and the revivals' notes.

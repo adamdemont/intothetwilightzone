@@ -17,11 +17,11 @@ const ROLE_LABEL: Record<string, string> = {
 export const roleLabel = (r: string) => { const k = r.trim().toLowerCase(); return ROLE_LABEL[k] ?? r.trim().charAt(0).toUpperCase() + r.trim().slice(1); };
 
 /** The job behind a finer credit ("Radio writer", "Source story"), for the People table and the line under a person's name. */
-export const BROAD_ROLE: Record<string, string> = { Cast: 'Actor', 'Radio cast': 'Voice actor', 'Source story': 'Writer', 'Series creator': 'Producer', 'Radio adaptation': 'Writer', 'Original writer': 'Writer', 'Radio writer': 'Writer', 'Radio writer (never produced)': 'Writer', 'Radio host': 'Host', 'Comics writer': 'Writer', 'Comics artist': 'Artist', 'Cover artist': 'Illustrator' };
+export const BROAD_ROLE: Record<string, string> = { Cast: 'Actor', 'Radio cast': 'Voice actor', 'Source story': 'Writer', 'Series creator': 'Producer', 'Radio adaptation': 'Writer', 'Original writer': 'Writer', 'Radio writer': 'Writer', 'Radio writer (never produced)': 'Writer', 'Radio host': 'Host', 'Comics writer': 'Writer', 'Comics artist': 'Artist', 'Cover artist': 'Illustrator', Inker: 'Artist', Colorist: 'Artist', 'Magazine fiction': 'Writer', 'Magazine poem': 'Writer', 'Magazine column': 'Columnist', 'Magazine contributor': 'Writer', 'Magazine interview': 'Interviewer', 'Episode guide': 'Writer' };
 
 // Words that name a job. A record's own credit list sometimes holds the character instead ("Woman", "Lou Bookman"),
 // or both ("actor (as Aunt Amy)"); those are acting credits, and the character is shown on the row.
-const JOB = /\b(act(or|ress)|cast|star|voice|narrat|host|writ|teleplay|story|screen|author|adapt|direct|produc|compos|music|orchestr|arrang|perform|violin|editor|edit|makeup|make-up|effects|design|art\b|artist|paint|animat|photograph|cinematograph|camera|sound|casting|costume|decorat|engineer|consult|supervis|manager|developer|programm|software|pilot|executive|president|family|characters|himself|herself|creator|title|layout|crew)/i;
+const JOB = /\b(act(or|ress)|cast|star|voice|narrat|host|writ|teleplay|story|screen|author|adapt|direct|produc|compos|music|orchestr|arrang|perform|violin|editor|edit|makeup|make-up|effects|design|art\b|artist|paint|animat|photograph|cinematograph|camera|sound|casting|costume|decorat|engineer|consult|supervis|manager|developer|programm|software|pilot|executive|president|family|characters|himself|herself|creator|title|layout|crew|inker|letterer|colorist|magazine|episode guide|contributor|translat)/i;
 export function parseRole(raw: string | undefined): { label: string; character?: string } {
   const r = (raw ?? 'Contributor').trim();
   const as = r.match(/^(actor|actress|voice|voice actor)\s*\(as ([^)]+)\)$/i);
@@ -105,6 +105,46 @@ export function ageAt(born?: string, died?: string): number | undefined {
   let age = Number(b[1]) - Number(a[1]);
   if (Number(b[2]) < Number(a[2]) || (b[2] === a[2] && Number(b[3]) < Number(a[3]))) age--;
   return age;
+}
+
+const ACTING = new Set(['Actor', 'Radio cast', 'Voice actor']);
+// The words of a credit, as they read in a sentence.
+const IN_WORDS: Record<string, string> = { 'Radio cast': 'radio actor', 'Source story': 'author of the source story', 'Original story': 'author of the original story', 'Original writer': 'original writer', 'Teleplay printed': 'author of a teleplay printed there', 'Magazine fiction': 'fiction writer', 'Magazine column': 'columnist', 'Magazine contributor': 'contributor', 'Magazine interview': 'interview', 'Magazine poem': 'poet', 'Magazine editorial': 'editorial writer', 'Episode guide': 'episode guide writer', 'Radio adaptation': 'radio adapter', 'Series creator': 'creator' };
+const inWords = (r: string) => IN_WORDS[r] ?? r.toLowerCase();
+const yearOf = (d?: string) => d?.match(/\b(1[89]|20)\d\d\b/)?.[0];
+const listOf = (xs: string[]) => (xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+/** The opening line for someone we have no biography of: what they did and on what, in the words of their credits. */
+export function creditLine(name: string, groups: WorkGroup[]): string | undefined {
+  const rows = groups.flatMap((g) => g.rows);
+  if (!rows.length) return undefined;
+  if (rows.length > 3) {
+    const n = new Map<string, number>();
+    for (const r of rows) for (const x of r.roles) n.set(x, (n.get(x) ?? 0) + 1);
+    const top = [...n].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([x]) => inWords(x));
+    const dated = rows.filter((r) => yearOf(r.date)).sort((a, b) => yearOf(a.date)!.localeCompare(yearOf(b.date)!));
+    const at = (r: WorkRow) => `"${r.title.replace(/"/g, "'")}"${r.title.includes(yearOf(r.date)!) ? '' : ` (${yearOf(r.date)})`}`;
+    const range = dated.length > 1 ? `, from ${at(dated[0])} to ${at(dated[dated.length - 1])}` : '';
+    return `${name} is credited on ${rows.length} works here, mostly as ${listOf(top)}${range}.`.replace(', mostly as', n.size <= 2 ? ' as' : ', mostly as');
+  }
+  const say = (r: WorkRow) => {
+    const year = yearOf(r.date) && !r.title.includes(yearOf(r.date)!) ? ` (${yearOf(r.date)})` : '';
+    const what = `"${r.title.replace(/"/g, "'")}"${year}`;
+    const jobs = r.roles.filter((x) => !ACTING.has(x)).map((x) => x.toLowerCase());
+    if (!jobs.length) return `appeared in ${what}${r.characters.length ? ` as ${listOf(r.characters.map((c) => c.name))}` : ''}`;
+    if (jobs.length === r.roles.length && jobs.join() === 'writer') return `wrote ${what}`;
+    if (jobs.length === r.roles.length && jobs.join() === 'director') return `directed ${what}`;
+    if (jobs.length === r.roles.length && jobs.join() === 'writer,director') return `wrote and directed ${what}`;
+    return `is credited on ${what} as ${listOf(r.roles.map(inWords))}`;
+  };
+  const shown = rows.map(say);
+  // "appeared in A as X, and appeared in B as Y" reads better with the verb said once.
+  const verb = ['appeared in ', 'wrote ', 'directed ', 'is credited on '].find((v) => shown.every((s) => s.startsWith(v)));
+  const parts = verb ? shown.map((s, i) => (i ? s.slice(verb.length) : s)) : shown;
+  const line = `${name} ${parts.length < 3 ? parts.join(verb && !parts.some((x) => x.includes(' as ')) ? ' and ' : ', and ') : `${parts.slice(0, -1).join('; ')}; and ${parts[2]}`}.`;
+  const g = groups[0];
+  if (groups.length > 1 || !(g.key.startsWith('series-') || g.key === 'night-gallery' || g.key === 'radio')) return line;
+  const from = g.key === 'radio' ? (rows.length === 1 ? 'a radio program' : 'radio programs') : `part of ${g.title}`;
+  return `${line} ${rows.length === 1 ? 'It is' : rows.length === 2 ? 'Both are' : 'All are'} ${from}.`;
 }
 
 let workIndex: Map<string, Set<string>> | undefined;
