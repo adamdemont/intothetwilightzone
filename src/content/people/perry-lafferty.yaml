@@ -2,21 +2,45 @@ name: Perry Lafferty
 roles:
 - director
 - producer
+died: "2005-08-25"
+born_place: "Davenport, Iowa"
+died_place: "Century City, California"
 born: '1917-10-03'
-died: '2005-03-25'
-bio: >-
-  Perry Lafferty directed three of the hour-long fourth-season episodes in 1963: "In His Image," "The Thirty-Fathom
-  Grave" and "Valley of the Shadow." A director and producer of live television in New York, he moved into network
-  management and became CBS's West Coast head of programs in the late 1960s and 1970s, overseeing shows such as
-  All in the Family and M*A*S*H, and later ran NBC's West Coast operations.
 relevance: core
+bio: >-
+  Perry Lafferty directed three of the hour-long fourth-season episodes: "In His Image", "The Thirty-Fathom
+  Grave" and "Valley of the Shadow", shown on successive weeks in January 1963. Born in Davenport, Iowa, he
+  played piano on local radio from the age of 12 and graduated from the Yale School of Music. He worked in
+  New York radio as a director and producer from the early 1940s. CBS hired him in 1965 to run its West
+  Coast programs, and he stayed until 1976, the years of All in the Family, M*A*S*H, Maude and The Mary
+  Tyler Moore Show. He joined NBC as a senior vice president in 1979 and produced its television film An
+  Early Frost (1985), which won a Peabody Award.
+timeline:
+- date: "1917-10-03"
+  text: "Born in Davenport, Iowa"
+- date: "1963-01-03"
+  text: "\"In His Image\" airs"
+- date: "1963-01-10"
+  text: "\"The Thirty-Fathom Grave\" airs"
+- date: "1963-01-17"
+  text: "\"Valley of the Shadow\" airs"
+- date: "1965"
+  text: "Takes charge of CBS programs on the West Coast (to 1976)"
+- date: "1979"
+  text: "Joins NBC as a senior vice president"
+- date: "1985"
+  text: "Produces An Early Frost"
+- date: "2005-08-25"
+  text: "Dies in Century City, California"
 sources:
 - title: Perry Lafferty - Wikipedia
   url: https://en.wikipedia.org/wiki/Perry_Lafferty
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 media:
 - title: 'Perry Lafferty interview, The Interviews: An Oral History of Television'
   url: https://interviews.televisionacademy.com/interviews/perry-lafferty

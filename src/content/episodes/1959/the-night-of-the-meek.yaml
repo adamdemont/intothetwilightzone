@@ -12,9 +12,24 @@ directors:
 cast:
 - Art Carney
 - John Fiedler
+- Meg Wyllie
+- Burt Mustin
+- Robert Lieb
+- Val Avery
+- Larrian Gillespie
+- Kay Cousins
 - Steve Carruthers
 - Kimmy Garrett
 - Orangey the Cat
+cast_roles:
+  Art Carney: Henry Corwin
+  John Fiedler: Mr. Dundee
+  Meg Wyllie: Sister Florence
+  Burt Mustin: Burt
+  Robert Lieb: Officer Flaherty
+  Val Avery: Bartender
+  Larrian Gillespie: Elf
+  Kay Cousins: Woman
 narrator: Rod Serling
 synopsis: Henry Corwin, a down-on-his-luck department store Santa who drinks, is fired on Christmas Eve. Wandering
   the slum where he lives, he finds a sack that seems able to give people whatever they wish for.
@@ -41,9 +56,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_2)
 - title: 'CTVA: The Twilight Zone Season 2 (1960-61)'
   url: https://ctva.biz/US/Anthology/TwilightZone_02_(1960-61).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: Night of the Meek (The Twilight Zone, 1985) - Wikipedia
   url: https://en.wikipedia.org/wiki/Night_of_the_Meek_(The_Twilight_Zone%2C_1985)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

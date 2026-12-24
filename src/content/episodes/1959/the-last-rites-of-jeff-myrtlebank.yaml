@@ -12,9 +12,33 @@ directors:
 cast:
 - James Best
 - Sherry Jackson
-- Jon Lormer
-- James Houghton
 - Edgar Buchanan
+- Dub Taylor
+- Lance Fuller
+- Ralph Moody
+- Ezelle Poule
+- Helen Wallace
+- Vickie Barnes
+- William Fawcett
+- Jon Lormer
+- Mabel Forrest
+- Pat Hector
+- James Houghton
+cast_roles:
+  James Best: Jeff Myrtlebank
+  Sherry Jackson: Comfort Gatewood
+  Edgar Buchanan: Doc Bolton
+  Dub Taylor: Peters
+  Lance Fuller: Orgram Gatewood
+  Ralph Moody: Pa Myrtlebank
+  Ezelle Poule: Ma Myrtlebank
+  Helen Wallace: Ma Gatewood
+  Vickie Barnes: Liz Myrtlebank
+  William Fawcett: Reverend Siddons
+  Jon Lormer: Strauss
+  Mabel Forrest: Mrs. Ferguson
+  Pat Hector: Tom
+  James Houghton: Jerry
 narrator: Rod Serling
 synopsis: In a 1920s Southern town, a young man sits up in his coffin at his own funeral. He seems healthy and even
   more capable than before, but the superstitious townsfolk begin to wonder whether something else came back in
@@ -36,5 +60,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

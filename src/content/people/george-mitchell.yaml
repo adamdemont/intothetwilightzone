@@ -1,26 +1,54 @@
 name: George Mitchell
-born: '1905'
-died: '1972'
 born_place: "Larchmont, New York"
 died_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
-bio: >-
-  George Mitchell, a lean, weathered character actor, appeared in three original-series episodes: "Execution" (1960),
-  Earl Hamner's "Jess-Belle" (1963), and "Ring-a-Ding Girl" (1963). He worked mostly in television westerns and
-  rural dramas, typically as farmers, preachers and old-timers.
+born: "1905-02-21"
+died: "1972-01-18"
 relevance: core
 ids:
   wikidata: Q5542519
   imdb: nm0593355
+bio: >-
+  George Mitchell was in four original-series episodes: "The Hitch-Hiker" (1960), as the gas station man;
+  "Execution" (1960); Earl Hamner's "Jess-Belle" (1963), as the farmer Luther Glover; and "Ring-a-Ding Girl"
+  (1963), as Dr. Floyd. Born in Larchmont, New York, he decided to become an actor after marrying the
+  actress Katherine Squire. He made his film debut in Once in a Blue Moon (1935) and sang Cascada in The
+  Merry Widow on Broadway in 1942. He played Father Matthieu in Birdman of Alcatraz (1962) and Evan in the
+  western Ride in the Whirlwind (1966), and was the first Matthew Morgan on the daytime serial Dark Shadows.
+  Near the end of his career he was Chief Joseph in Indians on Broadway (1969 to 1970) and Jackson, a
+  survivor, in The Andromeda Strain (1971).
+timeline:
+- date: "1905-02-21"
+  text: "Born in Larchmont, New York"
+- date: "1935"
+  text: "Film debut in Once in a Blue Moon"
+- date: "1942"
+  text: "The Merry Widow on Broadway"
+- date: "1960-01-22"
+  text: "\"The Hitch-Hiker\" airs"
+- date: "1960-04-01"
+  text: "\"Execution\" airs"
+- date: "1963-02-14"
+  text: "\"Jess-Belle\" airs"
+- date: "1963-12-27"
+  text: "\"Ring-a-Ding Girl\" airs"
+- date: "1969"
+  text: "Plays Chief Joseph in Indians on Broadway"
+- date: "1971"
+  text: "The Andromeda Strain"
+- date: "1972-01-18"
+  text: "Dies in Washington, D.C."
 sources:
 - title: George Mitchell (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Mitchell_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: George Mitchell (actor)"
   url: https://www.wikidata.org/wiki/Q5542519
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

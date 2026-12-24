@@ -11,9 +11,32 @@ directors:
 - Buzz Kulik
 cast:
 - James Whitmore
-- Tim O'Connor
+- "Tim O'Connor"
 - James Broderick
+- Paul Langton
+- Jo Helton
+- Mercedes Shirley
+- Russ Bender
+- Danny Kulick
 - Lew Gallo
+- "Shirley O'Hara"
+- Madge Kennedy
+- John Ward
+- Anthony Benson
+cast_roles:
+  James Whitmore: Captain William Benteen
+  "Tim O'Connor": Colonel Sloane
+  James Broderick: Al Bains
+  Paul Langton: George
+  Jo Helton: Julie
+  Mercedes Shirley: Joan
+  Russ Bender: Hank
+  Danny Kulick: Jo-Jo
+  Lew Gallo: Lieutenant Engle
+  "Shirley O'Hara": Colonist
+  Madge Kennedy: Colonist
+  John Ward: Colonist
+  Anthony Benson: Colonist
 narrator: Rod Serling
 synopsis: For thirty years Captain William Benteen has kept a stranded colony alive on a planet with two suns. When
   a rescue ship finally arrives to take everyone back to Earth, Benteen struggles to give up his role.
@@ -34,7 +57,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_4)
 - title: 'CTVA: The Twilight Zone Season 4 (1962-63)'
   url: https://ctva.biz/US/Anthology/TwilightZone_04_(1962-63).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

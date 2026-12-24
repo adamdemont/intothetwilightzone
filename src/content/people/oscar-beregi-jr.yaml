@@ -1,20 +1,42 @@
 name: Oscar Beregi Jr.
 roles:
 - actor
-born: '1918-01-12'
-died: '1976-09-01'
-bio: >-
-  Oscar Beregi Jr. appeared in three original-series episodes: as the former SS Captain Gunther Lutze, tried by
-  the ghosts of Dachau, in "Deaths-Head Revisited" (1961); as the scheming scientist Farwell in "The Rip Van Winkle
-  Caper" (1961); and as Professor Karl Werner in "Mute" (1963). The Budapest-born son of a noted Hungarian actor,
-  he was frequently cast as Germanic villains in 1960s television.
+born: "1918-05-12"
+died: "1976-11-01"
+born_place: "Budapest, Hungary"
+died_place: "Los Angeles, California"
 relevance: core
+bio: >-
+  Oscar Beregi Jr. had the lead in "Deaths-Head Revisited" (1961) as Gunther Lutze, the former SS captain
+  who returns to Dachau and is tried by its ghosts. He was also the scheming scientist Farwell in "The Rip
+  Van Winkle Caper" (1961) and Professor Karl Werner in "Mute" (1963). Born in Budapest, he was the son of
+  the actor Oscar Beregi Sr. and was usually billed as Oscar Beregi. He had a recurring part as the gangster
+  Joe Kulak on The Untouchables. His films include Judgment at Nuremberg (1961), The Incredible Mr. Limpet
+  (1964), Ship of Fools (1965) and Young Frankenstein (1974), as the sadistic jailor. He died of a heart
+  attack in Los Angeles in 1976.
+timeline:
+- date: "1918-05-12"
+  text: "Born in Budapest"
+- date: "1961-04-21"
+  text: "\"The Rip Van Winkle Caper\" airs"
+- date: "1961-11-10"
+  text: "\"Deaths-Head Revisited\" airs, with Beregi as Lutze"
+- date: "1963-01-31"
+  text: "\"Mute\" airs"
+- date: "1965"
+  text: "Ship of Fools"
+- date: "1974"
+  text: "Young Frankenstein"
+- date: "1976-11-01"
+  text: "Dies in Los Angeles"
 sources:
 - title: Oscar Beregi Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Oscar_Beregi_Jr.
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

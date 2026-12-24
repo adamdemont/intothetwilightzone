@@ -14,7 +14,18 @@ directors:
 - Robert Florey
 cast:
 - Richard Conte
+- Suzanne Lloyd
 - John Larch
+- Eddie Marr
+- Russell Trent
+- Ted Stanhope
+cast_roles:
+  Richard Conte: Edward Hall
+  Suzanne Lloyd: Maya and Miss Thomas
+  John Larch: Dr. Rathmann
+  Eddie Marr: Barker
+  Russell Trent: Rifle barker
+  Ted Stanhope: Stranger
 narrator: Rod Serling
 synopsis: Edward Hall, a man with a weak heart, visits a psychiatrist after days without sleep. Each time he dozes off,
   his dream picks up where it left off, drawing him toward an amusement park and a dangerous woman.
@@ -34,7 +45,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

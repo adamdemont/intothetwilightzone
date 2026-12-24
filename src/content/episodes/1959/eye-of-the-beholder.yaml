@@ -13,10 +13,20 @@ directors:
 - Douglas Heyes
 cast:
 - Maxine Stuart
+- Donna Douglas
 - William D. Gordon
 - Jennifer Howard
+- George Keymas
+- Joanna Heyes
 - Edson Stroll
-- Donna Douglas
+cast_roles:
+  Maxine Stuart: Janet Tyler, in bandages
+  Donna Douglas: Janet Tyler, unmasked
+  William D. Gordon: Doctor Bernardi
+  Jennifer Howard: Nurse
+  George Keymas: Leader
+  Joanna Heyes: Receptionist
+  Edson Stroll: Walter Smith
 narrator: Rod Serling
 synopsis: Janet Tyler lies in a hospital bed, her face wrapped in bandages after her latest treatment to correct her
   appearance. Doctors and nurses whose faces stay in shadow wait to learn whether the procedure has finally made her
@@ -38,11 +48,12 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_2)
 - title: 'CTVA: The Twilight Zone Season 2 (1960-61)'
   url: https://ctva.biz/US/Anthology/TwilightZone_02_(1960-61).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: Eye of the Beholder (The Twilight Zone, 2002) - Wikipedia
   url: https://en.wikipedia.org/wiki/Eye_of_the_Beholder_(The_Twilight_Zone,_2002)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

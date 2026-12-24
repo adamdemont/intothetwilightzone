@@ -12,7 +12,26 @@ directors:
 cast:
 - Everett Sloane
 - Vivi Janiss
+- Art Lewis
+- William Kendis
+- Lee Sands
+- Marc Towers
+- Lee Millar
+- Arthur Peterson
+- Carole Kent
+- Jeffrey Sayre
 - Steve Carruthers
+cast_roles:
+  Everett Sloane: Franklin Gibbs
+  Vivi Janiss: Flora Gibbs
+  Art Lewis: Drunk
+  William Kendis: Public relations man
+  Lee Sands: Manager
+  Marc Towers: Cashier
+  Lee Millar: Photographer
+  Arthur Peterson: Sheriff
+  Carole Kent: Girl
+  Jeffrey Sayre: Croupier
 narrator: Rod Serling
 synopsis: Franklin Gibbs, a tightfisted man who scorns gambling, wins a trip to Las Vegas with his wife. One pull
   of a slot machine sparks an obsession, and soon the machine itself seems to be calling his name.
@@ -32,5 +51,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

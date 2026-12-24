@@ -72,6 +72,9 @@ const common = {
   last_verified: z.string().optional(),
   // How sure the researcher is about the record as a whole (connections use their own `confidence`).
   research_confidence: z.enum(['high', 'medium', 'low']).optional(),
+  // People only: how much the page can honestly say, set once it has been researched (docs/plan.md, D1). A: a full
+  // account; B: short, because little is published; C: role, episode and source only. Never shown to visitors.
+  depth: z.enum(['A', 'B', 'C']).optional(),
   // How closely the item relates to the franchise: core (about The Twilight Zone itself),
   // related (Rod Serling, Night Gallery, the show's writers), tangential (mentions or borrows the name).
   relevance: z.enum(['core', 'related', 'tangential']).optional(),
@@ -183,6 +186,8 @@ const episodes = defineCollection({
     source_authors: names,
     directors: names,
     cast: names,
+    // Performer to part, as credited on screen or in the source: { "Ed Wynn": "Lew Bookman" }.
+    cast_roles: z.record(z.string(), z.string()).optional(),
     narrator: z.string().optional(),
     synopsis: z.string().optional(),
     themes: names,

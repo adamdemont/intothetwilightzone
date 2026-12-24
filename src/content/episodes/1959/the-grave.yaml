@@ -11,9 +11,23 @@ directors:
 - Montgomery Pittman
 cast:
 - Lee Marvin
+- Strother Martin
 - James Best
+- Elen Willard
 - Lee Van Cleef
 - Stafford Repp
+- William Challee
+- Larry Johns
+- Richard Geary
+cast_roles:
+  Lee Marvin: Conny Miller
+  Strother Martin: Mothershed
+  James Best: Johnny Rob
+  Elen Willard: Ione Sykes
+  Lee Van Cleef: Steinhart
+  Stafford Repp: Ira Broadly
+  Larry Johns: Corcoran
+  Richard Geary: Pinto Sykes
 narrator: Rod Serling
 synopsis: A hired gunman rides into a frontier town to find that the outlaw he was chasing has already been killed,
   after cursing him with his last breath. Taunted by the locals, the gunman takes a dare to visit the dead man's
@@ -35,5 +49,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

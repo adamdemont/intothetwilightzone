@@ -5,22 +5,42 @@ born_place: "San Francisco, California"
 died_place: "Inglewood, California"
 roles:
 - actor
-bio: >-
-  Stafford Repp appeared in three episodes of the original Twilight Zone: "Nick of Time" (1960), "The Grave" (1961),
-  as one of the townsmen who goad the gunman into visiting a dead outlaw's grave, and "Caesar and Me" (1964). A
-  heavyset character actor, he is best remembered as Chief O'Hara on the 1966-68 Batman series and its feature film.
 relevance: core
 ids:
   wikidata: Q3496348
   imdb: nm0720106
+bio: >-
+  Stafford Repp was in three original-series episodes: "Nick of Time" (1960), as the mechanic; "The Grave"
+  (1961), as one of the townsmen who dare a gunman to visit an outlaw's grave; and "Caesar and Me" (1964).
+  Born in San Francisco, he acted on the West Coast stage before the Second World War, then performed in and
+  produced shows while in the Army Air Corps. He was Charley London on Hennesey (1959 to 1961) and Brink on
+  The New Phil Silvers Show (1963 to 1964). He is best remembered as Chief O'Hara, Commissioner Gordon's
+  right hand, on Batman (1966 to 1968). He died of a heart attack at Hollywood Park Racetrack in 1974.
+timeline:
+- date: "1918-04-26"
+  text: "Born in San Francisco"
+- date: "1959"
+  text: "Hennesey, as Charley London (to 1961)"
+- date: "1960-11-18"
+  text: "\"Nick of Time\" airs"
+- date: "1961-10-27"
+  text: "\"The Grave\" airs"
+- date: "1964-04-10"
+  text: "\"Caesar and Me\" airs"
+- date: "1966"
+  text: "Batman, as Chief O'Hara (to 1968)"
+- date: "1974-11-05"
+  text: "Dies in Inglewood, California"
 sources:
 - title: Stafford Repp - Wikipedia
   url: https://en.wikipedia.org/wiki/Stafford_Repp
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Stafford Repp"
   url: https://www.wikidata.org/wiki/Q3496348
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

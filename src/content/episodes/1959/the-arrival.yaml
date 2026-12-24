@@ -12,7 +12,19 @@ directors:
 cast:
 - Harold J. Stone
 - Fredd Wayne
+- Noah Keen
+- Robert Karnes
 - Bing Russell
+- Robert Brubaker
+- Jim Boles
+cast_roles:
+  Harold J. Stone: Grant Sheckly
+  Fredd Wayne: Paul Malloy
+  Noah Keen: Airline executive Bengston
+  Robert Karnes: Airline official
+  Bing Russell: Ramp attendant
+  Robert Brubaker: Tower operator
+  Jim Boles: Dispatcher
 narrator: Rod Serling
 synopsis: An airliner lands safely at its destination with no passengers, no crew and no luggage aboard. A veteran
   aviation investigator who has never failed to crack a case takes on the riddle, but every witness seems to remember
@@ -34,5 +46,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

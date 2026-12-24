@@ -10,11 +10,20 @@ writers:
 directors:
 - Don Medford
 cast:
-- Joseph Schildkraut
 - Oscar Beregi Jr.
+- Joseph Schildkraut
 - Karen Verne
 - Ben Wright
+- Robert Boon
+- Chuck Fox
 - Gene Coogan
+cast_roles:
+  Oscar Beregi Jr.: Gunther Lutze
+  Joseph Schildkraut: Becker
+  Karen Verne: Innkeeper
+  Ben Wright: Doctor
+  Robert Boon: Taxi driver
+  Chuck Fox: Prisoner
 narrator: Rod Serling
 synopsis: A former SS officer returns under an assumed name to tour the ruins of the Dachau concentration camp, where
   he once held command. Nostalgic rather than remorseful, he is surprised to meet a figure from the camp's past waiting
@@ -36,7 +45,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

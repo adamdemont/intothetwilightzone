@@ -12,6 +12,13 @@ directors:
 cast:
 - Gary Crosby
 - Bonnie Beecher
+- John Bolt
+- Hank Patterson
+cast_roles:
+  Gary Crosby: Floyd Burney
+  Bonnie Beecher: Mary Rachel
+  John Bolt: Billy Rayford
+  Hank Patterson: Storekeeper
 narrator: Rod Serling
 synopsis: Rockabilly singer Floyd Burney searches the backwoods for an authentic folk song to launch his career. He finds
   a haunting ballad sung by a lovely young woman, but the song appears to tell his own story.
@@ -32,7 +39,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

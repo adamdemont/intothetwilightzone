@@ -11,9 +11,26 @@ directors:
 - Joseph M. Newman
 cast:
 - Jack Klugman
-- Connie Gilchrist
-- Bobby Diamond
 - Bill Mumy
+- Bobby Diamond
+- Connie Gilchrist
+- S. John Launer
+- Russell Horton
+- Ross Elliott
+- Stuart Nisbet
+- Gerald Gordon
+- Kreg Martin
+cast_roles:
+  Jack Klugman: Max Phillips
+  Bill Mumy: Pip as a boy
+  Bobby Diamond: Private Pip
+  Connie Gilchrist: Mrs. Feeny
+  S. John Launer: Moran
+  Russell Horton: George Reynold
+  Ross Elliott: Doctor
+  Stuart Nisbet: Surgeon
+  Gerald Gordon: Lieutenant
+  Kreg Martin: Gunman
 narrator: Rod Serling
 synopsis: Max Phillips, a small-time bookie who has neglected his son for years, learns that Pip has been badly wounded
   in Vietnam. Desperate and wounded himself, Max finds himself in an empty amusement park where the boy Pip once was
@@ -35,7 +52,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

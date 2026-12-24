@@ -10,8 +10,11 @@ writers:
 directors:
 - Montgomery Pittman
 cast:
-- Elizabeth Montgomery
 - Charles Bronson
+- Elizabeth Montgomery
+cast_roles:
+  Charles Bronson: The man
+  Elizabeth Montgomery: The woman
 narrator: Rod Serling
 synopsis: Years after a war has emptied a town, a ragged woman and a man from the opposing army stumble upon each other
   among the ruins. Wary and armed, the two must decide whether old loyalties still matter now that almost no one is left.
@@ -32,7 +35,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: video

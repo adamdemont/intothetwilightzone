@@ -17,7 +17,14 @@ cast:
 - William Shatner
 - Christine White
 - Ed Kemmer
+- Asa Maynor
 - Nick Cravat
+cast_roles:
+  William Shatner: Bob Wilson
+  Christine White: Ruth Wilson
+  Ed Kemmer: Flight engineer
+  Asa Maynor: Stewardess
+  Nick Cravat: The gremlin
 narrator: Rod Serling
 synopsis: Bob Wilson, flying home after a stay in a sanitarium following a breakdown, glimpses a strange creature crouched
   on the airliner's wing during a storm. No one else sees it, and his efforts to warn the crew only make him look unwell
@@ -39,9 +46,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: Nightmare at 20,000 Feet - Wikipedia
   url: https://en.wikipedia.org/wiki/Nightmare_at_20,000_Feet
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

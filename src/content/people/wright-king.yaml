@@ -1,22 +1,43 @@
 name: Wright King
 roles:
 - actor
+died_place: "Woodland Hills, California"
 born: '1923-01-11'
 died: '2018-11-25'
 born_place: "Okmulgee, Oklahoma"
-died_place: "Canoga Park, California"
-bio: >-
-  Wright King played the reporter Paul Carson in "Shadow Play" (1961), the story of a condemned man who insists
-  the world around him is his recurring dream, and returned as the janitor Hecate in "Of Late I Think of Cliffordville"
-  (1963). He was a regular as Jason Nichols on Wanted Dead or Alive with Steve McQueen and appeared in A Streetcar
-  Named Desire (1951) and as Dr. Galen in Planet of the Apes (1968).
 relevance: core
 ids:
   wikidata: Q15402259
   imdb: nm0455389
+bio: >-
+  Wright King was the reporter Paul Carson in "Shadow Play" (1961), about a condemned man who insists that
+  the world is only his dream, and Mr. Hecate, the janitor who gets the last laugh, in the hour-long "Of
+  Late I Think of Cliffordville" (1963). Born in Okmulgee, Oklahoma, he graduated from the St. Louis School
+  of Theater in 1941 and served in the Navy in the South Pacific. He was on television from 1949, in Captain
+  Video and His Video Rangers, and was the young collector in the film of A Streetcar Named Desire (1951).
+  He was Jason Nichols, Steve McQueen's partner, on Wanted: Dead or Alive (1959 to 1960) and Dr. Galen in
+  Planet of the Apes (1968), which Serling co-wrote.
+timeline:
+- date: "1923-01-11"
+  text: "Born in Okmulgee, Oklahoma"
+- date: "1949"
+  text: "Captain Video and His Video Rangers, his television debut"
+- date: "1951"
+  text: "A Streetcar Named Desire"
+- date: "1959"
+  text: "Wanted: Dead or Alive, as Jason Nichols (to 1960)"
+- date: "1961-05-05"
+  text: "\"Shadow Play\" airs"
+- date: "1963-04-11"
+  text: "\"Of Late I Think of Cliffordville\" airs"
+- date: "1968"
+  text: "Planet of the Apes, as Dr. Galen"
+- date: "2018-11-25"
+  text: "Dies in Woodland Hills, California"
 sources:
 - title: Wright King - Wikipedia
   url: https://en.wikipedia.org/wiki/Wright_King
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Wright King"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

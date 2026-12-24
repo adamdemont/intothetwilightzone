@@ -11,8 +11,24 @@ directors:
 - Elliot Silverstein
 cast:
 - Joseph Schildkraut
+- Alma Platt
 - Noah Keen
+- Theodore Marcuse
 - Edson Stroll
+- Terence De Marney
+- Billy Vincent
+- Mary McMahon
+- David Armstrong
+cast_roles:
+  Joseph Schildkraut: John Holt
+  Alma Platt: Marie Holt
+  Noah Keen: Mr. Vance
+  Theodore Marcuse: Farraday
+  Edson Stroll: Young John Holt
+  Terence De Marney: Gambler
+  Billy Vincent: Gambler
+  Mary McMahon: Receptionist
+  David Armstrong: Attendant
 narrator: Rod Serling
 synopsis: In the future, an elderly couple visits a company that transfers aging minds into young, healthy bodies. They
   can only afford one procedure, and the husband, wracked with pain, must decide whether to go ahead without his wife.
@@ -33,7 +49,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

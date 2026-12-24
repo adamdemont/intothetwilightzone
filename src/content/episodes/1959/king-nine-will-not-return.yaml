@@ -11,6 +11,18 @@ directors:
 - Buzz Kulik
 cast:
 - Robert Cummings
+- Paul Lambert
+- Gene Lyons
+- Jenna McMahon
+- Seymour Green
+- Richard Lupino
+cast_roles:
+  Robert Cummings: James Embry
+  Paul Lambert: Doctor
+  Gene Lyons: Psychiatrist
+  Jenna McMahon: Nurse
+  Seymour Green: British officer
+  Richard Lupino: British man
 narrator: Rod Serling
 synopsis: Captain James Embry wakes beside his crashed B-25 bomber somewhere in an African desert. His crew has vanished
   without a trace, and as he searches the sand for them he begins to see and hear things that should not be there.
@@ -31,9 +43,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_2)
 - title: 'CTVA: The Twilight Zone Season 2 (1960-61)'
   url: https://ctva.biz/US/Anthology/TwilightZone_02_(1960-61).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

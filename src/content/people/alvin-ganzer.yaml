@@ -1,23 +1,41 @@
 name: Alvin Ganzer
 roles:
 - director
+died: "2009-01-03"
 born: '1911-08-27'
-died: '2009'
 born_place: "Cold Spring, Minnesota"
 died_place: "Poipu, Hawaii"
-bio: >-
-  Alvin Ganzer directed four first-season episodes of the original Twilight Zone: "What You Need," "The Hitch-Hiker,"
-  "Nightmare as a Child" and "The Mighty Casey," the baseball comedy that had to be partly reshot after its original
-  star Paul Douglas died. "The Hitch-Hiker," with Inger Stevens, remains one of the most admired episodes of the
-  first season. Ganzer worked steadily as a television director through the 1950s and 1960s on westerns, dramas
-  and comedies.
 relevance: core
 ids:
   wikidata: Q2840592
   imdb: nm0304681
+bio: >-
+  Alvin Ganzer directed four first-season episodes of The Twilight Zone: "What You Need" (1959), "The
+  Hitch-Hiker" (1960), "Nightmare as a Child" (1960) and "The Mighty Casey" (1960). Born in Cold Spring,
+  Minnesota, in 1911, he moved to California and in 1932 took a job in Paramount's casting department. From
+  1934 to 1954 he was an assistant and second-unit director on many of the studio's features, and The Girls
+  of Pleasure Island (1953) was his first film as director. The Leather Saint (1956) and Country Music
+  Holiday (1958) followed. In television he directed for Science Fiction Theatre, Highway Patrol, Route 66,
+  The Man from U.N.C.L.E. and Quincy, M.E. He died in Poipu, Hawaii, in 2009.
+timeline:
+- date: "1911-08-27"
+  text: "Born in Cold Spring, Minnesota"
+- date: "1932"
+  text: "Joins the casting department at Paramount"
+- date: "1953"
+  text: "The Girls of Pleasure Island, his first film as director"
+- date: "1959-12-25"
+  text: "\"What You Need\" airs, the first of his four Twilight Zone episodes"
+- date: "1960-01-22"
+  text: "\"The Hitch-Hiker\" airs"
+- date: "1960-06-17"
+  text: "\"The Mighty Casey\" airs"
+- date: "2009-01-03"
+  text: "Dies in Poipu, Hawaii"
 sources:
 - title: Alvin Ganzer - Wikipedia
   url: https://en.wikipedia.org/wiki/Alvin_Ganzer
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Alvin Ganzer"
@@ -25,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

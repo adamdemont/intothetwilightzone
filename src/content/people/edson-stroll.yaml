@@ -5,23 +5,40 @@ born_place: "Chicago, Illinois"
 died_place: "Marina del Rey, California"
 roles:
 - actor
-bio: >-
-  Edson Stroll played two of the original series' handsome young men: Walter Smith, the "normal-looking" man who
-  leads Donna Douglas's outcast away in "Eye of the Beholder," and the young body offered to an aging husband in
-  "The Trade-Ins." A former bodybuilder, he was a regular as Virgil Edwards on McHale's Navy and played in Snow
-  White and the Three Stooges.
 relevance: core
 ids:
   wikidata: Q3048263
   imdb: nm0834866
+bio: >-
+  Edson Stroll played two of the series' handsome young men: Walter Smith, who leads Donna Douglas's outcast
+  to a place of their own in "Eye of the Beholder" (1960), and the young body an aging husband tries on in
+  "The Trade-Ins" (1962). Born Edward Roy Stroll in Chicago, he enlisted in the Navy in the late 1940s, then
+  studied acting and singing at the American Theater Wing in New York and won a Fulbright scholarship for
+  voice. In films he was Dynamite in Elvis Presley's G.I. Blues (1960) and Prince Charming in Snow White and
+  the Three Stooges (1961). He was Virgil Edwards, one of the crew, on McHale's Navy.
+timeline:
+- date: "1929-01-06"
+  text: "Born in Chicago"
+- date: "1960"
+  text: "G.I. Blues"
+- date: "1960-11-11"
+  text: "\"Eye of the Beholder\" airs"
+- date: "1961"
+  text: "Snow White and the Three Stooges, as Prince Charming"
+- date: "1962-04-20"
+  text: "\"The Trade-Ins\" airs"
+- date: "2011-07-18"
+  text: "Dies in Marina del Rey, California"
 sources:
 - title: Edson Stroll - Wikipedia
   url: https://en.wikipedia.org/wiki/Edson_Stroll
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Edson Stroll"
   url: https://www.wikidata.org/wiki/Q3048263
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1929-03-06 to 1929-01-06: Wikidata and the Wikipedia article (revision 1366865636) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

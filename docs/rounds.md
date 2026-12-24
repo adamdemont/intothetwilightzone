@@ -9,3 +9,4 @@ Not finished. Started 2026-12-24.
 
 | Expert | Compared with | Missing or wrong | What we did |
 |---|---|---|---|
+| Television archivist | CTVA's episode-by-episode credits, all five seasons, against our 156 episode pages | Our pages named 584 performers; the credits name about 1,250, most with their part. Ten character pages named the wrong actor, and one page listed a director as cast | Full casts and parts on every original episode; parts shown on each person's page; every change to a published fact is in the corrections log |

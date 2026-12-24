@@ -8,14 +8,30 @@ production_code: '4853'
 writers:
 - Rod Serling
 directors:
-- Justus Addiss
+- Jus Addiss
 cast:
 - Dana Andrews
 - Patricia Breslin
 - Malcolm Atterbury
+- Robert Cornthwaite
+- John Zaremba
+- Lindsay Workman
+- Marjorie Bennett
 - Tudor Owen
-- Gene Coogan
+- James Yagi
 - Robert F. Simon
+- Gene Coogan
+cast_roles:
+  Dana Andrews: Paul Driscoll
+  Patricia Breslin: Abigail Sloan
+  Malcolm Atterbury: Professor Eliot
+  Robert Cornthwaite: Hanford
+  John Zaremba: Horn player
+  Lindsay Workman: Bartender
+  Marjorie Bennett: Mrs. Chamberlain
+  Tudor Owen: Captain of the Lusitania
+  James Yagi: Japanese police captain
+  Robert F. Simon: Harvey
 narrator: Rod Serling
 synopsis: Disgusted with the violence of the 20th century, a scientist uses a time machine to try to change history's
   worst disasters. When that fails, he escapes to a peaceful 1880s town he hopes will be a refuge.
@@ -36,7 +52,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_4)
 - title: 'CTVA: The Twilight Zone Season 4 (1962-63)'
   url: https://ctva.biz/US/Anthology/TwilightZone_04_(1962-63).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

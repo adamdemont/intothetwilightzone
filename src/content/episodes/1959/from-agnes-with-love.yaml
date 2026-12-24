@@ -11,8 +11,20 @@ directors:
 - Richard Donner
 cast:
 - Wally Cox
-- Ralph Taeger
 - Sue Randall
+- Ralph Taeger
+- Raymond Bailey
+- Don Keefer
+- Nan Peterson
+- Byron Kane
+cast_roles:
+  Wally Cox: James Elwood
+  Sue Randall: Millie
+  Ralph Taeger: Walter Holmes
+  Raymond Bailey: Supervisor
+  Don Keefer: Fred Danziger
+  Nan Peterson: Secretary
+  Byron Kane: Assistant
 narrator: Rod Serling
 synopsis: Timid programmer James Elwood is put in charge of Agnes, the world's most advanced computer. When he asks
   her for advice on winning over his coworker Millie, Agnes's romantic coaching starts to seem less than helpful.
@@ -33,7 +45,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: From Agnes—With Love - Wikipedia
   url: https://en.wikipedia.org/wiki/From_Agnes%E2%80%94With_Love
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

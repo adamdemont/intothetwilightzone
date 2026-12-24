@@ -14,8 +14,30 @@ directors:
 - Douglas Heyes
 cast:
 - Rod Taylor
-- Jim Hutton
 - Charles Aidman
+- Jim Hutton
+- Maxine Cooper
+- Sue Randall
+- Oliver McGowan
+- Paul Bryar
+- Gloria Pall
+- Logan Field
+- Joe Bassett
+- S. John Launer
+- Elizabeth Fielding
+cast_roles:
+  Rod Taylor: Clegg Forbes
+  Charles Aidman: Ed Harrington
+  Jim Hutton: William Gart
+  Maxine Cooper: Amy
+  Sue Randall: Nurse
+  Oliver McGowan: Officer
+  Paul Bryar: Bartender
+  Gloria Pall: Woman in the bar
+  Logan Field: Investigator
+  Joe Bassett: Doctor
+  S. John Launer: "Harrington's father"
+  Elizabeth Fielding: Second nurse
 narrator: Rod Serling
 synopsis: Three astronauts return from the first manned flight into space after their craft briefly vanished from radar.
   Back on Earth, one of them becomes convinced that something about their homecoming has gone badly wrong.
@@ -36,9 +58,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: Wikipedia - And When the Sky Was Opened
   url: https://en.wikipedia.org/wiki/And_When_the_Sky_Was_Opened
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

@@ -112,7 +112,7 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
     {stories.length > 0 && <><dt>Based on</dt><dd>{stories.map((x, i) => <>{i > 0 && '; '}<a href={`/books/${x.id}/`}>"{x.d.title}"</a>{x.d.authors?.length > 0 && <> by {x.d.authors.join(', ')}</>}{x.d.first_published_in && <span class="muted"> (first published in {x.d.first_published_in}{x.d.first_published && `, ${formatDate(x.d.first_published)}`})</span>}</>)}</dd></>}
     {d.directors.length > 0 && <><dt>Directed by</dt><dd>{d.directors.map((n, i) => <>{i > 0 && ', '}<a href={personUrl(n)}>{n}</a></>)}</dd></>}
     {d.narrator && <><dt>Narrator</dt><dd><a href={personUrl(d.narrator)}>{d.narrator}</a></dd></>}
-    {d.cast.length > 0 && <><dt>Cast</dt><dd>{d.cast.map((n, i) => <>{i > 0 && ', '}<a href={personUrl(n)}>{n}</a></>)}</dd></>}
+    {d.cast.length > 0 && <><dt>Cast</dt><dd>{d.cast.map((n, i) => <>{i > 0 && ', '}<a href={personUrl(n)}>{n}</a>{d.cast_roles?.[n] && <span class="muted"> ({d.cast_roles[n]})</span>}</>)}</dd></>}
     {m && (
       <><dt>Music</dt><dd>
         {m.score === 'stock' ? 'Stock music from the CBS library' : m.composers.length ? <>Original score by {m.composers.map((n, i) => <>{sep(i, m.composers.length)}<a href={personUrl(n)}>{n}</a></>)}</> : 'Original score'}

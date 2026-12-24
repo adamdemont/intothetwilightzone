@@ -11,9 +11,20 @@ directors:
 - Lamont Johnson
 cast:
 - Joseph Wiseman
-- Gage Clarke
-- Josip Elic
+- Katherine Squire
 - Trevor Bardette
+- Gage Clarke
+- Ray Galvin
+- Josip Elic
+- Robert Snyder
+cast_roles:
+  Joseph Wiseman: Paul Radin
+  Katherine Squire: Mrs. Langsford
+  Trevor Bardette: Colonel Hawthorne
+  Gage Clarke: Reverend Hughes
+  Ray Galvin: Policeman
+  Josip Elic: Electrician
+  Robert Snyder: Electrician
 narrator: Rod Serling
 synopsis: A wealthy, bitter man invites three people who humiliated him years ago into his luxurious bomb shelter
   beneath a skyscraper. He announces a nuclear attack is imminent and offers them safety, but only if they apologize.
@@ -34,5 +45,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

@@ -5,18 +5,39 @@ born: '1907-02-20'
 died: '1992-08-16'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Beverly Hills, California"
-bio: >-
-  Malcolm Atterbury played Henry J. Fate, the traveling peddler who sells a washed-up gunfighter a potion, in "Mr.
-  Denton on Doomsday" (1959), the series' third episode, and later appeared in "No Time Like the Past" (1963). A
-  busy character actor of the 1950s and 1960s, he is the man at the rural bus stop in Hitchcock's North by Northwest
-  and appeared in The Birds and dozens of television westerns.
 relevance: core
 ids:
   wikidata: Q3281667
   imdb: nm0041021
+bio: >-
+  Malcolm Atterbury was Henry J. Fate, the peddler whose potion gives a washed-up gunfighter another chance,
+  in "Mr. Denton on Doomsday" (1959), and he returned in "No Time Like the Past" (1963). Born in
+  Philadelphia, he enrolled in drama school in the mid-1930s under an assumed name. He was the man who waits
+  with Cary Grant at the prairie crossing in North by Northwest (1959), though his name isn't in the
+  credits, and Deputy Al Malone in The Birds (1963). His other films include I Was a Teenage Werewolf
+  (1957), Advise & Consent (1962), Hawaii (1966) and Emperor of the North (1973), his last. He was the
+  grandfather on the CBS series Apple's Way (1974 to 1975).
+timeline:
+- date: "1907-02-20"
+  text: "Born in Philadelphia"
+- date: "1957"
+  text: "I Was a Teenage Werewolf"
+- date: "1959"
+  text: "North by Northwest"
+- date: "1959-10-16"
+  text: "\"Mr. Denton on Doomsday\" airs"
+- date: "1963"
+  text: "The Birds, as Deputy Al Malone"
+- date: "1963-03-07"
+  text: "\"No Time Like the Past\" airs"
+- date: "1974"
+  text: "Apple's Way, as the grandfather (to 1975)"
+- date: "1992-08-16"
+  text: "Dies in Beverly Hills, California"
 sources:
 - title: Malcolm Atterbury - Wikipedia
   url: https://en.wikipedia.org/wiki/Malcolm_Atterbury
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Malcolm Atterbury"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1992-08-23 to 1992-08-16: Wikidata and the Wikipedia article (revision 1385681589) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

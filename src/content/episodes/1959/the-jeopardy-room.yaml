@@ -12,6 +12,11 @@ directors:
 cast:
 - Martin Landau
 - John van Dreelen
+- Bob Kelljan
+cast_roles:
+  Martin Landau: Ivan Kuchenko
+  John van Dreelen: Commissar Vassiloff
+  Bob Kelljan: Boris
 narrator: Rod Serling
 synopsis: Major Ivan Kuchenko, a Soviet defector hiding in a shabby hotel room, is drugged by a KGB assassin who
   has rigged a hidden death trap. He is given a fixed time to find the trap and escape.
@@ -32,5 +37,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

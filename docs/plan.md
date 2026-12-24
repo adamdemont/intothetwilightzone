@@ -199,7 +199,8 @@ and checks. None writes to the live database, and any later step that would stop
 | B | Supporting cast with a published biography or obituary | 50 to 100 words, dates, one source beyond the credit |
 | C | Everyone else, including the 889 credit-only names | Role, episode and source of the credit. Short on purpose, and counted as finished |
 
-- **Order:** the 256 original-series people still short, then Night Gallery, 1985, 2002, 2019, then other works.
+- **Progress:** batch 1 (27 people) 2026-12-24.
+- **Order:** the original-series people still short, most credited first, then Night Gallery, 1985, 2002, 2019, then other works.
 - **Records:** existing people fields; one added, `depth` (A, B or C; required once a person is reviewed). It drives the progress
   count and is never shown. A tier C page never becomes thinner than today.
 - **Sources:** Wikipedia read page by page (about 100 pages an hour), obituaries, trade papers, estate pages. Nothing found:
@@ -261,6 +262,7 @@ thin. The counts are records that mention the subject at all, so the real number
 
 **Rounds.** One expert speaks at a time; each must name something missing, wrong or dull, or be replaced by a sharper choice.
 Every finding becomes a record, a fix, or a "no" with a reason in [rounds.md](rounds.md), with the round's real start and end.
+| Full casts: the original series named about 4 performers an episode; its credits name about 8 | 584 of 1,265 | Episode pages |
 
 | Round | Question | Team for the round | Ends when |
 |---|---|---|---|

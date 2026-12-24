@@ -12,7 +12,16 @@ directors:
 cast:
 - Cedric Hardwicke
 - Constance Ford
+- Ian Wolfe
+- John McLiam
+- Dion Hansen
 - Robby the Robot
+cast_roles:
+  Cedric Hardwicke: Uncle Simon Polk
+  Constance Ford: Barbara Polk
+  Ian Wolfe: Schwimmer
+  John McLiam: Policeman
+  Dion Hansen: Robot
 narrator: Rod Serling
 synopsis: Barbara has spent twenty-five years caring for her cruel, domineering uncle, an inventor, in hopes of
   inheriting his fortune. When he dies, she finds the will comes with conditions involving the secret project in
@@ -34,5 +43,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

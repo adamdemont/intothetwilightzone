@@ -12,7 +12,23 @@ directors:
 cast:
 - Richard Long
 - Frank Silvera
-- John Brahm
+- Shirley Ballard
+- Julie Van Zandt
+- Betty Harford
+- Ed Glover
+- Michael Keep
+- Joe Higgins
+- John Newton
+cast_roles:
+  Richard Long: David Gurney
+  Frank Silvera: Dr. Koslenko
+  Shirley Ballard: Wilma
+  Julie Van Zandt: Second Wilma
+  Betty Harford: Clerk
+  Ed Glover: Sam Baker
+  Michael Keep: Policeman
+  Joe Higgins: Bank guard
+  John Newton: Cooper
 narrator: Rod Serling
 synopsis: After a night of drinking, a man wakes up and discovers that his wife, his coworkers and even his own
   mother insist they have never met him. Desperate to prove that he exists, he searches for anyone who can confirm
@@ -34,5 +50,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

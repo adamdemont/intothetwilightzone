@@ -8,6 +8,166 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: characters/william-gart
+  kind: credit
+  was: "Played by Charles Aidman."
+  now: "Played by Jim Hutton."
+  source:
+    title: "CTVA: The Twilight Zone, season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+- date: 2026-12-24
+  record: characters/ed-harrington
+  kind: credit
+  was: "Played by Jim Hutton."
+  now: "Played by Charles Aidman."
+  source:
+    title: "CTVA: The Twilight Zone, season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+- date: 2026-12-24
+  record: characters/peter-kirby
+  kind: credit
+  was: "Played by Jeff Morrow."
+  now: "Played by Don Dubbins."
+  source:
+    title: "CTVA: The Twilight Zone, season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+- date: 2026-12-24
+  record: characters/general-de-cruz
+  kind: credit
+  was: "Played by Vladimir Sokoloff."
+  now: "Played by Will Kuluva."
+  source:
+    title: "CTVA: The Twilight Zone, season 3"
+    url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
+- date: 2026-12-24
+  record: characters/fred-danziger
+  kind: credit
+  was: "Played by Ralph Taeger."
+  now: "Played by Don Keefer."
+  source:
+    title: "CTVA: The Twilight Zone, season 5"
+    url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+- date: 2026-12-24
+  record: characters/battling-maxo
+  kind: credit
+  was: "Played by Chuck Hicks."
+  now: "Played by Tipp McClure."
+  source:
+    title: "CTVA: The Twilight Zone, season 5"
+    url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+- date: 2026-12-24
+  record: characters/marian-curtis
+  kind: credit
+  was: "Played by Gail Kobe."
+  now: "Played by Susan Dorn."
+  source:
+    title: "CTVA: The Twilight Zone, season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+- date: 2026-12-24
+  record: characters/dr-bixler
+  kind: credit
+  was: "Played by Edward Binns."
+  now: "Played by George Macready."
+  source:
+    title: "CTVA: The Twilight Zone, season 5"
+    url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
+- date: 2026-12-24
+  record: characters/mr-peckinpaugh
+  kind: credit
+  was: "Played by William Schallert."
+  now: "Played by Charles Lane."
+  source:
+    title: "CTVA: The Twilight Zone, season 1"
+    url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+- date: 2026-12-24
+  record: characters/father-tom-s
+  kind: credit
+  was: "Played by Will Kuluva."
+  now: "Played by Vladimir Sokoloff."
+  source:
+    title: "CTVA: The Twilight Zone, season 3"
+    url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
+- date: 2026-12-24
+  record: people/will-kuluva
+  kind: credit
+  was: "Played Father Tomás, the priest, in \"The Mirror\"."
+  now: "Played De Cruz, the overthrown dictator. Vladimir Sokoloff played the priest."
+  source:
+    title: "CTVA: The Twilight Zone, season 3"
+    url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
+- date: 2026-12-24
+  record: episodes/1959/person-or-persons-unknown
+  kind: credit
+  was: "John Brahm, the director, was also listed in the cast."
+  now: "He is credited only as director."
+  source:
+    title: "CTVA: The Twilight Zone, season 3"
+    url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
+- date: 2026-12-24
+  record: people/oscar-beregi-jr
+  kind: fact
+  was: "Born January 12, 1918; died September 1, 1976."
+  now: "Born May 12, 1918, in Budapest; died November 1, 1976, in Los Angeles."
+  source:
+    title: "Oscar Beregi Jr. (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Oscar_Beregi_Jr.
+- date: 2026-12-24
+  record: people/perry-lafferty
+  kind: fact
+  was: "Died March 25, 2005."
+  now: "Died August 25, 2005."
+  source:
+    title: "Perry Lafferty (Wikipedia, citing his September 2005 obituaries)"
+    url: https://en.wikipedia.org/wiki/Perry_Lafferty
+- date: 2026-12-24
+  record: people/gail-kobe
+  kind: fact
+  was: "Born in 1931."
+  now: "Born March 19, 1932, in Hamtramck, Michigan."
+  source:
+    title: "Gail Kobe (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Gail_Kobe
+- date: 2026-12-24
+  record: people/frank-overton
+  kind: credit
+  was: "Played Sheriff Harry Wheaton in \"Mute\"."
+  now: "The character is Harry Wheeler."
+  source:
+    title: "Mute (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Mute_(The_Twilight_Zone)
+- date: 2026-12-24
+  record: people/barbara-baxley
+  kind: credit
+  was: "Played Cora Wheaton in \"Mute\"."
+  now: "The character is Cora Wheeler."
+  source:
+    title: "Mute (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Mute_(The_Twilight_Zone)
+- date: 2026-12-24
+  record: people/jon-lormer
+  kind: credit
+  was: "Called \"Jess-Belle\" a Charles Beaumont script."
+  now: "Earl Hamner Jr. wrote \"Jess-Belle\"."
+  source:
+    title: "CTVA: The Twilight Zone, season 4"
+    url: https://ctva.biz/US/Anthology/TwilightZone_04_(1962-63).htm
+- date: 2026-12-24
+  record: people/jack-weston
+  kind: credit
+  was: "Called The Floating Light Bulb a Neil Simon play."
+  now: "Woody Allen wrote The Floating Light Bulb."
+  source:
+    title: "Jack Weston (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Jack_Weston
+- date: 2026-12-24
+  record: people/jus-addiss
+  kind: credit
+  was: "Listed as directing two episodes, with a separate page for Justus Addiss and a credit for the film The Cat."
+  now: "One person, one page: he directed three episodes. The film credit is gone because no source we read supports it."
+  source:
+    title: "CTVA: The Twilight Zone, season 4"
+    url: https://ctva.biz/US/Anthology/TwilightZone_04_(1962-63).htm
+- date: 2026-12-24
   record: people/david-carradine
   kind: credit
   was: His part in "The Phantom Farmhouse" was not named.

@@ -12,8 +12,17 @@ directors:
 cast:
 - Barry Morse
 - Joan Hackett
+- Don Durant
 - Cyril Delevanti
+- Muriel Landers
 - Philip Coolidge
+cast_roles:
+  Barry Morse: Fitzgerald Fortune
+  Joan Hackett: Esther Fortune
+  Don Durant: Gregory Walker
+  Cyril Delevanti: Marvin
+  Muriel Landers: Marge Moore
+  Philip Coolidge: Throckmorton
 narrator: Rod Serling
 synopsis: A cruel theater critic buys an old player piano as a birthday gift for his young wife. He discovers that its
   tunes make anyone who hears them reveal their true nature, and he plans to use it to humiliate his guests.
@@ -34,7 +43,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

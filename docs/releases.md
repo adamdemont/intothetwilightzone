@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Full casts, and 27 fuller people pages
+
+Visitors can now:
+- See everyone credited in all 156 original episodes, with the part each played: about 1,250 credits, up from 584. A person's
+  page names their parts too, and every performer now has a page.
+- Read full accounts of 27 people behind and in front of the original series' camera, each with a dated timeline: Jack Weston,
+  Frank Overton, Edson Stroll, Vic Perrin, director Alvin Ganzer and others.
+- Find Jus Addiss on one page instead of two, with all three episodes he directed.
+- Read 76 biographies without a stray gap after a hyphen ("science- fiction").
+- See what we had wrong: 20 new entries on the Corrections page, among them ten characters matched to the wrong actor.
+
+Known not to work yet:
+- About 500 performers with small parts have a page that lists their credits and nothing more.
+
 ## 2026-12-24 — The security policy now blocks
 
 Visitors can now:

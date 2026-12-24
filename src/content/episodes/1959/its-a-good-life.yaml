@@ -16,8 +16,22 @@ cast:
 - John Larch
 - Cloris Leachman
 - Bill Mumy
-- Max Showalter
+- Don Keefer
 - Alice Frost
+- Jeanne Bates
+- Max Showalter
+- Tom Hatcher
+- Lenore Kingston
+cast_roles:
+  John Larch: Mr. Fremont
+  Cloris Leachman: Mrs. Fremont
+  Bill Mumy: Anthony Fremont
+  Don Keefer: Dan Hollis
+  Alice Frost: Aunt Amy
+  Jeanne Bates: Ethel Hollis
+  Max Showalter: Pat Riley
+  Tom Hatcher: Bill Soames
+  Lenore Kingston: Thelma Dunn
 narrator: Rod Serling
 synopsis: In an isolated Ohio town, every adult lives in constant fear of a six-year-old boy with limitless mental powers.
   Residents must think only happy thoughts and praise whatever he does, because displeasing him has terrible consequences.
@@ -38,6 +52,7 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: Twilight Zone Wiki - Season 3 (original series)
   url: https://twilightzone.fandom.com/wiki/Season_3_(original_series)
 - title: It's a Good Life (The Twilight Zone) - Wikipedia
@@ -46,7 +61,7 @@ sources:
   url: https://en.wikipedia.org/wiki/Jerome_Bixby
 - title: It's Still a Good Life - Wikipedia
   url: https://en.wikipedia.org/wiki/It%27s_Still_a_Good_Life
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

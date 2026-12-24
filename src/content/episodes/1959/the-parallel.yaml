@@ -12,6 +12,21 @@ directors:
 cast:
 - Steve Forrest
 - Jacqueline Scott
+- Frank Aletter
+- Paul Comi
+- Shari Lee Bernath
+- Morgan Jones
+- William Sargent
+- Philip Abbott
+cast_roles:
+  Steve Forrest: Robert Gaines
+  Jacqueline Scott: Helen Gaines
+  Frank Aletter: Colonel Connacher
+  Paul Comi: Psychiatrist
+  Shari Lee Bernath: Maggie Gaines
+  Morgan Jones: Captain
+  William Sargent: Project manager
+  Philip Abbott: General Eaton
 narrator: Rod Serling
 synopsis: Astronaut Robert Gaines loses contact during an orbital flight and wakes up back on Earth. His home and family
   are almost exactly as he left them, but small details are wrong in ways he cannot ignore.
@@ -31,9 +46,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_4)
 - title: 'CTVA: The Twilight Zone Season 4 (1962-63)'
   url: https://ctva.biz/US/Anthology/TwilightZone_04_(1962-63).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

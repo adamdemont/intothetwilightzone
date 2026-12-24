@@ -10,11 +10,45 @@ writers:
 directors:
 - Christian Nyby
 cast:
-- Jesse White
 - Carol Burnett
+- Jesse White
+- Howard Smith
+- "William O'Connell"
+- Pitt Herbert
+- John Fiedler
+- G. Stanley Jones
+- Frank Behrens
+- Albert Carrier
+- Roy Sickner
+- Norma Shattuc
+- "Rory O'Brien"
 - Sandra Gould
 - Donna Douglas
-- John Fiedler
+- Adrienne Marden
+- Jack Younger
+- Danny Kulick
+- Maurice Dallimore
+- Barbara Morrison
+cast_roles:
+  Carol Burnett: Agnes Grep
+  Jesse White: Cavender
+  Howard Smith: Polk
+  "William O'Connell": Field representative
+  Pitt Herbert: Field representative
+  John Fiedler: Field representative
+  G. Stanley Jones: Field representative
+  Frank Behrens: Stout
+  Albert Carrier: Frenchman
+  Roy Sickner: Bus driver
+  Norma Shattuc: Little girl
+  "Rory O'Brien": Little boy
+  Sandra Gould: Woman
+  Donna Douglas: Woman
+  Adrienne Marden: Woman
+  Jack Younger: Truck driver
+  Danny Kulick: Child
+  Maurice Dallimore: Man
+  Barbara Morrison: Older woman
 narrator: Rod Serling
 synopsis: A bumbling apprentice angel needs one success to earn his wings. He is assigned a clumsy young woman who
   keeps getting fired, and he sets out to improve her life by giving her wealth and social standing.
@@ -35,5 +69,6 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true

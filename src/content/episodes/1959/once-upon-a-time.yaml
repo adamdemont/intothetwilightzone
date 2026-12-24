@@ -11,8 +11,24 @@ directors:
 - Norman Z. McLeod
 cast:
 - Buster Keaton
+- Stanley Adams
 - Jesse White
+- Milton Parsons
+- Warren Parker
+- Gil Lamb
+- James Flavin
+- Harry Fleer
 - George E. Stone
+cast_roles:
+  Buster Keaton: Woodrow Mulligan
+  Stanley Adams: Rollo
+  Jesse White: Repairman
+  Milton Parsons: Professor Gilbert
+  Warren Parker: Clothing store manager
+  Gil Lamb: Officer Flannagan, 1890
+  James Flavin: Policeman, 1962
+  Harry Fleer: Policeman, 1962
+  George E. Stone: Fenwick
 narrator: Rod Serling
 synopsis: A cranky janitor in 1890 sneaks a try with his employer's experimental time helmet and lands in 1962, where
   cars, noise and prices bewilder him. Told largely as a silent-film comedy, his adventure has him desperate to get back
@@ -34,7 +50,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_3)
 - title: CTVA - The Twilight Zone Season 3 (1961-62)
   url: https://ctva.biz/US/Anthology/TwilightZone_03_(1961-62).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

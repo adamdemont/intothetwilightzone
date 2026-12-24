@@ -5,18 +5,41 @@ born: '1889-02-23'
 died: '1975-12-13'
 born_place: "London, United Kingdom"
 died_place: "Hollywood, California"
-bio: >-
-  Cyril Delevanti appeared in two original-series episodes, "The Silence" (1961) and "A Piano in the House" (1962),
-  as well as Night Gallery's "The Sins of the Fathers" (1972), a Welsh folk-horror tale of sin-eating. The English-born
-  character actor worked in Hollywood from the 1930s to the 1970s, with roles in The Night of the Iguana and Mary
-  Poppins.
 relevance: core
 ids:
   wikidata: Q5158665
   imdb: nm0216819
+bio: >-
+  Cyril Delevanti was in four original-series episodes: "A Penny for Your Thoughts" (1961), as the old bank
+  clerk Smithers, "The Silence" (1961), "A Piano in the House" (1962) and "Passage on the Lady Anne" (1963),
+  as an officer. He was also in Night Gallery's "The Sins of the Fathers" (1972). Born Harry Cyril Delevanti
+  in London, he had a stage career in England before moving to the United States in 1921, and later coached
+  actors, Douglas Fairbanks among them. He was Lucius Coin in all 26 episodes of the western Jefferson Drum
+  (1958). His Nonno, the old poet of The Night of the Iguana (1964), brought him a Golden Globe nomination
+  for best supporting actor.
+timeline:
+- date: "1889-02-23"
+  text: "Born in London"
+- date: "1921"
+  text: "Moves to the United States"
+- date: "1958"
+  text: "Jefferson Drum, as Lucius Coin"
+- date: "1961-02-03"
+  text: "\"A Penny for Your Thoughts\" airs"
+- date: "1961-04-28"
+  text: "\"The Silence\" airs"
+- date: "1962-02-16"
+  text: "\"A Piano in the House\" airs"
+- date: "1963-05-09"
+  text: "\"Passage on the Lady Anne\" airs"
+- date: "1964"
+  text: "The Night of the Iguana, as Nonno"
+- date: "1975-12-13"
+  text: "Dies in Hollywood, California"
 sources:
 - title: Cyril Delevanti - Wikipedia
   url: https://en.wikipedia.org/wiki/Cyril_Delevanti
+  note: "Career and dates. It gives his birth year as 1887 in one place and 1889 in another; this page keeps 1889. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
@@ -26,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

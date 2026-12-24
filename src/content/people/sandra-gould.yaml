@@ -5,17 +5,36 @@ born: '1916-07-23'
 died: '1999-07-20'
 born_place: "Brooklyn, New York"
 died_place: "Burbank, California"
-bio: >-
-  Sandra Gould appeared in two original series comedies, "Cavender Is Coming" (1962), with Carol Burnett and Jesse
-  White, and "What's in the Box" (1964), the story of a cab driver (William Demarest) whose TV shows him his own
-  future. A radio performer of the 1940s, she is best known as the second Gladys Kravitz, the nosy neighbor on Bewitched.
 relevance: core
 ids:
   wikidata: Q2668776
   imdb: nm0332490
+bio: >-
+  Sandra Gould was in two of the original series' comedies: "Cavender Is Coming" (1962), with Carol Burnett,
+  and "What's in the Box" (1964), about a cab driver whose television shows him his own future. Born in
+  Brooklyn, she had small parts in T-Men (1947) and Romance on the High Seas (1948) before her first film
+  credit, as Vera in The Story of Molly X (1949). She was Annette in Imitation of Life (1959) and Loretta
+  Pine in The Ghost and Mr. Chicken (1966). From 1966 to 1971 she was the second Gladys Kravitz, the
+  neighbor who sees too much, in 29 episodes of Bewitched, and she played Gladys again on Tabitha (1977).
+timeline:
+- date: "1916-07-23"
+  text: "Born in Brooklyn, New York"
+- date: "1949"
+  text: "The Story of Molly X, her first credited film part"
+- date: "1962-05-25"
+  text: "\"Cavender Is Coming\" airs"
+- date: "1964-03-13"
+  text: "\"What's in the Box\" airs"
+- date: "1966"
+  text: "Bewitched, as Gladys Kravitz (to 1971)"
+- date: "1977"
+  text: "Tabitha"
+- date: "1999-07-20"
+  text: "Dies in Burbank, California"
 sources:
 - title: Sandra Gould - Wikipedia
   url: https://en.wikipedia.org/wiki/Sandra_Gould
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Sandra Gould"
@@ -23,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

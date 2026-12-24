@@ -12,7 +12,21 @@ directors:
 cast:
 - Jackie Cooper
 - Morgan Brittany
+- Sarah Selby
+- Olan Soule
 - Stafford Repp
+- Don Gazzaniga
+- Sidney Marion
+- Ken Konopka
+cast_roles:
+  Jackie Cooper: Jonathan West
+  Morgan Brittany: Susan
+  Sarah Selby: Mrs. Cudahy
+  Olan Soule: Mr. Smiles
+  Stafford Repp: Pawnbroker
+  Don Gazzaniga: Detective
+  Sidney Marion: Watchman
+  Ken Konopka: Mr. Miller
 narrator: Rod Serling
 synopsis: Jonathan West, a struggling Irish ventriloquist out of work and money, is pushed by his wisecracking dummy
   Caesar into a life of petty crime. A spiteful little girl in his boarding house takes a keen interest.
@@ -33,7 +47,8 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_5)
 - title: CTVA US Anthology - The Twilight Zone Season 5 (1963-64)
   url: https://ctva.biz/US/Anthology/TwilightZone_05_(1963-64).htm
-last_verified: '2026-11-19'
+  note: Full cast and the parts they played. Read 2026-12-24.
+last_verified: '2026-12-24'
 locked: true
 media:
 - type: interview

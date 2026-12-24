@@ -5,18 +5,42 @@ born_place: "Santa Clara, California"
 roles:
 - actor
 - writer
-bio: >-
-  William D. Gordon appeared in two second-season episodes: as George, the gangster who orders Joe Mantell's frightened
-  Jackie Rhoades to commit a murder, in "Nervous Man in a Four Dollar Room" (1960), and as the doctor who removes
-  Janet Tyler's bandages in "Eye of the Beholder" (1960), his face kept in shadow until the reveal. He later worked
-  as a television writer and producer.
+died_place: "Thousand Oaks, California"
 relevance: core
 ids:
   wikidata: Q56254397
   imdb: nm0330664
+bio: >-
+  William D. Gordon was in two second-season episodes, a month apart: George, the gangster who orders a
+  frightened man to commit murder, in "Nervous Man in a Four Dollar Room" (1960), and the doctor whose face
+  stays hidden until the bandages come off in "Eye of the Beholder" (1960). Born in Santa Clara, California,
+  he was a writer first, starting in 1936 on radio shows including The Cisco Kid. He directed early live
+  television for the Don Lee Network and took his first acting role on Maverick in 1958. He was associate
+  producer of 32 episodes of The Fugitive (1964 to 1966), produced Twelve O'Clock High and wrote the film
+  Sergeant Ryker (1968). From 1977 to 1982 he co-produced, wrote and edited CHiPs.
+timeline:
+- date: "1918-01-04"
+  text: "Born in Santa Clara, California"
+- date: "1936"
+  text: "Begins as a radio writer"
+- date: "1958"
+  text: "First acting role, on Maverick"
+- date: "1960-10-14"
+  text: "\"Nervous Man in a Four Dollar Room\" airs"
+- date: "1960-11-11"
+  text: "\"Eye of the Beholder\" airs"
+- date: "1964"
+  text: "Associate producer of The Fugitive (to 1966)"
+- date: "1968"
+  text: "Sergeant Ryker, from his screenplay"
+- date: "1977"
+  text: "CHiPs, as co-producer and writer (to 1982)"
+- date: "1991-08-12"
+  text: "Dies in Thousand Oaks, California"
 sources:
 - title: William D. Gordon (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/William_D._Gordon_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: William D. Gordon (actor)"
@@ -24,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

@@ -5,18 +5,39 @@ born: '1926-05-05'
 died: '2003-04-08'
 born_place: "Brattleboro, Vermont"
 died_place: "Thousand Oaks, California"
-bio: >-
-  Bing Russell appeared in "The Arrival" (1961), the mystery of an airliner that lands with no one aboard, and in
-  "Ring-a-Ding Girl" (1963), the story of a film star who returns to her hometown on the day of its annual picnic.
-  He played Deputy Clem Foster on Bonanza for more than a decade, owned the independent minor-league Portland Mavericks
-  baseball team, and was the father of actor Kurt Russell.
 relevance: core
 ids:
   wikidata: Q863742
   imdb: nm0751032
+bio: >-
+  Bing Russell was in "The Arrival" (1961), about an airliner that lands with no one aboard, and
+  "Ring-a-Ding Girl" (1963), as Ben Braden. Born Neil Oliver Russell in Brattleboro, Vermont, he studied
+  drama in high school and took a business degree at Dartmouth College. He was a familiar face in westerns:
+  Robert in The Magnificent Seven (1960), guest parts on Rawhide, Gunsmoke and Maverick, and Deputy Clem
+  Foster on Bonanza (1961 to 1973). From 1973 to 1977 he owned the Portland Mavericks, an independent
+  baseball team, and The Sporting News named him minor league executive of the year for 1974. He played
+  Vernon Presley in the television film Elvis (1979) opposite his son, Kurt Russell.
+timeline:
+- date: "1926-05-05"
+  text: "Born in Brattleboro, Vermont"
+- date: "1960"
+  text: "The Magnificent Seven"
+- date: "1961"
+  text: "Bonanza, as Deputy Clem Foster (to 1973)"
+- date: "1961-09-22"
+  text: "\"The Arrival\" airs"
+- date: "1963-12-27"
+  text: "\"Ring-a-Ding Girl\" airs"
+- date: "1973"
+  text: "Buys into baseball with the Portland Mavericks (to 1977)"
+- date: "1979"
+  text: "Elvis, as Vernon Presley"
+- date: "2003-04-08"
+  text: "Dies in Thousand Oaks, California"
 sources:
 - title: Bing Russell - Wikipedia
   url: https://en.wikipedia.org/wiki/Bing_Russell
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Bing Russell"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

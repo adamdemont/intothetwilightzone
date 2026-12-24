@@ -146,6 +146,8 @@ export interface Credit {
   url: string;
   date?: string;
   detail?: string;
+  /** The part played, from the episode's cast list. */
+  part?: string;
 }
 
 export interface Person {
@@ -172,7 +174,7 @@ export async function allPeople(): Promise<Map<string, Person>> {
     e.data.writers.forEach((n) => add(n, { ...base, role: 'Writer' }));
     e.data.source_authors.filter((n) => !e.data.writers.includes(n)).forEach((n) => add(n, { ...base, role: 'Source story' }));
     e.data.directors.forEach((n) => add(n, { ...base, role: 'Director' }));
-    e.data.cast.forEach((n) => add(n, { ...base, role: 'Cast' }));
+    e.data.cast.forEach((n) => add(n, { ...base, role: 'Cast', part: e.data.cast_roles?.[n] }));
     add(e.data.narrator, { ...base, role: 'Narrator' });
   }
   for (const f of await getCollection('films')) {

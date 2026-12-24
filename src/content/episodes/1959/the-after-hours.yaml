@@ -12,6 +12,17 @@ directors:
 cast:
 - Anne Francis
 - Elizabeth Allen
+- James Millhollin
+- John Conwell
+- Nancy Rennick
+- Patrick Whyte
+cast_roles:
+  Anne Francis: Marsha White
+  Elizabeth Allen: Miss Keevers
+  James Millhollin: Mr. Armbruster
+  John Conwell: Elevator man
+  Nancy Rennick: Miss Pettigrew
+  Patrick Whyte: Mr. Sloan
 narrator: Rod Serling
 synopsis: Marsha White rides an elevator to a department store's ninth floor to buy a gold thimble. The floor is empty
   and strangely quiet, and the saleswoman who helps her seems to know a lot about her.
@@ -31,9 +42,10 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series,_season_1)
 - title: CTVA - The Twilight Zone Season 1 (1959-60)
   url: https://ctva.biz/US/Anthology/TwilightZone_01_(1959-60).htm
+  note: Full cast and the parts they played. Read 2026-12-24.
 - title: Wikipedia - The After Hours (The Twilight Zone, 1985)
   url: https://en.wikipedia.org/wiki/The_After_Hours_(The_Twilight_Zone%2C_1985)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 trivia:
 - text: The season 1 episode "The After Hours" drew a copyright infringement suit, which was dismissed. Unlike some later
