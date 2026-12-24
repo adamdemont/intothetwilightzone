@@ -10,9 +10,12 @@ directors:
 - Tommy Lee Wallace
 cast:
 - Season Hubley
-- Nicolas Surovy
 - Scott Grimes
+- Nicolas Surovy
 - Nancy Kyes
+cast_roles:
+  Season Hubley: Carol Shelton
+  Scott Grimes: Kenny
 narrator: Charles Aidman
 synopsis: A photographer torn between marrying her boyfriend and taking a major career opportunity keeps running
   into a young boy who seems strangely attached to her, and his presence forces her to reconsider the choice ahead.
@@ -31,5 +34,5 @@ sources:
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

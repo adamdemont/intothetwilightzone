@@ -15,7 +15,20 @@ cast:
 - Brian Austin Green
 - Moira Kelly
 - Rekha Sharma
+- Marnie Alton
+- Marilyn Norry
+- Alf Humphreys
 - Robbie Holloway
+- Vanessa Morley
+cast_roles:
+  Brian Austin Green: Sean Moore
+  Moira Kelly: Elizabeth Wicker
+  Rekha Sharma: Kate
+  Marnie Alton: Alicia
+  Marilyn Norry: Jessica
+  Alf Humphreys: Paul
+  Robbie Holloway: "Sean, age 17"
+  Vanessa Morley: "Bess, age 15"
 narrator: Forest Whitaker
 synopsis: A troubled businessman is given an uncanny chance to revisit his past and win back the woman he let slip
   away years earlier, if he can avoid repeating his old mistakes.
@@ -33,5 +46,5 @@ sources:
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Who played whom in the revivals
+
+Visitors can now:
+- See who played whom in the 1985, 2002 and 2019 series: 173 episodes, about 1,300 credits, each with the part where a source gives it. Before, one 1985
+  episode named the parts. Famous faces early in their careers are easier to find, and each has a page.
+- Read how fourteen of the revival episodes were made and received, from the makers' own commentaries and interviews.
+- See nine corrections to parts and character names in the corrections list. Ron Glass played the demon in "I of Newton", and Sherman Hemsley the professor.
+
+Known not to work yet:
+- Most revival episodes have no notes on how they were made. A few 2019 performers have no part named, because no source we can read gives one.
+
 ## 2026-12-24 — Where to begin, and one page for the community
 
 Visitors can now:

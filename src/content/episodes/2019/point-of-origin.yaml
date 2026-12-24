@@ -12,6 +12,30 @@ cast:
 - Ginnifer Goodwin
 - James Frain
 - Zabryna Guevara
+- Toby Levins
+- Karin Konoval
+- Michael Eklund
+- Robert Mann
+- Ella Wejr
+- Shiraine Haas
+- Elizabeth Weinstein
+- Elfina Luk
+- Colleen Wheeler
+- Simon Chin
+cast_roles:
+  Ginnifer Goodwin: Eve Martin
+  James Frain: Mr. Allendale
+  Zabryna Guevara: Anna Fuentes
+  Toby Levins: William Martin
+  Karin Konoval: Aidia
+  Michael Eklund: Otto
+  Robert Mann: Mosher
+  Ella Wejr: Isabelle Martin
+  Shiraine Haas: Constance
+  Elizabeth Weinstein: Stacey
+  Elfina Luk: Gretchen
+  Colleen Wheeler: Sergeant Johnson
+  Simon Chin: Gluck
 narrator: Jordan Peele
 synopsis: A comfortable suburban mother is suddenly detained by mysterious agents who accuse her of not belonging
   where she lives, a charge she cannot understand and her privileged life never prepared her for.
@@ -22,11 +46,14 @@ themes:
 ids:
   imdb: tt9199170
 sources:
+- title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+  url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

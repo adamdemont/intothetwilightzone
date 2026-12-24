@@ -13,7 +13,26 @@ cast:
 - Hill Harper
 - Vincent Ventresca
 - Mari Morrow
+- Barbara Tyson
 - Blu Mankuma
+- Cam Chai
+- J. B. Bivens
+- Michael Shanks
+- Corrie Clark
+- David Hurtubise
+- Colin Corrigan
+cast_roles:
+  Hill Harper: John Woodrell
+  Vincent Ventresca: Matt McGreevey
+  Mari Morrow: Clare Woodrell
+  Barbara Tyson: Hilary
+  Blu Mankuma: Thomas Sumner
+  Cam Chai: Dr. Lisker
+  J. B. Bivens: Hank
+  Michael Shanks: Donnie
+  Corrie Clark: Robbin
+  David Hurtubise: Desk clerk
+  Colin Corrigan: Skinhead
 narrator: Forest Whitaker
 synopsis: After a white man stands by while a Black professor is attacked by skinheads, he wakes to find that everyone
   around him, from strangers to his own family, now sees him as a Black man.
@@ -24,9 +43,12 @@ themes:
 ids:
   imdb: tt0734802
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

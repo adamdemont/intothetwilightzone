@@ -12,7 +12,22 @@ cast:
 - Tom Skerritt
 - Fred Savage
 - Lukas Haas
+- Joy Claussen
+- Michael Ennis
 - Mark-Paul Gosselaar
+- Johnny Green
+- Jennifer Roach
+- David Selburg
+cast_roles:
+  Tom Skerritt: Alex Mattingly
+  Fred Savage: Jeff Mattingly
+  Lukas Haas: Mike
+  Joy Claussen: Allyson Conrad
+  Michael Ennis: Ross Conrad
+  Mark-Paul Gosselaar: Tim
+  Johnny Green: Larry
+  Jennifer Roach: Cindy
+  David Selburg: Doctor
 narrator: Charles Aidman
 synopsis: A divorced father brings his son to the lakeside cabin of his own childhood. The boy soon finds a new
   companion in the woods, and the father realizes he recognizes this playmate from his own youth.
@@ -25,9 +40,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/What_Are_Friends_For%3F
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -12,6 +12,10 @@ cast:
 - James Coco
 - Bob Dishy
 - Avery Schreiber
+cast_roles:
+  James Coco: Maury Winkler
+  Bob Dishy: Harry and Shakespeare
+  Avery Schreiber: Landlord
 narrator: Charles Aidman
 synopsis: A struggling playwright, grieving and desperate for a hit, uses a magical amulet to wish himself into
   the past, hoping to find a collaborator among history's greatest dramatists.
@@ -24,11 +28,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Act_Break
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

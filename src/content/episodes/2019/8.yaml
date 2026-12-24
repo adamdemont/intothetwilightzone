@@ -11,9 +11,13 @@ directors:
 - Aaron Moorhead
 cast:
 - Joel McHale
-- Nadia Hilker
-- Tim Armstrong
 - Brandon Jay McLaren
+- Nadia Hilker
+- Michelle Ang
+- Tim Armstrong
+cast_roles:
+  Joel McHale: Orson Rudd
+  Brandon Jay McLaren: Frisch
 narrator: Jordan Peele
 synopsis: Scientists at a remote Antarctic station studying melting ice shelves encounter a giant, unusually clever
   octopus beneath the ice, and after it claims one of the team, one researcher insists on bringing the creature
@@ -25,11 +29,14 @@ themes:
 ids:
   imdb: tt11839578
 sources:
+- title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+  url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

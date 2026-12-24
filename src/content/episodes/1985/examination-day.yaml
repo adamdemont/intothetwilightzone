@@ -12,8 +12,19 @@ source_authors:
 directors:
 - Paul Lynch
 cast:
-- Christopher Allport
 - David Mendenhall
+- Christopher Allport
+- Elizabeth Norment
+- Ed Krieger
+- Myrna White
+- Jeffrey Alan Chandler
+cast_roles:
+  David Mendenhall: Dickie Jordan
+  Christopher Allport: Richard Jordan
+  Elizabeth Norment: Ruth Jordan
+  Ed Krieger: Clerk
+  Myrna White: Second clerk
+  Jeffrey Alan Chandler: Third clerk
 narrator: Charles Aidman
 synopsis: In a future society, a cheerful boy prepares for the government intelligence test every child must take
   on their twelfth birthday, while his parents grow quietly anxious about the results.
@@ -21,17 +32,26 @@ themes:
 - childhood
 - conformity
 - dystopia
+trivia:
+- text: "A newspaper review called it \"a bit predictable, but the reason for the tragic climax was a shock.\""
+  about: reception
+  sources:
+  - title: "Kay Masters, Evening Independent (1985), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Examination_Day"
 ids:
   wikidata: Q5419288
   imdb: tt0734708
 links:
   wikipedia: https://en.wikipedia.org/wiki/Examination_Day
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -14,11 +14,26 @@ directors:
 - Shelley Levinson
 cast:
 - Gene Barry
+- Paul Sand
 - Grant Heslov
+- Kristi Lynes
 - Gina Gershon
+- Beau Dremann
+- Heather Haase
 - Wallace Langham
 - J.D. Roth
-- Paul Sand
+- Laurel Green
+cast_roles:
+  Gene Barry: Prince of Darkness
+  Paul Sand: Bluestone
+  Grant Heslov: Binki
+  Kristi Lynes: Teresa Golowitz
+  Gina Gershon: Laura
+  Beau Dremann: Bob
+  Heather Haase: Mary Ellen Cosgrove
+  Wallace Langham: Nelson
+  J.D. Roth: Boy at the party
+  Laurel Green: Girl
 narrator: Charles Aidman
 synopsis: 'A celebrated Broadway composer who has just died is offered a deal by the devil: a return to one night
   in his teenage years, when he never worked up the courage to approach a certain girl.'
@@ -32,11 +47,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Time_and_Teresa_Golowitz
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: 'ISFDB: Influencing the Hell Out of Time and Teresa Golowitz'
   url: https://www.isfdb.org/cgi-bin/title.cgi?64368
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

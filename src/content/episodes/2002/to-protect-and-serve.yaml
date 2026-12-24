@@ -11,10 +11,20 @@ directors:
 - Joe Chappelle
 cast:
 - Usher
-- Samantha Esteban
-- Artine Tony Browne
+- Samantha Becker
 - Dion Johnstone
+- Klodyne Rodney
+- Artine Tony Browne
 - Gabrielle Miller
+- Daniella Evangelista
+cast_roles:
+  Usher: Boggs
+  Samantha Becker: Carla Arroyo
+  Dion Johnstone: Rigo Valentine
+  Klodyne Rodney: Morgue attendant
+  Artine Tony Browne: Homicide detective
+  Gabrielle Miller: Angela Perry
+  Daniella Evangelista: Prostitute
 narrator: Forest Whitaker
 synopsis: A young police officer who shot a violent pimp finds that the dead man refuses to stay gone, as the ghost
   returns to stalk the woman the officer has sworn to protect.
@@ -32,5 +42,5 @@ sources:
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

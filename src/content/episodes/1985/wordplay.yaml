@@ -11,10 +11,38 @@ directors:
 cast:
 - Robert Klein
 - Annie Potts
+- Adam Raber
 - Robert Downey Sr.
-- Willard Peugh
-- Mimi Craven
+- Brian Bradley
+- Bernard Behrens
+- Anne Betancourt
+- Willard Pugh
+- Helene Udy
+- Brynja Willis
+- Russ Marin
+- Alexandra Morgan
+- Lee Arnone
+- Raye Birk
 - Joseph Whipp
+- Dwier Brown
+- Mimi Craven
+cast_roles:
+  Robert Klein: Bill Lowery
+  Annie Potts: Kathy Lowery
+  Adam Raber: Donnie
+  Robert Downey Sr.: Mr. Miller
+  Brian Bradley: Hotshot
+  Bernard Behrens: Older salesman
+  Anne Betancourt: Admitting nurse
+  Willard Pugh: Man in the elevator
+  Helene Udy: Woman
+  Brynja Willis: Secretary
+  Russ Marin: Doctor
+  Alexandra Morgan: Nurse
+  Lee Arnone: Second nurse
+  Raye Birk: Bearded man
+  Joseph Whipp: Doug Seaver
+  Dwier Brown: Robbie
 narrator: Charles Aidman
 synopsis: A salesman notices that familiar words have begun meaning something different to everyone except him.
   As his everyday vocabulary dissolves into nonsense and his young son falls ill, he fights to make himself understood
@@ -28,6 +56,9 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Wordplay_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
@@ -36,5 +67,5 @@ sources:
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
 - title: The Logbook - Twilight Zone (1985) episode guide part 1
   url: https://web.archive.org/web/20220524013414/https://www.thelogbook.com/logbook/series/twilight-zone/zone-remake-1/
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

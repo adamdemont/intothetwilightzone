@@ -11,8 +11,29 @@ writing_credit_note: Story by Rod Serling; teleplay by J. Michael Straczynski
 directors:
 - Bruce Pittman
 cast:
-- Jennifer Dale
 - R.H. Thomson
+- Aileen Taylor
+- Paul Bettis
+- Patricia Idlette
+- Jackie McLeod
+- Ann Turnbull
+- Rob McClure
+- Tim Koetting
+- Ron Payne
+- Jennifer Dale
+- Terri Garber
+cast_roles:
+  R.H. Thomson: Dr. Burrell
+  Aileen Taylor: Martha
+  Paul Bettis: Orville
+  Patricia Idlette: Susan
+  Jackie McLeod: First nurse
+  Ann Turnbull: Second nurse
+  Rob McClure: Doctor
+  Tim Koetting: Specialist
+  Ron Payne: Officer
+  Jennifer Dale: Diane
+  Terri Garber: Deborah
 narrator: Robin Ward
 synopsis: A vibrant young woman caring for her aged, bedridden aunt begins to weaken and fade while the old woman
   seems to grow stronger with each passing day.
@@ -25,9 +46,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Our_Selena_Is_Dying
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

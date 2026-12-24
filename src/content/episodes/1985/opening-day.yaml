@@ -10,10 +10,28 @@ writers:
 directors:
 - John Milius
 cast:
+- Elan Oberon
 - Martin Kove
 - Jeffrey Jones
+- Molly Morgan
+- Shaun Donahue
+- Andrea Hall-Lovell
+- Michael Nissman
+- Shelby Billington
 - Frank McRae
+- Gary Hollis
 - John Milius
+cast_roles:
+  Elan Oberon: Sally
+  Martin Kove: Joe
+  Jeffrey Jones: Carl
+  Molly Morgan: Kerry
+  Shaun Donahue: Joe Jr.
+  Andrea Hall-Lovell: Beverly
+  Michael Nissman: Ned
+  Shelby Billington: Girl at the party
+  Frank McRae: Sheriff
+  Gary Hollis: Guest
 narrator: Charles Aidman
 synopsis: A man having an affair with his friend's wife plots to kill the husband during a duck-hunting trip on
   the opening day of the season, but the morning does not go as planned.
@@ -26,11 +44,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Opening_Day_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

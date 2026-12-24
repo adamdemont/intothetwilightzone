@@ -14,6 +14,11 @@ directors:
 cast:
 - Fritz Weaver
 - Donald Moffat
+- Elizabeth Huddle
+cast_roles:
+  Fritz Weaver: Father Matthew Costigan
+  Donald Moffat: Dr. Chandler
+  Elizabeth Huddle: Captain Durant
 narrator: Charles Aidman
 synopsis: A Jesuit astrophysicist aboard a deep-space vessel investigates the remains of an ancient supernova and
   uncovers traces of a lost civilization, a discovery that tests his faith.
@@ -26,11 +31,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Star_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -14,8 +14,16 @@ directors:
 cast:
 - Jurnee Smollett
 - Tawny Newsome
+- Sky Ferreira
 - Paul F. Tompkins
 - Thomas Lennon
+- Dan Martin
+cast_roles:
+  Jurnee Smollett: Jasmine Delancey
+  Tawny Newsome: Zara Delancey
+  Sky Ferreira: Fiji
+  Paul F. Tompkins: "Jimmy O'Malley"
+  Thomas Lennon: J.J. Malloy
 narrator: Jordan Peele
 synopsis: A street singer is handed a strange medallion by a troubled pop star moments before tragedy strikes. Her
   career soon takes off on a wave of applause that never seems to stop.
@@ -26,11 +34,14 @@ themes:
 ids:
   imdb: tt11839570
 sources:
+- title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+  url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

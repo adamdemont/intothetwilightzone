@@ -12,10 +12,23 @@ directors:
 cast:
 - Jake Busey
 - Nicholas Turturro
+- Claudette Mink
+- Kim Hawthorne
+- Andrew Moxham
+- Brad Sihvon
+- Ken Tremblett
+- Mi-Jung Lee
 - Michael Kopsa
 - Ty Olsson
-- Andrew Moxham
-- Kim Hawthorne
+cast_roles:
+  Jake Busey: Vince Hansen
+  Nicholas Turturro: Speed Moorcock
+  Claudette Mink: Lea
+  Kim Hawthorne: Muriel
+  Andrew Moxham: Michael
+  Brad Sihvon: Doyle
+  Ken Tremblett: Pitchman
+  Mi-Jung Lee: Newscaster
 narrator: Forest Whitaker
 synopsis: A down-and-out man looks into a string of disappearances that may be linked to a pair of traveling evangelists,
   and the deeper he digs, the stranger their promises appear.
@@ -33,5 +46,5 @@ sources:
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

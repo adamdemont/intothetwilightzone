@@ -10,8 +10,18 @@ directors:
 - Gilbert Shilton
 cast:
 - Ben Murphy
+- Sneezy Waters
 - Eric Keenleyside
+- Steve Adams
+- Cindy Girling
 - John Novak
+cast_roles:
+  Ben Murphy: Jack Haines
+  Sneezy Waters: Blind singer
+  Eric Keenleyside: Bartender
+  Steve Adams: Taylor
+  Cindy Girling: Elaine
+  John Novak: Man in the bar
 narrator: Robin Ward
 synopsis: A man who suspects his wife of cheating is quietly planning a murder. In a bar he meets a blind singer
   who seems to know a great deal more about his intentions than she should.
@@ -24,9 +34,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Love_Is_Blind_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

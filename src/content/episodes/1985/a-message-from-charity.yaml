@@ -13,10 +13,27 @@ source_authors:
 directors:
 - Paul Lynch
 cast:
-- Duncan McNeil
+- Kerry Noonan
+- Robert Duncan McNeill
+- Vanessa Brown
+- Gerald Hiken
 - James Cromwell
 - Michael Fox
-- Kerry Noonan
+- Jennifer Parsons
+- Jack Wells
+- Philip Proctor
+- Barbara Lindsay
+cast_roles:
+  Kerry Noonan: Charity Payne
+  Robert Duncan McNeill: Peter Wood
+  Vanessa Brown: Aunt Beulah
+  Gerald Hiken: Squire Jonas Hacker
+  James Cromwell: Obediah Payne
+  Michael Fox: Tom Carter
+  Jennifer Parsons: Ursula Miller
+  Jack Wells: Dr. Maxwell
+  Philip Proctor: Mr. Wood
+  Barbara Lindsay: Mrs. Wood
 narrator: Charles Aidman
 synopsis: A feverish teenage boy in modern New England forms a telepathic bond with a girl living in the same place
   in the colonial era, and the friendship they build across the centuries puts her in danger.
@@ -24,17 +41,41 @@ themes:
 - friendship
 - telepathy
 - time
+trivia:
+- text: "In William M. Lee's story Peter is 16 and Charity 11. Alan Brennert made them the same age, and refused a suggestion to add 1980s pop culture."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Message_from_Charity"
+- text: "Robert Duncan McNeill took over as Peter after Robert MacNaughton left shortly before filming."
+  about: making
+  sources:
+  - title: "Robert Duncan McNeill interview, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Message_from_Charity"
+- text: "Kerry Noonan was first passed over for Charity. Justine Bateman had the part, it was recast, and Noonan was called back."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Message_from_Charity"
+- text: "Peter and Charity were mostly filmed apart. Airplanes passing overhead meant the dialogue of the trial had to be recorded again later."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Message_from_Charity"
 ids:
   wikidata: Q4658213
   imdb: tt0734708
 links:
   wikipedia: https://en.wikipedia.org/wiki/A_Message_from_Charity
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

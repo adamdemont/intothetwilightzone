@@ -12,6 +12,13 @@ directors:
 cast:
 - Greg Germann
 - Jaime Pressly
+- Tiffany Lyndall-Knight
+- Fred Ewanuick
+cast_roles:
+  Greg Germann: Ben Baker
+  Jaime Pressly: Cindy
+  Tiffany Lyndall-Knight: Samantha
+  Fred Ewanuick: Garrett
 narrator: Forest Whitaker
 synopsis: An overworked magazine writer seeks escape in a virtual-reality program featuring a seductive artificial
   companion, and soon prefers her company to the people in his real life.
@@ -22,9 +29,12 @@ themes:
 ids:
   imdb: tt0734801
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

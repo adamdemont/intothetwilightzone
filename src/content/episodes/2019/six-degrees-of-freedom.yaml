@@ -12,8 +12,17 @@ directors:
 cast:
 - DeWanda Wise
 - Jessica Williams
-- Jonathan Whitesell
 - Jefferson White
+- Lucinda Dryzek
+- Jonathan Whitesell
+- Joyce Kurtz
+cast_roles:
+  DeWanda Wise: Alexa Brandt
+  Jessica Williams: Rei Tanaka
+  Jefferson White: Jerry Pierson
+  Lucinda Dryzek: Katherine Langford
+  Jonathan Whitesell: Casey Donlin
+  Joyce Kurtz: Tina
 narrator: Jordan Peele
 synopsis: A crew bound for Mars blasts off early as nuclear war breaks out on Earth. Cut off from home and sealed
   in together for the long voyage, the astronauts begin turning on one another.
@@ -24,11 +33,14 @@ themes:
 ids:
   imdb: tt9199164
 sources:
+- title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+  url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

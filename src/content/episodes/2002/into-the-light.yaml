@@ -12,7 +12,21 @@ directors:
 cast:
 - Samantha Mathis
 - Reed Diamond
+- Kyle Labine
+- Peter Bryant
 - Andrew Francis
+- Elizabeth Thai
+- Morgan Fane
+- Chris Johnson
+cast_roles:
+  Samantha Mathis: Rachel Stark
+  Reed Diamond: "Gym teacher, Rachel's boyfriend"
+  Kyle Labine: Ben
+  Peter Bryant: Principal
+  Andrew Francis: Brian
+  Elizabeth Thai: Arlie
+  Morgan Fane: Tony
+  Chris Johnson: Jose
 narrator: Forest Whitaker
 synopsis: A schoolteacher finds she can tell when someone is about to die simply by looking at their face, a gift
   that weighs on her each time she sees it.
@@ -29,5 +43,5 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: The Twilight Zone (2002) season 1 - scifi-movies.com
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

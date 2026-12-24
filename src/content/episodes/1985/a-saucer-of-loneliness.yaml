@@ -13,7 +13,35 @@ directors:
 - John D. Hancock
 cast:
 - Shelley Duvall
+- Richard Libertini
 - Nan Martin
+- Myrna White
+- Michael Zand
+- Brick Karnes
+- Edith Diaz
+- James Edward Thomas
+- Laura Harlan
+- Geoff Witcher
+- Mary Ingersoll
+- David Hayward
+- Omar Hansen
+- Mari Gorman
+- Andrew Masset
+cast_roles:
+  Shelley Duvall: Margaret
+  Richard Libertini: Man on the beach
+  Nan Martin: Mother
+  Myrna White: Psychiatrist
+  Michael Zand: Clerk
+  Brick Karnes: Boyfriend
+  James Edward Thomas: Hank Charles
+  Laura Harlan: Waitress
+  Geoff Witcher: Anchorman
+  Mary Ingersoll: Reporter
+  David Hayward: Second reporter
+  Omar Hansen: Fourth reporter
+  Mari Gorman: Jill
+  Andrew Masset: Young man
 narrator: Charles Aidman
 synopsis: A shy, overlooked waitress is touched by a tiny flying saucer that carries a message meant for her alone.
   Her refusal to share it turns her into a public curiosity hounded by press, officials and strangers.
@@ -26,11 +54,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/A_Saucer_of_Loneliness_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: A Saucer of Loneliness - Wikipedia
   url: https://wikipedia.com/wiki/A_Saucer_of_Loneliness
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

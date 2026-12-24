@@ -13,6 +13,21 @@ directors:
 cast:
 - Jason Bateman
 - Angela Featherstone
+- Frank Cassini
+- Marrett Green
+- Kimberly Unger
+- Ted Friend
+- Dominic Louis
+- Rachel Victoria
+cast_roles:
+  Jason Bateman: Scott
+  Angela Featherstone: Kate Graham
+  Frank Cassini: Rick
+  Marrett Green: TV anchor
+  Kimberly Unger: Second anchor
+  Ted Friend: Third anchor
+  Dominic Louis: Dimitri
+  Rachel Victoria: Sonia
 narrator: Forest Whitaker
 synopsis: An agoraphobic real-estate tycoon locked away in his home is visited by the ghosts of children who died
   in a fire he started years before, and they will not let him forget.
@@ -29,5 +44,5 @@ sources:
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: The Twilight Zone (2002) season 1 - scifi-movies.com
   url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

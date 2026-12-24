@@ -11,6 +11,17 @@ directors:
 cast:
 - William Sanderson
 - Julie Khaner
+- Dan Redican
+- Jill Frappier
+- Djanet Sears
+- Ian Nothnagel
+cast_roles:
+  William Sanderson: Norman Bane
+  Julie Khaner: Voice of Mary Ann
+  Dan Redican: Richard
+  Jill Frappier: Museum patron
+  Djanet Sears: Information clerk
+  Ian Nothnagel: Museum attendant
 narrator: Robin Ward
 synopsis: A lonely, widowed man dials a wrong number and strikes up a warm friendship with the woman on the other
   end of the line, a connection that proves far from ordinary.
@@ -23,9 +34,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Call_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

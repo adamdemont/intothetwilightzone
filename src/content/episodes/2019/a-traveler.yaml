@@ -10,8 +10,22 @@ directors:
 - Ana Lily Amirpour
 cast:
 - Steven Yeun
-- Patrick Gallagher
 - Greg Kinnear
+- Marika Sila
+- Patrick Gallagher
+- Eric Keenleyside
+- Andrew Kavadas
+- Jill Teed
+- Adam Stafford
+- Gail Maurice
+cast_roles:
+  Steven Yeun: A. Traveler
+  Greg Kinnear: Captain Lane Pendleton
+  Patrick Gallagher: Jack Mongoyak
+  Eric Keenleyside: Mayor Matheson
+  Andrew Kavadas: Buzz Colchack
+  Jill Teed: Dotty Matheson
+  Adam Stafford: Arch Houghton
 narrator: Jordan Peele
 synopsis: On Christmas Eve at a remote Alaskan police station, where the captain hands out a holiday pardon each
   year, a charming stranger who calls himself an extreme tourist turns up inside a locked holding cell.
@@ -22,11 +36,14 @@ themes:
 ids:
   imdb: tt9121554
 sources:
+- title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+  url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

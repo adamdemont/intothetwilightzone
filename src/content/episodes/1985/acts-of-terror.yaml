@@ -10,7 +10,16 @@ directors:
 - Brad Turner
 cast:
 - Melanie Mayron
+- Kate Lynch
+- Lee J. Campbell
 - Kenneth Welsh
+- James Barron
+cast_roles:
+  Melanie Mayron: Louise Simonson
+  Kate Lynch: Sister
+  Lee J. Campbell: Brother-in-law
+  Kenneth Welsh: Jack Simonson
+  James Barron: Postman
 narrator: Robin Ward
 synopsis: A timid wife living under the thumb of an abusive husband finds a statuette of a Doberman, and her new
   keepsake seems to be watching over her.
@@ -23,9 +32,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Acts_of_Terror_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

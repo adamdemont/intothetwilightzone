@@ -12,7 +12,12 @@ cast:
 - Gretchen Mol
 - Greta Lee
 - Gil Bellows
+- Colleen Camp
+- Donna Dixon
 - George Takei
+cast_roles:
+  Gretchen Mol: Mrs. Janet Warren
+  Greta Lee: Mrs. Ellen Jones
 narrator: Jordan Peele
 synopsis: In a pastel world of perfect consumer comfort, a suburban woman keeps losing stretches of time during
   the day, while she and her neighbors eagerly await the arrival of a mysterious product called the Egg.
@@ -20,9 +25,18 @@ themes:
 - aliens
 - conformity
 - consumerism
+trivia:
+- text: "IndieWire called it a \"pure masterpiece.\""
+  about: reception
+  sources:
+  - title: "Kristen Lopez, IndieWire (2020), via Wikipedia"
+    url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 ids:
   imdb: tt11839588
 sources:
+- title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+  url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
@@ -33,5 +47,5 @@ sources:
   url: https://www.slashfilm.com/1730442/longlegs-director-oz-perkins-the-twilight-zone-sequel
 - title: The Twilight Zone's stylish To Serve Man sequel - The A.V. Club
   url: https://dev.avclub.com/the-twilight-zone-s-stylish-to-serve-man-sequel-cauti-1844185643
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

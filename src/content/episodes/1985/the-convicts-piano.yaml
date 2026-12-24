@@ -13,10 +13,16 @@ directors:
 cast:
 - Joe Penny
 - Norman Fell
-- John Hancock
-- Anthony De Longis
 - "Tom O'Brien"
+- John Hancock
 - Cristen Kauffman
+- Anthony De Longis
+cast_roles:
+  Joe Penny: Frost
+  Norman Fell: "Eddie O'Hara"
+  "Tom O'Brien": Mickey Shaughnessy
+  John Hancock: Dr. Puckett
+  Cristen Kauffman: Ellen
 narrator: Charles Aidman
 synopsis: A musician serving time for a crime he did not commit discovers that an old piano inside the prison has
   extraordinary powers when he plays it, offering him a tempting and risky kind of freedom.
@@ -29,9 +35,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Convict%27s_Piano
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

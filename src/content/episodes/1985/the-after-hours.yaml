@@ -14,7 +14,21 @@ directors:
 cast:
 - Terry Farrell
 - Ned Bellamy
+- Ann Wedgeworth
+- Chip Heller
+- Lori Michaels
 - Edan Gross
+- Albie Selznick
+- Deborah Bennett
+cast_roles:
+  Terry Farrell: Marsha Cole
+  Ned Bellamy: Thin man
+  Ann Wedgeworth: Clerk
+  Chip Heller: Workman
+  Lori Michaels: Mother
+  Edan Gross: Boy
+  Albie Selznick: Mannequin
+  Deborah Bennett: Mannequin
 narrator: Charles Aidman
 synopsis: A young woman buying a gift is sent to a department store floor that seems deserted, then finds herself
   locked in after closing, where the mannequins appear oddly aware of her.
@@ -27,11 +41,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_After_Hours_(The_Twilight_Zone,_1985)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: Season 2 (1985) - Twilight Zone Wiki
   url: https://twilightzone.fandom.com/wiki/Season_2_(1985)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

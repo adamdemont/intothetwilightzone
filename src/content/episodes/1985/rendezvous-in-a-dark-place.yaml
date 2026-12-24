@@ -11,6 +11,19 @@ directors:
 cast:
 - Janet Leigh
 - Stephen McHattie
+- Malcolm Stewart
+- Todd Duckworth
+- Lorne Cossette
+- Michael Miller
+- Eric House
+cast_roles:
+  Janet Leigh: Barbara LeMay
+  Stephen McHattie: Mr. Death
+  Malcolm Stewart: "LeMay's son"
+  Todd Duckworth: Trent
+  Lorne Cossette: Minister
+  Michael Miller: Detective
+  Eric House: Thief
 narrator: Robin Ward
 synopsis: An elderly woman has long hoped for a meeting with Death himself. When an injured thief takes refuge in
   her home, she sees a chance to offer Death a trade on his behalf.
@@ -23,9 +36,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Rendezvous_in_a_Dark_Place
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

@@ -10,9 +10,15 @@ writers:
 directors:
 - Noel Black
 cast:
-- Paul Benedict
+- Peter Kowanko
 - Jennifer Rubin
+- Paul Benedict
 - Roberts Blossom
+cast_roles:
+  Peter Kowanko: Tanner
+  Jennifer Rubin: Amy
+  Paul Benedict: The Hoakie
+  Roberts Blossom: Mordecai Hawkline
 narrator: Charles Aidman
 synopsis: In 1916, a boy at a harsh reform school falls in love with the daughter of its stern warden, and an old
   legend about shape-changing offers the young couple a strange way out.
@@ -25,9 +31,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Song_of_the_Younger_World
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

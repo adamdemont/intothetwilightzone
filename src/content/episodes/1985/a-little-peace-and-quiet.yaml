@@ -11,7 +11,29 @@ directors:
 cast:
 - Melinda Dillon
 - Greg Mullavey
+- Virginia Keehne
+- Brittany Wilson
+- Joshua Harris
 - Judith Barsi
+- Clare Nono
+- Elma Veronda Jackson
+- Pamela Gordon
+- Laura Waterbury
+- Todd Allen
+- Isabelle Walker
+cast_roles:
+  Melinda Dillon: Penny
+  Greg Mullavey: Russell
+  Virginia Keehne: Susan
+  Brittany Wilson: Janet
+  Joshua Harris: Russ Jr.
+  Judith Barsi: Bertie
+  Clare Nono: Newscaster
+  Elma Veronda Jackson: First shopper
+  Pamela Gordon: Second shopper
+  Laura Waterbury: Third shopper
+  Todd Allen: Preppy man
+  Isabelle Walker: Preppy girl
 narrator: Charles Aidman
 synopsis: A frazzled suburban mother, worn down by her noisy family, digs up a strange pendant in her garden that
   lets her freeze time with a word. As household chaos mounts and news of a superpower standoff fills the airwaves,
@@ -20,12 +42,31 @@ themes:
 - family
 - nuclear fear
 - time
+trivia:
+- text: "No visual effects stop time. The actors, the extras and even a dog held still, hidden supports held people who were off balance, and the orange juice and milk are plastic."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Little_Peace_and_Quiet"
+- text: "Melinda Dillon's two shouts of \"Shut up!\" were not in the script."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Little_Peace_and_Quiet"
+- text: "Wes Craven said the child actors needed little encouragement to be rowdy."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Little_Peace_and_Quiet"
 ids:
   wikidata: Q4657853
   imdb: tt0734732
 links:
   wikipedia: https://en.wikipedia.org/wiki/A_Little_Peace_and_Quiet
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
@@ -38,5 +79,5 @@ sources:
   url: https://twilightzone.fandom.com/wiki/A_Little_Peace_and_Quiet
 - title: A Little Peace and Quiet - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/episodes/76269
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

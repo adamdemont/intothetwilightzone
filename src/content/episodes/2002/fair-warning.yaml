@@ -12,9 +12,16 @@ directors:
 - John T. Kretchmer
 cast:
 - Taryn Manning
+- Devon Gummersall
 - Kandyse McClure
 - Andrew Johnston
-- Devon Gummersall
+- Preston Cook
+cast_roles:
+  Taryn Manning: Tina Bishop
+  Devon Gummersall: George Straitton
+  Kandyse McClure: Gwen
+  Andrew Johnston: Detective Henley
+  Preston Cook: Ryan
 narrator: Forest Whitaker
 synopsis: A young florist draws the attention of a pet shop clerk whose shifting personalities make his intentions
   impossible to read, and his attention soon turns menacing.
@@ -32,5 +39,5 @@ sources:
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

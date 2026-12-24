@@ -10,7 +10,18 @@ directors:
 - Gilbert Shilton
 cast:
 - Timothy Bottoms
+- Leslie Yeo
 - Julie Khaner
+- Alec Willows
+- Illya Woloshyn
+- Gerry Salsberg
+cast_roles:
+  Timothy Bottoms: Miles Judson
+  Leslie Yeo: Dr. Eugene Murrich
+  Julie Khaner: Frannie
+  Alec Willows: Jamie
+  Illya Woloshyn: Chad
+  Gerry Salsberg: Stranger
 narrator: Robin Ward
 synopsis: An alcoholic whose drinking is wrecking his family turns to a doctor whose radical cure is guaranteed
   to work, though the treatment proves unsettling in ways he did not expect.
@@ -23,9 +34,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Hellgramite_Method
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

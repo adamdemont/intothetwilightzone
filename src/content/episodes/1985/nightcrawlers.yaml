@@ -13,9 +13,20 @@ directors:
 - William Friedkin
 cast:
 - Scott Paulin
+- James Whitmore Jr.
+- Robert Swan
 - Exene Cervenka
 - Sandy Martin
-- James Whitmore Jr.
+- Bobby Bass
+- Matt Levin
+cast_roles:
+  Scott Paulin: Price
+  James Whitmore Jr.: Dennis Wells
+  Robert Swan: Bob
+  Exene Cervenka: Waitress
+  Sandy Martin: Lindy
+  Bobby Bass: Ray
+  Matt Levin: Ricky
 narrator: Charles Aidman
 synopsis: On a stormy night, a jittery Vietnam veteran enters a roadside diner and warns the cook, a waitress and
   a state trooper that something born of his wartime experiences is following him.
@@ -23,17 +34,41 @@ themes:
 - guilt
 - vietnam
 - war trauma
+trivia:
+- text: "Philip DeGuere said his script from Robert R. McCammon's story was fairly easy to write because the story was so visual."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Nightcrawlers_(The_Twilight_Zone)"
+- text: "Merl Saunders and the Grateful Dead made the music, with Huey Lewis on harmonica."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Nightcrawlers_(The_Twilight_Zone)"
+- text: "The outside of the diner was filmed beside a real highway and the inside on a set at CBS Radford. The explosions and wrecked vehicles were real, not models, which made it one of the costliest segments of the series."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Nightcrawlers_(The_Twilight_Zone)"
+- text: "Exene Cervenka of the punk group X plays the waitress."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Nightcrawlers_(The_Twilight_Zone)"
 ids:
   wikidata: Q3465716
   imdb: tt0734716
 links:
   wikipedia: https://en.wikipedia.org/wiki/Nightcrawlers_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

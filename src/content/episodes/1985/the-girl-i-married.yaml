@@ -9,9 +9,15 @@ writers:
 directors:
 - Philip DeGuere
 cast:
+- James Whitmore Jr.
 - Linda Kelsey
 - Dennis Patrick
-- James Whitmore Jr.
+- Robert Zappa
+cast_roles:
+  James Whitmore Jr.: Ira Richman
+  Linda Kelsey: Valerie
+  Dennis Patrick: Marvin Weingrod
+  Robert Zappa: Bartender
 narrator: Charles Aidman
 synopsis: A successful lawyer and his wife each miss the idealistic people they were when they first met. Then the
   younger versions of themselves begin to appear in their lives.
@@ -25,11 +31,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Girl_I_Married
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: Season 2 (1985) - Twilight Zone Wiki
   url: https://twilightzone.fandom.com/wiki/Season_2_(1985)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

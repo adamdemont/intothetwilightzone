@@ -12,6 +12,23 @@ directors:
 cast:
 - Ethan Embry
 - Alexandra Barreto
+- Tayla Markell
+- Stephen M. D. Chang
+- Nathaniel DeVeaux
+- Rob Lee
+- Suzette Meyers
+- Kevin McCrae
+- Lesley Ewen
+cast_roles:
+  Ethan Embry: Zack Walker
+  Alexandra Barreto: Maria Hernandez
+  Tayla Markell: Mei Ling
+  Stephen M. D. Chang: Wu Shan
+  Nathaniel DeVeaux: Carl Taggart
+  Rob Lee: Fisk
+  Suzette Meyers: Newscaster
+  Kevin McCrae: Man in a dark suit
+  Lesley Ewen: Night clerk
 narrator: Forest Whitaker
 synopsis: A hospital orderly suffers baffling blackouts and wakes with no memory of what he has done. He slowly
   learns that a police officer has been using his body for an urgent mission.
@@ -22,9 +39,12 @@ themes:
 ids:
   imdb: tt0734811
 sources:
+- title: "The Twilight Zone (2002): cast and characters, scifi-movies.com"
+  url: https://www.scifi-movies.com/en/season/0003143/1/the-twilight-zone-2002/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

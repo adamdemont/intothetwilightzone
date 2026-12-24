@@ -11,8 +11,12 @@ directors:
 cast:
 - Ethan Embry
 - Daniel Sunjata
-- Mel Rodriguez
 - Billy Porter
+- Mel Rodriguez
+cast_roles:
+  Ethan Embry: Harry Pine
+  Daniel Sunjata: Detective Frank Reece
+  Billy Porter: Keith
 narrator: Jordan Peele
 synopsis: A broke, struggling actor tries robbing a bank and suddenly finds himself able to jump from body to body,
   a talent that complicates his escape.
@@ -23,11 +27,14 @@ themes:
 ids:
   imdb: tt11839568
 sources:
+- title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+  url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

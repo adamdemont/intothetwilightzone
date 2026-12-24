@@ -14,6 +14,17 @@ directors:
 cast:
 - Bruce Willis
 - Dan Gilvezan
+- Murukh
+- John Carlyle
+- Seth Isler
+- Anthony Grumbach
+cast_roles:
+  Bruce Willis: Peter Jay Novins
+  Dan Gilvezan: Bartender
+  Murukh: Woman at the bank
+  John Carlyle: Clerk
+  Seth Isler: Alter ego
+  Anthony Grumbach: Bellboy
 narrator: Charles Aidman
 synopsis: After absent-mindedly dialing his own apartment from a bar, a self-absorbed Manhattan man is stunned when
   the call is answered by his own voice. Over the following days, the double on the line begins reshaping the life
@@ -22,12 +33,31 @@ themes:
 - doppelganger
 - identity
 - self-reckoning
+trivia:
+- text: "Harlan Ellison wrote the opening scene himself, after turning down six drafts by Alan Brennert, who has the teleplay credit. Executive producer Philip DeGuere suggested it."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Shatterday"
+- text: "Bruce Willis screamed curses and punched a wall to warm up. He lost his voice, and the day's work ended early."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Shatterday"
+- text: "A body double stands in for Willis in the few shots that show both Peters."
+  about: making
+  sources:
+  - title: "Audio commentary, The Twilight Zone: The Complete '80s Series (CBS DVD, 2020), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Shatterday"
 ids:
   wikidata: Q7490688
   imdb: tt0734732
 links:
   wikipedia: https://en.wikipedia.org/wiki/Shatterday
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
@@ -36,5 +66,5 @@ sources:
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
 - title: The Logbook - Twilight Zone (1985) episode guide part 1
   url: https://web.archive.org/web/20220524013414/https://www.thelogbook.com/logbook/series/twilight-zone/zone-remake-1/
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

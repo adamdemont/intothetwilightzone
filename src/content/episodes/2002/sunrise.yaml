@@ -13,10 +13,16 @@ directors:
 - Tim Matheson
 cast:
 - Jonathan Jackson
+- Sarah Carter
 - Michael Peña
 - Lauren Lee Smith
 - Tyler Labine
-- Sarah Carter
+cast_roles:
+  Jonathan Jackson: Marty
+  Sarah Carter: Amber
+  Michael Peña: Noah
+  Lauren Lee Smith: Eve
+  Tyler Labine: Wesley
 narrator: Forest Whitaker
 synopsis: College friends partying at an ancient Aztec site set a curse in motion and must decide, before the sun
   comes up, which of them will be sacrificed.
@@ -34,5 +40,5 @@ sources:
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

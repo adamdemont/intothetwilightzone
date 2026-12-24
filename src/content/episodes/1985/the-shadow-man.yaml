@@ -10,6 +10,28 @@ directors:
 - Joe Dante
 cast:
 - Jonathan Ward
+- Jason Presson
+- Michael Rich
+- Heather Haase
+- Jeff Calhoun
+- Kathleen Coyne
+- Tricia Bartholome
+- Julia Hendler
+- Melissa Moultrie
+- Chris Gosch
+- Marc Bentley
+cast_roles:
+  Jonathan Ward: Danny
+  Jason Presson: Eric
+  Michael Rich: Peter
+  Heather Haase: Liana Ames
+  Jeff Calhoun: The Shadow Man
+  Kathleen Coyne: Mother
+  Tricia Bartholome: Redheaded girl
+  Julia Hendler: Girl with braces
+  Melissa Moultrie: Janie
+  Chris Gosch: Boy
+  Marc Bentley: Boy with glasses
 narrator: Charles Aidman
 synopsis: A timid teenager discovers that a shadowy figure lives beneath his bed and has vowed never to harm the
   person whose bed he hides under, a promise that gives the boy a dangerous new confidence.
@@ -22,11 +44,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/The_Shadow_Man_(The_Twilight_Zone)
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 1"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: The Twilight Zone (1985) Season 1 - TheTVDB
   url: https://www.thetvdb.com/series/the-twilight-zone-1985/seasons/official/1
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

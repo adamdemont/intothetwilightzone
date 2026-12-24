@@ -15,6 +15,22 @@ directors:
 cast:
 - Adam Scott
 - Chris Diamantopoulos
+- Nicholas Lea
+- Katie Findlay
+- China Shavers
+- Alexander Mandra
+- Demelza Randall
+- Arkie Kandola
+- Dan Carlin
+cast_roles:
+  Adam Scott: Justin Sanderson
+  Chris Diamantopoulos: Joe Beaumont
+  Nicholas Lea: Captain Donner
+  Katie Findlay: Tammy Crosby
+  China Shavers: Alysha Quinn
+  Alexander Mandra: Igor Orlov
+  Demelza Randall: Mandy
+  Arkie Kandola: Omesh Singh
 narrator: Jordan Peele
 synopsis: A journalist still shaken by past trauma boards an international flight and finds an MP3 player in his
   seat pocket, loaded with a podcast about the mysterious disappearance of the very plane he is riding on.
@@ -27,11 +43,14 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Nightmare_at_20,000_Feet#2019_version
 sources:
+- title: "SensaCine: The Twilight Zone (2019), season 1 cast"
+  url: https://www.sensacine.com/series/serie-22935/temporada-32695/reparto/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

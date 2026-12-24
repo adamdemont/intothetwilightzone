@@ -11,8 +11,12 @@ directors:
 - Mathias Herndl
 cast:
 - Jimmi Simpson
-- Kristin Lehman
 - Gillian Jacobs
+- Kristin Lehman
+- Mike Dopud
+cast_roles:
+  Jimmi Simpson: Phil Hayes
+  Gillian Jacobs: Annie Mitchell
 narrator: Jordan Peele
 synopsis: A lonely man who has given up on dating begins hearing the voice of a woman inside his head, and their
   telepathic connection quickly becomes his whole world.
@@ -23,11 +27,14 @@ themes:
 ids:
   imdb: tt10275044
 sources:
+- title: "AlloCiné: The Twilight Zone (2019), season 2 cast"
+  url: https://www.allocine.fr/series/ficheserie-22935/casting/saison-36033/
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

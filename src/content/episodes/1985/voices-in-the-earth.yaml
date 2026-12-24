@@ -10,8 +10,26 @@ directors:
 - Curtis Harrington
 cast:
 - Martin Balsam
+- Jenny Agutter
 - Tim Russ
+- Wortham Krimmer
 - Dennis Haskins
+- Ted Lehmann
+- Eve Brenner
+- Sandra Ganzer
+- "C'esca Lawrence"
+- Christopher Lofton
+cast_roles:
+  Martin Balsam: Professor Donald Knowles
+  Jenny Agutter: Jacinda Carlyle
+  Tim Russ: Archer
+  Wortham Krimmer: Ghost
+  Dennis Haskins: Bledsoe
+  Ted Lehmann: Old man
+  Eve Brenner: Old woman
+  Sandra Ganzer: Girl
+  "C'esca Lawrence": Young woman
+  Christopher Lofton: Middle-aged man
 narrator: Charles Aidman
 synopsis: Generations after humanity abandoned a ruined Earth, an elderly historian joins an expedition back to
   the dead planet and finds that it may not be as empty as everyone believes.
@@ -24,9 +42,12 @@ ids:
 links:
   wikipedia: https://en.wikipedia.org/wiki/Voices_in_the_Earth
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 2"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_02_(1986-87).htm
+  note: Cast and the parts they played. Read 2026-12-24.
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
