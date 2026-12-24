@@ -151,3 +151,27 @@ sentence saying what they did; about 1,000 credits of inkers, letterers, coloris
 
 **Satisfied: 11 of 18, and none under 6.** Four more are needed. Next, in this order: the bibliographer, the radio and music editor, Night Gallery's
 people, and the revivals' notes.
+
+## R12 to R17 Night Gallery's people, songs, books, ties and revival notes
+
+2026-12-24. **R12:** each song says how well its tie to the show is supported. **R13:** press reviews on the leading books. **R14 to R16:** biographies of
+the guest stars of Night Gallery; only people behind the camera with no published biography are left. Notes on about 150 inspired works were rewritten
+in plain words, 38 films gained the published source of their tie, and seven more ties were traced to what the makers or a named critic said. **R17:** sourced notes
+on 157 of the 173 revival episodes, from critics' rankings and an episode-by-episode blog, and fuller notes on the last key books.
+
+### The scorecard, third time (2026-12-24, after round 17)
+
+Seats at 8 last time and not touched since keep their score: archivist, Serling scholar, collector, games, information architect, visual designer,
+accessibility, performance, security, rights and newcomer (11 seats).
+
+| Seat | Was | Now | Evidence | What is left |
+|---|---|---|---|---|
+| Revival-series historian | 6 | 8 | Notes on 157 of 173 (was 17); parts on all 173. Many notes are one critic's view, not production history | Sixteen episodes; production history where it exists |
+| Biographer | 6 | 7 | 759 of 1,876 records under 60 words (was 836); Night Gallery is done and the original series nearly so | About 65 lesser-known names of the original series; the revivals' leading people |
+| Night Gallery specialist | 7 | 8 | Every guest star with a published biography has one here | A "Not filmed" list, if a source we can read appears |
+| Radio and music editor | 7 | 8 | Every song says whether its tie rests on one source, and why | Second sources as they appear |
+| Bibliographer | 7 | 8 | The key books have full notes, and 21 carry reviews | Shorter notes on the other books |
+| Adaptation scholar | 7 | 8 | 433 of 650 ties are documented or confirmed by the maker; the rest say plainly that they are fans' findings | More makers' own words |
+| Community host | 6 | 6 | No change | People, which only time and Adam's outreach bring |
+
+**Satisfied: 16 of 18, and none under 6.** That meets the rule set in R7. The work goes on with the biographer's list, because it is the widest gap left.
