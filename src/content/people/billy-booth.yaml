@@ -1,16 +1,41 @@
 name: Billy Booth
-born: '1949'
 roles:
 - actor
-bio: >-
-  Billy Booth appeared as a boy in "A Stop at Willoughby," the first-season episode in which Gart Williams's burned-out
-  advertising man keeps dreaming of an 1888 village where life is slow and kind. As a child actor he was best known
-  as Tommy Anderson, Dennis's best friend, on the sitcom Dennis the Menace (1959-1963).
+born: "1949-11-07"
+died: "2006-12-31"
+born_place: "Los Angeles, California"
+died_place: "San Luis Obispo, California"
 relevance: core
+bio: >-
+  Billy Booth was one of the boys of the peaceful village in Rod Serling's "A Stop at Willoughby" (1960). At
+  the time he was one of the best-known child actors on television, as Tommy Anderson, the best friend of
+  Dennis Mitchell, in 111 episodes of Dennis the Menace (1959 to 1963). Born in Los Angeles, he began with
+  the film The Snow Queen (1957) and was a guest on Lawman, The Many Loves of Dobie Gillis, The Donna Reed
+  Show, The Andy Griffith Show and My Three Sons. His last film was Follow Me, Boys! (1966). He then left
+  acting for the law, with degrees from the University of Southern California and Hastings College of the
+  Law, practiced on California's Central Coast, and taught business and real estate law at Cuesta College
+  and Cal Poly San Luis Obispo.
+timeline:
+- date: "1949-11-07"
+  text: "Born in Los Angeles, California"
+- date: "1957"
+  text: "The Snow Queen, his first film"
+- date: "1959"
+  text: "Dennis the Menace, as Tommy Anderson"
+- date: "1960-05-06"
+  text: "\"A Stop at Willoughby\" airs"
+- date: "1966"
+  text: "Follow Me, Boys!, his last film"
+- date: "1974"
+  text: "Graduates from Hastings College of the Law"
+- date: "2006-12-31"
+  text: "Dies in San Luis Obispo, California, aged 57"
 sources:
 - title: Billy Booth - Wikipedia
-  url: https://en.wikipedia.org/wiki/Billy_Booth
+  url: https://en.wikipedia.org/wiki/Billy_Booth_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

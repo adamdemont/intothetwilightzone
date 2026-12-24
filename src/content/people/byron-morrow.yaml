@@ -5,18 +5,37 @@ born: '1911-09-08'
 died: '2006-05-11'
 born_place: "Chicago, Illinois"
 died_place: "Woodland Hills, California"
-bio: >-
-  Byron Morrow was one of the friendly-seeming Martians in "People Are Alike All Over" (1960), and appeared
-  in "Eyes," the Steven Spielberg-directed segment of the 1969 Night Gallery pilot film, in which a blind,
-  rich woman (Joan Crawford) buys a stranger's eyes for a few hours of sight. A veteran character actor, he
-  often played authority figures, including Admiral Komack in Star Trek.
 relevance: core
 ids:
   wikidata: Q1018624
   imdb: nm0607465
+bio: >-
+  Byron Morrow was one of the Martians who welcome an astronaut a little too warmly in "People Are Alike All
+  Over" (1960). He came back to Rod Serling's work in the Night Gallery pilot film (1969), in "Eyes", the
+  segment with Joan Crawford directed by the young Steven Spielberg. Born in Chicago, he acted in army
+  theater productions during the Second World War and made about 200 screen appearances over 35 years, most
+  of them as men in charge. He was a judge seven times on Perry Mason, Captain Keith Gregory on The New
+  Breed (1961 to 1962), Admiral Komack in Star Trek's "Amok Time" and Admiral Westervliet in "For the World
+  Is Hollow and I Have Touched the Sky", and Admiral Nimitz in the pilot of Baa Baa Black Sheep.
+timeline:
+- date: "1911-09-08"
+  text: "Born in Chicago, Illinois"
+- date: "1960-03-25"
+  text: "\"People Are Alike All Over\" airs"
+- date: "1961"
+  text: "The New Breed, as Captain Keith Gregory"
+- date: "1967"
+  text: "Star Trek, \"Amok Time\", as Admiral Komack"
+- date: "1969-11-08"
+  text: "The Night Gallery pilot film airs, with Morrow in \"Eyes\""
+- date: "1991"
+  text: "Father Dowling Mysteries, his last part"
+- date: "2006-05-11"
+  text: "Dies in Woodland Hills, California, aged 94"
 sources:
 - title: Byron Morrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Byron_Morrow
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Byron Morrow"
@@ -24,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
+depth: A
 last_verified: '2026-12-24'
 tags:
 - night-gallery

@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Nineteen more people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for nineteen more people: Christine White (the wife in "Nightmare at 20,000 Feet"), Bonnie Beecher
+  ("Come Wander with Me"), Bobby Diamond, Amzie Strickland, Barbara Stuart, Byron Morrow, Buddy Joe Hooker, Chuck Hicks, Barton Heyman, Billy
+  Booth, the directors Allen H. Miner and Bernard Girard, the writer Bernard C. Schoenfeld, and six actors who had only a name before: John
+  Harmon, Joseph V. Perry, William Challee, Wayne Heffley, Pat O'Malley and Morgan Jones.
+- See two corrections on the Corrections page: Bobby Diamond played the grown Pip, not the boy, and Bernard Girard was born in Vallejo.
+
+Known not to work yet:
+- About 230 people of the original series still have short pages.
+
 ## 2026-12-24 — The show in ordinary life
 
 Visitors can now:
