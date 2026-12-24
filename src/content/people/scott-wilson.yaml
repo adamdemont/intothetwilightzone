@@ -1,22 +1,45 @@
 name: Scott Wilson
 roles:
 - actor
+born_place: "Thomasville, Georgia"
 born: '1942-03-29'
 died: '2018-10-06'
-born_place: "Atlanta, Georgia"
 died_place: "Los Angeles, California"
-bio: >-
-  Scott Wilson starred in "Quarantine" (1986), the revival episode written by Steven Bochco and Alan Brennert about
-  a weapons scientist awakened from cryogenic sleep into a pacifist future society. He played the killer Richard
-  Hickock in In Cold Blood (1967), the test pilot Scott Crossfield in The Right Stuff, and the farmer Hershel Greene
-  on The Walking Dead.
 relevance: core
 ids:
   wikidata: Q718135
   imdb: nm0934113
+bio: >-
+  Scott Wilson was Matthew Forman in "Quarantine" (1986), a scientist who wakes from three centuries of
+  suspended animation among a peaceful, telepathic people who need his old expertise. Alan Brennert wrote it
+  from a story by Philip DeGuere and Steven Bochco. Born in Thomasville, Georgia, Wilson studied
+  architecture before he hitchhiked to Los Angeles to act. He made his name in his first year in films,
+  1967, with In the Heat of the Night and as the murderer Richard Hickock in In Cold Blood. The Ninth
+  Configuration brought him a Golden Globe nomination. He was also in The Great Gatsby, The Right Stuff and
+  Dead Man Walking. A new generation knew him as the farmer Hershel Greene in The Walking Dead (2011–14).
+timeline:
+- date: "1942-03-29"
+  text: "Born in Thomasville, Georgia"
+- date: "1967"
+  text: "In the Heat of the Night and In Cold Blood"
+- date: "1974"
+  text: "The Great Gatsby"
+- date: "1980"
+  text: "The Ninth Configuration"
+- date: "1983"
+  text: "The Right Stuff"
+- date: "1986-02-07"
+  text: "The Twilight Zone, \"Quarantine,\" as Matthew Forman"
+- date: "1995"
+  text: "Dead Man Walking"
+- date: "2011"
+  text: "The Walking Dead, as Hershel Greene"
+- date: "2018-10-06"
+  text: "Dies in Los Angeles, aged 76"
 sources:
 - title: Scott Wilson (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Wilson_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Scott Wilson (actor)"
@@ -24,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

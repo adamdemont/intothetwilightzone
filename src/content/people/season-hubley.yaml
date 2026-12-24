@@ -3,17 +3,36 @@ roles:
 - actor
 born: '1951-03-14'
 born_place: "New York City, New York"
-bio: >-
-  Season Hubley starred in "Little Boy Lost" (1985), a first-season revival episode about a photographer torn between
-  her career and the child who keeps appearing to her. She played Priscilla Presley opposite Kurt Russell in John
-  Carpenter's Elvis (1979) and appeared in Hardcore and Escape from New York.
 relevance: core
 ids:
   wikidata: Q2721207
   imdb: nm0399530
+bio: >-
+  Season Hubley was Carol Shelton in "Little Boy Lost" (1985), a photographer torn between her career and a
+  child who keeps appearing to her. Tommy Lee Wallace directed it. She had the title part in the film
+  Lolly-Madonna XXX (1973), and was Salina Magee in the television drama Family (1976–77). In 1979 she
+  played Priscilla Presley in John Carpenter's television film Elvis, and Niki in Hardcore. She was also in
+  Carpenter's Escape from New York, and led Vice Squad (1982). From 1992 to 1994 she was Angelique Marick in
+  150 episodes of the daytime serial All My Children. She retired from acting in 1999.
+timeline:
+- date: "1951-03-14"
+  text: "Born in New York City"
+- date: "1973"
+  text: "Lolly-Madonna XXX"
+- date: "1976"
+  text: "Family, as Salina Magee"
+- date: "1979"
+  text: "Elvis, as Priscilla Presley, and Hardcore"
+- date: "1982"
+  text: "Vice Squad"
+- date: "1985-10-18"
+  text: "The Twilight Zone, \"Little Boy Lost,\" as Carol Shelton"
+- date: "1992"
+  text: "All My Children, as Angelique Marick"
 sources:
 - title: Season Hubley - Wikipedia
   url: https://en.wikipedia.org/wiki/Season_Hubley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Season Hubley"
@@ -21,6 +40,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1951-05-14 to 1951-03-14: Wikidata and the Wikipedia article (revision 1383540557) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
