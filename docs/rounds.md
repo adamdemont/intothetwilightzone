@@ -24,3 +24,5 @@ Started 2026-12-24. Not finished.
 | Expert | Compared with | Missing or wrong | What we did |
 |---|---|---|---|
 | World-cinema programmer | Web searches for anthology series in Mexico, Spain, Japan, Korea, India, Brazil, Argentina and Southeast Asia | Three gaps: La hora marcada (Mexico), Historias para no dormir (Spain), Twilight Q (Japan) | Added, each labeled "compared to". Left out because no source ties them to the show: SF8 (Korea, compared only with Black Mirror), X Zone (India, a version of The X-Files), Darr Sabko Lagta Hai (India) |
+| Television historian | American series the press ties to the show, checked against our title list | Two gaps: Tales from the Loop (its creator names the show as the closest reference) and Eerie, Indiana (The A.V. Club) | Added as "compared to". Gravity Falls: the interview read doesn't mention the show, so left out for now |
+| Comics editor | Horror anthology comics and manga | One gap: Ice Cream Man (Publishers Weekly and Screen Rant make the comparison). Junji Ito: the interview read doesn't mention the show | Ice Cream Man added |
