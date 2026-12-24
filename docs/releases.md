@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — The show in ordinary life
+
+Visitors can now:
+- Follow the phrase "twilight zone" from 1901 to today, and see how American judges have quoted the show in their opinions.
+- See when and where the original series was shown in Japan, Brazil and the United Kingdom, and its title in Portugal.
+- Read how six thousand letters helped the first season survive.
+- See which Blu-ray sets of the original series have captions.
+- Find 13 more essays and articles that use the show to talk about politics, medicine, teaching and nostalgia, four of them from Brazil, plus a
+  university course, a museum class and the Rod Serling Memorial Foundation's newsletter.
+
+Known not to work yet:
+- The Brazilian broadcast history rests on one television blog, and says so.
+- No first broadcast date was found for Australia or Argentina, and no Swedish title.
+
 ## 2026-12-24 — What artists say about the show
 
 Visitors can now:

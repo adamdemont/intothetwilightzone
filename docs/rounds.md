@@ -1,6 +1,6 @@
 # Expert rounds
 
-What each round of the plan (docs/plan.md, R1 to R6) looked at, found and changed. Newest first. Times are when the work really
+What each round of the plan (docs/plan.md, R1 to R6) looked at, found and changed, in order. Times are when the work really
 happened. The experts are viewpoints taken on in turn, not real people.
 
 ## R1 The franchise
@@ -31,3 +31,18 @@ Finished 2026-12-24. Further finds go in through the ordinary additions.
 | Games critic | Interviews about Oxenfree, Midnight Scenes and Asemblance; Den of Geek and Dread Central | Nothing new: Asemblance and Midnight Scenes are listed. The Oxenfree interview read doesn't name the show | A second source for Are You Afraid of the Dark? turned up on the way (SYFY Wire) |
 | World-cinema programmer, second pass | Folklore (HBO Asia), Moon and Source Code | The reviews and interviews read don't name the show | Left out |
 | Music historian and adaptation scholar, last pass | The fandom wiki's list of recordings, TV Tropes' list of references, XXL's list of television samples, and searches for fiction, dance and opera | Every recording on the fandom list is on the site. Ben Loory's words on the show (KQED, 2011) were missing | One quotation added. No dance or opera work with a stated tie was found |
+
+## R3 Life around it
+
+Finished 2026-12-24.
+
+| Expert | Compared with | Missing or wrong | What we did |
+|---|---|---|---|
+| Lexicographer | Merriam-Webster, Etymonline, Dictionary.com, the American Dialect Society list | The phrase's page had no dates | Dated uses from 1901, 1908 and 1952; a page on the show in court opinions (2008, 2014, 2015) |
+| Political reporter | Columns, the 2018 Supreme Court hearings, parodies | Nothing gathered on political use | Seven columns and articles added, described neutrally. A short film, "The Mirrors: Donald Trump in the Twilight Zone", is left out: its page can't be read |
+| Middle-school English teacher | University course lists; Brazilian and American journals | Few courses outside the usual ones | Courses at John Cabot University and the Paley Center class added; a Brazilian guide to teaching "Maple Street" |
+| Fan-convention organizer | Conventions, fan sites, fan films, fanzines | The Serling foundation's newsletter | Added. Conventions, the Twilight Zone Museum site and Reap What You Sow were here. MIT's fanzine Twilight Zine is left out: no source ties its name to the show |
+| Advertising historian | First-season ratings and mail | The letter-writing that helped the first season survive was not told | Added, with the early renewal; sponsors already have pages |
+| International sales historian | eiga.com (Japan), a Brazilian television blog, Infopédia (Portugal), British television chronologies | Dates and channels for Japan and Brazil; Portugal and the United Kingdom not listed | Added to the 1959 series page, each with its source named. Not found: a Swedish title, and first dates in Australia and Argentina |
+| Home-video cataloger | DVDCompare, a public library catalog | No release said whether it has captions | English captions noted on every season's Blu-ray and the complete set. No source mentions audio description |
+| Online-video viewer | Searches for video essays and rankings | Two well-known kinds of video were found, but YouTube could not be read today to confirm who made them | None added; the site has nine from earlier. Look again in round 6 |
