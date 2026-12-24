@@ -90,7 +90,7 @@ const jsonld = {
 
   <section id="episodes">
     <h2>Episodes <span class="muted small">({eps.length})</span></h2>
-    <form class="lib-filters" id="ep-tools" data-pagefind-ignore onsubmit="return false" aria-label="Search, filter and sort episodes">
+    <form class="lib-filters" id="ep-tools" data-pagefind-ignore data-no-submit aria-label="Search, filter and sort episodes">
       <label class="lt-q">Search <input data-f="q" type="search" placeholder="Title, writer, actor…" /></label>
       {seasons.length > 1 && <label>Season <select data-f="season"><option value="">All</option>{seasons.map((n) => <option value={String(n)}>Season {n}</option>)}</select></label>}
       <label>Writer <select data-f="writer"><option value="">Anyone</option>{writers.map(([n, k]) => <option value={n}>{n} ({k})</option>)}</select></label>

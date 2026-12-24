@@ -9,7 +9,7 @@ import { SERIES_LABEL } from '../lib/fan';
   <p class="breadcrumb" data-pagefind-ignore><a href="/play/">Play</a></p>
   <h1>Trivia quiz</h1>
   <p class="lead">Ten questions a round about who wrote, directed and starred in each episode, and when it first aired. Every answer links to the episode's page, where the fact and its sources are.</p>
-  <form class="quiz-setup" id="quiz-setup" data-pagefind-ignore onsubmit="return false">
+  <form class="quiz-setup" id="quiz-setup" data-pagefind-ignore data-no-submit>
     <label>Series
       <select name="series"><option value="">All four series</option>{Object.entries(SERIES_LABEL).map(([v, l]) => <option value={v}>{l}</option>)}</select>
     </label>

@@ -183,7 +183,7 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
       <h2>Legacy <span class="muted small">({legacy.length + radio.length + onStage.length})</span></h2>
       <p class="small muted">Works that adapt, parody, honor or refer to this episode.</p>
       {legacy.length > 6 && (
-        <form class="lib-filters" id="lg-tools" data-pagefind-ignore onsubmit="return false" aria-label="Filter the legacy list">
+        <form class="lib-filters" id="lg-tools" data-pagefind-ignore data-no-submit aria-label="Filter the legacy list">
           <label>Medium <select data-f="medium"><option value="">All</option>{legacyGroups.map(([m, list]) => <option value={m}>{m} ({list.length})</option>)}</select></label>
           <label>How sure <select data-f="cert"><option value="">Any</option>{['confirmed-by-creator', 'documented', 'fan-noted'].filter((x) => legacy.some(({ c }) => c.data.confidence === x)).map((x) => <option value={x}>{CONFIDENCE_LABELS[x]}</option>)}</select></label>
           <span class="small muted lt-count" role="status"></span>

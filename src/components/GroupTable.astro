@@ -42,7 +42,7 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
       <button type="button" class="gt-chip gt-surprise" data-surprise>Surprise me</button>
     </div>
   )}
-  <form class="lib-filters gt-filters" id="gt-form" onsubmit="return false" aria-label={`Search and filter ${t.title}`}>
+  <form class="lib-filters gt-filters" id="gt-form" data-no-submit aria-label={`Search and filter ${t.title}`}>
     <label class="lt-q">Search <input data-f="q" type="search" placeholder={`Search ${t.noun}`} /></label>
     {filters.length > 0 && <button type="button" class="btn gt-toggle" aria-expanded="false" aria-controls="gt-form">Filters</button>}
     {filters.map((c) => <label class="gt-f">{c.label} <select data-f={c.key}><option value="">All</option>{t.options[c.key].map((o) => <option value={o}>{o}</option>)}</select></label>)}

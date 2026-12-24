@@ -148,6 +148,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: var(--space-6) 0; }
 .icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 40px; min-height: 40px; padding: 0 10px; border-radius: var(--radius-pill); border: 1px solid var(--line); color: var(--text-soft); background: var(--surface); text-decoration: none; cursor: pointer; }
 .icon-btn:hover { border-color: var(--line-strong); color: var(--text); }
 .icon-btn svg { width: 18px; height: 18px; }
+.icon-btn.menu-toggle { flex-shrink: 0; }
 .menu-toggle { display: none; }
 
 /* Mega menus: one panel per verb, full width under the header. */
@@ -610,7 +611,9 @@ table.gt td:first-child > a { font-weight: 500; }
   .gt-filters:not(.open) .gt-f { display: none; }
   .preview-banner { font-size: .7rem; padding: 3px 10px; }
 }
-@media (max-width: 360px) { .brand-mark { font-size: 1.05rem; } .brand-door { width: 26px; height: 26px; } .header-search .label { display: none; }
+/* On phones the name, Search and Menu don't all fit: Search keeps its icon and its spoken name. */
+@media (max-width: 460px) { .header-search .label { display: none; } }
+@media (max-width: 374px) { .brand-mark { font-size: 1.05rem; } .brand-door { width: 26px; height: 26px; } .header-search .label { display: none; }
   /* With wider letter and word spacing (WCAG 1.4.12) the name may need two lines rather than push the Menu button off the screen. */
   .brand { flex-shrink: 1; min-width: 0; } .brand-mark { white-space: normal; } .header-inner { gap: 8px; } }
 

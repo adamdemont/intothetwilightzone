@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Safer pages, and a tidier Menu button on phones
+
+Visitors can now:
+- Read and sign in with more protection: browsers are told to use only the secure address for six months, and the site now
+  lists the only places its pages may load code, players and pictures from. That list is being watched first and will be
+  enforced in the next change.
+- See the Menu button on phones whole; its word used to spill out of the button.
+
+Known not to work yet:
+- The list of allowed places reports but does not block yet.
+
 ## 2026-12-24 — Room for thousands more records
 
 Visitors can now:

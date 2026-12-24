@@ -15,7 +15,7 @@ const usedCats = new Set(items.flatMap((i) => i.cats.map((c) => c.slug)));
 const usedRights = new Set(items.map(rightsOf));
 const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
 ---
-<form class="lib-filters" data-pagefind-ignore onsubmit="return false">
+<form class="lib-filters" data-pagefind-ignore data-no-submit>
   <label>Appears in <select id="f-in"><option value="">Anywhere</option>{cats.map((c) => usedCats.has(c.slug) && <><option value={c.slug}>{c.title}</option>{c.subs.filter((s) => usedCats.has(`${c.slug}/${s.slug}`)).map((s) => <option value={`${c.slug}/${s.slug}`}>&nbsp;&nbsp;{c.title}: {s.title}</option>)}</>)}</select></label>
   {usedRights.size > 1 && <label>Rights <select id="f-rights"><option value="">Any</option>{Object.entries(RIGHTS).filter(([k]) => usedRights.has(k)).map(([k, l]) => <option value={k}>{l}</option>)}</select></label>}
   <label>Search <input id="f-q" type="search" placeholder="Title, credit, source, page" /></label>
