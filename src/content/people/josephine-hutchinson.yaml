@@ -5,18 +5,45 @@ born: '1903-10-12'
 died: '1998-06-04'
 born_place: "Seattle, Washington"
 died_place: "Manhattan, New York"
-bio: >-
-  Josephine Hutchinson played the grandmother in "I Sing the Body Electric" (1962), Ray Bradbury's only script for
-  the series, about a robot grandmother who wins over a grieving family. A Broadway star with Eva Le Gallienne's
-  Civic Repertory Theatre, she appeared in films including Son of Frankenstein, The Story of Louis Pasteur and North
-  by Northwest.
 relevance: core
 ids:
   wikidata: Q932792
   imdb: nm0404360
+bio: >-
+  Josephine Hutchinson was the electric grandmother in "I Sing the Body Electric" (1962), the only episode
+  Ray Bradbury wrote for the series. Bought from a company that builds them, she has to win over a girl who
+  has lost her mother. Born in Seattle, Washington, the daughter of the actress Leona Roberts, Hutchinson
+  was in a film with Mary Pickford, The Little Princess, at 13. In New York she was a member of Eva Le
+  Gallienne's Civic Repertory Theatre, in Hedda Gabler, Peter Pan, The Seagull and Alice in Wonderland. In
+  Hollywood she was Marie Pasteur in The Story of Louis Pasteur (1936) and Elsa in Son of Frankenstein
+  (1939), and later "Mrs. Townsend" in Hitchcock's North by Northwest (1959). She was in four episodes of
+  Perry Mason, and in The Homecoming (1971), Earl Hamner Jr.'s film that led to The Waltons, as Mamie
+  Baldwin.
+timeline:
+- date: "1903-10-12"
+  text: "Born in Seattle, Washington"
+- date: "1917"
+  text: "The Little Princess, her first film"
+- date: "1925"
+  text: "The Bird Cage, her first Broadway play"
+- date: "1928"
+  text: "Peter Pan, at the Civic Repertory Theatre"
+- date: "1936"
+  text: "The Story of Louis Pasteur, as Marie Pasteur"
+- date: "1939"
+  text: "Son of Frankenstein, as Elsa"
+- date: "1959"
+  text: "North by Northwest"
+- date: "1962-05-18"
+  text: "\"I Sing the Body Electric\" airs"
+- date: "1971"
+  text: "The Homecoming: A Christmas Story, as Mamie Baldwin"
+- date: "1998-06-04"
+  text: "Dies in New York City, aged 94"
 sources:
 - title: Josephine Hutchinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Josephine_Hutchinson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Josephine Hutchinson"
@@ -24,7 +51,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

@@ -3,18 +3,42 @@ roles:
 - actor
 born: '1952-10-07'
 born_place: "Birmingham, Alabama"
-bio: >-
-  Mary Badham played Sport Sharewood, one of two children who escape their quarrelling parents through a swimming
-  pool into a rural refuge kept by Aunt T, in "The Bewitchin' Pool" (1964), the last original series episode to
-  air; some of her lines were redubbed by June Foray. She received an Academy Award nomination at age ten for playing
-  Scout in To Kill a Mockingbird (1962).
 relevance: core
 ids:
   wikidata: Q267757
   imdb: nm0000825
+bio: >-
+  Mary Badham was Sport Sharewood, the girl who finds a kinder world at the bottom of the swimming pool, in
+  "The Bewitchin' Pool" (1964), by Earl Hamner Jr. It was the last episode of the original series to air,
+  and in the outdoor scenes her lines were recorded again by June Foray. Two years before, she had been
+  Scout Finch in To Kill a Mockingbird (1962), which brought her an Academy Award nomination for best
+  supporting actress. Born in Birmingham, Alabama, she was also in Dr. Kildare (1963), This Property Is
+  Condemned (1966), as Willie Starr, and Let's Kill Uncle (1966). After a long gap she came back in Our Very
+  Own (2005), and appears in the documentary Earl Hamner Storyteller (2015). She has spoken around the world
+  about To Kill a Mockingbird, and in 2022 joined the national tour of the stage play, as Mrs. Dubose.
+timeline:
+- date: "1952-10-07"
+  text: "Born in Birmingham, Alabama"
+- date: "1962"
+  text: "To Kill a Mockingbird, as Scout Finch"
+- date: "1963"
+  text: "Academy Award nomination for best supporting actress"
+- date: "1964-06-19"
+  text: "\"The Bewitchin' Pool\" airs"
+- date: "1966"
+  text: "This Property Is Condemned and Let's Kill Uncle"
+- date: "2005"
+  text: "Our Very Own, as Mrs. Nutbush"
+- date: "2012"
+  text: "At the White House for the 50th anniversary of To Kill a Mockingbird"
+- date: "2015"
+  text: "Earl Hamner Storyteller, a documentary"
+- date: "2022"
+  text: "Tours in the stage play of To Kill a Mockingbird, as Mrs. Dubose"
 sources:
 - title: Mary Badham - Wikipedia
   url: https://en.wikipedia.org/wiki/Mary_Badham
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Mary Badham"
@@ -22,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 - child-actor

@@ -3,15 +3,40 @@ born: '1908-08-12'
 died: '1980-01-23'
 roles:
 - actor
-bio: >-
-  Leonard Strong played the title role in "The Hitch-Hiker," the gaunt, patient figure who keeps appearing by the
-  roadside ahead of Inger Stevens's terrified driver. A character actor often cast in Asian roles in 1940s films,
-  he also appeared in Shane and many television series.
+born_place: "Salt Lake City, Utah"
+died_place: "Glendale, California"
 relevance: core
+bio: >-
+  Leonard Strong was the hitch-hiker, the shabby man who is always waiting a little farther down the road,
+  in "The Hitch-Hiker" (1960), Rod Serling's version of Lucille Fletcher's radio play, with Inger Stevens.
+  He says very little, and he is one of the most remembered faces of the first season. Born in Salt Lake
+  City, Utah, he was in films from 1942. Hollywood then gave many Asian parts to white actors, and Strong
+  made a specialty of them, in Little Tokyo, U.S.A. (1942), Jack London (1943), Anna and the King of Siam
+  (1946) and The King and I (1956). He was the homesteader Ernie Wright in Shane (1953). On television he
+  was on The Lone Ranger and Alfred Hitchcock Presents, and played the villain called the Claw on Get Smart.
+timeline:
+- date: "1908-08-12"
+  text: "Born in Salt Lake City, Utah"
+- date: "1942"
+  text: "Little Tokyo, U.S.A."
+- date: "1946"
+  text: "Anna and the King of Siam, as the interpreter"
+- date: "1953"
+  text: "Shane, as Ernie Wright"
+- date: "1956"
+  text: "The King and I, as the interpreter"
+- date: "1960-01-22"
+  text: "\"The Hitch-Hiker\" airs"
+- date: "1965"
+  text: "Get Smart, as the Claw"
+- date: "1980-01-23"
+  text: "Dies in Glendale, California, aged 71"
 sources:
 - title: Leonard Strong - Wikipedia
-  url: https://en.wikipedia.org/wiki/Leonard_Strong
+  url: https://en.wikipedia.org/wiki/Leonard_Strong_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

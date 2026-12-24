@@ -5,18 +5,40 @@ born: '1938-08-30'
 died: '1974-12-04'
 born_place: "Boston, Massachusetts"
 died_place: "Palm Beach, Florida"
-bio: >-
-  Lee Kinsolving played Scott, the alien biker who falls in love with a suburban girl (Shelley Fabares) and turns
-  against his comrades' plan to poison the town's water, in "Black Leather Jackets" (1964). He earned a Golden Globe
-  nomination for The Dark at the Top of the Stairs (1960) and appeared in The Explosive Generation before his early
-  death.
 relevance: core
 ids:
   wikidata: Q1699775
   imdb: nm0455924
+bio: >-
+  Lee Kinsolving was Scott, a young invader in motorcycle leathers who falls in love with an earthly girl,
+  in "Black Leather Jackets" (1964), by Earl Hamner Jr., with Shelley Fabares. Born Arthur Lee Kinsolving
+  Jr. in Boston, Massachusetts, the son of the rector of Trinity Church, he grew up in New York City when
+  his father took a church there, and began to act on Broadway. His best film part was Sammy Golden in The
+  Dark at the Top of the Stairs (1960), which brought him a Golden Globe nomination. He was also in All the
+  Young Men (1960) and The Explosive Generation (1961). On television he was on The Rifleman and Have Gun –
+  Will Travel, played twins on Gunsmoke, and was in "The Children of Spider County" (1964), on The Outer
+  Limits. He had left acting by 1966, and he died at 36.
+timeline:
+- date: "1938-08-30"
+  text: "Born in Boston, Massachusetts"
+- date: "1959"
+  text: "The Rifleman and Have Gun – Will Travel"
+- date: "1960"
+  text: "The Dark at the Top of the Stairs; Golden Globe nomination"
+- date: "1961"
+  text: "The Explosive Generation, as Dan Carlyle"
+- date: "1964"
+  text: "The Outer Limits, \"The Children of Spider County\""
+- date: "1964-01-31"
+  text: "\"Black Leather Jackets\" airs"
+- date: "1966"
+  text: "His last year as an actor"
+- date: "1974-12-04"
+  text: "Dies in Palm Beach, Florida, aged 36"
 sources:
 - title: Lee Kinsolving - Wikipedia
   url: https://en.wikipedia.org/wiki/Lee_Kinsolving
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Lee Kinsolving"
@@ -24,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

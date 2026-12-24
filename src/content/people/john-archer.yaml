@@ -5,22 +5,48 @@ born_place: "Osceola, Nebraska"
 died_place: "Redmond, Washington"
 roles:
 - actor
-bio: >-
-  John Archer played one of the state troopers who corral bus passengers in a diner in "Will the Real Martian Please
-  Stand Up?" (1961). He starred in Destination Moon and played opposite James Cagney in White Heat. His daughter
-  Anne Archer appeared in Serling-produced work as well, in an episode of The Sixth Sense.
 relevance: core
 ids:
   wikidata: Q3180926
   imdb: nm0001893
+bio: >-
+  John Archer was Bill Padgett, one of the state troopers who have to decide which stranger in a diner is
+  from another world, in Rod Serling's "Will the Real Martian Please Stand Up?" (1961). Born Ralph Bowman in
+  Osceola, Nebraska, he studied film at the University of Southern California, and won his new name, with a
+  contract at RKO, in the radio contest Gateway to Hollywood. For about a year from 1944 he was the Shadow
+  on the radio. He was often on Broadway in the 1940s. His films include Guadalcanal Diary (1943), White
+  Heat (1949), Destination Moon (1950), as Jim Barnes, Rock Around the Clock (1956) and Blue Hawaii (1961).
+  On television he was on Perry Mason, Bonanza and Lassie several times each. He was the father of the
+  actress Anne Archer.
+timeline:
+- date: "1915-05-08"
+  text: "Born in Osceola, Nebraska"
+- date: "1943"
+  text: "Guadalcanal Diary, as Lieutenant Thurmond"
+- date: "1944"
+  text: "The Shadow, on radio, for about a year"
+- date: "1949"
+  text: "White Heat, as Philip Evans"
+- date: "1950"
+  text: "Destination Moon, as Jim Barnes"
+- date: "1956"
+  text: "Rock Around the Clock"
+- date: "1961"
+  text: "Blue Hawaii"
+- date: "1961-05-26"
+  text: "\"Will the Real Martian Please Stand Up?\" airs"
+- date: "1999-12-03"
+  text: "Dies in Redmond, Washington, aged 84"
 sources:
 - title: John Archer (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Archer_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: John Archer (actor)"
   url: https://www.wikidata.org/wiki/Q3180926
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

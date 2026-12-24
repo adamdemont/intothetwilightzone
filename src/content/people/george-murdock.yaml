@@ -1,21 +1,48 @@
 name: George Murdock
 roles:
 - actor
+born_place: "Salina, Kansas"
+died_place: "Burbank, California"
 born: '1930-06-25'
 died: '2012-04-30'
-bio: >-
-  George Murdock appeared in "The Dummy" (1962), the story of a ventriloquist dominated by his dummy, and in "Escape
-  Route," a segment of the 1969 Night Gallery pilot film. A familiar character actor, he played Lieutenant Scanlon
-  on Barney Miller and the false God in Star Trek V.
 relevance: core
+bio: >-
+  George Murdock was the living Willie in the last scene of "The Dummy" (1962), when Rod Serling's
+  ventriloquist and his partner have changed places. He was in Serling's work again in the first Night
+  Gallery film (1969). Born George Sawaya Jr. in Salina, Kansas, the son of a Lebanese immigrant, he became
+  a master of men in authority. He was Lieutenant Scanlon on Barney Miller (1976 to 1982), the ship's doctor
+  on Battlestar Galactica, an admiral on Star Trek: The Next Generation, and judges on Knight Rider, Law &
+  Order and Judging Amy. In Star Trek V: The Final Frontier (1989) he was the being who claims to be God. On
+  stage he was Judge Julius Hoffman in The Chicago Conspiracy Trial, and Big Daddy in Cat on a Hot Tin Roof.
+timeline:
+- date: "1930-06-25"
+  text: "Born in Salina, Kansas"
+- date: "1962-05-04"
+  text: "\"The Dummy\" airs"
+- date: "1969-11-08"
+  text: "Night Gallery, the first film"
+- date: "1976"
+  text: "Barney Miller, as Lieutenant Scanlon"
+- date: "1978"
+  text: "Battlestar Galactica, as the doctor"
+- date: "1988"
+  text: "Cat on a Hot Tin Roof, on stage in Arizona, as Big Daddy"
+- date: "1989"
+  text: "Star Trek V: The Final Frontier"
+- date: "1990"
+  text: "Star Trek: The Next Generation, as Admiral Hanson"
+- date: "2012-04-30"
+  text: "Dies in Burbank, California, aged 81"
 sources:
 - title: George Murdock - Wikipedia
-  url: https://en.wikipedia.org/wiki/George_Murdock
+  url: https://en.wikipedia.org/wiki/George_Murdock_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

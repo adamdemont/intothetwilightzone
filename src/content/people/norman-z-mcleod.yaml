@@ -5,17 +5,44 @@ born: '1898-09-20'
 died: '1964-01-27'
 born_place: "Grayling, Michigan"
 died_place: "Hollywood, California"
-bio: >-
-  Norman Z. McLeod directed "Once Upon a Time" (1961), the silent-comedy-style episode starring Buster Keaton as
-  a janitor who time-travels from 1890 to 1962. One of Hollywood's leading comedy directors, he made the Marx Brothers'
-  Monkey Business and Horse Feathers, Topper, and The Secret Life of Walter Mitty.
 relevance: core
 ids:
   wikidata: Q1971705
   imdb: nm0572851
+bio: >-
+  Norman Z. McLeod directed "Once Upon a Time" (1961), Richard Matheson's comedy with Buster Keaton as a
+  janitor who puts on a time helmet in 1890 and finds himself in 1962, with the scenes in 1890 played as a
+  silent film. It was near the end of a career spent with the great comedians. Born in Grayling, Michigan,
+  he went to the University of Washington, and flew fighter planes in France in the First World War. He
+  directed the Marx Brothers in Monkey Business (1931) and Horse Feathers (1932), W. C. Fields in It's a
+  Gift (1934), Cary Grant in the ghost comedy Topper (1937), and Danny Kaye in The Secret Life of Walter
+  Mitty (1947). For Bob Hope he made Road to Rio (1947), The Paleface (1948), My Favorite Spy (1951) and
+  Alias Jesse James (1959), his last film.
+timeline:
+- date: "1898-09-20"
+  text: "Born in Grayling, Michigan"
+- date: "1928"
+  text: "Taking a Chance, the first film he directed"
+- date: "1931"
+  text: "Monkey Business, with the Marx Brothers"
+- date: "1934"
+  text: "It's a Gift, with W. C. Fields"
+- date: "1937"
+  text: "Topper"
+- date: "1947"
+  text: "The Secret Life of Walter Mitty and Road to Rio"
+- date: "1948"
+  text: "The Paleface"
+- date: "1959"
+  text: "Alias Jesse James, his last film"
+- date: "1961-12-15"
+  text: "\"Once Upon a Time\" airs"
+- date: "1964-01-27"
+  text: "Dies in Los Angeles, California, aged 65"
 sources:
 - title: Norman Z. McLeod - Wikipedia
   url: https://en.wikipedia.org/wiki/Norman_Z._McLeod
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Norman Z. McLeod"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1964-01-26 to 1964-01-27: Wikidata and the Wikipedia article (revision 1372498463) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

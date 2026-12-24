@@ -1,19 +1,49 @@
 name: Elizabeth Allen
 roles:
 - actor
+born_place: "Jersey City, New Jersey"
+died_place: "Fishkill, New York"
 born: '1929-01-25'
 died: '2006-09-19'
-bio: >-
-  Elizabeth Allen played the cool saleswoman on the department store's nonexistent ninth floor in "The After Hours"
-  (1960), the episode in which a shopper (Anne Francis) learns she is a mannequin. She appeared with John Wayne
-  in Donovan's Reef (1963) and earned Tony nominations on Broadway for The Gay Life and Do I Hear a Waltz?
 relevance: core
+bio: >-
+  Elizabeth Allen was the saleswoman on the ninth floor, who knows her customer's name and a good deal more,
+  in Rod Serling's "The After Hours" (1960), with Anne Francis. Born Elizabeth Gillease in Jersey City, New
+  Jersey, she was a fashion model with the Ford agency, and then the "Away We Go!" girl on The Jackie
+  Gleason Show. She was a Broadway star too, with Tony nominations for The Gay Life (1962) and Do I Hear a
+  Waltz? (1965), in which she had the leading part. John Ford directed her in Donovan's Reef (1963),
+  opposite John Wayne, and Cheyenne Autumn (1964). On television she was in "The Hungry Glass" on Thriller,
+  was three different women on The Fugitive, and was a regular on Bracken's World, The Paul Lynde Show and
+  C.P.O. Sharkey. In 1983 she took over as Dorothy Brock in 42nd Street.
+timeline:
+- date: "1929-01-25"
+  text: "Born in Jersey City, New Jersey"
+- date: "1956"
+  text: "The Jackie Gleason Show"
+- date: "1957"
+  text: "Romanoff and Juliet, on Broadway, as Juliet"
+- date: "1960-06-10"
+  text: "\"The After Hours\" airs"
+- date: "1962"
+  text: "Tony nomination, for The Gay Life"
+- date: "1963"
+  text: "Donovan's Reef, with John Wayne"
+- date: "1965"
+  text: "Do I Hear a Waltz?, on Broadway; Tony nomination"
+- date: "1976"
+  text: "C.P.O. Sharkey"
+- date: "1983"
+  text: "42nd Street, on Broadway, as Dorothy Brock"
+- date: "2006-09-19"
+  text: "Dies in Fishkill, New York, aged 77"
 sources:
 - title: Elizabeth Allen - Wikipedia
-  url: https://en.wikipedia.org/wiki/Elizabeth_Allen
+  url: https://en.wikipedia.org/wiki/Elizabeth_Allen_(actress)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -5,27 +5,50 @@ born: '1933-03-22'
 died: '2013-05-15'
 born_place: "St. Louis, Missouri"
 died_place: "Topanga, California"
-bio: >-
-  Linden Chiles was a character actor from St. Louis who worked steadily in American television from 1960
-  until 2013. He appeared in the original series episode "Four O'Clock" and had recurring roles on East
-  Side/West Side, Convoy, Banacek and James at 15. His films include Texas Across the River, Forbidden World
-  and Fly Away Home.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Linden_Chiles
 relevance: core
 ids:
   wikidata: Q2656125
   imdb: nm0157607
+bio: >-
+  Linden Chiles was Hall, the FBI agent who comes to see a man with a very strange plan for the evil people
+  of the world, in Rod Serling's "Four O'Clock" (1962), with Theodore Bikel. Born in St. Louis, Missouri,
+  and raised in Barrington, Illinois, he took a degree in journalism at Northwestern University and served
+  in the Army. He was one of the steady working actors of American television for fifty years. He was a
+  regular on East Side/West Side, Convoy, Banacek and James at 15, and a guest on Perry Mason four times,
+  The Time Tunnel, Mannix and The Incredible Hulk. His films include Sanctuary (1961), Texas Across the
+  River (1966), Eye of the Cat (1969), Forbidden World (1982) and Fly Away Home (1996).
+timeline:
+- date: "1933-03-22"
+  text: "Born in St. Louis, Missouri"
+- date: "1961"
+  text: "Sanctuary, as Randy"
+- date: "1962-04-06"
+  text: "\"Four O'Clock\" airs"
+- date: "1965"
+  text: "A Rage to Live, as Brock Caldwell"
+- date: "1966"
+  text: "Texas Across the River, as Yellow Knife"
+- date: "1969"
+  text: "Eye of the Cat"
+- date: "1982"
+  text: "Forbidden World, as Dr. Hauser"
+- date: "1996"
+  text: "Fly Away Home"
+- date: "2013-05-15"
+  text: "Dies in Topanga, California, aged 80"
 sources:
-- title: Linden Chiles - Wikipedia
+- title: "Linden Chiles - Wikipedia"
   url: https://en.wikipedia.org/wiki/Linden_Chiles
-  note: Lists The Twilight Zone among his guest roles; the episode title comes from the site's Four O'Clock record.
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Linden Chiles"
   url: https://www.wikidata.org/wiki/Q2656125
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 tags:

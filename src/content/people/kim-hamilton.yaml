@@ -5,17 +5,43 @@ born: '1932-09-12'
 died: '2013-09-16'
 born_place: "Los Angeles, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Kim Hamilton played Frances Temple, the girlfriend of washed-up boxer Bolie Jackson, in Rod Serling's "The Big
-  Tall Wish" (1960), one of the first network dramas with a predominantly Black cast. She also played Helen Robinson,
-  the wife of the accused Tom Robinson, in To Kill a Mockingbird (1962).
 relevance: core
 ids:
   wikidata: Q15220541
   imdb: nm0358001
+bio: >-
+  Kim Hamilton was Frances Temple, whose young son makes the biggest, tallest wish he can for the boxer next
+  door, in Rod Serling's "The Big Tall Wish" (1960). An episode led by Black actors was a rare thing on
+  American television that year, and the series won a Unity Award in 1961 for its contribution to better
+  race relations. Born Dorothy Mae Aiken in Los Angeles, California, she answered a newspaper advertisement
+  for acting classes, and began on Amos 'n' Andy. Her films include Odds Against Tomorrow (1959), as Ruth
+  Ingram, The Leech Woman (1960) and To Kill a Mockingbird (1962), as Helen Robinson, the wife of the
+  accused man, a part without a credit. She was one of the first Black actors on Days of Our Lives, and was
+  in Leave It to Beaver, My Three Sons and Star Trek: The Next Generation. Her last part on television was
+  on Private Practice, in 2008.
+timeline:
+- date: "1932-09-12"
+  text: "Born in Los Angeles, California"
+- date: "1955"
+  text: "Amos 'n' Andy, as Charmaine"
+- date: "1959"
+  text: "Odds Against Tomorrow, as Ruth Ingram"
+- date: "1960-04-08"
+  text: "\"The Big Tall Wish\" airs"
+- date: "1962"
+  text: "To Kill a Mockingbird, as Helen Robinson"
+- date: "1968"
+  text: "Days of Our Lives"
+- date: "1990"
+  text: "Star Trek: The Next Generation, \"Final Mission\""
+- date: "2008"
+  text: "Private Practice, her last television part"
+- date: "2013-09-16"
+  text: "Dies in Los Angeles, California, aged 81"
 sources:
 - title: Kim Hamilton - Wikipedia
   url: https://en.wikipedia.org/wiki/Kim_Hamilton
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Kim Hamilton"
@@ -23,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1932-05-18 to 1932-09-12: Wikidata and the Wikipedia article (revision 1368405320) agree. Corrects died from 2013-06-16 to 2013-09-16: Wikidata and the Wikipedia article (revision 1368405320) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

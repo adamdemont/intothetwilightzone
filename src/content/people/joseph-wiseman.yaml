@@ -5,23 +5,49 @@ born_place: "Montreal, Canada"
 died_place: "Manhattan, New York"
 roles:
 - actor
-bio: >-
-  Joseph Wiseman played Paul Radin, the bitter man who builds a bomb shelter beneath a bank to take revenge on three
-  people from his past, in "One More Pallbearer" (1962), and later appeared in the Night Gallery segment "Room with
-  a View" (1970). He was the first James Bond villain, playing the title role in Dr. No, and was a distinguished
-  stage actor.
 relevance: core
 ids:
   wikidata: Q448271
   imdb: nm0936476
+bio: >-
+  Joseph Wiseman was Paul Radin, the rich man who builds a shelter under his skyscraper and stages the end
+  of the world to win three apologies, in Rod Serling's "One More Pallbearer" (1962). In the same year he
+  was the first villain of the James Bond films, as Dr. No. He was also on Night Gallery, in "Room with a
+  View" (1970), as a bedridden man planning a revenge, with a young Diane Keaton in the cast. Born in
+  Montreal, Canada, and raised in Queens, New York, he began in summer theater at 16 and was on Broadway
+  from 1938, in Abe Lincoln in Illinois. In 1968 he had the title role there in In the Matter of J. Robert
+  Oppenheimer. His films include Detective Story (1951), Viva Zapata! (1952) and The Apprenticeship of Duddy
+  Kravitz (1974). On television he was Manny Weisbord on Crime Story. His last Broadway play was Judgment at
+  Nuremberg, in 2001.
+timeline:
+- date: "1918-05-15"
+  text: "Born in Montreal, Canada"
+- date: "1938"
+  text: "Abe Lincoln in Illinois, his first Broadway play"
+- date: "1951"
+  text: "Detective Story, as Charley Gennini"
+- date: "1962"
+  text: "Dr. No, in the title role"
+- date: "1962-01-12"
+  text: "\"One More Pallbearer\" airs"
+- date: "1968"
+  text: "In the Matter of J. Robert Oppenheimer, on Broadway"
+- date: "1970-12-23"
+  text: "Night Gallery, \"Room with a View\""
+- date: "2001"
+  text: "Judgment at Nuremberg, his last Broadway play"
+- date: "2009-10-19"
+  text: "Dies in New York City, aged 91"
 sources:
 - title: Joseph Wiseman - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Wiseman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Joseph Wiseman"
   url: https://www.wikidata.org/wiki/Q448271
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

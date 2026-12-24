@@ -5,23 +5,49 @@ born_place: "Caldwell, Kansas"
 died_place: "Middletown, Connecticut"
 roles:
 - actor
-bio: >-
-  Max Showalter, credited as Casey Adams, played Pat Riley, one of the frightened adults of Peaksville trying to
-  keep the all-powerful Anthony Fremont happy in "It's a Good Life." His films include Niagara with Marilyn Monroe,
-  Bus Stop and, decades later, Sixteen Candles, as Molly Ringwald's grandfather. He was also a composer and Broadway
-  performer.
 relevance: core
 ids:
   wikidata: Q6795239
   imdb: nm0795289
+bio: >-
+  Max Showalter, then billed as Casey Adams, was Pat Riley, one of the frightened neighbors who have to
+  smile at a boy who can wish them away, in Rod Serling's "It's a Good Life" (1961). Born in Caldwell,
+  Kansas, where his mother played the piano for silent films, he went from the Pasadena Playhouse to
+  Broadway, and toured for two years in Irving Berlin's This Is the Army. Darryl F. Zanuck of 20th Century
+  Fox gave him the name Casey Adams. His films include With a Song in My Heart (1952), Niagara (1953), Bus
+  Stop (1956), The Music Man (1962), 10 (1979) and Sixteen Candles (1984). He was the first Ward Cleaver, in
+  the pilot of Leave It to Beaver. On stage he was Horace Vandergelder in Hello, Dolly! more than 3,000
+  times, with stars such as Carol Channing, Betty Grable and Ethel Merman. He was a composer too, and wrote
+  a musical, Go for Your Gun (1963).
+timeline:
+- date: "1917-06-02"
+  text: "Born in Caldwell, Kansas"
+- date: "1949"
+  text: "Always Leave Them Laughing, his first film"
+- date: "1953"
+  text: "Niagara"
+- date: "1956"
+  text: "Bus Stop"
+- date: "1961-11-03"
+  text: "\"It's a Good Life\" airs"
+- date: "1963"
+  text: "Go for Your Gun, a musical he wrote, opens in Manchester, England"
+- date: "1979"
+  text: "10"
+- date: "1984"
+  text: "Sixteen Candles, his last film"
+- date: "2000-07-30"
+  text: "Dies in Middletown, Connecticut, aged 83"
 sources:
 - title: Max Showalter - Wikipedia
   url: https://en.wikipedia.org/wiki/Max_Showalter
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Max Showalter"
   url: https://www.wikidata.org/wiki/Q6795239
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

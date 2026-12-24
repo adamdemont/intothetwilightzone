@@ -6,19 +6,43 @@ died_place: "Malibu, California"
 roles:
 - director
 - actor
-bio: >-
-  Joseph Sargent began as an actor and played a small part in the original-series episode "Twenty-Two." As a director
-  he made The Man (1972), from Rod Serling's screenplay of Irving Wallace's novel about the first Black president
-  of the United States. His best-known features are Colossus: The Forbin Project and The Taking of Pelham One Two
-  Three. He won several Emmy Awards for directing television films, among them Love Is Never Silent and Miss Evers'
-  Boys.
 relevance: core
 ids:
   wikidata: Q1707954
   imdb: nm0765121
+bio: >-
+  Joseph Sargent had a small part in "Twenty-Two" (1961), as an airport ticket clerk, a few years before he
+  became one of television's finest directors. He then directed Rod Serling's screenplay The Man (1972),
+  with James Earl Jones as the first Black president of the United States. Born Giuseppe Sorgente in Jersey
+  City, New Jersey, the son of Italian parents, he fought in the Battle of the Bulge in the Second World War
+  and began as an actor, with a part as a soldier in From Here to Eternity (1953). He directed episodes of
+  Lassie, The Man from U.N.C.L.E. and Star Trek, and the films Colossus: The Forbin Project (1970), The
+  Taking of Pelham One Two Three (1974) and MacArthur (1977). He won Emmy Awards for The Marcus-Nelson
+  Murders (1973), which led to Kojak, and for later television films such as Caroline? and Miss Rose White.
+  He taught at the American Film Institute.
+timeline:
+- date: "1925-07-22"
+  text: "Born in Jersey City, New Jersey"
+- date: "1953"
+  text: "From Here to Eternity, as a soldier"
+- date: "1961-02-10"
+  text: "\"Twenty-Two\" airs"
+- date: "1970"
+  text: "Colossus: The Forbin Project"
+- date: "1972"
+  text: "The Man, from Rod Serling's screenplay"
+- date: "1973"
+  text: "The Marcus-Nelson Murders; Emmy Award"
+- date: "1974"
+  text: "The Taking of Pelham One Two Three"
+- date: "1992"
+  text: "Emmy Award, for Miss Rose White"
+- date: "2014-12-22"
+  text: "Dies in Malibu, California, aged 89"
 sources:
 - title: Joseph Sargent - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Sargent
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Man (1972 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Man_(1972_film)
 - title: "Wikidata: Joseph Sargent"
@@ -26,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors
 - people/actors

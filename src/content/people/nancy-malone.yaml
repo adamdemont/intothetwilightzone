@@ -7,18 +7,42 @@ born: '1935-03-19'
 died: '2014-05-08'
 born_place: "Queens Village, New York"
 died_place: "Duarte, California"
-bio: >-
-  Nancy Malone played Millie Frazier, half of a hungover couple who wake in a deserted town where everything is
-  a prop, in "Stopover in a Quiet Town" (1964). She was a regular on Naked City and The Long, Hot Summer, then became
-  one of the first women to work as a television executive and director, producing and directing television films
-  and series.
 relevance: core
 ids:
   wikidata: Q6962834
   imdb: nm0540487
+bio: >-
+  Nancy Malone was Millie Frazier, who wakes after a party in a house where nothing is real, in "Stopover in
+  a Quiet Town" (1964), by Earl Hamner Jr., with Barry Nelson. Born Ann Maloney in Queens Village, New York,
+  she was a child model, and at 11 was on the cover of Life magazine's tenth anniversary issue. Her first
+  Broadway play was Time Out for Ginger. On television she was Libby on Naked City (1960 to 1963) and Clara
+  Varner on The Long, Hot Summer. Then she moved behind the camera. In 1976 she became the first woman to be
+  a vice president of television at 20th Century Fox. She directed episodes of Sisters, The Trials of Rosie
+  O'Neill, Melrose Place and Diagnosis: Murder, with Emmy nominations for the first two, and won an Emmy in
+  1993 for producing Bob Hope: The First 90 Years.
+timeline:
+- date: "1935-03-19"
+  text: "Born in Queens Village, New York"
+- date: "1946-11-25"
+  text: "On the cover of Life's tenth anniversary issue"
+- date: "1960"
+  text: "Naked City, as Libby"
+- date: "1964-04-24"
+  text: "\"Stopover in a Quiet Town\" airs"
+- date: "1976"
+  text: "First woman to be vice president of television at 20th Century Fox"
+- date: "1977"
+  text: "Crystal Award, from Women in Film"
+- date: "1991"
+  text: "Emmy nomination, for directing Sisters"
+- date: "1993"
+  text: "Emmy Award, for Bob Hope: The First 90 Years"
+- date: "2014-05-08"
+  text: "Dies in Duarte, California, aged 79"
 sources:
 - title: Nancy Malone - Wikipedia
   url: https://en.wikipedia.org/wiki/Nancy_Malone
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Nancy Malone"
@@ -26,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:
