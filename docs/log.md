@@ -8,6 +8,8 @@ What visitors gained is in [releases.md](releases.md).
 | Date | Decision | Why |
 |---|---|---|
 | 2026-12-24 | Adam accepted all six recommendations, on condition that no unnecessary expense follows. GitHub Actions is fine; he has set a budget. | Working freely; Dec 4 and Dec 11 workbook presets approved; order of work; people tiers; three forums (mockup first); outreach waits for the exit checks. |
+| 2026-12-24 | Six expert rounds added to the plan (R1 to R6): coverage first, then interaction and clarity. | Adam asked whether the plan covers the whole franchise and all it influenced. The categories do; no step looked for what is missing altogether. |
+| 2026-12-24 | Left undecided: the single Community page, and saying on "How we source" that an AI tool helps. Neither is built. | Adam skipped both cards. They are not to be asked again unless he raises them. |
 | 2026-12-24 | December 4 and December 11 workbook presets applied. All but eight rows were "keep as it is". Each of the eight was read against a source first: Morgan, Laird, Andrews, Becker, Cole, Carradine and the Time Element actress changed; Kathleen Kennedy's segment was confirmed. | Adam accepted every preset. |
 | 2026-12-24 | The corrections log lists only changes whose old wording is known. | An entry that can't say what was wrong helps nobody and could mislead. |
 | 2026-12-24 | The charter, plan and log are the starting point for every new thread. | Adam ran the project-plan process; the expectations were spread over 25 decisions, 45 plans and chat. |
@@ -40,8 +42,8 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 | 2 | Setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | **Before outreach** |
 | 3 | A postal address (PO box) and phone for the DMCA agent, never his home | **Before outreach** |
 | 4 | Add `VOTE_ALERT_EMAIL` in Cloudflare (row CF-12) | Nothing; alerts go to his admin address until then |
-| 6 | Whether "How we source" says that an AI tool helps research and write the records (recommended: yes) | Nothing; asked on a card 2026-12-24 |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
+| 6 | Turn off Web Analytics: [Cloudflare dashboard](https://dash.cloudflare.com/?to=/:account/web-analytics), **Manage site** beside intothetwilightzone.com, **Disable** (1 minute, free) | Nothing. Cloudflare adds a visitor-counting script by default, and our privacy notice says there is none. Our policy blocks it from 2026-12-24; this stops it at the source |
 
 ## Finished by Adam (never ask again)
 

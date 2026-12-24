@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — The security policy now blocks
+
+Visitors can now:
+- Browse with the list of allowed places enforced: a script slipped into a page no longer runs. Search, the map, the players,
+  signing in and voting work as before.
+- Rely on the privacy notice's "no analytics". Cloudflare had been adding its own visitor-counting script to every live page by
+  default; the first check of the live site found it, and the policy now blocks it.
+
+Known not to work yet:
+- Cloudflare still tries to add that script, which shows as a blocked line in a browser's developer console, until it is
+  turned off in Cloudflare's dashboard (docs/log.md, task 6).
+
 ## 2026-12-24 — How we source, and a public corrections log
 
 Visitors can now:

@@ -1,0 +1,30 @@
+name: Live site under its security policy
+
+# Opens a dozen pages of the live site and checks the security headers (scripts/check-live.cjs). Runs on demand, and on
+# a pull request that changes the policy, to show how the live site stands before the change. No schedule: each run asks
+# the live database for a handful of reads.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/live-check.yml
+      - scripts/check-live.cjs
+      - integrations/security-policy.mjs
+      - public/_headers
+
+permissions:
+  contents: read
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm i --no-save --no-package-lock --prefix /tmp/pw playwright@1.63.0 && /tmp/pw/node_modules/.bin/playwright install --with-deps chromium
+      - run: node scripts/check-live.cjs
+        env:
+          NODE_PATH: /tmp/pw/node_modules
