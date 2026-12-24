@@ -39,7 +39,7 @@ const slug = (g: string) => `${id}-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')
 {entries.length > 0 && (
 <div class="explorer" id={id}>
   {entries.length > 3 && (
-    <form class="lib-filters" data-pagefind-ignore onsubmit="return false" aria-label={`Filter ${noun}`}>
+    <form class="lib-filters" data-pagefind-ignore data-no-submit aria-label={`Filter ${noun}`}>
       {groups.length > 1 && <label>{groupLabel} <select data-f="group"><option value="">All</option>{groups.map((g) => <option value={g}>{g}</option>)}</select></label>}
       {people.length > 0 && <label>Person <select data-f="person"><option value="">Anyone</option>{people.map((p) => <option value={p}>{p}</option>)}</select></label>}
       {kinds.length > 0 && <label>Type <select data-f="kind"><option value="">Any</option>{kinds.map((k) => <option value={k}>{CONNECTION_LABELS[k] ?? k}</option>)}</select></label>}

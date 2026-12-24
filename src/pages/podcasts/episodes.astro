@@ -34,7 +34,7 @@ const n = (x: number) => x.toLocaleString('en-US');
     {gone.length > 0 && <p class="small">Feeds no longer available, kept with the episodes they listed: {gone.map((p, i) => <>{i > 0 && ', '}<a href={p.href}>{p.title}</a></>)}.</p>}
   </aside>
 
-  <form class="lib-filters" id="pe-form" data-pagefind-ignore onsubmit="return false" hidden>
+  <form class="lib-filters" id="pe-form" data-pagefind-ignore data-no-submit hidden>
     <label>Search <input id="pe-q" type="search" placeholder="Episode title or story" /></label>
     <label>Podcast <select id="pe-p"><option value="">All podcasts</option>{podcasts.map((p) => <option value={p.id}>{p.title}</option>)}</select></label>
     <label>Series <select id="pe-s"><option value="">Any series</option>{shows.map((g) => <option value={g.s}>{g.name}</option>)}<option value="none">Not matched to an episode</option></select></label>

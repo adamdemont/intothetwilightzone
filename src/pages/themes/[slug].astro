@@ -41,7 +41,7 @@ const sec = [eps.length && ['episodes', 'Twilight Zone'], segs.length && ['night
   <p class="small muted">{THEME_NOTE} <a href="/themes/">How themes are assigned</a>.</p>
   {sec.length > 1 && <nav class="page-tabs" aria-label="On this page" data-pagefind-ignore><ul>{sec.map(([id, l]) => <li><a href={`#${id}`}>{l}</a></li>)}</ul></nav>}
   {total > 8 && (
-    <form class="lib-filters" id="tf" data-pagefind-ignore onsubmit="return false" aria-label={`Filter everything under ${t.label}`}>
+    <form class="lib-filters" id="tf" data-pagefind-ignore data-no-submit aria-label={`Filter everything under ${t.label}`}>
       <label class="lt-q">Search <input data-f="q" type="search" placeholder="Title or episode" /></label>
       {bySeries.length > 1 && <label>Series <select data-f="series"><option value="">All</option>{bySeries.map(([s]) => <option value={s}>{s} series</option>)}</select></label>}
       <span class="small muted" id="tf-count" role="status"></span>
