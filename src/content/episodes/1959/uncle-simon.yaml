@@ -31,6 +31,11 @@ themes:
 - greed
 - inheritance
 - robots
+trivia:
+- text: "The robot is Robby, from Forbidden Planet (1956). He is also in \"The Brain Center at Whipple's\"."
+  sources:
+  - title: "Uncle Simon (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Uncle_Simon"
 ids:
   wikidata: Q3914844
   imdb: tt0734687

@@ -27,6 +27,17 @@ themes:
 - megalomania
 - power
 - space exploration
+trivia:
+- text: "The last scene joins two pieces of film: two actors, and views of Death Valley left over from \"I Shot an Arrow into the Air\"."
+  about: making
+  sources:
+  - title: "Buck Houghton, interviewed by Marc Scott Zicree, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Little_People_(The_Twilight_Zone)"
+- text: "The giants' uniforms and the astronauts' pistols come from MGM's Forbidden Planet (1956)."
+  about: making
+  sources:
+  - title: "The Little People (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Little_People_(The_Twilight_Zone)"
 ids:
   wikidata: Q7747688
   imdb: tt0734655

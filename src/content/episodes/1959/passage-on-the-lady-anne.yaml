@@ -41,6 +41,17 @@ themes:
 - aging
 - love
 - marriage
+trivia:
+- text: "Charles Beaumont adapted his own story, \"Song for a Lady\"."
+  about: making
+  sources:
+  - title: "Passage on the Lady Anne (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Passage_on_the_Lady_Anne"
+- text: "It was the last episode Beaumont wrote himself. He was seriously ill, and friends wrote the later scripts that carry his name."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Passage_on_the_Lady_Anne"
 ids:
   wikidata: Q2796279
   imdb: tt0734610

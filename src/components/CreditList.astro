@@ -1,0 +1,33 @@
+---
+// A list of pictures with their full credits, and the filter for one record's pictures (?for=people/rod-serling).
+import { licenseHref, recordHref as recHref, type SiteImage } from '../lib/images';
+import { mediaLibrary } from '../lib/catalog';
+const { list } = Astro.props as { list: SiteImage[] };
+// Record titles for the "Shown on" links, from the Media Library entry each picture became.
+const titleOf = new Map((await mediaLibrary()).flatMap((it) => it.on.map((o) => [o.key, o.title] as const)));
+---
+<ul class="credit-list">
+  {list.map((i) => (
+    <li id={i.id} data-records={`|${i.records.join('|')}|`}>
+      <img src={i.small} width="96" height={Math.round(96 * i.height / i.width)} alt="" loading="lazy" decoding="async" />
+      <div>
+        <p class="credit-title">{i.title}{i.date && !i.title.includes(i.date) ? `, ${i.date}` : ''}</p>
+        <p class="small">
+          By {i.creator}.{i.creator_note && <> {i.creator_note}</>} <a href={licenseHref(i)}>{i.license}</a>{i.license_reason && <>: {i.license_reason}</>}.
+          {' '}Source: <a href={i.source_url}>{i.source_name}</a>{i.original_source && <> (originally {i.original_source})</>}.
+        </p>
+        <p class="small muted">Shown on: {i.records.map((k, n) => <>{n > 0 && ', '}<a href={recHref(k)}>{titleOf.get(k) ?? k.split('/').pop()!.replace(/-/g, ' ')}</a></>)}</p>
+      </div>
+    </li>
+  ))}
+</ul>
+<style>
+  .credit-list { list-style: none; padding: 0; margin: 0 0 var(--space-6); display: grid; gap: var(--space-4); }
+  .credit-list li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-4); align-items: start; padding-bottom: var(--space-4); border-bottom: 1px solid var(--line); scroll-margin-top: var(--space-4);
+    /* The browser lays out only the ones near the screen (about a second less work on a phone). */
+    content-visibility: auto; contain-intrinsic-size: auto 140px; }
+  .credit-list img { width: 96px; height: auto; border-radius: var(--radius-sm, 4px); border: 1px solid var(--line); }
+  .credit-list p { margin: 0 0 4px; }
+  .credit-title { font-weight: 500; color: var(--text); }
+  .credit-list li:target { outline: 2px solid var(--brass); outline-offset: 6px; border-radius: 4px; }
+</style>

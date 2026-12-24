@@ -1,0 +1,50 @@
+---
+// Every picture on the site with its full credit (credit where credit is due, CLAUDE.md). Pictures of people are on a page
+// for each letter ([letter].astro): one page for all of them was over a megabyte.
+import Base from '../../../layouts/Base.astro';
+import CreditList from '../../../components/CreditList.astro';
+import { allImages, creditLetter, creditLetters, imagesOfLetter } from '../../../lib/images';
+import { sortKey } from '../../../lib/taxonomy.mjs';
+const all = allImages();
+const imgs = all.filter((i) => !creditLetter(i.id)).sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
+const ROLE: Record<string, string> = { portrait: 'Portraits', publicity: 'Publicity photographs', place: 'Places', organization: 'Organizations', event: 'Events' };
+const groups = Object.entries(ROLE).map(([r, label]) => [label, imgs.filter((i) => i.role === r)] as const).filter(([, l]) => l.length);
+---
+<Base title="Image credits" description="Every picture on IntoTheTwilightZone.com with its photographer or maker, its public-domain or Creative Commons license, and the page it came from.">
+  <header class="verb-head">
+    <p class="breadcrumb" data-pagefind-ignore><a href="/about/">About</a></p>
+    <p class="kicker">{all.length.toLocaleString('en-US')} pictures</p>
+    <h1>Image credits</h1>
+    <p class="lead">Every picture on this site is in the public domain or under a Creative Commons license, as the page it came from states. Each is credited here in full.</p>
+    <p class="small muted">
+      We host only pictures that anyone may reuse: publicity photographs the studios released without a copyright
+      notice, government and library photographs, and photographs their makers shared under Creative Commons.
+      Frames from the episodes, logos, title designs, posters and covers are never copied here; where they matter,
+      the record links to them. Pictures are resized for the web and otherwise unchanged. If you hold the rights to
+      a picture and believe it is credited wrongly, please <a href="/contribute/#rights">tell us</a> and we will
+      correct or remove it.
+    </p>
+  </header>
+  <section>
+    <h2>People, by first name</h2>
+    <ul class="az-list">{creditLetters().map((l) => <li><a href={`/credits/images/${l}/`}>{l.toUpperCase()}</a> <span class="count-pill">{imagesOfLetter(l).length}</span></li>)}</ul>
+  </section>
+  {groups.map(([label, list]) => (
+    <section>
+      <h2>{label} <span class="count-pill">{list.length}</span></h2>
+      <CreditList list={list} />
+    </section>
+  ))}
+  <script is:inline>
+    // Older links to a person's picture (#people-rod-serling, ?for=people/rod-serling) go on to that letter's page.
+    (() => {
+      const k = new URLSearchParams(location.search).get('for') || '';
+      const l = (/^#people-([a-z])/.exec(location.hash) || /^people\/([a-z])/.exec(k) || [])[1];
+      if (l) location.replace(`/credits/images/${l}/${location.search}${location.hash}`);
+    })();
+  </script>
+</Base>
+<style>
+  .az-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+  .az-list a { display: inline-block; min-width: 28px; padding: 6px 4px; font-weight: 600; }
+</style>

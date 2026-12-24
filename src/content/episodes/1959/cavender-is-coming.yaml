@@ -57,6 +57,17 @@ themes:
 - comedy
 - friendship
 - happiness
+trivia:
+- text: "It was made as a trial for a comedy series about Cavender the angel. The series never happened."
+  about: making
+  sources:
+  - title: "Cavender Is Coming (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Cavender_Is_Coming"
+- text: "It is the only episode first broadcast with a laugh track. Later broadcasts and every home release leave it out."
+  about: making
+  sources:
+  - title: "Cavender Is Coming (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Cavender_Is_Coming"
 ids:
   wikidata: Q2685948
   imdb: tt0734559

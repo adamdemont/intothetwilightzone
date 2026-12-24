@@ -34,6 +34,16 @@ themes:
 - identity
 - parallel worlds
 - space
+trivia:
+- text: "Critics have been cool. The A.V. Club gave it a C+ in 2013."
+  about: reception
+  sources:
+  - title: "Zack Handlen, The A.V. Club (2013), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Parallel"
+- text: "It is an early story of a parallel world on television, some years before the \"Mirror, Mirror\" episode of Star Trek."
+  sources:
+  - title: "The Parallel (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Parallel"
 ids:
   wikidata: Q2616289
   imdb: tt0734670
