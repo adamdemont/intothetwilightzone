@@ -5,18 +5,41 @@ born: '1919-02-12'
 died: '1986-10-25'
 born_place: "Plainfield, Indiana"
 died_place: "Woodland Hills, California"
-bio: >-
-  Forrest Tucker starred as the quack frontier medicine seller in "Dr. Stringfellow's Rejuvenator" (1971), a Night
-  Gallery segment written by Rod Serling about a con man pressed to cure a dying child. He played Sergeant O'Rourke
-  on F Troop and appeared in Sands of Iwo Jima and Auntie Mame, and starred on Broadway and on tour in The Music
-  Man.
 relevance: related
 ids:
   wikidata: Q937247
   imdb: nm0875861
+bio: >-
+  Forrest Tucker played Dr. Ernest Stringfellow in Rod Serling's "Dr. Stringfellow's Rejuvenator" (1971) on
+  Night Gallery, a frontier quack who is pressed to cure a farmer's dying daughter with his tonic. Born in
+  Plainfield, Indiana, he joined the cavalry before he was old enough and was sent home, then served as a
+  Signal Corps officer in the Second World War. His films run from The Westerner (1940) to The Yearling
+  (1946), Sands of Iwo Jima (1949), Auntie Mame (1958) and Chisum (1970). He knew salesmen's patter well:
+  from 1958 he toured as Professor Harold Hill in The Music Man, 2,008 performances over five years. On
+  television he was the scheming Sergeant Morgan O'Rourke of F Troop, from 1965 to 1967.
+timeline:
+- date: "1919-02-12"
+  text: "Born in Plainfield, Indiana"
+- date: "1940"
+  text: "The Westerner"
+- date: "1946"
+  text: "The Yearling, as Lem Forrester"
+- date: "1949"
+  text: "Sands of Iwo Jima"
+- date: "1958"
+  text: "Begins touring as Professor Harold Hill in The Music Man"
+- date: "1965"
+  text: "F Troop begins, with Tucker as Sergeant Morgan O'Rourke"
+- date: "1970"
+  text: "Chisum, as Lawrence Murphy"
+- date: "1971-11-17"
+  text: "Night Gallery, \"Dr. Stringfellow's Rejuvenator,\" as Dr. Stringfellow"
+- date: "1986-10-25"
+  text: "Dies in Woodland Hills, California, aged 67"
 sources:
 - title: Forrest Tucker - Wikipedia
   url: https://en.wikipedia.org/wiki/Forrest_Tucker
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Forrest Tucker"
@@ -24,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

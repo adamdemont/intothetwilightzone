@@ -5,17 +5,43 @@ born: '1914-06-18'
 died: '1998-08-24'
 born_place: "Owatonna, Minnesota"
 died_place: "Bedford, New York"
-bio: >-
-  E. G. Marshall starred in "Death in the Family" (1971), the Night Gallery season-two opener written by Rod Serling,
-  as a lonely small-town mortician who gives his corpses a family life. He was Juror No. 4 in 12 Angry Men, won
-  two Emmys as the lawyer Lawrence Preston on The Defenders, and hosted the CBS Radio Mystery Theater.
 relevance: related
 ids:
   wikidata: Q706165
   imdb: nm0550855
+bio: >-
+  E. G. Marshall was the undertaker Jared Soames in Rod Serling's "Death in the Family" (1971) on Night
+  Gallery, a lonely man who has made a family of the bodies in his care. Born Everett Eugene Grunz in
+  Owatonna, Minnesota, he was in the first New York productions of The Skin of Our Teeth and The Iceman
+  Cometh, and in Waiting for Godot (1956) with Bert Lahr. He was Juror No. 4 in 12 Angry Men (1957). As the
+  lawyer Lawrence Preston he won two Emmys for The Defenders, which ran from 1961 to 1965, and he was Dr.
+  David Craig on The Bold Ones. From 1974 to 1982 he was the host of CBS Radio Mystery Theater. Later films
+  include Interiors (1978), Superman II (1980), Nixon (1995) and Absolute Power (1997).
+timeline:
+- date: "1914-06-18"
+  text: "Born Everett Eugene Grunz in Owatonna, Minnesota"
+- date: "1956"
+  text: "Waiting for Godot, on Broadway, with Bert Lahr"
+- date: "1957"
+  text: "12 Angry Men, as Juror No. 4"
+- date: "1961"
+  text: "The Defenders begins, with Marshall as Lawrence Preston; it brings him two Emmys"
+- date: "1969"
+  text: "The Bold Ones: The New Doctors, as Dr. David Craig"
+- date: "1971-09-22"
+  text: "Night Gallery, \"Death in the Family,\" as Jared Soames"
+- date: "1974"
+  text: "CBS Radio Mystery Theater begins, with Marshall as host"
+- date: "1980"
+  text: "Superman II, as the President"
+- date: "1995"
+  text: "Nixon, as John Mitchell"
+- date: "1998-08-24"
+  text: "Dies in Bedford, New York, aged 84"
 sources:
 - title: E. G. Marshall - Wikipedia
   url: https://en.wikipedia.org/wiki/E._G._Marshall
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: E. G. Marshall"
@@ -23,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:
