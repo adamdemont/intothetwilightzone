@@ -5,6 +5,12 @@ and deployed to Cloudflare Pages. Adam owns the site and decides what goes on it
 to every change, by every person or Claude thread. They come from how Adam's Seymour project is run
 (see "Matching the Seymour quality bar") and from Adam's own feedback on this project.
 
+## Start here
+
+Read `docs/charter.md` (what Adam expects, who decides what), then `docs/plan.md` (the map, what is done, what is next) and
+`docs/log.md` (decisions, money, tasks waiting on Adam and tasks he has finished). Update them in the same pull request as the
+work: a changed expectation goes in the charter at once, a finished step in the plan, a decision or a task in the log.
+
 ## Adam's rules for the content
 
 - **Document everything** even remotely related to The Twilight Zone, Rod Serling or Night Gallery. Never

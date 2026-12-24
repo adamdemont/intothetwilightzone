@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — A charter, a plan and a log for the project
+
+Visitors can now:
+- Nothing new on the pages. The project's agreed expectations, its map and what comes next are written down in
+  docs/charter.md, docs/plan.md and docs/log.md.
+
+Known not to work yet:
+- The site uses 17,859 of the 20,000 files its free hosting allows; making room is the first step in the plan.
+
 ## 2026-12-15 — Shared tables at commons 1.14.0
 
 Visitors can now:

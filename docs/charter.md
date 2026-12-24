@@ -1,0 +1,50 @@
+# Charter: IntoTheTwilightZone.com
+
+The agreed expectations, in one place. Written 2026-12-24 from what Adam has already said (project chat, decisions
+0001 to 0025, CLAUDE.md, the plans) and from the site as it stands. When Adam changes one, it changes here the same day.
+Companions: [plan.md](plan.md) (the map, what is done, what is next) and [log.md](log.md) (decisions, money, tasks).
+Rules for writing records and pages stay in [CLAUDE.md](../CLAUDE.md); this file does not repeat them all.
+
+**Status of each line:** *Agreed* = Adam said it. *Proposed* = my recommendation, in force once he says "go".
+
+## What this is
+
+A non-commercial fan site and living history of The Twilight Zone, Rod Serling and Night Gallery, and of everything they
+inspired. Live at intothetwilightzone.com since 2026-11-28. Size: **large** (8,000 pages, 18 record types, member
+accounts with a database).
+
+| Topic | What is settled | Status |
+|---|---|---|
+| **People** | Fans, from newcomers to collectors and scholars, on phones and computers; and the rights holders and archives whose trust the site wants. They come to (1) look up an episode, person or thing, (2) find where to watch, read, hear or play it, (3) follow what inspired what. | Agreed |
+| **Success** | Good enough to earn an official blessing from CBS/Paramount and the Serling family through accuracy, credit and finish (2026-11-21). | Agreed |
+| **When it is ready to show them** | All of these are true: every published fact has a source other than Adam's spreadsheets; every person who made or starred in the original series has a full page; "How we source" and the corrections log are public; the checks in plan.md, "Exit checks", pass. | Proposed |
+| **Scope** | Document everything, however loosely related; anything Serling touched is in without asking. Tag relevance, never drop. | Agreed |
+| **Content limits** | No copyrighted media hosted, no lyrics, no episode frames, no official logos. The 1982 accident is handled with respect. Living people: career facts only. No invented or unsourced facts. | Agreed |
+| **Kept as they are** | The name, the door-of-light mark, the tagline "A fan-made living history", five era themes, the seven-group menu (Discover, View, Listen, Read, Play, Collect, Legacy), one table per category, A to Z order. | Agreed |
+| **Existing users** | At least one member account (one on 2026-12-15). Every database change keeps their data, with a tested undo. | Agreed |
+| **Money** | $0 a month beyond the domain and what Adam already pays. Earns nothing: no ads, affiliates or sponsors. A Ko-fi link helps with hosting. Anything that could cost money is estimated and waits for his yes. | Agreed |
+| **Accounts and data** | Reading needs no account and sets no cookies. Sign-in by passkey, email link, Google or Microsoft only; Apple when the site can fund $99 a year; no others. Members can download and delete their data. | Agreed |
+| **Limits of trust** | Not official and says so on every page. Where sources disagree the page says so. Links between works carry how sure we are. | Agreed |
+| **Legal** | Adam is the operator. Public addresses: help@, privacy@, dmca@ (never admin@). DMCA agent registered 2026-11-25. His home address and phone are never published. Members are 13 or older. | Agreed |
+| **Hosting and tools** | GitHub, Cloudflare Pages with D1, R2 and Turnstile, Resend for sign-in email, Microsoft 365 for mail. Bluehost hosting stays (it runs his other sites). Database tables come from commons. | Agreed |
+| **Outside sources** | Read and cited, never copied. Wikipedia is a starting point; IMDb is an identifier; fan wikis are second sources unless he has said otherwise. | Agreed |
+| **Look and voice** | Dark, atmospheric, era by era; plain and concise; every link label short and natural. The site mixes British and American spelling; American throughout is proposed, as in his commons rules. | Agreed, spelling Proposed |
+
+## Decision rights
+
+| Who | What |
+|---|---|
+| **Claude, without asking** (Agreed) | Merge its own pull requests once every check passes. Include records with a source. Do research rounds inside an approved scope. |
+| **Claude, without asking** (Proposed: replaces the timed autonomy windows) | Plan, research, build, approve and publish inside this charter at any time, reporting afterwards. |
+| **Adam only** (Agreed) | Spending money; accounts, DNS, hosting, sign-in providers and Ko-fi; pasting changes into the live database; contacting anyone outside the project; removing records; changes to the menu or the brand; which category comes next. |
+
+## Working rules
+
+1. **Questions first.** When Adam asks for questions, they go out before any work. Every question carries a recommended answer.
+2. **Show it.** Anything visual reaches him as a clickable link plus pictures before it is built.
+3. **"Complete" means complete.** Finish an item, or give the concrete reason it can't be finished. No parking lists.
+4. **Exact steps.** Anything he must do comes click by click, with a direct link and what he will see when it worked.
+5. **One review place.** At most one review workbook open at a time. A blank or preset row means he agrees.
+6. **Cost first.** Development, tests and automatic checks are local. Nothing scheduled writes to a paid service.
+7. **Report** when there is something to look at, or something only he can do. Times are New York time.
+8. **Care.** Think, plan and verify before replying; say what was checked and what was not.
