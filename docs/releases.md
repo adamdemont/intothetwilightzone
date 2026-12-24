@@ -7,10 +7,12 @@ known not to work yet.
 
 Visitors can now:
 - See on every song's page how well its tie to the show is supported. Where there is only one source, or none published, the page says so and why.
+- Read what reviewers said, good and bad, about ten of the main books on the show, with fuller notes on eleven of them.
 - Read a corrected page for Ariana Grande's "Twilight Zone": it is a 2025 single named after the series, not a 2019 album track.
 
 Known not to work yet:
 - 49 songs from the first research list have no published source for their tie to the show. Readers who know one can tell us.
+- About twenty more of the main books are still to get fuller notes.
 
 ## 2026-12-24 — A first line for everyone
 

@@ -340,6 +340,8 @@ const books = defineCollection({
       note: z.string().optional(),
     })).default([]),
     contents_source: z.string().url().optional(),
+    // What reviewers said, good and bad (round 12): each from a page we read; quotes stay under a dozen words.
+    press: z.array(z.object({ by: z.string().optional(), where: z.string(), date: z.string().optional(), says: z.string(), url: z.string().url() })).default([]),
     // Books plan (Q7): a book announced by its publisher but not yet out.
     announced: z.boolean().optional(),
     episodes: names,
