@@ -2,28 +2,56 @@ name: John A. Alonzo
 born: '1934-06-12'
 died: '2001-03-13'
 born_place: "Dallas, Texas"
-died_place: "Beverly Hills, California"
 roles:
 - actor
 - cinematographer
-bio: >-
-  Before he was a cinematographer, John A. Alonzo acted in "Dust," playing Luis Gallegos, the young Mexican man
-  sentenced to hang for killing a child in a drunken accident. He became one of Hollywood's leading directors of
-  photography, earning an Academy Award nomination for Chinatown (1974). His other films include Harold and Maude,
-  Norma Rae, Scarface and Close Encounters of the Third Kind, on which he shot additional photography.
+died_place: "Los Angeles, California"
 relevance: core
 ids:
   wikidata: Q1375311
   imdb: nm0002166
+bio: >-
+  John A. Alonzo was Luis Gallegos, a young man waiting to be hanged for an accident, in Rod Serling's
+  "Dust" (1961). A few years later he gave up acting for the camera, and became one of the great
+  cinematographers. He was nominated for an Academy Award for Chinatown (1974). He also photographed
+  Vanishing Point and Harold and Maude (both 1971), Sounder (1972), Norma Rae (1979), Scarface (1983) and
+  Star Trek: Generations (1994). Born in Dallas, Texas, the son of Mexican immigrants, and raised there and
+  in Guadalajara, he began on the cleaning crew of a Dallas television station and came to Hollywood in 1956
+  with a puppet show. One of his first films as an actor was The Magnificent Seven (1960). He was the first
+  Mexican American cinematographer in the Los Angeles union. He won an Emmy for Lansky (1999), and another
+  for his lighting of the live Fail Safe (2000).
+timeline:
+- date: "1934-06-12"
+  text: "Born in Dallas, Texas"
+- date: "1956"
+  text: "Comes to Hollywood with a puppet show"
+- date: "1960"
+  text: "The Magnificent Seven, as Miguel"
+- date: "1961-01-06"
+  text: "\"Dust\" airs"
+- date: "1970"
+  text: "Bloody Mama, as cinematographer"
+- date: "1971"
+  text: "Harold and Maude and Vanishing Point"
+- date: "1974"
+  text: "Chinatown; Academy Award nomination"
+- date: "1983"
+  text: "Scarface"
+- date: "1999"
+  text: "Emmy Award, for Lansky"
+- date: "2001-03-13"
+  text: "Dies in Los Angeles, California, aged 66"
 sources:
 - title: John A. Alonzo - Wikipedia
   url: https://en.wikipedia.org/wiki/John_A._Alonzo
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: John A. Alonzo"
   url: https://www.wikidata.org/wiki/Q1375311
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/crew

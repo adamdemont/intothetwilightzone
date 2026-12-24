@@ -3,17 +3,40 @@ roles:
 - actor
 born: '1942-02-15'
 born_place: "Wendell, Idaho"
-bio: >-
-  Sherry Jackson played Comfort Gatewood, the girl courted by the apparently resurrected Jeff Myrtlebank, in "The
-  Last Rites of Jeff Myrtlebank" (1962). A child actress on Make Room for Daddy, she later played the android Andrea
-  in Star Trek's "What Are Little Girls Made Of?"
 relevance: core
 ids:
   wikidata: Q7495413
   imdb: nm0414046
+bio: >-
+  Sherry Jackson is Comfort Gatewood, who has to decide whether the man who sat up in his coffin is still
+  the man she loves, in "The Last Rites of Jeff Myrtlebank" (1962), with James Best. Born in Wendell, Idaho,
+  she was in films as a small child, as one of the three children in The Miracle of Our Lady of Fatima
+  (1952), and in The Breaking Point (1950) and Trouble Along the Way (1953). From 1953 to 1958 she was
+  Terry, the elder daughter, on Danny Thomas's series Make Room for Daddy, in 133 episodes. Star Trek
+  viewers know her as Andrea, the android, in "What Are Little Girls Made Of?" (1966). She was also on Lost
+  in Space, Batman, The Wild Wild West, The Rockford Files and The Incredible Hulk, and in the films Gunn
+  (1967) and The Mini-Skirt Mob (1968).
+timeline:
+- date: "1942-02-15"
+  text: "Born in Wendell, Idaho"
+- date: "1952"
+  text: "The Miracle of Our Lady of Fatima, as Jacinta"
+- date: "1953"
+  text: "Make Room for Daddy, as Terry"
+- date: "1960-02-08"
+  text: "Star on the Hollywood Walk of Fame"
+- date: "1962-02-23"
+  text: "\"The Last Rites of Jeff Myrtlebank\" airs"
+- date: "1966"
+  text: "Star Trek, \"What Are Little Girls Made Of?\""
+- date: "1967"
+  text: "Gunn"
+- date: "1978"
+  text: "The Incredible Hulk"
 sources:
 - title: Sherry Jackson - Wikipedia
   url: https://en.wikipedia.org/wiki/Sherry_Jackson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Sherry Jackson"
@@ -21,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

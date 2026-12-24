@@ -6,17 +6,39 @@ born: '1929-04-17'
 died: '2026-10-14'
 born_place: "Harvey, North Dakota"
 died_place: "Sparks, Nevada"
-bio: >-
-  Michael Forest played one of the motorcycle-riding aliens preparing to poison a town's water supply in "Black
-  Leather Jackets" (1964). He played the god Apollo in the Star Trek episode "Who Mourns for Adonais?" and later
-  became a prolific English-language dubbing voice for anime and video games.
 relevance: core
 ids:
   wikidata: Q438492
   imdb: nm0148061
+bio: >-
+  Michael Forest was Steve, one of the strangers in black leather who roll into a quiet street with a plan
+  for the whole Earth, in "Black Leather Jackets" (1964), by Earl Hamner Jr. Three years later he played his
+  best-remembered part, the god Apollo in "Who Mourns for Adonais?", on Star Trek. He was Apollo again many
+  years later in the fan-made series Star Trek Continues. Born Gerald Charlebois in Harvey, North Dakota, he
+  grew up in Seattle and studied English and drama at San Jose State. On television he was also on Bonanza,
+  The Dick Van Dyke Show and Gilligan's Island. His later films include Body of Evidence (1993) and Cast
+  Away. In a second career he was a voice in dozens of cartoons, games and Japanese animated films, among
+  them Paprika, Trigun, Ghost in the Shell: Stand Alone Complex and Power Rangers Lightspeed Rescue, as
+  Olympius.
+timeline:
+- date: "1929-04-17"
+  text: "Born in Harvey, North Dakota"
+- date: "1959"
+  text: "Begins a run of parts on Bonanza"
+- date: "1964"
+  text: "The Dick Van Dyke Show, as Father Joe Coogan"
+- date: "1964-01-31"
+  text: "\"Black Leather Jackets\" airs"
+- date: "1967"
+  text: "Star Trek, \"Who Mourns for Adonais?\", as Apollo"
+- date: "1993"
+  text: "Body of Evidence"
+- date: "2026-10-14"
+  text: "Dies in Sparks, Nevada, aged 97"
 sources:
 - title: Michael Forest - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Forest
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Michael Forest"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

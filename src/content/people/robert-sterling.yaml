@@ -5,17 +5,41 @@ born: '1917-11-13'
 died: '2006-05-30'
 born_place: "New Castle, Pennsylvania"
 died_place: "Brentwood, California"
-bio: >-
-  Robert Sterling played Douglas Winter, the despairing newspaper editor who sells his soul to a strange linotype
-  operator (Burgess Meredith), in "Printer's Devil" (1963), Charles Beaumont's adaptation of his own story. He played
-  George Kerby on the television series Topper and starred in MGM's Show Boat (1951).
 relevance: core
 ids:
   wikidata: Q327828
   imdb: nm0827577
+bio: >-
+  Robert Sterling was Douglas Winter, the editor of a dying small-town paper who hires a very old printer
+  with a bent cigar, in "Printer's Devil" (1963), by Charles Beaumont, with Burgess Meredith. He knew about
+  ghosts already: from 1953 to 1955 he was George Kerby on the television comedy Topper, with his wife, Anne
+  Jeffreys. Born William Sterling Hart in New Castle, Pennsylvania, he changed his name so that nobody would
+  take him for the silent cowboy star William S. Hart. He was a flight instructor in the Second World War.
+  His films include Two-Faced Woman (1941), with Greta Garbo, Show Boat (1951), as Steve Baker, Return to
+  Peyton Place (1961) and Voyage to the Bottom of the Sea (1961). He also starred on television in Love That
+  Jill and Ichabod and Me. In the 1970s he was in the business of supermarket barcodes, and later made golf
+  clubs.
+timeline:
+- date: "1917-11-13"
+  text: "Born in New Castle, Pennsylvania"
+- date: "1939"
+  text: "Signs with Columbia Pictures"
+- date: "1941"
+  text: "Two-Faced Woman, with Greta Garbo"
+- date: "1951"
+  text: "Show Boat, as Steve Baker"
+- date: "1953"
+  text: "Topper, on television, as George Kerby"
+- date: "1961"
+  text: "Ichabod and Me; Voyage to the Bottom of the Sea"
+- date: "1963-02-28"
+  text: "\"Printer's Devil\" airs"
+- date: "2006-05-30"
+  text: "Dies in Brentwood, California, aged 88"
 sources:
 - title: Robert Sterling - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Sterling
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Robert Sterling"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

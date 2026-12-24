@@ -2,20 +2,45 @@ name: Ted Knight
 born: '1923-12-07'
 died: '1986-08-26'
 born_place: "Terryville, Connecticut"
-died_place: "Glendale, California"
 roles:
 - actor
-bio: >-
-  Ted Knight appeared early in his career in "The Lonely" (1959), as one of the supply-ship crewmen who visit the
-  convict exiled to an asteroid. He became famous as anchorman Ted Baxter on The Mary Tyler Moore Show, winning
-  two Emmys, then starred in Too Close for Comfort and Caddyshack.
+died_place: "Los Angeles, California"
 relevance: core
 ids:
   wikidata: Q1277943
   imdb: nm0461095
+bio: >-
+  Ted Knight was Adams, one of the crew who bring supplies to a prisoner on an asteroid, in Rod Serling's
+  "The Lonely" (1959), without a credit on screen. Eleven years later he became famous as Ted Baxter, the
+  vain and foolish anchorman, on The Mary Tyler Moore Show (1970 to 1977). He was nominated for six Emmy
+  Awards for it and won two. Born Tadeusz Konopka in Terryville, Connecticut, he left high school to join
+  the Army, and won five campaign stars in Europe with the engineers. After the war he was a puppeteer, a
+  ventriloquist and a host of children's programs in Rhode Island and New York. He was often a cartoon
+  voice, as the narrator of Super Friends and in many parts on The Adventures of Batman. Later he was Judge
+  Smails in Caddyshack (1980), and starred in Too Close for Comfort (1980 to 1985).
+timeline:
+- date: "1923-12-07"
+  text: "Born in Terryville, Connecticut"
+- date: "1950"
+  text: "Begins as a children's host on television in Providence, Rhode Island"
+- date: "1957"
+  text: "Moves to Hollywood"
+- date: "1959-11-13"
+  text: "\"The Lonely\" airs"
+- date: "1968"
+  text: "The Adventures of Batman, as many of the voices"
+- date: "1970"
+  text: "The Mary Tyler Moore Show, as Ted Baxter"
+- date: "1973"
+  text: "His first Emmy Award"
+- date: "1980"
+  text: "Caddyshack, as Judge Smails; Too Close for Comfort"
+- date: "1986-08-26"
+  text: "Dies in Los Angeles, California, aged 62"
 sources:
 - title: Ted Knight - Wikipedia
   url: https://en.wikipedia.org/wiki/Ted_Knight
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Lonely (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Lonely_(The_Twilight_Zone)
 - title: "Wikidata: Ted Knight"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

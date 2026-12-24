@@ -5,18 +5,43 @@ born: '1922-04-26'
 died: '1983-08-26'
 born_place: "Hartford, Connecticut"
 died_place: "Nyack, New York"
-bio: >-
-  Mike Kellin played Bell, the Navy chief petty officer haunted by guilt over a submarine lost in World War II,
-  in "The Thirty-Fathom Grave" (1963), one of the hour-long fourth-season episodes. A busy stage and screen character
-  actor, he appeared in The Wackiest Ship in the Army, Hell Is for Heroes and Midnight Express (1978), and was nominated
-  for a Tony Award for Pipe Dream.
 relevance: core
 ids:
   wikidata: Q3313392
   imdb: nm0446037
+bio: >-
+  Mike Kellin was Chief Bell, the only survivor of a submarine that sank in 1942, who cannot bear the sound
+  of hammering from inside the wreck, in Rod Serling's "The Thirty-Fathom Grave" (1963). He knew the Navy:
+  he was an officer in the Second World War. Born Myron Kellin in Hartford, Connecticut, the son of
+  immigrants from Russia, he studied at the Yale School of Drama and was in about 50 plays, from At War with
+  the Army (1949). He had a Tony nomination for the musical Pipe Dream, and won an Obie Award in 1976 for
+  David Mamet's American Buffalo. His films include Lonelyhearts (1958), The Wackiest Ship in the Army
+  (1960), Hell Is for Heroes (1962), The Boston Strangler (1968), and Midnight Express (1978), as the
+  prisoner's father. He was a songwriter too. Pete Seeger recorded one of his songs, about a park in Los
+  Angeles, in 1965.
+timeline:
+- date: "1922-04-26"
+  text: "Born in Hartford, Connecticut"
+- date: "1949"
+  text: "At War with the Army, his first Broadway play"
+- date: "1955"
+  text: "Pipe Dream, on Broadway"
+- date: "1960"
+  text: "The Wackiest Ship in the Army"
+- date: "1963-01-10"
+  text: "\"The Thirty-Fathom Grave\" airs"
+- date: "1965"
+  text: "The Wackiest Ship in the Army, the television series"
+- date: "1976"
+  text: "Obie Award, for American Buffalo"
+- date: "1978"
+  text: "Midnight Express, as Mr. Hayes"
+- date: "1983-08-26"
+  text: "Dies in Nyack, New York, aged 61"
 sources:
 - title: Mike Kellin - Wikipedia
   url: https://en.wikipedia.org/wiki/Mike_Kellin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Mike Kellin"
@@ -24,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

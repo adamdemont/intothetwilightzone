@@ -5,17 +5,41 @@ born: '1919-11-20'
 died: '2012-08-14'
 born_place: "Portland, Maine"
 died_place: "Longwood, Florida"
-bio: >-
-  Phyllis Thaxter played Virginia, the new bride who must compete with her husband's attachment to his dead mother
-  and his childhood home, in Richard Matheson's "Young Man's Fancy" (1962). She appeared in Thirty Seconds Over
-  Tokyo and The Sea of Grass and later played Martha Kent in Superman (1978).
 relevance: core
 ids:
   wikidata: Q270753
   imdb: nm0857187
+bio: >-
+  Phyllis Thaxter was Virginia, the bride whose husband cannot let go of his mother, even after her death,
+  in "Young Man's Fancy" (1962), by Richard Matheson. Born in Portland, Maine, the daughter of a judge and
+  an actress, she took over from Dorothy McGuire in Claudia, on Broadway. Her first film was Thirty Seconds
+  Over Tokyo (1944), as Ellen Lawson. In Bewitched (1945) she was a woman with two personalities. She was
+  also in Blood on the Moon (1948), Springfield Rifle (1952) and The World of Henry Orient (1964). On
+  television she was on Alfred Hitchcock Presents several times, Rawhide, The Invaders and Murder, She
+  Wrote. Millions know her as Ma Kent, who raises a boy from another planet, in Superman (1978).
+timeline:
+- date: "1919-11-20"
+  text: "Born in Portland, Maine"
+- date: "1944"
+  text: "Thirty Seconds Over Tokyo, her first film"
+- date: "1945"
+  text: "Bewitched"
+- date: "1948"
+  text: "Blood on the Moon"
+- date: "1956"
+  text: "The first of several parts on Alfred Hitchcock Presents"
+- date: "1962-05-11"
+  text: "\"Young Man's Fancy\" airs"
+- date: "1964"
+  text: "The World of Henry Orient"
+- date: "1978"
+  text: "Superman, as Ma Kent"
+- date: "2012-08-14"
+  text: "Dies in Longwood, Florida, aged 92"
 sources:
 - title: Phyllis Thaxter - Wikipedia
   url: https://en.wikipedia.org/wiki/Phyllis_Thaxter
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Phyllis Thaxter"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
