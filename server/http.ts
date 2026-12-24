@@ -72,7 +72,7 @@ export function itemKey(v: unknown, required = false): string {
     if (required) throw new HttpError(400, 'bad_item');
     return '';
   }
-  if (typeof v !== 'string' || v.length > 200 || !/^[a-z0-9][a-z0-9-]*(\/[a-z0-9][a-z0-9._-]*)+$/.test(v)) throw new HttpError(400, 'bad_item', 'That item is not recognised.');
+  if (typeof v !== 'string' || v.length > 200 || !/^[a-z0-9][a-z0-9-]*(\/[a-z0-9][a-z0-9._-]*)+$/.test(v)) throw new HttpError(400, 'bad_item', 'That item is not recognized.');
   return v;
 }
 

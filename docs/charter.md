@@ -29,7 +29,7 @@ accounts with a database).
 | **Legal** | Adam is the operator. Public addresses: help@, privacy@, dmca@ (never admin@). DMCA agent registered 2026-11-25. His home address and phone are never published. Members are 13 or older. | Agreed |
 | **Hosting and tools** | GitHub, Cloudflare Pages with D1, R2 and Turnstile, Resend for sign-in email, Microsoft 365 for mail. Bluehost hosting stays (it runs his other sites). Database tables come from commons. | Agreed |
 | **Outside sources** | Read and cited, never copied. Wikipedia is a starting point; IMDb is an identifier; fan wikis are second sources unless he has said otherwise. | Agreed |
-| **Look and voice** | Dark, atmospheric, era by era; plain and concise; every link label short and natural. The site mixes British and American spelling; American throughout is proposed, as in his commons rules. | Agreed, spelling 12-24 |
+| **Look and voice** | Dark, atmospheric, era by era; plain and concise; every link label short and natural. American spelling throughout, as in his commons rules; titles, names and quotes keep theirs. | Agreed, spelling 12-24 |
 
 ## Decision rights
 

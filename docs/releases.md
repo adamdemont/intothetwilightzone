@@ -3,6 +3,19 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Anthologies from Mexico, Spain and Japan
+
+Visitors can now:
+- Find three foreign series that critics or reference works compare with The Twilight Zone: La hora marcada (Mexico, 1988 to 1990),
+  where Guillermo del Toro and Alfonso Cuarón directed early in their careers; Historias para no dormir (Spain, 1966 to 1982); and
+  Twilight Q (Japan, 1987). Each is labeled "compared to", because no maker's statement of a debt was found.
+- Find Tales from the Loop, whose creator named The Twilight Zone as its closest reference, the 1991 series Eerie, Indiana, and
+  the comic Ice Cream Man.
+- Read the whole site in one spelling, American. Titles, names and quoted words keep their own.
+
+Known not to work yet:
+- Round 2, what the show inspired, is still going: comics, games and music come next.
+
 ## 2026-12-24 — 25 more people of the original series
 
 Visitors can now:

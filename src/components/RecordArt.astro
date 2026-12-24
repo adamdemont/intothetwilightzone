@@ -7,7 +7,7 @@ interface Props { col?: string; type?: string; title: string; size?: 'header' | 
 const { col = '', type = '', title, size = 'header', motif: given } = Astro.props;
 const motif = given ?? motifFor(col, type);
 const mono = col === 'people' ? initials(title) : '';
-// A stable small variation per record so neighbouring pages don't look identical.
+// A stable small variation per record so neighboring pages don't look identical.
 let h = 0; for (const c of title) h = (h * 31 + c.charCodeAt(0)) >>> 0;
 const tilt = (h % 50) - 25, r1 = 70 + (h % 9), dots = [0, 1, 2, 3, 4].map((i) => ((h >> (i * 3)) % 360));
 ---

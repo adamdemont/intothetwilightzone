@@ -173,14 +173,14 @@ export const TAXONOMY = [
     description: 'Gatherings people could go to, and the milestones of the show\'s history: conventions, festivals, exhibitions, screenings, premieres, awards, production history, the trials and Rod Serling\'s life.',
     intro: [
       "Fans have gathered around The Twilight Zone for decades: the New Year's marathons that introduced the show to new generations, Binghamton's Rod Serling festivals, conventions, and museum exhibitions.",
-      "The show's history is here too (Adam's menu sheet, 2026-11-27, joined History to Events): it premiered on CBS on October 2, 1959; Serling won Emmys for it and it won three Hugo Awards; it was cancelled, revived and syndicated around the world. In 1982 a helicopter accident on the set of Twilight Zone: The Movie killed Vic Morrow and two child actors and led to a manslaughter trial that ended in acquittals in 1987. Each milestone is dated and sourced, and the Timeline plots them all in order.",
+      "The show's history is here too (Adam's menu sheet, 2026-11-27, joined History to Events): it premiered on CBS on October 2, 1959; Serling won Emmys for it and it won three Hugo Awards; it was canceled, revived and syndicated around the world. In 1982 a helicopter accident on the set of Twilight Zone: The Movie killed Vic Morrow and two child actors and led to a manslaughter trial that ended in acquittals in 1987. Each milestone is dated and sourced, and the Timeline plots them all in order.",
     ],
     connection: 'Every event here is part of the franchise\'s own history, honors Rod Serling or the show, or is a gathering devoted to it; every milestone is part of the franchise\'s history or Serling\'s life.',
     seeAlso: [['Timeline', '/timeline/']],
     subs: [
       { slug: 'upcoming', title: 'Coming up', isNew: true, order: 'chrono', blurb: 'Events whose dates are still ahead, worked out from each record\'s dates each time the site is built. Once an event\'s last day passes, it leaves this shelf and stays on its own.' },
       { slug: 'anniversaries-festivals', title: 'Anniversaries and festivals', groups: ['SerlingFest', 'Film festivals', 'Anniversaries and days'], blurb: 'Anniversary celebrations and festivals, including SerlingFest in Binghamton.' },
-      { slug: 'broadcasts-marathons', title: 'Screenings and marathons', groups: ['TV marathons', 'Screenings'], blurb: 'The holiday marathons on television, and screenings in cinemas, schools and theatres.' },
+      { slug: 'broadcasts-marathons', title: 'Screenings and marathons', groups: ['TV marathons', 'Screenings'], blurb: 'The holiday marathons on television, and screenings in cinemas, schools and theaters.' },
       { slug: 'conventions', title: 'Conventions and conferences', groups: ['Twilight Zone conventions', 'Conferences and symposia', 'Panels and salutes'], blurb: 'Twilight Zone conventions, Rod Serling conferences, and panels about the show at other gatherings.' },
       { slug: 'exhibitions', title: 'Exhibitions', groups: ['Museum exhibits', 'Art exhibitions'], blurb: 'Museum shows and exhibits about Serling and the series, and art shows inspired by it.' },
       { slug: 'other-events', title: 'Other events', blurb: 'Events that fit no other group.' },
@@ -330,9 +330,9 @@ export const TAXONOMY = [
     description: 'Books, comics, magazines, essays, articles and published scripts about The Twilight Zone and Rod Serling.',
     intro: [
       "Print is where The Twilight Zone has been studied, preserved and continued. Serling turned his teleplays into three bestselling story collections in 1960-1962; Gold Key published Twilight Zone comics for twenty years; Rod Serling's The Twilight Zone Magazine ran from 1981 to 1989; Marc Scott Zicree's The Twilight Zone Companion (1982) set the standard for episode guides; and Gauntlet Press later published Serling's complete scripts.",
-      'Alongside them sit anthologies of the stories the show adapted, new licensed fiction, scholarship on its politics and craft, biographies, and a long tail of guides of uneven quality, each labelled.',
+      'Alongside them sit anthologies of the stories the show adapted, new licensed fiction, scholarship on its politics and craft, biographies, and a long tail of guides of uneven quality, each labeled.',
     ],
-    connection: 'Everything here is about the show, reprints or adapts its scripts and source stories, continues it under license, or documents Rod Serling and Night Gallery. Self-published, unverified and duplicate titles are labelled rather than removed.',
+    connection: 'Everything here is about the show, reprints or adapts its scripts and source stories, continues it under license, or documents Rod Serling and Night Gallery. Self-published, unverified and duplicate titles are labeled rather than removed.',
     subs: [
       { slug: 'articles', title: 'Articles and interviews', blurb: 'Newspaper, magazine and web articles: news, features, profiles and obituaries. Interviews are on the pages of the people they are with.' },
       { slug: 'books', title: 'Books', blurb: 'Histories, companions, story collections, novels and biographies.' },
@@ -388,7 +388,7 @@ export const TAXONOMY = [
       'Every piece names the artists the sources name: Tom Wright and Jaroslav Gebr for the Night Gallery paintings, the art departments and make-up artists of every production, the cover painters of the comics, magazines and books. Posters, prints, props and costumes are objects people collect, so they are under Collect.',
       'Artwork is both a category and content. Every piece is listed here, and a cover also shows on the comic or magazine it covers, a poster on the film it advertised.',
     ],
-    connection: 'Official artwork was made for the franchise or under its licence: posters, title design, Night Gallery\'s paintings, licensed covers and prints, make-up and props. Unofficial artwork takes the show as its subject; a print is listed as official only where a source says it was licensed. Cover art also appears on the comic, magazine or book it covers.',
+    connection: 'Official artwork was made for the franchise or under its license: posters, title design, Night Gallery\'s paintings, licensed covers and prints, make-up and props. Unofficial artwork takes the show as its subject; a print is listed as official only where a source says it was licensed. Cover art also appears on the comic, magazine or book it covers.',
     // Collect plan (docs/plans/research-collect.md, section 2): one shelf per record, chosen by subtype.
     // Art and design moved from Collect to Discover (Adam, 2026-11-26); props, costumes, posters and prints went to
     // Collect with Merchandise, since they are objects people own (MOVES below).
@@ -410,7 +410,7 @@ export const TAXONOMY = [
     description: 'Remakes, adaptations, homages, parodies and references to The Twilight Zone across film, television, music and print, with the evidence for each.',
     intro: [
       'The Twilight Zone is one of the most borrowed-from works in popular culture. The Simpsons\' "Treehouse of Horror" episodes, Futurama and countless sitcoms have parodied it, anthologies such as Black Mirror openly work in its tradition, and Jordan Peele has said his film Us grew from the episode "Mirror Image".',
-      'Every link is labelled by its evidence: confirmed by the makers, documented by a published source, or noted by fans only. A resemblance is never presented as an influence: it is shown as "Compared to".',
+      'Every link is labeled by its evidence: confirmed by the makers, documented by a published source, or noted by fans only. A resemblance is never presented as an influence: it is shown as "Compared to".',
     ],
     connection: 'Each entry names the later work, the episode it draws on, the kind of link and the evidence for it.',
     seeAlso: [['Films linked to the show', '/movies/linked-films/']],
@@ -436,9 +436,9 @@ export const TAXONOMY = [
     description: 'Twilight Zone collectibles, toys, trading cards, home video releases and other licensed products.',
     intro: [
       'Licensed Twilight Zone products run from 1960s board games to Talky Tina replicas, Bif Bang Pow! bobbleheads, Rittenhouse trading cards, and a long line of home video releases: VHS and laserdisc collections, the Definitive Edition DVDs, and the remastered Blu-ray sets.',
-      'This is a reference catalogue: nothing here is for sale, and licensed and unlicensed items are labelled.',
+      'This is a reference catalog: nothing here is for sale, and licensed and unlicensed items are labeled.',
     ],
-    connection: 'Each item is a Twilight Zone product or a release of the series and films. It is official where the rights holders made it or a source states a licence; otherwise it is under "Unofficial and inspired", with what is known.',
+    connection: 'Each item is a Twilight Zone product or a release of the series and films. It is official where the rights holders made it or a source states a license; otherwise it is under "Unofficial and inspired", with what is known.',
     // Collect plan (docs/plans/research-collect.md, section 2): one shelf per record, chosen by subtype.
     seeAlso: [['Art and design', '/artwork/'], ['Games', '/games/']],
     subs: [
@@ -483,11 +483,11 @@ export const TAXONOMY = [
       'Anne Washburn\'s adaptation, licensed from CBS, wove eight episodes into one evening at London\'s Almeida Theatre in 2017, moved to the West End in 2019 and reached Edmonton in 2025. Companies across America stage the episodes themselves, perform them as live radio drama or send them up, and Serling\'s own Requiem for a Heavyweight and Patterns are still played.',
       'The Rod Serling Memorial Foundation says CBS holds the rights to stage any episode, and that the Serling family can allow only readings, usually free to the public. So a staging here is marked official only where a source says it was licensed or permitted; every page says what its source says.',
     ],
-    connection: 'Official entries are Washburn\'s licensed play, productions with a sourced permission from CBS, and Serling\'s own work; the rest were staged by others without a stated licence. Theme-park attractions are under Places.',
+    connection: 'Official entries are Washburn\'s licensed play, productions with a sourced permission from CBS, and Serling\'s own work; the rest were staged by others without a stated license. Theme-park attractions are under Places.',
     subs: [
       { slug: 'the-play', title: 'The Twilight Zone, the play', side: 'official', blurb: 'Anne Washburn\'s adaptation of eight episodes: the play page, with every production found.', connection: 'The stage play licensed from CBS, with the blessing of the Serling, Beaumont and Matheson estates (Den of Geek, 2019).' },
       { slug: 'episode-stagings', title: 'Stagings of the episodes', blurb: 'Professional, community, college and public-broadcaster productions of the original teleplays, each with its press source.', connection: 'Each performs one or more original episodes. Licensed only where a source says so; most sources do not say.' },
-      { slug: 'serling-on-stage', title: "Rod Serling's work on stage", isNew: true, side: 'official', blurb: 'Stage versions of Serling\'s other teleplays: Requiem for a Heavyweight on Broadway and beyond, and Patterns.', connection: 'Serling\'s own plays. The Foundation names Concord Theatricals for the stage rights to Requiem for a Heavyweight and Patterns; each page says whether its source states a licence.' },
+      { slug: 'serling-on-stage', title: "Rod Serling's work on stage", isNew: true, side: 'official', blurb: 'Stage versions of Serling\'s other teleplays: Requiem for a Heavyweight on Broadway and beyond, and Patterns.', connection: 'Serling\'s own plays. The Foundation names Concord Theatricals for the stage rights to Requiem for a Heavyweight and Patterns; each page says whether its source states a license.' },
       { slug: 'live-readings', title: 'Live readings and radio-style shows', blurb: 'Staged readings with scripts in hand, and live performances in the style of radio drama.' },
       { slug: 'parodies', title: 'Parodies and tributes on stage', side: 'unofficial', blurb: 'Original comic, improvised and themed shows built on the show\'s format. Also listed with Parodies in Legacy.', connection: 'Original material in the show\'s style, not stagings of the episodes. None is licensed.' },
     ],
@@ -524,7 +524,7 @@ export const VERBS = [
     // Collect second pass (2026-12-04): a short history of collecting the show, each fact from a record linked here.
     intro: [
       'Twilight Zone merchandise came slowly. Before the pilot was made a games company asked Rod Serling to license a board game, and he replied that it was too early (<a href="/works/twilight-zone-board-game-boyd-1958-proposal/">the 1958 proposal</a>); <a href="/works/twilight-zone-game-ideal-1964/">Ideal\'s board game</a> followed in 1964, the year the original run ended. Collecting grew with home video, from VHS tapes to Image Entertainment\'s DVDs from 1998, and with <a href="/organizations/rittenhouse-archives/">Rittenhouse Archives</a>\' trading cards from 1999, <a href="/organizations/sideshow/">Sideshow</a>\'s 12-inch figures in the early 2000s, <a href="/organizations/bif-bang-pow/">Bif Bang Pow!</a>\'s figures, bobble heads and prop replicas from 2009, and <a href="/organizations/funko/">Funko</a> Pop! figures in 2024.',
-      'This is a reference catalogue: nothing here is for sale, and no link earns the site money. Mark what you own or want with the buttons on each row, and see your list in <a href="/my-zone/">My Zone</a>.',
+      'This is a reference catalog: nothing here is for sale, and no link earns the site money. Mark what you own or want with the buttons on each row, and see your list in <a href="/my-zone/">My Zone</a>.',
     ] },
   { slug: 'legacy', title: 'Legacy', blurb: 'Everything it inspired, in one table: adaptations, remakes, homages, parodies, references, covers, fan-made work and more, with the kind of link, the category and the evidence for each.' },
 ].map((g) => {
@@ -789,7 +789,7 @@ const ALIASES = {
 /**
  * The nine-verb structure (Adam, 2026-11-21) moved some subcategories. Every placement, however it was
  * made, passes through here: milestones went from Events to History (and back in 2026-11-27), attractions from Stage to Places,
- * composers from Music to People, and two one-record subcategories fold into their neighbours.
+ * composers from Music to People, and two one-record subcategories fold into their neighbors.
  */
 const MOVES = {
   // Adam (2026-11-28): Read lists seven items. Websites became a kind of link in Legacy, and the stories behind the

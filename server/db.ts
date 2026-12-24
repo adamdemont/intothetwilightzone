@@ -1,6 +1,6 @@
 // How the API reads and writes the commons tables (migrations/0003_commons_accounts.sql, decision 0025).
 // Times are stored as UTC text with milliseconds; the API still sends and takes Unix milliseconds, so pages are unchanged.
-// Status and role words are stored capitalised (commons style: 'Visible', 'Admin') and sent in lower case ('visible').
+// Status and role words are stored capitalized (commons style: 'Visible', 'Admin') and sent in lower case ('visible').
 
 /** UTC text for a time, e.g. '2026-12-15 04:35:12.123' (sorts and compares like the time itself). */
 export function ts(ms: number = Date.now()) {

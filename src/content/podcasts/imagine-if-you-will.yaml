@@ -23,11 +23,11 @@ sources:
   url: https://rodserling.com/category/podcast/
   publisher: The Rod Serling Memorial Foundation
   note: The Foundation lists this podcast on its Podcast page (post of 13 October 2021; read 2026-11-24). A listing, not
-    a licence.
+    a license.
 - title: 'RSS feed: Imagine if you Will'
   url: https://rss.libsyn.com/shows/97979/destinations/509027.xml
   note: 'Read 2026-11-24 by scripts/podcast-feeds.mjs on GitHub: 186 episodes, dated 2017-04-30 to 2026-08-10. The feed listed before (https://twilightzonepod.libsyn.com/Rss) now answers HTTP 404; Apple lists this one. Status is active when an episode is under six months old, otherwise ended (an inference from the feed).'
-description: Daniel Gentz and a guest analyse each episode of The Twilight Zone in depth, in episodes of half an hour to two hours. It began in April 2017; its feed lists 186 episodes, the latest in August 2026.
+description: Daniel Gentz and a guest analyze each episode of The Twilight Zone in depth, in episodes of half an hour to two hours. It began in April 2017; its feed lists 186 episodes, the latest in August 2026.
 status: active
 episode_count: 186
 episode_count_as_of: '2026-11-24'

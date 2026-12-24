@@ -21,7 +21,7 @@ export const LINK_KINDS = {
   website: { label: 'Other website, article or blog', hosts: [] },
 };
 
-// Links that are not about a record: the site's own repository (corrections) and licence deeds.
+// Links that are not about a record: the site's own repository (corrections) and license deeds.
 const SKIP = ['github.com', 'creativecommons.org'];
 
 /** The kind of an outside link, or undefined for links that get no icon. */
