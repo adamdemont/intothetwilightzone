@@ -1,26 +1,50 @@
 name: James Westerfield
 born: '1913-03-22'
 died: '1971-09-20'
-born_place: "New York City, New York"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  James Westerfield appeared in "Mr. Dingle, the Strong" (1961), Serling's comedy in which a meek vacuum salesman,
-  played by Burgess Meredith, is given superhuman strength by visiting Martians. A burly character actor, he was
-  in On the Waterfront, The Shaggy Dog and True Grit.
+born_place: "Nashville, Tennessee"
 relevance: core
 ids:
   wikidata: Q3161480
   imdb: nm0922599
+bio: >-
+  James Westerfield was O'Toole in "Mr. Dingle, the Strong" (1961), Rod Serling's comedy about a weak little
+  man, played by Burgess Meredith, who is given enormous strength by visitors from Mars. Born in Nashville,
+  Tennessee, the son of a candy maker, and raised in Detroit, he learned his trade at the Pasadena
+  Playhouse. On Broadway he won two New York Drama Critics' awards for supporting parts, in The Madwoman of
+  Chaillot and Detective Story. He also directed more than 50 musicals in his own summer tent in Danbury,
+  Connecticut, and was the first stage director of the Greek Theatre in Los Angeles. On film he was Big Mac
+  in On the Waterfront (1954), and Officer Hanson in three Disney comedies, beginning with The Shaggy Dog
+  (1959). He was Judge Parker in True Grit (1969).
+timeline:
+- date: "1913-03-22"
+  text: "Born in Nashville, Tennessee"
+- date: "1940"
+  text: "The Howards of Virginia, his first film"
+- date: "1954"
+  text: "On the Waterfront, as Big Mac"
+- date: "1959"
+  text: "The Shaggy Dog, as Officer Hanson"
+- date: "1961-03-03"
+  text: "\"Mr. Dingle, the Strong\" airs"
+- date: "1965"
+  text: "The Sons of Katie Elder"
+- date: "1969"
+  text: "True Grit, as Judge Parker"
+- date: "1971-09-20"
+  text: "Dies in Woodland Hills, California, aged 58"
 sources:
 - title: James Westerfield - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Westerfield
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: James Westerfield"
   url: https://www.wikidata.org/wiki/Q3161480
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

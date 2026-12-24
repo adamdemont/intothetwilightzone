@@ -5,22 +5,46 @@ born_place: "Hartford, Connecticut"
 died_place: "Falmouth, Maine"
 roles:
 - actor
-bio: >-
-  Gary Merrill starred as Joseph Paradine, a Confederate scout who finds a book of witchcraft that could win the
-  war, in Serling's "Still Valley" (1961). He played Bill Sampson in All About Eve and was married to Bette Davis
-  from 1950 to 1960.
 relevance: core
 ids:
   wikidata: Q562339
   imdb: nm0581282
+bio: >-
+  Gary Merrill was Joseph Paradine, the Confederate scout who is offered victory by witchcraft and must
+  decide what it would cost, in Rod Serling's "Still Valley" (1961). Born in Hartford, Connecticut, he
+  studied at Bowdoin and Trinity colleges and began to act in 1944, while he was in the Army Air Forces, in
+  Winged Victory. On radio he was Batman on the Superman series. In films he was Colonel Davenport in Twelve
+  O'Clock High (1949) and Bill Sampson, the director, in All About Eve (1950), opposite Bette Davis; they
+  were married from 1950 to 1960. He starred on television in Justice (1954 to 1956) and The Reporter
+  (1964). Later films include The Great Impostor (1961), Clambake (1967) and Huckleberry Finn (1974), as
+  Pap.
+timeline:
+- date: "1915-08-02"
+  text: "Born in Hartford, Connecticut"
+- date: "1944"
+  text: "Winged Victory, his first stage part"
+- date: "1949"
+  text: "Twelve O'Clock High, as Colonel Davenport"
+- date: "1950"
+  text: "All About Eve, as Bill Sampson"
+- date: "1954"
+  text: "Justice, on television, as Jason Tyler"
+- date: "1961-11-24"
+  text: "\"Still Valley\" airs"
+- date: "1964"
+  text: "The Reporter, on television"
+- date: "1990-03-05"
+  text: "Dies in Falmouth, Maine, aged 74"
 sources:
 - title: Gary Merrill - Wikipedia
   url: https://en.wikipedia.org/wiki/Gary_Merrill
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Gary Merrill"
   url: https://www.wikidata.org/wiki/Q562339
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -5,18 +5,42 @@ born: '1913-03-03'
 died: '2005-11-18'
 born_place: "New York City, New York"
 died_place: "Woodland Hills, California"
-bio: >-
-  Harold J. Stone starred in "The Arrival" (1961) as Grant Sheckly, the veteran FAA investigator who has never failed
-  to solve a case until an airliner lands with nobody aboard. A prolific character actor, he appeared in Hitchcock's
-  The Wrong Man, Spartacus and The Greatest Story Ever Told, and on television in Bridget Loves Bernie and My World
-  and Welcome to It.
 relevance: core
 ids:
   wikidata: Q1585876
   imdb: nm0831905
+bio: >-
+  Harold J. Stone was Grant Sheckly, the investigator with a perfect record who is sent to explain an
+  airliner that has landed with nobody on board, in Rod Serling's "The Arrival" (1961). Born Harold
+  Hochstein in New York City, the only child of a Jewish acting family, he was on stage with his father at
+  six. He gave up medical studies to support his mother, and was on Broadway from 1939, in A Bell for Adano,
+  One Touch of Venus and Stalag 17. In 1956 alone he was in The Harder They Fall, Somebody Up There Likes Me
+  and Hitchcock's The Wrong Man. He was David in Spartacus (1960), and Dr. Brant in X: The Man with the
+  X-ray Eyes (1963). On television he was a regular on My World and Welcome to It and Bridget Loves Bernie.
+  A part on The Nurses brought him an Emmy nomination in 1964.
+timeline:
+- date: "1913-03-03"
+  text: "Born in New York City"
+- date: "1919"
+  text: "On stage with his father at six"
+- date: "1939"
+  text: "Morning Star, on Broadway"
+- date: "1956"
+  text: "The Wrong Man, as Lieutenant Bowers"
+- date: "1960"
+  text: "Spartacus, as David"
+- date: "1961-09-22"
+  text: "\"The Arrival\" airs"
+- date: "1964"
+  text: "Emmy nomination, for The Nurses"
+- date: "1972"
+  text: "Bridget Loves Bernie, as Sam Steinberg"
+- date: "2005-11-18"
+  text: "Dies in Woodland Hills, California, aged 92"
 sources:
 - title: Harold J. Stone - Wikipedia
   url: https://en.wikipedia.org/wiki/Harold_J._Stone
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Harold J. Stone"
@@ -24,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

@@ -5,21 +5,45 @@ born_place: "Los Angeles, California"
 died_place: "Edmonds, Washington"
 roles:
 - actor
-bio: >-
-  Helen Westcott played the wife of hit-and-run driver Oliver Pope in "You Drive" (1964). She appeared in The Gunfighter
-  opposite Gregory Peck and in many 1950s films and television dramas.
 relevance: core
 ids:
   wikidata: Q1601877
   imdb: nm0922505
+bio: >-
+  Helen Westcott was Lillian Pope, whose husband has run down a boy with his car and will not say so, in
+  Earl Hamner Jr.'s "You Drive" (1964). Born Myrthas Helen Hickman in Los Angeles, California, the daughter
+  of the singer Hazel McArthur and the Warner Bros. actor Gordon Westcott, she was in vaudeville with her
+  mother at two. At seven she began a nine-year run in Los Angeles as the daughter in The Drunkard. Her best
+  film part was Peggy Walsh, in The Gunfighter (1950), with Gregory Peck. She was also in Gun Belt (1953),
+  Abbott and Costello Meet Dr. Jekyll and Mr. Hyde (1953), God's Little Acre (1958) and Studs Lonigan
+  (1960), and on Perry Mason, Bonanza, Wanted Dead or Alive and The Alfred Hitchcock Hour.
+timeline:
+- date: "1928-01-01"
+  text: "Born in Los Angeles, California"
+- date: "1934"
+  text: "Thunder Over Texas"
+- date: "1935"
+  text: "Begins nine years in The Drunkard, on stage in Los Angeles"
+- date: "1950"
+  text: "The Gunfighter, as Peggy Walsh"
+- date: "1953"
+  text: "Abbott and Costello Meet Dr. Jekyll and Mr. Hyde"
+- date: "1958"
+  text: "God's Little Acre"
+- date: "1964-01-03"
+  text: "\"You Drive\" airs"
+- date: "1998-03-17"
+  text: "Dies in Edmonds, Washington, aged 70"
 sources:
 - title: Helen Westcott - Wikipedia
   url: https://en.wikipedia.org/wiki/Helen_Westcott
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Helen Westcott"
   url: https://www.wikidata.org/wiki/Q1601877
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

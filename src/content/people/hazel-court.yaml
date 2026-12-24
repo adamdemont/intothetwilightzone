@@ -1,27 +1,51 @@
 name: Hazel Court
 born: '1926-02-10'
 died: '2008-04-15'
-born_place: "Sutton Coldfield, United Kingdom"
 died_place: "Alpine Meadows, California"
 roles:
 - actor
-bio: >-
-  Hazel Court played Charlotte Scott, a nervous fashion editor recovering in an isolated mountain cabin who is visited
-  by something enormous, in "The Fear," a fifth-season episode. An English actress, she became a leading lady of
-  Gothic horror in Hammer's The Curse of Frankenstein and in Roger Corman's Poe films The Premature Burial, The
-  Raven and The Masque of the Red Death. In later life she worked as a sculptor.
+born_place: "Birmingham, England"
 relevance: core
 ids:
   wikidata: Q272335
   imdb: nm0183764
+bio: >-
+  Hazel Court was Charlotte Scott, a fashion editor alone in a mountain cabin with something very large
+  outside, in Rod Serling's "The Fear" (1964). She was one of only two actors in it, with Peter Mark
+  Richman. By then she was a queen of horror films. Born in Birmingham, England, the daughter of a
+  cricketer, she studied at the Birmingham Repertory Theatre and had a small part in the film Champagne
+  Charlie (1944). She was Elizabeth in The Curse of Frankenstein (1957) for Hammer, and then starred in
+  three of Roger Corman's films from Edgar Allan Poe: The Premature Burial (1962), The Raven (1963) and The
+  Masque of the Red Death (1964). On television she starred in Dick and the Duchess and was on Alfred
+  Hitchcock Presents several times. She later worked as a painter and sculptor. Her autobiography, Horror
+  Queen, came out a week after she died.
+timeline:
+- date: "1926-02-10"
+  text: "Born in Birmingham, England"
+- date: "1944"
+  text: "Champagne Charlie, her first film"
+- date: "1957"
+  text: "The Curse of Frankenstein, as Elizabeth"
+- date: "1962"
+  text: "The Premature Burial"
+- date: "1963"
+  text: "The Raven, as Lenore"
+- date: "1964"
+  text: "The Masque of the Red Death, as Juliana"
+- date: "1964-05-29"
+  text: "\"The Fear\" airs"
+- date: "2008-04-15"
+  text: "Dies near Lake Tahoe, California, aged 82; her autobiography, Horror Queen, follows"
 sources:
 - title: Hazel Court - Wikipedia
   url: https://en.wikipedia.org/wiki/Hazel_Court
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Hazel Court"
   url: https://www.wikidata.org/wiki/Q272335
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

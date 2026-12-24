@@ -2,21 +2,44 @@ name: Henry Corden
 roles:
 - actor
 - voice actor
+died_place: "Sherman Oaks, California"
 born: '1920-01-06'
 died: '2005-05-19'
 born_place: "Montreal, Canada"
-died_place: "Encino, California"
-bio: >-
-  Henry Corden played one of the villagers of the Mexican border town who turn on a stranded alien in "The Gift"
-  (1962). A character actor in films such as The Ten Commandments, he became best known as a voice actor, taking
-  over the role of Fred Flintstone from Alan Reed in 1977 and voicing him for nearly three decades.
 relevance: core
 ids:
   wikidata: Q707717
   imdb: nm0179478
+bio: >-
+  Henry Corden was Sanchez, one of the frightened villagers in Rod Serling's "The Gift" (1962). Millions
+  know his voice, if not his face: he was Fred Flintstone. He first sang for Fred in The Man Called
+  Flintstone (1966), and took over the part when Alan Reed died in 1977. Born Henry Cohen in Montreal,
+  Canada, he moved with his family to the Bronx as a child and reached Hollywood in the 1940s. He was in The
+  Secret Life of Walter Mitty (1947), The Asphalt Jungle (1950) and The Ten Commandments (1956). On
+  television he was Mr. Babbitt, the landlord, on The Monkees, and a guest on Hogan's Heroes and McHale's
+  Navy. His other cartoon voices include Paw Rugg on Atom Ant, General Urko on Return to the Planet of the
+  Apes and Ookla the Mok on Thundarr the Barbarian.
+timeline:
+- date: "1920-01-06"
+  text: "Born in Montreal, Canada"
+- date: "1947"
+  text: "The Secret Life of Walter Mitty"
+- date: "1956"
+  text: "The Ten Commandments"
+- date: "1962-04-27"
+  text: "\"The Gift\" airs"
+- date: "1966"
+  text: "The Man Called Flintstone, singing for Fred; The Monkees, as Mr. Babbitt"
+- date: "1977"
+  text: "Takes over as the voice of Fred Flintstone"
+- date: "1980"
+  text: "Thundarr the Barbarian, as Ookla the Mok"
+- date: "2005-05-19"
+  text: "Dies in Sherman Oaks, California, aged 85"
 sources:
 - title: Henry Corden - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Corden
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Henry Corden"
@@ -24,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

@@ -5,22 +5,48 @@ born_place: "Fairfield, Alabama"
 died_place: "Nashville, Tennessee"
 roles:
 - actor
-bio: >-
-  George Lindsey played a deputy in "I Am the Night—Color Me Black," Serling's fifth-season parable in which the
-  sun fails to rise on a town after an execution born of hatred. He became famous as the good-natured mechanic Goober
-  Pyle on The Andy Griffith Show and Mayberry R.F.D., and played the role for two decades on Hee Haw.
 relevance: core
 ids:
   wikidata: Q1345198
   imdb: nm0512357
+bio: >-
+  George Lindsey was Deputy Pierce in "I Am the Night—Color Me Black" (1964), Rod Serling's angry fable of a
+  town where the sun will not rise on the morning of an execution. It was a hard, serious part, in the year
+  he first played the one he is remembered for: Goober Pyle, the good-natured mechanic. He was Goober on The
+  Andy Griffith Show, on Mayberry R.F.D. and for twenty years on Hee Haw. Born in Fairfield, Alabama, and
+  raised by his grandparents in Jasper, he was a college quarterback, an Air Force man and a teacher before
+  he studied at the American Theatre Wing in New York. His voice is in three Disney films, The Aristocats,
+  Robin Hood and The Rescuers. He raised more than a million dollars for the Alabama Special Olympics, and
+  founded a film festival at the University of North Alabama.
+timeline:
+- date: "1928-12-17"
+  text: "Born in Fairfield, Alabama"
+- date: "1952"
+  text: "Graduates from college in Florence, Alabama"
+- date: "1956"
+  text: "Enters the American Theatre Wing in New York"
+- date: "1964"
+  text: "The Andy Griffith Show, as Goober Pyle"
+- date: "1964-03-27"
+  text: "\"I Am the Night—Color Me Black\" airs"
+- date: "1970"
+  text: "The Aristocats, as the voice of Lafayette"
+- date: "1972"
+  text: "Hee Haw"
+- date: "1998"
+  text: "Founds a film festival at the University of North Alabama"
+- date: "2012-05-06"
+  text: "Dies in Nashville, Tennessee, aged 83"
 sources:
 - title: George Lindsey - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Lindsey
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: George Lindsey"
   url: https://www.wikidata.org/wiki/Q1345198
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

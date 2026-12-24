@@ -5,17 +5,40 @@ born: '1933-09-27'
 died: '1996-08-27'
 born_place: "Cleveland, Ohio"
 died_place: "Las Vegas Valley, Nevada"
-bio: >-
-  Greg Morris played Lieutenant Woodard, the officer who finds his tank crew's helmets at Little Bighorn, in "The
-  7th Is Made Up of Phantoms" (1963). He became one of the first Black stars of a hit drama as electronics expert
-  Barney Collier on Mission: Impossible, and later appeared on Vega$.
 relevance: core
 ids:
   wikidata: Q434501
   imdb: nm0606569
+bio: >-
+  Greg Morris was Lieutenant Woodard in Rod Serling's "The 7th Is Made Up of Phantoms" (1963), in which
+  three National Guardsmen on maneuvers find themselves following Custer to the Little Bighorn. Born in
+  Cleveland, Ohio, the son of a jazz trumpeter, he served in the Army during the Korean War and went to the
+  University of Iowa on the G.I. Bill, where he had a jazz program on the campus radio station. From 1966 to
+  1973 he was Barney Collier, the electronics expert, on Mission: Impossible, one of the first leading parts
+  for a Black actor in an American drama series, and he returned to it in the revival of 1988. He was
+  Lieutenant Nelson on Vega$ from 1978 to 1981. He was also on The Dick Van Dyke Show, Sanford and Son,
+  Roots: The Next Generations and Murder, She Wrote. His son Phil and daughter Iona are actors.
+timeline:
+- date: "1933-09-27"
+  text: "Born in Cleveland, Ohio"
+- date: "1963"
+  text: "The Dick Van Dyke Show, as Mr. Peters"
+- date: "1963-12-06"
+  text: "\"The 7th Is Made Up of Phantoms\" airs"
+- date: "1966"
+  text: "Mission: Impossible, as Barney Collier"
+- date: "1978"
+  text: "Vega$, as Lieutenant Dave Nelson"
+- date: "1979"
+  text: "Roots: The Next Generations"
+- date: "1988"
+  text: "Returns as Barney Collier in the new Mission: Impossible"
+- date: "1996-08-27"
+  text: "Dies in Las Vegas, Nevada, aged 62"
 sources:
 - title: Greg Morris - Wikipedia
   url: https://en.wikipedia.org/wiki/Greg_Morris
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Greg Morris"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Another twenty people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for twenty more people, among them James Daly ("A Stop at Willoughby"), Howard Morris ("I Dream of
+  Genie"), Hazel Court ("The Fear"), Gary Merrill ("Still Valley"), Fred Clark, Greg Morris, Harold J. Stone and Henry Jones.
+- See five corrected facts on the Corrections page, among them that George E. Stone played Fenwick, not the professor, in "Once Upon a Time".
+
+Known not to work yet:
+- About 180 people of the original series still have short pages.
+
 ## 2026-12-24 — Search that knows what you mean
 
 Visitors can now:

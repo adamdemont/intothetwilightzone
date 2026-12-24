@@ -1,26 +1,50 @@
 name: James Broderick
 born: '1927-03-07'
 died: '1982-11-01'
-born_place: "Sullivan County, New Hampshire"
 died_place: "New Haven, Connecticut"
 roles:
 - actor
-bio: >-
-  James Broderick played one of the stranded colonists in "On Thursday We Leave for Home" (1963), Serling's hour-long
-  episode about a leader who will not give up power. He starred as Doug Lawrence on the drama Family, appeared in
-  Dog Day Afternoon, and was the father of Matthew Broderick.
+born_place: "Charlestown, New Hampshire"
 relevance: core
 ids:
   wikidata: Q718691
   imdb: nm0110814
+bio: >-
+  James Broderick was Al Bains, one of the colonists waiting for the ship home, in Rod Serling's "On
+  Thursday We Leave for Home" (1963). Born in Charlestown, New Hampshire, he was in the Navy in 1945 and
+  studied to be a doctor at the University of New Hampshire, where a part in Shaw's Arms and the Man set him
+  on another course. He starred in the police series Brenner, as Ernie Brenner. His films include The Group
+  (1966), Alice's Restaurant (1969), The Taking of Pelham One Two Three (1974), as the train driver, and Dog
+  Day Afternoon (1975), as the FBI man. From 1976 to 1980 he was Doug Lawrence, the father, on Family, which
+  brought him an Emmy nomination. For public television he played Jean Shepherd's "Old Man", years before
+  the same character was in the film A Christmas Story. He was the father of the actor Matthew Broderick.
+timeline:
+- date: "1927-03-07"
+  text: "Born in Charlestown, New Hampshire"
+- date: "1963-05-02"
+  text: "\"On Thursday We Leave for Home\" airs"
+- date: "1969"
+  text: "Alice's Restaurant, as Ray Brock"
+- date: "1974"
+  text: "The Taking of Pelham One Two Three"
+- date: "1975"
+  text: "Dog Day Afternoon"
+- date: "1976"
+  text: "Family, as Doug Lawrence"
+- date: "1978"
+  text: "Emmy nomination for Family"
+- date: "1982-11-01"
+  text: "Dies in New Haven, Connecticut, aged 55"
 sources:
 - title: James Broderick - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Broderick
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: James Broderick"
   url: https://www.wikidata.org/wiki/Q718691
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

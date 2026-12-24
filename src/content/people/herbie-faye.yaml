@@ -1,21 +1,44 @@
 name: Herbie Faye
 roles:
 - actor
+born_place: "Galicia, Austria-Hungary"
 born: '1899-02-02'
 died: '1980-06-28'
-born_place: "New York City, New York"
 died_place: "Las Vegas, Nevada"
-bio: >-
-  Herbie Faye appeared in "A Kind of a Stopwatch" (1963), the comic fifth-season story of a bore who acquires a
-  watch that stops time. A vaudeville and burlesque comic, he was a regular on The Phil Silvers Show as Private
-  Fender and later appeared on Car 54, Where Are You? and The Dick Van Dyke Show.
 relevance: core
 ids:
   wikidata: Q3133885
   imdb: nm0269667
+bio: >-
+  Herbie Faye was Joe Palucci, the bartender who has to listen to the greatest bore in town, in "A Kind of a
+  Stopwatch" (1963). He had already worked from a Rod Serling script: he was Charlie the bartender in the
+  film of Requiem for a Heavyweight (1962). Born in Galicia, then part of Austria-Hungary, he was a
+  vaudeville comedian. In 1928 he took on a young straight man named Phil Silvers, and the two stayed
+  friends and colleagues for life. Faye was with Silvers in Top Banana, on Broadway (1951) and on film, was
+  Corporal Fender on The Phil Silvers Show for its whole run, and was a regular on The New Phil Silvers
+  Show. His other films include The Harder They Fall (1956), The Fortune Cookie (1966) and Thoroughly Modern
+  Millie (1967). His last was Melvin and Howard (1980).
+timeline:
+- date: "1899-02-02"
+  text: "Born in Galicia, Austria-Hungary"
+- date: "1928"
+  text: "Phil Silvers joins his vaudeville act"
+- date: "1951"
+  text: "Top Banana, on Broadway"
+- date: "1955"
+  text: "The Phil Silvers Show, as Corporal Fender"
+- date: "1962"
+  text: "Requiem for a Heavyweight, from Rod Serling's script, as Charlie"
+- date: "1963-10-18"
+  text: "\"A Kind of a Stopwatch\" airs"
+- date: "1980"
+  text: "Melvin and Howard, his last film"
+- date: "1980-06-28"
+  text: "Dies in Las Vegas, Nevada, aged 81"
 sources:
 - title: Herbie Faye - Wikipedia
   url: https://en.wikipedia.org/wiki/Herbie_Faye
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Herbie Faye"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

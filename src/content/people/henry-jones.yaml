@@ -5,23 +5,48 @@ born_place: "New Jersey, United States"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Henry Jones played J. Hardy Hempstead, the guardian angel who briefly gives Orson Bean's misfit a conventional
-  life, in "Mr. Bevis," and later appeared in the Night Gallery segment "You Can't Get Help Like That Anymore."
-  He won a Tony Award for Sunrise at Campobello. On screen he is remembered as the coroner in Vertigo and appeared
-  in The Bad Seed and Butch Cassidy and the Sundance Kid; on television he was a regular on Phyllis and Mrs. Columbo.
 relevance: core
 ids:
   wikidata: Q1375484
   imdb: nm0428216
+bio: >-
+  Henry Jones was J. Hardy Hempstead, the guardian angel who straightens out Orson Bean's life for a while,
+  in Rod Serling's "Mr. Bevis" (1960). He was on Night Gallery too, in "You Can't Get Help Like That
+  Anymore" (1972), also by Serling. Born in New Jersey and raised in Philadelphia, he was on Broadway from
+  1938, when he was in Maurice Evans's Hamlet, and in the Army he was in Irving Berlin's This Is the Army.
+  He was Leroy Jessup in The Bad Seed, on Broadway and on film (1956), and won a Tony Award for Sunrise at
+  Campobello. His best-known films are 3:10 to Yuma (1957), Vertigo (1958), as the coroner, and Support Your
+  Local Sheriff! (1969). On television he was Judge Dexter on Phyllis. He worked into his late seventies, in
+  Arachnophobia and The Grifters (both 1990).
+timeline:
+- date: "1912-08-01"
+  text: "Born in New Jersey"
+- date: "1938"
+  text: "Hamlet, on Broadway, with Maurice Evans"
+- date: "1956"
+  text: "The Bad Seed, on film, as Leroy"
+- date: "1958"
+  text: "Vertigo, as the coroner"
+- date: "1960-06-03"
+  text: "\"Mr. Bevis\" airs"
+- date: "1972-02-23"
+  text: "Night Gallery, \"You Can't Get Help Like That Anymore\""
+- date: "1975"
+  text: "Phyllis, as Judge Dexter"
+- date: "1990"
+  text: "Arachnophobia and The Grifters"
+- date: "1999-05-17"
+  text: "Dies in Los Angeles, California, aged 86"
 sources:
 - title: Henry Jones (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Jones_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Henry Jones (actor)"
   url: https://www.wikidata.org/wiki/Q1375484
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
