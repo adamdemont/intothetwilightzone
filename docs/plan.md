@@ -78,9 +78,10 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | 1 | **T1 Room to grow** | Built 2026-12-24 | Done |
 | 2 | **T2 Security headers** | Built and enforced 2026-12-24 | Done |
 | 3 | **T3 How we source, and corrections** | The page a rights holder would read first. | Built 2026-12-24 |
-| 4 | **T4 One Community page** | Approved 2026-12-10; ten empty forums look abandoned. | 1 pull request |
+| 4 | **T4 One Community page** | Approved 2026-12-10; ten empty forums look abandoned. **On hold:** Adam skipped the mockup card on 2026-12-24. | 1 pull request |
 | 5 | **D1 People in depth** | The biggest content gap. | Batches of about 40 people |
 | 6 | **P1 Play, second pass** | The thinnest group: 23 of 45 games have one source. | 2 pull requests |
+| 7 | **R1 to R6 Expert rounds** | Adam, 2026-12-24: cover the whole franchise and all it influenced, and make each section worth playing with. R1 runs beside D1. | 6 rounds |
 
 Fitted in alongside: a published source for each of the 128 records that rest only on Adam's spreadsheets, the "Not filmed" list for Night Gallery, splitting the three heavy pages, the gap before Favorite while vote counts load, and one spelling style throughout.
 
@@ -237,6 +238,49 @@ and checks. None writes to the live database, and any later step that would stop
   Passes: the table says nod, unofficial. 3. *"What do I need for the VR game?"* Platforms are listed; nothing says if it is
   still sold: same gap.
 
+### R1 to R6 Expert rounds (every grouping)
+
+Asked for by Adam, 2026-12-24: cover the whole franchise and everything it influenced, in "robust, interactive, entertaining and
+informative ways", with a team of experts working round by round.
+
+**Where coverage stands.** The menu has a home for every part of the franchise. But the plans so far grew from lists we
+already had, and none asked "what is missing altogether?" A word search of all 7,173 records on 2026-12-24 found these
+thin. The counts are records that mention the subject at all, so the real number is lower:
+
+| Thin or missing | Mentions today | Where it would live |
+|---|---|---|
+| The show abroad: dubs, foreign titles, who aired it and when | 32, mostly foreign-language books | Television, episode pages |
+| Influence outside English-language film and TV (Japan, Korea, India, Latin America) | About 20 | Legacy |
+| Everyday language: "Twilight Zone" in dictionaries, news, courts, medicine and politics | Scattered, never gathered | Legacy |
+| Fans: clubs, fanzines, fan films, fan fiction, conventions | 2 to 4 each | Legacy, Events |
+| Teaching: lesson plans, school readers, college courses | 9 | Read |
+| Online video: essays, reaction series, channels | 9 | Legacy, Media Library |
+| Selling the show: original sponsors, network promotion, ratings | Sponsors are named, never told as a story | Television |
+| Captions and audio description: which releases have them | 0 | Where to watch |
+| Quotes about it by people it inspired | 34 | Media Library |
+
+**Rounds.** One expert speaks at a time; each must name something missing, wrong or dull, or be replaced by a sharper choice.
+Every finding becomes a record, a fix, or a "no" with a reason in [rounds.md](rounds.md), with the round's real start and end.
+
+| Round | Question | Team for the round | Ends when |
+|---|---|---|---|
+| **R1 The franchise** | Is every official thing here? | *Television archivist* (air dates, syndication packages, marathons); *home-video cataloger* (regions, extras, captions); *licensing manager* (who was licensed, for what, when); *international television sales historian* (foreign titles, dubs, bans); *radio and theme-park historian* | Each official list we can read (series, films, radio, discs, books, comics, games, attractions, stage) is compared line by line, and each gap is filled or explained |
+| **R2 What it inspired** | What outside our lists owes it a debt? | *Adaptation scholar*; *world-cinema programmer* (Japan, Korea, India, Latin America); *music historian* (samples, lyrics); *games critic*; *comics editor*; *skeptical fact-checker* (influence against mere likeness) | A search in each medium and region finds nothing new worth keeping |
+| **R3 Life around it** | How did it enter ordinary life? | *Lexicographer* (dated first uses); *political reporter*; *middle-school English teacher*; *fan-convention organizer*; *advertising historian* | Each thin row above has records or a stated reason |
+| **R4 Play with it** | What can a visitor do here, not just read? | *Museum exhibit designer*; *puzzle and trivia editor*; *interaction designer*; *game designer*; *screen-reader user* | Every menu group has one thing worth doing that works on a phone, by keyboard and without an account |
+| **R5 Understand it** | Does each page reward a newcomer and a scholar? | *Newcomer who has seen no episode*; *Serling scholar*; *documentary editor* (story and pace); *plain-language editor*; *teacher with no budget* | The 20 most linked pages each open with the answer and lead somewhere good |
+| **R6 Fresh eyes** | What did we all miss? | A different team: *rival fan-site editor*; *studio franchise manager*; *librarian*; *lapsed fan aged 70*; *teenager on a phone* | A full pass finds nothing important; otherwise the rounds it points to run again |
+
+- **What visitors can already do:** episode finder, quiz, six degrees, map, timeline, episode of the day, viewing paths, thumbs up and
+  down, own lists. **First ideas for R4** (each shown to Adam as a mockup before it is built): plan your own New Year's
+  marathon and print it; guess the episode from its opening narration, a sentence at a time; follow one theme from an
+  episode to everything it inspired; a pinball and arcade "where to play" finder; today in Zone history on the home page.
+- **Order:** R1 starts now, beside the people pages, because what it finds may change what comes after. R2 and R3 follow Play;
+  R4 to R6 come last, once there is something complete to judge.
+- **Cost:** none. Reading, records and static pages. Anything interactive runs in the visitor's browser and stores nothing on
+  the server. An idea that would need the live database or a paid service stops for Adam's yes.
+- **These are viewpoints taken on in turn, not real people.** Where a real professional should check something, the log says so.
+
 ## Exit checks
 
 The site is ready to show to the Rod Serling Memorial Foundation and, later, CBS/Paramount when:
@@ -246,4 +290,5 @@ The site is ready to show to the Rod Serling Memorial Foundation and, later, CBS
 - [x] How we source and Corrections are public (T3).
 - [ ] Every tier A person is finished (D1).
 - [ ] No published fact rests only on Adam's spreadsheets (128 records do today): confirmed elsewhere or labelled "unverified".
+- [ ] Expert rounds R1 to R6 have each ended by their own test.
 - [ ] Every row in log.md, "Waiting on Adam", marked **before outreach** is done.
