@@ -1,22 +1,48 @@
 name: Martin Kosleck
 roles:
 - actor
+born_place: "Barkotzen, Pomerania, Germany (now Barkocin, Poland)"
 born: '1904-03-24'
 died: '1994-01-15'
 died_place: "Santa Monica, California"
-bio: >-
-  Martin Kosleck appeared in "The Devil Is Not Mocked" (1971), Night Gallery's wartime tale in which a Nazi unit
-  occupying a Balkan castle discovers that its host, played by Francis Lederer, is Count Dracula. The German-born
-  actor, who left his homeland in the early 1930s, became Hollywood's most frequent portrayer of Joseph Goebbels,
-  beginning with Confessions of a Nazi Spy (1939), and also played sinister roles in Universal horror films such
-  as The Mummy's Curse and House of Horrors.
 relevance: related
 ids:
   wikidata: Q114683
   imdb: nm0467170
+bio: >-
+  Martin Kosleck was in "The Devil Is Not Mocked" (1971) on Night Gallery, in which a Nazi unit takes over
+  the castle of Count Dracula. Born Nicolaie Yoshkin in Pomerania, he was in German films from 1927, left
+  the country in 1931, and reached New York the next year. In Hollywood he became known for playing Nazis.
+  He was Joseph Goebbels in Confessions of a Nazi Spy (1939), The Hitler Gang (1944) and Hitler (1962), and
+  once more on television. He was also in the horror film House of Horrors (1946). His many television parts
+  included The Outer Limits, Thriller, Batman, as Professor Avery Evans Charm, and Hogan's Heroes (1970). He
+  was a painter as well, who made portraits of Bette Davis and Marlene Dietrich and lived by his painting
+  between films.
+timeline:
+- date: "1904-03-24"
+  text: "Born in Barkotzen, Pomerania, now Barkocin, Poland"
+- date: "1927"
+  text: "His first film, in Germany"
+- date: "1931"
+  text: "Leaves Germany"
+- date: "1939"
+  text: "Confessions of a Nazi Spy, as Goebbels"
+- date: "1944"
+  text: "The Hitler Gang, as Goebbels"
+- date: "1946"
+  text: "House of Horrors"
+- date: "1962"
+  text: "Hitler, as Goebbels"
+- date: "1971-10-27"
+  text: "Night Gallery, \"The Devil Is Not Mocked\""
+- date: "1980"
+  text: "The Man with Bogart's Face, his last film"
+- date: "1994-01-15"
+  text: "Dies in Santa Monica, California, aged 89"
 sources:
 - title: Martin Kosleck - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Kosleck
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Martin Kosleck"
@@ -24,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died place, identifiers (Wikidata, IMDb). Corrects died from 1994-01-16 to 1994-01-15: Wikidata and the Wikipedia article (revision 1384385114) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

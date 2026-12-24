@@ -5,17 +5,41 @@ born: '1945-12-04'
 died: '2025-12-31'
 born_place: "Manhattan, New York"
 died_place: "New York City, New York"
-bio: >-
-  Jon Korkes played Victor, the disfigured teenage son whose father arranges to send him to another planet, in Rod
-  Serling's Night Gallery segment "The Different Ones" (1971). His film work includes Catch-22, The Day of the Dolphin
-  and Little Murders.
 relevance: related
 ids:
   wikidata: Q1101426
   imdb: nm0466300
+bio: >-
+  Jon Korkes played Victor, the son whose father sends him to live on another planet, in Rod Serling's "The
+  Different Ones" (1971) on Night Gallery. Born in New York and raised in Marblehead, Massachusetts, he
+  began in the theater in Jules Feiffer's Little Murders, directed by Alan Arkin, and was in the film of the
+  play (1971). In Catch-22 (1970) he played Snowden. His other films include The Day of the Dolphin (1973),
+  Cinderella Liberty (1973), The Front Page (1974), Two-Minute Warning (1976), Between the Lines (1977) and
+  Riding in Cars with Boys (2001). On television he was corrections officer Tom Robinson in Oz, from 2001 to
+  2003. He was for many years a member of the Stella Adler Studio of Acting.
+timeline:
+- date: "1945-12-04"
+  text: "Born in New York"
+- date: "1968"
+  text: "Little Murders, on stage"
+- date: "1970"
+  text: "Catch-22, as Snowden"
+- date: "1971"
+  text: "Little Murders, the film"
+- date: "1971-12-29"
+  text: "Night Gallery, \"The Different Ones\""
+- date: "1973"
+  text: "The Day of the Dolphin; Cinderella Liberty"
+- date: "1974"
+  text: "The Front Page"
+- date: "2001"
+  text: "Oz, on television, as Tom Robinson"
+- date: "2025-12-31"
+  text: "Dies in New York, aged 80"
 sources:
 - title: Jon Korkes - Wikipedia
   url: https://en.wikipedia.org/wiki/Jon_Korkes
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Jon Korkes"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

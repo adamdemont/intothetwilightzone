@@ -5,24 +5,49 @@ born_place: "Vienna, Austria"
 died_place: "Beverly Hills, California"
 roles:
 - actor
-bio: >-
-  Helmut Dantine played the Nazi general whose troops meet a terrible host in "The Devil Is Not Mocked" (1971),
-  the Night Gallery segment hosted within the story by Francis Lederer's Dracula figure. The Austrian-born actor
-  fled the Anschluss and became a Warner Bros. contract player, appearing in Casablanca, Mrs. Miniver and Passage
-  to Marseille.
 relevance: related
 ids:
   wikidata: Q743056
   imdb: nm0200626
+bio: >-
+  Helmut Dantine played the Nazi general who takes the wrong castle in "The Devil Is Not Mocked" (1971) on
+  Night Gallery. The part had an echo in his own life. Born Helmut Guttmann in Vienna, he was arrested at
+  19, when Germany took Austria in 1938, and held for about three months in a camp before his parents won
+  his release and sent him to California. He acted at the Pasadena Playhouse, was signed by Warner Bros.,
+  and had his first credited role in Mrs. Miniver (1942). He was in Casablanca (1942), Edge of Darkness
+  (1943), Northern Pursuit (1943) and Passage to Marseille (1944), and later in War and Peace (1956). He
+  directed Thundering Jets (1958), and was executive producer of three films in the 1970s, among them Bring
+  Me the Head of Alfredo Garcia (1974).
+timeline:
+- date: "1918-10-07"
+  text: "Born in Vienna, Austria"
+- date: "1938"
+  text: "Arrested in Vienna; released and sent to California"
+- date: "1942"
+  text: "Mrs. Miniver; Casablanca"
+- date: "1943"
+  text: "Edge of Darkness; Northern Pursuit"
+- date: "1956"
+  text: "War and Peace"
+- date: "1958"
+  text: "Directs Thundering Jets"
+- date: "1971-10-27"
+  text: "Night Gallery, \"The Devil Is Not Mocked\""
+- date: "1974"
+  text: "Bring Me the Head of Alfredo Garcia, as executive producer"
+- date: "1982-05-02"
+  text: "Dies in Beverly Hills, California, aged 63"
 sources:
 - title: Helmut Dantine - Wikipedia
   url: https://en.wikipedia.org/wiki/Helmut_Dantine
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Helmut Dantine"
   url: https://www.wikidata.org/wiki/Q743056
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Twenty-four more people of Night Gallery
+
+Visitors can now:
+- Read a full page, with a dated timeline, for twenty-four more people of Night Gallery, among them the writer Robert Bloch, Bobby Darin
+  ("Dead Weight"), Slim Pickens, Cornel Wilde ("Deliveries in the Rear"), Francis Lederer and Helmut Dantine ("The Devil Is Not Mocked"),
+  Gilbert Roland ("The Waiting Room"), Jill Ireland, Tim Matheson, Denise Nicholas, Lorraine Gary, Michele Lee and Kenneth Tobey.
+- See one corrected fact, about whom Jill Ireland played in "The Ghost of Sorworth Place".
+
+Known not to work yet:
+- About 105 more people of Night Gallery still have short pages; they are next.
+
 ## 2026-12-24 — Twenty-four people of Night Gallery
 
 Visitors can now:

@@ -5,17 +5,39 @@ born: '1941-09-08'
 died: '1988-12-07'
 born_place: "Wichita, Kansas"
 died_place: "Burbank, California"
-bio: >-
-  Christopher Connelly appeared in "Spectre in Tap-Shoes" (1972), a third-season Night Gallery hour about a woman
-  haunted by her dead twin. He played Norman Harrington on Peyton Place and the con man Moses in the television
-  version of Paper Moon.
 relevance: related
 ids:
   wikidata: Q1086603
   imdb: nm0175060
+bio: >-
+  Christopher Connelly was in "Spectre in Tap-Shoes" (1972) on Night Gallery, with Sandra Dee as a woman
+  haunted by the sound of her dead twin's dancing. Born in Wichita, Kansas, he graduated from Missouri
+  Military Academy and began in films with small parts in 1963. He was Norman Harrington in Peyton Place for
+  the whole of its run, from 1964 to 1969, and Moses Pray in the television series of Paper Moon (1974). His
+  films include Corky (1972), They Only Kill Their Masters (1972), Benji (1974), Hawmps! (1976) and The
+  Norseman (1978). In the 1980s he was in 1990: The Bronx Warriors (1982), Manhattan Baby (1982) and The
+  Atlantis Interceptors (1983). In 1984 he was St. John Hawke in Airwolf.
+timeline:
+- date: "1941-09-08"
+  text: "Born in Wichita, Kansas"
+- date: "1964"
+  text: "Peyton Place, as Norman Harrington"
+- date: "1972"
+  text: "They Only Kill Their Masters"
+- date: "1972-10-29"
+  text: "Night Gallery, \"Spectre in Tap-Shoes\""
+- date: "1974"
+  text: "Paper Moon, on television; Benji"
+- date: "1982"
+  text: "1990: The Bronx Warriors; Manhattan Baby"
+- date: "1984"
+  text: "Airwolf, as St. John Hawke"
+- date: "1988-12-07"
+  text: "Dies in Burbank, California, aged 47"
 sources:
 - title: Christopher Connelly - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Connelly
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Christopher Connelly"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

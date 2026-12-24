@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1937-08-16'
 born_place: "New York City, New York"
-bio: >-
-  Lorraine Gary starred in "She'll Be Company for You" (1972), the third-season Night Gallery segment from Andrew
-  Benedict's story about a widower and his late wife's sinister cat. She is best known as Ellen Brody in Jaws and
-  its sequels and was married to Universal president Sid Sheinberg.
 relevance: related
 ids:
   wikidata: Q266942
   imdb: nm0308882
+bio: >-
+  Lorraine Gary played Barbara Morgan in "She'll Be Company for You" (1972) on Night Gallery, with Leonard
+  Nimoy as a widower unsettled by the cat a friend gives him. Born Lorraine Gottfried in Forest Hills, New
+  York, she won an acting award at the Pasadena Playhouse at 16 but chose to study political science at
+  Columbia University. Her early television work included seven episodes of Ironside, and the film that
+  began Kojak, The Marcus-Nelson Murders (1973). She was Ellen Brody, the police chief's wife, in Jaws
+  (1975) and Jaws 2 (1978). Her other films include Car Wash (1976), I Never Promised You a Rose Garden
+  (1977) and 1941 (1979). She then retired, and came back once, to lead Jaws: The Revenge (1987).
+timeline:
+- date: "1937-08-16"
+  text: "Born in Forest Hills, New York City"
+- date: "1972-12-24"
+  text: "Night Gallery, \"She'll Be Company for You\""
+- date: "1973"
+  text: "The Marcus-Nelson Murders, for television"
+- date: "1975"
+  text: "Jaws, as Ellen Brody"
+- date: "1977"
+  text: "I Never Promised You a Rose Garden"
+- date: "1978"
+  text: "Jaws 2"
+- date: "1979"
+  text: "1941"
+- date: "1987"
+  text: "Jaws: The Revenge, her last film"
 sources:
 - title: Lorraine Gary - Wikipedia
   url: https://en.wikipedia.org/wiki/Lorraine_Gary
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Lorraine Gary"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

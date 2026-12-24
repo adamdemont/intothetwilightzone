@@ -2,22 +2,47 @@ name: Bobby Darin
 roles:
 - actor
 - singer
+died_place: "Los Angeles, California"
 born: '1936-05-14'
 died: '1973-12-20'
 born_place: "East Harlem, New York"
-died_place: "Cedars-Sinai Medical Center, California"
-bio: >-
-  Bobby Darin starred in the Night Gallery segment "Dead Weight" (1972), opposite Jack Albertson, about a gangster
-  who seeks a hiding place from a sinister undertaker. The singer of "Splish Splash," "Mack the Knife" and "Beyond
-  the Sea" also earned an Academy Award nomination for Captain Newman, M.D. (1963); "Dead Weight" was among his
-  final screen roles before his death at 37.
 relevance: related
 ids:
   wikidata: Q311267
   imdb: nm0201239
+bio: >-
+  Bobby Darin played the gangster on the run in "Dead Weight" (1972) on Night Gallery, opposite Jack
+  Albertson as the man who promises to smuggle him out. Born Walden Robert Cassotto in East Harlem, New
+  York, he had his first million-seller with "Splish Splash" (1958). "Dream Lover", "Mack the Knife", which
+  was number one for nine weeks, and "Beyond the Sea" all followed in 1959, and he was the first winner of
+  the Grammy for best new artist. "If I Were a Carpenter" was a hit in 1966. His films include Come
+  September (1961), Pressure Point (1962) and Captain Newman, M.D. (1963), for which he was nominated for an
+  Academy Award. He had his own variety programs on NBC in 1972 and 1973. He died after heart surgery at 37.
+timeline:
+- date: "1936-05-14"
+  text: "Born in East Harlem, New York"
+- date: "1958"
+  text: "\"Splish Splash\""
+- date: "1959"
+  text: "\"Dream Lover\", \"Mack the Knife\" and \"Beyond the Sea\""
+- date: "1961"
+  text: "Come September"
+- date: "1963"
+  text: "Captain Newman, M.D."
+- date: "1966"
+  text: "\"If I Were a Carpenter\""
+- date: "1972-02-09"
+  text: "Night Gallery, \"Dead Weight\""
+- date: "1973"
+  text: "The Bobby Darin Show, on NBC"
+- date: "1973-12-20"
+  text: "Dies in Los Angeles, aged 37"
+- date: "2010"
+  text: "Grammy for lifetime achievement, after his death"
 sources:
 - title: Bobby Darin - Wikipedia
   url: https://en.wikipedia.org/wiki/Bobby_Darin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Bobby Darin"
@@ -25,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:
