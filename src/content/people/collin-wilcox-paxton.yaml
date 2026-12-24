@@ -1,20 +1,44 @@
 name: Collin Wilcox Paxton
 roles:
 - actor
+born_place: "Cincinnati, Ohio"
+died_place: "Highlands, North Carolina"
 born: '1935-02-04'
 died: '2009-10-14'
-bio: >-
-  Collin Wilcox Paxton played Marilyn Cuberle, the teenager who refuses the mandatory "Transformation" into a standard
-  beautiful body, in "Number 12 Looks Just Like You" (1964), adapted by John Tomerlin from a Charles Beaumont story.
-  She is best known as Mayella Ewell, the accuser in To Kill a Mockingbird (1962), and worked on Broadway and in
-  television through the 1970s before moving to North Carolina, where she ran a theater.
 relevance: core
+bio: >-
+  Collin Wilcox, later Collin Wilcox Paxton, was Marilyn Cuberle, the girl who wants to keep her own face,
+  in "Number 12 Looks Just Like You" (1964). Everyone else in the story has chosen to be beautiful in one of
+  a few approved ways, and her argument against it is the heart of the episode. She was born in Cincinnati,
+  Ohio, and grew up in Highlands, North Carolina, where her parents founded a community theater. She began
+  in Chicago with the Compass Players, beside Mike Nichols and Elaine May, and won the Clarence Derwent
+  Award for The Day the Money Stopped on Broadway (1958). Her best-known part is Mayella Ewell, who accuses
+  Tom Robinson, in To Kill a Mockingbird (1962). In 1964 she was also in "The Jar", from a Ray Bradbury
+  story, on The Alfred Hitchcock Hour. Her later films include Catch-22 (1970), Jaws 2 (1978) and Midnight
+  in the Garden of Good and Evil (1997).
+timeline:
+- date: "1935-02-04"
+  text: "Born in Cincinnati, Ohio"
+- date: "1958"
+  text: "The Day the Money Stopped, on Broadway; wins the Clarence Derwent Award"
+- date: "1962"
+  text: "To Kill a Mockingbird, as Mayella Ewell"
+- date: "1964-01-24"
+  text: "\"Number 12 Looks Just Like You\" airs"
+- date: "1970"
+  text: "Catch-22, as Nurse Cramer"
+- date: "1978"
+  text: "Jaws 2"
+- date: "2009-10-14"
+  text: "Dies in Highlands, North Carolina, aged 74"
 sources:
 - title: Collin Wilcox (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Collin_Wilcox_(actress)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Number 12 Looks Just Like You - Wikipedia
   url: https://en.wikipedia.org/wiki/Number_12_Looks_Just_Like_You
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

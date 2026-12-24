@@ -5,17 +5,40 @@ born: '1921-02-22'
 died: '2003-04-07'
 born_place: "Manchester, United Kingdom"
 died_place: "Ojai, California"
-bio: >-
-  David Greene directed "A Piano in the House" (1962), Earl Hamner Jr.'s story of a cruel theater critic who buys
-  a player piano that reveals people's true natures. The English-born director later won Emmys for episodes of Rich
-  Man, Poor Man and Roots and directed the film of Godspell (1973).
 relevance: core
 ids:
   wikidata: Q556343
   imdb: nm0338719
+bio: >-
+  David Greene directed "A Piano in the House" (1962), Earl Hamner Jr.'s story of a player piano that makes
+  people show what they really are. Born David Brian Lederman in Manchester, England, he trained as a
+  journalist and at the Royal Academy of Dramatic Art, and acted with the Old Vic. After a North American
+  tour with Laurence Olivier and Vivien Leigh he settled in Canada and directed for the CBC, including the
+  airliner drama Flight into Danger (1956), before moving to Los Angeles. He made the film of Godspell
+  (1973), but his greatest success was on television. He won four Emmy Awards: for CBS Playhouse, Rich Man,
+  Poor Man (1976), the first part of Roots (1977), whose award he shared, and Friendly Fire (1979). He also
+  directed Fatal Vision (1984) and a television version of Inherit the Wind (1988).
+timeline:
+- date: "1921-02-22"
+  text: "Born in Manchester, England"
+- date: "1956"
+  text: "Flight into Danger, for the CBC"
+- date: "1962-02-16"
+  text: "\"A Piano in the House\" airs"
+- date: "1973"
+  text: "Godspell"
+- date: "1976"
+  text: "Rich Man, Poor Man"
+- date: "1977"
+  text: "Roots"
+- date: "1979"
+  text: "Friendly Fire"
+- date: "2003-04-07"
+  text: "Dies in Ojai, California, aged 82"
 sources:
 - title: David Greene (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Greene_(director)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: David Greene (director)"
@@ -23,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

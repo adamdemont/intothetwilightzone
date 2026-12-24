@@ -1,22 +1,38 @@
 name: Ed Kemmer
 roles:
 - actor
-born: '1921-10-29'
+born: "1920-10-29"
 died: '2004-11-09'
 born_place: "Reading, Pennsylvania"
 died_place: "New York City, New York"
-bio: >-
-  Ed Kemmer played the flight engineer who dismisses William Shatner's frantic passenger in "Nightmare at 20,000
-  Feet" (1963), Richard Matheson's gremlin-on-the-wing episode. A World War II fighter pilot who spent time as a
-  prisoner of war, he starred as Commander Buzz Corry in the early live television series Space Patrol (1950-55)
-  and later worked on soap operas.
 relevance: core
 ids:
   wikidata: Q3047181
   imdb: nm0447220
+bio: >-
+  Ed Kemmer was the flight engineer who comes back to calm William Shatner's frightened passenger in
+  "Nightmare at 20,000 Feet" (1963). He knew about flying. Born Edward Kemmerer in Reading, Pennsylvania, he
+  was a fighter pilot in the Second World War, was shot down over France and spent 11 months as a prisoner
+  of war. Children of the early 1950s knew him as Commander Buzz Corry, hero of the live science fiction
+  series Space Patrol (1951 to 1956). His films were mostly low-budget adventures, such as Giant from the
+  Unknown and Earth vs. the Spider (both 1958). He was a guest on Maverick, Perry Mason and Combat!, and
+  then spent some twenty years in daytime drama, on The Clear Horizon, The Edge of Night, As the World Turns
+  and Somerset.
+timeline:
+- date: "1920-10-29"
+  text: "Born in Reading, Pennsylvania"
+- date: "1951"
+  text: "Space Patrol, as Commander Buzz Corry"
+- date: "1958"
+  text: "Giant from the Unknown and Earth vs. the Spider"
+- date: "1963-10-11"
+  text: "\"Nightmare at 20,000 Feet\" airs"
+- date: "2004-11-09"
+  text: "Dies in New York City, aged 84"
 sources:
 - title: Ed Kemmer - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Kemmer
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Ed Kemmer"
@@ -24,6 +40,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

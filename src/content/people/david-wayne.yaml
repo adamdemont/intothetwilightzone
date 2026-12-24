@@ -5,18 +5,42 @@ born_place: "Traverse City, Michigan"
 died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  David Wayne starred as Walter Bedeker, the hypochondriac who trades his soul for immortality and then finds he
-  cannot die, in "Escape Clause" (1959), and later appeared in the Night Gallery segment "The Diary" (1971). He
-  won the first Tony Award for a featured actor (Finian's Rainbow), originated Sakini in The Teahouse of the August
-  Moon, and played the Mad Hatter on Batman and Digger Barnes on Dallas.
 relevance: core
 ids:
   wikidata: Q1177111
   imdb: nm0915536
+bio: >-
+  David Wayne was Walter Bedeker, the hypochondriac who sells his soul for a life that cannot end and is
+  soon bored with it, in Rod Serling's "Escape Clause" (1959). He was on Night Gallery too, in "The Diary"
+  (1971). Born Wayne McMeekan in Traverse City, Michigan, he was a statistician in Cleveland before he
+  joined a Shakespeare company there. On Broadway he won two Tony Awards, for Og the leprechaun in Finian's
+  Rainbow (1947) and for The Teahouse of the August Moon (1954), and he was the first Ensign Pulver in
+  Mister Roberts. His films include Adam's Rib (1949), four with Marilyn Monroe, and The Andromeda Strain
+  (1971). On television he was the Mad Hatter on Batman, Inspector Queen on Ellery Queen, Digger Barnes on
+  Dallas and Dr. Weatherby on House Calls.
+timeline:
+- date: "1914-01-30"
+  text: "Born in Traverse City, Michigan"
+- date: "1947"
+  text: "Tony Award for Finian's Rainbow"
+- date: "1949"
+  text: "Adam's Rib"
+- date: "1954"
+  text: "Tony Award for The Teahouse of the August Moon"
+- date: "1959-11-06"
+  text: "\"Escape Clause\" airs"
+- date: "1966"
+  text: "Batman, as the Mad Hatter"
+- date: "1971"
+  text: "The Andromeda Strain, and \"The Diary\" on Night Gallery"
+- date: "1975"
+  text: "Ellery Queen, as Inspector Queen"
+- date: "1995-02-09"
+  text: "Dies in Santa Monica, California, aged 81"
 sources:
 - title: David Wayne - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Wayne
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Escape Clause - Wikipedia
   url: https://en.wikipedia.org/wiki/Escape_Clause
 - title: "Wikidata: David Wayne"
@@ -24,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

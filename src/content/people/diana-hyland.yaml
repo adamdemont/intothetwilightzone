@@ -1,21 +1,40 @@
 name: Diana Hyland
 roles:
 - actor
+died_place: "Los Angeles, California"
 born: '1936-01-25'
 died: '1977-03-27'
 born_place: "Cleveland Heights, Ohio"
-died_place: "Bel Air, California"
-bio: >-
-  Diana Hyland played Anne Henderson, the young heiress pursued on horseback by a mysterious woman in black, in
-  Richard Matheson's "Spur of the Moment" (1964). She was a regular on Peyton Place and was cast as the mother on
-  Eight Is Enough before her death from cancer; she won a posthumous Emmy for The Boy in the Plastic Bubble.
 relevance: core
 ids:
   wikidata: Q460372
   imdb: nm0405076
+bio: >-
+  Diana Hyland was Anne Henderson, both the carefree girl of 18 and the bitter woman who rides after her to
+  warn her, in Richard Matheson's "Spur of the Moment" (1964). Born Diane Gentner in Cleveland Heights,
+  Ohio, she began on television in 1955 and was on the daytime serial Young Doctor Malone for five years. On
+  Broadway in 1959 she was the first Heavenly Finley in Tennessee Williams's Sweet Bird of Youth, with
+  Geraldine Page and Paul Newman. Her films include One Man's Way (1963) and The Chase (1966), and she was
+  Susan Winter on Peyton Place (1968 to 1969). In 1976 she played the mother in The Boy in the Plastic
+  Bubble. She was cast as Joan Bradford on Eight Is Enough, and made four episodes before she died at 41.
+  She won an Emmy for The Boy in the Plastic Bubble after her death.
+timeline:
+- date: "1936-01-25"
+  text: "Born in Cleveland Heights, Ohio"
+- date: "1959"
+  text: "Sweet Bird of Youth, on Broadway, as Heavenly Finley"
+- date: "1964-02-21"
+  text: "\"Spur of the Moment\" airs"
+- date: "1968"
+  text: "Peyton Place, as Susan Winter"
+- date: "1976"
+  text: "The Boy in the Plastic Bubble"
+- date: "1977-03-27"
+  text: "Dies in Los Angeles, California, aged 41; an Emmy for The Boy in the Plastic Bubble follows"
 sources:
 - title: Diana Hyland - Wikipedia
   url: https://en.wikipedia.org/wiki/Diana_Hyland
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Diana Hyland"
@@ -23,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

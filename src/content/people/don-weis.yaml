@@ -1,21 +1,42 @@
 name: Don Weis
 roles:
 - director
+died_place: "Los Angeles, California"
 born: '1922-05-13'
 died: '2000-07-26'
 born_place: "Milwaukee, Wisconsin"
-died_place: "Santa Fe, New Mexico"
-bio: >-
-  Don Weis directed "Steel" (1963), Richard Matheson's story of a former boxer who fights a robot boxer himself
-  when his machine breaks down. He directed MGM musicals and comedies such as I Love Melvin in the 1950s and then
-  became a busy television director, with episodes of shows including M*A*S*H and Happy Days.
 relevance: core
 ids:
   wikidata: Q3035931
   imdb: nm0918659
+bio: >-
+  Don Weis directed "Steel" (1963), Richard Matheson's story of a boxing manager who takes his broken
+  robot's place in the ring, with Lee Marvin. Born in Milwaukee, Wisconsin, he studied film at the
+  University of Southern California and was a film technician in the service during the Second World War. At
+  MGM he made light films such as Just This Once (1952) and The Affairs of Dobie Gillis (1953). He moved
+  into television in 1954 and won two Directors Guild of America Awards for it, in 1956 and 1958. Later
+  films include The Gene Krupa Story (1959), Critic's Choice (1963) and Pajama Party (1964). He worked in
+  television for more than thirty years, on Alfred Hitchcock Presents, The Andy Griffith Show, Ironside,
+  M*A*S*H, Happy Days, Starsky and Hutch and Hawaii Five-O.
+timeline:
+- date: "1922-05-13"
+  text: "Born in Milwaukee, Wisconsin"
+- date: "1953"
+  text: "The Affairs of Dobie Gillis"
+- date: "1954"
+  text: "Begins to direct for television"
+- date: "1956"
+  text: "Directors Guild of America Award, the first of two"
+- date: "1959"
+  text: "The Gene Krupa Story"
+- date: "1963-10-04"
+  text: "\"Steel\" airs"
+- date: "2000-07-26"
+  text: "Dies in Los Angeles, California, aged 78"
 sources:
 - title: Don Weis - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Weis
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Don Weis"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

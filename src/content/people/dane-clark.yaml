@@ -5,18 +5,41 @@ born: '1912-02-26'
 died: '1998-09-11'
 born_place: "Brooklyn, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Dane Clark starred as Ace Larsen, a diner owner who uses his partner's telekinetic gift to win at dice, in "The
-  Prime Mover" (1961), and later appeared in the third-season Night Gallery segment "Spectre in Tap-Shoes" (1972).
-  A Warner Bros. contract player of the 1940s, he appeared in Destination Tokyo, Hollywood Canteen and Pride of
-  the Marines, then worked steadily in television.
 relevance: core
 ids:
   wikidata: Q2480996
   imdb: nm0163816
+bio: >-
+  Dane Clark was Ace Larsen, the gambler who sees money in his partner's power to move things with his mind,
+  in "The Prime Mover" (1961). He came back to Rod Serling's world on Night Gallery, in "Spectre in
+  Tap-Shoes" (1972). Born Bernard Zanville in Brooklyn, New York, he took degrees at Cornell University and
+  St. John's law school, and worked as a boxer, a ballplayer and a laborer in the Depression. On stage he
+  worked with the Group Theatre and took over as George in Of Mice and Men. Warner Bros. signed him in 1943,
+  and Action in the North Atlantic, with Humphrey Bogart, made him known; Destination Tokyo, Pride of the
+  Marines and Moonrise followed. In 1945 theater owners voted him the 16th most popular star in the country.
+  He starred in the television series Justice and Bold Venture, and was Lieutenant Tragg in the 1973 return
+  of Perry Mason.
+timeline:
+- date: "1912-02-26"
+  text: "Born in Brooklyn, New York"
+- date: "1937"
+  text: "Of Mice and Men, on Broadway, as George"
+- date: "1943"
+  text: "Action in the North Atlantic"
+- date: "1948"
+  text: "Moonrise"
+- date: "1954"
+  text: "Justice, on television"
+- date: "1961-03-24"
+  text: "\"The Prime Mover\" airs"
+- date: "1972"
+  text: "Night Gallery, \"Spectre in Tap-Shoes\""
+- date: "1998-09-11"
+  text: "Dies in Santa Monica, California, aged 86"
 sources:
 - title: Dane Clark - Wikipedia
   url: https://en.wikipedia.org/wiki/Dane_Clark
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Dane Clark"
@@ -24,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1912-02-18 to 1912-02-26: Wikidata and the Wikipedia article (revision 1385635579) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

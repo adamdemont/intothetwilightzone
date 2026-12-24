@@ -5,22 +5,44 @@ born_place: "New York City, New York"
 died_place: "Boulder, Colorado"
 roles:
 - actor
-bio: >-
-  Denise Alexander played Jody Sturka, the daughter of Fritz Weaver's bomb-plant scientist who flees a doomed world
-  with his family, in "Third from the Sun." She became a daytime-drama star, first as Susan Hunter Martin on Days
-  of Our Lives and then for nearly two decades as Dr. Lesley Webber on General Hospital.
 relevance: core
 ids:
   wikidata: Q1187733
   imdb: nm0018368
+bio: >-
+  Denise Alexander was Jody Sturka, the daughter of a scientist who plans to take his family away from a
+  world about to destroy itself, in "Third from the Sun" (1960), from a story by Richard Matheson. Born in
+  New York City and raised on Long Island, she was on television as a child and made her first feature film,
+  Crime in the Streets (1956), for Don Siegel. She then became one of the best-known faces in daytime drama.
+  She was Susan Martin on Days of Our Lives from 1966 to 1973, and Dr. Lesley Webber on General Hospital
+  from 1973 to 1984, a part she returned to many times, as late as 2021. It brought her a Daytime Emmy
+  nomination in 1976. She was also Mary McKinnon on Another World. Other credits include The Virginian and
+  Combat!
+timeline:
+- date: "1939-11-11"
+  text: "Born in New York City"
+- date: "1956"
+  text: "Crime in the Streets"
+- date: "1960-01-08"
+  text: "\"Third from the Sun\" airs"
+- date: "1966"
+  text: "Days of Our Lives, as Susan Martin"
+- date: "1973"
+  text: "General Hospital, as Lesley Webber"
+- date: "1976"
+  text: "Daytime Emmy nomination"
+- date: "2025-03-05"
+  text: "Dies in Boulder, Colorado, aged 85"
 sources:
 - title: Denise Alexander - Wikipedia
   url: https://en.wikipedia.org/wiki/Denise_Alexander
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Denise Alexander"
   url: https://www.wikidata.org/wiki/Q1187733
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
