@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — A first line for everyone
+
+Visitors can now:
+- Read in one sentence what each person did here, for the 2,164 people without a biography yet: "John Zarchen appeared in The Road Less Traveled (1986)
+  as Jock." Before, every one of those pages said only that they were credited on one or more works.
+- See comics inkers, letterers and colorists, and the writers of magazine columns and stories, under their own jobs. About 1,000 of their credits
+  were labeled "Actor" by mistake.
+
+Known not to work yet:
+- Those pages still have no biography. The people with a published one are being written in turn.
+
 ## 2026-12-24 — Who played whom in the revivals
 
 Visitors can now:
