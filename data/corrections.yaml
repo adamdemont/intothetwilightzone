@@ -8,6 +8,22 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: 2026-12-24
+  record: people/rene-auberjonois
+  kind: fact
+  was: "William Gropper in Camera Obscura."
+  now: "Mr. Gingold."
+  source:
+    title: "List of Night Gallery episodes (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
+- date: 2026-12-24
+  record: people/jack-cassidy
+  kind: fact
+  was: "Died in Hollywood."
+  now: "Died in West Hollywood, California."
+  source:
+    title: "Jack Cassidy (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Jack_Cassidy
+- date: 2026-12-24
   record: people/paul-richards
   kind: fact
   was: "Born November 23, 1924."

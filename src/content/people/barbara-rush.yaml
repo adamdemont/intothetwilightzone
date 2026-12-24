@@ -5,17 +5,44 @@ born: '1927-01-04'
 died: '2024-03-31'
 born_place: "Denver, Colorado"
 died_place: "Westlake Village, California"
-bio: >-
-  Barbara Rush played Agatha Howard, the woman drawn into the life of a reclusive scientist kept alive by cold,
-  in Night Gallery's adaptation of H. P. Lovecraft's "Cool Air" (1971). She won a Golden Globe for It Came from
-  Outer Space (1953) and starred in Magnificent Obsession and Peyton Place on television.
 relevance: related
 ids:
   wikidata: Q441705
   imdb: nm0750640
+bio: >-
+  Barbara Rush was Agatha Howard in "Cool Air" (1971) on Night Gallery, Rod Serling's version of H. P.
+  Lovecraft's story: a woman who falls in love with a doctor who must keep his rooms bitterly cold. Born in
+  Denver, she graduated from the University of California at Santa Barbara in 1948 and studied at the
+  Pasadena Playhouse. She was in two well-known science fiction films of the 1950s, When Worlds Collide
+  (1951) and It Came from Outer Space (1953). The second won her a Golden Globe as a promising newcomer. Her
+  films after that include Bigger Than Life (1956), The Young Philadelphians (1959) and Hombre (1967). On
+  television she was in Peyton Place, Flamingo Road and, until 2007, 7th Heaven, and she was the villain
+  Nora Clavicle on Batman.
+timeline:
+- date: "1927-01-04"
+  text: "Born in Denver, Colorado"
+- date: "1951"
+  text: "When Worlds Collide"
+- date: "1953"
+  text: "It Came from Outer Space"
+- date: "1956"
+  text: "Bigger Than Life"
+- date: "1967"
+  text: "Hombre, as Audra Favor"
+- date: "1968"
+  text: "Peyton Place, as Marsha Russell"
+- date: "1970"
+  text: "Sarah Siddons Award for her work in Chicago theater"
+- date: "1971-12-08"
+  text: "Night Gallery, \"Cool Air,\" as Agatha Howard"
+- date: "1980"
+  text: "Flamingo Road"
+- date: "2024-03-31"
+  text: "Dies in Westlake Village, California, aged 97"
 sources:
 - title: Barbara Rush - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Rush
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Barbara Rush"
@@ -23,6 +50,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

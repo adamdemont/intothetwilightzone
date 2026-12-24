@@ -5,17 +5,42 @@ born: '1926-03-01'
 died: '1992-03-19'
 born_place: "Bergamo, Italy"
 died_place: "Los Angeles, California"
-bio: >-
-  Cesare Danova appeared in "Smile, Please" (1972), a short Night Gallery segment about a photographer trying to
-  capture a vampire on film. The Italian-born actor played in Cleopatra (1963), Scorsese's Mean Streets and National
-  Lampoon's Animal House, as the corrupt mayor of Faber.
 relevance: related
 ids:
   wikidata: Q345781
   imdb: nm0200488
+bio: >-
+  Cesare Danova was the vampire in "Smile, Please" (1972) on Night Gallery, a comic sketch about a woman,
+  played by Lindsay Wagner, who tries to take his photograph. Born in Italy, he began in films there, in The
+  Captain's Daughter (1947), and had the title part in Don Juan (1955). He came to Hollywood for Tarzan, the
+  Ape Man (1959). In Cleopatra (1963) he was Apollodorus and in Viva Las Vegas (1964) he was Count Elmo
+  Mancini. Later he was Giovanni in Mean Streets (1973), and Mayor DePasto in National Lampoon's Animal
+  House (1978).
+timeline:
+- date: "1926-03-01"
+  text: "Born in Bergamo, Italy (some sources say Rome)"
+- date: "1947"
+  text: "The Captain's Daughter"
+- date: "1955"
+  text: "Don Juan"
+- date: "1959"
+  text: "Tarzan, the Ape Man"
+- date: "1963"
+  text: "Cleopatra, as Apollodorus"
+- date: "1964"
+  text: "Viva Las Vegas"
+- date: "1972-11-12"
+  text: "Night Gallery, \"Smile, Please\""
+- date: "1973"
+  text: "Mean Streets, as Giovanni"
+- date: "1978"
+  text: "National Lampoon's Animal House, as Mayor DePasto"
+- date: "1992-03-19"
+  text: "Dies in Los Angeles, aged 66"
 sources:
 - title: Cesare Danova - Wikipedia
   url: https://en.wikipedia.org/wiki/Cesare_Danova
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Cesare Danova"
@@ -23,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -3,18 +3,41 @@ roles:
 - actor
 born: '1938-02-25'
 born_place: "Hollywood, California"
-bio: >-
-  Diane Baker played the devoted daughter of William Windom's aging widower in Rod Serling's Night Gallery segment
-  "They're Tearing Down Tim Riley's Bar" (1971), one of the most acclaimed segments of the series. She appeared
-  in The Diary of Anne Frank (1959) and Alfred Hitchcock's Marnie, and later played the senator whose daughter is
-  kidnapped in The Silence of the Lambs (1991).
 relevance: related
 ids:
   wikidata: Q266313
   imdb: nm0000832
+bio: >-
+  Diane Baker was Lynn Allcott in "They're Tearing Down Tim Riley's Bar" (1971) on Night Gallery, in which
+  William Windom is a lonely, aging salesman. The segment was nominated for an Emmy, and Rod Serling counted
+  it among his best work. Born in Los Angeles, she signed with 20th Century Fox in 1958, and George Stevens
+  cast her as Margot in The Diary of Anne Frank (1959). In the same year she was in Journey to the Center of
+  the Earth. Later films include The Prize (1963), Marnie (1964), as Lil Mainwaring, and Mirage (1965). In
+  The Silence of the Lambs (1991) she is Senator Martin. She was also the title character's mother in House
+  (2005–12).
+timeline:
+- date: "1938-02-25"
+  text: "Born in Los Angeles"
+- date: "1959"
+  text: "The Diary of Anne Frank, as Margot Frank; Journey to the Center of the Earth"
+- date: "1963"
+  text: "The Prize"
+- date: "1964"
+  text: "Marnie, as Lil Mainwaring"
+- date: "1966"
+  text: "Emmy nomination for Inherit the Wind"
+- date: "1971-01-20"
+  text: "Night Gallery, \"They're Tearing Down Tim Riley's Bar,\" as Lynn Allcott"
+- date: "1985"
+  text: "Emmy nomination for A Woman of Substance"
+- date: "1991"
+  text: "The Silence of the Lambs, as Senator Ruth Martin"
+- date: "2005"
+  text: "House, as Blythe House"
 sources:
 - title: Diane Baker - Wikipedia
   url: https://en.wikipedia.org/wiki/Diane_Baker
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Diane Baker"
@@ -22,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

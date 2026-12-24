@@ -3,23 +3,45 @@ born: '1937-02-21'
 born_place: "Van Nuys, California"
 roles:
 - actor
-bio: >-
-  Gary Lockwood starred in "The Ring with the Red Velvet Ropes" (1973), a late Night Gallery segment about a boxer
-  who wakes up in a mysterious mansion and is forced to fight. He played astronaut Frank Poole in 2001: A Space
-  Odyssey and appeared in Star Trek's second pilot, "Where No Man Has Gone Before."
 relevance: related
 ids:
   wikidata: Q640929
   imdb: nm0516972
+bio: >-
+  Gary Lockwood was the boxer Jim Figg in "The Ring with the Red Velvet Ropes" (1973) on Night Gallery, a
+  new champion who wakes in a strange mansion and must fight a mysterious opponent for the real title. Born
+  John Gary Yurosek in Van Nuys, California, he was in Wild in the Country (1961) and had his first leading
+  part in The Lieutenant (1963–64). Two journeys into space made his name last. In Star Trek's "Where No Man
+  Has Gone Before" (1966) he was Gary Mitchell and in 2001: A Space Odyssey (1968) he was the astronaut
+  Frank Poole. A year later he had the lead in Model Shop.
+timeline:
+- date: "1937-02-21"
+  text: "Born John Gary Yurosek in Van Nuys, California"
+- date: "1961"
+  text: "Wild in the Country; Follow the Sun, on television"
+- date: "1963"
+  text: "The Lieutenant, as Lieutenant Bill Rice"
+- date: "1966"
+  text: "Star Trek, \"Where No Man Has Gone Before,\" as Gary Mitchell"
+- date: "1968"
+  text: "2001: A Space Odyssey, as Frank Poole"
+- date: "1969"
+  text: "Model Shop"
+- date: "1973"
+  text: "Barnaby Jones, the first of six episodes"
+- date: "1973-01-07"
+  text: "Night Gallery, \"The Ring with the Red Velvet Ropes,\" as Jim Figg"
 sources:
 - title: Gary Lockwood - Wikipedia
   url: https://en.wikipedia.org/wiki/Gary_Lockwood
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Gary Lockwood"
   url: https://www.wikidata.org/wiki/Q640929
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -6,23 +6,50 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 - voice actor
-bio: >-
-  René Auberjonois played William Gropper, the owner of a strange camera that shows a moneylender the ghostly truth
-  about his town, in "Camera Obscura" (1971), a Night Gallery segment. He played Father Mulcahy in M*A*S*H (1970),
-  Clayton Endicott III on Benson and Odo on Star Trek: Deep Space Nine, and voiced Chef Louis in The Little Mermaid.
 relevance: related
 ids:
   wikidata: Q348445
   imdb: nm0041281
+bio: >-
+  René Auberjonois was Mr. Gingold in "Camera Obscura" (1971) on Night Gallery, Rod Serling's version of a
+  story by Basil Copper: the debtor whose strange device shows a heartless moneylender a town peopled by his
+  own past. Born in New York City, he took his degree at the Carnegie Institute of Technology in 1962
+  and worked in regional theater. On Broadway he won a Tony for Coco, with Katharine Hepburn, and on film he
+  was Father Mulcahy in M*A*S*H (1970). Television made him familiar as Clayton Endicott III in Benson
+  (1980–86), and as Odo in Star Trek: Deep Space Nine (1993–99). He was also Paul Lewiston in Boston Legal,
+  and the voice of Chef Louis in The Little Mermaid (1989).
+timeline:
+- date: "1940-06-01"
+  text: "Born in New York City"
+- date: "1962"
+  text: "Graduates from the Carnegie Institute of Technology"
+- date: "1970"
+  text: "M*A*S*H, as Father Mulcahy"
+- date: "1971-12-08"
+  text: "Night Gallery, \"Camera Obscura,\" as Mr. Gingold"
+- date: "1980"
+  text: "Benson, as Clayton Endicott III"
+- date: "1989"
+  text: "The Little Mermaid, as the voice of Chef Louis"
+- date: "1993"
+  text: "Star Trek: Deep Space Nine, as Odo"
+- date: "2004"
+  text: "Boston Legal"
+- date: "2018"
+  text: "American Theater Hall of Fame"
+- date: "2019-12-08"
+  text: "Dies in Los Angeles, aged 79"
 sources:
 - title: René Auberjonois - Wikipedia
   url: https://en.wikipedia.org/wiki/Ren%C3%A9_Auberjonois
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: René Auberjonois"
   url: https://www.wikidata.org/wiki/Q348445
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

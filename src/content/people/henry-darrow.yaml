@@ -5,17 +5,39 @@ born: '1933-09-15'
 died: '2021-03-14'
 born_place: "New York City, New York"
 died_place: "Wilmington, North Carolina"
-bio: >-
-  Henry Darrow appeared in "Cool Air" (1971), Night Gallery's adaptation of H. P. Lovecraft's story about a scientist
-  who keeps his apartment ice-cold to cheat death. He played Manolito Montoya on The High Chaparral and Zorro's
-  father in Zorro (1990), and was a pioneering Latino actor in American television.
 relevance: related
 ids:
   wikidata: Q948234
   imdb: nm0201688
+bio: >-
+  Henry Darrow was Dr. Juan Munos in "Cool Air" (1971) on Night Gallery, Rod Serling's version of H. P.
+  Lovecraft's story: the reclusive doctor who must keep his rooms bitterly cold. Born Enrique Tomás Delgado
+  Jiménez in New York City, he studied acting at the University of Puerto Rico and at the Pasadena
+  Playhouse. In 1965 he was in the stage production of The Wonderful Ice Cream Suit, and it led to the part
+  that made him famous: Manolito Montoya in The High Chaparral (1967–71). He was Lieutenant Quinlan in Harry
+  O (1974–75), the hero's father in Zorro (1990–93), and won an Emmy for the daytime serial Santa Barbara.
+  In 2012 he was given the ALMA lifetime achievement award named for Ricardo Montalbán.
+timeline:
+- date: "1933-09-15"
+  text: "Born Enrique Tomás Delgado Jiménez in New York City"
+- date: "1965"
+  text: "The Wonderful Ice Cream Suit, on stage"
+- date: "1967"
+  text: "The High Chaparral, as Manolito Montoya"
+- date: "1971-12-08"
+  text: "Night Gallery, \"Cool Air,\" as Dr. Juan Munos"
+- date: "1974"
+  text: "Harry O"
+- date: "1990"
+  text: "Zorro, as Don Alejandro de la Vega"
+- date: "2012"
+  text: "ALMA lifetime achievement award"
+- date: "2021-03-14"
+  text: "Dies in Wilmington, North Carolina, aged 87"
 sources:
 - title: Henry Darrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Henry_Darrow
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Henry Darrow"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

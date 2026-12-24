@@ -5,18 +5,39 @@ born: '1909-07-18'
 died: '1994-10-02'
 born_place: "Des Moines, Iowa"
 died_place: "Laguna Beach, California"
-bio: >-
-  Harriet Nelson starred with her husband Ozzie Nelson in "You Can Come Up Now, Mrs. Millikan" (1972), a third-season
-  Night Gallery comedy about a failed inventor and his long-suffering wife. A big-band singer in Ozzie's orchestra,
-  she co-starred with him and their sons David and Ricky on The Adventures of Ozzie and Harriet on radio and then
-  television (1952-66), the longest-running live-action sitcom of its era.
 relevance: related
 ids:
   wikidata: Q1266200
   imdb: nm0384948
+bio: >-
+  Harriet Nelson was Helena Millikan in "You Can Come Up Now, Mrs. Millikan" (1972) on Night Gallery,
+  written by Rod Serling, the wife of a failed inventor with a formula for bringing back the dead. The
+  inventor was her own husband, Ozzie. Born Peggy Lou Snyder in Des Moines, Iowa, she became known as
+  Harriet Hilliard, the singer with the Ozzie Nelson Band. Hollywood gave her a film career of her own in
+  those years, in Follow the Fleet (1936), as Connie Martin, New Faces of 1937, Cocoanut Grove (1938) and
+  Confessions of Boston Blackie (1941). From 1952 to 1966 she played herself in The Adventures of Ozzie and
+  Harriet. She was a guest on The Love Boat in 1977.
+timeline:
+- date: "1909-07-18"
+  text: "Born Peggy Lou Snyder in Des Moines, Iowa"
+- date: "1936"
+  text: "Follow the Fleet, as Connie Martin"
+- date: "1938"
+  text: "Cocoanut Grove"
+- date: "1941"
+  text: "Confessions of Boston Blackie"
+- date: "1952"
+  text: "The Adventures of Ozzie and Harriet begins on television"
+- date: "1972-11-12"
+  text: "Night Gallery, \"You Can Come Up Now, Mrs. Millikan,\" as Helena Millikan"
+- date: "1977"
+  text: "The Love Boat"
+- date: "1994-10-02"
+  text: "Dies in Laguna Beach, California, aged 85"
 sources:
 - title: Harriet Nelson - Wikipedia
   url: https://en.wikipedia.org/wiki/Harriet_Nelson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Harriet Nelson"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

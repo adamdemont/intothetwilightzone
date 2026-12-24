@@ -1,24 +1,45 @@
 name: James Nusser
-born: '1905'
-died: '1979'
 roles:
 - actor
-bio: >-
-  James Nusser appeared in "The Tune in Dan's Café," a second-season Night Gallery segment about a roadside diner
-  whose jukebox keeps playing the same song. He is best remembered as Louie Pheeters, the gentle town drunk of Dodge
-  City, a recurring part he played on Gunsmoke for many years.
+born: "1905-05-03"
+died: "1979-06-08"
+died_place: "Los Angeles, California"
 relevance: related
 ids:
   wikidata: Q109661329
   imdb: nm0638281
+bio: >-
+  James Nusser was in "The Tune in Dan's Café" (1972) on Night Gallery, about a quarreling couple who stop
+  at a roadside café where the jukebox plays only one song, tied to an old tragedy. Born in Ohio, he worked
+  in films and television from 1951 to 1976. As Louie Pheeters, the town drunk of Dodge City, he is credited
+  in 69 episodes of Gunsmoke, from 1961 to 1970. He was also in Sergeant Preston of the Yukon, Perry Mason,
+  The Fugitive and The Wild Wild West. His films include Hell Canyon Outlaws (1957), The Rare Breed (1966),
+  Hail, Hero! (1969) and Cahill U.S. Marshal (1973), as the doctor.
+timeline:
+- date: "1905-05-03"
+  text: "Born in Ohio"
+- date: "1957"
+  text: "Hell Canyon Outlaws"
+- date: "1961"
+  text: "Gunsmoke, as Louie Pheeters"
+- date: "1965"
+  text: "The Fugitive"
+- date: "1972-01-05"
+  text: "Night Gallery, \"The Tune in Dan's Café\""
+- date: "1973"
+  text: "Cahill U.S. Marshal"
+- date: "1979-06-08"
+  text: "Dies in Los Angeles, aged 74"
 sources:
 - title: James Nusser - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Nusser
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: James Nusser"
   url: https://www.wikidata.org/wiki/Q109661329
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -5,17 +5,41 @@ born: '1928-05-18'
 died: '2010-01-24'
 born_place: "Waycross, Georgia"
 died_place: "Malibu, California"
-bio: >-
-  Pernell Roberts starred in "The Tune in Dan's Café" (1972), a Night Gallery segment about a couple whose roadside
-  stop includes a jukebox that keeps playing the song associated with a past crime. He played Adam Cartwright on
-  Bonanza before leaving the series in 1965 and later starred as Trapper John McIntyre in Trapper John, M.D.
 relevance: related
 ids:
   wikidata: Q495306
   imdb: nm0731490
+bio: >-
+  Pernell Roberts had the lead in "The Tune in Dan's Café" (1972) on Night Gallery, as the husband in a
+  quarreling couple who stop at a roadside café where the jukebox plays only one song. Born in Waycross,
+  Georgia, he played in the Marine Corps Band and found the theater at the University of Maryland. He was a
+  professional actor from 1949, and won a Drama Desk Award in 1955 for Macbeth. In films he was in Desire
+  Under the Elms (1958) and Ride Lonesome (1959). Then came Adam Cartwright, in Bonanza. He left in 1965,
+  after six years. Fourteen years later he was the lead of Trapper John, M.D. (1979–86), which
+  brought him an Emmy nomination.
+timeline:
+- date: "1928-05-18"
+  text: "Born in Waycross, Georgia"
+- date: "1955"
+  text: "Drama Desk Award for Macbeth"
+- date: "1958"
+  text: "Desire Under the Elms"
+- date: "1959"
+  text: "Bonanza, as Adam Cartwright; Ride Lonesome"
+- date: "1965"
+  text: "Leaves Bonanza"
+- date: "1972-01-05"
+  text: "Night Gallery, \"The Tune in Dan's Café\""
+- date: "1979"
+  text: "Trapper John, M.D."
+- date: "1981"
+  text: "Emmy nomination"
+- date: "2010-01-24"
+  text: "Dies in Malibu, California, aged 81"
 sources:
 - title: Pernell Roberts - Wikipedia
   url: https://en.wikipedia.org/wiki/Pernell_Roberts
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Pernell Roberts"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -3,18 +3,43 @@ roles:
 - actor
 born: '1949-06-22'
 born_place: "Los Angeles, California"
-bio: >-
-  Lindsay Wagner appeared early in her career in "Smile, Please" (1972), a brief comic Night Gallery vignette about
-  a photographer trying to capture a vampire on film. She became a television star as Jaime Sommers in The Six Million
-  Dollar Man and its spinoff The Bionic Woman, winning the 1977 Emmy for Lead Actress in a Drama Series, and starred
-  in The Paper Chase (1973).
 relevance: related
 ids:
   wikidata: Q234456
   imdb: nm0905993
+bio: >-
+  Lindsay Wagner was the woman who tries to photograph a vampire in "Smile, Please" (1972) on Night Gallery,
+  a comic sketch with Cesare Danova. She was at the very beginning: her first television part had been in
+  Adam-12 a year earlier. Born in Los Angeles, she had her first leading parts in films in 1973, in Two
+  People and The Paper Chase. In 1975 she was Jaime Sommers in The Six Million Dollar Man. Her own series,
+  The Bionic Woman (1976–78), followed, and won her an Emmy as the best actress in a drama. Later work
+  includes Scruples (1980), Nighthawks (1981), Warehouse 13, as Dr. Vanessa Calder, and Grey's Anatomy. She
+  lent her voice and her likeness to the video game Death Stranding (2019).
+timeline:
+- date: "1949-06-22"
+  text: "Born in Los Angeles"
+- date: "1971"
+  text: "Adam-12, her first television part"
+- date: "1972-11-12"
+  text: "Night Gallery, \"Smile, Please\""
+- date: "1973"
+  text: "Two People, and The Paper Chase"
+- date: "1975"
+  text: "The Six Million Dollar Man, as Jaime Sommers"
+- date: "1976"
+  text: "The Bionic Woman"
+- date: "1977"
+  text: "Emmy for The Bionic Woman"
+- date: "1981"
+  text: "Nighthawks"
+- date: "2010"
+  text: "Warehouse 13"
+- date: "2019"
+  text: "Death Stranding, a video game"
 sources:
 - title: Lindsay Wagner - Wikipedia
   url: https://en.wikipedia.org/wiki/Lindsay_Wagner
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Lindsay Wagner"
@@ -22,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -6,23 +6,45 @@ died_place: "Las Vegas, Nevada"
 roles:
 - actor
 - comedian
-bio: >-
-  Comedian Marty Allen appeared in "Quoth the Raven" (1971), a Night Gallery blackout gag about Edgar Allan Poe's
-  writer's block. He was half of the comedy team Allen & Rossi, famous for his "Hello dere!" catchphrase, and a
-  frequent game-show panelist.
 relevance: related
 ids:
   wikidata: Q6777353
   imdb: nm0004702
+bio: >-
+  Marty Allen was Edgar Allan Poe in "Quoth the Raven" (1971) on Night Gallery, a comic sketch in which the
+  poet struggles for a word while his raven tries to help. Born Morton David Alpern in Pittsburgh, he served
+  in the Army Air Corps in Italy in the Second World War, and was given the Soldier's Medal for stopping a
+  fire on a plane that was being refueled. From 1957 to 1968 he was half of the comedy team Allen & Rossi,
+  with Steve Rossi. His films include The Last of the Secret Agents? (1966). On his own he turned to acting
+  as well, in The Big Valley (1968), The Great Waltz (1972), Murder Can Hurt You! (1980) and Benson (1985).
+timeline:
+- date: "1922-03-23"
+  text: "Born Morton David Alpern in Pittsburgh, Pennsylvania"
+- date: "1957"
+  text: "Forms Allen & Rossi with Steve Rossi"
+- date: "1966"
+  text: "The Last of the Secret Agents?"
+- date: "1968"
+  text: "The Big Valley; Allen & Rossi part company"
+- date: "1971-12-08"
+  text: "Night Gallery, \"Quoth the Raven,\" as Edgar Allan Poe"
+- date: "1972"
+  text: "The Great Waltz"
+- date: "1980"
+  text: "Murder Can Hurt You!"
+- date: "2018-02-12"
+  text: "Dies in Las Vegas, Nevada, aged 95"
 sources:
 - title: Marty Allen - Wikipedia
   url: https://en.wikipedia.org/wiki/Marty_Allen
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Marty Allen"
   url: https://www.wikidata.org/wiki/Q6777353
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

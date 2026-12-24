@@ -3,23 +3,46 @@ born: '1941-09-26'
 born_place: "Port Antonio, Jamaica"
 roles:
 - actor
-bio: >-
-  Martine Beswick appeared in "The Last Laurel" (1971), a Night Gallery segment, opposite Jack Cassidy. The Jamaican-born
-  actress appeared in the James Bond films From Russia with Love and Thunderball and in Hammer's One Million Years
-  B.C. and Dr. Jekyll and Sister Hyde.
 relevance: related
 ids:
   wikidata: Q434602
   imdb: nm0000936
+bio: >-
+  Martine Beswick was Susan Davis in "The Last Laurel" (1971) on Night Gallery, written by Rod Serling,
+  about a paralyzed former athlete who tries to murder his wife's lover. Born in Port Antonio, Jamaica, she
+  was in two of the early James Bond films: as Zora in From Russia with Love (1963), and as Paula Caplan in
+  Thunderball (1965). She was Nupondi in One Million Years B.C. (1966). In the same year she was Adelita in
+  the western A Bullet for the General. She was Edwina Hyde in Dr. Jekyll and Sister Hyde (1971), and the
+  Queen of Evil in Seizure (1974). On television she was in Mannix, The Six Million Dollar Man and Fantasy
+  Island.
+timeline:
+- date: "1941-09-26"
+  text: "Born in Port Antonio, Jamaica"
+- date: "1963"
+  text: "From Russia with Love, as Zora"
+- date: "1965"
+  text: "Thunderball, as Paula Caplan"
+- date: "1966"
+  text: "One Million Years B.C., as Nupondi"
+- date: "1971"
+  text: "Dr. Jekyll and Sister Hyde"
+- date: "1971-01-20"
+  text: "Night Gallery, \"The Last Laurel,\" as Susan Davis"
+- date: "1974"
+  text: "Seizure, as the Queen of Evil"
+- date: "1976"
+  text: "The Six Million Dollar Man"
 sources:
 - title: Martine Beswick - Wikipedia
   url: https://en.wikipedia.org/wiki/Martine_Beswick
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Martine Beswick"
   url: https://www.wikidata.org/wiki/Q434602
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

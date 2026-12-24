@@ -5,23 +5,47 @@ born_place: "Brooklyn, New York"
 died_place: "Burbank, California"
 roles:
 - actor
-bio: >-
-  Michael Lerner appeared in "You Can Come Up Now, Mrs. Millikan" (1972), a comic Night Gallery segment about an
-  inventor who keeps reviving his dead wife. He received an Academy Award nomination as studio boss Jack Lipnick
-  in Barton Fink and appeared in Eight Men Out and Elf.
 relevance: related
 ids:
   wikidata: Q527303
   imdb: nm0503627
+bio: >-
+  Michael Lerner was Dr. Burgess in "You Can Come Up Now, Mrs. Millikan" (1972) on Night Gallery, Rod
+  Serling's comedy about a failed inventor who finds a formula for bringing back the dead. Born in Brooklyn,
+  he studied acting at Brooklyn College, took a master's degree in drama at Berkeley, and spent two years in
+  London on a Fulbright grant. His first film was Alex in Wonderland (1970). Among his many parts were the
+  gambler Arnold Rothstein in Eight Men Out (1988), Bugsy Calhoune in Harlem Nights (1989), the mayor in
+  Godzilla (1998) and Mr. Greenway in Elf (2003). The one he is remembered for is Jack Lipnick, the studio
+  head in Barton Fink (1991), for which he was nominated for an Academy Award. One of his last films was
+  X-Men: Days of Future Past (2014).
+timeline:
+- date: "1941-06-22"
+  text: "Born in Brooklyn, New York"
+- date: "1970"
+  text: "Alex in Wonderland, his first film"
+- date: "1972-11-12"
+  text: "Night Gallery, \"You Can Come Up Now, Mrs. Millikan,\" as Dr. Burgess"
+- date: "1988"
+  text: "Eight Men Out, as Arnold Rothstein"
+- date: "1991"
+  text: "Barton Fink; nominated for an Academy Award"
+- date: "1998"
+  text: "Godzilla"
+- date: "2003"
+  text: "Elf"
+- date: "2023-04-08"
+  text: "Dies in Burbank, California, aged 81"
 sources:
 - title: Michael Lerner (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Lerner_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Michael Lerner (actor)"
   url: https://www.wikidata.org/wiki/Q527303
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:
