@@ -30,7 +30,7 @@ const n = (x: number) => x.toLocaleString('en-US');
   <aside class="tz-link">
     <h2>Where these come from</h2>
     <p>Search, filter and sort below; the address keeps your choices, so a filtered list can be shared. Each podcast's own feed lists its episodes; {feeds} feeds were read{ix.generated && <> on {formatDate(ix.generated)}</>}, and the list grows as they publish. Only facts are kept: the title, date, length and a link to the episode's own page. Show notes, audio and artwork stay with the podcasters, so every row links to them. Podcasts with no readable feed add the episodes their records list.</p>
-    <p class="small"><strong>Matched by title:</strong> the "About" column names the episode of the show a podcast episode's title names. It is read from the title alone, so a pun or a missing title is not caught, and a match can be wrong. <a href="/contribute/">Tell us</a> about one that is.</p>
+    <p class="small"><strong>Matched by title:</strong> the "About" column names the episode of the show a podcast episode's title names. It is read from the title alone, so a pun or a missing title is not caught, and a match can be wrong. <a href="/community/#tell">Tell us</a> about one that is.</p>
     {gone.length > 0 && <p class="small">Feeds no longer available, kept with the episodes they listed: {gone.map((p, i) => <>{i > 0 && ', '}<a href={p.href}>{p.title}</a></>)}.</p>}
   </aside>
 

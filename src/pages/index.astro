@@ -8,6 +8,7 @@ import { LIBRARY_TYPES } from '../lib/taxonomy.mjs';
 import { navModel } from '../lib/nav';
 import { getCollection } from 'astro:content';
 import { allEpisodes, allPeople } from '../lib/data';
+import { fanPaths, resolvePath } from '../lib/fan';
 import { allImages, licenseHref, recordHref } from '../lib/images';
 
 const cat = await catalog();
@@ -25,6 +26,11 @@ const photoSeen = new Set<string>();
 const photos = [...allImages()].filter((i) => i.role === 'portrait' || i.role === 'publicity')
   .sort((a, b) => Number(b.records[0] === 'people/rod-serling') - Number(a.records[0] === 'people/rod-serling') || String(a.date ?? '9999').localeCompare(String(b.date ?? '9999')))
   .filter((i) => !photoSeen.has(i.records[0]) && photoSeen.add(i.records[0])).slice(0, 8);
+
+// Four episodes for somebody who has never seen one, with the notes of the "First ten" viewing path.
+const BEGIN = ['1959/time-enough-at-last', '1959/the-monsters-are-due-on-maple-street', '1959/eye-of-the-beholder', '1959/to-serve-man'];
+const firstTen = await resolvePath(fanPaths().find((p) => p.slug === 'first-ten')!);
+const begin = BEGIN.map((id) => firstTen.find((s) => s.e.id === id)).filter((s): s is NonNullable<typeof s> => !!s);
 
 const FEATURES: [string, string, string, string][] = [
   ['/start/', 'New here', 'Start here', 'What the show is, which series to begin with, and the first ten episodes to watch.'],
@@ -110,6 +116,20 @@ const jsonld = {
     </div>
   </section>
 
+  <div class="section-head">
+    <h2>Never seen it? Watch one of these</h2>
+    <p>An ordinary person, one strange thing, and an ending you will want to talk about, all in 25 minutes. Every episode is its own story, so start anywhere. <a href="/start/#paths">The first ten to watch</a></p>
+  </div>
+  <div class="grid home-begin">
+    {begin.map((s) => (
+      <a class="card" href={`/episodes/${s.e.id}/`}>
+        <span class="kicker">{s.e.data.air_date?.slice(0, 4)} · {s.e.data.runtime_min} minutes</span>
+        <h3>{s.e.data.title}</h3>
+        <p>{s.note}</p>
+      </a>
+    ))}
+  </div>
+
   <TodayPanel compact />
 
   <div class="section-head">
@@ -190,7 +210,7 @@ const jsonld = {
       print. Every fact carries a source, and every connection between works says how well it is documented,
       from confirmed by its creator to noticed by fans. Nothing here is sold and nothing is advertised.
     </p>
-    <p><a href="/about/">How the site works</a> · <a href="/policy/">How we source</a> · <a href="/contribute/">Suggest a correction or a new record</a></p>
+    <p><a href="/about/">How the site works</a> · <a href="/policy/">How we source</a> · <a href="/community/#tell">Suggest a correction or a new record</a></p>
   </div>
 </Base>
 <style>
@@ -200,6 +220,7 @@ const jsonld = {
   @keyframes tz-turn { to { transform: rotate(360deg); } }
   @media (prefers-reduced-motion: reduce) { .home-hero-art .vortex { animation: none; } }
   .home-hero::before, .home-hero::after { display: none; }
+  .home-begin { margin-bottom: var(--space-6); }
   .library-card { max-width: 760px; }
   .photo-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); }
   .photo-strip figure { margin: 0; }

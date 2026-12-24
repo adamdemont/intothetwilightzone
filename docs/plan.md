@@ -78,7 +78,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | 1 | **T1 Room to grow** | Built 2026-12-24 | Done |
 | 2 | **T2 Security headers** | Built and enforced 2026-12-24 | Done |
 | 3 | **T3 How we source, and corrections** | The page a rights holder would read first. | Built 2026-12-24 |
-| 4 | **T4 One Community page** | Approved 2026-12-10; ten empty forums look abandoned. **On hold:** Adam skipped the mockup card on 2026-12-24. | 1 pull request |
+| 4 | **T4 One Community page** | Approved 2026-12-10; ten empty forums look abandoned. Built 2026-12-24 under Adam's go-ahead for what the experts decide (he had skipped the mockup card that morning). | 1 pull request |
 | 5 | **D1 People in depth** | The biggest content gap. | Batches of about 40 people |
 | 6 | **P1 Play, second pass** | Built 2026-12-24: availability on all 17 licensed games, second sources or a stated reason for the rest. `ages`, `contents` and `playtime` were left out: the details already hold them. | Done |
 | 7 | **R1 to R6 Expert rounds** | Adam, 2026-12-24: cover the whole franchise and all it influenced, and make each section worth playing with. R1 runs beside D1. | 6 rounds |
@@ -169,7 +169,7 @@ and checks. None writes to the live database, and any later step that would stop
 - **Tests:** 1. A visitor asks "says who?" about an air date and reaches its source in two steps. 2. A studio reader finds the
   rights contact from the footer in one. 3. A fan's accepted correction appears with no name when consent is absent.
 
-### T4 One Community page (Trust and members)
+### T4 One Community page (Trust and members): built 2026-12-24
 
 - **Job:** talk to other fans, or add what you know.
 - **Team:** *community manager of a small forum* (cold starts): ten empty rooms tell people to leave. *Moderator* (spam, reports)

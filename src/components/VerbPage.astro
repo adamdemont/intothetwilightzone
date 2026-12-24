@@ -22,6 +22,17 @@ const isDir = slug === 'discover';
 const hasTable = ['play', 'collect', 'legacy'].includes(slug);
 // The games made for this site, a tap from the top of Play; each is also a row in the table.
 const PLAY_NOW = [['/guess/', "Guess today's episode"], ['/quiz/', 'Trivia quiz'], ['/degrees/', 'Six degrees'], ['/marathon/', 'Plan a marathon']];
+// Where a new collector might begin: one item of each kind, each with its own page (docs/rounds.md, R10).
+const COLLECT_FIRST: [string, string, string][] = [
+  ['/works/twilight-zone-complete-series-blu-ray-2012/', 'The episodes', 'The whole original series on Blu-ray, gathered from its five season sets.'],
+  ['/works/night-gallery-blu-ray-kino-imprint/', 'The other gallery', 'Night Gallery reached Blu-ray in 2021, starting with its first season.'],
+  ['/books/the-twilight-zone-companion/', 'One book', "Marc Scott Zicree's guide to every original episode, first published in 1982 and still the standard one."],
+  ['/works/gold-key-twilight-zone-1-1962-george-wilson-cover/', 'Comics', "Gold Key's long-running comic began in 1962, with a painted cover by George Wilson."],
+  ['/works/funko-pop-twilight-zone-1959/', 'On a shelf', 'Vinyl figures of Rod Serling, the gremlin and Robert Wilson at his airplane window.'],
+  ['/works/bif-bang-pow-talky-tina-doll-replica/', 'A prop of your own', 'A full-size Talky Tina who talks. You have been warned.'],
+  ['/works/twilight-zone-pinball-1993/', 'The big one', 'The pinball machine of 1993, designed by Pat Lawlor, with a gumball machine that works.'],
+  ['/works/fan-prop-replica-builders-the-rpf-mego-museum-forums-3d-printed-kanamit-book/', 'Made by fans', 'The builders who make their own dolls, props and copies of To Serve Man.'],
+];
 const nShown = hasTable ? (await groupTables()).get(slug)!.rows.length : v.n;
 const entries = isDir ? [] : [...new Map(def.categories.filter((c) => c.kind !== 'section').flatMap((c) => cats.get(c.slug)?.subs.flatMap((s) => s.entries.map((e) => [e.key, e] as const)) ?? [])).values()];
 const SPLIT = 'Each category shows official items (made, licensed or published by the franchise or by Rod Serling) and unofficial or inspired ones on separate shelves.';
@@ -43,6 +54,16 @@ const SPLIT = 'Each category shows official items (made, licensed or published b
     </div>
     <RecordArt title={v.title} motif={VERB_MOTIF[slug] ?? 'door'} />
   </header>
+  {slug === 'collect' && (
+    <section>
+      <h2 id="begin">Where to begin</h2>
+      <p>One of each kind of thing there is to find. Nothing is sold here, and we don't give prices.</p>
+      <div class="grid">
+        {COLLECT_FIRST.map(([href, title, text]) => <a class="card" href={href}><h3>{title}</h3><p>{text}</p></a>)}
+      </div>
+      <p class="small muted">Before you buy, open the item's page: it says who made it, when, and whether it was licensed. Fan-made things are marked unofficial.</p>
+    </section>
+  )}
   {!hasTable && <h2 class="visually-hidden" id="categories">Categories in {v.title}</h2>}
   {!hasTable && <div class="grid">
     {v.cols.map((c) => (

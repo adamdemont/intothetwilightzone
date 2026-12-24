@@ -12,6 +12,7 @@ import Base from '../../../layouts/Base.astro';
   </div>
   <script>
     import { api, esc, when, authorHtml } from '../../../lib/account/client';
+    import { FORUMS, forumTitle } from '../../../lib/forums';
     const c = new URLSearchParams(location.search).get('c') ?? '';
     const list = document.getElementById('topics')!;
     let before = 0, first = true;
@@ -19,10 +20,11 @@ import Base from '../../../layouts/Base.astro';
       try {
         const r = await api(`/api/forum/topics?category=${encodeURIComponent(c)}${before ? `&before=${before}` : ''}`);
         if (first) {
-          document.title = `${r.category.title} · Community · IntoTheTwilightZone.com`;
-          document.getElementById('title')!.textContent = r.category.title;
-          document.getElementById('crumb')!.textContent = r.category.title;
-          document.getElementById('desc')!.textContent = r.category.description;
+          const title = forumTitle(c, r.category.title);
+          document.title = `${title} · Community · IntoTheTwilightZone.com`;
+          document.getElementById('title')!.textContent = title;
+          document.getElementById('crumb')!.textContent = title;
+          document.getElementById('desc')!.textContent = FORUMS.find((f) => f.id === c)?.about ?? r.category.description;
           (document.getElementById('new') as HTMLAnchorElement).href = `/community/new/?c=${encodeURIComponent(c)}`;
           list.innerHTML = '';
           first = false;

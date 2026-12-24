@@ -59,7 +59,7 @@ const others = await Promise.all(fanPaths().filter((p) => p.slug !== 'first-ten'
   </ol>
 
   <h2>Then pick a viewing path</h2>
-  <p class="small muted">Hand-picked routes through more than three hundred episodes. Each says why an episode is on it without giving the ending away, and tracks what you have watched in this browser. Picks and rankings are this site's editorial opinion; <a href="/contribute/">suggest a path</a>.</p>
+  <p class="small muted">Hand-picked routes through more than three hundred episodes. Each says why an episode is on it without giving the ending away, and tracks what you have watched in this browser. Picks and rankings are this site's editorial opinion; <a href="/community/#tell">suggest a path</a>.</p>
   <div class="grid">
     {others.map(({ p, n, steps }) => (
       <a class="card" href={`/paths/${p.slug}/`}>

@@ -25,6 +25,18 @@ const works = (await getCollection('works')).filter((w) => !w.data.duplicate_of)
 const honors = works.filter((w) => w.data.subtype === 'honor').sort((a, b) => String(a.data.year ?? '9999').localeCompare(String(b.data.year ?? '9999')));
 const other = works.filter((w) => w.data.subtype !== 'honor' && /serling/i.test(w.data.title + ' ' + (w.data.description ?? ''))).sort((a, b) => a.data.title.localeCompare(b.data.title));
 const places = (await getCollection('locations')).filter((l) => l.data.kind === 'serling-place' || /serling/i.test(l.data.name));
+// A way through the work outside The Twilight Zone, in the order he made it (docs/rounds.md, R10). Facts are from each record.
+const BEGIN: [string, string][] = [
+  ["patterns-1955-teleplay", "The play that made his name. A young man joins a corporation and finds he has been hired to break an older one. It was so well liked that it was staged live again a month later."],
+  ["requiem-for-a-heavyweight-1956-teleplay", "A boxer who can no longer fight looks for something else to be. Often called the finest play of live television."],
+  ["the-comedian-playhouse-90", "Mickey Rooney as a television star who destroys the people around him. It brought Serling his third Emmy."],
+  ["the-time-element", "A man dreams each night that he is in Honolulu the day before Pearl Harbor. Its success helped persuade CBS to buy The Twilight Zone."],
+  ["seven-days-in-may", "A film about generals who plan to overthrow a president because he has signed a treaty to disarm."],
+  ["carol-for-another-christmas", "A Christmas Carol for the nuclear age, made for the United Nations, with Peter Sellers and Sterling Hayden."],
+  ["planet-of-the-apes", "Serling wrote the early drafts, with the Statue of Liberty ending. Michael Wilson rewrote it and shares the credit."],
+  ["night-gallery-s1e06", "\"They're Tearing Down Tim Riley's Bar\", from Night Gallery: a lonely salesman and the bar of his youth. Serling counted it among his best work."],
+];
+const begin = BEGIN.map(([id, note]) => ({ f: films.find((f) => f.id === id), note })).filter((x) => x.f) as { f: (typeof films)[number]; note: string }[];
 const year = (d?: string | number) => (d ? String(d).slice(0, 4) : '');
 const list = [
   ['Live television plays', plays],
@@ -37,6 +49,14 @@ const list = [
   <p class="breadcrumb" data-pagefind-ignore><a href="/people/rod-serling/">Rod Serling credits</a></p>
   <RecordHeader type="Creator, host and writer" title="Rod Serling, 1924–1975" recKey="people/rod-serling" />
   {rec?.data.bio && <p class="lead">{rec.data.bio}</p>}
+  <section id="begin">
+    <h2>Eight works to begin with</h2>
+    <p>If you know only The Twilight Zone, take these in the order he made them. For his most personal episodes, follow <a href="/paths/serlings-voice/">Rod Serling's voice</a>.</p>
+    <ol class="path-steps compact">
+      {begin.map(({ f, note }) => <li><a class="step-title" href={filmHref(f.id)}>{f.data.title}</a> <span class="muted small">({year(f.data.release_date)})</span><br /><span class="small">{note}</span></li>)}
+    </ol>
+  </section>
+
   <p>Jump to: {list.map(([h]) => <><a href={`#${h.toLowerCase().replace(/[^a-z]+/g, '-')}`}>{h}</a> · </>)}<a href="/night-gallery/">Night Gallery</a> · <a href="#radio">Radio</a> · <a href="#books">Books</a> · <a href="#honors">Honors</a> · <a href="#places">Places</a></p>
 
   {rec && rec.data.timeline.length > 0 && (
