@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Eighteen more people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for eighteen more people, among them Penny Singleton ("Sounds and Silences"), Pert Kelton
+  ("Miniature"), Paul Stewart, who directed "Little Girl Lost", Pat Crowley ("Printer's Devil"), Phyllis Kirk ("A World of His Own"), Mike
+  Kellin, Paul Fix, Jeanne Cooper and John A. Alonzo.
+- See four corrected facts on the Corrections page.
+
+Known not to work yet:
+- About 120 people of the original series still have short pages, and many of them have left few published traces.
+
 ## 2026-12-24 — Thirty-eight more people of the original series
 
 Visitors can now:

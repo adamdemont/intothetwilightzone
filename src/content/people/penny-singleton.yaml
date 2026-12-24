@@ -6,23 +6,51 @@ died_place: "Sherman Oaks, California"
 roles:
 - actor
 - voice actor
-bio: >-
-  Penny Singleton played the long-suffering wife of a noise-loving shipbuilder in "Sounds and Silences" (1964),
-  a fifth-season comedy. She starred as Blondie Bumstead in more than two dozen Blondie films and later voiced Jane
-  Jetson in The Jetsons; she was also a union leader in the American Guild of Variety Artists.
 relevance: core
 ids:
   wikidata: Q522582
   imdb: nm0802325
+bio: >-
+  Penny Singleton was Mrs. Flemington, the wife of the loudest man alive, until she walks out, in Rod
+  Serling's "Sounds and Silences" (1964). She was two of the best-known wives in American comedy. She was
+  Blondie in 28 films, from 1938 to 1950, and on the radio, and was the voice of Jane Jetson on The Jetsons
+  (1962) and in everything that came from it, to Jetsons: The Movie (1990). Born Mariana Dorothy McNulty in
+  Philadelphia, Pennsylvania, she sang in a silent movie theater as a child and toured in vaudeville. She
+  was on Broadway from 1926, and was in the film of Good News (1930). She was also a union leader. She was
+  twice president of the American Guild of Variety Artists, and the first woman to lead an AFL-CIO union,
+  and in 1967 she led the Radio City Rockettes in a strike that lasted a month.
+timeline:
+- date: "1908-09-15"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1926"
+  text: "The Great Temptations, on Broadway"
+- date: "1938"
+  text: "Blondie, the first of 28 films"
+- date: "1939"
+  text: "Blondie begins on the radio"
+- date: "1950"
+  text: "The last of the Blondie films"
+- date: "1962"
+  text: "The Jetsons, as the voice of Jane"
+- date: "1964-04-03"
+  text: "\"Sounds and Silences\" airs"
+- date: "1967"
+  text: "Leads the Radio City Rockettes strike"
+- date: "1990"
+  text: "Jetsons: The Movie"
+- date: "2003-11-12"
+  text: "Dies in Sherman Oaks, California, aged 95"
 sources:
 - title: Penny Singleton - Wikipedia
   url: https://en.wikipedia.org/wiki/Penny_Singleton
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Penny Singleton"
   url: https://www.wikidata.org/wiki/Q522582
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors

@@ -5,17 +5,42 @@ born: '1933-09-17'
 died: '2025-09-14'
 born_place: "Olyphant, Pennsylvania"
 died_place: "Los Angeles, California"
-bio: >-
-  Pat Crowley played Jackie Benson, the newspaper editor's girlfriend whom the devilish linotype operator Mr. Smith
-  (Burgess Meredith) tries to destroy, in "Printer's Devil" (1963). She won a Golden Globe for promising newcomer,
-  starred in the sitcom Please Don't Eat the Daisies, and later appeared on Dynasty and The Bold and the Beautiful.
 relevance: core
 ids:
   wikidata: Q2589401
   imdb: nm0189774
+bio: >-
+  Pat Crowley was Jackie Benson, whose name turns up in a story the Devil has set in type before it happens,
+  in "Printer's Devil" (1963), by Charles Beaumont, with Burgess Meredith and Robert Sterling. Born in
+  Olyphant, Pennsylvania, she starred in the television version of A Date with Judy at 17. Forever Female
+  and Money from Home, both released in 1953, brought her a Golden Globe as a new star of the year. Later
+  films include Red Garters (1954), Hollywood or Bust (1956), with Dean Martin and Jerry Lewis, and Key
+  Witness (1960). On television she was Joan Nash on Please Don't Eat the Daisies (1965 to 1967), Georgia
+  Cameron on Joe Forrester, Emily Fallmont on Dynasty, and Mary Scanlon in more than 250 episodes of Port
+  Charles. She was also in the pilot of The Untouchables, in 1959. She worked until 2012.
+timeline:
+- date: "1933-09-17"
+  text: "Born in Olyphant, Pennsylvania"
+- date: "1951"
+  text: "A Date with Judy, on television"
+- date: "1953"
+  text: "Golden Globe as a new star, for Forever Female and Money from Home"
+- date: "1956"
+  text: "Hollywood or Bust"
+- date: "1963-02-28"
+  text: "\"Printer's Devil\" airs"
+- date: "1965"
+  text: "Please Don't Eat the Daisies, as Joan Nash"
+- date: "1986"
+  text: "Dynasty, as Emily Fallmont"
+- date: "1997"
+  text: "Port Charles, as Mary Scanlon"
+- date: "2025-09-14"
+  text: "Dies in Los Angeles, California, aged 91"
 sources:
 - title: Pat Crowley - Wikipedia
   url: https://en.wikipedia.org/wiki/Pat_Crowley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Pat Crowley"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

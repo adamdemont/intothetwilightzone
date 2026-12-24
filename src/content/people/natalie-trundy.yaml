@@ -5,17 +5,42 @@ born: '1940-08-05'
 died: '2019-12-05'
 born_place: "Boston, Massachusetts"
 died_place: "Los Angeles, California"
-bio: >-
-  Natalie Trundy played Ellen Marshall, the young woman of the hidden town of Peaceful Valley, in the hour-long
-  "Valley of the Shadow" (1963). She later appeared in four of the Planet of the Apes sequels, the series produced
-  by her husband Arthur P. Jacobs, whose first film had been adapted by Rod Serling.
 relevance: core
 ids:
   wikidata: Q273045
   imdb: nm0874353
+bio: >-
+  Natalie Trundy was Ellen Marshall, who lives in a town with a wonderful secret and falls in love with the
+  reporter who must never leave with it, in "Valley of the Shadow" (1963), by Charles Beaumont. Born in
+  Boston, Massachusetts, she was on Broadway at 12, in A Girl Can Tell, and was in many live television
+  programs in New York. Her first films were The Monte Carlo Story (1956) and The Careless Years (1957). She
+  was James Stewart's daughter in Mr. Hobbs Takes a Vacation (1962). She holds a record of sorts in the
+  Planet of the Apes films, which began with a script by Rod Serling: she was in four of the five, as a
+  mutant, a human scientist, and the chimpanzee Lisa, twice. They were produced by her husband, Arthur P.
+  Jacobs. On television she was also on Thriller, Bonanza, Perry Mason and The Alfred Hitchcock Hour.
+timeline:
+- date: "1940-08-05"
+  text: "Born in Boston, Massachusetts"
+- date: "1956"
+  text: "The Monte Carlo Story"
+- date: "1962"
+  text: "Mr. Hobbs Takes a Vacation"
+- date: "1963-01-17"
+  text: "\"Valley of the Shadow\" airs"
+- date: "1970"
+  text: "Beneath the Planet of the Apes, as Albina"
+- date: "1971"
+  text: "Escape from the Planet of the Apes, as Dr. Stephanie Branton"
+- date: "1972"
+  text: "Conquest of the Planet of the Apes, as Lisa"
+- date: "1978"
+  text: "Quincy, M.E., her last part"
+- date: "2019-12-05"
+  text: "Dies in Los Angeles, California, aged 79"
 sources:
 - title: Natalie Trundy - Wikipedia
   url: https://en.wikipedia.org/wiki/Natalie_Trundy
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Natalie Trundy"
@@ -23,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2019-11-05 to 2019-12-05: Wikidata and the Wikipedia article (revision 1381519749) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

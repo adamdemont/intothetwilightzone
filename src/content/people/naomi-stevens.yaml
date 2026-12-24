@@ -5,17 +5,43 @@ born: '1925-11-29'
 died: '2018-01-13'
 born_place: "Trenton, New Jersey"
 died_place: "Reseda, California"
-bio: >-
-  Naomi Stevens played the washroom attendant at the bus station in "Mirror Image" (1960), the episode in which
-  Vera Miles's character keeps meeting her own double. A character actress, she appeared in Billy Wilder's The Apartment
-  and played Sergeant Bella Archer on Vega$.
 relevance: core
 ids:
   wikidata: Q529160
   imdb: nm0828653
+bio: >-
+  Naomi Stevens was the washroom attendant at the bus depot, who is sure she has seen Vera Miles a moment
+  before, in Rod Serling's "Mirror Image" (1960). Born in Trenton, New Jersey, she was in vaudeville at two
+  and on the radio and in films at five. In the same year as the episode she was Mrs. Dreyfuss, the doctor's
+  wife next door, in The Apartment. She was in demand as every kind of mother, aunt and neighbor. Her films
+  include The Black Orchid (1958), Valley of the Dolls (1967), Buona Sera, Mrs. Campbell (1968), The
+  Hawaiians (1970), as Queen Liliuokalani, and Hard Times (1975). On television she was Juanita, the
+  housekeeper, on The Doris Day Show, Rose on The Montefuscos (1975), and Sergeant Bella Archer on Vega$.
+  She was also on Perry Mason, Dr. Kildare, The Flying Nun and Taxi. Her last part was on Days of Our Lives,
+  in 1989.
+timeline:
+- date: "1925-11-29"
+  text: "Born in Trenton, New Jersey"
+- date: "1927"
+  text: "In vaudeville at two"
+- date: "1958"
+  text: "The Black Orchid"
+- date: "1960"
+  text: "The Apartment, as Mrs. Dreyfuss"
+- date: "1960-02-26"
+  text: "\"Mirror Image\" airs"
+- date: "1968"
+  text: "The Doris Day Show, as Juanita"
+- date: "1975"
+  text: "The Montefuscos, as Rose Montefusco"
+- date: "1978"
+  text: "Vega$, as Sergeant Bella Archer"
+- date: "2018-01-13"
+  text: "Dies in Reseda, California, aged 92"
 sources:
 - title: Naomi Stevens - Wikipedia
   url: https://en.wikipedia.org/wiki/Naomi_Stevens
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Naomi Stevens"
@@ -23,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

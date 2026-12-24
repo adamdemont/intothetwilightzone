@@ -1,26 +1,52 @@
 name: Milton Frome
-born: '1909'
-died: '1989'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  Milton Frome appeared in "The Four of Us Are Dying" (1960), Charles Beaumont's episode about a con man who can
-  change his face. A character actor of the 1950s and 60s, he was a frequent foil in Jerry Lewis films and sitcoms
-  such as The Beverly Hillbillies.
+born: "1909-02-24"
+died: "1989-03-21"
 relevance: core
 ids:
   wikidata: Q6861088
   imdb: nm0296330
+bio: >-
+  Milton Frome was the detective on the trail of a man who can change his face, in "The Four of Us Are
+  Dying" (1960), which Rod Serling wrote from a story by George Clayton Johnson. Born in Philadelphia,
+  Pennsylvania, he was in a short film in 1934, and came back in Ride 'em, Cowgirl in 1939. For the next
+  forty years he was one of those faces that everybody knows and nobody can name. He was Lawrence Chapman on
+  The Beverly Hillbillies, and was on I Love Lucy, Adventures of Superman, Lassie, 77 Sunset Strip,
+  Bewitched, The Addams Family and The Monkees. His films include The Girl Can't Help It (1956), Bye Bye
+  Birdie (1963), The Nutty Professor (1963), with Jerry Lewis, and Batman (1966), as an admiral. His last
+  was Beyond Reason (1977).
+timeline:
+- date: "1909-02-24"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1934"
+  text: "Daredevil O'Dare, a short film, his first acting job"
+- date: "1939"
+  text: "Ride 'em, Cowgirl, as Oliver Shea"
+- date: "1960-01-01"
+  text: "\"The Four of Us Are Dying\" airs"
+- date: "1963"
+  text: "The Nutty Professor and Bye Bye Birdie"
+- date: "1964"
+  text: "The Beverly Hillbillies, as Lawrence Chapman"
+- date: "1966"
+  text: "Batman, as Vice Admiral Fangschliester"
+- date: "1977"
+  text: "Beyond Reason, his last film"
+- date: "1989-03-21"
+  text: "Dies in Los Angeles, California, aged 80"
 sources:
 - title: Milton Frome - Wikipedia
   url: https://en.wikipedia.org/wiki/Milton_Frome
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Milton Frome"
   url: https://www.wikidata.org/wiki/Q6861088
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

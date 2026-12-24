@@ -6,24 +6,51 @@ died_place: "Los Angeles, California"
 roles:
 - director
 - actor
-bio: >-
-  Paul Stewart directed "Little Girl Lost," the third-season episode from Richard Matheson's story about a child
-  who falls through a wall into another dimension. A veteran of Orson Welles's Mercury Theatre, he worked on the
-  1938 War of the Worlds broadcast and played Kane's butler Raymond in Citizen Kane. He was a sharp-edged character
-  actor in films such as Champion, The Bad and the Beautiful and Kiss Me Deadly.
 relevance: core
 ids:
   wikidata: Q1385381
   imdb: nm0829717
+bio: >-
+  Paul Stewart directed "Little Girl Lost" (1962), Richard Matheson's story of a child who rolls out of bed
+  and into another dimension. Born Paul Sternberg in New York City, he studied law at Columbia University
+  before he chose the theater. In 1934 he introduced a young Orson Welles to a radio director, and Welles
+  got his first radio work. Stewart was then the associate producer of The Mercury Theatre on the Air, and
+  helped to write, rehearse and act The War of the Worlds (1938). He was Raymond, the butler, in Citizen
+  Kane (1941). Later he played a long line of cold-eyed men, in Champion (1949), The Window (1949), The Bad
+  and the Beautiful (1952) and Kiss Me Deadly (1955). He was in In Cold Blood (1967), and in Welles's last
+  film, The Other Side of the Wind. For television he also directed Peter Gunn, Hawaiian Eye and Checkmate.
+timeline:
+- date: "1908-03-13"
+  text: "Born in New York City"
+- date: "1930"
+  text: "Subway Express, his first Broadway play"
+- date: "1937"
+  text: "A founding officer of the American Federation of Radio Artists"
+- date: "1938-10-30"
+  text: "The War of the Worlds, on The Mercury Theatre on the Air"
+- date: "1941"
+  text: "Citizen Kane, as Raymond"
+- date: "1949"
+  text: "Champion and The Window"
+- date: "1955"
+  text: "Kiss Me Deadly, as Carl Evello"
+- date: "1962-03-16"
+  text: "\"Little Girl Lost\" airs"
+- date: "1967"
+  text: "In Cold Blood"
+- date: "1986-02-17"
+  text: "Dies in Los Angeles, California, aged 77"
 sources:
 - title: Paul Stewart (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Stewart_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Paul Stewart (actor)"
   url: https://www.wikidata.org/wiki/Q1385381
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors
 - people/actors
