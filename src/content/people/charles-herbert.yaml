@@ -5,17 +5,38 @@ born: '1948-12-23'
 died: '2015-10-31'
 born_place: "Culver City, California"
 died_place: "Las Vegas, Nevada"
-bio: >-
-  Charles Herbert played Tom, one of the motherless children whose family buys a robot grandmother, in Ray Bradbury's
-  "I Sing the Body Electric" (1962). He was one of the busiest child actors of the late 1950s, best known for The
-  Fly (1958) as the son of the doomed scientist, The Colossus of New York and William Castle's 13 Ghosts (1960).
 relevance: core
 ids:
   wikidata: Q5078990
   imdb: nm0378517
+bio: >-
+  Charles Herbert was Tom, one of the three children who are given an electric grandmother, in Ray
+  Bradbury's "I Sing the Body Electric" (1962). Born Charles Herbert Saperstein in Culver City, California,
+  he began on television at about four, after an agent noticed him on a bus. He became one of the busiest
+  children in Hollywood, with about 20 films and more than 50 television shows, and a nickname, "One-Take
+  Charlie". Fans of fantasy films know him best: The Colossus of New York (1958), The Fly (1958), The Boy
+  and the Pirates (1960) and William Castle's 13 Ghosts (1960), in which he had top billing at twelve. He
+  was also in Houseboat (1958) and Please Don't Eat the Daisies (1960). His last part was in an episode of
+  Julia in 1968.
+timeline:
+- date: "1948-12-23"
+  text: "Born in Culver City, California"
+- date: "1952"
+  text: "Half Pint Panel, on television"
+- date: "1958"
+  text: "The Fly, as Philippe Delambre"
+- date: "1960"
+  text: "13 Ghosts, with top billing"
+- date: "1962-05-18"
+  text: "\"I Sing the Body Electric\" airs"
+- date: "1968"
+  text: "Julia, his last part"
+- date: "2015-10-31"
+  text: "Dies in Las Vegas, Nevada, aged 66"
 sources:
 - title: Charles Herbert - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Herbert
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Charles Herbert"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

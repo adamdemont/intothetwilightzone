@@ -5,23 +5,46 @@ born_place: "Richmond, Virginia"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Dub Taylor was Peters, one of the townsfolk alarmed by a man who sits up at his own funeral, in "The Last
-  Rites of Jeff Myrtlebank" (1962). He also guest-starred on Rod Serling's western The Loner in "The Sheriff
-  of Fetterman's Crossing" (1965). A former vaudeville performer, he was a comic sidekick in dozens of B
-  westerns and later played C.W. Moss's father in Bonnie and Clyde and appeared in The Wild Bunch.
 relevance: core
 ids:
   wikidata: Q611266
   imdb: nm0852305
+bio: >-
+  Dub Taylor was Peters, one of the neighbors who take fright when a man sits up in his own coffin, in "The
+  Last Rites of Jeff Myrtlebank" (1962). He was also on Rod Serling's western The Loner, in "The Sheriff of
+  Fetterman's Crossing" (1965). Born Walter Clarence Taylor Jr. in Richmond, Virginia, he was raised in
+  Augusta, Georgia, and played the xylophone in vaudeville. His first film was You Can't Take It with You
+  (1938). For the next ten years he was Cannonball, the comic sidekick in more than 50 westerns. He grew
+  into one of the great faces of American film in Major Dundee (1965), Bonnie and Clyde (1967), The Wild
+  Bunch (1969) and Back to the Future Part III (1990). His last film, Maverick, came out in the year he
+  died.
+timeline:
+- date: "1907-02-26"
+  text: "Born in Richmond, Virginia"
+- date: "1938"
+  text: "You Can't Take It with You, his first film"
+- date: "1939"
+  text: "The Taming of the West, his first film as Cannonball"
+- date: "1962-02-23"
+  text: "\"The Last Rites of Jeff Myrtlebank\" airs"
+- date: "1965"
+  text: "The Loner, \"The Sheriff of Fetterman's Crossing\""
+- date: "1967"
+  text: "Bonnie and Clyde, as Ivan Moss"
+- date: "1969"
+  text: "The Wild Bunch"
+- date: "1994-10-03"
+  text: "Dies in Los Angeles, California, aged 87"
 sources:
 - title: Dub Taylor - Wikipedia
   url: https://en.wikipedia.org/wiki/Dub_Taylor
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Dub Taylor"
   url: https://www.wikidata.org/wiki/Q611266
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
+depth: A
 last_verified: '2026-12-24'
 categories:
 - people/actors

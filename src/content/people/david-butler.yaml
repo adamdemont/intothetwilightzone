@@ -5,19 +5,43 @@ born: '1894-12-17'
 died: '1979-06-14'
 born_place: "San Francisco, California"
 died_place: "Arcadia, California"
-bio: >-
-  David Butler directed "The Bard" (1963), the hour-long fourth-season comedy in which Jack Weston conjures William
-  Shakespeare to write his television scripts, with Burt Reynolds parodying Marlon Brando. Butler was a veteran
-  studio director whose career reached back to silent films; he directed Shirley Temple vehicles such as Bright
-  Eyes and The Little Colonel, Bob Hope and Bing Crosby's Road to Morocco, and Doris Day musicals including Calamity
-  Jane (1953). He spent his last working years in television.
 relevance: core
 ids:
   wikidata: Q983092
   imdb: nm0124877
+bio: >-
+  David Butler directed "The Bard" (1963), Rod Serling's comedy about a hopeless television writer who
+  conjures up William Shakespeare to help him. It drew on a lifetime in light entertainment. Born in San
+  Francisco, the son of an actress and a director, he acted in silent films for D. W. Griffith, among them
+  The Birth of a Nation (1915), and in 7th Heaven (1927). He turned to directing with High School Hero
+  (1927), and in nine years at Fox made more than 30 films, four of them with Shirley Temple. Kentucky
+  (1938) won Walter Brennan an Academy Award. He went on to Road to Morocco (1942), with Bing Crosby and Bob
+  Hope, and to a run of musicals with Doris Day, including Tea for Two, April in Paris and Calamity Jane
+  (1953). From the late 1950s he worked mainly in television, above all on Leave It to Beaver and Wagon
+  Train.
+timeline:
+- date: "1894-12-17"
+  text: "Born in San Francisco, California"
+- date: "1915"
+  text: "The Birth of a Nation, as an actor"
+- date: "1927"
+  text: "High School Hero, the first film he directed"
+- date: "1938"
+  text: "Kentucky"
+- date: "1942"
+  text: "Road to Morocco"
+- date: "1953"
+  text: "Calamity Jane"
+- date: "1960"
+  text: "Star on the Hollywood Walk of Fame"
+- date: "1963-05-23"
+  text: "\"The Bard\" airs"
+- date: "1979-06-14"
+  text: "Dies in Arcadia, California, aged 84"
 sources:
 - title: David Butler (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Butler_(director)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: David Butler (director)"
@@ -25,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

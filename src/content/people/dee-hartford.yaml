@@ -5,22 +5,42 @@ born_place: "Salt Lake City, Utah"
 died_place: "Palm Desert, California"
 roles:
 - actor
-bio: >-
-  Dee Hartford played Gloria Sharewood, the self-absorbed mother whose bickering drives her children into a magical
-  pool, in "The Bewitchin' Pool," the last episode produced for the original series. A fashion model before she
-  acted, she was married for a time to director Howard Hawks and made many television guest appearances in the 1960s.
 relevance: core
 ids:
   wikidata: Q5249911
   imdb: nm0366690
+bio: >-
+  Dee Hartford was Gloria Sharewood, the mother who cannot stop quarreling long enough to notice her
+  children, in Earl Hamner Jr.'s "The Bewitchin' Pool" (1964), the last episode of the original series to be
+  shown. Born Donna Higgins in Salt Lake City, Utah, she was a model, in Vogue among other magazines, before
+  her first film, A Girl in Every Port (1952). She was a familiar guest in the fantastic television of the
+  1960s: The Outer Limits, Batman, on which she was Miss Iceland, The Time Tunnel, Land of the Giants, and
+  Lost in Space, where she was the android Verda in two episodes. She was also on The Alfred Hitchcock Hour,
+  Gunsmoke, Burke's Law and, three times, Perry Mason. She was married to the director Howard Hawks from
+  1953 to 1959.
+timeline:
+- date: "1928-04-21"
+  text: "Born in Salt Lake City, Utah"
+- date: "1952"
+  text: "A Girl in Every Port, her first film"
+- date: "1964-06-19"
+  text: "\"The Bewitchin' Pool\" airs"
+- date: "1966"
+  text: "Lost in Space, as Verda"
+- date: "1976"
+  text: "Last screen part"
+- date: "2018-10-21"
+  text: "Dies in Palm Desert, California, aged 90"
 sources:
 - title: Dee Hartford - Wikipedia
   url: https://en.wikipedia.org/wiki/Dee_Hartford
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Dee Hartford"
   url: https://www.wikidata.org/wiki/Q5249911
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

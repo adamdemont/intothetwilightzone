@@ -1,26 +1,48 @@
 name: Claudia Bryar
-born: '1918'
-died: '2011'
 born_place: "Guymon, Oklahoma"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Claudia Bryar appeared in "Mute" (1963), Richard Matheson's hour-long episode about a telepathic girl raised without
-  speech. A character actress in film and television from the 1950s, she is best known as Mrs. Spool in Psycho II
-  (1983). She was married to actor Paul Bryar, who appeared in Serling's The Time Element.
+born: "1918-05-18"
+died: "2011-06-16"
 relevance: core
 ids:
   wikidata: Q1097356
   imdb: nm0117267
+bio: >-
+  Claudia Bryar was Frau Nielsen in Richard Matheson's "Mute" (1963), the hour-long episode about a girl
+  raised to speak only with her mind. Born Hortense Rizley in Guymon, Oklahoma, the daughter of a
+  congressman, she acted at Oklahoma City University and the Pasadena Playhouse before a screen career that
+  ran from 1955 to 1986. She had guest parts on Wanted Dead or Alive, Gunsmoke, Bonanza, Leave It to Beaver,
+  The Andy Griffith Show, The Bob Newhart Show and Hill Street Blues. Her films include I Was a Teenage
+  Frankenstein (1957), Bad Company (1972) and Pat Garrett & Billy the Kid (1973). Horror fans remember her
+  as Emma Spool in Psycho II (1983). She was married to the actor Paul Bryar, who was in Rod Serling's The
+  Time Element.
+timeline:
+- date: "1918-05-18"
+  text: "Born in Guymon, Oklahoma"
+- date: "1957"
+  text: "I Was a Teenage Frankenstein"
+- date: "1963-01-31"
+  text: "\"Mute\" airs"
+- date: "1973"
+  text: "Pat Garrett & Billy the Kid"
+- date: "1983"
+  text: "Psycho II, as Emma Spool"
+- date: "1986"
+  text: "Hill Street Blues, her last television part"
+- date: "2011-06-16"
+  text: "Dies in Los Angeles, California, aged 93"
 sources:
 - title: Claudia Bryar - Wikipedia
   url: https://en.wikipedia.org/wiki/Claudia_Bryar
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Claudia Bryar"
   url: https://www.wikidata.org/wiki/Q1097356
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

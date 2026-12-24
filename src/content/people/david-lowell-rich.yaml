@@ -5,17 +5,38 @@ born: '1920-08-31'
 died: '2001-10-21'
 born_place: "New York City, New York"
 died_place: "Raleigh, North Carolina"
-bio: >-
-  David Lowell Rich directed "Of Late I Think of Cliffordville" (1963), Rod Serling's hour-long adaptation of a
-  Malcolm Jameson story about a ruthless tycoon who bargains with the devil to relive his youth. He directed many
-  television films and series episodes and the feature The Concorde ... Airport '79.
 relevance: core
 ids:
   wikidata: Q3018326
   imdb: nm0723629
+bio: >-
+  David Lowell Rich directed "Of Late I Think of Cliffordville" (1963), in which a ruthless old businessman
+  buys the chance to begin again and finds that he has forgotten how hard it was. Rod Serling adapted the
+  hour-long story from Malcolm Jameson. Born in New York City, Rich began directing regularly in 1950 and by
+  1987 had made nearly 100 films and television programs. His films include Have Rocket, Will Travel (1959),
+  Madame X (1966), Eye of the Cat (1969) and The Concorde ... Airport '79 (1979). On television he won an
+  Emmy in 1978 for The Defection of Simas Kudirka. His brother John Rich was also a director.
+timeline:
+- date: "1920-08-31"
+  text: "Born in New York City"
+- date: "1950"
+  text: "Begins to direct regularly"
+- date: "1959"
+  text: "Have Rocket, Will Travel"
+- date: "1963-04-11"
+  text: "\"Of Late I Think of Cliffordville\" airs"
+- date: "1966"
+  text: "Madame X"
+- date: "1978"
+  text: "Emmy Award for The Defection of Simas Kudirka"
+- date: "1979"
+  text: "The Concorde ... Airport '79"
+- date: "2001-10-21"
+  text: "Dies in Raleigh, North Carolina, aged 81"
 sources:
 - title: David Lowell Rich - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Lowell_Rich
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: David Lowell Rich"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2001-11-07 to 2001-10-21: Wikidata and the Wikipedia article (revision 1368895537) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

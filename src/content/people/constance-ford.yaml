@@ -5,22 +5,43 @@ born_place: "The Bronx, New York"
 died_place: "Manhattan, New York"
 roles:
 - actor
-bio: >-
-  Constance Ford played Barbara Polk, the long-suffering niece who finally inherits her cruel uncle's house and
-  his robot, in "Uncle Simon," opposite Cedric Hardwicke. She played Sandra Dee's domineering mother in A Summer
-  Place (1959). On television she spent more than two decades as Ada Hobson on the NBC soap Another World.
 relevance: core
 ids:
   wikidata: Q5163531
   imdb: nm0285576
+bio: >-
+  Constance Ford was Barbara Polk, the niece who waits years for a hateful uncle to die and then cannot be
+  rid of him, in Rod Serling's "Uncle Simon" (1963), opposite Cedric Hardwicke. Born Cornelia Marie Ford in
+  the Bronx, New York, she was a model at 15 and the face of Elizabeth Arden's Victory Red lipstick in 1941.
+  She was in the original Broadway production of Death of a Salesman (1949) and in live television drama
+  from 1950. On film she is best remembered as the cold mother in A Summer Place (1959), and was also in
+  Home from the Hill (1960), Rome Adventure (1962) and The Caretakers (1963). From 1967 she was Ada Hobson
+  on the daytime serial Another World, a part she played for about 25 years and more than 2,300 episodes.
+timeline:
+- date: "1923-07-01"
+  text: "Born in the Bronx, New York"
+- date: "1941"
+  text: "Elizabeth Arden's Victory Red campaign"
+- date: "1949"
+  text: "Death of a Salesman, on Broadway"
+- date: "1959"
+  text: "A Summer Place, as Helen Jorgenson"
+- date: "1963-11-15"
+  text: "\"Uncle Simon\" airs"
+- date: "1967"
+  text: "Another World, as Ada Hobson"
+- date: "1993-02-26"
+  text: "Dies in Manhattan, New York, aged 69"
 sources:
 - title: Constance Ford - Wikipedia
   url: https://en.wikipedia.org/wiki/Constance_Ford
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Constance Ford"
   url: https://www.wikidata.org/wiki/Q5163531
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

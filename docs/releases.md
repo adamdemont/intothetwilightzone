@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Twenty more people of the original series
+
+Visitors can now:
+- Read a full page, with a dated timeline, for twenty more people, from David Wayne ("Escape Clause") and Dane Clark ("The Prime Mover") to
+  Collin Wilcox ("Number 12 Looks Just Like You"), Ed Nelson, Diana Hyland, the writer and actor Bill Idelson, and the directors David Butler,
+  David Greene, David Lowell Rich and Don Weis.
+- See three corrected facts on the Corrections page: when Connie Gilchrist and Ed Kemmer were born, and where Don Weis died.
+
+Known not to work yet:
+- About 200 people of the original series still have short pages.
+
 ## 2026-12-24 — Four things to do in the Zone
 
 Visitors can now:

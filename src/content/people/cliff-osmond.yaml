@@ -5,18 +5,36 @@ born: '1937-02-26'
 died: '2012-12-22'
 born_place: "Jersey City, New Jersey"
 died_place: "Pacific Palisades, California"
-bio: >-
-  Cliff Osmond played Manolo, one of the frightened villagers in the Mexican border town of "The Gift" (1962), where
-  a stranded alien's offering is destroyed out of fear. He became a favorite of Billy Wilder, appearing in Irma
-  la Douce, Kiss Me, Stupid, The Fortune Cookie and The Front Page, and later taught acting and wrote on screen
-  performance.
 relevance: core
 ids:
   wikidata: Q1101158
   imdb: nm0652109
+bio: >-
+  Cliff Osmond was Manolo in "The Gift" (1962), Rod Serling's story of a visitor from the sky and the
+  frightened village that meets him. It came in the first year of his screen career. Born Clifford Osman
+  Ebrahim in Jersey City, New Jersey, he studied English at Dartmouth College and business at UCLA, where he
+  won an acting award in Brecht's Baal. The director Billy Wilder liked him enough to cast him four times,
+  in Irma la Douce (1963), Kiss Me, Stupid (1964), The Fortune Cookie (1966) and The Front Page (1974). On
+  television he was a guest on The Rifleman, Gunsmoke, Ironside and All in the Family, and was nominated for
+  a Writers Guild Award for a script for The Streets of San Francisco. He taught acting in Los Angeles and
+  San Francisco for many years, and set down his approach in Acting Is Living (2010).
+timeline:
+- date: "1937-02-26"
+  text: "Born in Jersey City, New Jersey"
+- date: "1962-04-27"
+  text: "\"The Gift\" airs"
+- date: "1966"
+  text: "The Fortune Cookie"
+- date: "1974"
+  text: "The Front Page"
+- date: "2010"
+  text: "Publishes Acting Is Living"
+- date: "2012-12-22"
+  text: "Dies in Pacific Palisades, California, aged 75"
 sources:
 - title: Cliff Osmond - Wikipedia
   url: https://en.wikipedia.org/wiki/Cliff_Osmond
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Cliff Osmond"
@@ -24,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

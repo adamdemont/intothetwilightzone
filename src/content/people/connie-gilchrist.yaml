@@ -1,17 +1,42 @@
 name: Connie Gilchrist
-born: '1901-02-02'
 died: '1985-03-03'
 roles:
 - actor
-bio: >-
-  Connie Gilchrist played Mrs. Feeney, the landlady of Jack Klugman's down-and-out bookie, in "In Praise of Pip,"
-  the episode that opened the fifth season. A longtime MGM character actress, she appeared in A Letter to Three
-  Wives, Long John Silver and Johnny Guitar.
+born: "1895-07-17"
+born_place: "Brooklyn, New York"
+died_place: "Santa Fe, New Mexico"
 relevance: core
+bio: >-
+  Connie Gilchrist was Mrs. Feeny, the landlady of Jack Klugman's bookmaker, in "In Praise of Pip" (1963),
+  the first episode of the fifth season. Born in Brooklyn, New York, she was the daughter of an actress and
+  first went on stage in London in 1917. She was in several Broadway plays, among them Ladies and Gentlemen,
+  before films claimed her. From the 1940s she was one of Hollywood's reliable supporting players: Cry
+  'Havoc' (1943), A Letter to Three Wives (1949), Little Women (1949), Houdini (1953), Some Came Running
+  (1958) and Auntie Mame (1958), as Norah Muldoon. She was Purity Pinker in the film Long John Silver (1954)
+  and in the television series that followed it.
+timeline:
+- date: "1895-07-17"
+  text: "Born in Brooklyn, New York"
+- date: "1917"
+  text: "First stage part, in London"
+- date: "1949"
+  text: "A Letter to Three Wives, as Ruby Finney"
+- date: "1954"
+  text: "Long John Silver, as Purity Pinker"
+- date: "1958"
+  text: "Auntie Mame, as Norah Muldoon"
+- date: "1963-09-27"
+  text: "\"In Praise of Pip\" airs"
+- date: "1969"
+  text: "Some Kind of a Nut, her last film"
+- date: "1985-03-03"
+  text: "Dies in Santa Fe, New Mexico, aged 89"
 sources:
 - title: Connie Gilchrist - Wikipedia
   url: https://en.wikipedia.org/wiki/Connie_Gilchrist
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

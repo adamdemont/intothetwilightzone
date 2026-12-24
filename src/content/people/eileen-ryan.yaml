@@ -5,17 +5,40 @@ born: '1927-10-16'
 died: '2022-10-09'
 born_place: "New York City, New York"
 died_place: "Malibu, California"
-bio: >-
-  Eileen Ryan played Nora, the wife of Arthur Curtis (Howard Duff) in the life he believes is real, in Richard Matheson's
-  "A World of Difference" (1960). A stage and screen actress married to director Leo Penn, she was the mother of
-  Sean, Chris and Michael Penn and appeared in films including At Close Range and The Crossing Guard.
 relevance: core
 ids:
   wikidata: Q438537
   imdb: nm0752527
+bio: >-
+  Eileen Ryan was Nora Raigan, the angry wife of an actor who no longer knows that he is one, in Richard
+  Matheson's "A World of Difference" (1960). Born Eileen Annucci in New York City, she took a degree at New
+  York University and was first on Broadway in Sing Till Tomorrow (1953). She was in The Iceman Cometh in
+  New York when she met the actor and director Leo Penn, whom she married in 1957; Michael, Sean and Chris
+  Penn are their sons. She was on Bonanza and Ben Casey, often under her husband's direction, and cut back
+  on acting while the children grew up. From 1986 she worked steadily again, in At Close Range (1986),
+  Parenthood (1989), The Crossing Guard (1995), Magnolia (1999) and I Am Sam (2001). Her last film was Rules
+  Don't Apply (2016).
+timeline:
+- date: "1927-10-16"
+  text: "Born in New York City"
+- date: "1953"
+  text: "Sing Till Tomorrow, on Broadway"
+- date: "1960-03-11"
+  text: "\"A World of Difference\" airs"
+- date: "1986"
+  text: "At Close Range"
+- date: "1989"
+  text: "Parenthood"
+- date: "1999"
+  text: "Magnolia"
+- date: "2016"
+  text: "Rules Don't Apply, her last film"
+- date: "2022-10-09"
+  text: "Dies in Malibu, California, aged 94"
 sources:
 - title: Eileen Ryan - Wikipedia
   url: https://en.wikipedia.org/wiki/Eileen_Ryan
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Eileen Ryan"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
