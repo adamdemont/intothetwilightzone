@@ -16,6 +16,8 @@ const RECORD_SEGS = new Set(['people', 'characters', 'works', 'films', 'books', 
 const segs = Astro.url.pathname.split('/').filter(Boolean);
 const recName = title.replace(/ · .*$/, '').replace(/\s*\(.*$/, '').replace(/:.*$/, '').trim();
 const named = RECORD_SEGS.has(segs[0] ?? '') && segs.length > 1 && recName && !rawDescription.toLowerCase().includes(recName.toLowerCase()) ? `${recName}: ${rawDescription}` : rawDescription;
+// Every record page can be cited (librarian's request, expert round 6).
+const citable = RECORD_SEGS.has(segs[0] ?? '') && segs.length > 1 && !noindex;
 const flat = named.replace(/\s+/g, ' ').trim();
 const description = flat.length <= 160 ? flat : `${flat.slice(0, 158).replace(/\s+\S*$/, '').replace(/[\s,;:.]+$/, '')}…`;
 const fullTitle = title === 'Home' ? 'IntoTheTwilightZone.com' : `${title} · IntoTheTwilightZone.com`;
@@ -198,25 +200,30 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
         const qsBtn = document.querySelector('.header-search'), qs = document.getElementById('quick-search');
         if (qsBtn && qs && !location.pathname.startsWith('/search')) {
           const input = qs.querySelector('input'), list = qs.querySelector('#qs-results'), status = qs.querySelector('#qs-status');
-          let pf, n = 0, timer = 0;
+          let pf, bm, n = 0, timer = 0;
           const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-          const show = (open) => { qs.hidden = !open; qsBtn.setAttribute('aria-expanded', String(open)); if (open) { input.focus(); pf ??= import('/pagefind/pagefind.js').then((m) => (m.init?.(), m)).catch(() => null); } };
+          const show = (open) => { qs.hidden = !open; qsBtn.setAttribute('aria-expanded', String(open)); if (open) { input.focus(); pf ??= import('/pagefind/pagefind.js').then((m) => (m.init?.(), m)).catch(() => null); bm ??= import('/search-best.js').then((m) => m.best('load').then(() => m)).catch(() => null); } };
           qsBtn.addEventListener('click', (e) => { e.preventDefault(); show(qs.hidden); });
           const run = async () => {
             const q = input.value.trim(), me = ++n;
             if (q.length < 2) { list.innerHTML = ''; status.textContent = ''; return; }
             const m = await pf;
             if (!m) { status.textContent = 'Press Enter to search.'; return; }
-            const r = await m.search(q);
-            const top = await Promise.all(r.results.slice(0, 8).map((x) => x.data()));
+            const [r, best] = await Promise.all([m.search(q.replace(/^(that |the )?(twilight zone )?(one|episode|show) (with|where|about|when|in which) (the |a |an )?/i, '')), bm.then((b) => b?.best(q) ?? [])]);
+            const known = new Set(best.map((b) => b.href));
+            const top = (await Promise.all(r.results.slice(0, 8).map((x) => x.data()))).filter((d) => !known.has(d.url)).slice(0, 8 - best.length);
             if (me !== n) return;
-            status.textContent = r.results.length ? `${r.results.length.toLocaleString('en-US')} pages match. The top ${top.length}:` : 'Nothing matches. Try fewer words.';
-            list.innerHTML = top.map((d) => `<li><a href="${esc(d.url)}"><strong>${esc(d.meta?.title ?? d.url)}</strong>${d.filters?.Type?.[0] ? ` <span class="small muted">${esc(d.filters.Type[0])}</span>` : ''}<span class="small">${d.excerpt ?? ''}</span></a></li>`).join('');
+            status.textContent = r.results.length ? `${r.results.length.toLocaleString('en-US')} pages match. The top ${top.length + best.length}:` : best.length ? 'Best matches:' : 'Nothing matches. Try fewer words.';
+            list.innerHTML = best.map((b) => `<li><a class="qs-best" href="${esc(b.href)}"><strong>${esc(b.t)}</strong> <span class="small muted">${esc(b.what)}</span></a></li>`).join('') + top.map((d) => `<li><a href="${esc(d.url)}"><strong>${esc(d.meta?.title ?? d.url)}</strong>${d.filters?.Type?.[0] ? ` <span class="small muted">${esc(d.filters.Type[0])}</span>` : ''}<span class="small">${d.excerpt ?? ''}</span></a></li>`).join('');
           };
           input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 180); });
           document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !qs.hidden) { show(false); qsBtn.focus(); } });
           document.addEventListener('click', (e) => { if (!qs.hidden && !e.target.closest('#quick-search, .header-search')) show(false); });
         }
+        document.addEventListener('DOMContentLoaded', () => {
+          const read = document.querySelector('[data-accessed]');
+          if (read) read.textContent = `Accessed ${new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}.`;
+        });
         // Theme menu: remembers the choice in this browser.
         const root = document.documentElement;
         const picks = document.querySelectorAll('[data-theme-pick]');
@@ -238,6 +245,13 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
     <main id="main" class="wrap" data-pagefind-body={noindex ? undefined : ''}>
       {!noindex && searchType && <span hidden data-pagefind-ignore><span data-pagefind-filter="Type">{searchType}</span></span>}
       <slot />
+      {citable && (
+        <details class="cite small" data-pagefind-ignore>
+          <summary>Cite this page</summary>
+          <p>"{title}." <cite>Into the Twilight Zone</cite>, {canonical.href.replace(/^https?:\/\//, '')}. <span data-accessed>Add the date you read it.</span></p>
+          <p class="muted">For schoolwork or an article, check the sources listed above as well, and cite them where you can.</p>
+        </details>
+      )}
     </main>
     <footer class="site-footer">
       <div class="wrap">

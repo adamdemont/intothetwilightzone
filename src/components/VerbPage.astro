@@ -20,6 +20,8 @@ const isDir = slug === 'discover';
 // Play, Collect and Legacy are one category each, so their page holds their one table (Adam, 2026-11-28); the other
 // groups' tables are on each category's page.
 const hasTable = ['play', 'collect', 'legacy'].includes(slug);
+// The games made for this site, a tap from the top of Play; each is also a row in the table.
+const PLAY_NOW = [['/guess/', "Guess today's episode"], ['/quiz/', 'Trivia quiz'], ['/degrees/', 'Six degrees'], ['/marathon/', 'Plan a marathon']];
 const nShown = hasTable ? (await groupTables()).get(slug)!.rows.length : v.n;
 const entries = isDir ? [] : [...new Map(def.categories.filter((c) => c.kind !== 'section').flatMap((c) => cats.get(c.slug)?.subs.flatMap((s) => s.entries.map((e) => [e.key, e] as const)) ?? [])).values()];
 const SPLIT = 'Each category shows official items (made, licensed or published by the franchise or by Rod Serling) and unofficial or inspired ones on separate shelves.';
@@ -31,6 +33,11 @@ const SPLIT = 'Each category shows official items (made, licensed or published b
     <h1>{v.title}</h1>
     <p class="lead">{v.blurb}</p>
     {(def as any).intro?.map((x: string) => <p set:html={x} />)}
+    {slug === 'play' && (
+      <nav class="fan-ctas" aria-label="Play on this site now" data-pagefind-ignore>
+        {PLAY_NOW.map(([href, title], i) => <a class={i ? 'cta' : 'cta primary'} href={href}>{title}</a>)}
+      </nav>
+    )}
     {hasTable && <p class="small"><a href="#gt-h">See everything in {v.title} in one table</a></p>}
     {!isDir && <p class="small muted">{hasTable ? 'The table marks each item official (made, licensed or published by the franchise or by Rod Serling) or unofficial and inspired, in its own column.' : SPLIT} Reviews, interviews, clips and documents appear on the pages they belong to, and all together in the <a href="/media/">Media Library</a>.</p>}
     </div>

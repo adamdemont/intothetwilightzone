@@ -28,35 +28,40 @@ const seasons = [...new Set(rows.map((r) => r.se))].sort((a, b) => a - b);
       <label>Series
         <select name="series"><option value="">All series</option>{Object.entries(SERIES_LABEL).map(([v, l]) => <option value={v}>{l}</option>)}</select>
       </label>
-      <label>Season
-        <select name="season"><option value="">Any season</option>{seasons.map((s) => <option value={s}>Season {s}</option>)}</select>
-      </label>
-      <label>Decade first aired
-        <select name="decade"><option value="">Any decade</option>{decades.map((d) => <option value={d.slice(0, 3)}>{d}</option>)}</select>
-      </label>
-      <label>Writer or source author
-        <input name="writer" list="dl-writers" placeholder="Any writer" />
-        <datalist id="dl-writers">{writers.map(([n, c]) => <option value={n}>{n} ({c})</option>)}</datalist>
-      </label>
-      <label>Director
-        <input name="director" list="dl-directors" placeholder="Any director" />
-        <datalist id="dl-directors">{directors.map(([n, c]) => <option value={n}>{n} ({c})</option>)}</datalist>
-      </label>
-      <label>Actor
-        <input name="actor" list="dl-actors" placeholder="Any actor" />
-        <datalist id="dl-actors">{actors.map(([n, c]) => <option value={n}>{n} ({c})</option>)}</datalist>
-      </label>
-      <label>Watched
-        <select name="seen"><option value="">Watched or not</option><option value="no">Not watched yet</option><option value="yes">Watched</option></select>
-      </label>
       <label>Sort
         <select name="sort"><option value="az">Title A to Z</option><option value="aired">First aired</option></select>
       </label>
     </div>
-    <fieldset class="theme-chips">
-      <legend>Themes <span class="small muted">(pick any; episodes must match all)</span></legend>
-      {themes.map(([t, c]) => <label class="chip"><input type="checkbox" name="theme" value={t} /> {t} <span class="muted">{c}</span></label>)}
-    </fieldset>
+    <details class="finder-more" id="finder-more">
+      <summary>More filters <span class="small muted" id="finder-more-note">season, decade, writer, director, actor, watched, theme</span></summary>
+      <div class="finder-grid">
+        <label>Season
+          <select name="season"><option value="">Any season</option>{seasons.map((s) => <option value={s}>Season {s}</option>)}</select>
+        </label>
+        <label>Decade first aired
+          <select name="decade"><option value="">Any decade</option>{decades.map((d) => <option value={d.slice(0, 3)}>{d}</option>)}</select>
+        </label>
+        <label>Writer or source author
+          <input name="writer" list="dl-writers" placeholder="Any writer" />
+          <datalist id="dl-writers">{writers.map(([n, c]) => <option value={n}>{n} ({c})</option>)}</datalist>
+        </label>
+        <label>Director
+          <input name="director" list="dl-directors" placeholder="Any director" />
+          <datalist id="dl-directors">{directors.map(([n, c]) => <option value={n}>{n} ({c})</option>)}</datalist>
+        </label>
+        <label>Actor
+          <input name="actor" list="dl-actors" placeholder="Any actor" />
+          <datalist id="dl-actors">{actors.map(([n, c]) => <option value={n}>{n} ({c})</option>)}</datalist>
+        </label>
+        <label>Watched
+          <select name="seen"><option value="">Watched or not</option><option value="no">Not watched yet</option><option value="yes">Watched</option></select>
+        </label>
+      </div>
+      <fieldset class="theme-chips">
+        <legend>Themes <span class="small muted">(pick any; episodes must match all)</span></legend>
+        {themes.map(([t, c]) => <label class="chip"><input type="checkbox" name="theme" value={t} /> {t} <span class="muted">{c}</span></label>)}
+      </fieldset>
+    </details>
     <p><button type="reset" class="mini">Clear all filters</button></p>
   </form>
 
@@ -72,6 +77,9 @@ const seasons = [...new Set(rows.map((r) => r.se))].sort((a, b) => a - b);
     const sortKey = (s: string) => s.replace(/^(the|a|an)\s+/i, '').toLowerCase();
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
     const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    const more = document.getElementById('finder-more') as HTMLDetailsElement;
+    const moreNote = document.getElementById('finder-more-note')!;
+    const moreText = moreNote.textContent!;
     let rows: Row[] = [];
 
     function fromUrl() {
@@ -105,13 +113,15 @@ const seasons = [...new Set(rows.map((r) => r.se))].sort((a, b) => a - b);
         (!q || norm(`${r.t} ${r.sy}`).includes(q)));
       hits.sort(sort === 'aired' ? (a, b) => a.d.localeCompare(b.d) : (a, b) => sortKey(a.t).localeCompare(sortKey(b.t)));
       count.textContent = `${hits.length} of ${rows.length} episodes`;
+      const on = [season, decade, writer, director, actor, seen, ...themes].filter(Boolean).length;
+      moreNote.textContent = on ? `${on} in use` : moreText;
       out.innerHTML = hits.slice(0, 400).map((r) => `<li data-mark="episodes/${r.id}"><a href='/episodes/${r.id}/'><strong>${esc(r.t)}</strong></a> <span class="muted small">${r.s} series, ${r.n}${r.d ? ' · ' + r.d.slice(0, 4) : ''}</span><span class="seen-mark" aria-hidden="true"></span>` +
         `<div class="small">${esc(r.sy.length > 220 ? r.sy.slice(0, 217).replace(/\s+\S*$/, '') + '…' : r.sy)}</div>` +
         `<div class="small muted">Written by ${esc([...r.w].join(', ') || 'unknown')}${r.di.length ? ' · Directed by ' + esc(r.di.join(', ')) : ''}${r.th.length ? ' · ' + esc(r.th.join(', ')) : ''}</div></li>`).join('') +
         (hits.length > 400 ? `<li class="muted">Showing the first 400. Add a filter to narrow the list.</li>` : '');
       document.dispatchEvent(new Event('tz:repaint'));
     }
-    fetch('/fan/episodes.json').then((r) => r.json()).then((data: Row[]) => { rows = data; fromUrl(); run(); });
+    fetch('/fan/episodes.json').then((r) => r.json()).then((data: Row[]) => { rows = data; fromUrl(); run(); more.open = moreNote.textContent !== moreText; });
     form.addEventListener('input', run);
     form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
     form.addEventListener('reset', () => setTimeout(run, 0));

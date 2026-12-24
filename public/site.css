@@ -1027,3 +1027,9 @@ th.n { white-space: nowrap; }
 @media (max-width: 760px) {
   .echo-pick, .echo-decade { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
 }
+
+/* Cite this page (record pages) */
+.cite { margin-top: var(--space-5); }
+.cite summary { cursor: pointer; padding: 10px 0; }
+.cite p { max-width: 70ch; overflow-wrap: anywhere; }
+@media print { .cite { display: none; } }

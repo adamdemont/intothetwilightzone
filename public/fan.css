@@ -90,6 +90,9 @@ details.spoiler p { margin: 8px 0 4px; }
 .finder input:focus, .finder select:focus { border-color: var(--accent); }
 .finder-row { margin: 10px 0; }
 .finder-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px 14px; }
+.finder-more { margin: 12px 0; }
+.finder-more > summary { cursor: pointer; padding: 10px 0; min-height: 44px; color: var(--text); }
+.finder-more > .finder-grid { margin-top: 6px; }
 .theme-chips { border: 1px solid var(--line); border-radius: 10px; margin: 14px 0 8px; padding: 8px 12px 12px; max-height: 220px; overflow-y: auto; }
 .theme-chips legend { padding: 0 6px; color: var(--muted); font-size: var(--step--1); }
 .chip { display: inline-flex !important; flex-direction: row !important; align-items: center; gap: 4px !important; margin: 3px 6px 3px 0; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--text) !important; cursor: pointer; font-size: var(--step--1); }
