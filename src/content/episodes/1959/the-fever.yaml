@@ -39,6 +39,21 @@ themes:
 - gambling
 - greed
 - obsession
+trivia:
+- text: "It grew out of a weekend in Las Vegas, where Serling lost money to a slot machine."
+  about: making
+  sources:
+  - title: "Gordon Sander, Serling (1992), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Fever_(The_Twilight_Zone)"
+- text: "The slot machine is seen again in \"A Nice Place to Visit\" and \"The Prime Mover\"."
+  about: making
+  sources:
+  - title: "The Fever (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Fever_(The_Twilight_Zone)"
+- text: "The whole text was printed in the first issue of Harvey Kurtzman's magazine Help!, in August 1960."
+  sources:
+  - title: "The Fever (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Fever_(The_Twilight_Zone)"
 ids:
   wikidata: Q4352217
   imdb: tt0734639

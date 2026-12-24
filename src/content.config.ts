@@ -191,7 +191,9 @@ const episodes = defineCollection({
     narrator: z.string().optional(),
     synopsis: z.string().optional(),
     themes: names,
-    trivia: z.array(z.object({ text: z.string().max(400), sources: z.array(source).min(1) })).default([]),
+    // Sourced facts. `about` files each under its own heading on the page (round 7, 2026-12-24): how it was made, how it was
+    // received, or, without one, Did you know. In our own words, with the source it rests on.
+    trivia: z.array(z.object({ text: z.string().max(400), about: z.enum(['making', 'reception']).optional(), sources: z.array(source).min(1) })).default([]),
     // Who wrote the episode's music (Music plan Q4). score: original (written for the episode), stock (CBS library
     // cues chosen by a music editor) or both. composers: the original score's composers; library_composers: the
     // library cues' composers, only where a cue sheet is sourced.

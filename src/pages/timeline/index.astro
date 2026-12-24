@@ -7,7 +7,7 @@ import { timelineItems, decadeSlug, decadeLabel, MILESTONE_KINDS } from '../../l
 const items = await timelineItems();
 const decades = new Map<string, typeof items>();
 for (const i of items) decades.set(decadeSlug(i.year), [...(decades.get(decadeSlug(i.year)) ?? []), i]);
-const milestones = items.filter((i) => MILESTONE_KINDS.has(i.kind));
+const milestones = items.filter((i) => MILESTONE_KINDS.has(i.kind) && (i.kind !== 'Film' || i.core));
 const years = items.map((i) => i.year);
 const NOUNS: Record<string, [string, string]> = {
   Born: ['birth', 'births'], Died: ['death', 'deaths'], Screen: ['screen work', 'screen works'], 'Home media': ['home media release', 'home media releases'],

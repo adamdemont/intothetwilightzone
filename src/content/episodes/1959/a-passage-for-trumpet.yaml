@@ -33,6 +33,17 @@ themes:
 - music
 - redemption
 - second chances
+trivia:
+- text: "The trumpet you hear is played by Uan Rasey, a veteran of the Hollywood studio orchestras."
+  about: making
+  sources:
+  - title: "A Passage for Trumpet (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/A_Passage_for_Trumpet"
+- text: "The A.V. Club called it \"a lovely, low-key story\", held up by Jack Klugman."
+  about: reception
+  sources:
+  - title: "Zack Handlen, The A.V. Club (2012), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/A_Passage_for_Trumpet"
 ids:
   wikidata: Q2855553
   imdb: tt0734545

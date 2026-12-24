@@ -83,3 +83,32 @@ First pass 2026-12-24, by a different team, on the pages as a visitor meets them
 | Librarian | An episode page for a student | No way to cite a page | "Cite this page" on every record page, with the date read filled in |
 | Rival fan-site editor | Small print across record pages | "Last verified 2026-12-24" and other computer dates on about 6,300 pages | Every visible date is written out at build (`integrations/plain-dates.mjs`), kept by `check:site` |
 | Studio franchise manager | Footer, copyright page, Collect | The disclaimer, the trademark line, the takedown address and "nothing here is for sale" are where they should be | Nothing to change |
+
+## R7 The scorecard
+
+Started 2026-12-24. Adam asked for rounds "until the vast majority of the experts are satisfied". So each seat scores the live site
+out of 10, on evidence anyone can check again. **Satisfied means 8 or more. The rounds end when at least 15 of the 18 seats are
+satisfied and none is under 6.** A score rises only when its evidence changes, and the same seat scores again after each round.
+
+| Seat | Score | Evidence, measured 2026-12-24 | What would make it 8 |
+|---|---|---|---|
+| Television archivist | 5 | All 329 episodes have credits and air dates. But the median summary is 37 words, and only 24 of 156 original episodes say how they were made or received | Sourced production and reception notes on every original episode that has any published |
+| Revival-series historian | 4 | 1985: 4 of 110 episodes have any notes; 2002: 1 of 43; 2019: 2 of 20. Only one 1985 episode names the parts its cast played | Parts for every cast; notes where published |
+| Biographer | 6 | 836 of 1,876 people records are under 60 words; the original series is nearly done | Night Gallery and the revivals' leading people done |
+| Serling scholar | 6 | Full timeline and 72 live plays; the page about him had no picture of him, and its lists carry no summaries | Portrait (done in this round); a guided way through his work |
+| Night Gallery specialist | 7 | Every segment has credits, painting and source story; people pages in progress | People done; "Not filmed" list |
+| Radio and music editor | 7 | 151 radio dramas with casts; 135 of 224 songs rest on one source | Second sources, or a stated reason |
+| Bibliographer | 7 | 480 of 486 books have under 60 words; editions and ISBNs are good | Fuller notes on the 30 most important books |
+| Collector | 7 | 771 items in one table, dated; few pictures because boxes are copyrighted | Nothing large: a short collecting guide |
+| Games curator | 8 | Availability and a second source or reason on every licensed game | Satisfied |
+| Adaptation scholar | 7 | 625 links graded by evidence; 274 rest on one source | More creator-confirmed links |
+| Information architect | 6 | Three newest features (guess, marathon, echoes) were missing from the home page; the timeline's milestones listed 100 unrelated films | Fixed in this round; score again |
+| Visual designer | 6 | The View table ran 64 px past its frame at 1280 px; episode pages opened with production codes, not the story | Fixed in this round; score again |
+| Accessibility specialist | 8 | No WCAG 2.2 AA violations found by axe on any page type, in five themes | Satisfied; a screen-reader walk by a person is still worth having |
+| Performance engineer | 7 | Three pages over 300 KB, the largest 1,091 KB | Split them |
+| Security and privacy engineer | 8 | Enforced policy, no trackers, 75 page types checked | Satisfied |
+| Rights and licensing manager | 8 | Link-only media, public corrections, rights contact in one step | Satisfied |
+| Newcomer | 7 | A good start page; the home page never says in a sentence what an episode is like | A "watch this first" on the home page |
+| Community host | 4 | Ten empty forums | The single Community page (T4), or topics to talk about |
+
+**Satisfied: 4 of 18.** Next: R8 is episode depth, the widest gap; R9 the revivals; R10 long pages, guides and the home page.

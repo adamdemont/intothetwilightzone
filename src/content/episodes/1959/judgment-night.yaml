@@ -44,6 +44,16 @@ themes:
 - memory
 - retribution
 - war
+trivia:
+- text: "A sponsor who sold instant coffee objected when a sailor asked for tea, so a tray is sent to the bridge instead. Serling said it was the only trouble over content in his first 18 scripts."
+  about: making
+  sources:
+  - title: "Rod Serling, interviewed by Mike Wallace (September 22, 1959), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Judgment_Night_(The_Twilight_Zone)"
+- text: "Walter B. Gibson retold it in the book Rod Serling's The Twilight Zone (1963), with a last scene set 20 years later."
+  sources:
+  - title: "Walter B. Gibson, Rod Serling's The Twilight Zone (1963), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Judgment_Night_(The_Twilight_Zone)"
 ids:
   wikidata: Q2629777
   imdb: tt0734582

@@ -40,6 +40,16 @@ themes:
 - community
 - human nature
 - paranoia
+trivia:
+- text: "Serling hurried it into production in the summer of 1961, when the Berlin crisis had the whole country talking about fallout shelters."
+  about: making
+  sources:
+  - title: "Rick Perlstein, Before the Storm (2001), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Shelter_(The_Twilight_Zone)"
+- text: "It is one of the few episodes in which nothing supernatural happens."
+  sources:
+  - title: "The Shelter (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Shelter_(The_Twilight_Zone)"
 ids:
   wikidata: Q4315128
   imdb: tt0734676

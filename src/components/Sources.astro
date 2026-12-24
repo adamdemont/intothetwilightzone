@@ -6,13 +6,18 @@ import { correctionsAt } from '../lib/corrections';
 import { formatDate } from '../lib/data';
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 const pageTitle = Astro.url.pathname.replace(/^\/|\/$/g, '');
+// Adam's spreadsheets are where most records began. Once a published source is named beside them they are history, not a
+// caveat, so the "not yet verified" note shows only where they stand alone (round 7).
+const SHEET = /research spreadsheets/i;
+const published = sources.filter((s) => !SHEET.test(s.title));
+const shown = published.length ? [...published, ...sources.filter((s) => SHEET.test(s.title)).map((s) => ({ ...s, note: 'Where this record began. The published sources are listed above.' }))] : sources;
 const corrections = await correctionsAt(Astro.url.pathname);
 ---
 <section class="sources link-icons" data-pagefind-ignore>
   <h2>Sources</h2>
   {sources.length === 0 ? <p class="muted">{fromRecords ? 'This page brings together what the records listed above say. Each of them names its sources.' : 'No sources recorded yet.'}</p> : (
     <ul class="small">
-      {sources.map((s) => (
+      {shown.map((s) => (
         <li>{s.author && <>{s.author}, </>}{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.publisher && !s.title.includes(s.publisher) && <span class="muted"> ({s.publisher})</span>}{s.note && <span class="muted"> · {s.note}</span>}</li>
       ))}
     </ul>

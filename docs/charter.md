@@ -36,6 +36,7 @@ accounts with a database).
 | Who | What |
 |---|---|
 | **Claude, without asking** (Agreed) | Merge its own pull requests once every check passes. Include records with a source. Do research rounds inside an approved scope. |
+| **The expert teams** (Adam, 2026-12-24, 12:20 PM New York) | "I approve of whatever your teams of experts decide on. As always, i must get specific permissions still for anything that will cost money. Continue developing and refining [the site] for multiple rounds until the vast majority of the experts on your teams of experts are satisfied with the condition of it." New layouts no longer wait for a sketch to be approved; they are shown when they land. Free API keys: he will sign up when asked, with exact steps. |
 | **Claude, without asking** (Agreed 12-24: replaces the timed autonomy windows) | Plan, research, build, approve and publish inside this charter at any time, reporting afterwards. |
 | **Adam only** (Agreed) | Spending money; accounts, DNS, hosting, sign-in providers and Ko-fi; pasting changes into the live database; contacting anyone outside the project; removing records; changes to the menu or the brand; which category comes next. |
 

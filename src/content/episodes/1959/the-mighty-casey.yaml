@@ -34,6 +34,31 @@ themes:
 - baseball
 - comedy
 - humanity
+trivia:
+- text: "Paul Douglas first played the manager and filmed the whole episode. He was already ill, and he died on September 11, 1959, soon after filming ended."
+  about: making
+  sources:
+  - title: "Martin Grams, The Twilight Zone: Unlocking the Door to a Television Classic (2008), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Mighty_Casey"
+- text: "Serling felt that a comedy could not go out with a dying man in it. CBS would not pay to film it again, so his own company, Cayuga Productions, did. Jack Warden took the part."
+  about: making
+  sources:
+  - title: "The Hardball Times (2013), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Mighty_Casey"
+- text: "Alvin Ganzer directed the first version. He was not free for the second, so Robert Parrish finished it."
+  about: making
+  sources:
+  - title: "The Hardball Times (2013), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Mighty_Casey"
+- text: "The baseball scenes were filmed at Wrigley Field in Los Angeles, with nobody in the stands."
+  about: making
+  sources:
+  - title: "The Hardball Times (2013), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Mighty_Casey"
+- text: "The title nods to the baseball poem \"Casey at the Bat\"."
+  sources:
+  - title: "Zack Handlen, The A.V. Club (2012), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Mighty_Casey"
 ids:
   wikidata: Q2747472
   imdb: tt0734661

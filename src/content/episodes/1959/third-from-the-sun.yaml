@@ -37,6 +37,17 @@ themes:
 - cold war
 - escape
 - nuclear war
+trivia:
+- text: "Richard Matheson's story appeared in October 1950, in the first issue of Galaxy Science Fiction."
+  about: making
+  sources:
+  - title: "Richard Matheson, Galaxy Science Fiction (1950), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Third_from_the_Sun"
+- text: "The A.V. Club gave it an A in 2011 and called its twist \"justifiably famous\"."
+  about: reception
+  sources:
+  - title: "Emily St. James, The A.V. Club (2011), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Third_from_the_Sun"
 ids:
   wikidata: Q3296789
   imdb: tt0734682
