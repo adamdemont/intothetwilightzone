@@ -5,18 +5,41 @@ born: '1941-12-21'
 died: '2017-05-24'
 born_place: "Queens, New York"
 died_place: "Philadelphia, Pennsylvania"
-bio: >-
-  Jared Martin appeared in "Tell David..." (1971), a Night Gallery segment in which a jealous wife glimpses her
-  own future through a young couple. He is best known as Dusty Farlow, Sue Ellen's cowboy love interest on Dallas,
-  and as Dr. Harrison Blackwood in the syndicated War of the Worlds series (1988-90). He also starred in the short-lived
-  science fiction series The Fantastic Journey (1977).
 relevance: related
 ids:
   wikidata: Q1379961
   imdb: nm0552474
+bio: >-
+  Jared Martin was in "Tell David..." (1971) on Night Gallery, in which a jealous wife meets a young couple
+  and glimpses her own future. Born in New York City, he went to Columbia University, where he roomed with
+  Brian De Palma, and acted in De Palma's early films Murder à la Mod (1968) and The Wedding Party (1969).
+  He was a technician in Westworld (1973), and on television led two science fiction series: The Fantastic
+  Journey (1977), as Varian, and War of the Worlds (1988-90), as Dr. Harrison Blackwood. To most viewers he
+  was Dusty Farlow, the cowboy in Dallas, from 1979 to 1991. He later co-founded a film company in
+  Philadelphia and taught acting and directing at the University of the Arts there.
+timeline:
+- date: "1941-12-21"
+  text: "Born in New York City"
+- date: "1968"
+  text: "Murder à la Mod"
+- date: "1971-12-29"
+  text: "Night Gallery, \"Tell David...\""
+- date: "1973"
+  text: "Westworld"
+- date: "1977"
+  text: "The Fantastic Journey, on television"
+- date: "1979"
+  text: "Dallas, as Dusty Farlow"
+- date: "1988"
+  text: "War of the Worlds, on television"
+- date: "2004"
+  text: "Begins teaching at the University of the Arts, Philadelphia"
+- date: "2017-05-24"
+  text: "Dies in Philadelphia, aged 75"
 sources:
 - title: Jared Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/Jared_Martin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Jared Martin"
@@ -24,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2017-05-27 to 2017-05-24: Wikidata and the Wikipedia article (revision 1384553988) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

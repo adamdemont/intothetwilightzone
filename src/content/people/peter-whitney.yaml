@@ -5,23 +5,48 @@ born_place: "Long Branch, New Jersey"
 died_place: "Santa Barbara, California"
 roles:
 - actor
-bio: >-
-  Peter Whitney appeared in "Deliveries in the Rear," a second-season Night Gallery segment about a Victorian surgeon
-  whose cadaver suppliers stop asking where the bodies come from. A large character actor of Warner Bros. films
-  in the 1940s, he played Buck Sinclair on the western series The Rough Riders and was a familiar western heavy
-  on television.
 relevance: related
 ids:
   wikidata: Q7177697
   imdb: nm0926338
+bio: >-
+  Peter Whitney's last part on television was a grave robber in Rod Serling's "Deliveries in the Rear",
+  shown on Night Gallery seven weeks before he died in 1972. Born Peter King Engle in Long Branch, New
+  Jersey, he was in Warner Bros. films from 1941, among them Blues in the Night (1941), Action in the North
+  Atlantic (1943) and Destination Tokyo (1943). He played both Mert and Bert Fleagle in the comedy Murder,
+  He Says (1945). Later films include The Big Heat (1953), In the Heat of the Night (1967) and The Ballad of
+  Cable Hogue (1970). On television he was Sergeant Buck Sinclair in all 39 episodes of The Rough Riders
+  (1958-59), Lafe Crick in The Beverly Hillbillies, and a regular guest in westerns such as Gunsmoke,
+  Cheyenne and The Rifleman.
+timeline:
+- date: "1916-05-24"
+  text: "Born in Long Branch, New Jersey"
+- date: "1941"
+  text: "Blues in the Night"
+- date: "1943"
+  text: "Destination Tokyo"
+- date: "1945"
+  text: "Murder, He Says, as Mert and Bert Fleagle"
+- date: "1953"
+  text: "The Big Heat"
+- date: "1958"
+  text: "The Rough Riders, on television"
+- date: "1967"
+  text: "In the Heat of the Night"
+- date: "1972-02-09"
+  text: "Night Gallery, \"Deliveries in the Rear\""
+- date: "1972-03-30"
+  text: "Dies in Santa Barbara, California, aged 55"
 sources:
 - title: Peter Whitney - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Whitney
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Peter Whitney"
   url: https://www.wikidata.org/wiki/Q7177697
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

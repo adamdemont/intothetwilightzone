@@ -4,18 +4,43 @@ roles:
 - director
 born: '1947-12-31'
 born_place: "Glendale, California"
-bio: >-
-  Tim Matheson acted in the Night Gallery segment "Logoda's Heads" (1971) and, three decades later, directed "Sunrise"
-  (2003), an episode of the UPN revival of The Twilight Zone. He played Otter in National Lampoon's Animal House,
-  Vice President John Hoynes on The West Wing and Dr. Brick Breeland on Hart of Dixie, and as a teenager voiced
-  Jonny Quest.
 relevance: core
 ids:
   wikidata: Q712457
   imdb: nm0001513
+bio: >-
+  Tim Matheson has worked on both sides of Rod Serling's legacy. He played Henley in "Logoda's Heads" (1971)
+  on Night Gallery, and he directed "Sunrise" (2003), an episode of the 2002 series of The Twilight Zone.
+  Born in Glendale, California, he was a child actor in Window on Main Street (1961) and the voice of Jonny
+  Quest (1964). His films include Yours, Mine and Ours (1968), Magnum Force (1973), National Lampoon's
+  Animal House (1978), as Otter, 1941 (1979), To Be or Not to Be (1983) and Fletch (1985). As Vice President
+  John Hoynes in The West Wing he was twice nominated for an Emmy. He was Dr. Brick Breeland in Hart of
+  Dixie, from 2011 to 2015, and since 2019 has been Doc Mullins in Virgin River, which he also directs.
+timeline:
+- date: "1947-12-31"
+  text: "Born in Glendale, California"
+- date: "1964"
+  text: "Jonny Quest, as the voice of Jonny"
+- date: "1968"
+  text: "Yours, Mine and Ours"
+- date: "1971-12-29"
+  text: "Night Gallery, \"Logoda's Heads\""
+- date: "1978"
+  text: "National Lampoon's Animal House, as Otter"
+- date: "1985"
+  text: "Fletch"
+- date: "1999"
+  text: "The West Wing, as John Hoynes"
+- date: "2003-05-21"
+  text: "\"Sunrise\" airs; he directed it"
+- date: "2011"
+  text: "Hart of Dixie, as Dr. Brick Breeland"
+- date: "2019"
+  text: "Virgin River, as Doc Mullins"
 sources:
 - title: Tim Matheson - Wikipedia
   url: https://en.wikipedia.org/wiki/Tim_Matheson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: List of Night Gallery episodes - Wikipedia
@@ -25,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 2002-series
 - night-gallery

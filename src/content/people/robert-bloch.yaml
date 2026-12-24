@@ -6,19 +6,44 @@ born: '1917-04-05'
 died: '1994-09-23'
 born_place: "Chicago, Illinois"
 died_place: "Los Angeles, California"
-bio: >-
-  Robert Bloch wrote the teleplay for "Logoda's Heads" (1971), Night Gallery's adaptation of August Derleth's story
-  about shrunken heads in colonial Africa; Bloch had been Derleth's fellow member of H. P. Lovecraft's circle of
-  correspondents. He wrote the novel Psycho (1959), filmed by Alfred Hitchcock, and many scripts for Thriller, Alfred
-  Hitchcock Presents and Star Trek, including "What Are Little Girls Made Of?" He won a Hugo Award for "That Hell-Bound
-  Train."
 relevance: related
 ids:
   wikidata: Q355879
   imdb: nm0088645
+bio: >-
+  Robert Bloch wrote "Logoda's Heads" (1971) for Night Gallery, from a story by August Derleth, and the
+  novel of Twilight Zone: The Movie (1983). Born in Chicago, he was encouraged as a young man by H. P.
+  Lovecraft, who dedicated "The Haunter of the Dark" to him and based a character in it on him. His first
+  novel was The Scarf (1947); his best known is Psycho (1959), which Alfred Hitchcock filmed from Joseph
+  Stefano's screenplay. "That Hell-Bound Train" won him a Hugo Award in 1959. He wrote the films
+  Strait-Jacket (1964), The Night Walker (1964) and Asylum (1972), and three episodes of Star Trek: "What
+  Are Little Girls Made Of?", "Catspaw" and "Wolf in the Fold". He was honored for lifetime achievement by
+  the World Fantasy Awards in 1975 and the Bram Stoker Awards in 1990.
+timeline:
+- date: "1917-04-05"
+  text: "Born in Chicago, Illinois"
+- date: "1936"
+  text: "Lovecraft dedicates \"The Haunter of the Dark\" to him"
+- date: "1947"
+  text: "The Scarf, his first novel"
+- date: "1959"
+  text: "Psycho; a Hugo Award for \"That Hell-Bound Train\""
+- date: "1964"
+  text: "Strait-Jacket; The Night Walker"
+- date: "1971-12-29"
+  text: "Night Gallery, \"Logoda's Heads\""
+- date: "1975"
+  text: "World Fantasy Award for lifetime achievement"
+- date: "1983"
+  text: "Twilight Zone: The Movie, his novel of the film"
+- date: "1990"
+  text: "Bram Stoker Award for lifetime achievement"
+- date: "1994-09-23"
+  text: "Dies in Los Angeles, aged 77"
 sources:
 - title: Robert Bloch - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Bloch
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Robert Bloch"
@@ -26,7 +51,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

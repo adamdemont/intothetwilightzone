@@ -5,23 +5,49 @@ born_place: "El Monte, California"
 died_place: "San Antonio, Texas"
 roles:
 - actor
-bio: >-
-  Glenn Corbett played the father in "Brenda," a second-season Night Gallery segment about a lonely girl who befriends
-  a creature on a remote island. He replaced George Maharis as Martin Milner's traveling companion on Route 66,
-  played Zefram Cochrane, the inventor of warp drive, in Star Trek's "Metamorphosis," and appeared in John Wayne's
-  Chisum and Big Jake.
 relevance: related
 ids:
   wikidata: Q478443
   imdb: nm0179148
+bio: >-
+  Glenn Corbett played the father in "Brenda" (1971) on Night Gallery, whose lonely daughter befriends a
+  creature on a summer island. Born Glenn Edwin Rothenburg in El Monte, California, he served in the Navy's
+  construction battalions. He was in The Crimson Kimono (1959), Homicidal (1961), Shenandoah (1965), Chisum
+  (1970), as Pat Garrett, Big Jake (1971) and Midway (1976). On television he joined Martin Milner in Route
+  66 (1963-64), as Linc Case, and in Star Trek he was Zefram Cochrane, the inventor of the warp drive, in
+  "Metamorphosis" (1967). He was Jason Aldrich in The Doctors, from 1976 to 1982, and Paul Morgan in Dallas
+  in the 1980s.
+timeline:
+- date: "1933-08-17"
+  text: "Born in El Monte, California"
+- date: "1959"
+  text: "The Crimson Kimono"
+- date: "1961"
+  text: "Homicidal"
+- date: "1963"
+  text: "Route 66, on television, as Linc Case"
+- date: "1967"
+  text: "Star Trek, \"Metamorphosis\""
+- date: "1970"
+  text: "Chisum, as Pat Garrett"
+- date: "1971-11-03"
+  text: "Night Gallery, \"Brenda\""
+- date: "1976"
+  text: "Midway; The Doctors, on television"
+- date: "1983"
+  text: "Dallas, as Paul Morgan"
+- date: "1993-01-16"
+  text: "Dies in San Antonio, Texas, aged 59"
 sources:
 - title: Glenn Corbett - Wikipedia
   url: https://en.wikipedia.org/wiki/Glenn_Corbett
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Glenn Corbett"
   url: https://www.wikidata.org/wiki/Q478443
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

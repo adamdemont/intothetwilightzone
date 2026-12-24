@@ -5,22 +5,48 @@ born_place: "Tulsa, Oklahoma"
 died_place: "North Hollywood, California"
 roles:
 - actor
-bio: >-
-  Lonny Chapman appeared in the Night Gallery segment "Silent Snow, Secret Snow" (1971), from Conrad Aiken's story,
-  and in The Loner episode "The Burden of the Badge." A stage-trained character actor, he appeared in Baby Doll,
-  The Birds and The Reivers, and ran the Group Repertory Theatre in Los Angeles for decades.
 relevance: related
 ids:
   wikidata: Q1699103
   imdb: nm0152452
+bio: >-
+  Lonny Chapman was in two of Rod Serling's series: The Loner, in "The Burden of the Badge" (1966), and
+  Night Gallery, in "Silent Snow, Secret Snow" (1971), from Conrad Aiken's story of a boy who withdraws from
+  the world. Born in Tulsa, Oklahoma, he joined the Marines the day after Pearl Harbor and served about five
+  years in the South Pacific. He was first on Broadway in The Closing Door (1949), and taught acting in New
+  York from 1956 to 1961. His films include East of Eden (1955), Baby Doll (1956), The Birds (1963), The
+  Cowboys (1972) and Norma Rae (1979). On television he starred in The Investigator (1958) and was in For
+  the People (1965). From 1973 he ran the Group Repertory Theatre in North Hollywood, which was renamed for
+  him in 1999.
+timeline:
+- date: "1920-10-01"
+  text: "Born in Tulsa, Oklahoma"
+- date: "1949"
+  text: "The Closing Door, his first part on Broadway"
+- date: "1955"
+  text: "East of Eden"
+- date: "1963"
+  text: "The Birds"
+- date: "1966-03-05"
+  text: "The Loner, \"The Burden of the Badge\""
+- date: "1971-10-20"
+  text: "Night Gallery, \"Silent Snow, Secret Snow\""
+- date: "1973"
+  text: "Becomes artistic director of the Group Repertory Theatre"
+- date: "1979"
+  text: "Norma Rae"
+- date: "2007-10-12"
+  text: "Dies in North Hollywood, California, aged 87"
 sources:
 - title: Lonny Chapman - Wikipedia
   url: https://en.wikipedia.org/wiki/Lonny_Chapman
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Lonny Chapman"
   url: https://www.wikidata.org/wiki/Q1699103
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2012-10-12 to 2007-10-12: Wikidata and the Wikipedia article (revision 1378818135) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

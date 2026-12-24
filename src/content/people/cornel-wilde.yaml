@@ -6,23 +6,49 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 - director
-bio: >-
-  Cornel Wilde starred in "Deliveries in the Rear" (1972), the Night Gallery segment about a surgeon who does not
-  ask where his cadavers come from. Oscar-nominated for playing Chopin in A Song to Remember, he also starred in
-  Leave Her to Heaven and directed and starred in The Naked Prey.
 relevance: related
 ids:
   wikidata: Q727740
   imdb: nm0664273
+bio: >-
+  Cornel Wilde played Dr. John Fletcher, the surgeon who does not ask where his cadavers come from, in Rod
+  Serling's "Deliveries in the Rear" (1972) on Night Gallery. Born in Prievidza, now in Slovakia, he went to
+  Columbia University and was a national fencing champion among novices in 1929; he gave up a place on the
+  Olympic team of 1936 for a part in a play. He was Tybalt in Laurence Olivier's Romeo and Juliet on
+  Broadway (1940). As Chopin in A Song to Remember (1945) he was nominated for an Academy Award, and he was
+  in Leave Her to Heaven (1945), The Greatest Show on Earth (1952) and The Big Combo (1955). From 1955 he
+  directed eight films, among them The Naked Prey (1965), in which he also starred, Beach Red (1967) and No
+  Blade of Grass (1970).
+timeline:
+- date: "1912-10-13"
+  text: "Born in Prievidza, now in Slovakia"
+- date: "1940"
+  text: "Romeo and Juliet, on Broadway, as Tybalt"
+- date: "1945"
+  text: "A Song to Remember, as Chopin; Leave Her to Heaven"
+- date: "1952"
+  text: "The Greatest Show on Earth"
+- date: "1955"
+  text: "Storm Fear, the first film he directed"
+- date: "1965"
+  text: "The Naked Prey"
+- date: "1970"
+  text: "Directs No Blade of Grass"
+- date: "1972-02-09"
+  text: "Night Gallery, \"Deliveries in the Rear\""
+- date: "1989-10-16"
+  text: "Dies in Los Angeles, aged 77"
 sources:
 - title: Cornel Wilde - Wikipedia
   url: https://en.wikipedia.org/wiki/Cornel_Wilde
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Cornel Wilde"
   url: https://www.wikidata.org/wiki/Q727740
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

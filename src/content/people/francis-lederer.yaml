@@ -5,18 +5,40 @@ born: '1899-11-06'
 died: '2000-05-25'
 born_place: "Karlín, Czech Republic"
 died_place: "Palm Springs, California"
-bio: >-
-  Francis Lederer played the courtly Balkan nobleman who turns out to be Count Dracula in "The Devil Is Not Mocked"
-  (1971), Night Gallery's tale of a Nazi unit that occupies the wrong castle; he had already played the vampire
-  in The Return of Dracula (1958). Born in Prague, he was a European stage and film star, opposite Louise Brooks
-  in Pandora's Box (1929), before working in Hollywood. He lived to the age of 100.
 relevance: related
 ids:
   wikidata: Q78825
   imdb: nm0496473
+bio: >-
+  Francis Lederer played the host of the castle in "The Devil Is Not Mocked" (1971) on Night Gallery, a
+  nobleman who turns out to be Count Dracula. He had played Dracula before, in The Return of Dracula (1958),
+  and this was his last appearance on television. Born in Karlín, now part of Prague, he served in the
+  Austro-Hungarian army in the First World War and became a star of the stage in central Europe, playing
+  Romeo for Max Reinhardt. He was in G. W. Pabst's Pandora's Box (1929), with Louise Brooks, and on Broadway
+  in Autumn Crocus (1932). In Hollywood his films include Midnight (1939), Confessions of a Nazi Spy (1939),
+  The Bridge of San Luis Rey (1944), as twins, and The Diary of a Chambermaid (1946). He taught acting in
+  Los Angeles, and lived to be 100.
+timeline:
+- date: "1899-11-06"
+  text: "Born in Karlín, now part of Prague"
+- date: "1929"
+  text: "Pandora's Box"
+- date: "1932"
+  text: "Autumn Crocus, on Broadway"
+- date: "1939"
+  text: "Midnight; Confessions of a Nazi Spy"
+- date: "1946"
+  text: "The Diary of a Chambermaid"
+- date: "1958"
+  text: "The Return of Dracula, as Dracula"
+- date: "1971-10-27"
+  text: "Night Gallery, \"The Devil Is Not Mocked\""
+- date: "2000-05-25"
+  text: "Dies in Palm Springs, California, aged 100"
 sources:
 - title: Francis Lederer - Wikipedia
   url: https://en.wikipedia.org/wiki/Francis_Lederer
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Francis Lederer"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

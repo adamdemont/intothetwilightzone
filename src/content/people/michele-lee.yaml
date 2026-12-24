@@ -4,17 +4,43 @@ roles:
 - singer
 born: '1942-06-24'
 born_place: "Los Angeles, California"
-bio: >-
-  Michele Lee played Joan, the young wife whose husband's elderly Aunt Ada turns out to be a witch seeking a new
-  body, in Night Gallery's "Since Aunt Ada Came to Stay" (1971). A Tony nominee for Seesaw, she co-starred in The
-  Love Bug and is best known as Karen Fairgate MacKenzie throughout the run of Knots Landing.
 relevance: related
 ids:
   wikidata: Q269106
   imdb: nm0497891
+bio: >-
+  Michele Lee played the wife in "Since Aunt Ada Came to Stay" (1971) on Night Gallery, whose husband comes
+  to believe that her elderly aunt is a witch who means to take over her body. Born in Los Angeles, she was
+  first on Broadway in Vintage '60, in 1960, and then in How to Succeed in Business Without Really Trying,
+  playing Rosemary again in the film of 1967. She was in Disney's The Love Bug (1969) and The Comic (1969).
+  She was nominated for Tony Awards for the musical Seesaw, in 1974, and for The Tale of the Allergist's
+  Wife, in 2001. On television she was Karen Fairgate MacKenzie in Knots Landing, in all of its 344
+  episodes, from 1979 to 1993. She was also in the film Along Came Polly (2004).
+timeline:
+- date: "1942-06-24"
+  text: "Born in Los Angeles, California"
+- date: "1960"
+  text: "Vintage '60, on Broadway"
+- date: "1962"
+  text: "How to Succeed in Business Without Really Trying, on Broadway"
+- date: "1967"
+  text: "How to Succeed in Business Without Really Trying, the film"
+- date: "1969"
+  text: "The Love Bug"
+- date: "1971-09-29"
+  text: "Night Gallery, \"Since Aunt Ada Came to Stay\""
+- date: "1974"
+  text: "Tony nomination for Seesaw"
+- date: "1979"
+  text: "Knots Landing, on television, as Karen Fairgate"
+- date: "2001"
+  text: "Tony nomination for The Tale of the Allergist's Wife"
+- date: "2004"
+  text: "Along Came Polly"
 sources:
 - title: Michele Lee - Wikipedia
   url: https://en.wikipedia.org/wiki/Michele_Lee
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Michele Lee"
@@ -22,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -6,17 +6,42 @@ born: '1922-05-05'
 died: '2015-06-12'
 born_place: "Chicago, Illinois"
 died_place: "Woodland Hills, California"
-bio: >-
-  Monica Lewis played the mother of a disfigured boy in Rod Serling's Night Gallery segment "The Different Ones"
-  (1971), opposite Dana Andrews. A big-band and radio singer who recorded for Decca and voiced the Chiquita Banana
-  jingle, she acted in MGM films and was married to Universal executive Jennings Lang.
 relevance: related
 ids:
   wikidata: Q4961917
   imdb: nm0507569
+bio: >-
+  Monica Lewis played the mother in Rod Serling's "The Different Ones" (1971) on Night Gallery, opposite
+  Dana Andrews, as parents who send their deformed son to another planet. Born May Lewis in Chicago, she
+  sang on New York radio while a student at Hunter College, and in 1943 joined Benny Goodman's orchestra
+  after Peggy Lee left it. She recorded for Signature, MGM, Decca, Capitol and Verve, and from 1947 to 1961
+  was the singing voice of Miss Chiquita Banana. In 1948 she was on the first broadcast of Ed Sullivan's
+  show. MGM signed her in 1950; her films include The Strip (1951), Everything I Have Is Yours (1952), The
+  D.I. (1957) and, in the 1970s, Earthquake, Airport '77 and Rollercoaster. Her memoir, Hollywood Through My
+  Eyes, was published in 2011.
+timeline:
+- date: "1922-05-05"
+  text: "Born in Chicago, Illinois"
+- date: "1943"
+  text: "Joins Benny Goodman's orchestra"
+- date: "1947"
+  text: "Becomes the singing voice of Miss Chiquita Banana"
+- date: "1948"
+  text: "Sings on the first broadcast of Ed Sullivan's show"
+- date: "1951"
+  text: "The Strip"
+- date: "1971-12-29"
+  text: "Night Gallery, \"The Different Ones\""
+- date: "1974"
+  text: "Earthquake"
+- date: "2011"
+  text: "Hollywood Through My Eyes, her memoir"
+- date: "2015-06-12"
+  text: "Dies in Woodland Hills, California, aged 93"
 sources:
 - title: Monica Lewis - Wikipedia
   url: https://en.wikipedia.org/wiki/Monica_Lewis
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Monica Lewis"
@@ -24,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

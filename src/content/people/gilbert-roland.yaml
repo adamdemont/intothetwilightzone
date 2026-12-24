@@ -5,18 +5,41 @@ born: '1905-12-11'
 died: '1994-05-15'
 born_place: "Ciudad Juárez, Mexico"
 died_place: "Beverly Hills, California"
-bio: >-
-  Gilbert Roland appeared in Rod Serling's Night Gallery segment "The Waiting Room" (1972), in which gunfighters
-  gather in a saloon and slowly realize they are dead. The Mexican-born actor was a romantic lead of the silent
-  era, played the Cisco Kid in a run of 1940s westerns, and gave notable performances in The Bad and the Beautiful
-  and The Sea Hawk.
 relevance: related
 ids:
   wikidata: Q919206
   imdb: nm0738042
+bio: >-
+  Gilbert Roland played the bartender in Rod Serling's "The Waiting Room" (1972) on Night Gallery, who
+  serves a saloon full of gunfighters that none of them can leave. Born Luis Antonio Dámaso de Alonso in
+  Ciudad Juárez, Mexico, he was a leading man of silent films, among them The Plastic Age (1925) and Camille
+  (1926), as Armand. He was with Mae West in She Done Him Wrong (1933), served in the Army Air Corps in the
+  Second World War, and played the Cisco Kid in a run of films in 1946 and 1947. He was nominated for Golden
+  Globes for The Bad and the Beautiful (1952) and Cheyenne Autumn (1964). On television he was in Wagon
+  Train, Zorro, Gunsmoke, Bonanza and The Fugitive. His last film was Barbarosa (1982).
+timeline:
+- date: "1905-12-11"
+  text: "Born in Ciudad Juárez, Mexico"
+- date: "1926"
+  text: "Camille, as Armand"
+- date: "1933"
+  text: "She Done Him Wrong"
+- date: "1946"
+  text: "Begins to play the Cisco Kid"
+- date: "1952"
+  text: "The Bad and the Beautiful"
+- date: "1964"
+  text: "Cheyenne Autumn"
+- date: "1972-01-26"
+  text: "Night Gallery, \"The Waiting Room\""
+- date: "1982"
+  text: "Barbarosa, his last film"
+- date: "1994-05-15"
+  text: "Dies in Beverly Hills, California, aged 88"
 sources:
 - title: Gilbert Roland - Wikipedia
   url: https://en.wikipedia.org/wiki/Gilbert_Roland
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Gilbert Roland"
@@ -24,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:
