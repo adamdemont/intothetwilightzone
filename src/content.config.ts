@@ -567,6 +567,7 @@ const works = defineCollection({
     description: z.string().optional(),
     subtype: z.string().optional(),
     details: z.record(z.string(), z.unknown()).optional(),
+    episodes: names, // the episodes it plays, shows, sells or tells about (round 13); each episode page lists it
     // Games (plan P1): can it be played today? Required, with the day it was checked, on every licensed game (check-data).
     // `availability_url` is only ever an official page: a maker's, a store's or a venue's own, never a copy of the game.
     availability: z.enum(['on sale', 'free', 'at a venue', 'second-hand only', 'no longer sold', 'not found', 'never released']).optional(),

@@ -1,15 +1,19 @@
 from: films/the-vast-of-night
 to: series/1959
 kind: homage
-confidence: documented
+confidence: confirmed-by-creator
 summary: Two teens in 1950s New Mexico chase a strange radio frequency; the film is framed as an episode of a fictional
   TV anthology, Paradox Theater, in open tribute to the show.
+evidence: Director Andrew Patterson told SYFY Wire (May 28, 2020) that the film was meant to feel like "a Twilight Zone",
+  down to small inaccuracies that suggest a show shot on a studio backlot.
 sources:
+- title: 'SYFY Wire: The Vast of Night is an eerie, Easter egg-filled homage to classic sci-fi'
+  url: https://www.syfy.com/syfy-wire/vast-night-movie-amazon-easter-eggs-sci-fi-andrew-patterson
 - title: You are entering Paradox Theater (Cinapse)
   url: https://cinapse.co/?p=19920
 - title: 'The Vast of Night Review: Nifty Twilight Zone-Inspired UFO Thriller (Yahoo/IndieWire)'
   url: https://ca.news.yahoo.com/vast-night-review-nifty-twilight-200055536.html
 - title: The Vast of Night riffs on Rod Serling's Twilight Zone (KPBS)
   url: https://www.kpbs.org/news/2020/may/28/vast-night-riffs-rod-serlings-twilight-zone
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

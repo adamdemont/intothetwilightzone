@@ -24,6 +24,7 @@ export async function getStaticPaths() {
 interface Props { w: CollectionEntry<'works'> }
 const { w } = Astro.props;
 const d = w.data;
+const aboutEps = (await Promise.all(d.episodes.map((r) => resolveRef(r)))).filter(Boolean) as { title: string; url: string }[];
 const conns = (await getCollection('connections')).filter((c) => c.data.from === `works/${w.id}`);
 const epRefs = conns.map((c) => c.data.to).filter((t) => /^\d{4}\//.test(t));
 const themes = await inheritedThemes(epRefs);
@@ -61,6 +62,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'CreativeWork', name
     {d.creator && <><dt>{creatorLabel}</dt><dd>{d.creator}</dd></>}
     {d.publisher && <><dt>Publisher or maker</dt><dd>{d.publisher}</dd></>}
     {details.map(([k, v]) => <><dt>{humanize(k)}</dt><dd>{detailRefs.get(k) ? <a href={detailRefs.get(k)!.url}>{detailRefs.get(k)!.title}</a> : k === 'tracks' && Array.isArray(v) ? <ul class="plain">{v.map((t) => <li>{detailText(t)}</li>)}</ul> : k === 'people' && Array.isArray(v) ? v.map((n, i) => <>{i > 0 && ', '}{typeof n === 'string' && hasPage(n) ? <a href={personUrl(n)}>{n}</a> : detailText(n)}</>) : detailText(v)}</dd></>)}
+    {aboutEps.length > 0 && <><dt>{aboutEps.length === 1 ? 'Episode' : 'Episodes'}</dt><dd>{aboutEps.map((t, i) => <>{i > 0 && ', '}<a href={t.url}>{t.title}</a></>)}</dd></>}
     <ThemeList slugs={themes} from={epRefs.length > 1 ? 'the Twilight Zone episodes it points to' : 'the Twilight Zone episode it points to'} />
   </dl>
   {targets.length > 0 && (

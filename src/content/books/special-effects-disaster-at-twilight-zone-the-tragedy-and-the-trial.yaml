@@ -5,8 +5,10 @@ publisher: Scribner
 published: '1988-09-01'
 relevance: core
 kind: accident
-description: 'Former Newsweek reporter Ron LaBrecque''s account of the fatal Twilight Zone: The Movie
-  accident and the Landis trial, arguing that the director bore responsibility despite his acquittal.'
+description: 'Ron LaBrecque, a former Newsweek reporter, on the 1982 helicopter crash that killed Vic Morrow and two children
+  during Twilight Zone: The Movie, and on the trial of John Landis. He concludes that the director was in the wrong and
+  was cleared because the prosecution failed. Among his finds are a 147-page transcript of Landis''s private meeting with
+  his lawyers and a tape of Landis talking about safety standards at the American Film Institute.'
 ids:
   goodreads: '198023'
   amazon_asin: '0684189437'
@@ -19,7 +21,7 @@ sources:
   note: Originally listed in Adam's research spreadsheets.
 - title: Kirkus Reviews
   url: https://www.kirkusreviews.com/book-reviews/a/ron-labrecque-2/special-effects-disaster-at-twilight-zone-the-t
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 isbn: '0684189437'
 pages: 304
@@ -29,3 +31,8 @@ editions:
   isbn: '0684189437'
   pages: 304
   source: https://openlibrary.org/books/OL2035245M
+press:
+- where: Kirkus Reviews
+  date: '1988'
+  says: '"A better read" than its rival Outrageous Conduct: "focused, intense, personal."'
+  url: https://www.kirkusreviews.com/book-reviews/a/ron-labrecque-2/special-effects-disaster-at-twilight-zone-the-t

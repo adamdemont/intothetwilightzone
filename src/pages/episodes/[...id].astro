@@ -45,8 +45,12 @@ const m = d.music;
 const sep = (i: number, n: number) => (i === 0 ? '' : i === n - 1 ? ' and ' : ', ');
 // On stage (Stage plan, section 5): productions that perform this episode, and plays that adapt it.
 const stagePlays = (await getCollection('films')).filter((f) => !f.data.duplicate_of && f.data.kind === 'stage' && f.data.segments.some((sg) => sg.adapts_episode === e.id)).map((f) => ({ title: f.data.title, url: `/films/${f.id}/`, year: f.data.release_date?.slice(0, 4) }));
-const stageWorks = (await getCollection('works')).filter((w) => !w.data.duplicate_of && w.data.kind === 'stage' && w.data.content_of.includes(e.id)).map((w) => ({ title: w.data.title, url: `/works/${w.id}/`, year: w.data.year ? String(w.data.year) : undefined }));
+const stageWorks = (await getCollection('works')).filter((w) => !w.data.duplicate_of && w.data.kind === 'stage' && (w.data.content_of.includes(e.id) || w.data.episodes.includes(e.id))).map((w) => ({ title: w.data.title, url: `/works/${w.id}/`, year: w.data.year ? String(w.data.year) : undefined }));
 const onStage = [...stagePlays, ...stageWorks.sort((a, b) => (a.year ?? '9999').localeCompare(b.year ?? '9999') || sortKey(a.title).localeCompare(sortKey(b.title)))];
+// Round 13: events, records, collectibles, props and behind-the-scenes stories that name this episode, by kind.
+const SHELF: [string, string[]][] = [['Behind the scenes', ['production', 'legal', 'prop', 'other']], ['Soundtracks', ['soundtrack']], ['Events and talks', ['event', 'convention', 'lecture', 'education']], ['Collectibles and art', ['collectible', 'artwork', 'game', 'home-media']], ['In the culture', ['cultural-impact', 'link', 'memorial', 'fan-community', 'attraction', 'parody', 'television', 'advertisement']]];
+const shelfWorks = (await getCollection('works')).filter((w) => !w.data.duplicate_of && w.data.kind !== 'stage' && w.data.episodes.includes(e.id)).sort((a, b) => sortKey(a.data.title).localeCompare(sortKey(b.data.title)));
+const shelf = SHELF.map(([label, kinds]) => ({ label, list: shelfWorks.filter((w) => kinds.includes(w.data.kind)) })).filter((g) => g.list.length);
 const places = (await getCollection('locations')).filter((l) => l.data.filmed.some((f) => f.ref === e.id));
 const quotes = (await getCollection('quotes')).filter((q) => q.data.episodes.includes(e.id));
 const themes = themesOfTags(d.themes);
@@ -229,6 +233,18 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
           form.addEventListener('change', apply); apply();
         })();
       </script>
+    </section>
+  )}
+
+  {shelf.length > 0 && (
+    <section id="more-about">
+      <h2>Stories, records and events <span class="muted small">({shelfWorks.length})</span></h2>
+      {shelf.map(({ label, list }) => (
+        <>
+          <h3>{label}</h3>
+          <ul class="plain">{list.map((w) => <li><a href={`/works/${w.id}/`}>{w.data.title}</a>{w.data.year && !String(w.data.title).includes(String(w.data.year)) && <span class="muted small"> · {w.data.year}</span>}</li>)}</ul>
+        </>
+      ))}
     </section>
   )}
 

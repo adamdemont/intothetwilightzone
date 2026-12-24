@@ -1,9 +1,10 @@
 from: films/black-mirror
 to: series/1959
 kind: inspired-by
-confidence: documented
-evidence: Charlie Brooker's anthology is widely described, including in interviews with him, as a modern descendant
-  of The Twilight Zone.
+confidence: confirmed-by-creator
+evidence: 'Charlie Brooker told GamesRadar (February 1, 2013) that The Twilight Zone was a great influence on Black Mirror:
+  Serling took the worries of the present and "cranked them up". The makers even considered a Serling-style host, then dropped
+  the idea.'
 sources:
 - title: 'Twilight Zone meets Tales of the Unexpected: Charlie Brooker on Black Mirror (Creative Screenwriting)'
   url: https://www.creativescreenwriting.com/cswcms/twilight-zone-meets-tales-of-the-unexpected-charlie-brooker-on-black-mirror/
@@ -11,5 +12,5 @@ sources:
   url: https://gamesradar.com/charlie-brooker-talks-the-twilight-zone-and-technology
 - title: Black Mirror Almost Borrowed A Key Feature From The Twilight Zone (/Film)
   url: https://www.slashfilm.com/1836726/black-mirror-almost-borrowed-the-twilight-zone-presenter
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

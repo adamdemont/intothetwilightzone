@@ -1,9 +1,10 @@
 from: films/are-you-afraid-of-the-dark
 to: series/1959
 kind: inspired-by
-confidence: documented
+confidence: confirmed-by-creator
 summary: 'Nickelodeon''s campfire anthology owes a clear debt to The Twilight Zone, down to each storyteller''s
   Serling-style plea: "Submitted for the approval of the Midnight Society."'
+evidence: 'Co-creator D.J. MacHale told Den of Geek (October 27, 2020): "to me the Midnight Society was like Rod Serling."'
 sources:
 - title: 'Den of Geek: How The Twilight Zone Influenced Are You Afraid of the Dark?'
   url: https://www.denofgeek.com/?p=627437
@@ -13,5 +14,5 @@ sources:
   url: https://www.syfy.com/syfy-wire/how-two-anthology-shows-made-a-new-generation-of-horror-fans
   note: 'Rafael Motamayor, October 30, 2020: "the biggest influence on the show was actually The Twilight Zone"; co-creator D.J. MacHale
     is quoted on it.'
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true

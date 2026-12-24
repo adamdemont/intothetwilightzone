@@ -5,8 +5,9 @@ publisher: University Press of Kentucky
 published: '2023'
 isbn: '9780813197845'
 kind: scholarly
-description: A cultural history that reads the original series against postwar American anxieties about
-  conformity, suburbia, nuclear war and the American dream.
+description: 'David J. Brokaw reads the original series as a critique of Cold War America: "The Monsters Are Due on Maple
+  Street" against McCarthyism, "Living Doll" against consumerism, and "The Shelter" against the quarrels over who would
+  be let into the neighborhood fallout shelter.'
 ids:
   goodreads: '62314135'
   amazon_asin: '0813199271'
@@ -22,6 +23,11 @@ sources:
   url: https://www.publishersweekly.com/9780813197845
 - title: Pen & Sword (UK distributor) listing
   url: https://www.pen-and-sword.co.uk/Monsters-on-Maple-Street-Hardback/p/48843
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 pages: 267
+press:
+- where: Publishers Weekly
+  date: '2023-05-12'
+  says: A penetrating analysis whose history makes the allegories clear.
+  url: https://www.publishersweekly.com/9780813197845

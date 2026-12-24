@@ -10,7 +10,7 @@ description: >-
   three-part "Kentucky Rye" suite. Huey Lewis guests on harmonica on the "Nightcrawlers" suite.
 details:
   medium: Physical
-  medium_note: 'CD, FILMCD 203 (details.format).'
+  medium_note: 'CD, FILMCD 203.'
   format: CD
   series: The Twilight Zone (1985-89)
   catalog_no: FILMCD 203
@@ -33,3 +33,9 @@ media:
   host: DeadDisc
   rights: link-only
   subtype: listing
+episodes:
+- 1985/nightcrawlers
+- 1985/i-of-newton
+- 1985/the-shadow-man
+- 1985/the-misfortune-cookie
+- 1985/kentucky-rye

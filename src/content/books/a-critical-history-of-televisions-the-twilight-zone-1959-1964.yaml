@@ -6,8 +6,9 @@ publisher: McFarland & Company
 published: '1998'
 isbn: '9780786404483'
 kind: reference
-description: An episode-by-episode critical guide to the original series, giving credits, synopses and
-  commentary on all five seasons. McFarland later reissued it in paperback (ISBN 978-0-7864-3886-0).
+description: 'Don Presnell and Marty McGee''s guide to all five seasons of the original series: a history of the show, then
+  every episode with its cast, credits and a critical commentary. It also profiles the writers and has appendices on unfilmed
+  and lost episodes. McFarland published it in 1998 and reissued it in paperback in 2008.'
 ids:
   goodreads: '5803479'
   amazon_asin: 078643886X
@@ -23,7 +24,7 @@ sources:
   url: https://mcfarlandbooks.com/?p=13932
 - title: Blackwell's listing (ISBN 9780786404483)
   url: https://blackwells.co.uk/bookshop/product/A-Critical-History-of-Televisions-The-Twilight-Zone-1959-1964-by-Don-Presnell-Marty-McGee/9780786404483
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
 pages: 282
 editions:
@@ -33,3 +34,10 @@ editions:
   isbn: '9780786404483'
   pages: 282
   source: https://openlibrary.org/books/OL28229715M
+press:
+- where: Scarlet Street, quoted by the publisher
+  says: '"A treasure of a book."'
+  url: https://mcfarlandbooks.com/?p=13932
+- where: Kettering-Oakwood Times, quoted by the publisher
+  says: It covers the show "exhaustively".
+  url: https://mcfarlandbooks.com/?p=13932

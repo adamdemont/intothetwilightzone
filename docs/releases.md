@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — More of the bookshelf, and more ways between pages
+
+Visitors can now:
+- Read fuller notes on eleven more of the main books: Serling's own three paperbacks and what they sold, Walter Gibson's two, the books on the 1982 accident, and studies of the show's music and politics.
+- Go from about seventy stage shows, exhibits, records, props, collectibles and behind-the-scenes stories straight to the episodes they are about, and back from the episode.
+- See which songs draw on which episodes: Rush's "The Twilight Zone" now links to the two episodes it retells.
+- Find five more works whose makers say in their own words that the show inspired them, among them Black Mirror and The Vast of Night.
+
+Known not to work yet:
+- About ten more of the main books are still to get fuller notes.
+
 ## 2026-12-24 — What we know about each song, and how
 
 Visitors can now:
@@ -12,7 +23,6 @@ Visitors can now:
 
 Known not to work yet:
 - 49 songs from the first research list have no published source for their tie to the show. Readers who know one can tell us.
-- About twenty more of the main books are still to get fuller notes.
 
 ## 2026-12-24 — A first line for everyone
 

@@ -9,7 +9,6 @@ description: >-
   with music from "The Invaders", "Perchance to Dream", "Walking Distance" and "The Sixteen-Millimeter Shrine".
 details:
   medium: Physical
-  medium_note: 'LP (details.format).'
   tracks:
   - A1 Main Title Theme (Marius Constant)
   - A2 The Invaders (Jerry Goldsmith)
@@ -40,3 +39,8 @@ media:
   host: 45worlds
   rights: link-only
   subtype: listing
+episodes:
+- 1959/the-invaders
+- 1959/perchance-to-dream
+- 1959/walking-distance
+- 1959/the-sixteen-millimeter-shrine
