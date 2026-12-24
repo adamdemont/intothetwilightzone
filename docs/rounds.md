@@ -23,4 +23,4 @@ Started 2026-12-24. Not finished.
 
 | Expert | Compared with | Missing or wrong | What we did |
 |---|---|---|---|
-| World-cinema programmer | Web searches for anthology series in Mexico, Spain, Japan, Korea, India, Brazil, Argentina and Southeast Asia | To read next: La hora marcada (Mexico, 1988 to 1990, and its 2022 remake), Historias para no dormir (Spain), Twilight Q (Japan), X Zone and Darr Sabko Lagta Hai (India). Ultra Q and Tales of the Unusual are here | In progress. Korea's SF8 is compared only with Black Mirror in the reports found, so it stays out |
+| World-cinema programmer | Web searches for anthology series in Mexico, Spain, Japan, Korea, India, Brazil, Argentina and Southeast Asia | Three gaps: La hora marcada (Mexico), Historias para no dormir (Spain), Twilight Q (Japan) | Added, each labeled "compared to". Left out because no source ties them to the show: SF8 (Korea, compared only with Black Mirror), X Zone (India, a version of The X-Files), Darr Sabko Lagta Hai (India) |
