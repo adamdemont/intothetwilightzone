@@ -33,6 +33,16 @@ themes:
 - comedy
 - crime
 - deal with the devil
+trivia:
+- text: "The New York Times called Ellison's screenplay \"whimsical.\""
+  about: reception
+  sources:
+  - title: "Nash, The New York Times (1997), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Crazy_as_a_Soup_Sandwich"
+- text: "The script became a segment of NOW Comics' Twilight Zone comic in 1991, drawn by Neal Adams, whom Ellison had asked for."
+  sources:
+  - title: "Grand Comics Database, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Crazy_as_a_Soup_Sandwich"
 ids:
   wikidata: Q5183280
   imdb: tt0734705
