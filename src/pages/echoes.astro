@@ -1,0 +1,55 @@
+---
+// What one episode set in motion (expert round 4): the works with a stated link to an episode, decade by decade.
+// The same connections, reasons and sources as the Legacy section of each episode page (src/pages/fan/echoes.json.ts).
+import Base from '../layouts/Base.astro';
+---
+<Base title="What one episode set in motion" description="Choose a Twilight Zone episode and follow it through the decades: the films, shows, songs, games and stories that adapted, copied, parodied or mentioned it.">
+  <p class="breadcrumb" data-pagefind-ignore><a href="/legacy/">Legacy</a></p>
+  <h1>What one episode set in motion</h1>
+  <p class="lead">Choose an episode and follow it through the decades. Open any title to read how it connects.</p>
+  <div class="echoes" data-pagefind-ignore>
+    <div class="echo-pick">
+      <label>Episode <select id="ec-ep"><option>Loading the episodes…</option></select></label>
+      <p id="ec-sum" role="status"></p>
+    </div>
+    <div id="ec-out" class="echo-out"></div>
+  </div>
+  <noscript><p>This view needs JavaScript. The same links are on each episode's page and in the <a href="/legacy/">Legacy table</a>.</p></noscript>
+  <p class="small muted">Only works with a stated link are here, and each says how sure we are. The sources are on the episode's page. Toys and other products are in <a href="/collect/">Collect</a>.</p>
+
+  <script>
+    type Item = { t: string; u: string; y?: number; m: string; k: string; c: string; w: string };
+    type Ep = { id: string; t: string; s: string; d: string; l: Item[] };
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const el = (tag: string, cls: string, ...kids: (string | Node)[]) => { const n = document.createElement(tag); if (cls) n.className = cls; n.append(...kids); return n; };
+    const link = (href: string, text: string) => Object.assign(document.createElement('a'), { href, textContent: text });
+    let eps: Ep[] = [];
+
+    function show(id: string) {
+      const e = eps.find((x) => x.id === id) ?? eps[0];
+      $<HTMLSelectElement>('ec-ep').value = e.id;
+      const when = e.d.length === 10 ? new Date(`${e.d}T12:00:00Z`).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' }) : e.d;
+      $('ec-sum').replaceChildren(link(`/episodes/${e.id}/`, `"${e.t}"`), ` first aired ${when}. ${e.l.length} later works here connect to it.`);
+      const decades = new Map<string, Item[]>();
+      e.l.forEach((x) => { const k = x.y ? `${Math.floor(x.y / 10)}0s` : 'Date not recorded'; decades.set(k, [...(decades.get(k) ?? []), x]); });
+      $('ec-out').replaceChildren(...[...decades].map(([k, items]) => {
+        const box = el('section', 'echo-decade', el('h2', '', k));
+        const list = el('div', 'echo-list');
+        items.forEach((x) => {
+          const d = el('details', '');
+          d.append(el('summary', '', el('strong', '', x.t), el('span', '', [x.y, x.m, x.k].filter(Boolean).join(' · '))),
+            el('p', '', x.w, x.w ? ' ' : '', el('span', 'muted', `${x.c}. `), link(x.u, 'Open its page')));
+          list.append(d);
+        });
+        box.append(list);
+        return box;
+      }));
+    }
+    fetch('/fan/echoes.json').then((r) => r.json()).then((rows: Ep[]) => {
+      eps = rows.sort((a, b) => b.l.length - a.l.length || a.t.localeCompare(b.t));
+      $('ec-ep').replaceChildren(...eps.map((e) => new Option(`${e.t}${e.s === '1959' ? '' : ` (${e.s})`}: ${e.l.length}`, e.id)));
+      show(new URLSearchParams(location.search).get('ep') ?? eps[0].id);
+    }).catch(() => { $('ec-sum').textContent = 'The list could not be loaded. Reload the page to try again.'; });
+    $('ec-ep').addEventListener('change', () => { const id = $<HTMLSelectElement>('ec-ep').value; history.replaceState(null, '', `?ep=${encodeURIComponent(id)}`); show(id); });
+  </script>
+</Base>

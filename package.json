@@ -22,6 +22,7 @@
     "check:site": "node scripts/check-site.mjs",
     "check:a11y": "node scripts/check-a11y.cjs",
     "check:live": "node scripts/check-live.cjs",
+    "check:play": "node scripts/check-play.cjs",
     "check:csp": "node scripts/check-csp.cjs",
     "brand": "node scripts/build-brand-assets.cjs",
     "check:all": "npm run check:data && npm run tokens -- --check && npm run build:preview && npm run check:site",

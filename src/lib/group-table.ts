@@ -112,6 +112,8 @@ const EVIDENCE_RANK: Record<string, number> = { 'Confirmed by its makers': 3, Do
 const SITE_GAMES: [string, string, string, string][] = [
   ['quiz', 'Twilight Zone trivia quiz', '/quiz/', 'Ten questions a round, drawn from the episode pages of this site.'],
   ['degrees', 'Six Degrees of The Twilight Zone', '/degrees/', "Link any two people through the episodes they made together, from this site's credits."],
+  ['guess', 'Guess the episode', '/guess/', 'Six clues, the hardest first, and a new episode every day, from the episode pages of this site.'],
+  ['marathon', "New Year's marathon planner", '/marathon/', 'Pick the episode that ends at midnight and get a program to print, with the time to press play.'],
   ['finder', 'Episode finder', '/finder/', "Answer a few questions and get the episodes that fit, from this site's episode records."],
   ['today', 'Episode of the day', '/today/', 'A different episode for every day of the year, with what happened on that date.'],
 ];

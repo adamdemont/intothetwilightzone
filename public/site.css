@@ -942,3 +942,88 @@ th.n { white-space: nowrap; }
 .qs-results mark { background: none; color: inherit; font-weight: 600; text-decoration: underline; }
 .ep-pager { align-items: baseline; margin-bottom: var(--space-4); font-size: var(--step--1); }
 @media (max-width: 520px) { .ep-pager > .muted { order: -1; flex-basis: 100%; } }
+
+/* Marathon planner (/marathon/): the choices beside a printed program, in the theme's light color. */
+.marathon { display: grid; grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); gap: var(--space-6); align-items: start; margin: var(--space-5) 0; }
+.mar-controls { display: grid; gap: var(--space-4); }
+.mar-controls label { display: grid; gap: var(--space-1); }
+.mar-controls select { width: 100%; }
+.mar-controls .btn { margin: 0; }
+.mar-controls .btn:not(.primary) { border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--text); font-weight: 500; }
+.mar-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.mar-paper { min-height: 48rem; background: var(--brass); color: var(--on-brass); border-radius: var(--radius-sm); padding: var(--space-6) clamp(var(--space-4), 4vw, var(--space-7)); }
+.mar-paper h2 { margin: 0 0 var(--space-2); color: inherit; }
+.mar-paper ol { list-style: none; margin: var(--space-4) 0; padding: 0; border-top: 2px solid; }
+.mar-paper li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr) auto; gap: var(--space-1) var(--space-3); align-items: center; margin: 0; padding: var(--space-2) 0; border-bottom: 1px solid; }
+.mar-paper a { color: inherit; font-weight: 600; text-decoration-thickness: 1px; }
+.mar-time { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mar-meta { display: block; font-size: var(--step--1); }
+.mar-tools { display: flex; }
+.mar-tools button { width: 44px; height: 44px; padding: 0; border: 0; border-radius: var(--radius-sm); background: none; color: inherit; font: inherit; cursor: pointer; }
+.mar-tools button:hover:not(:disabled) { outline: 1px solid; outline-offset: -4px; }
+.mar-tools button:disabled { opacity: .35; cursor: default; }
+.mar-paper :focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.mar-paper li.pin { background: var(--on-brass); color: var(--brass); margin-inline: calc(-1 * var(--space-3)); padding: var(--space-3); }
+.mar-midnight { grid-column: 1 / -1; margin: var(--space-2) 0 0; text-align: center; font-family: var(--font-display); font-size: var(--step-2); }
+.mar-foot { margin: 0; font-size: var(--step--1); }
+@media (max-width: 860px) {
+  .marathon { grid-template-columns: minmax(0, 1fr); }
+  .mar-paper li { grid-template-columns: 5.2rem minmax(0, 1fr); }
+  .mar-tools { grid-column: 2; margin-left: -14px; }
+}
+@media print {
+  .marathon { display: block; margin: 0; }
+  .mar-controls, .mar-tools, body:has(.marathon) :is(h1, .lead, .breadcrumb, main > .small) { display: none !important; }
+  .mar-paper { min-height: 0; padding: 0; background: none; color: var(--text); }
+  .mar-paper a { text-decoration: none; }
+  .mar-paper li { break-inside: avoid; grid-template-columns: 5.5rem minmax(0, 1fr); }
+  .mar-paper li.pin { background: none; color: inherit; margin-inline: 0; border: 2px solid; }
+}
+
+/* Guess the episode (/guess/): clues beside a door that opens a little with each one (the brand door's colors). */
+.guess { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--space-6); align-items: start; margin: var(--space-5) 0; }
+.guess h2 { margin-top: 0; }
+.guess h2:focus { outline: none; }
+.guess-clues { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); min-height: 27rem; align-content: start; }
+.guess-clues li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: var(--space-1) var(--space-3); align-items: center; min-height: 4rem; margin: 0; padding: var(--space-3) var(--space-4); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.guess-clues li span { color: var(--muted); font-size: var(--step--1); }
+.guess-clues li strong { font-weight: 500; }
+.guess-clues li.shut { border-style: dashed; background: none; color: var(--muted); }
+.guess-side { display: grid; gap: var(--space-4); }
+.guess-side label { display: grid; gap: var(--space-1); }
+.guess-side input, .guess-side select { width: 100%; }
+.guess-side form { display: grid; gap: var(--space-3); }
+.guess-side p { margin: 0; min-height: 3.2em; }
+.guess-side .btn { margin: 0; }
+.guess-side .btn:not(.primary) { border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--text); font-weight: 500; }
+.guess-side .btn:disabled { opacity: .55; cursor: default; }
+.guess-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.guess-actions[hidden] { display: none; }
+.guess-more { display: grid; gap: var(--space-3); justify-items: start; border-top: 1px solid var(--line); padding-top: var(--space-4); }
+.guess-more label { width: 100%; }
+.guess-door { width: 100%; height: 13rem; }
+@media (max-width: 860px) {
+  .guess { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+  .guess-clues { min-height: 5rem; }
+  .guess-clues li { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: var(--space-2) var(--space-4); }
+  .guess-clues li.shut, .guess-door { display: none; }
+}
+
+/* What one episode set in motion (/echoes/). */
+.echoes { min-height: 60rem; }
+.echo-pick { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-3) var(--space-6); align-items: end; margin: var(--space-5) 0 var(--space-4); }
+.echo-pick label { display: grid; gap: var(--space-1); }
+.echo-pick select { width: 100%; }
+.echo-pick p { margin: 0; min-height: 3.2em; }
+.echo-decade { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: var(--space-4); border-top: 1px solid var(--line); padding: var(--space-4) 0; }
+.echo-decade h2 { margin: 0; font-size: var(--step-2); }
+.echo-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); gap: var(--space-2); align-items: start; }
+.echo-list details { border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.echo-list details[open] { border-color: var(--brass); grid-column: 1 / -1; }
+.echo-list summary { min-height: 44px; padding: var(--space-3) var(--space-4); cursor: pointer; }
+.echo-list summary strong { font-weight: 600; }
+.echo-list summary span { display: block; color: var(--muted); font-size: var(--step--1); }
+.echo-list details p { margin: 0; padding: 0 var(--space-4) var(--space-4); }
+@media (max-width: 760px) {
+  .echo-pick, .echo-decade { grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+}

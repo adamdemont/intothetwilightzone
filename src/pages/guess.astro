@@ -1,0 +1,134 @@
+---
+// Guess the episode (expert round 4). Six clues from the episode records, hardest first (src/pages/fan/guess.json.ts).
+// One episode of the day, the same for everyone, then as many as the visitor likes. The clues are our own records
+// rather than Serling's narrations, which are copyrighted. The day's result stays in this browser.
+import Base from '../layouts/Base.astro';
+import { SERIES_LABEL } from '../lib/fan';
+---
+<Base title="Guess the episode" description="Guess the Twilight Zone episode from six clues, the hardest first. One episode a day, the same for everyone, and as many more as you like.">
+  <p class="breadcrumb" data-pagefind-ignore><a href="/play/">Play</a></p>
+  <h1>Guess the episode</h1>
+  <p class="lead">Six clues, the hardest first. The fewer you open, the more you score. Everyone gets the same episode today.</p>
+  <div class="guess" data-pagefind-ignore>
+    <section aria-labelledby="gs-head">
+      <h2 id="gs-head" tabindex="-1">Today's episode</h2>
+      <ol class="guess-clues" id="gs-clues"><li>Loading the clues…</li></ol>
+    </section>
+    <div class="guess-side">
+      <svg class="guess-door" viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+        <path class="bd-spill" id="gs-spill" /><rect class="bd-light" x="90" y="10" width="120" height="200" /><path class="bd-leaf" id="gs-leaf" /><rect class="bd-frame" x="90" y="10" width="120" height="200" /><circle class="bd-knob" id="gs-knob" cy="115" r="4" />
+      </svg>
+      <form id="gs-form" data-no-submit>
+        <label>Your answer <input type="text" id="gs-in" list="gs-titles" autocomplete="off" placeholder="Start typing a title" /></label>
+        <datalist id="gs-titles"></datalist>
+        <div class="guess-actions">
+          <button type="submit" class="btn primary" id="gs-try">Guess</button>
+          <button type="button" class="btn" id="gs-next">Next clue</button>
+        </div>
+      </form>
+      <p id="gs-msg" role="status"></p>
+      <div class="guess-actions" id="gs-after" hidden><button type="button" class="btn" id="gs-copy">Copy my result</button></div>
+      <div class="guess-more">
+        <label>More episodes from <select id="gs-series">{Object.entries(SERIES_LABEL).map(([v, l]) => <option value={v}>{l}</option>)}<option value="">All four series</option></select></label>
+        <button type="button" class="btn" id="gs-new">Give me another</button>
+      </div>
+    </div>
+  </div>
+  <noscript><p>The game needs JavaScript. The <a href="/finder/">Episode finder</a> lists every episode.</p></noscript>
+  <p class="small muted">The clues come from the episode records. A blank (_____) hides a word of the title. Your result for the day is kept in this browser only.</p>
+
+  <script>
+    type Row = { id: string; t: string; s: string; c: [string, string][] };
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+    const key = (t: string) => t.toLowerCase().replace(/^(the|an?) /, '').replace(/[^\p{L}\p{N}]+/gu, '');
+    const points = (n: number) => `${n} point${n === 1 ? '' : 's'}`;
+    let all: Row[] = [];
+    let ep: Row;
+    let open = 1;
+    let over = false;
+    let daily = true;
+    let score = 0;
+
+    // Day 0 is January 1, 2027. The 1959 episodes are walked in a fixed scattered order: 156 days before a repeat.
+    const now = new Date();
+    const day = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(2027, 0, 1)) / 864e5);
+    const today = () => { const l = all.filter((r) => r.s === '1959'); return l[(((day * 61 + 17) % l.length) + l.length) % l.length]; };
+    const store = { get: () => { try { return JSON.parse(localStorage.getItem('tz-guess') ?? 'null'); } catch { return null; } }, set: (v: object) => { try { localStorage.setItem('tz-guess', JSON.stringify(v)); } catch { /* private window: the result is not kept */ } } };
+
+    function door() {
+      const a = over ? 1 : (open - 1) / 6;
+      const x = 210 - 120 * (1 - a * 0.75);
+      $('gs-leaf').setAttribute('d', `M210 10 L${x} ${10 + 14 * a} L${x} ${210 + 8 * a} L210 210 Z`);
+      $('gs-knob').setAttribute('cx', String(x + 12));
+      $('gs-spill').setAttribute('d', `M90 210 L${90 - 60 * a} 220 L${x} 220 L${x} 210 Z`);
+    }
+    function draw() {
+      $('gs-clues').replaceChildren(...ep.c.map(([k, v], i) => {
+        const li = document.createElement('li');
+        if (i < open) li.append(Object.assign(document.createElement('span'), { textContent: k }), Object.assign(document.createElement('strong'), { textContent: v }));
+        else { li.className = 'shut'; li.textContent = `Clue ${i + 1}`; }
+        return li;
+      }));
+      const left = ep.c.length - open;
+      const next = $<HTMLButtonElement>('gs-next');
+      next.disabled = over || !left;
+      next.textContent = left ? `Next clue (${left} left)` : 'No clues left';
+      $<HTMLButtonElement>('gs-try').disabled = over;
+      $<HTMLInputElement>('gs-in').disabled = over;
+      $('gs-after').hidden = !(over && daily);
+      door();
+    }
+    const say = (text: string, link = false) => {
+      const m = $('gs-msg');
+      m.replaceChildren(text);
+      if (link) m.append(' ', Object.assign(document.createElement('a'), { href: `/episodes/${ep.id}/`, textContent: `Read about "${ep.t}"` }), '.');
+    };
+    function finish(won: boolean) {
+      score = won ? 7 - open : 0;
+      const used = open;
+      over = true; open = ep.c.length;
+      if (daily) store.set({ day, score, used });
+      say(won ? `Yes, it is "${ep.t}". You scored ${points(score)}.` : `It was "${ep.t}".`, true);
+      draw();
+      $('gs-msg').querySelector('a')?.focus(); // the answer box is now closed, so the keyboard lands on what comes next
+    }
+    function begin(row: Row, isDaily: boolean) {
+      ep = row; daily = isDaily; open = 1; over = false;
+      $<HTMLInputElement>('gs-in').value = '';
+      $('gs-head').textContent = isDaily ? "Today's episode" : 'Another episode';
+      say(`Worth ${points(6)} right now.`);
+      draw();
+    }
+    $('gs-next').addEventListener('click', () => { open++; say(`Now worth ${points(7 - open)}.`); draw(); if (open === ep.c.length) $('gs-in').focus(); });
+    $('gs-form').addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      if (over) return;
+      const v = key($<HTMLInputElement>('gs-in').value);
+      if (!v) return say('Type a title first.');
+      if (v === key(ep.t)) return finish(true);
+      if (!all.some((r) => key(r.t) === v)) return say('No episode has that title. Pick one from the list as you type.');
+      if (open === ep.c.length) return finish(false);
+      open++;
+      say(`Not that one. Here is another clue, now worth ${points(7 - open)}.`);
+      draw();
+    });
+    $('gs-new').addEventListener('click', () => {
+      const s = $<HTMLSelectElement>('gs-series').value;
+      const pool = all.filter((r) => (!s || r.s === s) && r.id !== ep.id && r.id !== today().id);
+      begin(pool[Math.floor(Math.random() * pool.length)], false);
+      $('gs-head').focus();
+    });
+    $('gs-copy').addEventListener('click', async () => {
+      const kept = store.get();
+      const text = `Guess the Twilight Zone episode, ${now.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}: ${points(kept?.score ?? score)} of 6. https://intothetwilightzone.com/guess/`;
+      try { await navigator.clipboard.writeText(text); say('Copied. It does not give the answer away.'); } catch { say(text); }
+    });
+    fetch('/fan/guess.json').then((r) => r.json()).then((rows: Row[]) => {
+      all = rows;
+      $('gs-titles').replaceChildren(...[...new Set(rows.map((r) => r.t))].sort((a, b) => key(a).localeCompare(key(b))).map((t) => Object.assign(document.createElement('option'), { value: t })));
+      begin(today(), true);
+      const kept = store.get();
+      if (kept?.day === day) { over = true; open = ep.c.length; score = kept.score; say(kept.score ? `You found today's episode, "${ep.t}", for ${points(kept.score)}. A new one arrives tomorrow.` : `Today's episode was "${ep.t}". A new one arrives tomorrow.`, true); draw(); }
+    }).catch(() => { $('gs-clues').replaceChildren(Object.assign(document.createElement('li'), { textContent: 'The clues could not be loaded. Reload the page to try again.' })); });
+  </script>
+</Base>

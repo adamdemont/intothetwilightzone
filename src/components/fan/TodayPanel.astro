@@ -17,7 +17,7 @@ const { compact = false } = Astro.props;
 </section>
 <script>
   type Ep = { id: string; t: string; s: string; n: string; d: string; w: string[]; sy: string };
-  type An = { md: string; y: number; k: string; t: string; u: string };
+  type An = { md: string; y: number; k: string; t: string; u: string; w: number };
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   // A fixed shuffle seeded by the date: every visitor sees the same episode on the same day.
@@ -33,9 +33,11 @@ const { compact = false } = Astro.props;
     root.querySelector('.eotd-body')!.innerHTML = `<h3><a href='/episodes/${e.id}/'>${esc(e.t)}</a></h3><p class="small muted">${e.s} series, ${e.n}${e.d ? ' · first aired ' + e.d.slice(0, 4) : ''} · written by ${esc(e.w.join(', ') || 'unknown')}</p><p>${esc(e.sy)}</p>` +
       `<p data-mark="episodes/${e.id}"><button type="button" class="mini" data-track="watched" data-key="episodes/${e.id}" aria-pressed="false"><span aria-hidden="true" class="tick"></span>Watched</button></p>`;
     const today = ans.filter((a) => a.md === md);
-    const shown = compact ? today.slice(0, 6) : today;
+    // The home page shows the five dates that matter most to the show, one per page, in order of year.
+    const best = [...today].sort((x, z) => z.w - x.w || x.y - z.y).filter((x, i, l) => l.findIndex((o) => o.u === x.u) === i).slice(0, 5);
+    const shown = compact ? best.sort((x, z) => x.y - z.y) : today;
     root.querySelector('.otd-list')!.innerHTML = shown.length
-      ? shown.map((a) => `<li><span class="tag">${a.y}</span> <a href='${a.u}'>${esc(a.t)}</a>${a.t.toLowerCase().includes(a.k.toLowerCase()) ? '' : ` <span class="muted">· ${esc(a.k)}</span>`}</li>`).join('') + (compact && today.length > shown.length ? `<li class="muted">and ${today.length - shown.length} more</li>` : '')
+      ? shown.map((a) => `<li><span class="tag">${a.y}</span> <a href='${a.u}'>${esc(a.t)}</a></li>`).join('') + (compact && today.length > shown.length ? `<li class="muted">and ${today.length - shown.length} more</li>` : '')
       : `<li class="muted">Nothing in our records on ${MONTHS[date.getMonth()]} ${date.getDate()} yet.</li>`;
     document.dispatchEvent(new Event('tz:repaint'));
   }
