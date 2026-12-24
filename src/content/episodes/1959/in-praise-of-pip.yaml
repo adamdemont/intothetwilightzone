@@ -40,6 +40,26 @@ themes:
 - regret
 - second chances
 - war
+trivia:
+- text: "Serling reworked part of his play \"Next of Kin\", seen on Kraft Television Theatre on April 8, 1953. In the play the war is in Korea."
+  about: making
+  sources:
+  - title: "In Praise of Pip (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/In_Praise_of_Pip"
+- text: "Serling set the opening in Laos. CBS asked for Vietnam."
+  about: making
+  sources:
+  - title: "In Praise of Pip (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/In_Praise_of_Pip"
+- text: "The amusement park is Pacific Ocean Park in Santa Monica, California."
+  about: making
+  sources:
+  - title: "In Praise of Pip (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/In_Praise_of_Pip"
+- text: "It is often called the first American drama to mention the war in Vietnam. It was not."
+  sources:
+  - title: "In Praise of Pip (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/In_Praise_of_Pip"
 ids:
   wikidata: Q4451478
   imdb: tt0734579

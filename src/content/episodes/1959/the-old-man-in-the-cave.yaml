@@ -41,6 +41,17 @@ themes:
 - faith
 - post-apocalypse
 - survival
+trivia:
+- text: "Serling adapted it from a short story by Henry Slesar, \"The Old Man\"."
+  about: making
+  sources:
+  - title: "The Old Man in the Cave (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Old_Man_in_the_Cave"
+- text: "The critic Andrew Sarris thought that network television would never have allowed a realistic drama about the aftermath of an atom bomb. Fantasy made it possible."
+  about: reception
+  sources:
+  - title: "Andrew Sarris, The Twilight Zone Magazine (1985), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Old_Man_in_the_Cave"
 ids:
   wikidata: Q2783258
   imdb: tt0734669

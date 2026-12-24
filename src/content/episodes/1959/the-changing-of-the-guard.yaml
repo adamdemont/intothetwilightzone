@@ -47,6 +47,17 @@ themes:
 - christmas
 - legacy
 - teaching
+trivia:
+- text: "The words on the statue are by Horace Mann, and they are the motto of Antioch College, where Serling studied. He went back there to teach soon after he finished the script."
+  about: making
+  sources:
+  - title: "Unitarian Universalist Association (2008), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Changing_of_the_Guard_(The_Twilight_Zone)"
+- text: "Donald Pleasence was 42. Makeup turned him into the old professor."
+  about: making
+  sources:
+  - title: "The Changing of the Guard (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Changing_of_the_Guard_(The_Twilight_Zone)"
 ids:
   wikidata: Q2651822
   imdb: tt0734634

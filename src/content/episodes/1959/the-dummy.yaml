@@ -41,6 +41,21 @@ themes:
 - identity
 - madness
 - ventriloquism
+trivia:
+- text: "Cliff Robertson speaks for both dummies as well as for Jerry. He took advice from Edgar Bergen, the best-known ventriloquist of the day."
+  about: making
+  sources:
+  - title: "The Twilight Zone Vortex"
+    url: "https://twilightzonevortex.blogspot.com/2017/11/the-dummy.html"
+- text: "Willy's face began as caricatures of Robertson, drawn by the artist T. Hee."
+  about: making
+  sources:
+  - title: "The Twilight Zone Vortex"
+    url: "https://twilightzonevortex.blogspot.com/2017/11/the-dummy.html"
+- text: "The dummy is now in the private collection of the magician David Copperfield."
+  sources:
+  - title: "The Twilight Zone Vortex"
+    url: "https://twilightzonevortex.blogspot.com/2017/11/the-dummy.html"
 ids:
   wikidata: Q2674681
   imdb: tt0734636

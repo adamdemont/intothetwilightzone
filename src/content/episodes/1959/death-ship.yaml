@@ -35,6 +35,21 @@ themes:
 - death
 - denial
 - space exploration
+trivia:
+- text: "Richard Matheson adapted his own story of 1953. The legend of the Flying Dutchman was behind it."
+  about: making
+  sources:
+  - title: "Death Ship (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Death_Ship_(The_Twilight_Zone)"
+- text: "The ship is the model from Forbidden Planet (1956), which is also in \"Third from the Sun\"."
+  about: making
+  sources:
+  - title: "Emily VanDerWerff, The A.V. Club (2011), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Death_Ship_(The_Twilight_Zone)"
+- text: "A shirt worn by the crew sold at auction in 2015 for $1,600."
+  sources:
+  - title: "Profiles in History, Hollywood Auction 74 (2015), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Death_Ship_(The_Twilight_Zone)"
 ids:
   wikidata: Q2669980
   imdb: tt0734562

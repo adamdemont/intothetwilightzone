@@ -37,6 +37,20 @@ themes:
 - desperation
 - pride
 - robots
+trivia:
+- text: "Richard Matheson adapted his own story, printed in The Magazine of Fantasy and Science Fiction in May 1956."
+  about: making
+  sources:
+  - title: "Steel (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Steel_(The_Twilight_Zone)"
+- text: "Boxing was under attack at the time: Benny Paret in 1962 and Davey Moore in 1963 had died after title fights."
+  sources:
+  - title: "SFGate; Associated Press (March 25, 1963), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Steel_(The_Twilight_Zone)"
+- text: "The film Real Steel (2011) comes from the same story."
+  sources:
+  - title: "Steel (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/Steel_(The_Twilight_Zone)"
 ids:
   wikidata: Q3529074
   imdb: tt0734623

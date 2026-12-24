@@ -40,6 +40,21 @@ themes:
 - grief
 - love
 - robots
+trivia:
+- text: "Ray Bradbury wrote several scripts for the series. This is the only one that was made."
+  about: making
+  sources:
+  - title: "Christopher Conlon, Rod Serling Memorial Foundation (2011), via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/I_Sing_the_Body_Electric_(The_Twilight_Zone)"
+- text: "The title is a line from Walt Whitman."
+  about: making
+  sources:
+  - title: "Walt Whitman, I Sing the Body Electric, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/I_Sing_the_Body_Electric_(The_Twilight_Zone)"
+- text: "Bradbury turned the script into a short story in 1969. It was later filmed again for television as The Electric Grandmother."
+  sources:
+  - title: "I Sing the Body Electric (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/I_Sing_the_Body_Electric_(The_Twilight_Zone)"
 ids:
   wikidata: Q2269890
   imdb: tt0734576

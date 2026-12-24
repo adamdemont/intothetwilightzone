@@ -40,6 +40,21 @@ themes:
 - curses
 - fear
 - skepticism
+trivia:
+- text: "Charles Beaumont adapted his own story, printed in If in 1954."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Jungle_(The_Twilight_Zone)"
+- text: "Much of the music was borrowed from Fred Steiner's score for \"King Nine Will Not Return\"."
+  about: making
+  sources:
+  - title: "Marc Scott Zicree, The Twilight Zone Companion, via Wikipedia"
+    url: "https://en.wikipedia.org/wiki/The_Jungle_(The_Twilight_Zone)"
+- text: "The lion was called Zamba."
+  sources:
+  - title: "The Jungle (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/The_Jungle_(The_Twilight_Zone)"
 ids:
   wikidata: Q2873118
   imdb: tt0734650

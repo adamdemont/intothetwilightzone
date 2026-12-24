@@ -29,6 +29,21 @@ themes:
 - guilt
 - hit-and-run
 - machines
+trivia:
+- text: "Earl Hamner had told the story before, on the television series Justice in 1954."
+  about: making
+  sources:
+  - title: "You Drive (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/You_Drive"
+- text: "The car drives itself through the streets of Culver City, California."
+  about: making
+  sources:
+  - title: "You Drive (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/You_Drive"
+- text: "The car is a Ford Fairlane of 1956."
+  sources:
+  - title: "You Drive (Wikipedia)"
+    url: "https://en.wikipedia.org/wiki/You_Drive"
 ids:
   wikidata: Q2674854
   imdb: tt0734694
