@@ -1,18 +1,40 @@
 name: Vivi Janiss
-born: '1911'
-died: '1988'
 roles:
 - actor
-bio: >-
-  Vivi Janiss played the long-suffering wife in two original-series episodes: Flora Gibbs, whose husband is consumed
-  by a slot machine in "The Fever," and Edna Castle, the antique dealer's wife in "The Man in the Bottle." She was
-  a familiar supporting actress on 1950s and 1960s television, with appearances on Dragnet and Leave It to Beaver
-  among many others.
+born: "1911-05-29"
+died: "1988-09-07"
+born_place: "Omaha, Nebraska"
+died_place: "Los Angeles, California"
 relevance: core
+bio: >-
+  Vivi Janiss played two wives who watch a wish go wrong. She was Flora Gibbs, who wins the trip to Las
+  Vegas that ruins her husband, in "The Fever" (1960), and Edna Castle, the antique dealer's wife offered
+  four wishes, in "The Man in the Bottle" later the same year. The child of traveling performers, she was
+  born Vivian Jamison in Omaha, Nebraska, and sang in the Ziegfeld Follies on Broadway in 1934. There she
+  met the actor Bob Cummings, her first husband. In 1955 she married John Larch, an actor who also worked on
+  the series. She was a busy radio actress on Gunsmoke, Suspense and Escape, a voice of Daisy Duck for Walt
+  Disney, and Myrtle Davis in eleven episodes of Father Knows Best.
+timeline:
+- date: "1911-05-29"
+  text: "Born in Omaha, Nebraska"
+- date: "1934"
+  text: "Ziegfeld Follies, on Broadway"
+- date: "1955"
+  text: "Marries the actor John Larch"
+- date: "1960-01-29"
+  text: "\"The Fever\" airs"
+- date: "1960-10-07"
+  text: "\"The Man in the Bottle\" airs"
+- date: "1988-09-07"
+  text: "Dies in Los Angeles, aged 77"
 sources:
+- title: "Vivi Janiss - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Vivi_Janiss
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) guest stars - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_guest_stars
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

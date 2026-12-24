@@ -5,17 +5,40 @@ born: '1910-02-17'
 died: '1979-09-26'
 born_place: "Gravelly, Arkansas"
 died_place: "Woodland Hills, California"
-bio: >-
-  Arthur Hunnicutt starred as Hyder Simpson, the old mountain hunter who learns he has died when his coon dog is
-  barred from Heaven, in Earl Hamner Jr.'s "The Hunt" (1962). Specializing in folksy frontier roles, he was Oscar-nominated
-  for The Big Sky (1952) and appeared in El Dorado and Cat Ballou.
 relevance: core
 ids:
   wikidata: Q709942
   imdb: nm0402277
+bio: >-
+  Arthur Hunnicutt was Hyder Simpson, the old hunter who won't go anywhere his dog Rip isn't welcome, in
+  Earl Hamner's "The Hunt" (1962). It was a part close to home. Born in Gravelly, Arkansas, he left college
+  when his money ran out and toured with stock companies and medicine shows. In New York he worked in a
+  hotel laundry for 17 months before he reached Broadway, and touring as the lead in Tobacco Road fixed him
+  as a country man for good. He was nominated for an Academy Award for Howard Hawks's The Big Sky (1952),
+  and played Davy Crockett in The Last Command (1955) and Butch Cassidy in Cat Ballou (1965). He was also in
+  The Red Badge of Courage (1951) and El Dorado (1966), and was the original Uncle Jesse in Moonrunners
+  (1975), the film that led to The Dukes of Hazzard.
+timeline:
+- date: "1910-02-17"
+  text: "Born in Gravelly, Arkansas"
+- date: "1942"
+  text: "Wildcat, his first film"
+- date: "1952"
+  text: "The Big Sky, and an Academy Award nomination"
+- date: "1955"
+  text: "The Last Command, as Davy Crockett"
+- date: "1962-01-26"
+  text: "\"The Hunt\" airs"
+- date: "1965"
+  text: "Cat Ballou, as Butch Cassidy"
+- date: "1975"
+  text: "Moonrunners, as Uncle Jesse"
+- date: "1979-09-26"
+  text: "Dies in Woodland Hills, California"
 sources:
 - title: Arthur Hunnicutt - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_Hunnicutt
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Arthur Hunnicutt"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

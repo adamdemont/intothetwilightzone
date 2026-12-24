@@ -1,17 +1,39 @@
 name: Anton Leader
 roles:
 - director
-born: '1913'
-died: '1988'
-bio: >-
-  Anton Leader directed two original-series episodes: "Long Live Walter Jameson" (1960), about an ageless history
-  professor, and "The Midnight Sun" (1961), about a heat-stricken Earth. He began as a radio director in the 1940s,
-  then worked widely in television and directed the British science-fiction film Children of the Damned (1964).
+born: "1913-12-23"
+died: "1988-07-01"
+born_place: "Boston, Massachusetts"
+died_place: "Los Angeles, California"
 relevance: core
+bio: >-
+  Anton Leader, called Tony by his friends, directed two of the most admired episodes of the original
+  series: "Long Live Walter Jameson" (1960), Charles Beaumont's story of a history professor who remembers
+  too much, and "The Midnight Sun" (1961), Rod Serling's picture of a city baking to death. Born in Boston,
+  he made his name in New York radio in the 1940s, directing episodes of Suspense, Murder at Midnight and
+  Words at War, and moved to Los Angeles in 1948. He directed for The Ford Television Theater, The
+  Adventures of Jim Bowie, The Virginian, Ironside and Gilligan's Island. His feature films were It Happens
+  Every Thursday (1953), Children of the Damned (1964) and The Cockeyed Cowboys of Calico County (1970).
+timeline:
+- date: "1913-12-23"
+  text: "Born in Boston, Massachusetts"
+- date: "1948"
+  text: "Moves from New York radio to Los Angeles"
+- date: "1953"
+  text: "It Happens Every Thursday"
+- date: "1960-03-18"
+  text: "\"Long Live Walter Jameson\" airs"
+- date: "1961-11-17"
+  text: "\"The Midnight Sun\" airs"
+- date: "1964"
+  text: "Children of the Damned"
+- date: "1988-07-01"
+  text: "Dies in Los Angeles, aged 74"
 sources:
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

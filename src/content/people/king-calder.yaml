@@ -1,0 +1,43 @@
+name: "King Calder"
+roles:
+- actor
+born: "1898-04-21"
+died: "1964-06-28"
+born_place: "Baltimore, Maryland"
+died_place: "Los Angeles, California"
+relevance: core
+bio: >-
+  King Calder was Sid Sperry, the money man putting up the new play, in "The Trouble with Templeton" (1960),
+  and one of the townsmen in "Valley of the Shadow" (1963). The theater of the first episode was familiar
+  ground: born in Baltimore, Maryland, he had been on Broadway since The Humbug in 1929, and was in more
+  than 500 performances of My Sister Eileen. He came to television in 1949 and from 1952 to 1954 was in the
+  crime series Martin Kane, Private Eye. He appeared several times on Alfred Hitchcock Presents, and on
+  Perry Mason, The Untouchables, Rawhide and The Fugitive. His films include Time Table, On the Threshold of
+  Space and Hong Kong Confidential.
+timeline:
+- date: "1898-04-21"
+  text: "Born in Baltimore, Maryland"
+- date: "1929"
+  text: "The Humbug, on Broadway"
+- date: "1940"
+  text: "My Sister Eileen, on Broadway"
+- date: "1952"
+  text: "Martin Kane, Private Eye"
+- date: "1960-12-09"
+  text: "\"The Trouble with Templeton\" airs"
+- date: "1963-01-17"
+  text: "\"Valley of the Shadow\" airs"
+- date: "1964-06-28"
+  text: "Dies in Los Angeles"
+sources:
+- title: "King Calder - Wikipedia"
+  url: https://en.wikipedia.org/wiki/King_Calder
+  note: "Career, dates and places. Read 2026-12-24."
+- title: "The Twilight Zone (1959) episode guide, CTVA"
+  url: https://ctva.biz/US/Anthology/TwilightZone.htm
+  note: "Episode cast lists. Read 2026-12-24."
+research_confidence: medium
+depth: A
+last_verified: '2026-12-24'
+categories:
+- people/actors

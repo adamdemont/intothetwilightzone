@@ -1,19 +1,46 @@
 name: Josip Elic
-born: '1921'
-died: '2007'
 roles:
 - actor
-bio: >-
-  Josip Elic appeared in two Serling-written episodes of the original Twilight Zone, "The Obsolete Man" (1961) and
-  "One More Pallbearer" (1962). A stage-trained New York character actor, he is best known on film as Bancini, one
-  of the asylum inmates in One Flew Over the Cuckoo's Nest.
+born: "1921-03-10"
+died: "2019-10-21"
+born_place: "Butte, Montana"
 relevance: core
+bio: >-
+  Josip Elic was the Subaltern who calls Romney Wordsworth before the court in "The Obsolete Man" (1961),
+  and an electrician in the bomb shelter of "One More Pallbearer" (1962), both written by Rod Serling. Born
+  Joseph Elich Jr. to Croatian immigrants in Butte, Montana, he went to work in a copper mine at 16 and
+  served in the U.S. Navy. He moved to New York in 1945, studied acting on the G.I. Bill, and was in the
+  1954 off-Broadway production of The Threepenny Opera with Bea Arthur and John Astin. His best-known film
+  part is Bancini, one of the patients, in One Flew Over the Cuckoo's Nest (1975). He also played the
+  violinist in The Producers (1967) and Shim in Santa Claus Conquers the Martians (1964), and met fans at
+  conventions late in life.
+timeline:
+- date: "1921-03-10"
+  text: "Born in Butte, Montana"
+- date: "1945"
+  text: "Moves to New York City to become an actor"
+- date: "1954"
+  text: "The Threepenny Opera, off Broadway"
+- date: "1961-06-02"
+  text: "\"The Obsolete Man\" airs"
+- date: "1962-01-12"
+  text: "\"One More Pallbearer\" airs"
+- date: "1967"
+  text: "The Producers, as the violinist"
+- date: "1975"
+  text: "One Flew Over the Cuckoo's Nest, as Bancini"
+- date: "2019-10-21"
+  text: "Dies, aged 98"
 sources:
+- title: "Josip Elic - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Josip_Elic
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Josip Elic - Television Academy
   url: https://televisionacademy.com/bios/josip-elic
 - title: Josip Elic - IMDb
   url: https://m.imdb.com/name/nm0253574
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

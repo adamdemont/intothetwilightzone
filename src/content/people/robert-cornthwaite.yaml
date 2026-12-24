@@ -3,16 +3,43 @@ born: '1917-04-28'
 died: '2006-07-20'
 roles:
 - actor
-bio: >-
-  Robert Cornthwaite played the harried director of a TV western in Serling's comedy "Showdown with Rance
-  McGrew" (1962), and Hanford in "No Time Like the Past" (1963). He is best known as the coldly rational Dr.
-  Carrington in The Thing from Another World (1951), and appeared in War of the Worlds and Kiss Me Deadly.
-  He worked into his eighties, with later roles on Picket Fences and in Matinee.
+born_place: "Saint Helens, Oregon"
+died_place: "Woodland Hills, California"
 relevance: core
+bio: >-
+  Robert Cornthwaite directed the television western inside "Showdown with Rance McGrew" (1962), at the
+  mercy of its vain star, and played Hanford in "No Time Like the Past" (1963). Science fiction already knew
+  him well: he was Dr. Carrington, the scientist who would rather study the monster than stop it, in The
+  Thing from Another World (1951), and he was in The War of the Worlds (1953). Born in Saint Helens, Oregon,
+  he began acting at Reed College in 1937. During the Second World War he was a radio operator in the Army
+  Air Force, then a writer and broadcaster for the Allied air forces in Italy. He was mainly a stage actor,
+  translated plays from French, and had recurring parts on Get Smart and Picket Fences. His last completed
+  role in his lifetime was Carrington once more, in The Naked Monster (2005).
+timeline:
+- date: "1917-04-28"
+  text: "Born in Saint Helens, Oregon"
+- date: "1937"
+  text: "First stage part, in Twelfth Night at Reed College"
+- date: "1951"
+  text: "The Thing from Another World, as Dr. Carrington"
+- date: "1953"
+  text: "The War of the Worlds, as Dr. Pryor"
+- date: "1962-02-02"
+  text: "\"Showdown with Rance McGrew\" airs"
+- date: "1963-03-07"
+  text: "\"No Time Like the Past\" airs"
+- date: "2005"
+  text: "The Naked Monster, as Dr. Carrington again"
+- date: "2006-07-20"
+  text: "Dies in Woodland Hills, California, aged 89"
 sources:
+- title: "Robert Cornthwaite - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Robert_Cornthwaite_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Robert Cornthwaite - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Cornthwaite
 research_confidence: high
+depth: A
 last_verified: '2026-12-24'
 categories:
 - people/actors

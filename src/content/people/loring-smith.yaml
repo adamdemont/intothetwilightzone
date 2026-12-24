@@ -1,0 +1,44 @@
+name: "Loring Smith"
+roles:
+- actor
+born: "1890-11-18"
+died: "1981-07-08"
+born_place: "Stratford, Connecticut"
+died_place: "Fairfield, Connecticut"
+relevance: core
+bio: >-
+  Loring Smith specialized in blustering businessmen and politicians, and The Twilight Zone used him as
+  both. He was Honest Luther Grimbley, the politician who can't afford a car that makes him tell the truth,
+  in "The Whole Truth" (1961), and Mr. Watson, the boss, in "I Dream of Genie" (1963). Born in Stratford,
+  Connecticut, he staged shows for fellow soldiers in the First World War, toured in vaudeville with his
+  wife, the singer Natalie Sawyer, and played hundreds of parts on radio. He first reached Broadway in 1940,
+  at about fifty, and was in twelve productions there. The best remembered was The Matchmaker, in which he
+  played Horace Vandergelder. He returned to the same character opposite Mary Martin in the first London
+  production of Hello, Dolly!
+timeline:
+- date: "1890-11-18"
+  text: "Born in Stratford, Connecticut (later sources give 1895 or 1900)"
+- date: "1940"
+  text: "Broadway debut, in Glamour Preferred"
+- date: "1941"
+  text: "Shadow of the Thin Man"
+- date: "1961-01-20"
+  text: "\"The Whole Truth\" airs"
+- date: "1963-03-21"
+  text: "\"I Dream of Genie\" airs"
+- date: "1967"
+  text: "Hurry Sundown, his last part"
+- date: "1981-07-08"
+  text: "Dies in Fairfield, Connecticut"
+sources:
+- title: "Loring Smith - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Loring_Smith
+  note: "Career, dates and places. Read 2026-12-24."
+- title: "The Twilight Zone (1959) episode guide, CTVA"
+  url: https://ctva.biz/US/Anthology/TwilightZone.htm
+  note: "Episode cast lists. Read 2026-12-24."
+research_confidence: medium
+depth: A
+last_verified: '2026-12-24'
+categories:
+- people/actors
