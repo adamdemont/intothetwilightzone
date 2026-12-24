@@ -2,17 +2,41 @@ name: Jerry McNeely
 roles:
 - writer
 - producer
-born: '1928'
-died: '2014'
-bio: >-
-  Jerry McNeely wrote the teleplay of "The Self-Improvement of Salvadore Ross" (1964), adapted from Henry Slesar's
-  story about a man who learns he can trade away his traits and possessions. A Missouri-born writer who also taught
-  at the University of Wisconsin, he created the legal drama Owen Marshall, Counselor at Law and was Emmy-nominated
-  for the television film Something for Joey. He died in 2014 at 86.
+born: "1928-06-20"
+died: "2014-07-14"
+born_place: "Cape Girardeau, Missouri"
+died_place: "Tarzana, California"
 relevance: core
+bio: >-
+  Jerry McNeely wrote the script of "The Self-Improvement of Salvadore Ross" (1964), about a man who can
+  trade what he is for what others have, from the short story by Henry Slesar. Born in Cape Girardeau,
+  Missouri, he was a radio announcer at 16, and took a master's degree and a doctorate at the University of
+  Wisconsin, where he taught from 1956 to 1975. He wrote for television in his spare time. His first play,
+  "The Staring Match", was broadcast live on Studio One in 1957 and won a Writers Guild award. He wrote for
+  Dr. Kildare, The Man from U.N.C.L.E. and Marcus Welby, M.D., and created Owen Marshall, Counselor at Law
+  (1971) and Lucas Tanner (1974). In 1975 he moved to California. His television film Something for Joey
+  (1977) brought him an Emmy nomination.
+timeline:
+- date: "1928-06-20"
+  text: "Born in Cape Girardeau, Missouri"
+- date: "1956"
+  text: "Joins the faculty of the University of Wisconsin"
+- date: "1957"
+  text: "\"The Staring Match\", on Studio One; Writers Guild award"
+- date: "1964-01-17"
+  text: "\"The Self-Improvement of Salvadore Ross\" airs"
+- date: "1971"
+  text: "Owen Marshall, Counselor at Law, a series he helped to create"
+- date: "1974"
+  text: "Lucas Tanner, on television"
+- date: "1977"
+  text: "Something for Joey; Emmy nomination"
+- date: "2014-07-14"
+  text: "Dies in Tarzana, California, aged 86"
 sources:
-- title: Jerry McNeely - Wikipedia
-  url: https://en.wikipedia.org/wiki/Jerry_McNeely
+- title: TV writer, Cape Girardeau native McNeely remembered - Southeast Missourian
+  url: https://www.semissourian.com/entertainment/tv-writer-cape-girardeau-native-mcneely-remembered-2107853
+  note: Life, teaching and awards. Published 2014-08-08, read 2026-12-24.
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: Jerry McNeely - Television Academy
@@ -20,7 +44,8 @@ sources:
 - title: Jerry McNeely obituary - The Hollywood Reporter
   url: https://www.hollywoodreporter.com/news/jerry-mcneely-dead-creator-tv-719655
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/writers
 - people/producers

@@ -1,15 +1,45 @@
 name: Tom Reese
 roles:
 - actor
-bio: >-
-  Tom Reese played the desperate intruder who breaks into the sweltering apartment in "The Midnight Sun," the third-season
-  episode about an Earth falling toward the sun. A burly character actor, he appeared in the Flint spy films and
-  many westerns and crime series.
+born: "1928-08-08"
+died: "2017-12-12"
+born_place: "Chattanooga, Tennessee"
+died_place: "Studio City, California"
 relevance: core
+bio: >-
+  Tom Reese was the intruder who forces his way in for water as the Earth moves toward the sun, in Rod
+  Serling's "The Midnight Sun" (1961), with Lois Nettleton. Born Tom Allen in Chattanooga, Tennessee, he
+  served two tours in the Marine Corps, as a military policeman, and studied at the American Theatre Wing on
+  the G.I. Bill. He had an early part in John Cassavetes's first film, Shadows (1958). A big man, he was
+  often cast as a heavy: Jute in Flaming Star (1960), with Elvis Presley, Ironhead in Murderers' Row (1966)
+  and Ted Newberry in The St. Valentine's Day Massacre (1967). He was the apostle Thomas in The Greatest
+  Story Ever Told (1965), and a sheriff in Vanishing Point (1971), directed by Richard C. Sarafian of
+  "Living Doll". His last film was Dark and Stormy Night (2009).
+timeline:
+- date: "1928-08-08"
+  text: "Born in Chattanooga, Tennessee"
+- date: "1958"
+  text: "Shadows, as Tom"
+- date: "1960"
+  text: "Flaming Star, as Jute"
+- date: "1961-11-17"
+  text: "\"The Midnight Sun\" airs"
+- date: "1965"
+  text: "The Greatest Story Ever Told, as Thomas"
+- date: "1966"
+  text: "Murderers' Row, as Ironhead"
+- date: "1971"
+  text: "Vanishing Point, as a sheriff"
+- date: "2009"
+  text: "Dark and Stormy Night, as Inspector Riley"
+- date: "2017-12-12"
+  text: "Dies in Studio City, California, aged 89"
 sources:
 - title: Tom Reese - Wikipedia
-  url: https://en.wikipedia.org/wiki/Tom_Reese
+  url: https://en.wikipedia.org/wiki/Tom_Reese_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

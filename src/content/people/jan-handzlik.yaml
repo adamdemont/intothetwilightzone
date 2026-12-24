@@ -1,18 +1,35 @@
 name: Jan Handzlik
 roles:
 - actor
-born: '1945'
-bio: >-
-  Jan Handzlik played Tommy, the comic-book-reading boy who plants the idea that aliens might be living on the street
-  disguised as ordinary families, in "The Monsters Are Due on Maple Street" (1960). As a child actor he also played
-  the young Patrick Dennis in Auntie Mame (1958), a role he had first played on Broadway.
+born: "1945-09-21"
 relevance: core
+bio: >-
+  Jan Handzlik was Tommy, the boy who has read a story about invaders from space and tells his neighbors
+  what comes next, in Rod Serling's "The Monsters Are Due on Maple Street" (1960), with Claude Akins and
+  Jack Weston. He was 14. He lived as a child in Weehawken, New Jersey. In 1956 he was chosen from hundreds
+  of boys to be the young Patrick Dennis on Broadway in Auntie Mame, with Rosalind Russell, and played the
+  part again in the film of 1958. He gave up acting and became a lawyer in Los Angeles, first as a federal
+  prosecutor and then as a defense attorney, and chaired the committee of the American Bar Association on
+  white-collar crime.
+timeline:
+- date: "1945-09-21"
+  text: "Born"
+- date: "1956"
+  text: "Auntie Mame, on Broadway, as the young Patrick Dennis"
+- date: "1958"
+  text: "Auntie Mame, the film, in the same part"
+- date: "1960-03-04"
+  text: "\"The Monsters Are Due on Maple Street\" airs"
 sources:
+- title: "Jan Handzlik - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Jan_Handzlik
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Monsters Are Due on Maple Street - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Monsters_Are_Due_on_Maple_Street
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

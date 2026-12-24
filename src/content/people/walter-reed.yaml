@@ -5,22 +5,44 @@ born_place: "Bainbridge Island, Washington"
 died_place: "Santa Cruz, California"
 roles:
 - actor
-bio: >-
-  Walter Reed appeared in "Nick of Time" (1960), Richard Matheson's episode about a newlywed (William Shatner) who
-  becomes obsessed with a fortune-telling machine in a small-town diner. A dependable supporting actor, he worked
-  in John Ford westerns and dozens of 1950s films and TV series.
 relevance: core
 ids:
   wikidata: Q3565867
   imdb: nm0715748
+bio: >-
+  Walter Reed was the man of the couple who take the booth with the fortune-telling machine at the end of
+  "Nick of Time" (1960), by Richard Matheson, with William Shatner. Born Walter Reed Smith in Fort Ward,
+  Washington, on Bainbridge Island, he acted on Broadway before he came to films in 1941. He was in about
+  ninety. He was the husband in the last two Mexican Spitfire comedies, with Lupe Vélez, and Bill Corrigan
+  in Superman and the Mole-Men (1951). For Republic Pictures he was the hero of two serials, Flying Disc Man
+  from Mars and Government Agents vs. Phantom Legion. He was John Greer in the western Seven Men from Now
+  (1956). On television he was in The Lone Ranger, Perry Mason, Gunsmoke, Wagon Train and Sea Hunt. In the
+  late 1960s he became a real estate broker in Santa Cruz, California.
+timeline:
+- date: "1916-02-10"
+  text: "Born in Fort Ward, on Bainbridge Island, Washington"
+- date: "1941"
+  text: "Comes to films from the Broadway stage"
+- date: "1950"
+  text: "Flying Disc Man from Mars, a serial, as Kent Fowler"
+- date: "1951"
+  text: "Superman and the Mole-Men; Government Agents vs. Phantom Legion"
+- date: "1956"
+  text: "Seven Men from Now, as John Greer"
+- date: "1960-11-18"
+  text: "\"Nick of Time\" airs"
+- date: "2001-08-20"
+  text: "Dies in Santa Cruz, California, aged 85"
 sources:
 - title: Walter Reed (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Walter_Reed_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Walter Reed (actor)"
   url: https://www.wikidata.org/wiki/Q3565867
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

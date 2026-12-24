@@ -1,25 +1,49 @@
 name: Ralph Taeger
-born: '1936'
-died: '2015'
 born_place: "Richmond Hill, New York"
 died_place: "Placerville, California"
 roles:
 - actor
-bio: >-
-  Ralph Taeger played Walter, the confident co-worker who wins the woman the computer is meant to help James Elwood
-  court, in "From Agnes – With Love" (1964). He starred in the series Klondike, Acapulco and Hondo.
+born: "1936-07-30"
+died: "2015-03-11"
 relevance: core
 ids:
   wikidata: Q4098577
   imdb: nm0846356
+bio: >-
+  Ralph Taeger was Walter Holmes, the confident programmer who gets the girl a computer was meant to help
+  his colleague win, in "From Agnes - With Love" (1964), with Wally Cox. Born in Richmond Hill, New York, he
+  played baseball on a farm team of the Dodgers until knee injuries stopped him, and turned to modeling and
+  acting. He was the lead in three television series, none of which lasted more than a season: Klondike
+  (1960) and Acapulco (1961), both with James Coburn, and the western Hondo (1967), in the part John Wayne
+  had played in the film. His films include X-15 (1961), The Carpetbaggers (1964) and A House Is Not a Home
+  (1964). He later ran a firewood business with his family in Placerville, California.
+timeline:
+- date: "1936-07-30"
+  text: "Born in Richmond Hill, New York"
+- date: "1960"
+  text: "Klondike, on television, as Mike Halliday"
+- date: "1961"
+  text: "Acapulco, on television; X-15"
+- date: "1964"
+  text: "The Carpetbaggers, as Buzz Dalton"
+- date: "1964-02-14"
+  text: "\"From Agnes - With Love\" airs"
+- date: "1967"
+  text: "Hondo, on television, as Hondo Lane"
+- date: "1983"
+  text: "Father Murphy, his last television part"
+- date: "2015-03-11"
+  text: "Dies in Placerville, California, aged 78"
 sources:
 - title: Ralph Taeger - Wikipedia
   url: https://en.wikipedia.org/wiki/Ralph_Taeger
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Ralph Taeger"
   url: https://www.wikidata.org/wiki/Q4098577
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

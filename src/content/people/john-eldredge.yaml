@@ -3,15 +3,43 @@ born: '1904-08-30'
 died: '1961-09-23'
 roles:
 - actor
-bio: >-
-  John Eldredge appeared in "Back There," the second-season episode in which Russell Johnson's club member slips
-  back to the night of Lincoln's assassination. A suave supporting actor in Warner Bros. films of the 1930s, he
-  later played Harry Archer, the father, on the TV sitcom Meet Corliss Archer.
+born_place: "San Francisco, California"
+died_place: "Laguna Beach, California"
 relevance: core
+bio: >-
+  John Eldredge was Whittaker, one of the members of the Washington club where an argument about time begins
+  and ends, in Rod Serling's "Back There" (1961), with Russell Johnson. It was one of his last parts. Born
+  in San Francisco, California, he was on Broadway in The Cherry Orchard (1928), Three-Cornered Moon (1932)
+  and The Good Fairy (1932), and then had a contract with Warner Bros. He was Horace Barry Jones in The Man
+  with Two Faces (1934), Lon Preiser in High Sierra (1941) and Paul McWilliams in Life Begins for Andy Hardy
+  (1941). In the 1950s he was in Invaders from Mars (1953) and I Married a Monster from Outer Space (1958),
+  and was Harry Archer, the father, on the television comedy Meet Corliss Archer. His brother, George
+  Eldredge, was also an actor.
+timeline:
+- date: "1904-08-30"
+  text: "Born in San Francisco, California"
+- date: "1928"
+  text: "The Cherry Orchard, on Broadway"
+- date: "1934"
+  text: "The Man with Two Faces, as Horace Barry Jones"
+- date: "1941"
+  text: "High Sierra, as Lon Preiser"
+- date: "1953"
+  text: "Invaders from Mars, as Mr. Turner"
+- date: "1954"
+  text: "Meet Corliss Archer, on television, as Harry Archer"
+- date: "1958"
+  text: "I Married a Monster from Outer Space"
+- date: "1961-01-13"
+  text: "\"Back There\" airs"
+- date: "1961-09-23"
+  text: "Dies in Laguna Beach, California, aged 57"
 sources:
 - title: John Eldredge - Wikipedia
-  url: https://en.wikipedia.org/wiki/John_Eldredge
+  url: https://en.wikipedia.org/wiki/John_Eldredge_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

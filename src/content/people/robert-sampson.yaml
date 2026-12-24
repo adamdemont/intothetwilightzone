@@ -5,17 +5,37 @@ born_place: "Los Angeles, California"
 died_place: "Santa Barbara, California"
 roles:
 - actor
-bio: >-
-  Robert Sampson played Chris Miller, the father whose daughter falls through her bedroom wall into another dimension,
-  in Richard Matheson's "Little Girl Lost" (1962). He later played Dean Halsey in Re-Animator and was a regular
-  on Bridget Loves Bernie and Falcon Crest.
 relevance: core
 ids:
   wikidata: Q3436228
   imdb: nm0760203
+bio: >-
+  Robert Sampson was Chris Miller, the father who reaches through a wall for his daughter, in Richard
+  Matheson's "Little Girl Lost" (1962). Sarah Marshall was his wife and Charles Aidman the physicist who
+  helps them. Born in Los Angeles, he began on television in Meet Corliss Archer in 1954. He was a guest on
+  The Life and Legend of Wyatt Earp, Rawhide and Alfred Hitchcock Presents, and in 1972 a regular on Bridget
+  Loves Bernie, as the priest Father Mike Fitzgerald. He was Sheriff Turk Tobias on Falcon Crest. He is
+  remembered by lovers of horror films as Dean Halsey in Re-Animator (1985), and was also in City of the
+  Living Dead, The Dark Side of the Moon and Robot Jox.
+timeline:
+- date: "1933-05-10"
+  text: "Born in Los Angeles, California"
+- date: "1954"
+  text: "Meet Corliss Archer, on television, his first screen part"
+- date: "1961"
+  text: "Rawhide; Alfred Hitchcock Presents"
+- date: "1962-03-16"
+  text: "\"Little Girl Lost\" airs"
+- date: "1972"
+  text: "Bridget Loves Bernie, as Father Mike Fitzgerald"
+- date: "1985"
+  text: "Re-Animator, as Dean Halsey"
+- date: "2020-01-18"
+  text: "Dies in Santa Barbara, California, aged 86"
 sources:
 - title: Robert Sampson (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Sampson_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Little Girl Lost (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Little_Girl_Lost_(The_Twilight_Zone)
 - title: "Wikidata: Robert Sampson (actor)"
@@ -23,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
