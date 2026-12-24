@@ -51,6 +51,10 @@ for (const [key, d] of records) {
   if (col !== 'connections' && col !== 'series' && !(d.sources?.length) && !d.duplicate_of) {
     findings.push(`${key}: no sources`);
   }
+  // Plan P1: every licensed game says whether it can be played today, and when that was checked.
+  if (col === 'works' && d.kind === 'game' && !d.duplicate_of && d.details?.licensed && !d.availability) findings.push(`${key}: a licensed game needs an availability`);
+  if (d.availability && !d.availability_checked) findings.push(`${key}: availability needs availability_checked, the day it was looked up`);
+  if (col === 'works' && d.kind === 'game' && !d.duplicate_of && (d.sources?.length ?? 0) < 2 && !d.single_source) findings.push(`${key}: a game with one source needs a second, or single_source saying why not`);
   const split = ['people', 'characters'].includes(col) && `${d.bio ?? ''} ${d.description ?? ''}`.match(/\S*[A-Za-z]- (?!and\b|or\b|to\b)[A-Za-z]\S*/);
   if (split) findings.push(`${key}: word split after its hyphen: "${split[0]}"`);
   if (col === 'episodes') for (const n of Object.keys(d.cast_roles ?? {})) if (!d.cast?.includes(n)) findings.push(`${key}: cast_roles names ${n}, who is not in the cast`);

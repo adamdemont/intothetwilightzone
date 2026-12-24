@@ -3,6 +3,22 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Can I play it today?
+
+Visitors can now:
+- See, on every licensed Twilight Zone game, whether it can be played today: on sale, at a venue, second-hand only, no longer
+  sold, not found on sale or never released, with the day we checked and a link to the official page where there is one. The
+  Status column on the Play page shows the same words and can be filtered.
+- Follow the names in a game's credits to their people pages.
+- Learn that "Dreams for Sale", from the 1985 series, inspired the game Asemblance, by its developers' own account.
+- Read a second source for six more games, or a plain note saying why a game still rests on one.
+- Find the CBS/Fox tapes of 1990 dated and listed with their episodes on the original series page, and a page for the
+  Tower of Terror feature film Disney has in development.
+
+Known not to work yet:
+- 17 games still rest on one source; each says so.
+- We could not confirm whether any shop still sells the 2014 PC game, or which casinos still run the slot machine.
+
 ## 2026-12-24 — 45 more people of the original series
 
 Visitors can now:

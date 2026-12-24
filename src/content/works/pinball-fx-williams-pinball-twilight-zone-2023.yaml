@@ -8,10 +8,13 @@ description: >-
   Zen Studios' remastered digital version of the 1993 Twilight Zone machine, sold as paid DLC for Pinball FX from
   13 April 2023. It can be played as a faithful recreation or with optional extra animations added by Zen.
 details:
-  platforms: PC (Steam/Epic), PS4, PS5, Xbox One/Series; trial edition available
+  platforms: PC (Steam/Epic), PS4, PS5, Xbox One/Series, Nintendo Switch; trial edition available
   licensed: true
   release: '2023-04-13'
 sources:
+- title: 'Zen Studios: Twilight Zone'
+  url: https://zenstudios.com/games/twilight-zone
+  note: 'Lists the stores that sell the table (read 2026-12-24).'
 - title: store.playstation.com
   url: https://store.playstation.com/en-us/product/UP4042-PPSA08755_00-PINBALLFXTWLGHTK
 - title: Wikipedia
@@ -25,7 +28,7 @@ sources:
   url: >-
     https://pushsquare.com/news/2023/04/pinball-fx-ps5-ps4-adding-two-free-tables-twilight-zone-and-crypt-of-the-necrodancer-coming
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-24'
 relevance: core
 media:
 - type: link
@@ -34,3 +37,7 @@ media:
   host: Microsoft (Xbox)
   rights: link-only
   subtype: listing
+availability: on sale
+availability_checked: '2026-12-24'
+availability_url: https://zenstudios.com/games/twilight-zone
+availability_note: 'An add-on for Pinball FX on PC (Steam and Epic), PlayStation, Xbox and Nintendo Switch. No headset needed.'
