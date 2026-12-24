@@ -7,26 +7,34 @@ What visitors gained is in [releases.md](releases.md).
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-24 | Adam accepted all six recommendations, on condition that no unnecessary expense follows. GitHub Actions is fine; he has set a budget. | Working freely; Dec 4 and Dec 11 workbook presets approved; order of work; people tiers; three forums (mockup first); outreach waits for the exit checks. |
 | 2026-12-24 | The charter, plan and log are the starting point for every new thread. | Adam ran the project-plan process; the expectations were spread over 25 decisions, 45 plans and chat. |
 | 2026-12-24 | Phases 0 to 6 count as finished except where plan.md names a gap; work resumes at hardening. | The site is live; restarting would redo approved work. |
-| 2026-12-24 | Proposed: pack the search entries instead of removing pages or paying. | 17,859 of 20,000 files used; packing saves about 7,300 with no visible change. |
+| 2026-12-24 | Bundle the search entries at build time with Pagefind's own setting; the function first planned is dropped. | 17,859 of 20,000 files used. Saves 7,114 files with identical results. A function would have used metered requests. |
 | 2026-12-24 | Backups of member data never go to GitHub's build files, as the December 11 workbook suggested. | The repository is public, so its build files can be downloaded by others; the database holds email addresses. |
-| 2026-12-24 | Proposed: no separate database backup until there are 25 members. | One member on 2026-12-15. Cloudflare can already restore the last 7 days on the free plan, 30 on Workers Paid ([limits](https://developers.cloudflare.com/d1/platform/limits/)); the workbook said 30 days for free, which is wrong. |
+| 2026-12-24 | No separate database backup until there are 25 members. | One member on 2026-12-15. Cloudflare can already restore the last 7 days on the free plan, 30 on Workers Paid ([limits](https://developers.cloudflare.com/d1/platform/limits/)); the workbook said 30 days for free, which is wrong. |
 | 2026-12-24 | The "protect main" setup check (GH-2) is on hold. | The posts job saves straight to `main` several times a day; the rule as written would block it. |
 
 ## Money
 
 | Item | Cost | Note |
 |---|---|---|
-| Hosting, database, files, "I am human" check, GitHub | $0 | Free plans. Limits that matter: 20,000 files, 500 builds a month, 100,000 function requests a day |
+| Hosting, database, files, "I am human" check, GitHub | $0 | Limits that matter: 20,000 files and 500 builds a month |
 | Domain, Bluehost plan, Microsoft 365 | Already paid by Adam | The Bluehost plan stays: it runs his other sites |
-| Added by this plan | $0 | |
+| Added by this plan | $0 | Nothing in it writes to the live database or adds a service |
+
+**What the site can cost.** Adam was billed $222 for D1, and Cloudflare bills D1 use only on its paid Workers plan, so use past
+the monthly allowance may be charged rather than stopped (inferred; his billing page would confirm it). The allowance is
+10 million function requests, 25 billion rows read and 50 million rows written a month
+([pricing](https://developers.cloudflare.com/workers/platform/pricing/)); pages, pictures and search are static and free
+without limit. On this site only accounts, votes, lists, forums and uploads use functions or D1. Each record page view makes one
+vote request, cached for signed-out readers for 60 seconds and looked up by index, so it would take on the order of
+10 million page views a month to reach the first charge ($0.30 per further million requests). No scheduled job touches D1.
 
 ## Waiting on Adam
 
 | # | Task | Blocks |
 |---|---|---|
-| 1 | Answer the questions sent 2026-12-24 ("go" accepts all) | The Proposed rows in charter.md and plan.md |
 | 2 | Setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | **Before outreach** |
 | 3 | A postal address (PO box) and phone for the DMCA agent, never his home | **Before outreach** |
 | 4 | Add `VOTE_ALERT_EMAIL` in Cloudflare (row CF-12) | Nothing; alerts go to his admin address until then |
@@ -38,5 +46,6 @@ What visitors gained is in [releases.md](releases.md).
 - DMCA agent registration (2026-11-25); shared mailboxes admin@, privacy@, help@ (2026-12-10)
 - Google, Microsoft and email sign-in; DMARC record; sitemap sent to Google and Bing (2026-11-28)
 - Ko-fi page (confirmed 2026-12-01)
-- Reviews of the December 2 and December 10 workbooks
+- Reviews of the December 2 and December 10 workbooks; the presets of the December 4 and December 11 ones (2026-12-24)
+- The six questions of 2026-12-24
 - Database migrations 0003 to 0008 pasted and confirmed (2026-12-15)

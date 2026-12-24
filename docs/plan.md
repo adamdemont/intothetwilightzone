@@ -13,11 +13,11 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 
 | Phase | Finished? | Evidence |
 |---|---|---|
-| 0 Charter | **Now** | charter.md. Rows marked Proposed wait for Adam's "go". |
+| 0 Charter | **Now** | charter.md. Accepted by Adam 2026-12-24. |
 | 1 Framework | Yes | Seven groups approved by Adam (decisions 0015, 0018), reorganized 0022. No two modules do the same job except Community and Contribute (module T4). |
 | 2 Deep design | Mostly | Every category has a plan. The five modules in "Next" had none that was current; their sheets are below. |
 | 3 Prototype | Yes | Approved previews, then the live site. |
-| 4 Foundation | Yes, with two gaps | Checks, themes, data model and accounts work. Gaps: room for files (T1) and security headers (T2). |
+| 4 Foundation | Yes, with two gaps | Checks, themes, data model and accounts work. Gap: security headers (T2). Room for files (T1) was made on 2026-12-24. |
 | 5 Build | Mostly | 7,136 records published. Thin people pages are the main gap (D1). |
 | 6 Connect and polish | Mostly | 7,981 HTML files, 0 broken internal links, 0 duplicate titles. |
 | 7 Harden | **No** | T1, T2; the account setup checks have not come back. |
@@ -26,10 +26,10 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 
 ### What the numbers say
 
-- **Files: 17,859 of the 20,000 that Cloudflare Pages allows on the free plan**
+- **Files: 17,859 of the 20,000 (10,745 since T1) that Cloudflare Pages allows on the free plan**
   ([limits](https://developers.cloudflare.com/pages/platform/limits/)). Past 20,000 the site can't deploy. A new record costs
-  2 files (its page and its search entry), or 4 with a picture, so there is room for roughly 500 to 1,000 more records.
-  43% of the files are search entries.
+  2 files (its page and its search entry), or 4 with a picture, so there was room for only about 500 to 1,000 more
+  records. 43% of the files were search entries.
 - **People: 2,727 pages.** 1,368 of the 1,838 researched records are under 80 words. Another 889 pages have no record:
   they are built from cast and crew lists and hold only name, role and credit.
 - **Three pages over the 300 KB target:** /credits/images/ (1,090 KB), /media/images/ (777 KB), /series/1959/ (346 KB).
@@ -71,11 +71,11 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | | How we source, corrections | none | Missing | Module T3 below |
 | | Room and protection | none | Gaps | Modules T1, T2 below |
 
-## Next, in this order (Proposed)
+## Next, in this order (agreed 2026-12-24)
 
 | # | Module | Why now | Size |
 |---|---|---|---|
-| 1 | **T1 Room to grow** | At 20,000 files the site stops publishing, so no other work can ship. | 1 pull request |
+| 1 | **T1 Room to grow** | Built 2026-12-24 | Done |
 | 2 | **T2 Security headers** | The site has sign-in, and its code sets neither HSTS nor a content security policy. | 2 pull requests |
 | 3 | **T3 How we source, and corrections** | The page a rights holder would read first. | 1 pull request |
 | 4 | **T4 One Community page** | Approved 2026-12-10; ten empty forums look abandoned. | 1 pull request |
@@ -109,31 +109,22 @@ and licensing specialist (link-only media, Commons licenses); plain-language edi
 
 **Shared by all of them.** Roles: visitor (reads everything), member (own lists, votes, posts), moderator and editor (Adam).
 Every page keeps the site's checks: axe, 320 px, contrast, no layout shift over 0.1, one h1. Dates are stored in UTC.
-Every step lands with the full check suite passing and an entry in releases.md. None of the six adds a cost.
+Every step lands with the full check suite passing and an entry in releases.md. **None of the six adds a cost:** they are static pages, build steps
+and checks. None writes to the live database, and any later step that would stops for Adam's yes.
 
-### T1 Room to grow (Trust and members)
+### T1 Room to grow (Trust and members): built 2026-12-24
 
 - **Job:** keep the site able to publish as records are added.
-- **Team:** *static-site build engineer* (deploy limits, content-addressed files) found that search entries, not pages, are the
-  cheapest thing to shrink. *Search engineer* (Pagefind's index, fragments and filters) insisted that search results stay
-  identical. *Cloudflare cost analyst* checked that every option stays on the free plan. *Reliability engineer* asked for a
-  failing check before the wall is reached, not at it.
-- **Features, first version:** (a) `check:site` prints the file count, warns at 18,000 and fails at 19,500. (b) After the build,
-  the 7,589 search-entry files are packed into about 254 shard files, and a small Pages Function at `/pagefind/fragment/*`
-  returns the one asked for. **Later:** nothing. **Out:** a paid plan; deleting pages; moving pictures to another host.
-- **Measured:** grouping entries by the first two characters of their name gives 254 shards, the largest 96 KB, 5.6 MB in
-  all. Files would fall from 17,859 to about 10,500: room for about 2,300 to 4,700 more records.
-- **Records:** none. **Forms:** none. **Views:** search looks and works as today.
-- **Connections:** the function reads the site's own static files, so there is no new service, account or secret.
-- **Sources and limits:** functions share the free Workers allowance of 100,000 requests a day and 10 ms of processing each
-  ([limits](https://developers.cloudflare.com/workers/platform/limits/)); any other Workers on the same Cloudflare
-  account share it. Search opens an entry for each result shown; each answer is cached for a year, since names change with content.
-- **States:** shard missing: 404, and search says the result couldn't load. Allowance used up: search results fail until
-  midnight UTC while pages keep working. If the function can't stay under 8 ms in testing, the fallback is to stop
-  indexing the 889 credit-only pages separately (889 files saved) and link them from the People table's own search.
-- **Access:** public, read only. The function accepts only names shaped like `en_<hex>.pf_fragment`.
-- **Tests:** 1. Search "Burgess Meredith" on a phone: the same first ten results as before. 2. Open 20 random entries:
-  bytes identical to the unpacked files. 3. Ask for `../../x`: refused.
+- **Team:** *static-site build engineer* (deploy limits) found that search entries, not pages, are the cheapest thing to
+  shrink. *Search engineer* insisted that results stay identical. *Cloudflare cost analyst* rejected the first design, a
+  function that served packed entries: each search would have used the account's metered requests. *Reliability
+  engineer* asked for a check that fails before the wall is reached.
+- **What it does:** Pagefind's own `--max-fragments 500` bundles 7,589 search-entry files into 475. Files fall from 17,859 to
+  10,745, room for about 2,300 to 4,600 more records. `check:site` counts files, warns at 18,000 and fails at 19,500.
+- **Cost:** $0. Static files only: no function, database or new service.
+- **Checked:** 20 searches, old index against new: same number of results, and the first 20 of each identical in order, address
+  and excerpt. The search page works at 390 and 1440 px. Trade-off: those 20 searches fetched 456 KB of entries instead
+  of 117 KB, about 17 KB more a search.
 
 ### T2 Security headers (Trust and members)
 
@@ -195,7 +186,7 @@ Every step lands with the full check suite passing and an entry in releases.md. 
   credits researcher*: check the role against the episode before the biography. *Obituary writer*: dates from two places
   where they disagree. *Descendant of a bit player*: a short true page is welcome, a wrong one hurts. *Living-persons policy
   editor*: career facts only.
-- **What "finished" means (Proposed):**
+- **What "finished" means (agreed 2026-12-24):**
 
 | Tier | Who | A finished page has |
 |---|---|---|
@@ -246,7 +237,7 @@ Every step lands with the full check suite passing and an entry in releases.md. 
 
 The site is ready to show to the Rod Serling Memorial Foundation and, later, CBS/Paramount when:
 
-- [ ] File count under 15,000 and guarded by a check (T1).
+- [x] File count under 15,000 and guarded by a check (T1).
 - [ ] Both headers live, sign-in and players tested under them (T2).
 - [ ] How we source and Corrections are public (T3).
 - [ ] Every tier A person is finished (D1).
