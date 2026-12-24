@@ -5,17 +5,35 @@ born: '1915-09-05'
 died: '1977-12-31'
 born_place: "Worcester, Massachusetts"
 died_place: "Los Angeles, California"
-bio: >-
-  Nora Marlowe played Margaret Phillips, the housekeeper of an elderly invalid who receives mysterious phone calls
-  in "Night Call" (1964), Richard Matheson's script directed by Jacques Tourneur. A radio and character actress,
-  she later played Flossie Brimmer on The Waltons, Earl Hamner Jr.'s series.
 relevance: core
 ids:
   wikidata: Q7050123
   imdb: nm0549313
+bio: >-
+  Nora Marlowe was Margaret Phillips, housekeeper to an elderly woman who gets mysterious telephone calls,
+  in Richard Matheson's "Night Call" (1964), and a maid in "Back There" (1961), about a man who tries to
+  prevent Lincoln's assassination. Born in Worcester, Massachusetts, she began in radio in Boston. She was
+  the housekeeper Anna in North by Northwest (1959), though her name isn't in the credits, and later films
+  include The Thomas Crown Affair (1968) and Westworld (1973). On television she was Martha Commager on Law
+  of the Plainsman and the boardinghouse keeper Flossie Brimmer in 27 episodes of The Waltons (1973 to
+  1977), the series created by another Twilight Zone name, Earl Hamner Jr.
+timeline:
+- date: "1915-09-05"
+  text: "Born in Worcester, Massachusetts"
+- date: "1959"
+  text: "North by Northwest"
+- date: "1961-01-13"
+  text: "\"Back There\" airs"
+- date: "1964-02-07"
+  text: "\"Night Call\" airs"
+- date: "1973"
+  text: "The Waltons, as Flossie Brimmer (to 1977)"
+- date: "1977-12-31"
+  text: "Dies in Los Angeles"
 sources:
 - title: Nora Marlowe - Wikipedia
   url: https://en.wikipedia.org/wiki/Nora_Marlowe
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Nora Marlowe"
@@ -23,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1915-08-13 to 1915-09-05: Wikidata and the Wikipedia article (revision 1380362094) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

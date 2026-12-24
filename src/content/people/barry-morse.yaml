@@ -1,27 +1,46 @@
 name: Barry Morse
 born: '1918-06-10'
 died: '2008-02-02'
-born_place: "Shoreditch, United Kingdom"
 died_place: "London, United Kingdom"
 roles:
 - actor
-bio: >-
-  Barry Morse starred in "A Piano in the House" as Fitzgerald Fortune, a cruel theater critic who buys a player
-  piano that makes listeners reveal their true selves, and nearly three decades later returned for "Dream Me a Life"
-  in the 1985 revival's final season. He is best known as Lieutenant Philip Gerard, the relentless pursuer of Richard
-  Kimble on The Fugitive, and as Professor Victor Bergman on Space: 1999.
+born_place: "London, England"
 relevance: core
 ids:
   wikidata: Q809082
   imdb: nm0607579
+bio: >-
+  Barry Morse belongs to two Twilight Zones. In "A Piano in the House" (1962) he was Fitzgerald Fortune, a
+  cruel theater critic whose new player piano makes people reveal their true selves. In the 1985 series he
+  was Frank, a widower in a retirement home drawn into a woman's dream, in "Dream Me a Life" (1988). Born in
+  London, he won a scholarship to the Royal Academy of Dramatic Art at 15 while working as an errand boy. He
+  led the Shaw Festival in Canada in its 1966 season. He is best known as Lieutenant Gerard, who hunts
+  Richard Kimble in The Fugitive (1963 to 1967), and as Victor Bergman in Space: 1999 (1975 to 1976).
+timeline:
+- date: "1918-06-10"
+  text: "Born in London, England"
+- date: "1962-02-16"
+  text: "\"A Piano in the House\" airs"
+- date: "1963"
+  text: "The Fugitive, as Lieutenant Gerard (to 1967)"
+- date: "1966"
+  text: "Artistic director of the Shaw Festival"
+- date: "1975"
+  text: "Space: 1999, as Victor Bergman"
+- date: "1988-10-22"
+  text: "\"Dream Me a Life\" airs"
+- date: "2008-02-02"
+  text: "Dies in London, England"
 sources:
 - title: Barry Morse - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Morse
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Barry Morse"
   url: https://www.wikidata.org/wiki/Q809082
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

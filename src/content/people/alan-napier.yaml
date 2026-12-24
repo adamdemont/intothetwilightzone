@@ -5,23 +5,45 @@ born_place: "Kings Norton, United Kingdom"
 died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  Alan Napier played the captain of the aging ocean liner in "Passage on the Lady Anne," and later appeared in "Fright
-  Night," a third-season Night Gallery segment. The tall English character actor worked in Hollywood for decades,
-  in films such as Cat People and Julius Caesar, but is best remembered as Alfred Pennyworth, Bruce Wayne's butler,
-  on the 1960s Batman series.
 relevance: core
 ids:
   wikidata: Q373306
   imdb: nm0621002
+bio: >-
+  Alan Napier was Captain Protheroe, master of an old liner on its last crossing with two passengers too
+  young to be aboard, in "Passage on the Lady Anne" (1963). He later appeared in "Fright Night" (1972), a
+  Night Gallery segment. Born near Birmingham, England, he graduated from the Royal Academy of Dramatic Art
+  in 1925, acted with John Gielgud and Robert Morley in the Oxford Players and spent ten years in the West
+  End before moving to the United States. Tall and dignified, he was in Cat People (1942), The Uninvited
+  (1944), Orson Welles's Macbeth (1948), Julius Caesar (1953), as Cicero, and Marnie (1964). He is best
+  remembered as Alfred, the butler, in Batman (1966 to 1968).
+timeline:
+- date: "1903-01-07"
+  text: "Born in Kings Norton, England"
+- date: "1925"
+  text: "Graduates from the Royal Academy of Dramatic Art"
+- date: "1942"
+  text: "Cat People"
+- date: "1953"
+  text: "Julius Caesar, as Cicero"
+- date: "1963-05-09"
+  text: "\"Passage on the Lady Anne\" airs"
+- date: "1966"
+  text: "Batman, as Alfred (to 1968)"
+- date: "1972-12-10"
+  text: "Night Gallery: \"Fright Night\" airs"
+- date: "1988-08-08"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Alan Napier - Wikipedia
   url: https://en.wikipedia.org/wiki/Alan_Napier
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Alan Napier"
   url: https://www.wikidata.org/wiki/Q373306
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

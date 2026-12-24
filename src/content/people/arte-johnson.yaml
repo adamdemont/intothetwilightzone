@@ -2,22 +2,41 @@ name: Arte Johnson
 roles:
 - actor
 - voice actor
+died_place: "Los Angeles, California"
 born: '1929-01-20'
 died: '2019-07-03'
 born_place: "Benton Harbor, Michigan"
-died_place: "Cedars-Sinai Medical Center, California"
-bio: >-
-  Arte Johnson appeared in "The Whole Truth" (1961), Rod Serling's comedy about a used-car dealer stuck with a car
-  that forces its owner to tell the truth, and starred in "The Flip-Side of Satan" (1971), a Night Gallery segment
-  about a cynical disc jockey trapped in a radio station. He became famous on Rowan & Martin's Laugh-In as the German
-  soldier Wolfgang ("Verrry interesting") and the lecherous old man Tyrone, winning an Emmy in 1969.
 relevance: core
 ids:
   wikidata: Q2864827
   imdb: nm0424527
+bio: >-
+  Arte Johnson was Irv, the salesman who works for a used-car dealer suddenly unable to lie, in Rod
+  Serling's comedy "The Whole Truth" (1961). Ten years later he had the screen nearly to himself in Night
+  Gallery's "The Flip-Side of Satan" (1971), as a disc jockey trapped at a radio station. Born in Benton
+  Harbor, Michigan, he took a degree in radio journalism at the University of Illinois in 1949 and started
+  in New York revues and nightclubs. He became famous on Rowan & Martin's Laugh-In as the German soldier
+  Wolfgang and the old man Tyrone, and won an Emmy for it. He was Renfield in Love at First Bite (1979) and
+  voiced many cartoons, ending with Justice League Unlimited in 2005.
+timeline:
+- date: "1929-01-20"
+  text: "Born in Benton Harbor, Michigan"
+- date: "1949"
+  text: "Graduates from the University of Illinois"
+- date: "1961-01-20"
+  text: "\"The Whole Truth\" airs"
+- date: "1968"
+  text: "Rowan & Martin's Laugh-In"
+- date: "1971-09-29"
+  text: "Night Gallery: \"The Flip-Side of Satan\" airs"
+- date: "1979"
+  text: "Love at First Bite, as Renfield"
+- date: "2019-07-03"
+  text: "Dies in Los Angeles"
 sources:
 - title: Arte Johnson - Wikipedia
   url: https://en.wikipedia.org/wiki/Arte_Johnson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Arte Johnson"
@@ -25,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -1,18 +1,46 @@
 name: Alan Crosland Jr.
-born: '1918'
-died: '2001'
 roles:
 - director
-bio: >-
-  Alan Crosland Jr. directed four episodes of the original series' later seasons: "The Old Man in the Cave," "The
-  7th Is Made Up of Phantoms," "Ring-a-Ding Girl" and "The Parallel," and also an episode of The Sixth Sense. The
-  son of Alan Crosland, director of The Jazz Singer, he began as a film editor at Warner Bros. before becoming a
-  prolific television director on series such as Perry Mason, The Outer Limits, Wonder Woman and The Bionic Woman.
+born: "1918"
+died: "2001-12-18"
+born_place: "Philadelphia, Pennsylvania"
+died_place: "Palm Desert, California"
 relevance: core
+bio: >-
+  Alan Crosland Jr. directed four episodes of the original series, all in 1963: "The Parallel", about an
+  astronaut who comes home to a world slightly out of step; "The Old Man in the Cave", about survivors of a
+  nuclear war who depend on an unseen adviser; "The 7th Is Made Up of Phantoms"; and "Ring-a-Ding Girl".
+  Born in Philadelphia, he was the son of Alan Crosland, the director of The Jazz Singer (1927). He began as
+  a film editor in the 1940s, cutting Adventures of Don Juan (1949), The Breaking Point (1950) and Young Man
+  with a Horn (1950), and was editing supervisor on Marty (1955) and Sweet Smell of Success (1957). He then
+  directed for television until the mid-1980s, and made the two-part pilot of The Bionic Woman (1976).
+timeline:
+- date: "1918"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1944"
+  text: "First credits as a film editor"
+- date: "1955"
+  text: "Marty, as editing supervisor"
+- date: "1963-03-14"
+  text: "\"The Parallel\" airs"
+- date: "1963-11-08"
+  text: "\"The Old Man in the Cave\" airs"
+- date: "1963-12-06"
+  text: "\"The 7th Is Made Up of Phantoms\" airs"
+- date: "1963-12-27"
+  text: "\"Ring-a-Ding Girl\" airs"
+- date: "1976"
+  text: "Directs the pilot of The Bionic Woman"
+- date: "2001-12-18"
+  text: "Dies in Palm Desert, California"
 sources:
+- title: "Alan Crosland Jr. - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Alan_Crosland_Jr.
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

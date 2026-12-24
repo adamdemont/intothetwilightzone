@@ -3,14 +3,37 @@ born: '1924-03-20'
 died: '1998-02-23'
 roles:
 - actor
-bio: >-
-  Philip Abbott played Chris Bayles, the father whose son talks with his dead grandmother on a toy telephone, in
-  "Long Distance Call" (1961). He is best known as Assistant Director Arthur Ward on The F.B.I.
+born_place: "Lincoln, Nebraska"
+died_place: "Tarzana, California"
 relevance: core
+bio: >-
+  Philip Abbott was Chris Bayles, the father who has to talk his son back from a dead grandmother on a toy
+  telephone, in "Long Distance Call" (1961), and General Eaton in "The Parallel" (1963), about an astronaut
+  who comes home to a slightly different world. Born Philip Abbott Alexander in Lincoln, Nebraska, he served
+  in the Army in the Second World War, attended Fordham University and studied at the Pasadena Playhouse.
+  His films include The Bachelor Party (1957), The Invisible Boy (1957) and Sweet Bird of Youth (1962). For
+  nine seasons, from 1965 to 1974, he was Assistant Director Arthur Ward on The F.B.I.
+timeline:
+- date: "1924-03-20"
+  text: "Born in Lincoln, Nebraska"
+- date: "1957"
+  text: "The Bachelor Party"
+- date: "1961-03-31"
+  text: "\"Long Distance Call\" airs"
+- date: "1962"
+  text: "Sweet Bird of Youth"
+- date: "1963-03-14"
+  text: "\"The Parallel\" airs"
+- date: "1965"
+  text: "The F.B.I., as Arthur Ward (to 1974)"
+- date: "1998-02-23"
+  text: "Dies in Tarzana, California"
 sources:
 - title: Philip Abbott - Wikipedia
   url: https://en.wikipedia.org/wiki/Philip_Abbott
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

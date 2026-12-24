@@ -3,15 +3,34 @@ born: '1916-07-30'
 died: '2007-11-19'
 roles:
 - actor
-bio: >-
-  Dick Wilson appeared in "Ninety Years Without Slumbering" (1963), the fifth-season episode about an old man who
-  believes he will die when his grandfather clock stops. A character actor who often played drunks, he is best known
-  as Mr. Whipple, who begged shoppers not to squeeze the Charmin in hundreds of TV ads.
+born_place: "Preston, England"
+died_place: "Woodland Hills, California"
 relevance: core
+bio: >-
+  Dick Wilson was in two original-series episodes: "Escape Clause" (1959), as an insurance adjuster dealing
+  with a man who can't be hurt, and "Ninety Years Without Slumbering" (1963), as one of the men who come to
+  move an old man's clock. Born in Preston, England, and raised in Hamilton, Ontario, he was on local radio
+  at 15 and flying at 16. He graduated from the Ontario College of Art, was a comic acrobatic dancer in
+  vaudeville for about 20 years and flew bombers in the Second World War. He played drunks on Bewitched and
+  Captain Gruber on Hogan's Heroes, but he is remembered as Mr. Whipple, the grocer who begged shoppers not
+  to squeeze the Charmin in some 500 commercials.
+timeline:
+- date: "1916-07-30"
+  text: "Born in Preston, England"
+- date: "1959-11-06"
+  text: "\"Escape Clause\" airs"
+- date: "1963-12-20"
+  text: "\"Ninety Years Without Slumbering\" airs"
+- date: "1965"
+  text: "Begins as Mr. Whipple in the Charmin commercials (to 1989, then 1999 to 2000)"
+- date: "2007"
+  text: "Dies in Woodland Hills, California"
 sources:
 - title: Dick Wilson (actor) - Wikipedia
-  url: https://en.wikipedia.org/wiki/Dick_Wilson_(actor)
+  url: https://en.wikipedia.org/wiki/Dick_Wilson
+  note: "Career, dates and places. Read 2026-12-24."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

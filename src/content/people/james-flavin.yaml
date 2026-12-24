@@ -1,17 +1,44 @@
 name: James Flavin
 roles:
 - actor
+born_place: "Portland, Maine"
+died_place: "Los Angeles, California"
 born: '1906-05-14'
 died: '1976-04-23'
-bio: >-
-  James Flavin played Baron, the club owner who turns away Jack Klugman's alcoholic trumpeter, in "A Passage for
-  Trumpet" (1960). A burly character actor with hundreds of credits, usually as policemen, he was the second mate
-  Briggs in King Kong (1933).
 relevance: core
+bio: >-
+  James Flavin was the driver of the truck that Joey Crown steps in front of in "A Passage for Trumpet"
+  (1960), and a policeman of 1962 who meets Buster Keaton's time traveler in "Once Upon a Time" (1961).
+  Policemen were his specialty. Born in Portland, Maine, he attended West Point, started in summer stock and
+  reached Los Angeles around 1932, where he had the lead in the serial The Airmail Mystery. Nearly 400 film
+  parts followed, most of them small, among them the second mate Briggs in King Kong (1933) and the
+  detective Clarence Duntz in In Cold Blood (1967). He was Robert Howard on television's The Roaring 20s,
+  and he didn't reach Broadway until 1969, in The Front Page.
+timeline:
+- date: "1906-05-14"
+  text: "Born in Portland, Maine"
+- date: "1932"
+  text: "The Airmail Mystery, his first film"
+- date: "1933"
+  text: "King Kong, as Second Mate Briggs"
+- date: "1960-05-20"
+  text: "\"A Passage for Trumpet\" airs"
+- date: "1961-12-15"
+  text: "\"Once Upon a Time\" airs"
+- date: "1967"
+  text: "In Cold Blood"
+- date: "1969"
+  text: "The Front Page on Broadway"
+- date: "1976-04-23"
+  text: "Dies in Los Angeles"
 sources:
+- title: "James Flavin - Wikipedia"
+  url: https://en.wikipedia.org/wiki/James_Flavin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -6,11 +6,12 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 bio: >-
-  George Macready played William Hendricks, the wealthy, bedridden uncle murdered by his greedy nephew (Roddy McDowall),
-  in "The Cemetery," the opening segment of the 1969 Night Gallery pilot film. His scarred face and silky voice
-  made him a classic screen villain in Gilda, The Big Clock and Kubrick's Paths of Glory. On television he played
-  the patriarch Martin Peyton on Peyton Place.
-relevance: related
+  George Macready was Dr. Bixler, who sends an astronaut on a forty-year journey, in "The Long Morrow"
+  (1964), and later played William Hendricks, the wealthy, bedridden uncle murdered by his greedy nephew
+  (Roddy McDowall), in "The Cemetery," the opening segment of the 1969 Night Gallery pilot film. His scarred
+  face and silky voice made him a classic screen villain in Gilda, The Big Clock and Kubrick's Paths of
+  Glory. On television he played the patriarch Martin Peyton on Peyton Place.
+relevance: core
 ids:
   wikidata: Q355781
   imdb: nm0534317
@@ -24,6 +25,6 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+last_verified: '2026-12-24'
 categories:
 - people/actors

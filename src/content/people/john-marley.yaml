@@ -5,17 +5,38 @@ born: '1907-10-17'
 died: '1984-05-22'
 born_place: "New York City, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  John Marley played Mr. Cox, the stern superintendent of a retirement home, in George Clayton Johnson's "Kick the
-  Can" (1962). He was Oscar-nominated for Love Story, won the Venice best-actor award for John Cassavetes's Faces,
-  and played the producer Jack Woltz who wakes beside a horse's head in The Godfather.
 relevance: core
 ids:
   wikidata: Q946196
   imdb: nm0549134
+bio: >-
+  John Marley was Mr. Cox, the stern superintendent of a rest home where the residents dream of being young,
+  in George Clayton Johnson's "Kick the Can" (1962), and Jason, one of the hungry survivors of a nuclear
+  war, in "The Old Man in the Cave" (1963). Born Mortimer Marlieb in Harlem, he left City College of New
+  York for acting and was on Broadway from 1942. He won the best actor prize at the Venice Film Festival for
+  John Cassavetes's Faces (1968) and was nominated for an Academy Award for Love Story (1970), as Ali
+  MacGraw's father. In The Godfather (1972) he was Jack Woltz, the producer who wakes beside a horse's head.
+timeline:
+- date: "1907-10-17"
+  text: "Born in New York City"
+- date: "1942"
+  text: "Johnny Doodle on Broadway"
+- date: "1962-02-09"
+  text: "\"Kick the Can\" airs"
+- date: "1963-11-08"
+  text: "\"The Old Man in the Cave\" airs"
+- date: "1968"
+  text: "Best actor at Venice for Faces"
+- date: "1970"
+  text: "Love Story; an Academy Award nomination follows"
+- date: "1972"
+  text: "The Godfather, as Jack Woltz"
+- date: "1984-05-22"
+  text: "Dies in Los Angeles"
 sources:
 - title: John Marley - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Marley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: John Marley"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

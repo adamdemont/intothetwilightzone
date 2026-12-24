@@ -1,22 +1,41 @@
 name: Barbara Nichols
 roles:
 - actor
+died_place: "Los Angeles, California"
 born: '1928-12-10'
 died: '1976-10-05'
 born_place: "Mineola, New York"
-died_place: "Hollywood, California"
-bio: >-
-  Barbara Nichols starred in "Twenty-Two" (1961) as Liz Powell, the hospitalized dancer who keeps dreaming of a
-  nurse inviting her down to the morgue, "Room for one more, honey." The episode, adapted by Serling from a story
-  in Bennett Cerf's collection, was one of the season's videotaped shows. A former model and burlesque dancer, she
-  specialised in brassy blonde roles in films such as Sweet Smell of Success, Pal Joey and The Pajama Game.
 relevance: core
 ids:
   wikidata: Q467735
   imdb: nm0629539
+bio: >-
+  Barbara Nichols was Liz Powell, the dancer in a hospital bed who keeps dreaming of a nurse at the morgue
+  door saying "Room for one more, honey", in "Twenty-Two" (1961). Rod Serling adapted the story from one in
+  a Bennett Cerf collection, and the episode was one of six shot on videotape. Born Barbara Nickerauer in
+  Mineola, New York, and raised in Queens, she was in Pal Joey on Broadway (1952) and in the 1957 film.
+  Hollywood liked her as a brassy blonde with a sad side, never better than as Rita, the cigarette girl, in
+  Sweet Smell of Success (1957). She was also in The Pajama Game (1957), Where the Boys Are (1960) and, on
+  television, The Untouchables and Batman.
+timeline:
+- date: "1928-12-10"
+  text: "Born in Mineola, New York"
+- date: "1952"
+  text: "Pal Joey on Broadway"
+- date: "1957"
+  text: "Sweet Smell of Success, The Pajama Game and Pal Joey"
+- date: "1960"
+  text: "Where the Boys Are"
+- date: "1961-02-10"
+  text: "\"Twenty-Two\" airs"
+- date: "1966"
+  text: "Batman, as Maid Marilyn"
+- date: "1976-10-05"
+  text: "Dies in Los Angeles"
 sources:
 - title: Barbara Nichols - Wikipedia
   url: https://en.wikipedia.org/wiki/Barbara_Nichols
+  note: "Career, dates and places. Read 2026-12-24."
 - title: Twenty Two (The Twilight Zone) - Wikipedia
   url: https://en.wikipedia.org/wiki/Twenty_Two_(The_Twilight_Zone)
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
@@ -26,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1928-12-30 to 1928-12-10: Wikidata and the Wikipedia article (revision 1383886011) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

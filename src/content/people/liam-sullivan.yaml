@@ -5,17 +5,36 @@ born: '1923-05-18'
 died: '1998-04-19'
 born_place: "Jacksonville, Illinois"
 died_place: "Los Angeles, California"
-bio: >-
-  Liam Sullivan appeared in "The Changing of the Guard" (1962), the third-season finale in which Donald Pleasence's
-  retiring prep-school teacher is visited by the ghosts of former students. He played Parmen, the cruel telekinetic,
-  in Star Trek's "Plato's Stepchildren" and made many guest appearances on 1960s television.
 relevance: core
 ids:
   wikidata: Q6539810
   imdb: nm0838217
+bio: >-
+  Liam Sullivan was Jamie Tennyson, the club bore who bets that he can stay silent for a year, in "The
+  Silence" (1961), a rare Twilight Zone story with nothing supernatural in it. He returned as the headmaster
+  who has to retire Donald Pleasence's teacher in "The Changing of the Guard" (1962). Born William Edward
+  Sullivan in Jacksonville, Illinois, he studied at Illinois College and Harvard and made his Broadway debut
+  in The Constant Nymph (1951). He was Major Mapoy in all 26 episodes of The Monroes (1966 to 1967) and
+  Parmen, the cruel ruler who moves people with his mind, in Star Trek's "Plato's Stepchildren" (1968).
+timeline:
+- date: "1923-05-18"
+  text: "Born in Jacksonville, Illinois"
+- date: "1951"
+  text: "Broadway debut in The Constant Nymph"
+- date: "1961-04-28"
+  text: "\"The Silence\" airs"
+- date: "1962-06-01"
+  text: "\"The Changing of the Guard\" airs"
+- date: "1966"
+  text: "The Monroes, as Major Mapoy (to 1967)"
+- date: "1968"
+  text: "Star Trek: \"Plato's Stepchildren\", as Parmen"
+- date: "1998-04-19"
+  text: "Dies in Los Angeles"
 sources:
 - title: Liam Sullivan - Wikipedia
   url: https://en.wikipedia.org/wiki/Liam_Sullivan
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Liam Sullivan"
@@ -23,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1959-series
 categories:

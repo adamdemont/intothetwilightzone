@@ -6,17 +6,36 @@ born: '1914-04-20'
 died: '1999-01-12'
 born_place: "Chattanooga, Tennessee"
 died_place: "Los Angeles, California"
-bio: >-
-  Betty Lou Gerson appeared in "Ring-a-Ding Girl" (1963), the fifth-season story of a film star who returns to her
-  hometown on the day of a disaster. A radio actress, she is best remembered as the voice of Cruella de Vil in Disney's
-  One Hundred and One Dalmatians and the narrator of Cinderella.
 relevance: core
 ids:
   wikidata: Q1998128
   imdb: nm0314867
+bio: >-
+  Betty Lou Gerson was Cici in "Ring-a-Ding Girl" (1963), about an actress called home by a ring on the day
+  of a disaster. Her voice was more famous than her face. Born in Chattanooga, Tennessee, she was a leading
+  radio actress in Chicago from her teens, on The First Nighter Program and serials such as Arnold Grimm's
+  Daughter and The Guiding Light. For Walt Disney she narrated Cinderella (1950) and was Cruella de Vil in
+  One Hundred and One Dalmatians (1961), and she was named a Disney Legend in 1996. She was a nurse in The
+  Fly (1958), and her last part was the voice of Frances the fish in Cats Don't Dance (1997).
+timeline:
+- date: "1914-04-20"
+  text: "Born in Chattanooga, Tennessee"
+- date: "1950"
+  text: "Narrates Cinderella"
+- date: "1958"
+  text: "The Fly"
+- date: "1961"
+  text: "One Hundred and One Dalmatians, as the voice of Cruella de Vil"
+- date: "1963-12-27"
+  text: "\"Ring-a-Ding Girl\" airs"
+- date: "1996"
+  text: "Named a Disney Legend"
+- date: "1999-01-12"
+  text: "Dies in Los Angeles"
 sources:
 - title: Betty Lou Gerson - Wikipedia
   url: https://en.wikipedia.org/wiki/Betty_Lou_Gerson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: Betty Lou Gerson"
@@ -24,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/voice-actors
