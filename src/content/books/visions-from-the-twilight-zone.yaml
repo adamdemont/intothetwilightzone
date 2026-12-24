@@ -7,15 +7,27 @@ published: '1990'
 pages: 169
 isbn: '9780877017257'
 kind: art-book
-description: Arlen Schumer's large-format visual book that re-presents episodes of the original series
-  through restored frame grabs laid out with their dialogue, comic-book style.
+description: Arlen Schumer's picture book treats the original series as visual art. He photographed the images straight
+  from a black-and-white television screen, so that the scan lines show, and set passages of dialogue and narration beside
+  them "to read like poetry." Its centerpiece retells "Eye of the Beholder" as a graphic novel. He says it took him ten
+  years to get the book published.
 research_confidence: high
+episodes:
+- 1959/eye-of-the-beholder
 sources:
+- title: 'The Daily Heller: Your Next Stop, The Twilight Zone (PRINT)'
+  url: https://www.printmag.com/daily-heller/the-daily-heller-your-next-stop-the-twilight-zone/
 - title: IntoTheTwilightZone research spreadsheets
   note: Originally listed in Adam's research spreadsheets.
 - title: Texas A&M library catalog
   url: https://libcat.library.tamu.edu/Record/in00001051042
 - title: Blackwell's listing
   url: https://blackwells.co.uk/bookshop/product/Visions-from-the-Twilight-Zone-by-Arlen-Schumer/9780877017257
-last_verified: '2026-11-19'
+last_verified: '2026-12-24'
 locked: true
+press:
+- by: Michael Greenwood
+  where: Montag's Library
+  date: '2016-09-13'
+  says: He calls it a "pioneering work in pop culture studies" that is "neither scholarly nor literary but visual and tactile."
+  url: https://montagslibrary.blogspot.com/2016/09/visions-from-twilight-zone.html

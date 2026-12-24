@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — What critics and makers said about the revivals
+
+Visitors can now:
+- Read how an episode was made or received on 157 of the 173 episodes of the 1985, 2002 and 2019 series. It was 17 this morning. Where critics disagree, the page gives both views.
+- Learn, for example, why Alan Brennert took his name off "Healer", where the town names in "A Day in Beaumont" come from, and who sings "Nightsong".
+- Read fuller notes on eight more key books, with what reviewers said, among them the first biography of Rod Serling and Philosophy in The Twilight Zone.
+
+Known not to work yet:
+- Two episodes of 1985 and fourteen of 2002 have no notes, because we found nothing published that we could read.
+
 ## 2026-12-24 — The rest of Night Gallery's guest stars, and three shows that owe Serling a debt
 
 Visitors can now:
