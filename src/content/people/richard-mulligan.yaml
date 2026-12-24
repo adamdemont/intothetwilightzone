@@ -5,17 +5,43 @@ born: '1932-11-13'
 died: '2000-09-26'
 born_place: "The Bronx, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Richard Mulligan starred as Henry Corwin, the department-store Santa who finds a bag of endless gifts, in the
-  1985 remake of Serling's "Night of the Meek," and as George, the father of a boy who can absorb anything he touches,
-  in "The Toys of Caliban" (1986). He won Emmys for Soap and Empty Nest.
 relevance: core
 ids:
   wikidata: Q719273
   imdb: nm0612321
+bio: >-
+  Richard Mulligan had two leading parts in the 1985 series. He was Henry Corwin, the down-on-his-luck
+  department store Santa, in the new version of Rod Serling's "Night of the Meek" (1985), and Ernest Ross, a
+  father who has hidden his son's strange power for years, in "The Toys of Caliban" (1986), written by
+  George R. R. Martin. Born in the Bronx, Mulligan served in the Navy during the Korean War and studied
+  playwriting at Columbia University. He made his Broadway debut in All the Way Home (1960), and on film he
+  was General Custer in Little Big Man (1970). He won Emmys for two comedies, as Burt Campbell in Soap and
+  as Dr. Harry Weston in Empty Nest, and was the voice of Einstein in Disney's Oliver & Company.
+timeline:
+- date: "1932-11-13"
+  text: "Born in the Bronx, New York"
+- date: "1960"
+  text: "Broadway debut, All the Way Home"
+- date: "1970"
+  text: "Little Big Man, as General Custer"
+- date: "1977"
+  text: "Soap, as Burt Campbell"
+- date: "1980"
+  text: "Emmy for Soap"
+- date: "1985-12-20"
+  text: "The Twilight Zone, \"Night of the Meek,\" as Henry Corwin"
+- date: "1986-12-04"
+  text: "The Twilight Zone, \"The Toys of Caliban,\" as Ernest Ross"
+- date: "1988"
+  text: "Empty Nest, as Dr. Harry Weston"
+- date: "1989"
+  text: "Emmy and Golden Globe for Empty Nest"
+- date: "2000-09-26"
+  text: "Dies in Los Angeles, aged 67"
 sources:
 - title: Richard Mulligan - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Mulligan
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Richard Mulligan"
@@ -23,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -6,18 +6,39 @@ born: '1943-12-16'
 died: '2018-04-01'
 born_place: "New York City, New York"
 died_place: "Pacific Palisades, California"
-bio: >-
-  Steven Bochco co-wrote "Quarantine" (1986), a revival episode about a scientist revived from suspended animation
-  by a peaceful future society that needs his help. He began at Universal writing for Columbo and other series,
-  and became one of the most influential producers in television as co-creator of Hill Street Blues, L.A. Law and
-  NYPD Blue, winning ten Emmy Awards.
 relevance: core
 ids:
   wikidata: Q1350541
   imdb: nm0004766
+bio: >-
+  Steven Bochco wrote the story of "Quarantine" (1986) with Philip DeGuere; Alan Brennert made it into a
+  script. In it a scientist wakes from three centuries of suspended animation among a peaceful, telepathic
+  people who need his old expertise. Born in New York City, Bochco studied theater at the Carnegie Institute
+  of Technology and went to Universal, where he worked on Ironside and wrote the Columbo episode "Murder by
+  the Book" (1971). With Michael Kozoll he created Hill Street Blues (1981–87), which won the Emmy for best
+  drama four years running. L.A. Law, Doogie Howser, M.D., Cop Rock and NYPD Blue, created with David Milch,
+  followed. He entered the Television Hall of Fame in 1996.
+timeline:
+- date: "1943-12-16"
+  text: "Born in New York City"
+- date: "1966"
+  text: "Graduates from the Carnegie Institute of Technology"
+- date: "1971"
+  text: "Writes \"Murder by the Book\" for Columbo"
+- date: "1981"
+  text: "Hill Street Blues begins"
+- date: "1986-02-07"
+  text: "The Twilight Zone, \"Quarantine,\" story with Philip DeGuere"
+- date: "1993"
+  text: "NYPD Blue begins"
+- date: "1996"
+  text: "Television Hall of Fame"
+- date: "2018-04-01"
+  text: "Dies in Los Angeles, aged 74"
 sources:
 - title: Steven Bochco - Wikipedia
   url: https://en.wikipedia.org/wiki/Steven_Bochco
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Steven Bochco"
@@ -25,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/writers
 - people/producers

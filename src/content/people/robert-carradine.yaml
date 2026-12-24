@@ -5,17 +5,42 @@ born: '1954-03-24'
 died: '2026-02-23'
 born_place: "Hollywood, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Robert Carradine starred in "Still Life" (1986), a revival episode about a photographer who finds that old glass-plate
-  negatives from the Amazon hold living people. A member of the Carradine acting family, he played Lewis Skolnick
-  in Revenge of the Nerds and Lizzie's father on Lizzie McGuire.
 relevance: core
 ids:
   wikidata: Q463734
   imdb: nm0001019
+bio: >-
+  Robert Carradine was Daniel in "Still Life" (1986), a photographer who finds that an old camera from the
+  South American jungle holds more than images. His father, John Carradine, acts with him, as Professor
+  Stottel. Born in Los Angeles, he made his film debut in The Cowboys (1972) with John Wayne, and appeared
+  in Mean Streets, Coming Home, The Long Riders and The Big Red One. He is best known as Lewis Skolnick in
+  Revenge of the Nerds (1984) and its sequels, and to a younger audience as the father, Sam McGuire, in
+  Lizzie McGuire (2001–04). From 2013 to 2015 he was a host of the competition King of the Nerds.
+timeline:
+- date: "1954-03-24"
+  text: "Born in Los Angeles, California"
+- date: "1972"
+  text: "First film, The Cowboys"
+- date: "1973"
+  text: "Mean Streets"
+- date: "1978"
+  text: "Coming Home"
+- date: "1980"
+  text: "The Long Riders and The Big Red One"
+- date: "1984"
+  text: "Revenge of the Nerds, as Lewis Skolnick"
+- date: "1986-01-03"
+  text: "The Twilight Zone, \"Still Life,\" as Daniel"
+- date: "2001"
+  text: "Lizzie McGuire, as Sam McGuire"
+- date: "2013"
+  text: "King of the Nerds"
+- date: "2026-02-23"
+  text: "Dies in Los Angeles, aged 71"
 sources:
 - title: Robert Carradine - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Carradine
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Robert Carradine"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
