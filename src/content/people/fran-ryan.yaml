@@ -5,17 +5,40 @@ born: '1916-11-29'
 died: '2000-01-15'
 born_place: "Los Angeles, California"
 died_place: "Burbank, California"
-bio: >-
-  Fran Ryan played one of the witches in Night Gallery's comic segment "Witches' Feast" (1971), a coven gathered
-  around a cauldron to swap recipes. A familiar character actress, she was Doris Ziffel on Green Acres, Miss Hannah
-  on Gunsmoke and later appeared in Days of Our Lives and Pale Rider.
 relevance: related
 ids:
   wikidata: Q3080456
   imdb: nm0752539
+bio: >-
+  Fran Ryan was the third witch in "Witches' Feast" (1971) on Night Gallery, a comic sketch with Agnes
+  Moorehead and Ruth Buzzi. Born in Los Angeles, she was on stage at six, at the Henry Duffy Theatre in
+  Oakland, and later spent three years at Stanford University. She sang, acted and did comedy on stages in
+  California and Chicago before television. She was Aggie Thompson on The Doris Day Show and Doris Ziffel on
+  Green Acres, and later Hannah on Gunsmoke, a part she played again in Gunsmoke: Return to Dodge (1987).
+  Her films include The Long Riders (1980), and Clint Eastwood's Pale Rider (1985).
+timeline:
+- date: "1916-11-29"
+  text: "Born in Los Angeles, California"
+- date: "1968"
+  text: "The Doris Day Show, as Aggie Thompson"
+- date: "1969"
+  text: "Green Acres, as Doris Ziffel"
+- date: "1971-09-22"
+  text: "Night Gallery, \"Witches' Feast,\" as the third witch"
+- date: "1975"
+  text: "The Apple Dumpling Gang"
+- date: "1980"
+  text: "The Long Riders"
+- date: "1985"
+  text: "Pale Rider, as Ma Blankenship"
+- date: "1986"
+  text: "The Wizard, on television, as Tillie Russell"
+- date: "2000-01-15"
+  text: "Dies in Burbank, California, aged 83"
 sources:
 - title: Fran Ryan - Wikipedia
   url: https://en.wikipedia.org/wiki/Fran_Ryan
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Fran Ryan"
@@ -23,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

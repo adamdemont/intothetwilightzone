@@ -5,22 +5,48 @@ born_place: "Astoria, New York"
 died_place: "Beverly Hills, California"
 roles:
 - actor
-bio: >-
-  George Maharis starred in "The Hand of Borgus Weems" (1971), the Night Gallery segment about a man whose hand
-  seems compelled to kill. He became a star as Buz Murdock on Route 66 and later starred in The Most Deadly Game.
 relevance: related
 ids:
   wikidata: Q1559525
   imdb: nm0536781
+bio: >-
+  George Maharis was Peter Lacland in "The Hand of Borgus Weems" (1971) on Night Gallery, a man who begs a
+  surgeon to take off his hand because it is trying to make him kill. Born in Astoria, New York, to Greek
+  immigrants, he served in the Marines and studied at the Actors Studio. Off Broadway he was in Jean Genet's
+  Deathwatch and won a Theatre World Award for Edward Albee's The Zoo Story in 1960. That year he set out as
+  Buz Murdock in Route 66, which brought him an Emmy nomination in 1962. He was also a singer: George
+  Maharis Sings! reached the top ten of Billboard's album chart in 1962. His films include Exodus (1960) and
+  The Satan Bug (1965), and he led the series The Most Deadly Game (1970).
+timeline:
+- date: "1928-09-01"
+  text: "Born in Astoria, New York"
+- date: "1960"
+  text: "The Zoo Story, off Broadway; Theatre World Award"
+- date: "1960"
+  text: "Route 66 begins, with Maharis as Buz Murdock"
+- date: "1962"
+  text: "Emmy nomination; the album George Maharis Sings! reaches number 10"
+- date: "1965"
+  text: "The Satan Bug"
+- date: "1970"
+  text: "The Most Deadly Game begins on television"
+- date: "1971-09-15"
+  text: "Night Gallery, \"The Hand of Borgus Weems,\" as Peter Lacland"
+- date: "1982"
+  text: "The Sword and the Sorcerer"
+- date: "2023-05-24"
+  text: "Dies in Beverly Hills, California, aged 94"
 sources:
 - title: George Maharis - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Maharis
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: George Maharis"
   url: https://www.wikidata.org/wiki/Q1559525
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

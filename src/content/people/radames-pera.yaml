@@ -3,23 +3,40 @@ born: '1960-09-14'
 born_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Radames Pera played Paul, the boy who withdraws into a private world of imagined snow, in "Silent Snow, Secret
-  Snow," the second-season Night Gallery adaptation of Conrad Aiken's story, narrated by Orson Welles. He is best
-  known as the young Kwai Chang Caine, "Grasshopper," in the flashbacks of Kung Fu, and also appeared on Little
-  House on the Prairie.
 relevance: related
 ids:
   wikidata: Q2125381
   imdb: nm0672673
+bio: >-
+  Radames Pera was Paul in "Silent Snow, Secret Snow" (1971) on Night Gallery, a boy who drifts away from
+  his family into an imaginary world of falling snow while Orson Welles tells his story. Born in New York
+  City, the son of the actress Lisa Pera, he was eight when he began. His first film was A Dream of Kings
+  (1969), as the dying son of Anthony Quinn and Irene Papas. A year after Night Gallery he became the young
+  Caine, the "Grasshopper" of the flashbacks in Kung Fu, and he stayed with the series until it ended in
+  1975. He then had a recurring part in Little House on the Prairie as John Jr., a sweetheart of Mary
+  Ingalls. He was a Soviet sergeant in Red Dawn (1984), and last acted in guest parts on The New Mike Hammer
+  and Starman.
+timeline:
+- date: "1960-09-14"
+  text: "Born in New York City"
+- date: "1969"
+  text: "A Dream of Kings, his first film"
+- date: "1971-10-20"
+  text: "Night Gallery, \"Silent Snow, Secret Snow,\" as Paul"
+- date: "1972"
+  text: "Kung Fu begins, with Pera as the young Caine"
+- date: "1984"
+  text: "Red Dawn, as Sergeant Stepan Gorsky"
 sources:
 - title: Radames Pera - Wikipedia
   url: https://en.wikipedia.org/wiki/Radames_Pera
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Radames Pera"
   url: https://www.wikidata.org/wiki/Q2125381
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

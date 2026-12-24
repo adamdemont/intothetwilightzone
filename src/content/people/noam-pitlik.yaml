@@ -6,23 +6,46 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 - director
-bio: >-
-  Noam Pitlik appeared in "Death in the Family" (1971), the Night Gallery segment in which a fugitive hides out
-  with a mortician who keeps a family of corpses. A character actor through the 1960s, he became a television director
-  and won an Emmy for directing Barney Miller.
 relevance: related
 ids:
   wikidata: Q7045526
   imdb: nm0685736
+bio: >-
+  Noam Pitlik was the driver in Rod Serling's "Death in the Family" (1971) on Night Gallery, the segment
+  about an undertaker who makes a family of the bodies in his care. Born in Philadelphia, he went to Gratz
+  College and Temple University. As an actor he was Wagner in the pilot of Hogan's Heroes (1965), Max in
+  Billy Wilder's The Fortune Cookie (1966) and Officer Swanhauser on Sanford and Son. Then he moved behind
+  the camera. He directed 102 episodes of Barney Miller, which brought him an Emmy in 1979, a Directors
+  Guild award and a Peabody, and went on to 44 of Mr. Belvedere and 27 of Wings. He last acted in 1998, on
+  Becker.
+timeline:
+- date: "1932-11-04"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1965"
+  text: "Hogan's Heroes, in the pilot, as Wagner"
+- date: "1966"
+  text: "The Fortune Cookie, as Max"
+- date: "1971-09-22"
+  text: "Night Gallery, \"Death in the Family\""
+- date: "1972"
+  text: "Sanford and Son, as Officer Swanhauser"
+- date: "1974"
+  text: "The Front Page, as Wilson"
+- date: "1979"
+  text: "Emmy for directing Barney Miller"
+- date: "1999-02-18"
+  text: "Dies in Los Angeles, aged 66"
 sources:
 - title: Noam Pitlik - Wikipedia
   url: https://en.wikipedia.org/wiki/Noam_Pitlik
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Noam Pitlik"
   url: https://www.wikidata.org/wiki/Q7045526
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

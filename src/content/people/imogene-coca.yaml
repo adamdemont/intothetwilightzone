@@ -5,23 +5,50 @@ born_place: "Philadelphia, Pennsylvania"
 died_place: "Westport, Connecticut"
 roles:
 - actor
-bio: >-
-  Imogene Coca starred opposite King Donovan, her husband, in "The Merciful" (1971), a short Night Gallery segment
-  about a wife who bricks her husband into the cellar. She won an Emmy as Sid Caesar's partner on Your Show of Shows,
-  and later played Aunt Edna in National Lampoon's Vacation.
 relevance: related
 ids:
   wikidata: Q1291067
   imdb: nm0168042
+bio: >-
+  Imogene Coca was in "The Merciful" (1971) on Night Gallery with her husband, King Donovan. They are its
+  whole cast: a wife bricks her husband into the cellar, in a comic turn on Poe's "The Cask of Amontillado".
+  Born Emogeane Coca in Philadelphia, she was the daughter of a vaudeville orchestra leader and a dancer who
+  worked as a magician's assistant. She was in the chorus of a Broadway musical by 1925 and spent years in
+  revues and cabaret before television found her. Your Show of Shows, from 1950 to 1954, brought her an Emmy
+  in 1952 and a Peabody Award in 1953. She was Aunt Edna in National Lampoon's Vacation (1983), and earned a
+  Tony nomination for On the Twentieth Century (1978) and a sixth Emmy nomination for Moonlighting (1988).
+timeline:
+- date: "1908-11-18"
+  text: "Born Emogeane Coca in Philadelphia, Pennsylvania"
+- date: "1925"
+  text: "When You Smile, on Broadway, in the chorus"
+- date: "1950"
+  text: "Your Show of Shows begins"
+- date: "1952"
+  text: "Emmy for Best Actress"
+- date: "1960"
+  text: "Marries King Donovan"
+- date: "1963"
+  text: "Grindl begins on television"
+- date: "1971-09-22"
+  text: "Night Gallery, \"The Merciful,\" with King Donovan"
+- date: "1978"
+  text: "On the Twentieth Century, on Broadway; Tony nomination"
+- date: "1983"
+  text: "National Lampoon's Vacation, as Aunt Edna"
+- date: "2001-06-02"
+  text: "Dies in Westport, Connecticut, aged 92"
 sources:
 - title: Imogene Coca - Wikipedia
   url: https://en.wikipedia.org/wiki/Imogene_Coca
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Imogene Coca"
   url: https://www.wikidata.org/wiki/Q1291067
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

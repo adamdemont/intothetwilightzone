@@ -4,17 +4,39 @@ born_place: "Los Angeles, California"
 roles:
 - actor
 - writer
-bio: >-
-  Jenny Sullivan appeared in "Tell David..." (1971), the Night Gallery segment in which a woman glimpses the future
-  and the man her son will become. The daughter of actor Barry Sullivan, she acted in film and television in the
-  1970s and later became a stage director and playwright, writing J for J about her family.
 relevance: related
 ids:
   wikidata: Q5401739
   imdb: nm0838135
+bio: >-
+  Jenny Sullivan was in "Tell David…" (1971) on Night Gallery, in which a jealous wife glimpses her own
+  future through a young couple she meets by chance. The daughter of the actor Barry Sullivan and of Marie
+  Brown, who had been in Broadway musicals, she began acting in 1968. She was in the films Getting Straight
+  (1970), Plaza Suite (1971) and The Candidate (1972), and on television she played the reporter Kristine
+  Walsh in the miniseries V (1983) and its sequel, V: The Final Battle (1984). She turned to the theater as
+  a director and playwright: J for J, first staged in 2001, grew out of letters her father had written to
+  her brother Johnny. She has also taught drama at the University of California, Santa Barbara.
+timeline:
+- date: "1946-12-14"
+  text: "Born in Los Angeles"
+- date: "1970"
+  text: "Getting Straight"
+- date: "1971"
+  text: "Plaza Suite"
+- date: "1971-12-29"
+  text: "Night Gallery, \"Tell David…\""
+- date: "1972"
+  text: "The Candidate"
+- date: "1983"
+  text: "V, as Kristine Walsh"
+- date: "1984"
+  text: "V: The Final Battle"
+- date: "2001-10-20"
+  text: "Her play J for J opens"
 sources:
 - title: Jenny Sullivan - Wikipedia
   url: https://en.wikipedia.org/wiki/Jenny_Sullivan
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Jenny Sullivan"
@@ -22,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1959-04-20'
 born_place: "Burbank, California"
-bio: >-
-  Clint Howard played Herbie Bittman, a boy who predicts earthquakes on television, in Rod Serling's Night Gallery
-  segment "The Boy Who Predicted Earthquakes" (1971). A child star of Gentle Ben and the alien Balok in Star Trek,
-  he is the younger brother of Ron Howard and appears in most of his brother's films.
 relevance: related
 ids:
   wikidata: Q1101612
   imdb: nm0397212
+bio: >-
+  Clint Howard was Herbie Bittman in Rod Serling's "The Boy Who Predicted Earthquakes" (1971) on Night
+  Gallery, a ten-year-old whose predictions make him a television sensation until he sees something he will
+  not tell. He was already an old hand. Born in Burbank, California, to the actors Rance Howard and Jean
+  Speegle Howard, he had been Leon on The Andy Griffith Show, the alien Balok in Star Trek's "The Corbomite
+  Maneuver" (1966), and Mark Wedloe in 56 episodes of Gentle Ben. As an adult he has been in many of his
+  brother's films, among them Cocoon (1985), Backdraft (1991), Apollo 13 (1995), as the flight controller Sy
+  Liebergot, and Frost/Nixon (2008). The brothers wrote a memoir together, The Boys (2021).
+timeline:
+- date: "1959-04-20"
+  text: "Born in Burbank, California"
+- date: "1962"
+  text: "The Andy Griffith Show, as Leon"
+- date: "1966"
+  text: "Star Trek, \"The Corbomite Maneuver,\" as Balok"
+- date: "1967"
+  text: "Gentle Ben begins, with Howard as Mark Wedloe"
+- date: "1971-09-15"
+  text: "Night Gallery, \"The Boy Who Predicted Earthquakes,\" as Herbie Bittman"
+- date: "1995"
+  text: "Apollo 13, as Sy Liebergot"
+- date: "2021"
+  text: "The Boys, a memoir written with Ron Howard"
+- date: "2025"
+  text: "Daytime Emmy nomination for The Bold and the Beautiful"
 sources:
 - title: Clint Howard - Wikipedia
   url: https://en.wikipedia.org/wiki/Clint_Howard
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Clint Howard"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -5,17 +5,43 @@ born: '1918-01-25'
 died: '1987-06-30'
 born_place: "Manhattan, New York"
 died_place: "Branford, Connecticut"
-bio: >-
-  King Donovan acted opposite his wife, Imogene Coca, in "The Merciful" (1971), a two-person Night Gallery segment
-  in which a wife walls her husband into the cellar. He is best remembered as Jack Belicec, the friend who finds
-  the first pod duplicate, in Invasion of the Body Snatchers (1956).
 relevance: related
 ids:
   wikidata: Q11021151
   imdb: nm0233014
+bio: >-
+  King Donovan was the husband in "The Merciful" (1971) on Night Gallery, whose wife bricks him into the
+  cellar; she was played by his own wife, Imogene Coca. Born in Manhattan to a family of vaudevillians, he
+  was on Broadway in The Vigil (1948) and The Girls in 509 (1958). His best-known part is Jack Belicec, the
+  friend in Invasion of the Body Snatchers (1956). He was also in Angels in the Outfield (1951), Singin' in
+  the Rain (1952), without a credit, and The Defiant Ones (1958). On television he was Harvey Helm in 17
+  episodes of The Bob Cummings Show, and a guest on Maverick, Bonanza and Rawhide. He and Coca married in
+  1960 and toured together in plays and musicals.
+timeline:
+- date: "1918-01-25"
+  text: "Born in Manhattan, New York City"
+- date: "1948"
+  text: "The Vigil, on Broadway"
+- date: "1952"
+  text: "Singin' in the Rain"
+- date: "1956"
+  text: "Invasion of the Body Snatchers, as Jack Belicec"
+- date: "1958"
+  text: "The Defiant Ones"
+- date: "1960"
+  text: "Marries Imogene Coca"
+- date: "1965"
+  text: "Please Don't Eat the Daisies, on television, as Herb"
+- date: "1971-09-22"
+  text: "Night Gallery, \"The Merciful,\" with Imogene Coca"
+- date: "1980"
+  text: "Morning's at Seven, on Broadway"
+- date: "1987-06-30"
+  text: "Dies in Branford, Connecticut, aged 69"
 sources:
 - title: King Donovan - Wikipedia
   url: https://en.wikipedia.org/wiki/King_Donovan
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: King Donovan"
@@ -23,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

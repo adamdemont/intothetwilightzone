@@ -5,17 +5,39 @@ born: '1938-08-30'
 died: '2017-10-11'
 born_place: "Klamath Falls, Oregon"
 died_place: "Klamath Falls, Oregon"
-bio: >-
-  Don Pedro Colley appeared with Forrest Tucker in "Dr. Stringfellow's Rejuvenator" (1971), Rod Serling's Night
-  Gallery segment about a frontier patent-medicine man. He played Ongaro in Beneath the Planet of the Apes, appeared
-  in George Lucas's THX 1138, and was Sheriff Little on The Dukes of Hazzard.
 relevance: related
 ids:
   wikidata: Q1239413
   imdb: nm0171824
+bio: >-
+  Don Pedro Colley was in Rod Serling's "Dr. Stringfellow's Rejuvenator" (1971) on Night Gallery, with
+  Forrest Tucker as a frontier quack who is asked to cure a dying girl. Born in Klamath Falls, Oregon, he
+  studied architecture at the University of Oregon, was a football player and track athlete, and tried out
+  for the 1960 Olympics. He spent five years on San Francisco stages before television. He was Gideon in
+  Daniel Boone, the mutant Ongaro in Beneath the Planet of the Apes (1970), the sequel to the film Serling
+  helped to write, and was in George Lucas's THX 1138 (1971). Horror fans know him as Baron Samedi in Sugar
+  Hill (1974). From 1981 to 1984 he was Sheriff Little in The Dukes of Hazzard.
+timeline:
+- date: "1938-08-30"
+  text: "Born in Klamath Falls, Oregon"
+- date: "1968"
+  text: "Daniel Boone, as Gideon"
+- date: "1970"
+  text: "Beneath the Planet of the Apes, as Ongaro"
+- date: "1971"
+  text: "THX 1138"
+- date: "1971-11-17"
+  text: "Night Gallery, \"Dr. Stringfellow's Rejuvenator\""
+- date: "1974"
+  text: "Sugar Hill, as Baron Samedi"
+- date: "1981"
+  text: "The Dukes of Hazzard, as Sheriff Ed Little"
+- date: "2017-10-11"
+  text: "Dies in Klamath Falls, Oregon, aged 79"
 sources:
 - title: Don Pedro Colley - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Pedro_Colley
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Don Pedro Colley"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

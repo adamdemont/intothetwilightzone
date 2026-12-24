@@ -1,21 +1,44 @@
 name: Kathryn Hays
 roles:
 - actor
-born: '1933-07-26'
+born: "1934-07-26"
 died: '2022-03-25'
 born_place: "Princeton, Illinois"
 died_place: "Fairfield, Connecticut"
-bio: >-
-  Kathryn Hays appeared in "She'll Be Company for You" (1972), a third-season Night Gallery episode about a widower
-  haunted after his invalid wife's death. She is best known as Kim Hughes on As the World Turns, which she played
-  for nearly four decades, and as the mute empath Gem in the Star Trek episode "The Empath."
 relevance: related
 ids:
   wikidata: Q6377050
   imdb: nm0371624
+bio: >-
+  Kathryn Hays played June in "She'll Be Company for You" (1972) on Night Gallery, opposite Leonard Nimoy as
+  a widower unsettled by the cat a friend gives him for company. Born Kay Piper in Princeton, Illinois, she
+  finished high school in Joliet, took classes at Northwestern University, and took her mother's maiden name
+  as her stage name in 1962. She made the film Ladybug, Ladybug (1963) and rode through the western series
+  The Road West as Elizabeth Reynolds, from 1966 to 1967. To Star Trek viewers she is Gem, the healer who
+  cannot speak, in "The Empath" (1968). From 1972 until its last episode in 2010 she was Kim Hughes on As
+  the World Turns, a part that brought her a Soap Opera Digest Award in 1998. She also sang on stage, in
+  Follies and A Little Night Music.
+timeline:
+- date: "1934-07-26"
+  text: "Born Kay Piper in Princeton, Illinois"
+- date: "1963"
+  text: "Ladybug, Ladybug"
+- date: "1966"
+  text: "The Road West begins on television, with Hays as Elizabeth Reynolds"
+- date: "1968"
+  text: "Star Trek, \"The Empath,\" as Gem"
+- date: "1972"
+  text: "Joins As the World Turns as Kim Hughes, a part she plays until 2010"
+- date: "1972-12-24"
+  text: "Night Gallery, \"She'll Be Company for You,\" as June"
+- date: "1998"
+  text: "Soap Opera Digest Award"
+- date: "2022-03-25"
+  text: "Dies in Fairfield, Connecticut, aged 87"
 sources:
 - title: Kathryn Hays - Wikipedia
   url: https://en.wikipedia.org/wiki/Kathryn_Hays
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Kathryn Hays"
@@ -23,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

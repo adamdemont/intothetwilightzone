@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Clearer reasons behind the inspired works
+
+Visitors can now:
+- Read what the makers said about four more ties to the show: Frank Darabont on the ending of The Mist, Charlie Brooker on "USS Callister", Darin Morgan on The X-Files, and PBS on Mel Brooks and Blazing Saddles.
+- Read shorter, plainer notes on about 150 films, shows and songs that nod to the series, each saying who made the link and whether a published source backs it.
+- Find the published sources for 38 films on the film's own page.
+- Read fuller biographies of 19 guest stars of Night Gallery, among them Imogene Coca, E. G. Marshall, George Maharis and Ruth Buzzi.
+
+Known not to work yet:
+- Many passing references on television rest on a fan wiki alone. Their pages say so.
+
 ## 2026-12-24 — More of the bookshelf, and more ways between pages
 
 Visitors can now:
