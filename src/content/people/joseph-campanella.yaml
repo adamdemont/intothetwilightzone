@@ -6,24 +6,49 @@ died_place: "Sherman Oaks, California"
 roles:
 - actor
 - narrator
-bio: >-
-  Joseph Campanella appeared in two Night Gallery segments, the first-season "The Nature of the Enemy" and the second-season
-  comic piece "Miss Lovecraft Sent Me." A ubiquitous television actor and narrator, he was Lou Wickersham on Mannix,
-  a regular on The Lawyers segment of The Bold Ones, and Harper Deveraux on Days of Our Lives. He narrated many
-  documentaries and was nominated for Emmy Awards for The Nurses and The Lawyers.
 relevance: related
 ids:
   wikidata: Q1343823
   imdb: nm0132103
+bio: >-
+  Joseph Campanella led the cast of Rod Serling's "The Nature of the Enemy" (1970) on Night Gallery, as the
+  man in charge when something goes wrong on the Moon, and was a vampire in need of a babysitter in the
+  sketch "Miss Lovecraft Sent Me" (1971). Born in New York City, he commanded a landing craft in the Navy in
+  the Second World War, studied drama at Columbia University and was a sportscaster on the radio. He was
+  nominated for a Tony Award for A Gift of Time (1962). On television he was Lew Wickersham in the first
+  season of Mannix, for which he was nominated for an Emmy, and Brian Darrell on The Bold Ones. He was
+  Harper Deveraux on Days of Our Lives, the voice of the Lizard in Spider-Man (1994), and the narrator of
+  many documentary programs.
+timeline:
+- date: "1924-11-21"
+  text: "Born in New York City"
+- date: "1944"
+  text: "Commands a landing craft in the Navy"
+- date: "1962"
+  text: "A Gift of Time, on Broadway; Tony nomination"
+- date: "1967"
+  text: "Mannix, as Lew Wickersham"
+- date: "1969"
+  text: "The Bold Ones: The Lawyers, as Brian Darrell"
+- date: "1970-12-23"
+  text: "Night Gallery, \"The Nature of the Enemy\""
+- date: "1971-09-15"
+  text: "Night Gallery, \"Miss Lovecraft Sent Me\""
+- date: "1994"
+  text: "Spider-Man, as the voice of Dr. Curt Connors"
+- date: "2018-05-16"
+  text: "Dies in Sherman Oaks, California, aged 93"
 sources:
 - title: Joseph Campanella - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Campanella
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Joseph Campanella"
   url: https://www.wikidata.org/wiki/Q1343823
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/narrators-hosts

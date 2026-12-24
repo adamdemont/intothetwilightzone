@@ -5,23 +5,51 @@ born_place: "Queens, New York"
 died_place: "Coeur d'Alene, Idaho"
 roles:
 - actor
-bio: >-
-  Patty Duke starred in "The Diary" (1971), the Night Gallery segment about a TV gossip host who receives a diary
-  that records the future. She won an Academy Award at sixteen as Helen Keller in The Miracle Worker, starred in
-  The Patty Duke Show and Valley of the Dolls, and won three Emmys.
 relevance: related
 ids:
   wikidata: Q232538
   imdb: nm0001157
+bio: >-
+  Patty Duke was Holly Schaeffer, a cruel gossip columnist given a diary that writes itself a day ahead, in
+  Rod Serling's "The Diary" (1971) on Night Gallery. Born Anna Marie Duke in New York City, she was Helen
+  Keller on Broadway in The Miracle Worker, from 1959 to 1961, and in the film of 1962, and at 16 was the
+  youngest person to have won an Academy Award in competition. From 1963 she played identical cousins on The
+  Patty Duke Show. She was Neely O'Hara in Valley of the Dolls (1967), and won a Golden Globe for Me,
+  Natalie (1969). She won three Emmys, for My Sweet Charlie, Captains and the Kings and a new Miracle Worker
+  (1979), as the teacher. She was president of the Screen Actors Guild from 1985 to 1988. After her memoir,
+  Call Me Anna (1987), she spoke and wrote about mental illness for the rest of her life.
+timeline:
+- date: "1946-12-14"
+  text: "Born in New York City"
+- date: "1959"
+  text: "The Miracle Worker, on Broadway, as Helen Keller"
+- date: "1963"
+  text: "Academy Award for the film of The Miracle Worker; The Patty Duke Show"
+- date: "1967"
+  text: "Valley of the Dolls, as Neely O'Hara"
+- date: "1969"
+  text: "Me, Natalie; Golden Globe"
+- date: "1971-11-10"
+  text: "Night Gallery, \"The Diary\""
+- date: "1979"
+  text: "The Miracle Worker, for television, as Anne Sullivan"
+- date: "1985"
+  text: "Elected president of the Screen Actors Guild"
+- date: "1987"
+  text: "Call Me Anna, a memoir"
+- date: "2016-03-29"
+  text: "Dies in Coeur d'Alene, Idaho, aged 69"
 sources:
 - title: Patty Duke - Wikipedia
   url: https://en.wikipedia.org/wiki/Patty_Duke
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Patty Duke"
   url: https://www.wikidata.org/wiki/Q232538
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

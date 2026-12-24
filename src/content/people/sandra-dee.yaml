@@ -5,23 +5,46 @@ born_place: "Bayonne, New Jersey"
 died_place: "Thousand Oaks, California"
 roles:
 - actor
-bio: >-
-  Sandra Dee starred in two Night Gallery segments, "Tell David..." (1971) and "Spectre in Tap-Shoes" (1972). A
-  top teen star of the late 1950s and early 60s, she played the title role in Gidget and starred in Imitation of
-  Life, A Summer Place and Tammy Tell Me True; she was married to Bobby Darin.
 relevance: related
 ids:
   wikidata: Q234875
   imdb: nm0000364
+bio: >-
+  Sandra Dee was the lead in two stories on Night Gallery: "Tell David..." (1971), as a jealous wife who is
+  shown her own future, and "Spectre in Tap-Shoes" (1972), in which she played twin sisters. Born Alexandra
+  Zuck in Bayonne, New Jersey, she was a model as a child and made her first film, Until They Sail (1957),
+  at 15. It brought her a Golden Globe as a promising newcomer. In 1959 she was in Gidget, Imitation of Life
+  and A Summer Place, and was one of the best-known young stars in the country. Tammy Tell Me True (1961),
+  Come September (1961) and If a Man Answers (1962) followed; Bobby Darin, her co-star in the last two, was
+  then her husband. Her later films include The Dunwich Horror (1970), from the story by H. P. Lovecraft.
+timeline:
+- date: "1942-04-23"
+  text: "Born in Bayonne, New Jersey"
+- date: "1957"
+  text: "Until They Sail, her first film"
+- date: "1959"
+  text: "Gidget; Imitation of Life; A Summer Place"
+- date: "1961"
+  text: "Tammy Tell Me True; Come September"
+- date: "1970"
+  text: "The Dunwich Horror"
+- date: "1971-12-29"
+  text: "Night Gallery, \"Tell David...\""
+- date: "1972-10-29"
+  text: "Night Gallery, \"Spectre in Tap-Shoes\""
+- date: "2005-02-20"
+  text: "Dies in Thousand Oaks, California, aged 62"
 sources:
 - title: Sandra Dee - Wikipedia
   url: https://en.wikipedia.org/wiki/Sandra_Dee
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Sandra Dee"
   url: https://www.wikidata.org/wiki/Q234875
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

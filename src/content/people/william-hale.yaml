@@ -1,22 +1,46 @@
 name: William Hale
 roles:
 - director
-born: '1931'
-died: '2020'
+born: "1931-07-11"
+died: "2020-06-10"
 born_place: "Rome, Georgia"
 died_place: "Woodland Hills, California"
-bio: >-
-  William Hale directed several second-season Night Gallery segments in 1971, including "Since Aunt Ada Came to
-  Stay," "The Diary" and "A Midnight Visit to the Neighborhood Blood Bank." A Universal television director, he
-  made the feature westerns Gunfight in Abilene (1967) and Journey to Shiloh (1968) and directed the 1979 television
-  film S.O.S. Titanic. He died in June 2020.
 relevance: related
 ids:
   wikidata: Q3568679
   imdb: nm0355032
+bio: >-
+  William Hale directed three stories on Night Gallery in 1971: "Since Aunt Ada Came to Stay", Rod Serling's
+  "The Diary", with Patty Duke, and the sketch "A Midnight Visit to the Neighborhood Blood Bank". Born in
+  Rome, Georgia, he graduated from the film school of the University of Southern California, where his
+  student film was The Towers (1957), and worked for George Stevens as second unit director on The Greatest
+  Story Ever Told. For Universal he made the westerns Gunfight in Abilene (1967) and Journey to Shiloh
+  (1968). His television films include Red Alert (1977), S.O.S. Titanic (1979), Murder in Texas (1981), The
+  Murder of Mary Phagan (1988) and Liberace (1988), and he directed episodes of The Virginian and The
+  Streets of San Francisco. He won an Emmy and a Peabody Award.
+timeline:
+- date: "1931-07-11"
+  text: "Born in Rome, Georgia"
+- date: "1957"
+  text: "The Towers, his student film"
+- date: "1967"
+  text: "Gunfight in Abilene"
+- date: "1968"
+  text: "Journey to Shiloh"
+- date: "1971-09-29"
+  text: "Night Gallery, \"Since Aunt Ada Came to Stay\""
+- date: "1971-11-10"
+  text: "Night Gallery, \"The Diary\""
+- date: "1979"
+  text: "S.O.S. Titanic, for television"
+- date: "1988"
+  text: "The Murder of Mary Phagan, for television"
+- date: "2020-06-10"
+  text: "Dies in Woodland Hills, California, aged 88"
 sources:
 - title: William Hale (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Hale_(director)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: William Hale (director)"
@@ -24,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/directors

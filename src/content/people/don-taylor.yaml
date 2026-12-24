@@ -6,24 +6,51 @@ died_place: "Los Angeles, California"
 roles:
 - director
 - actor
-bio: >-
-  Don Taylor directed two of Rod Serling's most admired Night Gallery segments, "They're Tearing Down Tim Riley's
-  Bar" (1971) and "The Messiah on Mott Street" (1971), and episodes of Serling's western The Loner. As an actor
-  he played Elizabeth Taylor's fiance in Father of the Bride and appeared in Stalag 17. As a director he made Escape
-  from the Planet of the Apes, The Island of Dr. Moreau (1977), Damien: Omen II and The Final Countdown.
 relevance: related
 ids:
   wikidata: Q558149
   imdb: nm0852279
+bio: >-
+  Don Taylor directed two of Rod Serling's best-loved scripts for Night Gallery, both in 1971: "They're
+  Tearing Down Tim Riley's Bar", with William Windom, and "The Messiah on Mott Street", with Edward G.
+  Robinson. He also directed two episodes of Serling's western The Loner. Born in Freeport, Pennsylvania, he
+  studied drama at Penn State and went to Hollywood in 1942 as an actor. He was in The Naked City (1948),
+  Battleground (1949), Father of the Bride (1950), as the groom, and Stalag 17 (1953), as Lt. Dunbar. From
+  the late 1950s he directed for television, and was nominated for an Emmy for The Farmer's Daughter. His
+  films as a director include Escape from the Planet of the Apes (1971), The Island of Dr. Moreau (1977),
+  Damien: Omen II (1978) and The Final Countdown (1980).
+timeline:
+- date: "1920-12-13"
+  text: "Born in Freeport, Pennsylvania"
+- date: "1948"
+  text: "The Naked City"
+- date: "1950"
+  text: "Father of the Bride"
+- date: "1953"
+  text: "Stalag 17, as Lt. Dunbar"
+- date: "1965-10-23"
+  text: "The Loner, \"The Flight of the Arctic Tern\""
+- date: "1971"
+  text: "Escape from the Planet of the Apes"
+- date: "1971-01-20"
+  text: "Night Gallery, \"They're Tearing Down Tim Riley's Bar\""
+- date: "1971-12-15"
+  text: "Night Gallery, \"The Messiah on Mott Street\""
+- date: "1980"
+  text: "The Final Countdown"
+- date: "1998-12-29"
+  text: "Dies in Los Angeles, California, aged 78"
 sources:
 - title: Don Taylor (American filmmaker) - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Taylor_(American_filmmaker)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Don Taylor (American filmmaker)"
   url: https://www.wikidata.org/wiki/Q558149
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - night-gallery
 categories:

@@ -1,21 +1,48 @@
 name: Brock Peters
 roles:
 - actor
+born_place: "New York City, New York"
 born: '1927-07-02'
 died: '2005-08-23'
 died_place: "Los Angeles, California"
-bio: >-
-  Brock Peters had the title role in "The Homecoming of Lemuel Stove" (1965), the episode of Rod Serling's western
-  The Loner in which a Black Union veteran returns to a hostile town, and appeared in the Night Gallery segment
-  "Logoda's Heads" (1971). He is remembered above all as Tom Robinson, the falsely accused man in To Kill a Mockingbird
-  (1962), and later played Admiral Cartwright in two Star Trek films and Joseph Sisko on Star Trek: Deep Space Nine.
 relevance: related
 ids:
   wikidata: Q580587
   imdb: nm0676349
+bio: >-
+  Brock Peters had the title part in "The Homecoming of Lemuel Stove" (1965), the episode of Rod Serling's
+  western The Loner about a Black soldier who comes home from the Civil War, and was in "Logoda's Heads"
+  (1971) on Night Gallery, by Robert Bloch. Born George Fisher in Harlem, New York, he was in Carmen Jones
+  (1954) and Porgy and Bess (1959), as Crown, before the part he is remembered for, Tom Robinson, the
+  innocent man on trial in To Kill a Mockingbird (1962). He was in The Pawnbroker (1964) and Soylent Green
+  (1973), and in 1972 led the Broadway revival of Lost in the Stars, for which he was nominated for a Tony
+  Award. He was Admiral Cartwright in two Star Trek films, Joseph Sisko on Deep Space Nine, and Darth Vader
+  in the Star Wars radio plays.
+timeline:
+- date: "1927-07-02"
+  text: "Born in New York City"
+- date: "1954"
+  text: "Carmen Jones, as Sergeant Brown"
+- date: "1959"
+  text: "Porgy and Bess, as Crown"
+- date: "1962"
+  text: "To Kill a Mockingbird, as Tom Robinson"
+- date: "1965-11-20"
+  text: "The Loner, \"The Homecoming of Lemuel Stove\""
+- date: "1971-12-29"
+  text: "Night Gallery, \"Logoda's Heads\""
+- date: "1972"
+  text: "Lost in the Stars, on Broadway; Tony nomination"
+- date: "1981"
+  text: "Star Wars, on radio, as Darth Vader"
+- date: "1986"
+  text: "Star Trek IV: The Voyage Home, as Admiral Cartwright"
+- date: "2005-08-23"
+  text: "Dies in Los Angeles, California, aged 78"
 sources:
 - title: Brock Peters - Wikipedia
   url: https://en.wikipedia.org/wiki/Brock_Peters
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Brock Peters"
@@ -23,7 +50,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - the-loner
 - night-gallery

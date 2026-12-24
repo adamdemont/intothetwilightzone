@@ -5,23 +5,48 @@ born_place: "Dallastown, Pennsylvania"
 died_place: "Pacific Palisades, California"
 roles:
 - actor
-bio: >-
-  Cameron Mitchell appeared in two Night Gallery segments, the second-season "Green Fingers," as a land developer
-  up against Elsa Lanchester's devoted gardener, and Serling's third-season prison story "Finnegan's Flight." He
-  created the role of Happy Loman in the original Broadway Death of a Salesman and repeated it in the 1951 film.
-  He later played Buck Cannon on The High Chaparral and became a fixture of European and low-budget genre films.
 relevance: related
 ids:
   wikidata: Q493340
   imdb: nm0593192
+bio: >-
+  Cameron Mitchell was in two of Rod Serling's scripts for Night Gallery: "Green Fingers" (1972), as the
+  developer who wants an old woman's land, and "Finnegan's Flight" (1972), as the prisoner who hypnotizes
+  Burgess Meredith. Born Cameron Mitzell in Dallastown, Pennsylvania, he trained as an actor in New York and
+  was a bombardier in the Army Air Forces in the Second World War. On Broadway he was the first Happy Loman,
+  in Death of a Salesman (1949), and he played the part again in the film of 1951. His other films include
+  How to Marry a Millionaire (1953), Love Me or Leave Me (1955), Carousel (1956), Mario Bava's Blood and
+  Black Lace (1964) and Hombre (1967). On television he was Buck Cannon on The High Chaparral, from 1967 to
+  1971.
+timeline:
+- date: "1918-11-04"
+  text: "Born in Dallastown, Pennsylvania"
+- date: "1949"
+  text: "Death of a Salesman, on Broadway, as Happy Loman"
+- date: "1953"
+  text: "How to Marry a Millionaire"
+- date: "1956"
+  text: "Carousel"
+- date: "1964"
+  text: "Blood and Black Lace"
+- date: "1967"
+  text: "The High Chaparral, on television, as Buck Cannon"
+- date: "1972-01-05"
+  text: "Night Gallery, \"Green Fingers\""
+- date: "1972-12-17"
+  text: "Night Gallery, \"Finnegan's Flight\""
+- date: "1994-07-06"
+  text: "Dies in Pacific Palisades, California, aged 75"
 sources:
 - title: Cameron Mitchell (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Cameron_Mitchell_(actor)
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Cameron Mitchell (actor)"
   url: https://www.wikidata.org/wiki/Q493340
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

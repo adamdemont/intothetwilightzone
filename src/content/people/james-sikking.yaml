@@ -5,17 +5,41 @@ born: '1934-03-05'
 died: '2024-07-13'
 born_place: "Los Angeles, California"
 died_place: "Los Angeles, California"
-bio: >-
-  James Sikking (later billed as James B. Sikking) appeared in two Night Gallery segments: "The Nature of the Enemy"
-  (1970), as part of a lunar mission control team, and "Death in the Family" (1971). He became best known as the
-  hawkish SWAT commander Howard Hunter on Hill Street Blues and as the father on Doogie Howser, M.D.
 relevance: related
 ids:
   wikidata: Q1681105
   imdb: nm0797725
+bio: >-
+  James Sikking was in two of Rod Serling's stories for Night Gallery, as a reporter in "The Nature of the
+  Enemy" (1970) and as a state trooper in "Death in the Family" (1971). Born in Los Angeles, California, he
+  served in the Army and graduated from UCLA in 1959. He had small parts for years, in Perry Mason, Hogan's
+  Heroes, Point Blank (1967) and Charro! (1969), and from 1971 was Dr. Jim Hobart on General Hospital. He
+  became well known as Lt. Howard Hunter on Hill Street Blues, from 1981 to 1987, a part that brought him an
+  Emmy nomination and that he based in part on a drill sergeant at Fort Bragg. He was Captain Styles in Star
+  Trek III: The Search for Spock (1984), and the father on Doogie Howser, M.D.
+timeline:
+- date: "1934-03-05"
+  text: "Born in Los Angeles, California"
+- date: "1959"
+  text: "Graduates from UCLA"
+- date: "1967"
+  text: "Point Blank"
+- date: "1970-12-23"
+  text: "Night Gallery, \"The Nature of the Enemy\""
+- date: "1971-09-22"
+  text: "Night Gallery, \"Death in the Family\""
+- date: "1981"
+  text: "Hill Street Blues, as Lt. Howard Hunter"
+- date: "1984"
+  text: "Star Trek III: The Search for Spock, as Captain Styles"
+- date: "1989"
+  text: "Doogie Howser, M.D., as Dr. David Howser"
+- date: "2024-07-13"
+  text: "Dies in Los Angeles, California, aged 90"
 sources:
 - title: James B. Sikking - Wikipedia
   url: https://en.wikipedia.org/wiki/James_B._Sikking
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: James B. Sikking"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2024-04-13 to 2024-07-13: Wikidata and the Wikipedia article (revision 1387051038) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

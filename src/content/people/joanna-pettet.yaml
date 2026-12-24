@@ -5,18 +5,47 @@ born: '1942-11-16'
 died: '2026-07-07'
 born_place: "Westminster, United Kingdom"
 died_place: "Temecula, California"
-bio: >-
-  Joanna Pettet was a recurring Night Gallery lead, starring in "The House" (first season), "Keep in Touch – We'll
-  Think of Something," "The Caterpillar" opposite Laurence Harvey, and the title role of "The Girl with the Hungry
-  Eyes." The London-born actress broke through in Sidney Lumet's The Group (1966) and played Mata Bond in the 1967
-  Casino Royale, then worked steadily in American television through the 1970s and 1980s.
 relevance: related
 ids:
   wikidata: Q461097
   imdb: nm0678620
+bio: >-
+  Joanna Pettet had the lead in four stories on Night Gallery: the dreamer in "The House" (1970), the
+  stranger in "Keep in Touch - We'll Think of Something" (1971), the wife a man will kill for in Rod
+  Serling's "The Caterpillar" (1972), and the title part in "The Girl with the Hungry Eyes" (1972). Born in
+  London, she moved to New York at 16 and studied with Sanford Meisner at the Neighborhood Playhouse. She
+  was on Broadway at 19 in Take Her, She's Mine, and won a Theatre World Award for Poor Richard. Her films
+  include The Group (1966), The Night of the Generals (1967), Casino Royale (1967), as Mata Bond, and
+  Robbery (1967). On television she was in Captains and the Kings (1976) and Knots Landing (1983), as Janet
+  Baines.
+timeline:
+- date: "1942-11-16"
+  text: "Born in London, England"
+- date: "1961"
+  text: "Take Her, She's Mine, her Broadway debut"
+- date: "1966"
+  text: "The Group"
+- date: "1967"
+  text: "Casino Royale, as Mata Bond; The Night of the Generals"
+- date: "1970-12-30"
+  text: "Night Gallery, \"The House\""
+- date: "1971-11-24"
+  text: "Night Gallery, \"Keep in Touch - We'll Think of Something\""
+- date: "1972-03-01"
+  text: "Night Gallery, \"The Caterpillar\""
+- date: "1972-10-01"
+  text: "Night Gallery, \"The Girl with the Hungry Eyes\""
+- date: "1983"
+  text: "Knots Landing, as Janet Baines"
+- date: "2026-07-07"
+  text: "Dies in Temecula, California, aged 83"
 sources:
 - title: Joanna Pettet - Wikipedia
   url: https://en.wikipedia.org/wiki/Joanna_Pettet
+  note: "Career, dates and places. Read 2026-12-24."
+- title: "'Casino Royale' actress Joanna Pettet dies at 83 - ABC7"
+  url: https://abc7.com/post/casino-royale-actress-joanna-pettet-dies-83/19482493/
+  note: Reports her death at 83.
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Joanna Pettet"
@@ -24,6 +53,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
