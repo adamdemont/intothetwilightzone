@@ -4,16 +4,37 @@ roles:
 - voice actor
 born: '1947-05-16'
 born_place: "Bridgeport, Connecticut"
-bio: >-
-  Bill Smitrovich voiced roles in The Twilight Zone Radio Dramas adaptations of "Dead Man's Shoes" and "Dust." He
-  played Drew Thacher on Life Goes On and appeared in Crime Story, Independence Day, Air Force One and Iron Man.
 relevance: related
 ids:
   wikidata: Q862481
   imdb: nm0810488
+bio: >-
+  Bill Smitrovich starred in two of The Twilight Zone Radio Dramas. He is Nate Bledsoe in "Dead Man's
+  Shoes," in which a man puts on a dead gangster's shoes and with them his unfinished business, and he has
+  the lead in "Dust," from the script by Rod Serling. Born in Bridgeport, Connecticut, he studied at the
+  university there and took a master's degree at Smith College in 1976. He was in the first film of Miami
+  Vice and was Sergeant Danny Krychek in Crime Story. In Life Goes On (1989 to 1993) he was Drew Thacher.
+  Later he was Lieutenant Bletcher in Millennium and Inspector Cramer in Nero Wolfe. His films include
+  Independence Day (1996), Air Force One (1997) and Iron Man (2008).
+timeline:
+- date: "1947-05-16"
+  text: "Born in Bridgeport, Connecticut"
+- date: "1976"
+  text: "Takes a master's degree at Smith College"
+- date: "1989"
+  text: "Life Goes On, as Drew Thacher"
+- date: "1996"
+  text: "Independence Day"
+- date: "2001"
+  text: "Nero Wolfe, as Inspector Cramer"
+- date: "2008"
+  text: "Iron Man"
+- date: "2010"
+  text: "The Event, as the vice president"
 sources:
 - title: Bill Smitrovich - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Smitrovich
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Bill Smitrovich"
@@ -21,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - radio-dramas
 categories:

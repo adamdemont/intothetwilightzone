@@ -3,16 +3,38 @@ roles:
 - actor
 born: '1954-07-05'
 born_place: "New York City, New York"
-bio: >-
-  Don Stark appeared in "The Last Defender of Camelot" (1986), the 1980s revival's adaptation of Roger Zelazny's
-  story about Lancelot living on into modern times. He is best known as Bob Pinciotti on That '70s Show.
 relevance: core
 ids:
   wikidata: Q1239533
   imdb: nm0823155
+bio: >-
+  Don Stark had a small part as a street punk in "The Last Defender of Camelot" (1986). He is best known as
+  Bob Pinciotti, in all eight seasons of That '70s Show (1998 to 2006). Born in New York City, he went to
+  high school in Reseda, California, where he played Othello, and gave up business studies for theater at
+  the state university in Northridge. He has been in films since the 1970s, among them Peggy Sue Got Married
+  (1986), Star Trek: First Contact (1996), as Nicky the Nose, and Green Book (2018). He was also the voice
+  of the Rhino in the Spider-Man cartoons of the 1990s.
+timeline:
+- date: "1954-07-05"
+  text: "Born in New York City"
+- date: "1975"
+  text: "Switchblade Sisters"
+- date: "1986"
+  text: "Peggy Sue Got Married"
+- date: "1986-04-11"
+  text: "The Twilight Zone, \"The Last Defender of Camelot\""
+- date: "1996"
+  text: "Star Trek: First Contact"
+- date: "1998"
+  text: "That '70s Show, as Bob Pinciotti"
+- date: "2013"
+  text: "Hit the Floor, as Oscar Kincade"
+- date: "2018"
+  text: "Green Book"
 sources:
 - title: Don Stark - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_Stark
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Don Stark"
@@ -20,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1954-12-15 to 1954-07-05: Wikidata and the Wikipedia article (revision 1388686567) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

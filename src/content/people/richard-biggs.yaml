@@ -5,17 +5,37 @@ born: '1960-03-18'
 died: '2004-05-22'
 born_place: "Columbus, Ohio"
 died_place: "Burbank, California"
-bio: >-
-  Richard Biggs appeared in "The Toys of Caliban" (1986), George R. R. Martin's 1985 revival adaptation of a Terry
-  Matz story about parents of a severely disabled son who can summon any object he sees. He played Dr. Stephen Franklin
-  on Babylon 5 and Marcus Hunter on Days of Our Lives.
 relevance: core
 ids:
   wikidata: Q921642
   imdb: nm0081863
+bio: >-
+  Richard Biggs had an early part, as a hospital doctor, in "The Toys of Caliban" (1986), and doctors were
+  to be his calling. He was Marcus Hunter in the daytime serial Days of Our Lives from 1987, and then Dr.
+  Stephen Franklin through the whole run of Babylon 5 (1994 to 1998). Born in Columbus, Ohio, he grew up on
+  Air Force bases and studied theater at the University of Southern California on a scholarship. He had been
+  found to have hearing problems at 13, was deaf in one ear and partly deaf in the other, and raised money
+  for a school for deaf children. He was later in Any Day Now, Strong Medicine and Guiding Light. He died
+  suddenly at 44. His last television appearance, in Drake & Josh, was dedicated to his memory.
+timeline:
+- date: "1960-03-18"
+  text: "Born in Columbus, Ohio"
+- date: "1986-12-04"
+  text: "The Twilight Zone, \"The Toys of Caliban\""
+- date: "1987"
+  text: "Days of Our Lives, as Marcus Hunter"
+- date: "1994"
+  text: "Babylon 5, as Dr. Stephen Franklin"
+- date: "1998"
+  text: "Any Day Now, as Bill Moody"
+- date: "2000"
+  text: "Strong Medicine"
+- date: "2004-05-22"
+  text: "Dies in Los Angeles, California, aged 44"
 sources:
 - title: Richard Biggs - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Biggs
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Richard Biggs"
@@ -23,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1960-11-18 to 1960-03-18: Wikidata and the Wikipedia article (revision 1372218294) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

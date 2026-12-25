@@ -4,17 +4,37 @@ born_place: "Hong Kong, People's Republic of China"
 roles:
 - actor
 - voice actor
-bio: >-
-  Byron Mann voiced a role in the Twilight Zone Radio Dramas version of "The Encounter," the original series episode
-  about a Japanese American man and a WWII veteran. He is known for Street Fighter (1994), The Man with the Iron
-  Fists, The Big Short and Skyscraper.
 relevance: related
 ids:
   wikidata: Q771329
   imdb: nm0542677
+bio: >-
+  Byron Mann was Arthur Takamori, a Japanese American man shut in an attic with a veteran of the Second
+  World War, in the radio drama of "The Encounter," with Stacy Keach. Born in Hong Kong, he was a top-ranked
+  tennis player there as a boy. He studied philosophy at UCLA and then law at the University of Southern
+  California. He took time off from law school to act in his first film, Last Flight Out (1990), but went
+  back, finished his degree and passed the California bar examination. He was Ryu in Street Fighter (1994),
+  Silver Lion in The Man with the Iron Fists (2012) and Wing Chau in The Big Short (2015). On television he
+  has been in Smallville, Arrow, Hell on Wheels, The Expanse and Wu Assassins (2019).
+timeline:
+- date: "1967-08-13"
+  text: "Born in Hong Kong"
+- date: "1990"
+  text: "Last Flight Out, his first film"
+- date: "1994"
+  text: "Street Fighter, as Ryu"
+- date: "2012"
+  text: "Arrow, as Yao Fei"
+- date: "2015"
+  text: "The Big Short, as Wing Chau"
+- date: "2017"
+  text: "The Expanse, as Admiral Nguyễn"
+- date: "2019"
+  text: "Wu Assassins, as Uncle Six"
 sources:
 - title: Byron Mann - Wikipedia
   url: https://en.wikipedia.org/wiki/Byron_Mann
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Byron Mann"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

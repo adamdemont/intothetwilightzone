@@ -6,17 +6,42 @@ died_place: "Tarzana, California"
 roles:
 - director
 - producer
-bio: >-
-  Arnold Laven directed The Rack (1956), MGM's film of Rod Serling's teleplay about a Korean War POW tried for collaborating,
-  starring Paul Newman. With partners Jules Levy and Arthur Gardner he produced television westerns including The
-  Rifleman and The Big Valley.
 relevance: related
 ids:
   wikidata: Q695676
   imdb: nm0491852
+bio: >-
+  Arnold Laven directed The Rack (1956), the film made from Rod Serling's television play about a soldier on
+  trial for helping the enemy in a prison camp, with Paul Newman and Lee Marvin. Born in Chicago, Illinois,
+  he began in the mail room at Warner Bros. In the Second World War he served in the First Motion Picture
+  Unit, which he called "the best film school in the world." In 1951 he founded a production company with
+  two friends, Jules Levy and Arthur Gardner. He directed The Monster That Challenged the World (1957), but
+  the company's great success was on television. He had the idea for The Rifleman (1958 to 1963), a western
+  about a father and his son, and developed it with Sam Peckinpah. The company also made The Big Valley. He
+  directed television for more than thirty years.
+timeline:
+- date: "1922-02-03"
+  text: "Born in Chicago, Illinois"
+- date: "1942"
+  text: "Joins the First Motion Picture Unit"
+- date: "1951"
+  text: "Founds a production company with Jules Levy and Arthur Gardner"
+- date: "1953"
+  text: "Vice Squad"
+- date: "1956-11-02"
+  text: "The Rack"
+- date: "1958"
+  text: "The Rifleman begins"
+- date: "1965"
+  text: "The Big Valley begins"
+- date: "1992"
+  text: "Receives a Golden Boot Award"
+- date: "2009-09-13"
+  text: "Dies in Tarzana, California, aged 87"
 sources:
 - title: Arnold Laven - Wikipedia
   url: https://en.wikipedia.org/wiki/Arnold_Laven
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Rack (1956 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Rack_(1956_film)
 - title: "Wikidata: Arnold Laven"
@@ -24,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1922-02-23 to 1922-02-03: Wikidata and the Wikipedia article (revision 1373374284) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/producers

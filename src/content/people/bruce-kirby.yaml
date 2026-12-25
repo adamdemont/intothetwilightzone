@@ -2,20 +2,43 @@ name: Bruce Kirby
 roles:
 - actor
 - voice actor
-born: '1925-04-24'
+born: "1925-04-28"
+born_place: "New York City, New York"
+died_place: "Los Angeles, California"
 died: '2021-01-24'
-bio: >-
-  Bruce Kirby voiced a role in The Twilight Zone Radio Dramas' adaptation of "What You Need." A character actor
-  for more than half a century, he is best remembered as Sergeant George Kramer on Columbo and was the father of
-  actor Bruno Kirby.
 relevance: core
+bio: >-
+  Bruce Kirby was the old peddler Pedott, who always has the very thing his customer is about to need, in
+  the radio drama of Rod Serling's "What You Need." His son Bruno Kirby starred with him. Born Bruno
+  Giovanni Quidaciolu in New York City, he was on television by 1955, and went on working for more than
+  fifty years. He was Officer Kissel in Car 54, Where Are You?, District Attorney Rogoff in L.A. Law and,
+  most memorably, Sergeant Kramer, in six episodes of Columbo. His films include Catch-22 (1970) and Stand
+  by Me (1986), in which the store he runs has his own family name, Quidaciolu's. On Broadway he was in
+  Death of a Salesman in 1984.
+timeline:
+- date: "1925-04-28"
+  text: "Born in New York City"
+- date: "1955"
+  text: "Goodyear Television Playhouse"
+- date: "1961"
+  text: "Car 54, Where Are You?, as Officer Kissel"
+- date: "1970"
+  text: "Catch-22"
+- date: "1984"
+  text: "Death of a Salesman, on Broadway"
+- date: "1986"
+  text: "Stand by Me"
+- date: "2021-01-24"
+  text: "Dies in Los Angeles, California, aged 95"
 sources:
 - title: Bruce Kirby - Wikipedia
-  url: https://en.wikipedia.org/wiki/Bruce_Kirby
+  url: https://en.wikipedia.org/wiki/Bruce_Kirby_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

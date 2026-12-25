@@ -4,16 +4,39 @@ roles:
 - voice actor
 born: '1952-04-19'
 born_place: "Havana, Cuba"
-bio: >-
-  Tony Plana voiced roles in The Twilight Zone Radio Dramas' versions of "The Mirror" and "Young Man's Fancy." The
-  Cuban-born actor is known as Ignacio Suarez on Ugly Betty and for films including Salvador and Born in East L.A.
 relevance: core
 ids:
   wikidata: Q544692
   imdb: nm0686470
+bio: >-
+  Tony Plana starred in two of The Twilight Zone Radio Dramas. He is Ramos Clemente, the dictator who sees
+  his killers in a mirror, in Rod Serling's "The Mirror," and Alex Walker, who cannot let go of his mother's
+  house, in "Young Man's Fancy." Born in Havana, Cuba, he came to Miami with his family in 1960, and trained
+  at the Royal Academy of Dramatic Art in London. He was the first to play Rudy in Zoot Suit, by Luis
+  Valdez, on the stage and in the 1981 film. His films include An Officer and a Gentleman (1982), Three
+  Amigos (1986) and Lone Star (1996). From 2006 to 2010 he was Ignacio Suarez in Ugly Betty. He founded the
+  East L.A. Classic Theatre in 1995, and was the voice of Manny in the game Grim Fandango (1998).
+timeline:
+- date: "1952-04-19"
+  text: "Born in Havana, Cuba"
+- date: "1960"
+  text: "Moves to Miami with his family"
+- date: "1981"
+  text: "Zoot Suit, as Rudy"
+- date: "1986"
+  text: "Three Amigos"
+- date: "1995"
+  text: "Founds the East L.A. Classic Theatre"
+- date: "1996"
+  text: "Lone Star"
+- date: "1998"
+  text: "Grim Fandango, as the voice of Manny Calavera"
+- date: "2006"
+  text: "Ugly Betty, as Ignacio Suarez"
 sources:
 - title: Tony Plana - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Plana
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Tony Plana"
@@ -21,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

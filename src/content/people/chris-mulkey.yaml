@@ -1,25 +1,48 @@
 name: Chris Mulkey
-born: '1948'
 born_place: "Viroqua, Wisconsin"
 roles:
 - actor
-bio: >-
-  Chris Mulkey appeared in "The Junction" (1987), the 1985 revival's story of two miners from different eras trapped
-  together underground. He is known as Hank Jennings on Twin Peaks and for character work in 48 Hrs., Patti Rocks,
-  Captain Phillips and Whiplash.
+born: "1948-05-03"
 relevance: core
 ids:
   wikidata: Q1189389
   imdb: nm0611889
+bio: >-
+  Chris Mulkey was Ray Dobson, a miner of 1912 trapped with a man from the 1980s, in "The Junction" (1987).
+  Born in Viroqua, Wisconsin, he has been acting on screen since 1975, and is also a singer and songwriter
+  of blues and Americana. He is best known as Hank Jennings in 13 episodes of Twin Peaks (1990 to 1991).
+  Before that he was Jack DeVries in The Hidden (1987), Billy Regis in Patti Rocks (1988) and the main
+  character in the long music video for Supertramp's Brother Where You Bound (1985). He was a regular in the
+  series Any Day Now, and has been in Cloverfield (2008), Captain Phillips (2013), Boardwalk Empire and
+  Justified.
+timeline:
+- date: "1948-05-03"
+  text: "Born in Viroqua, Wisconsin"
+- date: "1985"
+  text: "Brother Where You Bound, a video for Supertramp"
+- date: "1987"
+  text: "The Hidden"
+- date: "1987-02-21"
+  text: "The Twilight Zone, \"The Junction\""
+- date: "1988"
+  text: "Patti Rocks, as Billy Regis"
+- date: "1990"
+  text: "Twin Peaks, as Hank Jennings"
+- date: "1998"
+  text: "Any Day Now"
+- date: "2013"
+  text: "Captain Phillips"
 sources:
 - title: Chris Mulkey - Wikipedia
   url: https://en.wikipedia.org/wiki/Chris_Mulkey
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Chris Mulkey"
   url: https://www.wikidata.org/wiki/Q1189389
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:
