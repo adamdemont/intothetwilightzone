@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1945-11-16'
 born_place: "Dallas, Texas"
-bio: >-
-  Steve Railsback played Johnny, a trucker who hauls the damned to Hell and begins to question who is being sent
-  there, in "Dead Run" (1986), from Greg Bear's story. He played Charles Manson in Helter Skelter and starred in
-  The Stunt Man and Lifeforce.
 relevance: core
 ids:
   wikidata: Q549961
   imdb: nm0706883
+bio: >-
+  Steve Railsback was Johnny Davis in "Dead Run" (1986), an out-of-work trucker who takes a job hauling
+  souls to Hell and begins to question who is being sent there. Alan Brennert wrote it from Greg Bear's
+  story. Born in Dallas, Texas, he studied with Lee Strasberg and at the Actors Studio, and spent about ten
+  years in New York theater. Elia Kazan gave him his first film, The Visitors, in 1972. He played Charles
+  Manson in the miniseries Helter Skelter (1976), Cameron in The Stunt Man (1980), and Colonel Carlsen in
+  Lifeforce (1985). On The X-Files he was Duane Barry in two episodes of 1994. He played Ed Gein in a film
+  of 2000 that he also helped produce, and he appears in the first episode of Supernatural.
+timeline:
+- date: "1945-11-16"
+  text: "Born in Dallas, Texas"
+- date: "1972"
+  text: "The Visitors, his first film"
+- date: "1976"
+  text: "Helter Skelter, as Charles Manson"
+- date: "1980"
+  text: "The Stunt Man"
+- date: "1985"
+  text: "Lifeforce"
+- date: "1986-02-21"
+  text: "The Twilight Zone, \"Dead Run,\" as Johnny Davis"
+- date: "1994"
+  text: "The X-Files, as Duane Barry"
+- date: "2000"
+  text: "In the Light of the Moon, as Ed Gein"
 sources:
 - title: Steve Railsback - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Railsback
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Steve Railsback"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

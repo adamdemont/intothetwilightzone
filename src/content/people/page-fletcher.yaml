@@ -3,22 +3,40 @@ born: '1950-02-25'
 born_place: "Bass River, Canada"
 roles:
 - actor
-bio: >-
-  Page Fletcher appeared in "Cat and Mouse" (1989), one of the last episodes of the Toronto-made 1985 revival. The
-  Canadian actor is best known as the Hitchhiker, the host of HBO's anthology The Hitchhiker.
 relevance: core
 ids:
   wikidata: Q4355121
   imdb: nm0282088
+bio: >-
+  Page Fletcher was the charming Guillaume de Marchaux in "Cat and Mouse" (1989), a man whose days are
+  shaped by a strange curse, and with whom a shy, lonely woman falls in love. Christy Marx wrote it and Eric
+  Till directed. Fletcher came to the series with an anthology of his own behind him. He played the title
+  role in The Hitchhiker, the HBO series of dark tales, as the host who introduces each story. Born in Bass
+  River, Nova Scotia, he made his film debut in the horror film Humongous (1982). He was later RoboCop in
+  the four-part RoboCop: Prime Directives. His last listed work is the television film Haven't We Met
+  Before? (2002), and he has retired from acting.
+timeline:
+- date: "1982"
+  text: "Humongous, his first film"
+- date: "1984"
+  text: "The Hitchhiker, in the title role"
+- date: "1989-03-04"
+  text: "The Twilight Zone, \"Cat and Mouse\""
+- date: "2001"
+  text: "RoboCop: Prime Directives, as RoboCop"
+- date: "2002"
+  text: "Haven't We Met Before?"
 sources:
 - title: Page Fletcher - Wikipedia
   url: https://en.wikipedia.org/wiki/Page_Fletcher
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Page Fletcher"
   url: https://www.wikidata.org/wiki/Q4355121
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

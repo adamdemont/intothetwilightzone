@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1948-09-25'
 born_place: "Rochester, New York"
-bio: >-
-  Mimi Kennedy starred in "Aqua Vita" (1986), a 1985 revival segment about a woman who becomes dependent on a water
-  that keeps her looking young. She played Abby O'Neil on Dharma & Greg and Marjorie on Mom, and is also a writer
-  and activist.
 relevance: core
 ids:
   wikidata: Q434661
   imdb: nm0448252
+bio: >-
+  Mimi Kennedy was Christie in "Aqua Vita" (1986), a television news anchor about to turn forty who fears
+  being replaced by a younger face, and finds a bottled water that restores her youth at a price. Paul
+  Tucker directed it. Born in Rochester, New York, she started with the Rochester Community Players and
+  attended Smith College. She starred in the variety series 3 Girls 3 in 1977, and in the comedies The Two
+  of Us and Spencer in the years before her Twilight Zone. She was Ruth Sloan in the drama Homefront
+  (1991–93), Abby O'Neil on Dharma & Greg (1997–2002), and Marjorie on Mom (2013–21), which brought a
+  Critics' Choice nomination. Her films include Pump Up the Volume, Erin Brockovich and Midnight in Paris.
+timeline:
+- date: "1948-09-25"
+  text: "Born in Rochester, New York"
+- date: "1977"
+  text: "3 Girls 3"
+- date: "1981"
+  text: "The Two of Us"
+- date: "1986-10-04"
+  text: "The Twilight Zone, \"Aqua Vita,\" as Christie"
+- date: "1991"
+  text: "Homefront, as Ruth Sloan"
+- date: "1997"
+  text: "Dharma & Greg, as Abby O'Neil"
+- date: "2013"
+  text: "Mom, as Marjorie"
 sources:
 - title: Mimi Kennedy - Wikipedia
   url: https://en.wikipedia.org/wiki/Mimi_Kennedy
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Mimi Kennedy"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

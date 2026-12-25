@@ -5,23 +5,44 @@ born_place: "Chicago, Illinois"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Avery Schreiber co-starred in "Act Break" (1985), the 1985-revival segment about a struggling playwright who wishes
-  for success and is sent back in time to Shakespeare's era. A Second City alumnus, he formed a comedy team with
-  Jack Burns and became known for Doritos commercials and the sitcom My Mother the Car.
 relevance: core
 ids:
   wikidata: Q2874245
   imdb: nm0775213
+bio: >-
+  Avery Schreiber was the landlord in "Act Break" (1985), a comedy about a struggling playwright who wishes
+  himself into the past. James Coco played the writer, and Theodore J. Flicker directed. Born in Chicago,
+  Schreiber began at the Goodman Theatre and then joined The Second City. With Jack Burns he formed the
+  comedy team Burns and Schreiber, and the two had their own hour on television in 1973. He was Captain
+  Manzini on My Mother the Car (1965–66), and a recurring guest on Chico and the Man. A long run of
+  commercials for Doritos in the 1970s and 1980s made his face known everywhere. He was in Don't Drink the
+  Water (1969) and Robin Hood: Men in Tights (1993), and a guest on The Muppet Show.
+timeline:
+- date: "1935-04-09"
+  text: "Born in Chicago, Illinois"
+- date: "1965"
+  text: "My Mother the Car, as Captain Manzini"
+- date: "1973"
+  text: "The Burns and Schreiber Comedy Hour"
+- date: "1976"
+  text: "The Muppet Show"
+- date: "1985-11-15"
+  text: "The Twilight Zone, \"Act Break,\" as the landlord"
+- date: "1993"
+  text: "Robin Hood: Men in Tights"
+- date: "2002-01-07"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Avery Schreiber - Wikipedia
   url: https://en.wikipedia.org/wiki/Avery_Schreiber
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Avery Schreiber"
   url: https://www.wikidata.org/wiki/Q2874245
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

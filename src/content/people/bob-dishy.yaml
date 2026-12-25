@@ -2,16 +2,39 @@ name: Bob Dishy
 born: '1934-05-11'
 roles:
 - actor
-bio: >-
-  Bob Dishy co-starred with Avery Schreiber in "Act Break" (1985), the 1985-revival segment about a playwriting
-  partner who wishes his way into Shakespeare's London. A Broadway and film comic actor, he appeared in Lovers and
-  Other Strangers and The Last Married Couple in America.
+born_place: "Brooklyn, New York"
 relevance: core
+bio: >-
+  Bob Dishy played both Harry and William Shakespeare in "Act Break" (1985), a comedy about a struggling
+  playwright, played by James Coco, who uses a magical amulet to wish himself into the past in search of a
+  collaborator. Theodore J. Flicker directed it. Born in Brooklyn, New York, Dishy studied drama at Syracuse
+  University, class of 1955, and went on stage the same year as a replacement in Damn Yankees. He was a
+  regular on the satirical series That Was the Week That Was in 1964 and 1965, and appeared with Liza
+  Minnelli in Flora, the Red Menace on Broadway in 1965. His films include Lovers and Other Strangers (1970)
+  and Along Came Polly (2004). On television he was Sergeant Wilson on Columbo, and a guest on The Golden
+  Girls and Frasier.
+timeline:
+- date: "1934-05-11"
+  text: "Born in Brooklyn, New York"
+- date: "1955"
+  text: "Damn Yankees, his first stage role"
+- date: "1964"
+  text: "That Was the Week That Was"
+- date: "1965"
+  text: "Flora, the Red Menace, on Broadway"
+- date: "1970"
+  text: "Lovers and Other Strangers"
+- date: "1985-11-15"
+  text: "The Twilight Zone, \"Act Break,\" as Harry and Shakespeare"
+- date: "2004"
+  text: "Along Came Polly"
 sources:
 - title: Bob Dishy - Wikipedia
   url: https://en.wikipedia.org/wiki/Bob_Dishy
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

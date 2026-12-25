@@ -1,21 +1,44 @@
 name: Frances Hyland
 roles:
 - actor
+born_place: "Shaunavon, Canada"
 born: '1927-04-25'
 died: '2004-07-11'
-born_place: "Saskatchewan, Canada"
 died_place: "Toronto, Canada"
-bio: >-
-  Frances Hyland appeared in "Dream Me a Life" (1988), a segment of the 1980s revival's Toronto-made third season,
-  opposite Eddie Albert. One of Canada's most admired stage actresses, she was a mainstay of the Stratford Festival
-  from its early years and was named an Officer of the Order of Canada.
 relevance: core
 ids:
   wikidata: Q1440804
   imdb: nm0405082
+bio: >-
+  Frances Hyland was Laura in "Dream Me a Life" (1988), the silent, withdrawn woman in a retirement home
+  whose recurring dream a bitter widower begins to share. Eddie Albert played the widower. J. Michael
+  Straczynski wrote it, and Allan King directed. Hyland was one of the leading stage actors of Canada. Born
+  in Shaunavon, Saskatchewan, she studied English at the University of Saskatchewan and then won a
+  scholarship to the Royal Academy of Dramatic Art in London, and a silver medal there. She made her West
+  End debut as Stella in A Streetcar Named Desire. She was Isabella in Measure for Measure in 1954 in the
+  opening years of the Stratford Festival, where she spent ten seasons and directed Othello in 1979. On
+  television she was Nanny Louisa on Road to Avonlea.
+timeline:
+- date: "1927-04-25"
+  text: "Born in Shaunavon, Saskatchewan"
+- date: "1954"
+  text: "Measure for Measure, at the Stratford Festival"
+- date: "1970"
+  text: "Officer of the Order of Canada"
+- date: "1979"
+  text: "Directs Othello at Stratford"
+- date: "1988-10-22"
+  text: "The Twilight Zone, \"Dream Me a Life,\" as Laura"
+- date: "1990"
+  text: "Road to Avonlea, as Nanny Louisa"
+- date: "1994"
+  text: "Governor General's Performing Arts Award"
+- date: "2004-07-11"
+  text: "Dies in Toronto, Canada"
 sources:
 - title: Frances Hyland - Wikipedia
   url: https://en.wikipedia.org/wiki/Frances_Hyland
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Frances Hyland"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

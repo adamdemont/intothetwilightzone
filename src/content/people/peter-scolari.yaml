@@ -5,17 +5,38 @@ born: '1955-09-12'
 died: '2021-10-22'
 born_place: "New Rochelle, New York"
 died_place: "Manhattan, New York"
-bio: >-
-  Peter Scolari starred in "The Trance" (1988), a third-season revival episode about a phony channeler who begins
-  to speak for something genuinely evil. He co-starred with Tom Hanks in Bosom Buddies (1980-82), played the producer
-  Michael Harris on Newhart, and late in his career won an Emmy for playing Lena Dunham's father on Girls.
 relevance: core
 ids:
   wikidata: Q1740243
   imdb: nm0778642
+bio: >-
+  Peter Scolari was Leonard Randall in "The Trance" (1988), a phony psychic who pretends to channel an
+  ancient sage until something real begins to speak through him. Born in New Rochelle, New York, he left
+  Occidental College after a year, joined the Colonnades Theatre Lab in Manhattan, and learned mime and the
+  unicycle. He starred in Bosom Buddies from 1980 to 1982. On Newhart, from 1984 to 1990, he had three Emmy
+  nominations, the second in the year of his Twilight Zone. He starred in Honey, I Shrunk the Kids: The TV
+  Show, and was on Broadway in Hairspray, Lucky Guy, Bronx Bombers and Wicked. He won an Emmy in 2016 for
+  Girls. His last series was Evil. William Sanderson, a fellow regular of Newhart, led another episode, "The
+  Call," a week earlier.
+timeline:
+- date: "1955-09-12"
+  text: "Born in New Rochelle, New York"
+- date: "1980"
+  text: "Bosom Buddies"
+- date: "1984"
+  text: "Newhart"
+- date: "1988-11-26"
+  text: "The Twilight Zone, \"The Trance,\" as Leonard Randall"
+- date: "1997"
+  text: "Honey, I Shrunk the Kids: The TV Show"
+- date: "2016"
+  text: "Emmy for Girls"
+- date: "2021-10-22"
+  text: "Dies in Manhattan, New York"
 sources:
 - title: Peter Scolari - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Scolari
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Peter Scolari"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

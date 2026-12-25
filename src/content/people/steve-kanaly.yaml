@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1946-03-14'
 born_place: "Burbank, California"
-bio: >-
-  Steve Kanaly appeared in "Stranger in Possum Meadows" (1989), a third-season episode of the 1985 revival produced
-  in Canada for syndication. He is best known as Ray Krebbs, the ranch foreman and half-brother of J. R. Ewing,
-  on Dallas, and appeared in John Milius's Dillinger and The Wind and the Lion.
 relevance: core
 ids:
   wikidata: Q471957
   imdb: nm0437076
+bio: >-
+  Steve Kanaly was Scout, the gentle visitor who collects specimens for another planet, in "Stranger in
+  Possum Meadows" (1989), a third-season episode of the 1985 series directed by Sturla Gunnarsson. Born in
+  Burbank, California, he attended California State University, Northridge. He had never acted when the
+  writer John Milius recommended him to John Huston for The Life and Times of Judge Roy Bean (1972).
+  Milius's own Dillinger, The Wind and the Lion and Big Wednesday followed. He is best known as Ray Krebbs,
+  the ranch foreman of Dallas, from 1978 to 1989, and he came back to the part for the revival of 2012. It
+  won him three Soap Opera Digest Awards. He was also Seabone Hunkle in All My Children in the 1990s.
+timeline:
+- date: "1946-03-14"
+  text: "Born in Burbank, California"
+- date: "1972"
+  text: "The Life and Times of Judge Roy Bean, his first film"
+- date: "1973"
+  text: "Dillinger"
+- date: "1978"
+  text: "Dallas, as Ray Krebbs"
+- date: "1984"
+  text: "First of three Soap Opera Digest Awards"
+- date: "1989-01-14"
+  text: "The Twilight Zone, \"Stranger in Possum Meadows,\" as Scout"
+- date: "2012"
+  text: "Returns as Ray Krebbs in the Dallas revival"
 sources:
 - title: Steve Kanaly - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Kanaly
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Steve Kanaly"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

@@ -1,20 +1,40 @@
 name: Ned Bellamy
-born: '1957'
 born_place: "Dayton, Ohio"
 roles:
 - actor
 - voice actor
-bio: >-
-  Ned Bellamy appeared in "The After Hours," the 1986 remake of the original-series mannequin story for the first
-  revival, and voiced a role in the radio drama "Ten Days." He is a prolific character actor whose films include
-  Ed Wood, in which he played Dr. Tom Mason, and whose television work spans dozens of series from the 1980s on.
+born: "1957-05-07"
 relevance: core
 ids:
   wikidata: Q1139190
   imdb: nm0068709
+bio: >-
+  Ned Bellamy was the thin man in "The After Hours" (1986), the new version of the original series' story
+  about the mannequins of a department store. Bruce Malmuth directed it. He was later heard in "Ten Days,"
+  an episode of The Twilight Zone Radio Dramas. Born in Dayton, Ohio, he studied at UCLA, and after
+  graduating he and Tim Robbins were among the founders of The Actors' Gang, a Los Angeles theater company.
+  He made his television debut in The Waltons in 1979. In 1994 he was in both Ed Wood, as Dr. Tom Mason, and
+  The Shawshank Redemption, as Youngblood. He was Eddie in "The Fatigues," an episode of Seinfeld, and has
+  been in Treme, Django Unchained, and Under the Dome, as the Reverend Lester Coggins.
+timeline:
+- date: "1957-05-07"
+  text: "Born in Dayton, Ohio"
+- date: "1979"
+  text: "The Waltons, his television debut"
+- date: "1986-10-18"
+  text: "The Twilight Zone, \"The After Hours,\" as the thin man"
+- date: "1994"
+  text: "Ed Wood and The Shawshank Redemption"
+- date: "1996"
+  text: "Seinfeld, \"The Fatigues\""
+- date: "2012"
+  text: "Django Unchained"
+- date: "2013"
+  text: "Under the Dome"
 sources:
 - title: Ned Bellamy - Wikipedia
   url: https://en.wikipedia.org/wiki/Ned_Bellamy
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Ned Bellamy - TCM
   url: https://tcm.com/tcmdb/person/13187%7C0/Ned-Bellamy
 - title: "Wikidata: Ned Bellamy"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

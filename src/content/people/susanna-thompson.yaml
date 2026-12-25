@@ -3,17 +3,35 @@ roles:
 - actor
 born: '1958-01-27'
 born_place: "San Diego, California"
-bio: >-
-  Susanna Thompson appeared in "Upgrade" (2002), an episode of the UPN revival in which a woman replaces her family
-  with improved versions. She played the Borg Queen on Star Trek: Voyager, Karen Sammler on Once and Again and Moira
-  Queen on Arrow.
 relevance: core
 ids:
   wikidata: Q442661
   imdb: nm0860749
+bio: >-
+  Susanna Thompson was Annie in "Upgrade" (2002), a dissatisfied housewife who daydreams of a better husband
+  and better children, and finds her family being replaced to order. Robert Hewitt Wolfe, a writer of Star
+  Trek: Deep Space Nine, wrote it. Thompson had been on that series in "Rejoined" (1995), and was the Borg
+  Queen on Star Trek: Voyager in 1999 and 2000. Born in San Diego, California, she took a degree in drama at
+  San Diego State University. She was Karen Sammler on Once and Again (1999–2002). Her films include Little
+  Giants, Ghosts of Mississippi, Random Hearts and Dragonfly. Later came NCIS, Kings, Timeless, and Moira
+  Queen on Arrow from 2012.
+timeline:
+- date: "1958-01-27"
+  text: "Born in San Diego, California"
+- date: "1995"
+  text: "Star Trek: Deep Space Nine, \"Rejoined\""
+- date: "1999"
+  text: "Once and Again, and Star Trek: Voyager as the Borg Queen"
+- date: "2002-10-30"
+  text: "The Twilight Zone, \"Upgrade,\" as Annie"
+- date: "2009"
+  text: "Kings"
+- date: "2012"
+  text: "Arrow, as Moira Queen"
 sources:
 - title: Susanna Thompson - Wikipedia
   url: https://en.wikipedia.org/wiki/Susanna_Thompson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Susanna Thompson"
@@ -21,7 +39,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

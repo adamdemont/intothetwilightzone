@@ -5,23 +5,43 @@ born_place: "Brooklyn, New York"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Theresa Saldana appeared in "Dead Woman's Shoes," the 1985 revival's remake of the original-series episode with
-  Helen Mirren. She played Joe Pesci's on-screen wife in Raging Bull and Rachel Scali on The Commish. After surviving
-  a near-fatal stabbing by an obsessed stalker in 1982, she founded the advocacy group Victims for Victims and campaigned
-  for anti-stalking laws.
 relevance: core
 ids:
   wikidata: Q448606
   imdb: nm0757854
+bio: >-
+  Theresa Saldana was Inez in "Dead Woman's Shoes" (1985), a new version of the original series' "Dead Man's
+  Shoes," with Helen Mirren as the timid clerk taken over by the owner of a pair of high heels. Peter Medak
+  directed. Born in Brooklyn, New York, Saldana began acting classes at 12, and was noticed in an Off
+  Broadway musical, The New York City Street Show, in 1977. Her first films were Nunzio and I Wanna Hold
+  Your Hand, both of 1978, and in 1980 she was Lenora LaMotta in Raging Bull. In 1984 she played herself in
+  Victims for Victims, a television film about the attack she survived in 1982. She was Rachel Scali on The
+  Commish from 1991 to 1996, and had a Golden Globe nomination for it.
+timeline:
+- date: "1954-08-20"
+  text: "Born in Brooklyn, New York"
+- date: "1978"
+  text: "Nunzio and I Wanna Hold Your Hand"
+- date: "1980"
+  text: "Raging Bull, as Lenora LaMotta"
+- date: "1984"
+  text: "Victims for Victims, as herself"
+- date: "1985-11-22"
+  text: "The Twilight Zone, \"Dead Woman's Shoes,\" as Inez"
+- date: "1991"
+  text: "The Commish, as Rachel Scali"
+- date: "2016-06-06"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Theresa Saldana - Wikipedia
   url: https://en.wikipedia.org/wiki/Theresa_Saldana
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Theresa Saldana"
   url: https://www.wikidata.org/wiki/Q448606
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

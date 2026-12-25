@@ -5,17 +5,40 @@ born: '1936-04-29'
 died: '2005-06-13'
 born_place: "Memphis, Tennessee"
 died_place: "Northridge, California"
-bio: >-
-  Lane Smith appeared in "Profile in Silver" (1986), J. Neil Schulman's Kennedy time-travel story for the 1980s
-  revival. A Southern character actor, he played Richard Nixon in The Final Days, the prosecutor in My Cousin Vinny
-  and editor Perry White on Lois & Clark.
 relevance: core
 ids:
   wikidata: Q740939
   imdb: nm0809031
+bio: >-
+  Lane Smith was Professor Joseph Fitzgerald in "Profile in Silver" (1986), a historian from the future,
+  descended from John F. Kennedy, who goes to Dallas in November 1963 to watch the assassination and is
+  tempted to step in. J. Neil Schulman wrote it. Born in Memphis, Tennessee, Smith served two years in the
+  Army and studied at the Actors Studio in the years when Dustin Hoffman and Al Pacino were there. His first
+  film was Maidstone (1970). On the stage he won a Drama Desk Award for Glengarry Glen Ross. He was in Red
+  Dawn, Places in the Heart and the series V in 1984. Three years after his Twilight Zone he played another
+  president, Richard Nixon, in The Final Days, and had a Golden Globe nomination. He was Perry White, the
+  editor in Lois & Clark, from 1993 to 1997.
+timeline:
+- date: "1936-04-29"
+  text: "Born in Memphis, Tennessee"
+- date: "1970"
+  text: "Maidstone, his first film"
+- date: "1984"
+  text: "Red Dawn, Places in the Heart and V"
+- date: "1986-03-07"
+  text: "The Twilight Zone, \"Profile in Silver,\" as Joseph Fitzgerald"
+- date: "1989"
+  text: "The Final Days, as Richard Nixon"
+- date: "1993"
+  text: "Lois & Clark, as Perry White"
+- date: "2000"
+  text: "The Legend of Bagger Vance, his last film"
+- date: "2005-06-13"
+  text: "Dies in Northridge, California"
 sources:
 - title: Lane Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Lane_Smith
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Lane Smith"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

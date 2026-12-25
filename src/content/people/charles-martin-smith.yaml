@@ -4,18 +4,40 @@ roles:
 - director
 born: '1953-10-30'
 born_place: "Van Nuys, California"
-bio: >-
-  Charles Martin Smith starred in "The Beacon" (1985) as Dr. Dennis Barrows, a doctor stranded in a coastal town
-  whose people make offerings to their lighthouse. He played Terry "the Toad" in American Graffiti, the biologist
-  in Never Cry Wolf and the accountant-agent Oscar Wallace in The Untouchables, and later directed films including
-  Dolphin Tale (2011).
 relevance: core
 ids:
   wikidata: Q730100
   imdb: nm0001747
+bio: >-
+  Charles Martin Smith was Dr. Dennis Barrows in "The Beacon" (1985), a doctor stranded in a coastal town
+  whose people revere their lighthouse and its beam. Martin Landau, a star of two episodes of the original
+  series, played opposite him, with a young Giovanni Ribisi. Gerd Oswald directed. Born in Van Nuys,
+  California, Smith was found by a talent agent in a school play and took a theater degree at California
+  State University, Northridge. He was Terry "the Toad" in American Graffiti (1973) and its sequel, and the
+  lead in Never Cry Wolf (1983). Starman and The Untouchables followed. He became a director too, with Air
+  Bud (1997), The Snow Walker (2003), which brought him Genie nominations for directing and writing, and
+  Dolphin Tale (2011). His Stone of Destiny won the BAFTA Scotland award for best feature.
+timeline:
+- date: "1953-10-30"
+  text: "Born in Van Nuys, California"
+- date: "1973"
+  text: "American Graffiti, as Terry \"the Toad\""
+- date: "1983"
+  text: "Never Cry Wolf"
+- date: "1985-12-06"
+  text: "The Twilight Zone, \"The Beacon,\" as Dr. Dennis Barrows"
+- date: "1987"
+  text: "The Untouchables"
+- date: "1997"
+  text: "Directs Air Bud"
+- date: "2003"
+  text: "Writes and directs The Snow Walker"
+- date: "2011"
+  text: "Directs Dolphin Tale"
 sources:
 - title: Charles Martin Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Martin_Smith
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Charles Martin Smith"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

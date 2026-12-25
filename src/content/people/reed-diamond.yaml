@@ -3,22 +3,44 @@ born: '1967-07-20'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Reed Diamond appeared in "Into the Light," an episode of the 2002 UPN Twilight Zone. He played Detective Mike
-  Kellerman on Homicide: Life on the Street and Laurence Dominic on Joss Whedon's Dollhouse, with many other television
-  and film roles.
 relevance: core
 ids:
   wikidata: Q977086
   imdb: nm0224703
+bio: >-
+  Reed Diamond was the gym teacher and boyfriend of Rachel in "Into the Light" (2003), about a schoolteacher
+  who can tell from a face that someone is about to die. Lou Diamond Phillips directed it. Born in Brooklyn,
+  New York, Reed Diamond spent two years at the University of North Carolina and then trained at the
+  Juilliard School, in the drama class of 1991. Memphis Belle (1990) was an early film. He joined Homicide:
+  Life on the Street in 1995 as Detective Mike Kellerman, and was Terry Crowley in the first episode of The
+  Shield in 2002. He was in Spider-Man 2 and Good Night, and Good Luck, and on television in Journeyman, 24
+  and Franklin & Bash. He was Laurence Dominic in Dollhouse and the villain Daniel Whitehall in Agents of
+  S.H.I.E.L.D.
+timeline:
+- date: "1967-07-20"
+  text: "Born in Brooklyn, New York"
+- date: "1990"
+  text: "Memphis Belle"
+- date: "1995"
+  text: "Homicide: Life on the Street, as Mike Kellerman"
+- date: "2002"
+  text: "The Shield, as Terry Crowley"
+- date: "2003-02-12"
+  text: "The Twilight Zone, \"Into the Light\""
+- date: "2009"
+  text: "Dollhouse, as Laurence Dominic"
+- date: "2014"
+  text: "Agents of S.H.I.E.L.D., as Daniel Whitehall"
 sources:
 - title: Reed Diamond - Wikipedia
   url: https://en.wikipedia.org/wiki/Reed_Diamond
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Reed Diamond"
   url: https://www.wikidata.org/wiki/Q977086
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

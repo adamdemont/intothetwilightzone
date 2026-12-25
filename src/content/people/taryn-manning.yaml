@@ -4,22 +4,42 @@ born_place: "Falls Church, Virginia"
 roles:
 - actor
 - singer
-bio: >-
-  Taryn Manning appeared in "Fair Warning," an episode of the 2002 UPN Twilight Zone. She played in Crossroads and
-  8 Mile, and is best known as the inmate Tiffany "Pennsatucky" Doggett on Orange Is the New Black. She is also
-  a singer in the electronic duo Boomkat.
 relevance: core
 ids:
   wikidata: Q237669
   imdb: nm0543383
+bio: >-
+  Taryn Manning was Tina Bishop in "Fair Warning" (2003), a young florist who draws the attention of a pet
+  shop clerk whose personality keeps changing. David Weddle and Bradley Thompson wrote it. Born in Falls
+  Church, Virginia, she took acting and dance classes as a child. Her first film was Crazy/Beautiful in
+  2001, and Crossroads and 8 Mile came the year before her Twilight Zone. Her breakthrough was as Nola in
+  Hustle & Flow (2005). She was Cherry on Sons of Anarchy, appeared in Hawaii Five-0 from 2010 to 2019, and
+  played Pennsatucky on Orange Is the New Black from 2013 to 2019, sharing three Screen Actors Guild awards
+  with its cast. As a singer she topped the American dance charts with the duo Boomkat in 2003, and twice
+  more later.
+timeline:
+- date: "1978-11-06"
+  text: "Born in Falls Church, Virginia"
+- date: "2001"
+  text: "Crazy/Beautiful, her first film"
+- date: "2002"
+  text: "Crossroads and 8 Mile"
+- date: "2003-01-08"
+  text: "The Twilight Zone, \"Fair Warning,\" as Tina Bishop"
+- date: "2005"
+  text: "Hustle & Flow, as Nola"
+- date: "2013"
+  text: "Orange Is the New Black, as Pennsatucky"
 sources:
 - title: Taryn Manning - Wikipedia
   url: https://en.wikipedia.org/wiki/Taryn_Manning
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Taryn Manning"
   url: https://www.wikidata.org/wiki/Q237669
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

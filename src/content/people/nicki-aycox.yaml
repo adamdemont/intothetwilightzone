@@ -2,19 +2,42 @@ name: Nicki Aycox
 roles:
 - actor
 - musician
+died_place: "Duarte, California"
 born: '1975-05-26'
 died: '2022-11-16'
 born_place: "Hennessey, Oklahoma"
-bio: >-
-  Nicki Aycox is an American actress and musician from Hennessey, Oklahoma. In the 2002 revival episode
-  "Sanctuary" she played the injured biker whose working phone threatens the couple's paradise. Her other roles
-  include Minxie Hayes in Jeepers Creepers 2, Meg Masters on Supernatural and Jamie Allen on Dark Blue.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Nicki_Aycox
 relevance: core
 ids:
   wikidata: Q262241
   imdb: nm0043704
+bio: >-
+  Nicki Aycox was Rikki in "Sanctuary" (2002), the injured motorcyclist who arrives in a timeless paradise
+  with a working cell phone, and lets the outside world in. Born in Hennessey, Oklahoma, she began in
+  television with 3rd Rock from the Sun and Boy Meets World, and had a recurring part on Providence. The
+  year after her Twilight Zone she was Minxie Hayes in Jeepers Creepers 2. She had a recurring part on Cold
+  Case from 2004, was in the main cast of the war drama Over There in 2005, and in 2006 played Meg Masters
+  on Supernatural, the part most fans know. Her films include Perfect Stranger and The X-Files: I Want to
+  Believe, and she was in the main cast of Dark Blue. She was also a singer, and released Red Velvet Room in
+  2015.
+timeline:
+- date: "1975-05-26"
+  text: "Born in Hennessey, Oklahoma"
+- date: "2002-11-20"
+  text: "The Twilight Zone, \"Sanctuary,\" as Rikki"
+- date: "2003"
+  text: "Jeepers Creepers 2, as Minxie Hayes"
+- date: "2005"
+  text: "Over There"
+- date: "2006"
+  text: "Supernatural, as Meg Masters"
+- date: "2009"
+  text: "Dark Blue"
+- date: "2015"
+  text: "Red Velvet Room, her first record"
+- date: "2022-11-16"
+  text: "Dies in Duarte, California"
 sources:
 - title: "Nicki Aycox - Wikipedia"
   url: https://en.wikipedia.org/wiki/Nicki_Aycox
@@ -26,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

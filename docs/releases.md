@@ -3,6 +3,14 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Fifty-one more people of the revivals
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 51 more people of the 1985 and 2002 series, among them Joan Allen, Robert Klein, Charles Martin Smith, Peter Scolari, Kenneth Mars, Melanie Mayron, Frances Hyland and the director Winrich Kolbe.
+
+Known not to work yet:
+- 688 of the 1876 people on the site still have a page under 60 words. Most had small parts, and many have no published biography.
+
 ## 2026-12-24 — Twenty leading people of the revivals
 
 Visitors can now:

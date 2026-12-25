@@ -1,26 +1,46 @@
 name: Winrich Kolbe
 born: '1940'
-died: '2012'
 born_place: "Germany"
 roles:
 - director
-bio: >-
-  Winrich Kolbe directed "Chosen" (2002), an episode of the 2002 Twilight Zone revival. The German-born director
-  is best known for his many Star Trek episodes, including the Next Generation finale "All Good Things...," which
-  won a Hugo Award.
+died: "2012-09"
 relevance: core
 ids:
   wikidata: Q178387
   imdb: nm0463926
+bio: >-
+  Winrich Kolbe directed "Chosen" (2002), an episode of the 2002 series about a down-and-out man who looks
+  into disappearances that may be linked to a pair of traveling evangelists. Ira Steven Behr wrote it. Both
+  men had worked on Star Trek: Deep Space Nine. Kolbe directed 48 episodes across four Star Trek series, 13
+  of them for Deep Space Nine. They include "All Good Things...," the last story of The Next Generation,
+  which won a Hugo Award in 1995, and "Caretaker," the first of Voyager. Born in Germany, he served in the
+  U.S. Army in the Vietnam War. He came up through television in the 1970s, and directed his first episodes
+  on Battlestar Galactica, where he was an associate producer. He later taught at the Savannah College of
+  Art and Design until 2007.
+timeline:
+- date: "1940"
+  text: "Born in Germany"
+- date: "1978"
+  text: "Battlestar Galactica, as associate producer and director"
+- date: "1995"
+  text: "Hugo Award for \"All Good Things...\"; directs \"Caretaker\""
+- date: "2002-11-06"
+  text: "The Twilight Zone, \"Chosen,\" as director"
+- date: "2007"
+  text: "Retires from teaching"
+- date: "2012-09"
+  text: "Dies in the United States"
 sources:
 - title: Winrich Kolbe - Wikipedia
   url: https://en.wikipedia.org/wiki/Winrich_Kolbe
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Winrich Kolbe"
   url: https://www.wikidata.org/wiki/Q178387
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

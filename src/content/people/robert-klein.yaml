@@ -4,17 +4,38 @@ roles:
 - comedian
 born: '1942-02-08'
 born_place: "The Bronx, New York"
-bio: >-
-  Comedian Robert Klein starred in "Wordplay" (1985), the first segment of the revival's premiere night, about a
-  salesman who wakes to find the meanings of everyday words have shifted. A pioneer of the HBO stand-up special,
-  he was nominated for a Tony Award for the musical They're Playing Our Song (1979).
 relevance: core
 ids:
   wikidata: Q725931
   imdb: nm0458951
+bio: >-
+  Robert Klein was Bill Lowery in "Wordplay" (1985), a salesman who finds that familiar words mean something
+  different to everyone but him. It was one of the stories shown on the opening night of the 1985 series,
+  written by Rockne S. O'Bannon and directed by Wes Craven, and a dramatic part for a man known as a
+  comedian. Born in the Bronx, he took degrees at Alfred University and Yale and joined The Second City in
+  1965. He made his Broadway debut in The Apple Tree the next year. In 1975 he starred in HBO's first
+  stand-up special and hosted Saturday Night Live. Two comedy albums had Grammy nominations, and They're
+  Playing Our Song brought him a Tony nomination in 1979. He hosted his own talk show, Robert Klein Time,
+  from 1986 to 1988.
+timeline:
+- date: "1942-02-08"
+  text: "Born in the Bronx, New York"
+- date: "1965"
+  text: "Joins The Second City"
+- date: "1966"
+  text: "The Apple Tree, his Broadway debut"
+- date: "1975"
+  text: "Stars in HBO's first stand-up special"
+- date: "1979"
+  text: "Tony nomination for They're Playing Our Song"
+- date: "1985-10-04"
+  text: "The Twilight Zone, \"Wordplay,\" as Bill Lowery"
+- date: "1986"
+  text: "Hosts Robert Klein Time"
 sources:
 - title: Robert Klein - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Klein
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Robert Klein"
@@ -22,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

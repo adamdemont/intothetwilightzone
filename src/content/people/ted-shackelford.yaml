@@ -3,17 +3,35 @@ roles:
 - actor
 born: '1946-06-23'
 born_place: "Oklahoma City, Oklahoma"
-bio: >-
-  Ted Shackelford starred in "The Crossing" (1988), a third-season episode of the 1985 revival about a priest haunted
-  by a vision connected to a fatal accident in his past. He is best known as Gary Ewing on Dallas and its long-running
-  spinoff Knots Landing.
 relevance: core
 ids:
   wikidata: Q1969220
   imdb: nm0787114
+bio: >-
+  Ted Shackelford was Father Mark Cassidy in "The Crossing" (1988), a priest haunted by visions of a burning
+  station wagon and the woman trapped inside, a sight tied to his own past. Paul Lynch directed it. Born in
+  Oklahoma City, Oklahoma, Shackelford attended the University of Denver and was Ray Gordon on the daytime
+  serial Another World from 1975 to 1977. He is best known as Gary Ewing, a part he played on Dallas and
+  then in 336 episodes of its spinoff, Knots Landing, from 1979 to 1993. He came back to it in the Dallas
+  revival in 2013. He was Lieutenant Brogan in the science fiction series Space Precinct (1994–95), and
+  played William and Jeffrey Bardwell on The Young and the Restless from 2006 to 2015.
+timeline:
+- date: "1946-06-23"
+  text: "Born in Oklahoma City, Oklahoma"
+- date: "1975"
+  text: "Another World, as Ray Gordon"
+- date: "1979"
+  text: "Knots Landing, as Gary Ewing"
+- date: "1988-10-08"
+  text: "The Twilight Zone, \"The Crossing,\" as Father Mark Cassidy"
+- date: "1994"
+  text: "Space Precinct"
+- date: "2006"
+  text: "The Young and the Restless"
 sources:
 - title: Ted Shackelford - Wikipedia
   url: https://en.wikipedia.org/wiki/Ted_Shackelford
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Ted Shackelford"
@@ -21,7 +39,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

@@ -5,23 +5,46 @@ born_place: "Silver City, New Mexico"
 died_place: "Martha's Vineyard, Massachusetts"
 roles:
 - actor
-bio: >-
-  Paul Benedict appeared in "Song of the Younger World" (1987), the 1985-revival episode about two boys in a reformatory
-  who escape by turning into wolves. He played the neighbor Harry Bentley on The Jeffersons and the Mad Painter
-  on Sesame Street.
 relevance: core
 ids:
   wikidata: Q1645740
   imdb: nm0070801
+bio: >-
+  Paul Benedict was in "Song of the Younger World" (1987), set at a harsh reform school in 1916, where a boy
+  falls in love with the warden's daughter and an old legend about changing shape offers them a way out.
+  Noel Black directed it. Born in Silver City, New Mexico, Benedict served in the Marine Corps and studied
+  at Suffolk University in Boston. He began acting in 1965 at the Theatre Company of Boston. He was Harry
+  Bentley, the neighbor on The Jeffersons, from 1975 to 1985, and children knew him as the man who paints
+  numbers on Sesame Street. His films include Jeremiah Johnson, The Goodbye Girl, This Is Spinal Tap and
+  Waiting for Guffman. On Broadway he was in Hughie with Al Pacino in 1996, and in The Music Man.
+timeline:
+- date: "1938-09-17"
+  text: "Born in Silver City, New Mexico"
+- date: "1965"
+  text: "Begins acting, at the Theatre Company of Boston"
+- date: "1972"
+  text: "Jeremiah Johnson"
+- date: "1975"
+  text: "The Jeffersons, as Harry Bentley"
+- date: "1984"
+  text: "This Is Spinal Tap"
+- date: "1987-07-17"
+  text: "The Twilight Zone, \"Song of the Younger World\""
+- date: "1996"
+  text: "Hughie, on Broadway"
+- date: "2008-12-01"
+  text: "Dies on Martha's Vineyard, Massachusetts"
 sources:
 - title: Paul Benedict - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Benedict
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Paul Benedict"
   url: https://www.wikidata.org/wiki/Q1645740
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

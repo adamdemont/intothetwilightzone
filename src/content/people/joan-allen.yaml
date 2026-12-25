@@ -3,17 +3,42 @@ roles:
 - actor
 born: '1956-08-20'
 born_place: "Rochelle, Illinois"
-bio: >-
-  Joan Allen appeared opposite Joe Mantegna in "Shelter Skelter" (1987), a 1980s-revival segment about a survivalist
-  who emerges from his fallout shelter after a nuclear scare. A Steppenwolf Theatre ensemble member who won a Tony
-  for Burn This, she earned Academy Award nominations for Nixon, The Crucible and The Contender.
 relevance: core
 ids:
   wikidata: Q229305
   imdb: nm0000260
+bio: >-
+  Joan Allen was Sally in "Shelter Skelter" (1987), about a man who has prepared for nuclear war and shuts
+  himself in his shelter when the sirens sound. Martha Coolidge directed, and Joe Mantegna played the lead.
+  Allen was then early in her screen career. Born in Rochelle, Illinois, she studied at Eastern Illinois and
+  Northern Illinois universities and joined the Steppenwolf Theatre Company of Chicago in 1977. She won a
+  Drama Desk Award for And a Nightingale Sang in 1984, made her first film the next year, and won a Tony for
+  Burn This. She has had three Oscar nominations: as Pat Nixon in Nixon, for The Crucible, and for The
+  Contender. She was in Pleasantville, played Pamela Landy in three of the Bourne films, and won a Canadian
+  Screen Award for Room in 2015.
+timeline:
+- date: "1956-08-20"
+  text: "Born in Rochelle, Illinois"
+- date: "1977"
+  text: "Joins the Steppenwolf Theatre Company"
+- date: "1984"
+  text: "Drama Desk Award for And a Nightingale Sang"
+- date: "1985"
+  text: "Compromising Positions, her first film"
+- date: "1987-05-21"
+  text: "The Twilight Zone, \"Shelter Skelter,\" as Sally"
+- date: "1995"
+  text: "Nixon, as Pat Nixon"
+- date: "1998"
+  text: "Pleasantville"
+- date: "2000"
+  text: "The Contender"
+- date: "2004"
+  text: "The Bourne Supremacy, as Pamela Landy"
 sources:
 - title: Joan Allen - Wikipedia
   url: https://en.wikipedia.org/wiki/Joan_Allen
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Joan Allen"
@@ -21,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

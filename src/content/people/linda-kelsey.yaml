@@ -3,16 +3,34 @@ roles:
 - actor
 born: '1946-07-28'
 born_place: "Minneapolis, Minnesota"
-bio: >-
-  Linda Kelsey appeared in "The Girl I Married" (1987), a 1980s-revival segment about a man who meets the idealistic
-  young woman his wife used to be. She received five Emmy nominations as reporter Billie Newman on Lou Grant.
 relevance: core
 ids:
   wikidata: Q512763
   imdb: nm0447057
+bio: >-
+  Linda Kelsey was Valerie in "The Girl I Married" (1987), about a husband and wife who each miss the
+  idealistic people they were when they first met, until the younger versions of themselves begin to appear.
+  J. M. DeMatteis wrote it and Philip DeGuere directed. Born in Minneapolis, Minnesota, Kelsey studied at
+  the University of Minnesota and acted with the Guthrie Theater for two years. Early television work
+  included The Rookies, Emergency! and The Mary Tyler Moore Show. She was the reporter Billie Newman on Lou
+  Grant from 1977 to 1982, and had an Emmy nomination in each of five years running, and three for the
+  Golden Globe. The year after her Twilight Zone she took a lead in the comedy Day by Day. She later
+  returned to the stage in Minneapolis and Saint Paul.
+timeline:
+- date: "1946-07-28"
+  text: "Born in Minneapolis, Minnesota"
+- date: "1977"
+  text: "Lou Grant, as Billie Newman"
+- date: "1978"
+  text: "First of five Emmy nominations in a row"
+- date: "1987-07-17"
+  text: "The Twilight Zone, \"The Girl I Married,\" as Valerie"
+- date: "1988"
+  text: "Day by Day"
 sources:
 - title: Linda Kelsey - Wikipedia
   url: https://en.wikipedia.org/wiki/Linda_Kelsey
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Linda Kelsey"
@@ -20,6 +38,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
