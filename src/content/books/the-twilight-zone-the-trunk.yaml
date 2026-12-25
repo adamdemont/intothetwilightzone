@@ -8,6 +8,9 @@ tags:
 - no-print-edition-confirmed
 - teleplay
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: "The episode the script was written for."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 locked: true
@@ -16,3 +19,4 @@ description: The teleplay by Jeremy Bertrand Finch and Paul Chitlik for "The Tru
   (self-published, 2026), a book of six Chitlik and Finch teleplays, may hold it; its contents were not readable.
 episodes:
 - 1985/the-trunk
+last_verified: '2026-12-25'

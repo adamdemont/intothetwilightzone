@@ -1766,6 +1766,17 @@
    "official": null
   }
  ],
+ "books/how-high-we-go-in-the-dark": [
+  {
+   "cat": "reading",
+   "sub": "books",
+   "group": "Novels",
+   "catTitle": "Reading",
+   "subTitle": "Books",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "books/i-am-legend-novel": [
   {
    "cat": "reading",
@@ -16217,6 +16228,17 @@
    "official": false
   }
  ],
+ "comics/ice-cream-man-image": [
+  {
+   "cat": "reading",
+   "sub": "comics",
+   "group": null,
+   "catTitle": "Reading",
+   "subTitle": "Comics",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "comics/mystery-comics-digest-12-the-twilight-zone": [
   {
    "cat": "reading",
@@ -19099,6 +19121,17 @@
    "official": false
   }
  ],
+ "connections/asemblance-2016--dreams-for-sale": [
+  {
+   "cat": "homages",
+   "sub": "inspired-by",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Inspired by",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "connections/austin-powers-international-man-of-mystery--number-12-looks-just-like-you": [
   {
    "cat": "homages",
@@ -20056,6 +20089,17 @@
    "official": false
   }
  ],
+ "connections/blazing-saddles--twilight-zone-1959": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "connections/blazing-saddles-mr-denton-on-doomsday": [
   {
    "cat": "homages",
@@ -20137,7 +20181,7 @@
   {
    "cat": "homages",
    "sub": "references",
-   "group": "Documented",
+   "group": "Confirmed by its makers",
    "catTitle": "Legacy by relationship",
    "subTitle": "References",
    "isNew": false,
@@ -20272,6 +20316,17 @@
    "group": "Confirmed by its makers",
    "catTitle": "Legacy by relationship",
    "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/creeped-out--twilight-zone-1959": [
+  {
+   "cat": "homages",
+   "sub": "inspired-by",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Inspired by",
    "isNew": false,
    "official": false
   }
@@ -20431,6 +20486,17 @@
   }
  ],
  "connections/edge-of-tomorrow--shadow-play": [
+  {
+   "cat": "homages",
+   "sub": "compared",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Compared to the show",
+   "isNew": true,
+   "official": false
+  }
+ ],
+ "connections/eerie-indiana--twilight-zone-1959": [
   {
    "cat": "homages",
    "sub": "compared",
@@ -21266,6 +21332,17 @@
    "official": false
   }
  ],
+ "connections/historias-para-no-dormir--twilight-zone-1959": [
+  {
+   "cat": "homages",
+   "sub": "compared",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Compared to the show",
+   "isNew": true,
+   "official": false
+  }
+ ],
  "connections/hoppity-hooper-the-traffic-zone--twilight-zone-1959": [
   {
    "cat": "homages",
@@ -21285,6 +21362,28 @@
    "catTitle": "Legacy by relationship",
    "subTitle": "References",
    "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/how-high-we-go-in-the-dark--five-characters-in-search-of-an-exit": [
+  {
+   "cat": "homages",
+   "sub": "inspired-by",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Inspired by",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/ice-cream-man-image--twilight-zone-1959": [
+  {
+   "cat": "homages",
+   "sub": "compared",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Compared to the show",
+   "isNew": true,
    "official": false
   }
  ],
@@ -21596,6 +21695,17 @@
    "official": false
   }
  ],
+ "connections/its-always-sunny-in-philadelphia--1959": [
+  {
+   "cat": "homages",
+   "sub": "inspired-by",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Inspired by",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "connections/ivan-campo-and-when-the-sky-was-opened--and-when-the-sky-was-opened": [
   {
    "cat": "homages",
@@ -21739,6 +21849,17 @@
    "official": false
   }
  ],
+ "connections/la-hora-marcada--twilight-zone-1959": [
+  {
+   "cat": "homages",
+   "sub": "compared",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Compared to the show",
+   "isNew": true,
+   "official": false
+  }
+ ],
  "connections/leave-it-to-beaver-beaver-on-tv--twilight-zone-1959": [
   {
    "cat": "homages",
@@ -21828,6 +21949,61 @@
   }
  ],
  "connections/lowbrow-antics-eye-of-the-beholder-pin-set--eye-of-the-beholder": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/luke-ski-the-twilight-zone--its-a-good-life": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/luke-ski-the-twilight-zone--living-doll": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/luke-ski-the-twilight-zone--the-monsters-are-due-on-maple-street": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/luke-ski-the-twilight-zone--time-enough-at-last": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/luke-ski-the-twilight-zone--to-serve-man": [
   {
    "cat": "homages",
    "sub": "references",
@@ -22080,6 +22256,17 @@
    "official": false
   }
  ],
+ "connections/michael-jackson-threatened--its-a-good-life": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Noted by fans",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "connections/middle-of-beyond-twilight-zone-nurse-tiki-mug--eye-of-the-beholder": [
   {
    "cat": "homages",
@@ -22307,6 +22494,17 @@
    "group": null,
    "catTitle": "Legacy by relationship",
    "subTitle": "Parodies",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/mythic-quest--1959": [
+  {
+   "cat": "homages",
+   "sub": "inspired-by",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Inspired by",
    "isNew": false,
    "official": false
   }
@@ -22660,6 +22858,83 @@
    "catTitle": "Legacy by relationship",
    "subTitle": "Compared to the show",
    "isNew": true,
+   "official": false
+  }
+ ],
+ "connections/rush-the-twilight-zone--stopover-in-a-quiet-town": [
+  {
+   "cat": "homages",
+   "sub": "inspired-by",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Inspired by",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/rush-the-twilight-zone--will-the-real-martian-please-stand-up": [
+  {
+   "cat": "homages",
+   "sub": "inspired-by",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Inspired by",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/s-g-smitty-the-twilight-zone--escape-clause": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Noted by fans",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/s-g-smitty-the-twilight-zone--shadow-play": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Noted by fans",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/s-g-smitty-the-twilight-zone--the-hitch-hiker": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Noted by fans",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/s-g-smitty-the-twilight-zone--the-obsolete-man": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Noted by fans",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/s-g-smitty-the-twilight-zone--the-purple-testament": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Noted by fans",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
    "official": false
   }
  ],
@@ -23290,6 +23565,17 @@
    "official": false
   }
  ],
+ "connections/tales-from-the-loop--twilight-zone-1959": [
+  {
+   "cat": "homages",
+   "sub": "compared",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Compared to the show",
+   "isNew": true,
+   "official": false
+  }
+ ],
  "connections/tales-of-the-unusual-yo-nimo-kimyo-na-monogatari--twilight-zone-1959": [
   {
    "cat": "homages",
@@ -23738,6 +24024,17 @@
    "catTitle": "Legacy by relationship",
    "subTitle": "Compared to the show",
    "isNew": true,
+   "official": false
+  }
+ ],
+ "connections/the-mist--time-enough-at-last": [
+  {
+   "cat": "homages",
+   "sub": "inspired-by",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Inspired by",
+   "isNew": false,
    "official": false
   }
  ],
@@ -24214,6 +24511,17 @@
    "official": false
   }
  ],
+ "connections/the-sopranos--1959": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "connections/the-stepford-wives-number-12-looks-just-like-you": [
   {
    "cat": "homages",
@@ -24353,6 +24661,17 @@
    "group": "Documented",
    "catTitle": "Legacy by relationship",
    "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/the-x-files-the-lost-art-of-forehead-sweat--twilight-zone-1959": [
+  {
+   "cat": "homages",
+   "sub": "homages",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Homages",
    "isNew": false,
    "official": false
   }
@@ -24687,6 +25006,17 @@
    "official": false
   }
  ],
+ "connections/twilight-q--twilight-zone-1959": [
+  {
+   "cat": "homages",
+   "sub": "compared",
+   "group": null,
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Compared to the show",
+   "isNew": true,
+   "official": false
+  }
+ ],
  "connections/twilight-zone-golden-earring--twilight-zone-1959": [
   {
    "cat": "homages",
@@ -24982,6 +25312,61 @@
    "subTitle": "Adaptations and remakes",
    "isNew": false,
    "official": true
+  }
+ ],
+ "connections/twilight-zone-vol-1-dan-vapid-the-cheats-horror-section--come-wander-with-me": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/twilight-zone-vol-1-dan-vapid-the-cheats-horror-section--the-howling-man": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/twilight-zone-vol-1-dan-vapid-the-cheats-horror-section--the-obsolete-man": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/twilight-zone-vol-1-dan-vapid-the-cheats-horror-section--twenty-two": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "connections/twilight-zone-vol-1-dan-vapid-the-cheats-horror-section--where-is-everybody": [
+  {
+   "cat": "homages",
+   "sub": "references",
+   "group": "Documented",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "References",
+   "isNew": false,
+   "official": false
   }
  ],
  "connections/twisted-metal-2-calypsos-ending-shadow--1959": [
@@ -28940,13 +29325,13 @@
  ],
  "essays/a-glimpse-into-the-twilight-zone-elmira-college-1975": [
   {
-   "cat": "lectures",
-   "sub": "serling-lectures",
-   "group": "Speeches and lectures",
-   "catTitle": "Lectures",
-   "subTitle": "Rod Serling's lectures and teaching",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of works/serling-elmira-college-1975",
+   "group": null,
    "isNew": false,
-   "official": true
+   "official": null
   }
  ],
  "essays/a-howling-at-owl-creek-bridge": [
@@ -29053,6 +29438,17 @@
    "group": "Articles",
    "catTitle": "Reading",
    "subTitle": "Articles and interviews",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "essays/a-zona-do-crepusculo-intercom-sul-2018": [
+  {
+   "cat": "reading",
+   "sub": "essays",
+   "group": "Essays",
+   "catTitle": "Reading",
+   "subTitle": "Essays and scholarship",
    "isNew": false,
    "official": false
   }
@@ -29788,6 +30184,17 @@
    "official": false
   }
  ],
+ "essays/donald-in-the-twilight-zone-shepherd-2020": [
+  {
+   "cat": "reading",
+   "sub": "articles",
+   "group": "Articles",
+   "catTitle": "Reading",
+   "subTitle": "Articles and interviews",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "essays/earl-hamner-jr-creator-of-waltons-tv-show-dies-at-92-ap-2016": [
   {
    "cat": "reading",
@@ -29848,6 +30255,17 @@
    "group": "Essays",
    "catTitle": "Reading",
    "subTitle": "Essays and scholarship",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "essays/entering-the-twilight-zone-via-uw-madison-2024": [
+  {
+   "cat": "reading",
+   "sub": "articles",
+   "group": "Articles",
+   "catTitle": "Reading",
+   "subTitle": "Articles and interviews",
    "isNew": false,
    "official": false
   }
@@ -30644,6 +31062,17 @@
    "group": "Articles",
    "catTitle": "Reading",
    "subTitle": "Articles and interviews",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "essays/medo-paranoia-macarthismo-maple-street-em-sala-de-aula-2019": [
+  {
+   "cat": "reading",
+   "sub": "essays",
+   "group": "Journal articles",
+   "catTitle": "Reading",
+   "subTitle": "Essays and scholarship",
    "isNew": false,
    "official": false
   }
@@ -32808,22 +33237,13 @@
  ],
  "essays/rod-serling-dont-ignore-evil": [
   {
-   "cat": "lectures",
-   "sub": "serling-lectures",
-   "group": "Speeches and lectures",
-   "catTitle": "Lectures",
-   "subTitle": "Rod Serling's lectures and teaching",
-   "isNew": false,
-   "official": true
-  },
-  {
-   "cat": "reading",
-   "sub": "serling-own-writing",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of works/serling-ucla-1966",
    "group": null,
-   "catTitle": "Reading",
-   "subTitle": "Rod Serling's own writing",
-   "isNew": true,
-   "official": true
+   "isNew": false,
+   "official": null
   }
  ],
  "essays/rod-serling-failed-screenwriter": [
@@ -32925,31 +33345,13 @@
  ],
  "essays/rod-serling-rips-loyalty-oaths-the-vietnam-war-and-social-inequity": [
   {
-   "cat": "lectures",
-   "sub": "serling-lectures",
-   "group": "Speeches and lectures",
-   "catTitle": "Lectures",
-   "subTitle": "Rod Serling's lectures and teaching",
-   "isNew": false,
-   "official": true
-  },
-  {
-   "cat": "reading",
-   "sub": "essays",
-   "group": "Rod Serling's own essays and speeches",
-   "catTitle": "Reading",
-   "subTitle": "Essays and scholarship",
-   "isNew": false,
-   "official": true
-  },
-  {
-   "cat": "reading",
-   "sub": "serling-own-writing",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of works/serling-moorpark-college-1968",
    "group": null,
-   "catTitle": "Reading",
-   "subTitle": "Rod Serling's own writing",
-   "isNew": true,
-   "official": true
+   "isNew": false,
+   "official": null
   }
  ],
  "essays/rod-serling-rips-tv-censorship": [
@@ -33431,6 +33833,17 @@
    "official": false
   }
  ],
+ "essays/submitted-for-your-approval-art-of-medicine-2026": [
+  {
+   "cat": "reading",
+   "sub": "essays",
+   "group": "Essays",
+   "catTitle": "Reading",
+   "subTitle": "Essays and scholarship",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "essays/submitted-for-your-approval-spokesman-review-2024": [
   {
    "cat": "reading",
@@ -33581,13 +33994,13 @@
  ],
  "essays/the-challenge-of-the-mass-media-to-the-20th-century-writer-library-of-congress-1968": [
   {
-   "cat": "lectures",
-   "sub": "serling-lectures",
-   "group": "Speeches and lectures",
-   "catTitle": "Lectures",
-   "subTitle": "Rod Serling's lectures and teaching",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of works/serling-library-of-congress-lecture-1968",
+   "group": null,
    "isNew": false,
-   "official": true
+   "official": null
   }
  ],
  "essays/the-deadly-nackles-affair": [
@@ -33608,6 +34021,17 @@
    "group": "Essays",
    "catTitle": "Reading",
    "subTitle": "Essays and scholarship",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "essays/the-human-propensity-toward-suspicion-hysteria-star-tribune-2020": [
+  {
+   "cat": "reading",
+   "sub": "articles",
+   "group": "Articles",
+   "catTitle": "Reading",
+   "subTitle": "Articles and interviews",
    "isNew": false,
    "official": false
   }
@@ -33685,6 +34109,17 @@
    "subTitle": "Interview",
    "isNew": false,
    "official": null
+  }
+ ],
+ "essays/the-monsters-are-due-on-maple-streets-kaplan-2011": [
+  {
+   "cat": "reading",
+   "sub": "articles",
+   "group": "Articles",
+   "catTitle": "Reading",
+   "subTitle": "Articles and interviews",
+   "isNew": false,
+   "official": false
   }
  ],
  "essays/the-pain-of-rain": [
@@ -33842,6 +34277,17 @@
    "cat": "reading",
    "sub": "essays",
    "group": "Book chapters",
+   "catTitle": "Reading",
+   "subTitle": "Essays and scholarship",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "essays/the-twilight-zone-at-the-threshold-of-the-fifth-dimension-whitehead-2011": [
+  {
+   "cat": "reading",
+   "sub": "essays",
+   "group": "Essays",
    "catTitle": "Reading",
    "subTitle": "Essays and scholarship",
    "isNew": false,
@@ -34338,6 +34784,17 @@
    "official": false
   }
  ],
+ "essays/twilight-zone-for-brett-kavanaugh-forward-2018": [
+  {
+   "cat": "reading",
+   "sub": "articles",
+   "group": "Articles",
+   "catTitle": "Reading",
+   "subTitle": "Articles and interviews",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "essays/twilight-zone-interview-five-characters-in-search-of-an-exit-mona-houghton": [
   {
    "cat": "content",
@@ -34508,6 +34965,17 @@
    "official": false
   }
  ],
+ "essays/uma-curta-distancia-de-willoughby-icone-2019": [
+  {
+   "cat": "reading",
+   "sub": "essays",
+   "group": "Journal articles",
+   "catTitle": "Reading",
+   "subTitle": "Essays and scholarship",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "essays/visit-some-real-life-twilight-zone-inspiration-serlingfest-2024": [
   {
    "cat": "reading",
@@ -34541,6 +35009,17 @@
    "official": false
   }
  ],
+ "essays/welcome-to-the-twilight-zone-hatari-quadros": [
+  {
+   "cat": "reading",
+   "sub": "articles",
+   "group": "Articles",
+   "catTitle": "Reading",
+   "subTitle": "Articles and interviews",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "essays/what-if-the-unrealized-in-wes-cravens-the-twilight-zone-and-nightmare-cafe": [
   {
    "cat": "reading",
@@ -34548,6 +35027,17 @@
    "group": "Book chapters",
    "catTitle": "Reading",
    "subTitle": "Essays and scholarship",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "essays/what-the-twilight-zone-has-to-do-with-youngstown-fox-news-2018": [
+  {
+   "cat": "reading",
+   "sub": "articles",
+   "group": "Articles",
+   "catTitle": "Reading",
+   "subTitle": "Articles and interviews",
    "isNew": false,
    "official": false
   }
@@ -34569,6 +35059,17 @@
    "catTitle": "Reading",
    "subTitle": "Rod Serling Memorial Foundation publications",
    "isNew": true,
+   "official": false
+  }
+ ],
+ "essays/when-the-monsters-come-due-american-interest-2020": [
+  {
+   "cat": "reading",
+   "sub": "articles",
+   "group": "Articles",
+   "catTitle": "Reading",
+   "subTitle": "Articles and interviews",
+   "isNew": false,
    "official": false
   }
  ],
@@ -34671,22 +35172,13 @@
  ],
  "essays/writing-for-television-discussions-ithaca-college": [
   {
-   "cat": "lectures",
-   "sub": "serling-lectures",
-   "group": "Speeches and lectures",
-   "catTitle": "Lectures",
-   "subTitle": "Rod Serling's lectures and teaching",
-   "isNew": false,
-   "official": true
-  },
-  {
-   "cat": "reading",
-   "sub": "serling-own-writing",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of works/ithaca-college-writing-for-television-videos",
    "group": null,
-   "catTitle": "Reading",
-   "subTitle": "Rod Serling's own writing",
-   "isNew": true,
-   "official": true
+   "isNew": false,
+   "official": null
   }
  ],
  "films/10-cloverfield-lane": [
@@ -35650,6 +36142,17 @@
    "official": false
   }
  ],
+ "films/creeped-out": [
+  {
+   "cat": "series",
+   "sub": "anthologies",
+   "group": "Anthology series",
+   "catTitle": "Television",
+   "subTitle": "Fellow anthologies",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "films/cube": [
   {
    "cat": "movies",
@@ -35827,6 +36330,17 @@
    "group": null,
    "catTitle": "Movies",
    "subTitle": "Films linked to the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "films/eerie-indiana": [
+  {
+   "cat": "series",
+   "sub": "homages",
+   "group": "Whole series",
+   "catTitle": "Television",
+   "subTitle": "Homages in other shows",
    "isNew": false,
    "official": false
   }
@@ -36720,6 +37234,17 @@
    "official": false
   }
  ],
+ "films/historias-para-no-dormir": [
+  {
+   "cat": "series",
+   "sub": "anthologies",
+   "group": "Anthology series",
+   "catTitle": "Television",
+   "subTitle": "Fellow anthologies",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "films/hoppity-hooper-the-traffic-zone": [
   {
    "cat": "homages",
@@ -37030,6 +37555,17 @@
    "official": true
   }
  ],
+ "films/its-always-sunny-in-philadelphia": [
+  {
+   "cat": "series",
+   "sub": "homages",
+   "group": "Whole series",
+   "catTitle": "Television",
+   "subTitle": "Homages in other shows",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "films/its-mental-work": [
   {
    "cat": "series",
@@ -37276,6 +37812,17 @@
    "subTitle": "Rod Serling's series",
    "isNew": false,
    "official": true
+  }
+ ],
+ "films/la-hora-marcada": [
+  {
+   "cat": "series",
+   "sub": "anthologies",
+   "group": "Anthology series",
+   "catTitle": "Television",
+   "subTitle": "Fellow anthologies",
+   "isNew": false,
+   "official": false
   }
  ],
  "films/leave-it-to-beaver-beaver-on-tv": [
@@ -38019,6 +38566,17 @@
    "official": false
   }
  ],
+ "films/mythic-quest": [
+  {
+   "cat": "series",
+   "sub": "homages",
+   "group": "Whole series",
+   "catTitle": "Television",
+   "subTitle": "Homages in other shows",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "films/next-of-kin-1953-teleplay": [
   {
    "cat": "homages",
@@ -38057,6 +38615,17 @@
    "subTitle": "Homages in other shows",
    "isNew": false,
    "official": false
+  }
+ ],
+ "films/night-gallery-hanging-judge-story-unproduced": [
+  {
+   "cat": "series",
+   "sub": "pilots-unmade",
+   "group": null,
+   "catTitle": "Television",
+   "subTitle": "Pilots and unmade projects",
+   "isNew": true,
+   "official": true
   }
  ],
  "films/night-gallery-home-media": [
@@ -39973,6 +40542,17 @@
    "official": false
   }
  ],
+ "films/tales-from-the-loop": [
+  {
+   "cat": "series",
+   "sub": "anthologies",
+   "group": "Anthology series",
+   "catTitle": "Television",
+   "subTitle": "Fellow anthologies",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "films/tales-of-the-unexpected": [
   {
    "cat": "series",
@@ -41858,6 +42438,17 @@
    "official": false
   }
  ],
+ "films/the-sopranos": [
+  {
+   "cat": "series",
+   "sub": "homages",
+   "group": "Whole series",
+   "catTitle": "Television",
+   "subTitle": "Homages in other shows",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "films/the-stepford-wives": [
   {
    "cat": "movies",
@@ -42451,6 +43042,17 @@
    "official": false
   }
  ],
+ "films/tower-of-terror-feature-project": [
+  {
+   "cat": "movies",
+   "sub": "unmade-projects",
+   "group": "Twilight Zone films",
+   "catTitle": "Movies",
+   "subTitle": "Unmade and lost projects",
+   "isNew": true,
+   "official": true
+  }
+ ],
  "films/toy-story-4": [
   {
    "cat": "movies",
@@ -42522,6 +43124,17 @@
    "group": "Medallion Theatre",
    "catTitle": "Television",
    "subTitle": "Homages in other shows",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "films/twilight-q": [
+  {
+   "cat": "series",
+   "sub": "anthologies",
+   "group": "Anthology series",
+   "catTitle": "Television",
+   "subTitle": "Fellow anthologies",
    "isNew": false,
    "official": false
   }
@@ -44477,6 +45090,15 @@
    "subTitle": "Honors and awards",
    "isNew": false,
    "official": true
+  },
+  {
+   "cat": "artwork",
+   "sub": "art-illustration",
+   "group": "Public art and memorials",
+   "catTitle": "Artwork",
+   "subTitle": "Art and illustration",
+   "isNew": false,
+   "official": false
   }
  ],
  "locations/rogers-arena-vancouver-the-wunderkind": [
@@ -47929,6 +48551,17 @@
    "official": null
   }
  ],
+ "people/adrienne-marden": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/agnes-moorehead": [
   {
    "cat": "people",
@@ -51104,6 +51737,17 @@
    "official": null
   }
  ],
+ "people/burt-mustin": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/burt-reynolds": [
   {
    "cat": "people",
@@ -52091,6 +52735,17 @@
    "official": null
   }
  ],
+ "people/clegg-hoyt": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/cliff-de-young": [
   {
    "cat": "people",
@@ -52434,6 +53089,17 @@
    "group": null,
    "catTitle": "People",
    "subTitle": "Fans and admirers",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/dabbs-greer": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -54010,6 +54676,17 @@
    "official": null
   }
  ],
+ "people/doug-james": [
+  {
+   "cat": "people",
+   "sub": "voice-actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Voice actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/doug-jones": [
   {
    "cat": "people",
@@ -54099,6 +54776,15 @@
    "group": null,
    "catTitle": "People",
    "subTitle": "Directors",
+   "isNew": false,
+   "official": null
+  },
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -54957,6 +55643,17 @@
   }
  ],
  "people/eugene-robert-glazer": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/eve-mcveagh": [
   {
    "cat": "people",
    "sub": "actors",
@@ -56912,6 +57609,17 @@
    "official": false
   }
  ],
+ "people/hank-patterson": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/hans-beimler": [
   {
    "cat": "people",
@@ -57250,6 +57958,17 @@
    "official": null
   }
  ],
+ "people/henry-beckman": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/henry-corden": [
   {
    "cat": "people",
@@ -57554,6 +58273,17 @@
   }
  ],
  "people/howard-smith": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/hugh-sanders": [
   {
    "cat": "people",
    "sub": "actors",
@@ -58211,6 +58941,17 @@
    "official": null
   }
  ],
+ "people/jack-raine": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/jack-smight": [
   {
    "cat": "people",
@@ -58686,6 +59427,17 @@
    "official": null
   }
  ],
+ "people/james-millhollin": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/james-nusser": [
   {
    "cat": "people",
@@ -59033,6 +59785,28 @@
    "official": null
   }
  ],
+ "people/jay-adler": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/jay-overholts": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/jay-roach": [
   {
    "cat": "people",
@@ -59270,15 +60044,6 @@
    "group": null,
    "catTitle": "People",
    "subTitle": "Actors",
-   "isNew": false,
-   "official": null
-  },
-  {
-   "cat": "people",
-   "sub": "voice-actors",
-   "group": null,
-   "catTitle": "People",
-   "subTitle": "Voice actors",
    "isNew": false,
    "official": null
   }
@@ -59825,6 +60590,17 @@
    "group": null,
    "catTitle": "People",
    "subTitle": "Scholars and historians",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/jim-boles": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -60608,15 +61384,6 @@
    "subTitle": "Directors",
    "isNew": false,
    "official": null
-  },
-  {
-   "cat": "people",
-   "sub": "actors",
-   "group": null,
-   "catTitle": "People",
-   "subTitle": "Actors",
-   "isNew": false,
-   "official": null
   }
  ],
  "people/john-cameron-mitchell": [
@@ -60898,6 +61665,17 @@
    "official": null
   }
  ],
+ "people/john-harmon": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/john-heard": [
   {
    "cat": "people",
@@ -61167,6 +61945,17 @@
    "isNew": false,
    "official": null
   },
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/john-mitchum": [
   {
    "cat": "people",
    "sub": "actors",
@@ -61842,6 +62631,17 @@
    "official": null
   }
  ],
+ "people/joseph-v-perry": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/joseph-whipp": [
   {
    "cat": "people",
@@ -61876,6 +62676,15 @@
   }
  ],
  "people/josh-cooley": [
+  {
+   "cat": "people",
+   "sub": "writers",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Writers",
+   "isNew": false,
+   "official": null
+  },
   {
    "cat": "people",
    "sub": "directors",
@@ -62122,11 +62931,11 @@
  ],
  "people/justus-addiss": [
   {
-   "cat": "people",
-   "sub": "directors",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of people/jus-addiss",
    "group": null,
-   "catTitle": "People",
-   "subTitle": "Directors",
    "isNew": false,
    "official": null
   }
@@ -62269,6 +63078,17 @@
   }
  ],
  "people/katherine-heigl": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/katherine-squire": [
   {
    "cat": "people",
    "sub": "actors",
@@ -62629,6 +63449,17 @@
   }
  ],
  "people/kimberly-elise": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/king-calder": [
   {
    "cat": "people",
    "sub": "actors",
@@ -63778,6 +64609,17 @@
    "official": null
   }
  ],
+ "people/loring-smith": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/lorna-luft": [
   {
    "cat": "people",
@@ -64278,6 +65120,17 @@
    "official": null
   }
  ],
+ "people/marcel-hillaire": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/marci-liroff": [
   {
    "cat": "people",
@@ -64433,6 +65286,17 @@
    "official": false
   }
  ],
+ "people/marjorie-bennett": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/mark-dawidziak": [
   {
    "cat": "people",
@@ -64466,11 +65330,11 @@
  ],
  "people/mark-richman": [
   {
-   "cat": "people",
-   "sub": "actors",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of people/peter-mark-richman",
    "group": null,
-   "catTitle": "People",
-   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -64601,11 +65465,11 @@
  ],
  "people/martin-brooks": [
   {
-   "cat": "people",
-   "sub": "actors",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of people/martin-e-brooks",
    "group": null,
-   "catTitle": "People",
-   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -65291,6 +66155,17 @@
    "official": null
   }
  ],
+ "people/michael-fox": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/michael-hogan": [
   {
    "cat": "people",
@@ -65858,6 +66733,17 @@
   }
  ],
  "people/morgan-freeman": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/morgan-jones": [
   {
    "cat": "people",
    "sub": "actors",
@@ -66492,6 +67378,17 @@
    "official": null
   }
  ],
+ "people/olan-soule": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/oliver-alvin-wilson": [
   {
    "cat": "people",
@@ -66853,6 +67750,17 @@
    "group": null,
    "catTitle": "People",
    "subTitle": "Voice actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/pat-omalley": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -67224,6 +68132,17 @@
    "official": null
   }
  ],
+ "people/paul-langton": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/paul-le-mat": [
   {
    "cat": "people",
@@ -67490,6 +68409,17 @@
    "official": null
   }
  ],
+ "people/percy-helton": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/pernell-roberts": [
   {
    "cat": "people",
@@ -67559,6 +68489,17 @@
    "group": null,
    "catTitle": "People",
    "subTitle": "Directors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/peter-brocco": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -68256,6 +69197,17 @@
   }
  ],
  "people/rayford-barnes": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/raymond-bailey": [
   {
    "cat": "people",
    "sub": "actors",
@@ -68991,29 +69943,11 @@
  ],
  "people/robert-collins": [
   {
-   "cat": "people",
-   "sub": "writers",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of people/robert-l-collins",
    "group": null,
-   "catTitle": "People",
-   "subTitle": "Writers",
-   "isNew": false,
-   "official": null
-  },
-  {
-   "cat": "people",
-   "sub": "directors",
-   "group": null,
-   "catTitle": "People",
-   "subTitle": "Directors",
-   "isNew": false,
-   "official": null
-  },
-  {
-   "cat": "people",
-   "sub": "producers",
-   "group": null,
-   "catTitle": "People",
-   "subTitle": "Producers",
    "isNew": false,
    "official": null
   }
@@ -70138,6 +71072,17 @@
    "official": null
   }
  ],
+ "people/ross-elliott": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/ross-martin": [
   {
    "cat": "people",
@@ -70201,6 +71146,17 @@
   }
  ],
  "people/rudy-vallee": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/russ-bender": [
   {
    "cat": "people",
    "sub": "actors",
@@ -70362,6 +71318,17 @@
    "group": null,
    "catTitle": "People",
    "subTitle": "Producers",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/s-john-launer": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -72326,6 +73293,17 @@
    "official": null
   }
  ],
+ "people/theodore-marcuse": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/theodore-sturgeon": [
   {
    "cat": "people",
@@ -73207,6 +74185,17 @@
    "official": null
   }
  ],
+ "people/vito-scotti": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/vivi-janiss": [
   {
    "cat": "people",
@@ -73421,6 +74410,17 @@
    "official": null
   }
  ],
+ "people/wayne-heffley": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "people/wayne-knight": [
   {
    "cat": "people",
@@ -73475,6 +74475,17 @@
    "isNew": false,
    "official": null
   },
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/wesley-lau": [
   {
    "cat": "people",
    "sub": "actors",
@@ -73609,6 +74620,17 @@
    "group": null,
    "catTitle": "People",
    "subTitle": "Writers",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "people/william-challee": [
+  {
+   "cat": "people",
+   "sub": "actors",
+   "group": null,
+   "catTitle": "People",
+   "subTitle": "Actors",
    "isNew": false,
    "official": null
   }
@@ -74969,6 +75991,17 @@
    "official": false
   }
  ],
+ "podcasts/twilight-tober-zone": [
+  {
+   "cat": "podcasts",
+   "sub": "shows",
+   "group": "The Twilight Zone (1959)",
+   "catTitle": "Podcasts",
+   "subTitle": "Podcasts about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "podcasts/zone-i-sodes": [
   {
    "cat": "podcasts",
@@ -75013,11 +76046,44 @@
    "official": false
   }
  ],
+ "quotes/aimee-bender-on-the-twilight-zone": [
+  {
+   "cat": "content",
+   "sub": "Quote",
+   "group": "On: Aimee Bender; Stopover in a Quiet Town",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Quote",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "quotes/ben-loory-on-the-twilight-zone": [
+  {
+   "cat": "content",
+   "sub": "Quote",
+   "group": "On: Ben Loory",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Quote",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "quotes/bryan-cranston-my-seven-shows": [
   {
    "cat": "content",
    "sub": "Quote",
    "group": "On: Bryan Cranston",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Quote",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "quotes/c-duncan-on-the-twilight-zone": [
+  {
+   "cat": "content",
+   "sub": "Quote",
+   "group": "On: C Duncan; The Midnight Sun",
    "catTitle": "Content (shown on other records)",
    "subTitle": "Quote",
    "isNew": false,
@@ -75189,6 +76255,17 @@
    "official": null
   }
  ],
+ "quotes/john-5-on-the-twilight-zone": [
+  {
+   "cat": "content",
+   "sub": "Quote",
+   "group": "On: John 5; The Hunt",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Quote",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "quotes/jordan-peele-living-doll": [
   {
    "cat": "content",
@@ -75227,6 +76304,28 @@
    "cat": "content",
    "sub": "Quote",
    "group": "On: Josh Malerman",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Quote",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "quotes/kirk-hammett-on-the-twilight-zone": [
+  {
+   "cat": "content",
+   "sub": "Quote",
+   "group": "On: Kirk Hammett; Nightmare at 20,000 Feet",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Quote",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "quotes/lin-manuel-miranda-on-the-twilight-zone": [
+  {
+   "cat": "content",
+   "sub": "Quote",
+   "group": "On: Lin-Manuel Miranda",
    "catTitle": "Content (shown on other records)",
    "subTitle": "Quote",
    "isNew": false,
@@ -75321,11 +76420,33 @@
    "official": null
   }
  ],
+ "quotes/rob-zombie-on-the-twilight-zone": [
+  {
+   "cat": "content",
+   "sub": "Quote",
+   "group": "On: Rob Zombie; Five Characters in Search of an Exit",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Quote",
+   "isNew": false,
+   "official": null
+  }
+ ],
  "quotes/ryan-coogler-favorite-thing-ever-made": [
   {
    "cat": "content",
    "sub": "Quote",
    "group": "On: Ryan Coogler; The Last Rites of Jeff Myrtlebank",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Quote",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "quotes/samuel-d-hunter-on-the-twilight-zone": [
+  {
+   "cat": "content",
+   "sub": "Quote",
+   "group": "On: Samuel D. Hunter; The Monsters Are Due on Maple Street",
    "catTitle": "Content (shown on other records)",
    "subTitle": "Quote",
    "isNew": false,
@@ -77553,12 +78674,12 @@
  ],
  "radio/twilight-zone-radio-dramas-cd-digital-collections": [
   {
-   "cat": "radio",
-   "sub": "series-page",
-   "catTitle": "Radio",
-   "subTitle": "The Twilight Zone Radio Dramas: series page, broadcast and release history",
+   "cat": "merchandise",
+   "sub": "audio-releases",
    "group": null,
-   "isNew": false,
+   "catTitle": "Merchandise",
+   "subTitle": "Audio releases",
+   "isNew": true,
    "official": true
   }
  ],
@@ -80352,6 +81473,17 @@
    "official": null
   }
  ],
+ "works/achieve-the-core-maple-street-grade7": [
+  {
+   "cat": "lectures",
+   "sub": "classroom",
+   "group": "School lessons and resources",
+   "catTitle": "Lectures",
+   "subTitle": "In the classroom",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/adg-gallery-800-tribute-to-jaroslav-gebr-2017": [
   {
    "cat": "events",
@@ -80418,6 +81550,39 @@
    "official": null
   }
  ],
+ "works/albarella-boyle-johnston-untilled-serling-2008": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/albarella-rod-serlings-the-loner-2006": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/albarella-war-and-remembrance-2009": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/american-legends-life-of-rod-serling-audiobook": [
   {
    "cat": "reading",
@@ -80425,6 +81590,17 @@
    "group": "Audiobooks",
    "catTitle": "Reading",
    "subTitle": "Books",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/anne-serling-as-i-knew-him-tompkins-county-library-2013": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
    "isNew": false,
    "official": false
   }
@@ -80462,11 +81638,33 @@
    "official": false
   }
  ],
+ "works/art-direction-night-gallery": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Production design and art direction",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/art-direction-the-twilight-zone-1959-mgm": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Production design and art direction",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
  "works/artist-ed-montalvo": [
   {
    "cat": "artwork",
    "sub": "art-illustration",
-   "group": null,
+   "group": "Art and illustration",
    "catTitle": "Artwork",
    "subTitle": "Art and illustration",
    "isNew": false,
@@ -80477,7 +81675,7 @@
   {
    "cat": "artwork",
    "sub": "art-illustration",
-   "group": null,
+   "group": "Art and illustration",
    "catTitle": "Artwork",
    "subTitle": "Art and illustration",
    "isNew": false,
@@ -80488,7 +81686,7 @@
   {
    "cat": "artwork",
    "sub": "art-illustration",
-   "group": null,
+   "group": "Art and illustration",
    "catTitle": "Artwork",
    "subTitle": "Art and illustration",
    "isNew": false,
@@ -80499,7 +81697,7 @@
   {
    "cat": "artwork",
    "sub": "art-illustration",
-   "group": null,
+   "group": "Art and illustration",
    "catTitle": "Artwork",
    "subTitle": "Art and illustration",
    "isNew": false,
@@ -80510,7 +81708,7 @@
   {
    "cat": "artwork",
    "sub": "art-illustration",
-   "group": null,
+   "group": "Art and illustration",
    "catTitle": "Artwork",
    "subTitle": "Art and illustration",
    "isNew": false,
@@ -81021,6 +82219,17 @@
    "official": true
   }
  ],
+ "works/bif-bang-pow-the-invaders-diorama-sdcc-2012": [
+  {
+   "cat": "merchandise",
+   "sub": "toys-figures",
+   "group": "Bif Bang Pow!",
+   "catTitle": "Merchandise",
+   "subTitle": "Toys and figures",
+   "isNew": false,
+   "official": true
+  }
+ ],
  "works/bif-bang-pow-willie-and-jerry-bobblehead": [
   {
    "cat": "merchandise",
@@ -81162,6 +82371,61 @@
    "official": false
   }
  ],
+ "works/bundy-legacy-2023-gallagher-the-loner": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/bundy-legacy-2023-gallagher-the-night-gallery": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/bundy-legacy-2023-holmes-old-time-radio": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/bundy-legacy-2023-pipher-vintage-serling": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/bundy-legacy-2023-russo-why-the-twilight-zone": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/bundy-museum-in-the-zone": [
   {
    "cat": "duplicate",
@@ -81215,6 +82479,17 @@
    "subTitle": "Link",
    "isNew": false,
    "official": null
+  }
+ ],
+ "works/caruana-great-minds-great-ideas-2021": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
   }
  ],
  "works/cayuga-productions": [
@@ -81437,6 +82712,105 @@
    "official": true
   }
  ],
+ "works/cover-art-la-quatrieme-dimension-presses-de-la-cite-1985-raymond-hermange": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/cover-art-les-meilleures-histoires-de-la-quatrieme-dimension-1986-raymond-hermange": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/cover-art-new-stories-from-the-twilight-zone-bantam-1965-robert-foster": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/cover-art-night-gallery-bantam-1971-blossom": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/cover-art-nouvelles-histoires-de-la-quatrieme-dimension-1985-raymond-hermange": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/cover-art-rod-serlings-other-worlds-bantam-1978-bob-larkin": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/cover-art-rod-serlings-twilight-zone-wings-books-romas-kukalis": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/cover-art-twilight-zone-complete-stories-tv-books-1998-joe-gannon": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/cover-art-twilight-zone-revisited-grosset-1964-earl-mayan": [
+  {
+   "cat": "artwork",
+   "sub": "covers",
+   "group": "Books",
+   "catTitle": "Artwork",
+   "subTitle": "Cover and comic art",
+   "isNew": true,
+   "official": true
+  }
+ ],
  "works/ctva-twilight-zone-1959": [
   {
    "cat": "content",
@@ -81501,6 +82875,17 @@
    "official": false
   }
  ],
+ "works/dawidziak-twain-and-serling-moralists-in-disguise-2017": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/death-of-samuel-serling-1945": [
   {
    "cat": "events",
@@ -81523,6 +82908,28 @@
    "official": false
   }
  ],
+ "works/del-ray-artisans-art-inspired-by-the-twilight-zone-2019": [
+  {
+   "cat": "events",
+   "sub": "exhibitions",
+   "group": "Art exhibitions",
+   "catTitle": "Events",
+   "subTitle": "Exhibitions",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/delia-rod-serling-conference-keynote-2011": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/dell-four-color-1173-twilight-zone-1960": [
   {
    "cat": "artwork",
@@ -81532,6 +82939,17 @@
    "subTitle": "Cover and comic art",
    "isNew": true,
    "official": true
+  }
+ ],
+ "works/depasquale-from-serling-to-simpson-2009": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
   }
  ],
  "works/directors-guild-of-america-award-1960-outstanding-directorial-achievement-in-television-jo": [
@@ -82109,6 +83527,17 @@
    "official": false
   }
  ],
+ "works/george-clayton-johnson-rod-serling-conference-keynote-2009": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/germany-unwahrscheinliche-geschichten-and-five-dubbing-waves": [
   {
    "cat": "events",
@@ -82419,7 +83848,7 @@
   {
    "cat": "artwork",
    "sub": "art-illustration",
-   "group": null,
+   "group": "Portraits and caricatures",
    "catTitle": "Artwork",
    "subTitle": "Art and illustration",
    "isNew": false,
@@ -82805,6 +84234,17 @@
    "official": true
   }
  ],
+ "works/john-cabot-university-cms-310-twilight-zone": [
+  {
+   "cat": "lectures",
+   "sub": "classroom",
+   "group": "University and adult courses",
+   "catTitle": "Lectures",
+   "subTitle": "In the classroom",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/jonathan-davis-tz-theme-2002": [
   {
    "cat": "music",
@@ -82858,6 +84298,28 @@
    "subTitle": "Posters and prints",
    "isNew": false,
    "official": true
+  }
+ ],
+ "works/kissiloff-referencing-the-twilight-zone-2009": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/kneece-adapting-the-twilight-zone-to-graphic-novel-2009": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
   }
  ],
  "works/ktla-july-4-marathon": [
@@ -82968,6 +84430,17 @@
    "official": false
   }
  ],
+ "works/madigan-five-characters-in-search-of-an-exit-2011": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/madigan-serling-100th-birthday-2024": [
   {
    "cat": "lectures",
@@ -82983,7 +84456,7 @@
   {
    "cat": "artwork",
    "sub": "production-design",
-   "group": null,
+   "group": "Make-up and effects",
    "catTitle": "Artwork",
    "subTitle": "Make-up and production design",
    "isNew": true,
@@ -82994,7 +84467,7 @@
   {
    "cat": "artwork",
    "sub": "production-design",
-   "group": null,
+   "group": "Make-up and effects",
    "catTitle": "Artwork",
    "subTitle": "Make-up and production design",
    "isNew": true,
@@ -83005,7 +84478,51 @@
   {
    "cat": "artwork",
    "sub": "production-design",
-   "group": null,
+   "group": "Make-up and effects",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/makeup-effects-the-twilight-zone-2002": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Make-up and effects",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/makeup-effects-twilight-zone-the-movie-1983": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Make-up and effects",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/makeup-night-gallery-bud-westmore": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Make-up and effects",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/makeup-the-twilight-zone-1985": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Make-up and effects",
    "catTitle": "Artwork",
    "subTitle": "Make-up and production design",
    "isNew": true,
@@ -83122,6 +84639,17 @@
    "official": true
   }
  ],
+ "works/matte-paintings-twilight-zone-the-movie-1983": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Matte paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
  "works/merl-saunders-grateful-dead-tz-soundtrack-digital": [
   {
    "cat": "music",
@@ -83185,6 +84713,17 @@
    "catTitle": "Games",
    "subTitle": "Nods in other games",
    "isNew": true,
+   "official": false
+  }
+ ],
+ "works/mike-lynn-tropes-and-tales-course": [
+  {
+   "cat": "lectures",
+   "sub": "classroom",
+   "group": "University and adult courses",
+   "catTitle": "Lectures",
+   "subTitle": "In the classroom",
+   "isNew": false,
    "official": false
   }
  ],
@@ -83276,6 +84815,17 @@
    "official": false
   }
  ],
+ "works/mystic-museum-hitchcock-twilight-zone-tribute-show-2017": [
+  {
+   "cat": "events",
+   "sub": "exhibitions",
+   "group": "Art exhibitions",
+   "catTitle": "Events",
+   "subTitle": "Exhibitions",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/natas-president-serling": [
   {
    "cat": "events",
@@ -83342,6 +84892,28 @@
    "official": true
   }
  ],
+ "works/night-gallery-50th-anniversary-art-retrospective-2019": [
+  {
+   "cat": "events",
+   "sub": "exhibitions",
+   "group": "Art exhibitions",
+   "catTitle": "Events",
+   "subTitle": "Exhibitions",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/night-gallery-art-prints-universal-1972": [
+  {
+   "cat": "merchandise",
+   "sub": "posters-prints",
+   "group": "Art prints",
+   "catTitle": "Merchandise",
+   "subTitle": "Posters and prints",
+   "isNew": false,
+   "official": true
+  }
+ ],
  "works/night-gallery-blu-ray-kino-imprint": [
   {
    "cat": "merchandise",
@@ -83350,6 +84922,17 @@
    "catTitle": "Merchandise",
    "subTitle": "Home video",
    "isNew": false,
+   "official": true
+  }
+ ],
+ "works/night-gallery-gallery-sculptures": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The gallery sculptures",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
    "official": true
   }
  ],
@@ -83375,7 +84958,117 @@
    "official": true
   }
  ],
+ "works/night-gallery-painting-a-feast-of-blood-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-brenda-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-certain-shadows-on-the-wall-1970": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-clean-kills-and-other-trophies-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-death-on-a-barge-1973": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
  "works/night-gallery-painting-eyes-joan-crawford-portrait-1969": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-finnegans-flight-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-fright-night-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-house-with-ghost-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-ill-never-leave-you-ever-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-lone-survivor-1971": [
   {
    "cat": "artwork",
    "sub": "night-gallery-paintings",
@@ -83397,7 +85090,106 @@
    "official": true
   }
  ],
+ "works/night-gallery-painting-midnight-never-ends-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-miss-lovecraft-sent-me-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-pamelas-voice-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-phantom-of-what-opera-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
  "works/night-gallery-painting-pickmans-model-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-rare-objects-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-room-with-a-view-1970": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-shell-be-company-for-you-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-spectre-in-tap-shoes-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-boy-who-predicted-earthquakes-1971": [
   {
    "cat": "artwork",
    "sub": "night-gallery-paintings",
@@ -83430,7 +85222,205 @@
    "official": true
   }
  ],
+ "works/night-gallery-painting-the-dead-man-1970": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-dear-departed-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-devil-is-not-mocked-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-doll-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
  "works/night-gallery-painting-the-escape-route-1969": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-girl-with-the-hungry-eyes-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-hand-of-borgus-weems-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-house-1970": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-housekeeper-1970": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-last-laurel-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-late-mr-peddington-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-little-black-bag-1970": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-nature-of-the-enemy-1970": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-return-of-the-sorcerer-alternate-tom-wright": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-sin-eater-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-the-tune-in-dans-caf-1972": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-theyre-tearing-down-tim-rileys-bar-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-witches-feast-1971": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "The paintings",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-painting-you-can-come-up-now-mrs-millikan-1972": [
   {
    "cat": "artwork",
    "sub": "night-gallery-paintings",
@@ -83493,6 +85483,116 @@
    "catTitle": "Events",
    "subTitle": "Premieres",
    "isNew": false,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-can-a-dead-man-strike-from-the-grave": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-end-credits": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-five-widows-weeping": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-gallows-in-the-wind": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-i-did-not-mean-to-slay-thee": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-lady-lady-take-my-life": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-the-house-that-cried-murder": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-the-man-who-died-at-three-and-nine": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-the-shadow-in-the-well": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/night-gallery-syndication-painting-through-a-flame-darkly": [
+  {
+   "cat": "artwork",
+   "sub": "night-gallery-paintings",
+   "group": "Paintings for the syndicated episodes",
+   "catTitle": "Artwork",
+   "subTitle": "Night Gallery paintings",
+   "isNew": true,
    "official": true
   }
  ],
@@ -83606,6 +85706,17 @@
    "official": true
   }
  ],
+ "works/paley-center-red-scare-class": [
+  {
+   "cat": "lectures",
+   "sub": "classroom",
+   "group": "School lessons and resources",
+   "catTitle": "Lectures",
+   "subTitle": "In the classroom",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/paley-center-the-masks-reading-2009": [
   {
    "cat": "stage",
@@ -83614,6 +85725,17 @@
    "catTitle": "Stage",
    "subTitle": "Live readings and radio-style shows",
    "isNew": true,
+   "official": false
+  }
+ ],
+ "works/paley-tricks-and-treats-tvs-scariest-episodes-2026": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
    "official": false
   }
  ],
@@ -83736,6 +85858,17 @@
    "official": false
   }
  ],
+ "works/phruksachart-nyu-speculative-anti-racisms-2017": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/pinball-fx-vr-twilight-zone": [
   {
    "cat": "games",
@@ -83780,6 +85913,17 @@
    "official": true
   }
  ],
+ "works/pipher-remembering-rod-serling-buffalo-2016": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/plagiarism-suits-over-static-and-long-distance-call": [
   {
    "cat": "events",
@@ -83810,6 +85954,17 @@
    "catTitle": "Events",
    "subTitle": "Rod Serling's life",
    "isNew": true,
+   "official": true
+  }
+ ],
+ "works/pollard-banknote-twilight-zone-instant-tickets-2019": [
+  {
+   "cat": "games",
+   "sub": "other-games",
+   "group": null,
+   "catTitle": "Games",
+   "subTitle": "Other games and play",
+   "isNew": false,
    "official": true
   }
  ],
@@ -83855,6 +86010,28 @@
    "subTitle": "Posters and prints",
    "isNew": false,
    "official": true
+  }
+ ],
+ "works/powerpop-blog-twilight-zone-episodes": [
+  {
+   "cat": "homages",
+   "sub": "websites",
+   "group": "Fan sites",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "Websites and fan sites",
+   "isNew": true,
+   "official": false
+  }
+ ],
+ "works/prime-stinton-czuprynski-surviving-the-twilight-zone-2009": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
   }
  ],
  "works/prime-video-twilight-zone-classic": [
@@ -83967,6 +86144,50 @@
    "official": null
   }
  ],
+ "works/production-design-the-twilight-zone-1985": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Production design and art direction",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/production-design-the-twilight-zone-2002": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Production design and art direction",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/production-design-the-twilight-zone-2019": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Production design and art direction",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
+ "works/production-design-twilight-zone-the-movie-1983": [
+  {
+   "cat": "artwork",
+   "sub": "production-design",
+   "group": "Production design and art direction",
+   "catTitle": "Artwork",
+   "subTitle": "Make-up and production design",
+   "isNew": true,
+   "official": true
+  }
+ ],
  "works/pseudonymous-credits-on-twilight-zone-the-movie": [
   {
    "cat": "events",
@@ -84051,6 +86272,17 @@
    "group": null,
    "catTitle": "Organizations",
    "subTitle": "Fan clubs and communities",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/rees-divining-rod-2009": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
    "isNew": false,
    "official": false
   }
@@ -84297,6 +86529,17 @@
    "official": false
   }
  ],
+ "works/rod-serling-conference-2008-ithaca": [
+  {
+   "cat": "events",
+   "sub": "conventions",
+   "group": "Conferences and symposia",
+   "catTitle": "Events",
+   "subTitle": "Conventions and conferences",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/rod-serling-conference-2009-ithaca": [
   {
    "cat": "events",
@@ -84381,6 +86624,17 @@
    "group": "Conferences and symposia",
    "catTitle": "Events",
    "subTitle": "Conventions and conferences",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/rod-serling-memorial-foundation-newsletter": [
+  {
+   "cat": "organizations",
+   "sub": "fan-groups",
+   "group": null,
+   "catTitle": "Organizations",
+   "subTitle": "Fan clubs and communities",
    "isNew": false,
    "official": false
   }
@@ -84489,6 +86743,17 @@
    "group": "School lessons and resources",
    "catTitle": "Lectures",
    "subTitle": "In the classroom",
+   "isNew": false,
+   "official": true
+  }
+ ],
+ "works/rsmf-tribute-50th-anniversary-of-serlings-death-2025": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
    "isNew": false,
    "official": true
   }
@@ -84614,6 +86879,17 @@
    "official": true
   }
  ],
+ "works/serling-a-most-non-political-speech-1964": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
  "works/serling-antioch-drama-in-the-mass-media-1962": [
   {
    "cat": "lectures",
@@ -84634,6 +86910,17 @@
    "subTitle": "Conventions and conferences",
    "isNew": false,
    "official": false
+  }
+ ],
+ "works/serling-auburn-university-1973": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
   }
  ],
  "works/serling-begins-teaching-at-ithaca-college-1967": [
@@ -84966,6 +87253,17 @@
    "official": true
   }
  ],
+ "works/serling-missouri-rfk-symposium-1970": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
  "works/serling-moorpark-college-1968": [
   {
    "cat": "lectures",
@@ -84973,6 +87271,15 @@
    "group": "Speeches and lectures",
    "catTitle": "Lectures",
    "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  },
+  {
+   "cat": "reading",
+   "sub": "essays",
+   "group": "Rod Serling's own essays and speeches",
+   "catTitle": "Reading",
+   "subTitle": "Essays and scholarship",
    "isNew": false,
    "official": true
   }
@@ -85010,6 +87317,17 @@
    "official": true
   }
  ],
+ "works/serling-san-diego-state-1973": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
  "works/serling-sells-his-share-of-the-twilight-zone-to-cbs": [
   {
    "cat": "events",
@@ -85032,6 +87350,28 @@
    "official": false
   }
  ],
+ "works/serling-sherwood-oaks-experimental-college": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Teaching",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
+ "works/serling-syracuse-newhouse-1971": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
  "works/serling-ucla-1966": [
   {
    "cat": "lectures",
@@ -85044,6 +87384,50 @@
   }
  ],
  "works/serling-ucla-1971": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
+ "works/serling-university-at-buffalo-1974": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
+ "works/serling-university-of-kansas-1971": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
+ "works/serling-university-of-wisconsin-1964": [
+  {
+   "cat": "lectures",
+   "sub": "serling-lectures",
+   "group": "Speeches and lectures",
+   "catTitle": "Lectures",
+   "subTitle": "Rod Serling's lectures and teaching",
+   "isNew": false,
+   "official": true
+  }
+ ],
+ "works/serling-utica-college-commencement-1973": [
   {
    "cat": "lectures",
    "sub": "serling-lectures",
@@ -85109,6 +87493,17 @@
    "official": false
   }
  ],
+ "works/serlingfest-2024-albarella-serling-unscripted": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/serlingfest-2024-art-show": [
   {
    "cat": "events",
@@ -85116,6 +87511,17 @@
    "group": "Art exhibitions",
    "catTitle": "Events",
    "subTitle": "Exhibitions",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2024-benedict-the-twilight-rounds": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
    "isNew": false,
    "official": false
   }
@@ -85131,6 +87537,116 @@
    "official": false
   }
  ],
+ "works/serlingfest-2024-dawidziak-rod-in-ohio": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2024-elliot-no-christmas-this-year": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2024-flug-rock-from-the-twilight-zone": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2024-high-values-highly-valued": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2024-odes-for-episodes": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2024-skelton-benson-an-after-hours-tour": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2025-albarella-a-deep-dive-in-the-archive": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2025-anne-serling-as-i-knew-him": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2025-boyle-johnston-the-wrong-end-of-a-banana": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2025-dougherty-walking-distance-carousel": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/serlingfest-2025-in-his-own-words": [
   {
    "cat": "events",
@@ -85138,6 +87654,193 @@
    "group": "SerlingFest",
    "catTitle": "Events",
    "subTitle": "Anniversaries and festivals",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2025-parisi-the-enduring-impact-of-rod-serling": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2025-the-loner-at-60": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2025-tulis-zone-reboots-and-imitators": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-a-decade-of-serlingfest-panel": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-anne-and-jeff-serling": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-bill-mumy-alumni-interview": [
+  {
+   "cat": "content",
+   "sub": "Interview",
+   "group": "On: Rod Serling Memorial Foundation",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Interview",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "works/serlingfest-2026-celebrating-richard-matheson-at-100": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-chris-alexander": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-dougherty-keynote": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-jodi-serling-presentation": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-marc-zicree": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-mary-badham-alumni-interview": [
+  {
+   "cat": "content",
+   "sub": "Interview",
+   "group": "On: Rod Serling Memorial Foundation",
+   "catTitle": "Content (shown on other records)",
+   "subTitle": "Interview",
+   "isNew": false,
+   "official": null
+  }
+ ],
+ "works/serlingfest-2026-richard-matheson-centennial-rc-matheson": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-rod-serling-and-jewish-faith": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-rod-serling-archivists": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-serling-documentary-conversation": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/serlingfest-2026-tom-elliott-twilight-zone-podcast": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
    "isNew": false,
    "official": false
   }
@@ -85544,6 +88247,17 @@
    "catTitle": "Games",
    "subTitle": "Nods in other games",
    "isNew": true,
+   "official": false
+  }
+ ],
+ "works/storyboard-that-maple-street-lesson-plans": [
+  {
+   "cat": "lectures",
+   "sub": "classroom",
+   "group": "School lessons and resources",
+   "catTitle": "Lectures",
+   "subTitle": "In the classroom",
+   "isNew": false,
    "official": false
   }
  ],
@@ -86058,7 +88772,29 @@
    "official": true
   }
  ],
+ "works/title-sequence-2002-victor-scalise": [
+  {
+   "cat": "artwork",
+   "sub": "title-design",
+   "group": null,
+   "catTitle": "Artwork",
+   "subTitle": "Title design",
+   "isNew": false,
+   "official": true
+  }
+ ],
  "works/title-sequence-2019-methodmade": [
+  {
+   "cat": "artwork",
+   "sub": "title-design",
+   "group": null,
+   "catTitle": "Artwork",
+   "subTitle": "Title design",
+   "isNew": false,
+   "official": true
+  }
+ ],
+ "works/title-sequence-twilight-zone-the-movie-1983": [
   {
    "cat": "artwork",
    "sub": "title-design",
@@ -86749,6 +89485,17 @@
    "official": true
   }
  ],
+ "works/twilight-zone-exhibition-arsenal-contemporary-night-gallery-2026": [
+  {
+   "cat": "events",
+   "sub": "exhibitions",
+   "group": "Art exhibitions",
+   "catTitle": "Events",
+   "subTitle": "Exhibitions",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/twilight-zone-fan-favorites-2012": [
   {
    "cat": "merchandise",
@@ -86769,6 +89516,17 @@
    "subTitle": "Board games",
    "isNew": false,
    "official": true
+  }
+ ],
+ "works/twilight-zone-in-court-opinions": [
+  {
+   "cat": "homages",
+   "sub": "in-everyday-language",
+   "group": "Catchphrases and idioms",
+   "catTitle": "Legacy by relationship",
+   "subTitle": "In everyday language",
+   "isNew": true,
+   "official": false
   }
  ],
  "works/twilight-zone-interactive-ken-levine-interlude-2016": [
@@ -86958,6 +89716,17 @@
    "official": true
   }
  ],
+ "works/twilight-zone-screen-saver-sound-source": [
+  {
+   "cat": "merchandise",
+   "sub": "collectibles",
+   "group": "Other collectibles",
+   "catTitle": "Merchandise",
+   "subTitle": "Collectibles and souvenirs",
+   "isNew": false,
+   "official": true
+  }
+ ],
  "works/twilight-zone-season-2-premiere-1960": [
   {
    "cat": "events",
@@ -87101,13 +89870,13 @@
  ],
  "works/twilight-zone-the-movie-music-box-records": [
   {
-   "cat": "music",
-   "sub": "soundtracks",
-   "group": "Twilight Zone: The Movie (1983)",
-   "catTitle": "Music",
-   "subTitle": "Scores and soundtrack albums",
+   "cat": "duplicate",
+   "sub": "duplicate",
+   "catTitle": "Duplicate (hidden on the site)",
+   "subTitle": "Duplicate of works/twilight-zone-the-movie-fsm-expanded",
+   "group": null,
    "isNew": false,
-   "official": true
+   "official": null
   }
  ],
  "works/twilight-zone-the-movie-release-1983": [
@@ -87370,6 +90139,17 @@
    "official": null
   }
  ],
+ "works/ucla-anne-serling-its-mental-work-conversation-2021": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/ucla-playhouse-90-a-town-has-turned-to-dust-2024": [
   {
    "cat": "events",
@@ -87467,6 +90247,24 @@
    "subTitle": "Honors and awards",
    "isNew": false,
    "official": true
+  },
+  {
+   "cat": "merchandise",
+   "sub": "collectibles",
+   "group": null,
+   "catTitle": "Merchandise",
+   "subTitle": "Collectibles and souvenirs",
+   "isNew": false,
+   "official": true
+  },
+  {
+   "cat": "artwork",
+   "sub": "art-illustration",
+   "group": "Portraits and caricatures",
+   "catTitle": "Artwork",
+   "subTitle": "Art and illustration",
+   "isNew": false,
+   "official": false
   }
  ],
  "works/varese-best-of-twilight-zone-vol-1": [
@@ -87601,6 +90399,28 @@
    "official": null
   }
  ],
+ "works/webb-serlings-planet-of-the-apes-2006": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/westport-library-schumer-conversations-2024": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/westport-library-twilight-zone-symposium-2024": [
   {
    "cat": "events",
@@ -87693,7 +90513,7 @@
   {
    "cat": "artwork",
    "sub": "production-design",
-   "group": null,
+   "group": "Make-up and effects",
    "catTitle": "Artwork",
    "subTitle": "Make-up and production design",
    "isNew": true,
@@ -87832,6 +90652,17 @@
    "official": false
   }
  ],
+ "works/zarzynski-lone-survivor-2011": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
+   "isNew": false,
+   "official": false
+  }
+ ],
  "works/zeb-love-twilight-zone-print-1xrun": [
   {
    "cat": "merchandise",
@@ -87839,6 +90670,17 @@
    "group": "Art prints",
    "catTitle": "Merchandise",
    "subTitle": "Posters and prints",
+   "isNew": false,
+   "official": false
+  }
+ ],
+ "works/zicree-rod-serling-conference-keynote-2006": [
+  {
+   "cat": "lectures",
+   "sub": "academic",
+   "group": null,
+   "catTitle": "Lectures",
+   "subTitle": "Talks about the show",
    "isNew": false,
    "official": false
   }

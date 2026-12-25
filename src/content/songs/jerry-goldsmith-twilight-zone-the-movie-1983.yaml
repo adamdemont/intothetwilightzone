@@ -9,13 +9,14 @@ ids:
   amazon_asin: B0026NKIQ0
 links:
   youtube: tThZuANaYAw
-single_source: "No published source yet for the tie to the show. If you know the lyric or where it is written about, please tell us."
 sources:
+- title: "Twilight Zone: The Movie (Jerry Goldsmith) - Filmtracks"
+  url: https://www.filmtracks.com/titles/twilight_zone83.html?mobile=no
+  note: "Review of the score. Read 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 research_confidence: medium
-description: 'Jerry Goldsmith''s score for Twilight Zone: The Movie (1983). Goldsmith had scored original-series
-  episodes such as "The Big Tall Wish" and "Back There", and his score opens with a version of the Constant theme.'
+description: "Jerry Goldsmith's score for Twilight Zone: The Movie (1983). Goldsmith had scored original-series episodes such as \"The Big Tall Wish\" and \"Back There\". The film opens and closes with a faithful re-creation of Marius Constant's theme for the series."
 media:
 - type: audio
   title: "Overture (from \"Twilight Zone: The Movie\"), Jerry Goldsmith"
@@ -24,3 +25,4 @@ media:
   uploader: "Jerry Goldsmith - Topic"
   host: "YouTube"
   rights: licensed
+last_verified: '2026-12-25'

@@ -1,14 +1,15 @@
 from: films/toy-story
 to: 1959/five-characters-in-search-of-an-exit
 kind: compared
-confidence: fan-noted
-summary: This site's own research pairs Toy Story with "Five Characters in Search of an Exit".
-evidence: We have found no source for a link. The connection is loose (toys as living characters), and Pixar has pointed
-  to other inspirations. Pixar's documented origins (the Tin Toy short and Lasseter's own toys) don't involve Twilight
-  Zone.
+confidence: documented
+summary: "SYFY WIRE compares Toy Story with \"Five Characters in Search of an Exit\"."
+evidence: "Josh Weiss of SYFY WIRE calls the episode a proto-Toy Story and wonders whether Pixar was \"perhaps somewhat inspired\" by it, but offers no statement from Pixar. The studio's documented origins for the film, the Tin Toy short and John Lasseter's own toys, don't involve The Twilight Zone."
 sources:
+- title: "Why This Classic Episode of The Twilight Zone Was The Original Toy Story - SYFY WIRE (Josh Weiss, July 30, 2025)"
+  url: https://www.syfy.com/syfy-wire/classic-twilight-zone-episode-five-characters-in-search-of-an-exit-was-original-toy-story
+  note: "Read 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-last_verified: '2026-11-20'
+last_verified: '2026-12-25'
 locked: true
 research_confidence: low

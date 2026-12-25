@@ -11,6 +11,8 @@ import { recordDocTitle } from '../lib/titles';
 const series = (await getEntry('films', 'night-gallery'))!;
 const pilot = await getEntry('films', 'night-gallery-pilot');
 const films = await getCollection('films');
+// Stories written for the show that were never filmed (Adam, 2026-12-04), only where a readable source documents one.
+const notFilmed = films.filter((f) => f.id.startsWith('night-gallery-') && f.data.kind === 'unproduced');
 const eps = films.filter((f) => /^night-gallery-s\de\d\d$/.test(f.id));
 const segCount = eps.reduce((t, e) => t + e.data.segments.length, 0);
 const works = (await getCollection('works')).filter((w) => /night gallery/i.test(w.data.title));
@@ -30,6 +32,13 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'TVSeries', name: "R
         <p><a href={`/films/${pilot.id}/`}>{pilot.data.title}</a>{pilot.data.release_date && <span class="muted small"> · {formatDate(pilot.data.release_date)}</span>}</p>
         {pilot.data.segments.length > 0 && <p class="small">{pilot.data.segments.length} stories: {pilot.data.segments.map((sg) => sg.title).join(', ')}.</p>}
         <p class="small muted">A feature-length television film, so its own page is in Movies.</p>
+      </section>
+    )}
+    {notFilmed.length > 0 && (
+      <section class="panel">
+        <h2>Not filmed</h2>
+        <ul class="plain">{notFilmed.map((f) => <li><a href={`/films/${f.id}/`}>{f.data.title}</a><p class="small">{f.data.summary}</p></li>)}</ul>
+        <p class="small muted">Producer Jack Laird also turned down other scripts of Serling's, but the sources open to us don't name them. If you know a title and where it is documented, please <a href="/contribute/suggest/">tell us</a>.</p>
       </section>
     )}
     {extras.length > 0 && (

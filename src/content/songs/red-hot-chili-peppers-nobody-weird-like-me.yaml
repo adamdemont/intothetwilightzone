@@ -9,10 +9,12 @@ ids:
   amazon_asin: B000TDWRC2
 links:
   youtube: HkJ9FB8LULw
-single_source: "No published source yet for the tie to the show. If you know the lyric or where it is written about, please tell us."
 sources:
+- title: "Nobody Weird Like Me lyrics - Musica.com"
+  url: https://www.musica.com/letras.asp?letra=75494
+  note: "The lyric, checked 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-research_confidence: low
-description: A song by Red Hot Chili Peppers from Mother's Milk (1989). The original research lists it for a lyric
-  that mentions the Twilight Zone; the exact line has not yet been checked against a lyric source.
+research_confidence: medium
+description: "A song by Red Hot Chili Peppers from Mother's Milk (1989). The phrase \"twilight zone\" closes its opening verse."
+last_verified: '2026-12-25'

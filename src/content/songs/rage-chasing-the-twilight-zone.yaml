@@ -9,13 +9,16 @@ ids:
   amazon_asin: B07YW94B7G
 links:
   youtube: 6NZwdg7JNTc
-single_source: "No published source yet for the tie to the show. If you know the lyric or where it is written about, please tell us."
 sources:
+- title: "Chasing the Twilight Zone lyrics - Metal Kingdom"
+  url: https://www.metalkingdom.net/lyrics-song/rage-chasing-the-twilight-zone-213625
+  note: "The lyric, checked 2026-12-25."
+- title: "RAGE: Lyric Video For New Song \"Chasing The Twilight Zone\" - Blabbermouth (December 13, 2019)"
+  url: https://blabbermouth.net/news/rage-lyric-video-for-new-song-chasing-the-twilight-zone
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-research_confidence: low
-description: A song by Rage from Wings of Rage (2020). The original research lists it for a lyric that mentions
-  the Twilight Zone; the exact line has not yet been checked against a lyric source.
+research_confidence: medium
+description: "A song by the metal band Rage, the third track on Wings of Rage (January 10, 2020). Its narrator calls himself the chaser of the twilight zone. The song borrows the phrase; we have found nothing in which the band mentions the show."
 media:
 - type: video
   title: "Rage: Chasing the Twilight Zone, official lyric video"
@@ -24,3 +27,4 @@ media:
   rights: licensed
   embed: true
   uploader: "Steamhammer"
+last_verified: '2026-12-25'

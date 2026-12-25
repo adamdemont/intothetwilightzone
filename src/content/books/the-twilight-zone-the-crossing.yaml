@@ -7,6 +7,9 @@ tags:
 - no-print-edition-confirmed
 - teleplay
 sources:
+- title: "CTVA: The Twilight Zone (1985), season 3"
+  url: https://ctva.biz/US/Anthology/TwilightZone2_03_(1988-89).htm
+  note: "The episode the script was written for."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 locked: true
@@ -14,3 +17,4 @@ description: Ralph Phillips's script for "The Crossing", a 1988 episode of the 1
   edition of the script has been confirmed.
 episodes:
 - 1985/the-crossing
+last_verified: '2026-12-25'

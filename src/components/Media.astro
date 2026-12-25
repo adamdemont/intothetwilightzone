@@ -12,6 +12,8 @@ const { recKey, skip = [] } = Astro.props;
 const items = (await mediaFor(recKey)).filter((i) => !skip.includes(i.type));
 const RIGHTS: Record<string, string> = { 'public-domain': 'Public domain', cc: 'Creative Commons', licensed: 'Hosted by the rights holder', 'link-only': 'Link only', unknown: 'Rights unknown' };
 const groups = LIBRARY_TYPES.map(([k, label]) => [label, items.filter((i) => i.type === k).sort((a, b) => Number(!!b.embed) - Number(!!a.embed))] as const).filter(([, l]) => l.length);
+// A long list links to the Media Library once, above, rather than on every item.
+const itemLinks = items.length <= 40;
 const human = (s?: string) => s?.replace(/-/g, ' ');
 ---
 {items.length > 0 && (
@@ -34,7 +36,7 @@ const human = (s?: string) => s?.replace(/-/g, ' ');
                 {!m.external && m.type === 'audio' && <audio controls preload="none" src={m.href} />}
                 {!m.external && m.type === 'video' && <video controls preload="none" src={m.href} />}
                 {!m.external && m.type === 'image' && /\.(webp|jpe?g|png|gif|svg)$/i.test(m.href) && <img src={m.href} alt={m.title} loading="lazy" />}
-                <p class="small muted">{others.length > 0 && <>Also on: {others.slice(0, 6).map((o, i) => <>{i > 0 && ', '}{o.href ? <a href={o.href}>{o.title}</a> : o.title}</>)}{others.length > 6 && ` and ${others.length - 6} more`}. </>}<a href={mediaTypeHref(m.type, { id: m.id })}>Media Library</a></p>
+                {(others.length > 0 || itemLinks) && <p class="small muted">{others.length > 0 && <>Also on: {others.slice(0, 6).map((o, i) => <>{i > 0 && ', '}{o.href ? <a href={o.href}>{o.title}</a> : o.title}</>)}{others.length > 6 && ` and ${others.length - 6} more`}. </>}{itemLinks && <a href={mediaTypeHref(m.type, { id: m.id })}>Media Library</a>}</p>}
               </li>
             );
           })}

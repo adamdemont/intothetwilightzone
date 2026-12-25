@@ -1,12 +1,17 @@
 from: films/what-women-want
 to: 1959/a-penny-for-your-thoughts
 kind: compared
-confidence: fan-noted
-summary: This site's own research pairs What Women Want with "A Penny for Your Thoughts".
-evidence: We have found no source for a link; both feature a man who suddenly hears other people's thoughts. Thematic
-  resemblance only.
+confidence: documented
+summary: "WatchMojo pairs What Women Want with \"A Penny for Your Thoughts\"."
+evidence: "WatchMojo puts the film ninth on its list of ten times The Twilight Zone was \"ripped off\", and the PowerPop blog calls the two related. In both, a man suddenly hears other people's thoughts. We have found no statement from the film's makers."
 sources:
+- title: "Top 10 Times Twilight Zone Was Ripped off - WatchMojo (Nick Spake)"
+  url: https://www.watchmojo.com/articles/top-10-times-twilight-zone-was-ripped-off
+  note: "Read 2026-12-25."
+- title: "Twilight Zone: A Penny for Your Thoughts - PowerPop (August 4, 2021)"
+  url: https://powerpop.blog/2021/08/04/twilight-zone-a-penny-for-your-thoughts/
+  note: "Read 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-last_verified: '2026-11-20'
+last_verified: '2026-12-25'
 locked: true

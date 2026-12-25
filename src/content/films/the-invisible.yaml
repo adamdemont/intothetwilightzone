@@ -3,8 +3,12 @@ kind: film
 ids:
   imdb: tt0435670
 sources:
+- title: "The Invisible (2007 film) - Wikipedia"
+  url: https://en.wikipedia.org/wiki/The_Invisible_(2007_film)
+  note: "The film and its release. Read 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 summary: A teenager left for dead after an assault exists as an unseen spirit and tries to get the living to find
   his body.
-release_date: '2007'
+release_date: '2007-04-27'
+last_verified: '2026-12-25'

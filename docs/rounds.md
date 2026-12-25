@@ -193,3 +193,23 @@ accessibility, performance, security, rights and newcomer (11 seats).
 
 2026-12-25. Every person whose record cites an article about them now has a full biography, apart from a few relatives of the makers. 251 of 1,872 people
 are still under 60 words, because no article about them was found. The Wikipedia button on a person's page now leads only to an article about that person.
+
+## R31 The last open jobs, and the scorecard a fourth time
+
+2026-12-25. **Sources:** 34 records that rested only on Adam's spreadsheets now cite a published source, among them eight films, four ties now
+documented by critics, ten songs whose lyrics or score were checked, a magazine and a comic. 38 little-known songs remain, each labelled. **Night Gallery:** Serling's papers at
+Wisconsin describe one pilot story that was never used; it is listed as "Not filmed". The show's Wikipedia article says other scripts were turned down but names none; the two finding
+aids, the Serling foundation's filmography and the fan sites we could read don't either. The likeliest list is in Skelton and Benson's book, which is not readable online. **Speed:** the pictures table
+went from 775 KB to 91 KB, with the other rows read after the page opens; the 1959 series page from 393 KB to 296 KB, with everyone on a new People and characters page.
+**Votes:** the thumbs show at once instead of leaving a hole in the bar.
+
+| Seat | Was | Now | Evidence | What is left |
+|---|---|---|---|---|
+| Biographer | 7 | 8 | Everyone with an article about them has a full biography; 251 of 1,872 are under 60 words for lack of one | Names that gain a source |
+| Night Gallery specialist | 8 | 8 | One unfilmed story, from Serling's papers | More titles, from the book |
+| Radio and music editor | 8 | 8 | Ten songs' lyrics or score checked; 38 unconfirmed ones labelled | Second sources as they appear |
+| Adaptation scholar | 8 | 8 | 435 of 648 ties are documented or confirmed by the maker | More makers' own words |
+| Performance engineer | 8 | 9 | No page is over the 300 KB target; the layout still doesn't move | |
+| Community host | 6 | 6 | No change | Members, which time and outreach bring |
+
+The other twelve seats keep their scores. **Satisfied: 17 of 18, and none under 6.** The one seat left needs people, not building. The scores are our own.

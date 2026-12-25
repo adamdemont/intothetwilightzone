@@ -1,0 +1,45 @@
+---
+// Everyone credited in a series and every character in it, in full. The series page shows the most frequent names and
+// links here, which keeps that page light (300 KB target, npm run check:site).
+import Base from '../../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { allEpisodes, personUrl } from '../../../lib/data';
+import { sortKey } from '../../../lib/categories';
+import { seriesPeople, seriesCharacters } from '../../../lib/series-people';
+
+export async function getStaticPaths() {
+  return (await getCollection('series')).map((s) => ({ params: { series: s.id }, props: { s } }));
+}
+const { s } = Astro.props;
+const eps = (await allEpisodes()).filter((e) => e.data.series === s.id);
+const people = seriesPeople(eps).filter(([, list]) => list.length > 0);
+const characters = await seriesCharacters(eps);
+const title = new Map(eps.map((e) => [e.id, e.data.title]));
+const id = (label: string) => label.toLowerCase().replace(/ /g, '-');
+const tabs = [...people.map(([l, list]) => [id(l), `${l} (${list.length})`]), ...(characters.length ? [['characters', `Characters (${characters.length})`]] : [])];
+---
+<Base title={`People and characters of ${s.data.title} (${s.id} series)`} description={`Every writer, director, actor and character in the ${eps.length} episodes of ${s.data.title} (${s.id} series), A to Z, each with a page of its own.`}>
+  <p class="breadcrumb" data-pagefind-ignore><a href="/view/">View</a> / <a href="/view/television/">Television</a> / <a href={`/series/${s.id}/`}>{s.data.title} ({s.data.years})</a></p>
+  <h1>People and characters</h1>
+  <p class="lead">Everyone credited in the {eps.length} episodes of the {s.id} series, A to Z. The number is how many episodes.</p>
+  <nav class="page-tabs" aria-label="On this page" data-pagefind-ignore><ul>{tabs.map(([k, l]) => <li><a href={`#${k}`}>{l}</a></li>)}</ul></nav>
+  {people.map(([label, list]) => (
+    <section id={id(label)}>
+      <h2>{label} <span class="muted small">({list.length})</span></h2>
+      <ul class="columns small">
+        {[...list].sort((a, b) => sortKey(a[0]).localeCompare(sortKey(b[0]))).map(([n, k]) => <li><a href={personUrl(n)}>{n}</a>{k > 1 && <> <span class="muted small">({k})</span></>}</li>)}
+      </ul>
+    </section>
+  ))}
+  {characters.length > 0 && (
+    <section id="characters">
+      <h2>Characters <span class="muted small">({characters.length})</span></h2>
+      <ul class="columns small">
+        {characters.map((ch) => {
+          const ep = (ch.data.appears_in ?? []).filter((x: string) => title.has(x)).map((x: string) => title.get(x));
+          return <li><a href={`/characters/${ch.id}/`}>{ch.data.name}</a> <span class="muted small">{ep.join(', ')}</span></li>;
+        })}
+      </ul>
+    </section>
+  )}
+</Base>

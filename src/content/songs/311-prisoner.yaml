@@ -9,13 +9,14 @@ ids:
   amazon_asin: B00137QRJW
 links:
   youtube: ymM3nP9I7c0
-single_source: "No published source yet for the tie to the show. If you know the lyric or where it is written about, please tell us."
 sources:
+- title: "Prisoner lyrics - eLyrics"
+  url: https://www.elyrics.net/read/0-9/311-lyrics/prisoner-lyrics.html
+  note: "The lyric, checked 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-research_confidence: low
-description: A song by 311 from Transistor (1997). The original research lists it for a lyric that mentions the
-  Twilight Zone; the exact line has not yet been checked against a lyric source.
+research_confidence: medium
+description: "A song by 311 from Transistor (1997) whose lyric uses the phrase \"twilight zone\"."
 media:
 - type: video
   title: "311: Prisoner, official video"
@@ -24,3 +25,4 @@ media:
   rights: licensed
   embed: true
   uploader: "311VEVO"
+last_verified: '2026-12-25'

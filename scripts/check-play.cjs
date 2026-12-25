@@ -83,11 +83,34 @@ async function echoes(browser) {
   await ctx.close();
 }
 
+// The pictures table keeps most rows in a file of their own: they must arrive, be searchable and be reachable by link.
+async function pictures(browser) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 844 } });
+  const p = await ctx.newPage();
+  await p.goto(`${base}/media/images/`);
+  const total = Number(await p.getAttribute('#lib', 'data-total'));
+  const all = await p.waitForFunction((n) => document.querySelectorAll('#lib tbody tr').length === n, total, { timeout: 10000 }).then(() => true, () => false);
+  ok('pictures: every row arrives', all, `${await p.locator('#lib tbody tr').count()} of ${total}`);
+  const id = await p.locator('#lib tbody tr').last().getAttribute('id');
+  await p.goto(`${base}/media/`);
+  await p.goto(`${base}/media/images/#${id}`);
+  ok('pictures: a link to the last one finds it', await p.locator('tr.hit').waitFor({ timeout: 10000 }).then(() => true, () => false), id);
+  // The thumbs in a record's bar show at once and wait for their counts.
+  await ctx.route('**/api/votes*', () => {});
+  await p.goto(`${base}/people/rod-serling/`);
+  ok('votes: the thumbs show while their counts load', (await p.locator('.record-actions .vote-btn:visible').count()) === 2);
+  await ctx.unroute('**/api/votes*');
+  await ctx.route('**/api/votes*', (r) => r.fulfill({ json: { votes: { 'people/rod-serling': { up: 3, down: 1, mine: 0 } } } }));
+  await p.goto(`${base}/people/rod-serling/`);
+  ok('votes: the counts arrive and the thumbs can be pressed', await p.locator('.record-actions .vote-btn:enabled', { hasText: '3' }).waitFor({ timeout: 10000 }).then(() => true, () => false));
+  await ctx.close();
+}
+
 (async () => {
   const browser = await chromium.launch();
-  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser)]);
+  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser), pictures(browser)]);
   await browser.close();
   fails.forEach((f) => console.log(`✗ ${f}`));
-  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search and the finder work.');
+  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search, the finder, the pictures table and the vote buttons work.');
   process.exit(fails.length ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });

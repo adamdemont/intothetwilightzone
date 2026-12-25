@@ -14,6 +14,7 @@ import { tv } from '../../lib/television';
 import WhereToWatch from '../../components/WhereToWatch.astro';
 import { watchFor } from '../../lib/watch';
 import ThemeList from '../../components/ThemeList.astro';
+import { seriesPeople, seriesCharacters } from '../../lib/series-people';
 import { themesOfTags, topThemes, THEMES } from '../../lib/themes';
 
 export async function getStaticPaths() {
@@ -43,22 +44,16 @@ const homageGroups = [['On television', homages.filter((h) => h.isTv)], ['Elsewh
 const dates = eps.map((e) => e.data.air_date).filter(Boolean).sort() as string[];
 const runtimes = eps.map((e) => e.data.runtime_min).filter((n): n is number => !!n).sort((a, b) => a - b);
 const runtimeText = runtimes.length ? (runtimes[0] === runtimes[runtimes.length - 1] ? `${runtimes[0]} minutes` : `${runtimes[0]} to ${runtimes[runtimes.length - 1]} minutes`) : undefined;
-const tally = (get: (e: (typeof eps)[number]) => string[]) => {
-  const m = new Map<string, number>();
-  for (const e of eps) for (const n of new Set(get(e))) m.set(n, (m.get(n) ?? 0) + 1);
-  return [...m.entries()].sort((a, b) => b[1] - a[1] || sortKey(a[0]).localeCompare(sortKey(b[0])));
-};
 const epThemes = new Map(eps.map((e) => [e.id, themesOfTags(e.data.themes)]));
 const themeTally = topThemes([...epThemes.values()], 99);
 const themeCounts = new Map(themeTally);
-const writers = tally((e) => e.data.writers);
-const directors = tally((e) => e.data.directors);
-const actors = tally((e) => e.data.cast);
-const authors = tally((e) => e.data.source_authors.filter((n) => !e.data.writers.includes(n)));
-const epIds = new Set(eps.map((e) => e.id));
-const characters = (await getCollection('characters')).filter((ch) => (ch.data.appears_in ?? []).some((x: string) => epIds.has(x))).sort((a, b) => sortKey(a.data.name).localeCompare(sortKey(b.data.name)));
-const people = [['Writers', writers], ['Directors', directors], ['Actors', actors], ['Source authors', authors]] as const;
+const people = seriesPeople(eps);
+const [[, writers], [, directors], [, actors]] = people;
+const characters = await seriesCharacters(eps);
 const TOP = 24;
+// The page names the characters of its most frequent actors; everyone is on /series/<id>/people/.
+const topActors = new Set(actors.slice(0, TOP).map(([n]) => n));
+const shownCharacters = characters.length <= TOP ? characters : characters.filter((ch) => (ch.data.played_by ?? []).some((n: string) => topActors.has(n)));
 const tabs = [['episodes', 'Episodes'], ['people', 'People'], characters.length > 0 && ['characters', 'Characters'], s.data.history?.length && ['history', 'History'], s.data.releases?.length && ['releases', 'Home video'], s.data.international_titles?.length && ['world', 'Around the world'], homages.length > 0 && ['homages', 'Homages'], ['connections', 'Connections'], ['sources', 'Sources']].filter(Boolean) as [string, string][];
 const jsonld = {
   '@context': 'https://schema.org',
@@ -155,7 +150,7 @@ const jsonld = {
             {list.slice(0, TOP).map(([n, k]) => <li><a href={personUrl(n)}>{n}</a> <span class="count-pill">{k}</span></li>)}
           </ol>
           {list.length > TOP && (
-            <details><summary class="small">All {list.length}</summary><p class="small">{list.slice(TOP).map(([n, k], i) => <>{i > 0 && ' · '}<a href={personUrl(n)}>{n}</a> ({k})</>)}</p></details>
+            <p class="small"><a href={`/series/${s.id}/people/#${label.toLowerCase().replace(/ /g, '-')}`}>All {list.length} {label.toLowerCase()}, A to Z</a></p>
           )}
         </div>
       ))}
@@ -165,7 +160,8 @@ const jsonld = {
   {characters.length > 0 && (
     <section id="characters">
       <h2>Characters <span class="muted small">({characters.length})</span></h2>
-      <p class="columns small">{characters.map((ch, i) => <>{i > 0 && ' · '}<a href={`/characters/${ch.id}/`}>{ch.data.name}</a></>)}</p>
+      {shownCharacters.length < characters.length && <p class="small muted">The characters of the actors seen most often. <a href={`/series/${s.id}/people/#characters`}>All {characters.length} characters, A to Z</a></p>}
+      <p class="columns small">{shownCharacters.map((ch, i) => <>{i > 0 && ' · '}<a href={`/characters/${ch.id}/`}>{ch.data.name}</a></>)}</p>
     </section>
   )}
 
@@ -180,7 +176,7 @@ const jsonld = {
           <summary><strong>{label}</strong> <span class="muted small">({list.length})</span></summary>
           <ul class="plain homage-compact">
             {list.map(({ c, r, show }) => (
-              <li><a href={r.url}>{show && show !== r.title ? `${show}: ${r.title}` : r.title}</a> <small>{CONNECTION_LABELS[c.data.kind] ?? c.data.kind}</small> <span class={`tag ${c.data.confidence}`}>{CONFIDENCE_LABELS[c.data.confidence]}</span></li>
+              <li><a href={r.url}>{show && show !== r.title && !r.title.startsWith(`${show}: `) ? `${show}: ${r.title}` : r.title}</a> <small>{CONNECTION_LABELS[c.data.kind] ?? c.data.kind}</small> <span class={`tag ${c.data.confidence}`}>{CONFIDENCE_LABELS[c.data.confidence]}</span></li>
             ))}
           </ul>
         </details>

@@ -3,8 +3,12 @@ kind: film
 ids:
   imdb: tt0114709
 sources:
+- title: "Toy Story - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Toy_Story
+  note: "The film and its release. Read 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 summary: Pixar's first feature, about a cowboy doll whose place as a boy's favorite toy is threatened by a new space-ranger
   action figure.
-release_date: '1995'
+release_date: '1995-11-22'
+last_verified: '2026-12-25'

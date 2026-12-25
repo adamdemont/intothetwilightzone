@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Sources for the last unsourced records, and faster long pages
+
+Visitors can now:
+- See who made the comparison when a film is set beside an episode: critics link Toy Story with "Five Characters in Search of an Exit", Christine with "You Drive", The Stepford Wives with "Number 12 Looks Just Like You" and What Women Want with "A Penny for Your Thoughts".
+- Trust ten more songs, by artists such as 311, XTC, Dr. John, Sheena Easton and DJ Jazzy Jeff & The Fresh Prince: each was checked against its lyric or a review.
+- Read about a story Rod Serling wrote for the Night Gallery pilot that was never filmed.
+- Open everyone who made or appeared in a series, and every character, on one A to Z page with the episode beside each character.
+- Open the pictures table and the 1959 series page faster, especially on a phone.
+- See the thumbs up and down as soon as a page opens; the numbers follow a moment later.
+
+Known not to work yet:
+- 38 little-known songs have no published source. Each page says so.
+- Other Night Gallery scripts were turned down, but no source we could read names them.
+
 ## 2026-12-25 — From Miracle Mile to the Tower of Terror
 
 Visitors can now:
