@@ -3,22 +3,42 @@ born: '1955-02-08'
 born_place: "Garden City, New York"
 roles:
 - actor
-bio: >-
-  Ethan Phillips appeared in "Devil's Alphabet," a 1986 revival segment about a Victorian gentlemen's club whose
-  members swear an oath that binds them past death. He played Pete Downey on Benson and the Talaxian cook Neelix
-  on Star Trek: Voyager.
 relevance: core
 ids:
   wikidata: Q435475
   imdb: nm0680392
+bio: >-
+  Ethan Phillips was Deaver in "Devil's Alphabet" (1986), in the first season of the 1980s revival. A
+  society of young Victorians swears to meet every year forever, and finds that death is no excuse. Born in
+  Garden City, New York, he studied English at Boston University and took a master's degree in fine arts at
+  Cornell. He was Pete Downey in the comedy series Benson. From 1995 to 2001 he was Neelix, the cook of Star
+  Trek: Voyager, and he is co-author of The Star Trek Cookbook (1999). He was in the Coen brothers' Inside
+  Llewyn Davis (2013), and in 2020 he was Spike Martin in the comedy Avenue 5.
+timeline:
+- date: "1955-02-08"
+  text: "Born in Garden City, New York"
+- date: "1981"
+  text: "Ragtime"
+- date: "1986-03-28"
+  text: "The Twilight Zone, \"Devil's Alphabet,\" as Deaver"
+- date: "1995"
+  text: "Star Trek: Voyager, as Neelix, until 2001"
+- date: "1999"
+  text: "The Star Trek Cookbook"
+- date: "2013"
+  text: "Inside Llewyn Davis"
+- date: "2020"
+  text: "Avenue 5"
 sources:
 - title: Ethan Phillips - Wikipedia
   url: https://en.wikipedia.org/wiki/Ethan_Phillips
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Ethan Phillips"
   url: https://www.wikidata.org/wiki/Q435475
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

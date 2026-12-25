@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1970-06-16'
 born_place: "Los Angeles, California"
-bio: >-
-  Clifton Collins Jr. guest-starred in "Last Lap" (2002), an episode of the UPN revival. A grandson of character
-  actor Pedro Gonzalez Gonzalez, he played Perry Smith in Capote, appeared in Traffic and Pacific Rim, and played
-  Lawrence on Westworld.
 relevance: core
 ids:
   wikidata: Q935167
   imdb: nm0004286
+bio: >-
+  Clifton Collins Jr. was Andy Perez in "Last Lap" (2002), in the 2002 series. Andy is dying, and his best
+  friend sneaks him onto a racetrack for one last ride. Born in Los Angeles, Collins is a grandson of the
+  actor Pedro Gonzalez Gonzalez, and in his early films he used the name Clifton Gonzalez Gonzalez. He was
+  Frankie Flowers in Traffic (2000), whose cast won a Screen Actors Guild award. He was Perry Smith in
+  Capote (2005), and was nominated for an Emmy for the series Thief. Star Trek (2009) and Westworld, as
+  Lawrence, came later. For Jockey (2021), in which he has the title part, he won a special jury prize at
+  the Sundance festival.
+timeline:
+- date: "1970-06-16"
+  text: "Born in Los Angeles, California"
+- date: "1991"
+  text: "Grand Canyon, his first film"
+- date: "2000"
+  text: "Traffic"
+- date: "2002-12-11"
+  text: "The Twilight Zone, \"Last Lap,\" as Andy Perez"
+- date: "2005"
+  text: "Capote, as Perry Smith"
+- date: "2009"
+  text: "Star Trek"
+- date: "2016"
+  text: "Westworld, as Lawrence"
+- date: "2021"
+  text: "Jockey"
 sources:
 - title: Clifton Collins Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Clifton_Collins_Jr.
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Clifton Collins Jr."
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -6,17 +6,39 @@ born: '1946-03-07'
 died: '2017-07-21'
 born_place: "Washington, D.C., District of Columbia"
 died_place: "Palo Alto, California"
-bio: >-
-  John Heard voiced roles in The Twilight Zone Radio Dramas adaptations of "In His Image" and "You Drive." He played
-  the father in Home Alone and its sequel, and is admired for Cutter's Way, Big, Chilly Scenes of Winter and Beaches.
-  His role as the corrupt detective Vin Makazian on The Sopranos earned him an Emmy nomination.
 relevance: related
 ids:
   wikidata: Q462327
   imdb: nm0001334
+bio: >-
+  John Heard starred in two of The Twilight Zone Radio Dramas. In "In His Image" he is both Alan Talbot and
+  Walter Ryder Jr., and in "You Drive" he is Oliver Pope, whose own car will not let him forget a crime.
+  Born in Washington, D.C., he went to Clark University, and was admired on the New York stage before he was
+  known on film, winning Obie Awards for G.R. Point, Othello and Split. He starred in Chilly Scenes of
+  Winter (1979) and as Alex Cutter in Cutter's Way (1981), and was in After Hours (1985) and Big (1988).
+  Millions know him as the father who leaves his son behind in Home Alone (1990). He was nominated for an
+  Emmy as a corrupt detective in The Sopranos.
+timeline:
+- date: "1946-03-07"
+  text: "Born in Washington, D.C."
+- date: "1977"
+  text: "Between the Lines, his first film"
+- date: "1979"
+  text: "Chilly Scenes of Winter"
+- date: "1981"
+  text: "Cutter's Way"
+- date: "1985"
+  text: "After Hours"
+- date: "1990"
+  text: "Home Alone"
+- date: "1999"
+  text: "Emmy nomination for The Sopranos"
+- date: "2017-07-21"
+  text: "Dies in Palo Alto, California"
 sources:
 - title: John Heard (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Heard_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: John Heard (actor)"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - radio-dramas
 categories:

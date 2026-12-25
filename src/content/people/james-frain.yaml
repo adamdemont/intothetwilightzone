@@ -3,18 +3,40 @@ roles:
 - actor
 born: '1968-03-14'
 born_place: "Leeds, United Kingdom"
-bio: >-
-  James Frain appeared in "Point of Origin" (2019), the first-season episode of the 2019 Twilight Zone in which
-  a wealthy suburban mother (Ginnifer Goodwin) is detained by mysterious immigration agents. The English actor played
-  Thomas Cromwell in The Tudors, the vampire Franklin Mott on True Blood, Theo Galavan on Gotham and Sarek on Star
-  Trek: Discovery.
 relevance: core
 ids:
   wikidata: Q535507
   imdb: nm0289656
+bio: >-
+  James Frain was Mr. Allendale in "Point of Origin" (2019), in the first season of the 2019 series. In it a
+  comfortable suburban mother is locked up by agents who say she does not belong. Born in Leeds, England, he
+  studied at the University of East Anglia and the Central School of Speech and Drama. He was still in his
+  last year there when Richard Attenborough picked him for Shadowlands (1993). He was the conductor Daniel
+  Barenboim in Hilary and Jackie (1998), and Villefort in The Count of Monte Cristo (2002). On television he
+  has played many people it is wise not to trust: Thomas Cromwell in The Tudors, the vampire Franklin Mott
+  in True Blood, Warwick the Kingmaker in The White Queen, and Ferdinand in Orphan Black. He was also
+  Spock's father, Sarek, in Star Trek: Discovery.
+timeline:
+- date: "1968-03-14"
+  text: "Born in Leeds, England"
+- date: "1993"
+  text: "Shadowlands, his first film"
+- date: "1998"
+  text: "Hilary and Jackie, as Daniel Barenboim"
+- date: "2002"
+  text: "The Count of Monte Cristo"
+- date: "2007"
+  text: "The Tudors, as Thomas Cromwell"
+- date: "2010"
+  text: "True Blood, as Franklin Mott"
+- date: "2013"
+  text: "The White Queen"
+- date: "2019-05-16"
+  text: "The Twilight Zone, \"Point of Origin,\" as Mr. Allendale"
 sources:
 - title: James Frain - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Frain
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: James Frain"
@@ -22,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

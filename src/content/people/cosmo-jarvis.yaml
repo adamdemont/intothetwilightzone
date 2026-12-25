@@ -3,23 +3,46 @@ roles:
 - actor
 born: '1989-09-01'
 born_place: "Ridgewood, New Jersey"
-bio: >-
-  Cosmo Jarvis was a member of the original ensemble of Anne Washburn's The Twilight Zone at London's Almeida Theatre
-  (2017-18), a stage adaptation that interweaves several original series stories. He later starred in Lady Macbeth,
-  Calm with Horses and Shogun (2024), as the English navigator John Blackthorne.
 relevance: core
 ids:
   wikidata: Q1136149
   imdb: nm4008605
+bio: >-
+  Cosmo Jarvis was in the first cast of The Twilight Zone, Anne Washburn's stage play, which wove eight
+  stories from the original series together at the Almeida Theatre in London, from December 2017. Born in
+  New Jersey, he moved to Britain as a baby and grew up in Totnes, Devon. He was a singer and songwriter
+  first, with the albums Is the World Strange or Am I Strange? (2011), which has the song "Gay Pirates," and
+  Think Bigger (2012). He became known as an actor with Lady Macbeth (2016). He was the lead of Calm with
+  Horses (2019), and Captain Wentworth in Persuasion (2022). In Shogun (2024) he is John Blackthorne, the
+  English sailor stranded in Japan, and he shared the Screen Actors Guild award given to its cast.
+timeline:
+- date: "1989-09-01"
+  text: "Born in New Jersey"
+- date: "2011"
+  text: "Is the World Strange or Am I Strange?"
+- date: "2016"
+  text: "Lady Macbeth"
+- date: "2017-12-05"
+  text: "The Twilight Zone, at the Almeida Theatre, London"
+- date: "2019"
+  text: "Calm with Horses"
+- date: "2022"
+  text: "Persuasion"
+- date: "2024"
+  text: "Shogun, as John Blackthorne"
+- date: "2025"
+  text: "Warfare"
 sources:
 - title: Cosmo Jarvis - Wikipedia
   url: https://en.wikipedia.org/wiki/Cosmo_Jarvis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Cosmo Jarvis"
   url: https://www.wikidata.org/wiki/Q1136149
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - stage-play
 categories:

@@ -3,16 +3,40 @@ roles:
 - director
 - inspired creator
 born: '1975-06-01'
-bio: >-
-  Gareth Edwards has named The Twilight Zone as his favorite television show, a point raised in coverage of his
-  AI-war film The Creator (2023). The English director began in visual effects, made the micro-budget Monsters (2010),
-  and directed Godzilla (2014) and Rogue One: A Star Wars Story (2016).
 relevance: tangential
+bio: >-
+  Gareth Edwards has named The Twilight Zone as his favorite television show, as /Film reported when his
+  film about a war with artificial intelligence, The Creator, came out in 2023. Born in Nuneaton, England,
+  he studied film at Farnham, graduating in 1996, and began in digital effects for television documentaries.
+  In 2008 he won a contest to make a short film in 48 hours. His first feature was Monsters (2010), which he
+  wrote, directed and photographed, and whose visual effects he worked on himself. It won three British
+  Independent Film Awards, best director among them. Much larger monsters followed in Godzilla (2014). He
+  then directed Rogue One: A Star Wars Story (2016), in which he has a tiny part as a Rebel soldier, and
+  Jurassic World Rebirth (2025).
+timeline:
+- date: "1975"
+  text: "Born in Nuneaton, England"
+- date: "1996"
+  text: "Graduates in Farnham"
+- date: "2008"
+  text: "Factory Farmed, a short film made in 48 hours"
+- date: "2010"
+  text: "Monsters"
+- date: "2014"
+  text: "Godzilla"
+- date: "2016"
+  text: "Rogue One: A Star Wars Story"
+- date: "2023"
+  text: "The Creator"
+- date: "2025"
+  text: "Jurassic World Rebirth"
 sources:
 - title: Gareth Edwards (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Gareth_Edwards_(director)
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - inspired-by
 categories:

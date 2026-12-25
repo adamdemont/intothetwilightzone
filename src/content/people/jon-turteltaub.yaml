@@ -3,23 +3,47 @@ roles:
 - director
 born: '1963-08-08'
 born_place: "New York City, New York"
-bio: >-
-  Jon Turteltaub directed Disney's The Kid (2000), in which Bruce Willis's cynical image consultant meets his own
-  eight-year-old self, a premise writers compare to the Twilight Zone episode "Nightmare as a Child." His other
-  films include Cool Runnings, While You Were Sleeping, Phenomenon, National Treasure and The Meg.
 relevance: tangential
 ids:
   wikidata: Q470251
   imdb: nm0005509
+bio: >-
+  Jon Turteltaub directed Disney's The Kid (2000), in which a cynical image consultant, played by Bruce
+  Willis, is confronted by the boy he used to be. TopTenz compares it to "Nightmare as a Child," the
+  original series episode in which a woman meets the girl she once was. Born in New York City, the son of
+  the comedy writer Saul Turteltaub, he went to Wesleyan University and then to film school at the
+  University of Southern California. His early successes were family films and comedies: 3 Ninjas (1992),
+  Cool Runnings (1993) and While You Were Sleeping (1995). Phenomenon came in 1996. He went on to National
+  Treasure (2004), The Sorcerer's Apprentice (2010) and The Meg (2018), and was an executive producer of the
+  series Jericho.
+timeline:
+- date: "1963-08-08"
+  text: "Born in New York City"
+- date: "1992"
+  text: "3 Ninjas"
+- date: "1993"
+  text: "Cool Runnings"
+- date: "1995"
+  text: "While You Were Sleeping"
+- date: "1996"
+  text: "Phenomenon"
+- date: "2000"
+  text: "Disney's The Kid"
+- date: "2004"
+  text: "National Treasure"
+- date: "2018"
+  text: "The Meg"
 sources:
 - title: Jon Turteltaub - Wikipedia
   url: https://en.wikipedia.org/wiki/Jon_Turteltaub
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Jon Turteltaub"
   url: https://www.wikidata.org/wiki/Q470251
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - inspired-by
 categories:

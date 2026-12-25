@@ -5,17 +5,39 @@ born: '1923-03-03'
 died: '2005-03-21'
 born_place: "Queens, New York"
 died_place: "Studio City, California"
-bio: >-
-  Barney Martin was one of the card players in "Dealer's Choice" (1985), the revival episode in which a friendly
-  poker game includes the Devil. A former New York police detective, he originated the role of Amos Hart in the
-  Broadway musical Chicago (1975) and played Jerry's father Morty Seinfeld on Seinfeld.
 relevance: core
 ids:
   wikidata: Q386297
   imdb: nm0551949
+bio: >-
+  Barney Martin was Tony, one of the card players in "Dealer's Choice" (1985), in which old friends at a
+  poker game come to see that the new man at the table is the Devil. Born in New York City, he was a
+  navigator in the Army Air Forces in the Second World War, and then a New York policeman for about twenty
+  years, rising to detective. He started to do comedy while he was still on the force, was a stand-in for
+  Jackie Gleason on The Honeymooners, and wrote for Steve Allen. Mel Brooks put him in The Producers (1967).
+  He was the first Amos Hart, in the Broadway musical Chicago. He was Ralph Marolla in Arthur (1981), and
+  Jerry's father, Morty, in Seinfeld from 1991 to 1998.
+timeline:
+- date: "1923-03-03"
+  text: "Born in New York City"
+- date: "1955"
+  text: "The Honeymooners, as Jackie Gleason's stand-in"
+- date: "1967"
+  text: "The Producers"
+- date: "1975"
+  text: "Chicago, on Broadway, as Amos Hart"
+- date: "1981"
+  text: "Arthur"
+- date: "1985-11-15"
+  text: "The Twilight Zone, \"Dealer's Choice,\" as Tony"
+- date: "1991"
+  text: "Seinfeld, as Morty Seinfeld, until 1998"
+- date: "2005-03-21"
+  text: "Dies in Studio City, California"
 sources:
 - title: Barney Martin - Wikipedia
   url: https://en.wikipedia.org/wiki/Barney_Martin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Barney Martin"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

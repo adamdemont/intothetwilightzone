@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1964-07-20'
 born_place: "New York City, New York"
-bio: >-
-  Dean Winters appeared in "Future Trade" (2002), an episode of the UPN Twilight Zone revival. He played the scheming
-  inmate Ryan O'Reily on HBO's Oz, Liz Lemon's ex Dennis Duffy on 30 Rock, and the chaos-causing "Mayhem" in Allstate's
-  long-running commercials.
 relevance: core
 ids:
   wikidata: Q515415
   imdb: nm0935921
+bio: >-
+  Dean Winters was Mr. Gordon in "Future Trade" (2002), in the 2002 series, about a store clerk who is
+  offered the chance to swap his future for a rich man's. Born in New York City, he went to school in
+  Phoenix, Arizona, and to Colorado College. He was best known then as Ryan O'Reily, the scheming inmate of
+  the prison drama Oz, in 56 episodes from 1997 to 2003. In the same years he was a detective in the first
+  season of Law & Order: Special Victims Unit. He was Johnny Gavin in Rescue Me, the former boyfriend Dennis
+  Duffy in 30 Rock, and Avi in John Wick (2014). He is also Mayhem, the walking disaster of the Allstate
+  insurance commercials.
+timeline:
+- date: "1964-07-20"
+  text: "Born in New York City"
+- date: "1997"
+  text: "Oz, as Ryan O'Reily, until 2003"
+- date: "1999"
+  text: "Law & Order: Special Victims Unit, as Brian Cassidy"
+- date: "2002-11-27"
+  text: "The Twilight Zone, \"Future Trade,\" as Mr. Gordon"
+- date: "2004"
+  text: "Rescue Me, as Johnny Gavin"
+- date: "2006"
+  text: "30 Rock, as Dennis Duffy"
+- date: "2014"
+  text: "John Wick"
 sources:
 - title: Dean Winters - Wikipedia
   url: https://en.wikipedia.org/wiki/Dean_Winters
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Dean Winters"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

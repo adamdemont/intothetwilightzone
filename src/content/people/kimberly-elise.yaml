@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1967-04-17'
 born_place: "Minneapolis, Minnesota"
-bio: >-
-  Kimberly Elise guest-starred in "Another Life" (2003), an episode of the UPN revival hosted by Forest Whitaker.
-  She broke through in Set It Off (1996) and Beloved (1998) and went on to John Q, Diary of a Mad Black Woman and
-  The Great Debaters.
 relevance: core
 ids:
   wikidata: Q448975
   imdb: nm0253708
+bio: >-
+  Kimberly Elise was in "Another Life" (2003), in the 2002 series. A famous rapper is torn between two
+  lives, and she is in both of them: as Jasmine in one, and as a police detective in the other. Born in
+  Minneapolis, Minnesota, she took a degree in mass communications at the University of Minnesota and was a
+  directing fellow at the American Film Institute. Her first big film was Set It Off (1996). She was Denver,
+  the daughter, in Beloved (1998), for which the Chicago film critics named her most promising actress. John
+  Q. (2002), The Manchurian Candidate (2004) and Diary of a Mad Black Woman (2005) followed, and she was a
+  lead in the series Close to Home. She has won four NAACP Image Awards.
+timeline:
+- date: "1996"
+  text: "Set It Off"
+- date: "1998"
+  text: "Beloved, as Denver"
+- date: "2002"
+  text: "John Q."
+- date: "2003-02-05"
+  text: "The Twilight Zone, \"Another Life,\" as Jasmine and a police detective"
+- date: "2004"
+  text: "The Manchurian Candidate"
+- date: "2005"
+  text: "Diary of a Mad Black Woman"
+- date: "2015"
+  text: "Dope"
 sources:
 - title: Kimberly Elise - Wikipedia
   url: https://en.wikipedia.org/wiki/Kimberly_Elise
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Kimberly Elise"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

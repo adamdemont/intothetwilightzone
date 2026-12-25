@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Directors who borrowed, and voices on the radio
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 40 more people. Among them are directors whose films echo the show, such as Doug Liman, David Zucker, Brian Helgeland and Gareth Edwards; radio drama leads John Heard, David Eigenberg and Charles Shaughnessy; T. E. D. Klein, the first editor of The Twilight Zone Magazine; Joe Alves and Wayne Fitzgerald, who gave Night Gallery its look; and young faces of the 1980s revival, such as Mark-Paul Gosselaar, David Faustino, Larenz Tate and Benji Gregory.
+- Find "The Odyssey of Flight 33" among Robert J. Serling's credits.
+- See one more mistake put right on the Corrections page: the year Zalman King was born.
+
+Known not to work yet:
+- 525 of the 1876 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — Stars, creators and rivals
 
 Visitors can now:

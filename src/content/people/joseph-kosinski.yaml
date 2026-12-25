@@ -3,22 +3,44 @@ born: '1974-05-03'
 born_place: "Marshalltown, Iowa"
 roles:
 - director
-bio: >-
-  Joseph Kosinski entered talks in 2013 to direct Warner Bros.' planned Twilight Zone feature film, one of several
-  directors attached to the long-developing project. He directed Tron: Legacy, Oblivion, Top Gun: Maverick and F1.
 relevance: core
 ids:
   wikidata: Q2444076
   imdb: nm2676052
+bio: >-
+  Joseph Kosinski was in talks in 2013 to direct the new Twilight Zone feature that Warner Bros. has been
+  trying to make for more than a decade. It is still not made, and other names have come and gone since.
+  Born in Marshalltown, Iowa, he studied mechanical engineering at Stanford and architecture at Columbia,
+  where he graduated in 1999 and then taught. He started a design firm with a friend, and moved into
+  commercials made with computer images, among them ones for the video games Halo 3 and Gears of War. His
+  first feature was Tron: Legacy (2010). He directed Oblivion (2013) from a story of his own, Only the Brave
+  (2017), Top Gun: Maverick (2022) and F1 (2025).
+timeline:
+- date: "1974-05-03"
+  text: "Born in Marshalltown, Iowa"
+- date: "1999"
+  text: "Graduates in architecture from Columbia University"
+- date: "2010"
+  text: "Tron: Legacy"
+- date: "2013"
+  text: "Oblivion; also in talks to direct a Twilight Zone film"
+- date: "2017"
+  text: "Only the Brave"
+- date: "2022"
+  text: "Top Gun: Maverick"
+- date: "2025"
+  text: "F1"
 sources:
 - title: Joseph Kosinski - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Kosinski
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Joseph Kosinski"
   url: https://www.wikidata.org/wiki/Q2444076
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - unproduced
 categories:

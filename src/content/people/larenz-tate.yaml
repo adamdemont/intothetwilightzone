@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1975-09-08'
 born_place: "Chicago, Illinois"
-bio: >-
-  Larenz Tate appeared as a child actor in the 1985 remake of "Night of the Meek," starring Richard Mulligan as
-  the department-store Santa whose bag dispenses whatever people need. As an adult he became known for O-Dog in
-  Menace II Society, Love Jones and Ray, and played Councilman Rashad Tate on Power.
 relevance: core
 ids:
   wikidata: Q1805906
   imdb: nm0005478
+bio: >-
+  Larenz Tate had his first television part in The Twilight Zone, at the age of ten. He is the older brother
+  in "Night of the Meek" (1985), the revival's version of Rod Serling's Christmas story, in which a
+  department store Santa finds a sack that holds whatever each person wishes for. Born in Chicago, Tate
+  became known in 1993 as the frightening O-Dog in Menace II Society. He was the lead of Dead Presidents
+  (1995) and Love Jones (1997), and the singer Frankie Lymon in Why Do Fools Fall in Love (1998). He shared
+  a Screen Actors Guild award with the cast of Crash (2004). In the series Power and one of its sequels he
+  is the politician Rashad Tate.
+timeline:
+- date: "1975-09-08"
+  text: "Born in Chicago, Illinois"
+- date: "1985-12-20"
+  text: "The Twilight Zone, \"Night of the Meek,\" his first part on television"
+- date: "1993"
+  text: "Menace II Society, as O-Dog"
+- date: "1995"
+  text: "Dead Presidents"
+- date: "1997"
+  text: "Love Jones"
+- date: "1998"
+  text: "Why Do Fools Fall in Love, as Frankie Lymon"
+- date: "2004"
+  text: "Crash"
+- date: "2017"
+  text: "Power, as Rashad Tate"
 sources:
 - title: Larenz Tate - Wikipedia
   url: https://en.wikipedia.org/wiki/Larenz_Tate
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Larenz Tate"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

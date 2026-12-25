@@ -4,24 +4,45 @@ born_place: "Kalamazoo, Michigan"
 roles:
 - director
 - producer
-bio: >-
-  McG directed Uglies (2024), Netflix's film of Scott Westerfeld's novel about a society where everyone is surgically
-  made "pretty" at sixteen, which reviewers linked to the conformity episode "Eye of the Beholder." He began in
-  music videos and directed Charlie's Angels and its sequel, Terminator Salvation and The Babysitter, and produced
-  The O.C. and Supernatural.
 relevance: tangential
 ids:
   wikidata: Q385058
   imdb: nm0629334
+bio: >-
+  McG directed Uglies (2024), about a society where everyone is made "pretty" by surgery at sixteen. /Film
+  wrote that it pays tribute to the bandaged patient of "Eye of the Beholder." His full name is Joseph
+  McGinty Nichol. Born in Kalamazoo, Michigan, he took a degree in psychology at the University of
+  California, Irvine. He came to films by way of music. He produced the first album by Sugar Ray, a band he
+  had helped to form, and directed more than fifty music videos, for The Offspring, Smash Mouth and Sublime
+  among others. His first feature was Charlie's Angels (2000). He also directed We Are Marshall (2006),
+  Terminator Salvation (2009) and The Babysitter (2017), and was an executive producer of The O.C., Chuck
+  and Supernatural.
+timeline:
+- date: "1968-08-09"
+  text: "Born in Kalamazoo, Michigan"
+- date: "1995"
+  text: "Produces Sugar Ray's first album"
+- date: "2000"
+  text: "Charlie's Angels, his first feature"
+- date: "2006"
+  text: "We Are Marshall"
+- date: "2009"
+  text: "Terminator Salvation"
+- date: "2017"
+  text: "The Babysitter"
+- date: "2024"
+  text: "Uglies"
 sources:
 - title: McG - Wikipedia
   url: https://en.wikipedia.org/wiki/McG
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: McG"
   url: https://www.wikidata.org/wiki/Q385058
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/producers

@@ -3,17 +3,37 @@ roles:
 - director
 born: '1941-11-21'
 born_place: "London, United Kingdom"
-bio: >-
-  John Hough directed The Legend of Hell House (1973), the haunted-house film scripted by Richard Matheson from
-  his own novel Hell House. The English director also made Twins of Evil, Dirty Mary, Crazy Larry, Escape to Witch
-  Mountain and The Watcher in the Woods.
 relevance: tangential
 ids:
   wikidata: Q946315
   imdb: nm0396421
+bio: >-
+  John Hough directed The Legend of Hell House (1973), the story of a haunted house and the people sent to
+  investigate it. Richard Matheson, who wrote many of the original Twilight Zone episodes, made the script
+  from his own novel, Hell House. Born in London, Hough was a second unit director on British adventure
+  series such as The Baron and The Champions, and first directed on The Avengers in 1968. He made the horror
+  film Twins of Evil (1971) before Hell House, and the car chase film Dirty Mary, Crazy Larry (1974) after
+  it. Then he went to work for Disney, on Escape to Witch Mountain (1975), Return from Witch Mountain (1978)
+  and The Watcher in the Woods (1980).
+timeline:
+- date: "1941-11-21"
+  text: "Born in London, England"
+- date: "1968"
+  text: "The Avengers, his first work as a director"
+- date: "1971"
+  text: "Twins of Evil"
+- date: "1973"
+  text: "The Legend of Hell House, written by Richard Matheson"
+- date: "1974"
+  text: "Dirty Mary, Crazy Larry"
+- date: "1975"
+  text: "Escape to Witch Mountain"
+- date: "1980"
+  text: "The Watcher in the Woods"
 sources:
 - title: John Hough (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Hough_(director)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Legend of Hell House - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Legend_of_Hell_House
 - title: "Wikidata: John Hough (director)"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - matheson
 categories:

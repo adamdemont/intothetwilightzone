@@ -3,22 +3,44 @@ born: '1971-06-15'
 born_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Jake Busey appeared in "Chosen," an episode of the 2002 UPN Twilight Zone. The son of actor Gary Busey, he is
-  known for Starship Troopers, The Frighteners, Contact and Enemy of the State, and later for Stranger Things and
-  The Predator.
 relevance: core
 ids:
   wikidata: Q708824
   imdb: nm0000998
+bio: >-
+  Jake Busey was the lead in "Chosen" (2002), in the 2002 series. He is Vince Hansen, a broke and unpleasant
+  man followed by two evangelists who say he has been chosen, and whom he takes for something worse than
+  they are. Born in Los Angeles, the son of the actor Gary Busey, he was a small boy in his first film,
+  Straight Time (1978). His best-known years were the late 1990s, when he was in The Frighteners (1996) and
+  Contact (1997) and was the soldier Ace Levy in Starship Troopers (1997). He was in Identity (2003), the
+  series From Dusk till Dawn, The Predator (2018) and, in 2019, Stranger Things.
+timeline:
+- date: "1971-06-15"
+  text: "Born in Los Angeles, California"
+- date: "1978"
+  text: "Straight Time, his first film"
+- date: "1996"
+  text: "The Frighteners"
+- date: "1997"
+  text: "Contact and Starship Troopers"
+- date: "2002-11-06"
+  text: "The Twilight Zone, \"Chosen,\" as Vince Hansen"
+- date: "2003"
+  text: "Identity"
+- date: "2018"
+  text: "The Predator"
+- date: "2019"
+  text: "Stranger Things"
 sources:
 - title: Jake Busey - Wikipedia
   url: https://en.wikipedia.org/wiki/Jake_Busey
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Jake Busey"
   url: https://www.wikidata.org/wiki/Q708824
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

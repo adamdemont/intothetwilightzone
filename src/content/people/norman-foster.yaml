@@ -6,23 +6,51 @@ died_place: "Santa Monica, California"
 roles:
 - director
 - actor
-bio: >-
-  Norman Foster directed the Loner episodes "Escort for a Dead Man" and "A Little Stroll to the End of the Line"
-  (1965-66). An actor turned director, he made several Mr. Moto and Charlie Chan films, completed Journey into Fear
-  for Orson Welles, and directed Disney's Davy Crockett and Zorro.
 relevance: related
 ids:
   wikidata: Q2409726
   imdb: nm0287988
+bio: >-
+  Norman Foster directed two episodes of Rod Serling's western The Loner. One, "A Little Stroll to the End
+  of the Line" (1966), was written by Serling himself. The other is "Escort for a Dead Man" (1965). Born in
+  Richmond, Indiana, Foster was an actor first. He was in The Barker on the stage with Claudette Colbert,
+  and in films from 1929, including State Fair (1933). In the late 1930s he gave up acting to direct, and
+  made several of the Mr. Moto and Charlie Chan mysteries. Orson Welles had him direct part of It's All
+  True, which was never finished, and then Journey into Fear (1943). Woman on the Run (1950) is a thriller
+  of his own. For Disney he directed Davy Crockett and The Sign of Zorro. He acted once more in Welles's The
+  Other Side of the Wind, released in 2018.
+timeline:
+- date: "1903-12-13"
+  text: "Born in Richmond, Indiana"
+- date: "1933"
+  text: "State Fair, as an actor"
+- date: "1939"
+  text: "Charlie Chan at Treasure Island"
+- date: "1943"
+  text: "Journey into Fear"
+- date: "1950"
+  text: "Woman on the Run"
+- date: "1955"
+  text: "Davy Crockett, King of the Wild Frontier"
+- date: "1965-12-18"
+  text: "The Loner, \"Escort for a Dead Man\""
+- date: "1966-01-15"
+  text: "The Loner, \"A Little Stroll to the End of the Line\""
+- date: "1976-07-07"
+  text: "Dies in Santa Monica, California"
+- date: "2018"
+  text: "The Other Side of the Wind is released"
 sources:
 - title: Norman Foster (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Norman_Foster_(director)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Norman Foster (director)"
   url: https://www.wikidata.org/wiki/Q2409726
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/actors

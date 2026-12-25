@@ -5,23 +5,43 @@ roles:
 - director
 - composer
 - editor
-bio: >-
-  John Ottman directed Urban Legends: Final Cut (2000), a slasher sequel set in a film school that includes a spoof
-  of "Nightmare at 20,000 Feet." Best known as Bryan Singer's longtime editor and composer, he edited and scored
-  The Usual Suspects and X2, and won the Academy Award for editing Bohemian Rhapsody.
 relevance: tangential
 ids:
   wikidata: Q956822
   imdb: nm0653211
+bio: >-
+  John Ottman directed Urban Legends: Final Cut (2000), a horror sequel set in a film school, with a scene
+  that spoofs "Nightmare at 20,000 Feet." He is better known for doing two jobs that are seldom done by the
+  same person, cutting a film and writing its music. Born in San Diego, California, he graduated from the
+  film school of the University of Southern California in 1988. He did both jobs on The Usual Suspects
+  (1995), which won him a BAFTA award for the editing and a Saturn Award for the music, and again on X2
+  (2003) and Superman Returns (2006). In 2019 he won the Academy Award for editing Bohemian Rhapsody.
+timeline:
+- date: "1964-07-06"
+  text: "Born in San Diego, California"
+- date: "1988"
+  text: "Graduates from the University of Southern California"
+- date: "1995"
+  text: "The Usual Suspects, as editor and composer"
+- date: "2000"
+  text: "Urban Legends: Final Cut, as director"
+- date: "2003"
+  text: "X2, as editor and composer"
+- date: "2006"
+  text: "Superman Returns, as editor and composer"
+- date: "2019"
+  text: "Academy Award for editing Bohemian Rhapsody"
 sources:
 - title: John Ottman - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Ottman
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: John Ottman"
   url: https://www.wikidata.org/wiki/Q956822
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/composers

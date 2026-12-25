@@ -1,24 +1,48 @@
 name: Wayne Fitzgerald
 roles:
 - title designer
+born: "1930-03-19"
+died: "2019-09-30"
+died_place: "Whidbey Island, Washington"
 tz_credits:
 - series: Night Gallery
   work: Night Gallery
   role: main title designer
   ref: films/night-gallery
-born: '1930'
-died: '2019'
 born_place: "Los Angeles, California"
-bio: >-
-  Wayne Fitzgerald designed the main titles of Night Gallery, the eerie opening sequence that leads viewers into
-  the gallery. A prolific title designer at Universal and elsewhere, he created titles for hundreds of films and
-  series, including Bonnie and Clyde and The Godfather Part II. He died in 2019.
 ids:
   wikidata: Q7976230
   imdb: nm0280408
+bio: >-
+  Wayne Fitzgerald designed the opening titles of Night Gallery. In its first two seasons faces, paintings
+  and sculptures drift toward the viewer, each in its own box, to the electronic music of Gil Mellé. The
+  series did not name him on screen. That was nothing new to him. Born in Los Angeles, he graduated from the
+  Art Center College of Design in 1951 and worked for about 17 years at Pacific Title, where he ran the art
+  department, and where his titles for Pillow Talk (1959), The Music Man (1962) and My Fair Lady (1964) went
+  uncredited. He then opened his own company. Bonnie and Clyde (1967), Chinatown (1974), Nine to Five (1980)
+  and Footloose (1984) all start with his work. He won three Emmy Awards for titles on television, two of
+  them for daytime serials.
+timeline:
+- date: "1930-03-19"
+  text: "Born in Los Angeles, California"
+- date: "1951"
+  text: "Graduates from the Art Center College of Design"
+- date: "1964"
+  text: "Titles for My Fair Lady"
+- date: "1967"
+  text: "Titles for Bonnie and Clyde"
+- date: "1970"
+  text: "Titles for Night Gallery"
+- date: "1974"
+  text: "Titles for Chinatown"
+- date: "1987"
+  text: "Two Emmy Awards"
+- date: "2019-09-30"
+  text: "Dies on Whidbey Island, Washington"
 sources:
 - title: 'Wikipedia: Wayne Fitzgerald'
   url: https://en.wikipedia.org/wiki/Wayne_Fitzgerald
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: Night Gallery (1970-73) series credits'
   url: https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/
 - title: "Wikidata: Wayne Fitzgerald"
@@ -27,6 +51,7 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: related
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/crew
