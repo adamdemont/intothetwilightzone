@@ -20,6 +20,7 @@ What visitors gained is in [releases.md](releases.md).
 | 2026-12-24 | The "protect main" setup check (GH-2) is on hold. | The posts job saves straight to `main` several times a day; the rule as written would block it. |
 | 2026-12-24 | Adam approves whatever the expert teams decide; money still needs his specific yes. Rounds go on until most experts are satisfied: at least 15 of 18 seats at 8 or more, none under 6. Met with 16 after round 17. | His message of 17:20 UTC. The scores are our own, each with its evidence in rounds.md. |
 | 2026-12-24 | The single Community page was built after all (pull request 234). | The experts chose it under that approval; Adam was told and it is easy to undo. |
+| 2026-12-25 | No TMDB data on the site; the token asked for on 2026-12-24 is dropped. | Its API terms (2023-10-20, pasted by Adam) forbid keeping data over 6 months, and our repository keeps its history for good; they count use on a "destination" website as commercial, and never mention donations. "Where to watch" is re-read by hand from the JustWatch page each show cites. |
 
 ## Money
 
@@ -42,10 +43,8 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 | # | Task | Blocks |
 |---|---|---|
 | 2 | Setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | **Before outreach** |
-| 3 | A postal address (PO box) and phone for the DMCA agent, never his home | **Before outreach** |
-| 4 | Add `VOTE_ALERT_EMAIL` in Cloudflare (row CF-12) | Nothing; alerts go to his admin address until then |
+| 3 | A street-style postal address and a phone for the copyright contact, never his home. Claude owes him options with costs first: the [Copyright Office](https://copyright.gov/dmca-directory/faq.html) allows a PO box for the agent only, not for the site operator, unless it grants a waiver. | **Before outreach** |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
-| 6 | A free TMDB read token, saved in GitHub as the Actions secret `TMDB_TOKEN` (asked 2026-12-24) | A monthly refresh of "Where to watch" |
 
 ## Finished by Adam (never ask again)
 
@@ -57,3 +56,4 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 - The six questions of 2026-12-24
 - Database migrations 0003 to 0008 pasted and confirmed (2026-12-15)
 - Cloudflare Web Analytics turned off (2026-12-24)
+- Vote alerts to help@ (`VOTE_ALERT_EMAIL`), added in Cloudflare (2026-12-24)
