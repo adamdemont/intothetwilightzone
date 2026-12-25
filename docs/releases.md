@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — From Miracle Mile to the Tower of Terror
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 42 more people. Among them are Steve De Jarnatt, who made Miracle Mile; Richard Bellis, who wrote the music for the Tower of Terror film; the actors Rosemary Dunsmore, Wayne Robson, Rekha Sharma, Sarah Carter, Sofia Milos, William Allen Young, Tawny Newsome and Zak Santiago; Ron Soble and Russ Conway of The Loner; Stephnie Weir and Wade Williams of the radio dramas; and directors such as Christina Choe, Toby Haynes, Richard Shepard, Peter Atencio, Tayarisha Poe and Risa Bramon Garcia.
+- See twelve more mistakes put right on the Corrections page: five facts and credits, and seven source links.
+
+With these, every person on the site whose page cites an encyclopedia article about them has a full biography, apart from a few relatives of the makers.
+
+Known not to work yet:
+- 251 of the 1872 people on the site still have a page under 60 words. Most are guest players about whom little has been published.
+
 ## 2026-12-25 — From Land of the Dead to Treme
 
 Visitors can now:

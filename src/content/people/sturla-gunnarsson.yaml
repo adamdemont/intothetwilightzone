@@ -1,24 +1,50 @@
 name: Sturla Gunnarsson
-born: '1951'
 born_place: "Reykjavík, Iceland"
 roles:
 - director
-bio: >-
-  Sturla Gunnarsson directed "Stranger in Possum Meadows," an episode of the 1985 revival's Toronto-produced final
-  season. Born in Iceland and raised in Canada, he is an award-winning documentary and drama director whose films
-  include the Oscar-nominated documentary After the Axe and the Norse epic Beowulf & Grendel (2005).
+born: "1951-08-30"
 relevance: core
 ids:
   wikidata: Q1766199
   imdb: nm0348274
+bio: >-
+  Sturla Gunnarsson directed "Stranger in Possum Meadows" (1989), in which a country boy makes friends with
+  a collector from another world. Born in Reykjavík, Iceland, he studied literature and film at the
+  University of British Columbia. He began at the National Film Board of Canada, where After the Axe (1982)
+  was nominated for an Academy Award. He has gone back and forth between documentaries and drama ever since.
+  Final Offer (1985) won a Genie Award, and Gerrie & Louise (1997) an International Emmy. He directed the
+  feature Beowulf & Grendel in 2005. His later documentaries include Force of Nature (2010), about David
+  Suzuki, and Monsoon (2014). He completed Sharkwater Extinction (2018) after the death of its maker, Rob
+  Stewart.
+timeline:
+- date: "1951-08-30"
+  text: "Born in Reykjavík, Iceland"
+- date: "1982"
+  text: "After the Axe"
+- date: "1985"
+  text: "Final Offer"
+- date: "1989-01-14"
+  text: "The Twilight Zone, \"Stranger in Possum Meadows,\" as director"
+- date: "1997"
+  text: "Gerrie & Louise"
+- date: "2005"
+  text: "Beowulf & Grendel"
+- date: "2010"
+  text: "Force of Nature: The David Suzuki Movie"
+- date: "2014"
+  text: "Monsoon"
+- date: "2018"
+  text: "Sharkwater Extinction"
 sources:
 - title: Sturla Gunnarsson - Wikipedia
   url: https://en.wikipedia.org/wiki/Sturla_Gunnarsson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Sturla Gunnarsson"
   url: https://www.wikidata.org/wiki/Q1766199
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

@@ -4,17 +4,43 @@ roles:
 - director
 born: '1964-05-01'
 born_place: "Honolulu, Hawaii"
-bio: >-
-  Scott Coffey appeared in "Private Channel" (1987), a 1980s-revival segment about a teenager whose headphones pick
-  up other people's thoughts during a flight. He acted in Satisfaction, Shag and David Lynch's Mulholland Drive
-  and Inland Empire, and directed Ellie Parker.
 relevance: core
 ids:
   wikidata: Q3952829
   imdb: nm0168892
+bio: >-
+  Scott Coffey was Keith Barnes, a boy whose broken music player lets him hear what the other passengers on
+  a plane are thinking, in "Private Channel" (1987). Born in Honolulu, Hawaii, he began in school plays and
+  local theater there. At 16 he moved to Rome, where he went to school and was in Once Upon a Time in
+  America. He was in Ferris Bueller's Day Off (1986) and Some Kind of Wonderful (1987), and Shag (1988)
+  brought him a nomination for an Independent Spirit Award. He has often worked with David Lynch, in Lost
+  Highway, Mulholland Drive and Inland Empire. He has also directed films: Ellie Parker (2005), Adult World
+  (2013) and It Takes Three (2021).
+timeline:
+- date: "1964-05-01"
+  text: "Born in Honolulu, Hawaii"
+- date: "1986"
+  text: "Ferris Bueller's Day Off"
+- date: "1987"
+  text: "Some Kind of Wonderful"
+- date: "1987-05-21"
+  text: "The Twilight Zone, \"Private Channel,\" as Keith Barnes"
+- date: "1988"
+  text: "Shag"
+- date: "1997"
+  text: "Lost Highway"
+- date: "2001"
+  text: "Mulholland Drive"
+- date: "2005"
+  text: "Ellie Parker, as director"
+- date: "2013"
+  text: "Adult World, as director"
+- date: "2021"
+  text: "It Takes Three, as director"
 sources:
 - title: Scott Coffey - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Coffey
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Scott Coffey"
@@ -22,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1967-05-01 to 1964-05-01: Wikidata and the Wikipedia article (revision 1375715496) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

@@ -8,6 +8,78 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/patrick-gallagher
+  kind: fact
+  was: "Patrick Gallagher was born in Chilliwack, Canada."
+  now: "He was born in New Westminster, Canada."
+  source: { title: "Patrick Gallagher (actor) - Wikipedia", url: "https://en.wikipedia.org/wiki/Patrick_Gallagher_(actor)" }
+- date: "2026-12-25"
+  record: people/tawny-newsome
+  kind: fact
+  was: "Tawny Newsome was born on December 15, 1983."
+  now: "She was born on February 24, 1983."
+  source: { title: "Tawny Newsome - Wikipedia", url: "https://en.wikipedia.org/wiki/Tawny_Newsome" }
+- date: "2026-12-25"
+  record: people/zak-santiago
+  kind: fact
+  was: "Zak Santiago was born in Kamloops, Canada."
+  now: "He was born in Vancouver, Canada."
+  source: { title: "Zak Santiago - Wikipedia", url: "https://en.wikipedia.org/wiki/Zak_Santiago" }
+- date: "2026-12-25"
+  record: people/william-allen-young
+  kind: fact
+  was: "\"The Junction\" was described as a 1988 episode from the final season."
+  now: "It was shown on February 21, 1987, in the second season."
+  source: { title: "List of The Twilight Zone (1985 TV series) episodes - Wikipedia", url: "https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes" }
+- date: "2026-12-25"
+  record: people/zabryna-guevara
+  kind: credit
+  was: "Zabryna Guevara played Yoli in \"Point of Origin.\""
+  now: "She played Anna Fuentes."
+  source: { title: "Zabryna Guevara - Wikipedia", url: "https://en.wikipedia.org/wiki/Zabryna_Guevara" }
+- date: "2026-12-25"
+  record: people/sandy-martin
+  kind: link
+  was: "Sandy Martin's source link led to a list of people with her name."
+  now: "It now leads to the article about her."
+  source: { title: "Sandy Martin (actress) - Wikipedia", url: "https://en.wikipedia.org/wiki/Sandy_Martin_(actress)" }
+- date: "2026-12-25"
+  record: people/christina-choe
+  kind: link
+  was: "Christina Choe's source link led to an article that could not be found."
+  now: "The page now cites sources that can be read."
+  source: { title: "Christina Choe - Film Independent", url: "https://www.filmindependent.org/talent/christina-choe/" }
+- date: "2026-12-25"
+  record: people/mimi-craven
+  kind: link
+  was: "Mimi Craven's source link led to an article that could not be found."
+  now: "The page now cites sources that can be read."
+  source: { title: "Mimi Craven - Headhunters Horror House Wiki", url: "https://headhuntershorrorhouse.fandom.com/wiki/Mimi_Craven" }
+- date: "2026-12-25"
+  record: people/nicolas-surovy
+  kind: link
+  was: "Nicolas Surovy's source link led to an article that could not be found."
+  now: "The page now cites sources that can be read."
+  source: { title: "Nicolas Surovy - Internet Broadway Database", url: "https://www.ibdb.com/person.php?id=61508" }
+- date: "2026-12-25"
+  record: people/risa-bramon-garcia
+  kind: link
+  was: "Risa Bramon Garcia's source link led to an article that could not be found."
+  now: "The page now cites sources that can be read."
+  source: { title: "Risa Bramon Garcia - Ensemble Studio Theatre", url: "https://ensemblestudiotheatre.org/risa-bramon-garcia" }
+- date: "2026-12-25"
+  record: people/robert-hamner
+  kind: link
+  was: "Robert Hamner's source link led to an article that could not be found."
+  now: "The page now cites sources that can be read."
+  source: { title: "Robert Hamner - Star Trek Book Club", url: "https://www.startrekbookclub.com/credits/robert-hamner" }
+- date: "2026-12-25"
+  record: people/steve-makaj
+  kind: link
+  was: "Steve Makaj's source link led to an article that could not be found."
+  now: "The page now cites sources that can be read."
+  source: { title: "Makaj, Steve (Stephen Makaj) - Encyclopedia.com", url: "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/makaj-steve-stephen-makaj" }
+- date: "2026-12-25"
   record: people/kevin-bray
   kind: link
   was: "Kevin Bray's source link led to a list of people with his name."

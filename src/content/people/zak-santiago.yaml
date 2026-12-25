@@ -1,18 +1,41 @@
 name: Zak Santiago
 roles:
 - actor
+born_place: "Vancouver, Canada"
 born: '1981-01-03'
-born_place: "Kamloops, Canada"
-bio: >-
-  Zak Santiago is a Canadian actor and DJ from Vancouver who played Cheto in the 2002 revival episode "The Pool
-  Guy". His credits include The Five People You Meet in Heaven, The Eye and Smallville, and he was ordained a
-  permanent deacon in the Catholic Church in 2024.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Zak_Santiago
 relevance: core
 ids:
   wikidata: Q8064979
   imdb: nm0015865
+bio: >-
+  Zak Santiago was Cheto in "The Pool Guy" (2002), about a pool cleaner who is shot, again and again, in his
+  dreams. Born in Vancouver, Canada, he was a dancer as well as an actor, and in 2000 was accepted by a
+  school of flamenco, Amor de Dios, in Madrid. He had already had a part in The Crow: Stairway to Heaven
+  (1998 to 1999). He was then in the television film The Five People You Meet in Heaven (2004), and had
+  regular parts in Young Blades (2005), Robson Arms (2005 to 2008) and The Assistants (2009). He was Emilio
+  in The Eye (2008), and Cross in Dirk Gently's Holistic Detective Agency (2016). He has often been in the
+  Signed, Sealed, Delivered films, as Ramón Rodríguez.
+timeline:
+- date: "1981-01-03"
+  text: "Born in Vancouver, Canada"
+- date: "1998"
+  text: "The Crow: Stairway to Heaven"
+- date: "2002-10-16"
+  text: "The Twilight Zone, \"The Pool Guy,\" as Cheto"
+- date: "2004"
+  text: "The Five People You Meet in Heaven"
+- date: "2005"
+  text: "Robson Arms and Young Blades"
+- date: "2008"
+  text: "The Eye, as Emilio"
+- date: "2009"
+  text: "The Assistants"
+- date: "2014"
+  text: "Signed, Sealed, Delivered, as Ramón Rodríguez"
+- date: "2016"
+  text: "Dirk Gently's Holistic Detective Agency"
 sources:
 - title: "Zak Santiago - Wikipedia"
   url: https://en.wikipedia.org/wiki/Zak_Santiago
@@ -24,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

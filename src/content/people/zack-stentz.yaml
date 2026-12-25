@@ -3,17 +3,44 @@ born: '1969'
 born_place: "Fort Bragg, California"
 roles:
 - writer
-bio: >-
-  Zack Stentz co-wrote "Cold Fusion" (2003), an episode of the UPN revival of The Twilight Zone, with his writing
-  partner Ashley Edward Miller. The pair wrote for Andromeda and Fringe and shared screenplay credits on Thor (2011),
-  X-Men: First Class and Agent Cody Banks.
 relevance: core
 ids:
   wikidata: Q7475875
   imdb: nm0826714
+bio: >-
+  Zack Stentz wrote "Cold Fusion" (2003), about a physicist with a great discovery and a dangerous rival,
+  with Ashley Edward Miller, and was a consulting producer of the 2002 series. Born in Fort Bragg,
+  California, he studied journalism at the University of California, Santa Cruz, and wrote about television
+  and books for newspapers in the San Francisco area. In 2000 he joined Miller in writing for Andromeda.
+  Together they wrote for Terminator: The Sarah Connor Chronicles and Fringe, and for the films Agent Cody
+  Banks (2003), Thor and X-Men: First Class (both 2011), and a novel, Colin Fischer. On his own he wrote the
+  film Rim of the World (2019) and episodes of The Flash, and he created the animated series Jurassic World
+  Camp Cretaceous (2020 to 2022).
+timeline:
+- date: "1997"
+  text: "Launches The Metropolitan, a San Francisco monthly"
+- date: "2000"
+  text: "Andromeda, his first work in television"
+- date: "2003"
+  text: "Agent Cody Banks"
+- date: "2003-04-02"
+  text: "The Twilight Zone, \"Cold Fusion,\" as co-writer"
+- date: "2008"
+  text: "Terminator: The Sarah Connor Chronicles"
+- date: "2009"
+  text: "Fringe"
+- date: "2011"
+  text: "Thor and X-Men: First Class"
+- date: "2016"
+  text: "The Flash"
+- date: "2019"
+  text: "Rim of the World"
+- date: "2020"
+  text: "Jurassic World Camp Cretaceous, as creator"
 sources:
 - title: Zack Stentz - Wikipedia
   url: https://en.wikipedia.org/wiki/Zack_Stentz
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Zack Stentz"
@@ -21,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 tz_credits:

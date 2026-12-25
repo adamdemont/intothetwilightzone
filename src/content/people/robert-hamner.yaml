@@ -2,18 +2,38 @@ name: Robert Hamner
 roles:
 - writer
 - producer
+died: "1996-04-25"
+died_place: "Los Angeles, California"
 born: '1928'
-died: '1996'
-bio: >-
-  Robert Hamner wrote "The House That Cried Murder" for The Sixth Sense (1972), the ABC series about a parapsychologist
-  whose episodes later went into syndication packaged with Night Gallery. A prolific television writer and producer,
-  he co-created S.W.A.T. (1975) and wrote for Gunsmoke, Voyage to the Bottom of the Sea and many other series.
 relevance: related
+bio: >-
+  Robert Hamner wrote "The House That Cried Murder" (1972), an episode of The Sixth Sense, the series about
+  a man with psychic powers that was later cut down and shown as part of Night Gallery. Born in New York, he
+  wrote or produced for about 35 series, from the 1960s until shortly before his death. He is best known as
+  the creator of S.W.A.T. (1975). Science fiction was a steady part of his work. He wrote several episodes
+  each of Voyage to the Bottom of the Sea and Lost in Space, and others for The Time Tunnel, Star Trek,
+  Planet of the Apes and Wonder Woman.
+timeline:
+- date: "1928"
+  text: "Born in New York"
+- date: "1972-02-05"
+  text: "The Sixth Sense, \"The House That Cried Murder,\" as writer"
+- date: "1975"
+  text: "S.W.A.T., as creator"
+- date: "1996-04-25"
+  text: "Dies in Los Angeles, California"
 sources:
-- title: Robert Hamner - Wikipedia
-  url: https://en.wikipedia.org/wiki/Robert_Hamner
+- title: "Robert Hamner - Star Trek Book Club"
+  url: https://www.startrekbookclub.com/credits/robert-hamner
+  publisher: "Star Trek Book Club"
+  note: "Career summary and dates. Read 2026-12-25."
+- title: "Robert Hamner - Headhunters Holosuite Wiki"
+  url: https://headhuntersholosuite.fandom.com/wiki/Robert_Hamner
+  publisher: "Fandom"
+  note: "Credits, birth and death (fan-written). Read 2026-12-25."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-sixth-sense
 categories:

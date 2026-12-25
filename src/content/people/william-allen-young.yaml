@@ -3,22 +3,44 @@ born: '1954-01-24'
 born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
-bio: >-
-  William Allen Young appeared in "The Junction," a 1988 episode from the 1985 revival's final season, in which
-  a 1912 miner trapped in a cave-in meets a modern-day miner. He is best known as Frank Mitchell, the father on
-  the sitcom Moesha, and appeared in A Soldier's Story.
 relevance: core
 ids:
   wikidata: Q1754845
   imdb: nm0950165
+bio: >-
+  William Allen Young was John Parker, a miner who is trapped by a fall of rock with a man from 1912, in
+  "The Junction" (1987). Born in Washington, D.C., he grew up in Los Angeles, and has been on television
+  since the beginning of the 1980s. He was in The Day After (1983), and was Private Henson in A Soldier's
+  Story (1984). He is best known as Frank Mitchell, the father, in Moesha (1996 to 2001). He has since been
+  Harry Wentz in Good Luck Charlie, Dr. Rollie Guthrie in Code Black (2015 to 2018), and a judge in both
+  CSI: Miami and General Hospital. He was also in the science fiction film District 9 (2009).
+timeline:
+- date: "1954-01-24"
+  text: "Born in Washington, D.C."
+- date: "1980"
+  text: "The Jeffersons"
+- date: "1983"
+  text: "The Day After"
+- date: "1984"
+  text: "A Soldier's Story, as Private Henson"
+- date: "1987-02-21"
+  text: "The Twilight Zone, \"The Junction,\" as John Parker"
+- date: "1996"
+  text: "Moesha, as Frank Mitchell"
+- date: "2009"
+  text: "District 9"
+- date: "2015"
+  text: "Code Black, as Dr. Rollie Guthrie"
 sources:
 - title: William Allen Young - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Allen_Young
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: William Allen Young"
   url: https://www.wikidata.org/wiki/Q1754845
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1953 to 1954-01-24: Wikidata and the Wikipedia article (revision 1369406092) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -5,23 +5,47 @@ born_place: "Brandon, Canada"
 died_place: "Laguna Hills, California"
 roles:
 - actor
-bio: >-
-  Russ Conway appeared in "The Homecoming of Lemuel Stove," an episode of Rod Serling's western The Loner (1965-66),
-  whose story about a Black Union veteran killed by night riders was one of the series' sharpest statements on prejudice.
-  A Canadian-born character actor, he worked in Hollywood film and television from the 1940s into the 1970s.
 relevance: related
 ids:
   wikidata: Q7381118
   imdb: nm0176773
+bio: >-
+  Russ Conway was in "The Homecoming of Lemuel Stove" (1965), an episode of The Loner by Rod Serling about a
+  Black soldier who comes home from the Civil War, and the night riders he finds there. Born in Brandon,
+  Canada, he began to act in Hollywood in 1947. Viewers who were children in the 1950s knew him as Fenton
+  Hardy, the father of the Hardy Boys, in the Hardy Boys serials of The Mickey Mouse Club. His films include
+  Twelve O'Clock High (1949), The War of the Worlds (1953), Love Me Tender (1956) and What Ever Happened to
+  Baby Jane? (1962). He was in four episodes of Mission: Impossible.
+timeline:
+- date: "1913-04-25"
+  text: "Born in Brandon, Canada"
+- date: "1947"
+  text: "Begins to act in Hollywood"
+- date: "1949"
+  text: "Twelve O'Clock High"
+- date: "1953"
+  text: "The War of the Worlds"
+- date: "1956"
+  text: "The Hardy Boys serials of The Mickey Mouse Club, as Fenton Hardy"
+- date: "1962"
+  text: "What Ever Happened to Baby Jane?"
+- date: "1965-11-20"
+  text: "The Loner, \"The Homecoming of Lemuel Stove\""
+- date: "1968"
+  text: "Mission: Impossible"
+- date: "2009-01-12"
+  text: "Dies in California, aged 95"
 sources:
 - title: Russ Conway (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Russ_Conway_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Russ Conway (actor)"
   url: https://www.wikidata.org/wiki/Q7381118
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-loner
 categories:

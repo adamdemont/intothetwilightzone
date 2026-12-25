@@ -2,19 +2,38 @@ name: Stephnie Weir
 roles:
 - actor
 - voice actor
-born: '1967'
+born: "1967-11-28"
 born_place: "Odessa, Texas"
-bio: >-
-  Stephnie Weir voiced roles in two Twilight Zone Radio Dramas, the full-cast audio remakes of the original series:
-  Earl Hamner Jr.'s Ozark witch tale "Jess-Belle" and "Stopover in a Quiet Town." A Chicago improv performer, she
-  was a cast member of MADtv from 2000 to 2006 and later appeared in The Comedians and other comedies.
 relevance: related
 ids:
   wikidata: Q3550728
   imdb: nm0918633
+bio: >-
+  Stephnie Weir had the lead in two of The Twilight Zone Radio Dramas, both from scripts by Earl Hamner Jr.
+  In "Jess-Belle" she is the title character, and in "Stopover in a Quiet Town" she is Millie Frazier. Born
+  in Odessa, Texas, she came to notice in comedy. From 2000 she was in the cast of MADtv, for which she
+  played in 124 episodes and also wrote. She has had regular parts in Big Day (2006 to 2007), The Comedians
+  (2015) and Happy Together (2018 to 2019), and was in Crazy Ex-Girlfriend and the films Fist Fight (2017)
+  and Godmothered (2020).
+timeline:
+- date: "1967-11-28"
+  text: "Born in Odessa, Texas"
+- date: "2000"
+  text: "MADtv, as performer and writer"
+- date: "2006"
+  text: "Big Day"
+- date: "2015"
+  text: "The Comedians"
+- date: "2017"
+  text: "Fist Fight"
+- date: "2018"
+  text: "Happy Together"
+- date: "2020"
+  text: "Godmothered"
 sources:
 - title: Stephnie Weir - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephnie_Weir
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Stephnie Weir"
@@ -22,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - radio
 categories:

@@ -3,21 +3,40 @@ born: '1988-12-01'
 born_place: "Munich, Germany"
 roles:
 - actor
-bio: >-
-  Nadia Hilker appeared in "8," a 2020 episode of the Jordan Peele revival about an Arctic research team stalked
-  by a cunning octopus. The German actress is known as Luna on The 100 and Magna on The Walking Dead.
 relevance: core
 ids:
   wikidata: Q1371627
   imdb: nm3758734
+bio: >-
+  Nadia Hilker was Channing Carp, one of the scientists who meet a clever and deadly octopus under the ice
+  of Antarctica, in "8" (2020). Born in Munich, Germany, she was a model before she was an actress, and was
+  seen in fashion campaigns and commercials. Her first large part was the lead in the German film Zimmer mit
+  Auntie (2010). In Spring (2014) she was Louise. She was Nita in The Divergent Series: Allegiant (2016).
+  American television has made her best known, first as Luna in The 100 (2016 to 2017), and then as Magna in
+  30 episodes of The Walking Dead (2018 to 2022).
+timeline:
+- date: "1988-12-01"
+  text: "Born in Munich, Germany"
+- date: "2010"
+  text: "Zimmer mit Auntie, her first large part"
+- date: "2014"
+  text: "Spring, as Louise"
+- date: "2016"
+  text: "The 100, as Luna, and The Divergent Series: Allegiant"
+- date: "2018"
+  text: "The Walking Dead, as Magna"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"8,\" as Channing Carp"
 sources:
 - title: Nadia Hilker - Wikipedia
   url: https://en.wikipedia.org/wiki/Nadia_Hilker
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Nadia Hilker"
   url: https://www.wikidata.org/wiki/Q1371627
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

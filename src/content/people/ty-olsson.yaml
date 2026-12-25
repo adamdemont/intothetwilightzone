@@ -3,22 +3,42 @@ born: '1974'
 born_place: "Halifax, Canada"
 roles:
 - actor
-bio: >-
-  Ty Olsson appeared in "Chosen," an episode of the 2002 UPN Twilight Zone, which was filmed in Vancouver. The Canadian
-  actor is a familiar face in Vancouver-shot science fiction, including Battlestar Galactica, Supernatural and Stargate
-  SG-1.
 relevance: core
 ids:
   wikidata: Q552972
   imdb: nm0648153
+bio: >-
+  Ty Olsson was in "Chosen" (2002), about a man who looks into why people have been vanishing, and the two
+  evangelists who may know. Born in Halifax, Canada, he grew up in Ottawa, where he went to a high school
+  for the arts, and then studied acting at Studio 58. He has been on screen since 1998, and his first film
+  was Lake Placid (1999). Children have known him as the voice of Ord in 94 episodes of Dragon Tales. On
+  screen he was Aaron Kelly in Battlestar Galactica, Mark Bingham in Flight 93 (2006), and Rollie Crane in
+  Defying Gravity (2009). He is best known as Benny Lafitte in Supernatural.
+timeline:
+- date: "1998"
+  text: "The X-Files"
+- date: "1999"
+  text: "Lake Placid, his first film, and Dragon Tales, as the voice of Ord"
+- date: "2002-11-06"
+  text: "The Twilight Zone, \"Chosen\""
+- date: "2003"
+  text: "Battlestar Galactica, as Aaron Kelly"
+- date: "2006"
+  text: "Flight 93, as Mark Bingham"
+- date: "2009"
+  text: "Defying Gravity"
+- date: "2013"
+  text: "Supernatural, as Benny Lafitte"
 sources:
 - title: Ty Olsson - Wikipedia
   url: https://en.wikipedia.org/wiki/Ty_Olsson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Ty Olsson"
   url: https://www.wikidata.org/wiki/Q552972
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

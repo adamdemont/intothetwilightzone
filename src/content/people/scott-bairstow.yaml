@@ -3,17 +3,36 @@ roles:
 - actor
 born: '1970-04-23'
 born_place: "Steinbach, Canada"
-bio: >-
-  Scott Bairstow appeared in "Hunted" (2002), an episode of the UPN revival of The Twilight Zone. He played Ned
-  Grayson on Party of Five, starred in the television series Lonesome Dove: The Series, and appeared in the films
-  White Fang 2 and Wild America.
 relevance: core
 ids:
   wikidata: Q653935
   imdb: nm0000282
+bio: >-
+  Scott Bairstow was Lieutenant Jeffrey Freed, one of a team of soldiers sent after a killer in a world
+  without crime, in "Hunted" (2002). Born in Steinbach, Canada, he was on television at ten, and moved to
+  New York at 17, where he had a small part in All My Children. He was Newt Call in Lonesome Dove: The
+  Series (1994 to 1996). He was in The Postman and Wild America (both 1997), and was Ned Grayson in Party of
+  Five. He was then Lieutenant Thomas Hobbes in Harsh Realm (1999 to 2000), and in 2002 he was Miles Tuck in
+  Tuck Everlasting.
+timeline:
+- date: "1970-04-23"
+  text: "Born in Steinbach, Canada"
+- date: "1994"
+  text: "Lonesome Dove: The Series, as Newt Call"
+- date: "1997"
+  text: "The Postman and Wild America"
+- date: "1998"
+  text: "Party of Five, as Ned Grayson"
+- date: "1999"
+  text: "Harsh Realm, as Thomas Hobbes"
+- date: "2002"
+  text: "Tuck Everlasting, as Miles Tuck"
+- date: "2002-11-13"
+  text: "The Twilight Zone, \"Hunted,\" as Lieutenant Jeffrey Freed"
 sources:
 - title: Scott Bairstow - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Bairstow
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Scott Bairstow"
@@ -21,7 +40,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

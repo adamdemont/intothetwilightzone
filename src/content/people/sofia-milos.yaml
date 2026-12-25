@@ -3,21 +3,45 @@ born: '1969-09-27'
 born_place: "Zurich, Switzerland"
 roles:
 - actor
-bio: >-
-  Sofia Milos appeared in "Future Trade," an episode of the 2002 UPN Twilight Zone. She played Detective Yelina
-  Salas on CSI: Miami and the Neapolitan crime boss Annalisa Zucca on The Sopranos.
 relevance: core
 ids:
   wikidata: Q235472
   imdb: nm0590499
+bio: >-
+  Sofia Milos was Francesca, the wife who comes with a rich man's life, in "Future Trade" (2002), about a
+  store clerk who swaps his future for another. Born in Zurich, Switzerland, she won a beauty contest in
+  Italy at 14 and was working as a model at 15. Her first series was the comedy Café Americain (1993 to
+  1994), in which she was a regular. She was then a guest in Friends and Mad About You. In The Sopranos
+  (2000) she was Annalisa Zucca, who runs a crime family in Naples. She is best known as Detective Yelina
+  Salas in CSI: Miami, from 2003 to 2009. She was also Victoria Marston in Desire and Bianca LeGarda in The
+  Border.
+timeline:
+- date: "1969-09-27"
+  text: "Born in Zurich, Switzerland"
+- date: "1993"
+  text: "Café Americain, as Fabiana Borelli"
+- date: "1994"
+  text: "Friends"
+- date: "2000"
+  text: "The Sopranos, as Annalisa Zucca"
+- date: "2002-11-27"
+  text: "The Twilight Zone, \"Future Trade,\" as Francesca"
+- date: "2003"
+  text: "CSI: Miami, as Detective Yelina Salas"
+- date: "2006"
+  text: "Desire"
+- date: "2008"
+  text: "The Border"
 sources:
 - title: Sofia Milos - Wikipedia
   url: https://en.wikipedia.org/wiki/Sofia_Milos
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Sofia Milos"
   url: https://www.wikidata.org/wiki/Q235472
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

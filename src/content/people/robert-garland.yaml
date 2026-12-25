@@ -4,17 +4,34 @@ died: '2020-11-21'
 died_place: "Baltimore, Maryland"
 roles:
 - writer
-bio: >-
-  Robert Garland is listed among the writers associated with Twilight Zone: The Movie (1983); his exact contribution
-  to the anthology film is not documented in its on-screen segment credits and needs confirmation. A screenwriter
-  and director, he wrote The Electric Horseman (1979) and No Way Out (1987).
+born_place: "Brooklyn, New York"
 relevance: core
 ids:
   wikidata: Q98966440
   imdb: nm0307561
+bio: >-
+  Robert Garland is listed among the writers of Twilight Zone: The Movie (1983). The credits on the screen
+  do not say what he wrote, so his share in it is not known. Born in Brooklyn, New York, he went to St.
+  John's College in Annapolis, Maryland. He is known for three films: The Electric Horseman (1979), No Way
+  Out (1987), of which he was also the producer, and The Big Blue (1988). He stopped writing for films in
+  the middle of the 1990s, and lived at different times in Paris, in Liguria and in Key West.
+timeline:
+- date: "1937-05-01"
+  text: "Born in Brooklyn, New York"
+- date: "1979"
+  text: "The Electric Horseman"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie"
+- date: "1987"
+  text: "No Way Out, as writer and producer"
+- date: "1988"
+  text: "The Big Blue"
+- date: "2020-11-21"
+  text: "Dies in Baltimore, Maryland, aged 83"
 sources:
 - title: Robert Garland (screenwriter) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Garland_(screenwriter)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Robert Garland, 'No Way Out' and 'The Electric Horseman' Writer, Dies at 83 - Yahoo
   url: https://www.yahoo.com/now/robert-garland-no-way-electric-163927255.html
 - title: "Wikidata: Robert Garland (screenwriter)"
@@ -22,7 +39,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - twilight-zone-the-movie
 categories:

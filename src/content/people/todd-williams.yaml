@@ -3,16 +3,41 @@ roles:
 - actor
 born: '1977-09-11'
 born_place: "Queens, New York"
-bio: >-
-  Todd Williams is an American actor from Queens, New York, who played Marcus Fisher, the street artist haunted
-  by his own mural, in the 2002 revival episode "Tagged". He is best known as Officer Isaac Joiner on The
-  Chicago Code, and also appeared on The Vampire Diaries and Teen Wolf.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Todd_Williams_(actor)
 relevance: core
 ids:
   wikidata: Q7812712
   imdb: nm0931822
+bio: >-
+  Todd Williams was Marcus Fisher, a street artist whose mural begins to show the crime he has committed, in
+  "Tagged" (2003). Born in Queens, New York, he began to act while he was at a high school for the arts in
+  Manhattan, in commercials and as a voice. He studied the music business at New York University, but left
+  to work as an actor. His first film was Lift (2001), with Kerry Washington. He is best known as Officer
+  Isaac Joiner in The Chicago Code (2011). He was also in Tilt and In Plain Sight, was Connor Jordan in The
+  Vampire Diaries, Dr. Geyer in Teen Wolf and Robin Taylor in All Rise. Since 2025 he has been the voice of
+  Titan in Invincible.
+timeline:
+- date: "1977-09-11"
+  text: "Born in Queens, New York"
+- date: "2001"
+  text: "Lift, his first film"
+- date: "2003-02-12"
+  text: "The Twilight Zone, \"Tagged,\" as Marcus Fisher"
+- date: "2005"
+  text: "Tilt"
+- date: "2008"
+  text: "In Plain Sight"
+- date: "2011"
+  text: "The Chicago Code, as Officer Isaac Joiner"
+- date: "2012"
+  text: "The Vampire Diaries, as Connor Jordan"
+- date: "2014"
+  text: "Teen Wolf"
+- date: "2019"
+  text: "All Rise"
+- date: "2025"
+  text: "Invincible, as the voice of Titan"
 sources:
 - title: "Todd Williams (actor) - Wikipedia"
   url: https://en.wikipedia.org/wiki/Todd_Williams_(actor)
@@ -24,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

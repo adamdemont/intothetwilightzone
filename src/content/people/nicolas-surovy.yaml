@@ -2,15 +2,41 @@ name: Nicolas Surovy
 born: '1944-06-30'
 roles:
 - actor
-bio: >-
-  Nicolas Surovy appeared in "Little Boy Lost," a 1985 revival segment about a photographer haunted by a boy who
-  may be the child she has chosen not to have. The son of opera star Risë Stevens, he worked widely in stage, film
-  and television, with credits including Forever Young and the series Bridges to Cross.
+born_place: "New York City, New York"
 relevance: core
+bio: >-
+  Nicolas Surovy was in "Little Boy Lost" (1985), about a photographer who must choose between marriage and
+  her work, and the child who keeps coming to her. Born in New York, he is the son of the opera singer Risë
+  Stevens, and won a Theatre World Award in 1965, for his part in Helen. He was in nine productions on
+  Broadway, among them The Crucifer of Blood (1978), Major Barbara (1980), You Can't Take It with You (1983)
+  and The Night of the Iguana (1988), in which he had the lead as the Reverend Shannon. On television he was
+  Mike Roy in All My Children, which he joined in 1983 and to which he came back in 1988 and 1998.
+timeline:
+- date: "1944-06-30"
+  text: "Born in New York City"
+- date: "1965"
+  text: "Wins a Theatre World Award for Helen"
+- date: "1978"
+  text: "The Crucifer of Blood, on Broadway"
+- date: "1980"
+  text: "Major Barbara, on Broadway"
+- date: "1983"
+  text: "You Can't Take It with You, on Broadway, and All My Children, as Mike Roy"
+- date: "1985-10-18"
+  text: "The Twilight Zone, \"Little Boy Lost\""
+- date: "1988"
+  text: "The Night of the Iguana, on Broadway"
 sources:
-- title: Nicolas Surovy - Wikipedia
-  url: https://en.wikipedia.org/wiki/Nicolas_Surovy
+- title: "Nicolas Surovy - Internet Broadway Database"
+  url: https://www.ibdb.com/person.php?id=61508
+  publisher: "The Broadway League"
+  note: "Birth, Broadway parts and the 1965 Theatre World Award. Read 2026-12-25."
+- title: "Who's Who in Pine Valley: Mike Roy - Soap Central"
+  url: https://ann.soapcentral.com/all-my-children/whoswho/mike.php
+  publisher: "Soap Central"
+  note: "Years as Mike Roy in All My Children. Read 2026-12-25."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -4,17 +4,39 @@ born_place: "Palo Alto, California"
 roles:
 - director
 - actor
-bio: >-
-  Perry Lang directed "Shades of Guilt" (2002), an early episode of the UPN revival of The Twilight Zone. He first
-  worked as an actor in Steven Spielberg's 1941 and Samuel Fuller's The Big Red One before becoming a prolific television
-  director.
 relevance: core
 ids:
   wikidata: Q3900088
   imdb: nm0485878
+bio: >-
+  Perry Lang directed "Shades of Guilt" (2002), in which a white man who failed to help a Black man in
+  danger finds that everyone now sees him as Black. Born in Palo Alto, California, he was an actor first,
+  and was on screen by 1977. He was in Steven Spielberg's 1941, Samuel Fuller's The Big Red One, and
+  Alligator (1980), and was one of the players of the 1919 White Sox, Fred McMullin, in Eight Men Out
+  (1988). He also had parts in Jacob's Ladder (1990) and Jennifer 8 (1992). He directed the film Men of War
+  (1994), and has since directed episodes of ER, NYPD Blue, Dawson's Creek, Millennium, Gilmore Girls,
+  Alias, Weeds and many other series.
+timeline:
+- date: "1959-12-24"
+  text: "Born in Palo Alto, California"
+- date: "1977"
+  text: "First screen parts"
+- date: "1980"
+  text: "Alligator"
+- date: "1988"
+  text: "Eight Men Out, as Fred McMullin"
+- date: "1990"
+  text: "Jacob's Ladder"
+- date: "1994"
+  text: "Men of War, as director"
+- date: "2002"
+  text: "Sunshine State"
+- date: "2002-09-25"
+  text: "The Twilight Zone, \"Shades of Guilt,\" as director"
 sources:
 - title: Perry Lang - Wikipedia
   url: https://en.wikipedia.org/wiki/Perry_Lang
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Perry Lang"
@@ -22,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

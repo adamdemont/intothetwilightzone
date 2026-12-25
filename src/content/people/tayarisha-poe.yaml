@@ -3,22 +3,40 @@ born_place: "Philadelphia, Pennsylvania"
 roles:
 - director
 - writer
-bio: >-
-  Tayarisha Poe directed "Among the Untrodden" (2020), a second-season episode of the 2019 revival about two boarding-school
-  girls and a psychic bond. She wrote and directed the feature Selah and the Spades (2019).
 relevance: core
 ids:
   wikidata: Q106585262
   imdb: nm5107883
+bio: >-
+  Tayarisha Poe directed "Among the Untrodden" (2020), about two girls at a boarding school and a power that
+  they share. It was a natural choice, for her first feature film, Selah and the Spades (2019), is also set
+  at a boarding school. Born in Philadelphia, Pennsylvania, she graduated from Swarthmore College in 2012.
+  She had meant to be a lawyer, but turned to films while she was there, and from 2014 put photographs,
+  stories and short films on the internet. The Sundance Institute supported her work. Selah and the Spades
+  was shown at its festival, and was named best feature film at the BlackStar festival. She has also
+  directed for Dave (2021), and her second feature, The Young Wife, was shown in 2023.
+timeline:
+- date: "2012"
+  text: "Graduates from Swarthmore College"
+- date: "2019"
+  text: "Selah and the Spades, her first feature"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"Among the Untrodden,\" as director"
+- date: "2021"
+  text: "Dave"
+- date: "2023"
+  text: "The Young Wife"
 sources:
 - title: Tayarisha Poe - Wikipedia
   url: https://en.wikipedia.org/wiki/Tayarisha_Poe
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Tayarisha Poe"
   url: https://www.wikidata.org/wiki/Q106585262
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

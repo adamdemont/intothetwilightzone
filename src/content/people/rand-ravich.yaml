@@ -3,23 +3,43 @@ roles:
 - writer
 - director
 - producer
-bio: >-
-  Rand Ravich was among the writers attached over the years to Warner Bros.' long-planned new Twilight Zone feature
-  film, a project announced around 2011 that has never gone into production. He wrote and directed The Astronaut's
-  Wife (1999) and created the NBC police drama Life (2007-09).
 relevance: core
 ids:
   wikidata: Q441264
   imdb: nm0712444
+bio: >-
+  Rand Ravich is one of the writers who worked on the Twilight Zone feature film that Warner Bros. tried for
+  years to make. It has not been filmed. He studied philosophy at Haverford College, where a professor
+  pushed him toward writing, and graduated in 1984. He wrote Candyman: Farewell to the Flesh and The Maker
+  (1997). He both wrote and directed The Astronaut's Wife (1999), with Johnny Depp and Charlize Theron. For
+  television he has created three series: Life (2007 to 2009), Crisis (2014) and Second Chance (2016). He
+  also wrote The Killer's Game (2024).
+timeline:
+- date: "1984"
+  text: "Graduates from Haverford College"
+- date: "1997"
+  text: "The Maker"
+- date: "1999"
+  text: "The Astronaut's Wife, as writer and director"
+- date: "2007"
+  text: "Life, as creator"
+- date: "2014"
+  text: "Crisis, as creator"
+- date: "2016"
+  text: "Second Chance, as creator"
+- date: "2024"
+  text: "The Killer's Game"
 sources:
 - title: Rand Ravich - Wikipedia
   url: https://en.wikipedia.org/wiki/Rand_Ravich
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Rand Ravich"
   url: https://www.wikidata.org/wiki/Q441264
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - unproduced
 categories:

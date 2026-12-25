@@ -1,10 +1,6 @@
 name: Richard Bellis
 born: '1946-04-03'
 born_place: "Pasadena, California"
-bio: >-
-  American composer and Emmy winner for Stephen King's It (1990). He has written a lot of Disney park music, including
-  Star Tours and Indiana Jones Adventure. For The Twilight Zone Tower of Terror he scored the pre-show 'episode',
-  re-recording the series' instrumentation and writing the new material.
 roles:
 - composer
 tz_credits:
@@ -15,6 +11,25 @@ research_confidence: high
 ids:
   wikidata: Q288949
   imdb: nm0006661
+bio: >-
+  Richard Bellis wrote the music for the film that visitors see before they ride The Twilight Zone Tower of
+  Terror. In it Rod Serling tells the story of the Hollywood Tower Hotel. Bellis recorded the original
+  instruments of the series again, and wrote the new parts to match. Born in Pasadena, California, he was a
+  child actor. He began to work for the Disney parks with the opening of EPCOT, and also wrote music for the
+  Star Tours ride and the Indiana Jones stunt show. He won an Emmy Award in 1991 for the score of Stephen
+  King's It, in which he drew on the manner of Bernard Herrmann, who wrote the first Twilight Zone theme. He
+  has taught for many years, and wrote The Emerging Film Composer (2007).
+timeline:
+- date: "1946-04-03"
+  text: "Born in Pasadena, California"
+- date: "1990"
+  text: "Stephen King's It"
+- date: "1991"
+  text: "Wins an Emmy Award for the score of It"
+- date: "1994"
+  text: "The Twilight Zone Tower of Terror opens with his music"
+- date: "2007"
+  text: "The Emerging Film Composer, a book"
 sources:
 - title: Attractions Magazine – The music of The Twilight Zone Tower of Terror
   url: https://attractionsmagazine.com/music-twilight-zone-tower-of-terror-enter-new-dimension-sound/
@@ -22,6 +37,7 @@ sources:
   url: https://tomorrowsociety.com/richard-bellis-interview/
 - title: Wikipedia – Richard Bellis
   url: https://en.wikipedia.org/wiki/Richard_Bellis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Richard Bellis"
   url: https://www.wikidata.org/wiki/Q288949
   publisher: Wikidata
@@ -33,4 +49,5 @@ media:
     https://www.dix-project.net/document/tomorrow-society-podcast_2018-08-01_richard-bellis-on-composing-music-for-disney-s-parks
   host: Tomorrow Society / DIX Project index
   rights: link-only
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'

@@ -1,19 +1,34 @@
 name: Peter Atencio
 roles:
 - director
-born: '1983'
+born: "1983-03-15"
 born_place: "Denver, Colorado"
-bio: >-
-  Peter Atencio directed "The Who of You" (2020), a second-season episode of the Jordan Peele revival about a struggling
-  actor who can swap bodies to commit a robbery. He directed every episode of Key & Peele, the films Keanu and The
-  Machine, and episodes of Peele's other television projects.
 relevance: core
 ids:
   wikidata: Q23761732
   imdb: nm1534595
+bio: >-
+  Peter Atencio directed "The Who of You" (2020), in which a failing actor who is robbing a bank finds that
+  he can jump from one body into another. He and Jordan Peele, whose series it was, had worked together for
+  years. Born in Denver, Colorado, Atencio directed every episode of the comedy series Key & Peele (2012 to
+  2015), which won an Emmy Award in 2016. He then made the film Keanu (2016) with the same pair. For
+  television he has directed Jean-Claude Van Johnson, Making History, Whiskey Cavalier and The Afterparty.
+  His second large film was The Machine (2023), from the stories of the comedian Bert Kreischer.
+timeline:
+- date: "1983-03-15"
+  text: "Born in Denver, Colorado"
+- date: "2012"
+  text: "Key & Peele, as director"
+- date: "2016"
+  text: "Keanu, and an Emmy Award for Key & Peele"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"The Who of You,\" as director"
+- date: "2023"
+  text: "The Machine"
 sources:
 - title: Peter Atencio - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_Atencio
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
 - title: "Wikidata: Peter Atencio"
@@ -21,6 +36,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

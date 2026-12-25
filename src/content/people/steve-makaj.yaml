@@ -1,18 +1,43 @@
 name: Steve Makaj
 roles:
 - actor
-bio: >-
-  Steve Makaj appeared in "Extra Innings" (1988), a third-season episode of the 1985 revival, shot in Toronto, in
-  which a former baseball player is transported into the world of an old trading card. He is a Canadian film and
-  television actor.
+born_place: "Burlington, Canada"
 relevance: core
+bio: >-
+  Steve Makaj has been in two versions of The Twilight Zone. He was in "Extra Innings" (1988), about an
+  injured ballplayer who steps into the world of an old baseball card, and he was a guard in "Evergreen"
+  (2002), about a rebellious girl in a town that will not stand for rebels. Born in Burlington, Canada, he
+  has often played soldiers and policemen. He is best known as Colonel Makepeace in Stargate SG-1 (1997 to
+  2000). He was in two episodes of The X-Files in 1997, and in the miniseries It (1990), Creature (1998) and
+  Taken (2002). His films include Gold Diggers: The Secret of Bear Mountain (1995), Masterminds (1997) and
+  Two for the Money (2005).
+timeline:
+- date: "1988-10-01"
+  text: "The Twilight Zone, \"Extra Innings\""
+- date: "1990"
+  text: "It"
+- date: "1995"
+  text: "Gold Diggers: The Secret of Bear Mountain"
+- date: "1997"
+  text: "Stargate SG-1, as Colonel Makepeace, and The X-Files"
+- date: "1998"
+  text: "Creature"
+- date: "2002"
+  text: "Taken"
+- date: "2002-09-18"
+  text: "The Twilight Zone, \"Evergreen,\" as a guard"
+- date: "2005"
+  text: "Two for the Money"
 sources:
-- title: Steve Makaj - Wikipedia
-  url: https://en.wikipedia.org/wiki/Steve_Makaj
+- title: "Makaj, Steve (Stephen Makaj) - Encyclopedia.com"
+  url: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/makaj-steve-stephen-makaj
+  publisher: "Encyclopedia.com"
+  note: "Birthplace and credits, including the guard in \"Evergreen\". Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

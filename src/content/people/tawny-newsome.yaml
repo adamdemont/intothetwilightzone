@@ -1,18 +1,38 @@
 name: Tawny Newsome
-born: '1983-12-15'
 roles:
 - actor
 - voice actor
-bio: >-
-  Tawny Newsome appeared in "Ovation," a 2020 episode of the Jordan Peele revival in which a street singer is given
-  a coin that makes her an overnight star. She voices Ensign Beckett Mariner on Star Trek: Lower Decks and played
-  Captain Angela Ali on Netflix's Space Force. She is also an improviser, podcaster and musician.
+born: "1983-02-24"
+born_place: "Vacaville, California"
 relevance: core
+bio: >-
+  Tawny Newsome was Zara Delancey in "Ovation" (2020), about a street singer whose applause never stops.
+  Born in Vacaville, California, she studied at the theater school of DePaul University in Chicago, and was
+  a member of The Second City there. Her first long part on television was in the comedy Bajillion Dollar
+  Propertie$ (2016 to 2019). In the year of her Twilight Zone episode two series began in which she had a
+  leading part: Space Force, as Angela Ali, and Star Trek: Lower Decks, as the voice of Beckett Mariner. She
+  has been a host of the podcast Star Trek: The Pod Directive since 2020, and of Yo, Is This Racist? since
+  2018. She also sings, with the band Four Lost Souls.
+timeline:
+- date: "1983-02-24"
+  text: "Born in Vacaville, California"
+- date: "2013"
+  text: "The Second City"
+- date: "2016"
+  text: "Bajillion Dollar Propertie$"
+- date: "2017"
+  text: "Four Lost Souls, an album"
+- date: "2020"
+  text: "Space Force, and Star Trek: Lower Decks"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"Ovation,\" as Zara Delancey"
 sources:
 - title: Tawny Newsome - Wikipedia
   url: https://en.wikipedia.org/wiki/Tawny_Newsome
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors
