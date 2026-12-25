@@ -9,7 +9,7 @@ import { SITE_NAME, HELP_EMAIL, features, type Env } from './env';
 import { HttpError, b64url, fromB64url, newId, now, randomToken, readJson, sha256, str } from './http';
 import { ipKey, rateLimit, verifyTurnstile } from './guard';
 import { USER_COLS, USER_FROM, ts } from './db';
-import { type Ctx, type User, putChallenge, requireUser, startSession, takeChallenge } from './session';
+import { type Ctx, type User, putChallenge, requireUser, setOidcState, startSession, takeChallenge, takeOidcState } from './session';
 import { sendEmail } from './email';
 
 const MIN = 60_000;
@@ -328,6 +328,7 @@ async function oidcStart(ctx: Ctx, provider: Provider) {
   const challenge = b64url(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)));
   const linking = url.searchParams.get('link') === '1' && ctx.user ? ctx.user.id : null;
   await putChallenge(env, state, provider, { verifier, linking }, 10 * MIN, { userId: linking });
+  setOidcState(ctx, state, 600);
   const p = new URLSearchParams({
     client_id: cfg.client(env)[0], redirect_uri: `${url.origin}/api/auth/${provider}/callback`, response_type: 'code',
     scope: 'openid email profile', state, code_challenge: challenge, code_challenge_method: 'S256', prompt: 'select_account',
@@ -344,8 +345,11 @@ async function oidcCallback(ctx: Ctx, provider: Provider) {
   if (!features(env)[provider]) return back(`error=${provider}_failed`);
   const state = url.searchParams.get('state'), code = url.searchParams.get('code');
   if (!state || !code) return back(`error=${provider}_cancelled`);
+  // Someone else's half-finished sign-in, sent as a link, must not sign this browser in or link its account.
+  if (!takeOidcState(ctx, state)) return back('error=expired');
   let st: { verifier: string; linking: number | null };
   try { st = await takeChallenge(env, state, provider); } catch { return back('error=expired'); }
+  if (st.linking && ctx.user?.id !== st.linking) return back('error=expired');
   const [clientId, clientSecret] = cfg.client(env);
   const tr = await fetch(cfg.token, {
     method: 'POST',
