@@ -3,22 +3,43 @@ born: '1973-11-02'
 born_place: "Chicago, Illinois"
 roles:
 - actor
-bio: >-
-  Marisol Nichols appeared in "Hunted" (2002), an episode of the 2002 Twilight Zone revival. She is known as Hermione
-  Lodge on Riverdale and for 24 and Vegas Vacation.
 relevance: core
 ids:
   wikidata: Q239050
   imdb: nm0629653
+bio: >-
+  Marisol Nichols was Lieutenant Joanne Yarrow in "Hunted" (2002), in the 2002 series. In a future that has
+  bred violence out of people, her team must track down a creature that kills. Born in Chicago, Nichols
+  became known as Audrey, the daughter in Vegas Vacation (1997). She was a lead in Resurrection Blvd., from
+  2000 to 2002. In 2007 she was the agent Nadia Yassir in 24, for a whole season. She was in The Gates
+  (2010) and GCB (2012), and from 2017 she was Hermione Lodge in Riverdale. She is also the voice of the
+  school principal in the cartoon series The Loud House.
+timeline:
+- date: "1973-11-02"
+  text: "Born in Chicago, Illinois"
+- date: "1997"
+  text: "Vegas Vacation, as Audrey Griswold"
+- date: "2000"
+  text: "Resurrection Blvd."
+- date: "2002-11-13"
+  text: "The Twilight Zone, \"Hunted,\" as Joanne Yarrow"
+- date: "2007"
+  text: "24, as Nadia Yassir"
+- date: "2012"
+  text: "GCB"
+- date: "2017"
+  text: "Riverdale, as Hermione Lodge"
 sources:
 - title: Marisol Nichols - Wikipedia
   url: https://en.wikipedia.org/wiki/Marisol_Nichols
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Marisol Nichols"
   url: https://www.wikidata.org/wiki/Q239050
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

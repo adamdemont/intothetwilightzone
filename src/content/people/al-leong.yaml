@@ -1,26 +1,48 @@
 name: Al Leong
-born: '1952'
 born_place: "St. Louis, Missouri"
 roles:
 - actor
 - stuntman
-bio: >-
-  Al Leong appeared in "The Misfortune Cookie" (1986), the 1985-revival segment about a food critic whose fortune
-  cookies come true. A martial artist and stuntman with a trademark long hair and Fu Manchu mustache, he is a familiar
-  henchman in Lethal Weapon, Big Trouble in Little China and Die Hard.
+born: "1952-09-30"
 relevance: core
 ids:
   wikidata: Q1517888
   imdb: nm0502959
+bio: >-
+  Al Leong was the proprietor of the restaurant in "The Misfortune Cookie" (1986), in the first season of
+  the 1980s revival. Its cookies tell an unkind critic exactly what is coming to him. He is one of the
+  familiar henchmen of 1980s action films, with his long hair and mustache. Born in St. Louis, Missouri, he
+  studied kung fu with the master Ark Yuey Wong in the Chinatown of Los Angeles. He was in Big Trouble in
+  Little China (1986), Lethal Weapon (1987) and Die Hard (1988). He was Genghis Khan in Bill & Ted's
+  Excellent Adventure (1989). He wrote a memoir, The Eight Lives of Al Ka-Bong Leong, in 2011.
+timeline:
+- date: "1952-09-30"
+  text: "Born in St. Louis, Missouri"
+- date: "1986"
+  text: "Big Trouble in Little China"
+- date: "1986-01-03"
+  text: "The Twilight Zone, \"The Misfortune Cookie,\" as the proprietor"
+- date: "1987"
+  text: "Lethal Weapon"
+- date: "1988"
+  text: "Die Hard"
+- date: "1989"
+  text: "Bill & Ted's Excellent Adventure, as Genghis Khan"
+- date: "2011"
+  text: "The Eight Lives of Al Ka-Bong Leong"
+- date: "2014"
+  text: "Enters the Martial Arts History Museum's hall of fame"
 sources:
 - title: Al Leong - Wikipedia
   url: https://en.wikipedia.org/wiki/Al_Leong
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Al Leong"
   url: https://www.wikidata.org/wiki/Q1517888
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

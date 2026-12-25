@@ -5,17 +5,37 @@ roles:
 - producer
 born: '1947-12-07'
 born_place: "Savannah, Georgia"
-bio: >-
-  James Keach voiced roles in The Twilight Zone Radio Dramas, including "The Fear" and "The Lateness of the Hour."
-  The younger brother of Stacy Keach, he acted in The Long Riders, which he co-wrote, directed episodes of Dr. Quinn,
-  Medicine Woman, and produced Walk the Line (2005).
 relevance: core
 ids:
   wikidata: Q1680660
   imdb: nm0005077
+bio: >-
+  James Keach starred with Jane Seymour in two of The Twilight Zone Radio Dramas. He is the state trooper
+  Robert Franklin in "The Fear," and Dr. William Loren in "The Lateness of the Hour." His brother, Stacy
+  Keach, is the host of the series. Born in Savannah, Georgia, he studied at Northwestern University and the
+  Yale School of Drama. He was a writer and producer of the western The Long Riders (1980), and played Jesse
+  James in it. He has since worked mostly as a producer and director. He directed episodes of Dr. Quinn,
+  Medicine Woman, was a producer of Walk the Line (2005), and has made films about Glen Campbell and Linda
+  Ronstadt. The second won a Grammy Award in 2021.
+timeline:
+- date: "1947-12-07"
+  text: "Born in Savannah, Georgia"
+- date: "1970"
+  text: "Graduates from Northwestern University"
+- date: "1980"
+  text: "The Long Riders, as Jesse James"
+- date: "1993"
+  text: "Dr. Quinn, Medicine Woman, as a director"
+- date: "2005"
+  text: "Walk the Line, as a producer"
+- date: "2014"
+  text: "Glen Campbell: I'll Be Me"
+- date: "2021"
+  text: "Grammy Award for Linda Ronstadt: The Sound of My Voice"
 sources:
 - title: James Keach - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Keach
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: James Keach"
@@ -23,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

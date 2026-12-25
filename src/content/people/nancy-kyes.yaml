@@ -2,16 +2,33 @@ name: Nancy Kyes
 born: '1949-09-19'
 roles:
 - actor
-bio: >-
-  Nancy Kyes appeared in "Little Boy Lost" (1985), a 1985-revival segment about a photographer torn between career
-  and motherhood. Also billed as Nancy Loomis, she played Annie in John Carpenter's Halloween and appeared in his
-  Assault on Precinct 13 and The Fog.
 relevance: core
+bio: >-
+  Nancy Kyes was in "Little Boy Lost" (1985), in the first season of the 1980s revival, about a photographer
+  who must choose between a family and her work. Wikipedia lists her part as a frumpy housewife. Fans of
+  horror know her better as Annie Brackett in Halloween (1978). In the credits she is Nancy Loomis, the name
+  she used for most of her films. She was one of John Carpenter's regular company at the start of his
+  career, as Julie in Assault on Precinct 13 (1976), for which she also looked after the costumes, and as
+  Sandy in The Fog (1980). She came back for the next two Halloween films. After she stopped acting she
+  worked as a sculptor, and taught theater at Cal Poly Pomona.
+timeline:
+- date: "1976"
+  text: "Assault on Precinct 13"
+- date: "1978"
+  text: "Halloween, as Annie Brackett"
+- date: "1980"
+  text: "The Fog"
+- date: "1982"
+  text: "Halloween III: Season of the Witch"
+- date: "1985-10-18"
+  text: "The Twilight Zone, \"Little Boy Lost\""
 sources:
 - title: Nancy Kyes - Wikipedia
   url: https://en.wikipedia.org/wiki/Nancy_Kyes
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

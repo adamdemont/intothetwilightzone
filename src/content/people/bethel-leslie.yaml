@@ -6,23 +6,47 @@ born: '1929-08-03'
 died: '1999-11-28'
 born_place: "New York City, New York"
 died_place: "New York City, New York"
-bio: >-
-  Bethel Leslie appeared in "Mantrap," an episode of Rod Serling's western The Loner (1965-66). A prolific television
-  actress of the 1950s and 1960s and a regular on The Richard Boone Show, she later wrote for daytime television,
-  earning an Emmy nomination for her work on The Doctors.
 relevance: related
 ids:
   wikidata: Q831270
   imdb: nm0504064
+bio: >-
+  Bethel Leslie was the guest star of "Mantrap" (1966), an episode of Rod Serling's western The Loner. Born
+  in New York City, she had a series of her own, The Girls, as early as 1950. She was one of the regular
+  company of The Richard Boone Show (1963), and was nominated for an Emmy for it. From 1965 to 1968 she was
+  a doctor in the daytime serial The Doctors. Then she became a writer too. She was head writer of The
+  Secret Storm, and wrote for Gunsmoke, McCloud and Barnaby Jones. In 1986 she was nominated for a Tony
+  Award as the mother in Long Day's Journey into Night on Broadway.
+timeline:
+- date: "1929-08-03"
+  text: "Born in New York City"
+- date: "1950"
+  text: "The Girls"
+- date: "1959"
+  text: "The Rabbit Trap"
+- date: "1963"
+  text: "The Richard Boone Show, and Captain Newman, M.D."
+- date: "1965"
+  text: "The Doctors"
+- date: "1966-01-08"
+  text: "The Loner, \"Mantrap\""
+- date: "1970"
+  text: "The Secret Storm, as head writer"
+- date: "1986"
+  text: "Tony Award nomination for Long Day's Journey into Night"
+- date: "1999-11-28"
+  text: "Dies in New York City"
 sources:
 - title: Bethel Leslie - Wikipedia
   url: https://en.wikipedia.org/wiki/Bethel_Leslie
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Bethel Leslie"
   url: https://www.wikidata.org/wiki/Q831270
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 1999-12-28 to 1999-11-28: Wikidata and the Wikipedia article (revision 1381616937) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-loner
 categories:

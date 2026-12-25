@@ -3,16 +3,39 @@ roles:
 - actor
 born: '1967-09-17'
 born_place: "The Bronx, New York"
-bio: >-
-  Malik Yoba guest-starred in "Developing" (2003), an episode of the UPN revival. He is known for Cool Runnings
-  (1993), as Detective J.C. Williams on New York Undercover, and for later roles on Empire and Alphas.
 relevance: core
 ids:
   wikidata: Q2233091
   imdb: nm0948272
+bio: >-
+  Malik Yoba was Shawn in "Developing" (2003), in the 2002 series, about a photographer whose late fiancé
+  keeps turning up in pictures he cannot be in. Born in the Bronx, New York, he was Yul Brenner, one of the
+  bobsledders, in Cool Runnings (1993). The next year he became the detective J.C. Williams in New York
+  Undercover, a police series he led until it ended. He won three NAACP Image Awards for it, one after
+  another. He has gone on to regular parts in several series: an astronaut in Defying Gravity (2009), a
+  former FBI agent in Alphas (2011), Vernon Turner in the first season of Empire (2015), and Derek Ellsworth
+  in First Wives Club (2019).
+timeline:
+- date: "1967-09-17"
+  text: "Born in the Bronx, New York"
+- date: "1993"
+  text: "Cool Runnings"
+- date: "1994"
+  text: "New York Undercover, as J.C. Williams"
+- date: "1996"
+  text: "The first of three NAACP Image Awards"
+- date: "2003-04-30"
+  text: "The Twilight Zone, \"Developing,\" as Shawn"
+- date: "2009"
+  text: "Defying Gravity"
+- date: "2011"
+  text: "Alphas"
+- date: "2015"
+  text: "Empire"
 sources:
 - title: Malik Yoba - Wikipedia
   url: https://en.wikipedia.org/wiki/Malik_Yoba
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Malik Yoba"
@@ -20,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

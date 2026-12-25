@@ -3,23 +3,44 @@ roles:
 - director
 born: '1962-01-22'
 born_place: "Studio City, California"
-bio: >-
-  Tamra Davis directed the music video for Young MC's "Bust a Move" (1989), which /Film reports was inspired by
-  The Twilight Zone. She went on to direct the features CB4, Billy Madison and Crossroads, and the documentary Jean-Michel
-  Basquiat: The Radiant Child (2010).
 relevance: tangential
 ids:
   wikidata: Q2624537
   imdb: nm0205542
+bio: >-
+  Tamra Davis directed the video for "Bust a Move" (1989) by Young MC, which /Film reports was inspired by
+  The Twilight Zone. It is one of more than 155 music videos she has made, for performers as different as
+  N.W.A, Sonic Youth, Bette Midler ("From a Distance") and Hanson ("MMMBop"). Born in Studio City,
+  California, she left high school early, worked at American Zoetrope, and then studied at Los Angeles City
+  College. Her first features were Guncrazy (1992) and CB4 (1993). She directed Billy Madison (1995), Half
+  Baked (1998) and Crossroads (2002). Her documentary Jean-Michel Basquiat: The Radiant Child (2010) is a
+  portrait of the painter. She has also directed for television, including 21 episodes of Single Ladies.
+timeline:
+- date: "1962-01-22"
+  text: "Born in Studio City, California"
+- date: "1989"
+  text: "\"Bust a Move,\" a video for Young MC"
+- date: "1992"
+  text: "Guncrazy, her first feature"
+- date: "1993"
+  text: "CB4"
+- date: "1995"
+  text: "Billy Madison"
+- date: "2002"
+  text: "Crossroads"
+- date: "2010"
+  text: "Jean-Michel Basquiat: The Radiant Child"
 sources:
 - title: Tamra Davis - Wikipedia
   url: https://en.wikipedia.org/wiki/Tamra_Davis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Tamra Davis"
   url: https://www.wikidata.org/wiki/Q2624537
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - inspired-by
 categories:

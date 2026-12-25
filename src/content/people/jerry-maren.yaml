@@ -1,21 +1,41 @@
 name: Jerry Maren
 roles:
 - actor
+born_place: "Lynn, Massachusetts"
 born: '1920-01-24'
 died: '2018-05-24'
-born_place: "Roxbury, Massachusetts"
 died_place: "La Jolla, California"
-bio: >-
-  Jerry Maren played one of the small, hooded demons that torment a writer (Martin Balsam) in "Personal Demons"
-  (1986). He was the last surviving Munchkin from The Wizard of Oz (1939), in which he handed Dorothy a lollipop
-  for the Lollipop Guild, and later played Little Oscar for Oscar Mayer and appeared on The Gong Show.
 relevance: core
 ids:
   wikidata: Q3177488
   imdb: nm0546439
+bio: >-
+  Jerry Maren was one of the creatures that only a worried writer can see in "Personal Demons" (1986), in
+  the first season of the 1980s revival. He had been working in Hollywood for 47 years. Born Gerard Marenghi
+  in Lynn, Massachusetts, he was 19 when The Wizard of Oz (1939) came out. He is the member of the Lollipop
+  Guild in green, who hands Dorothy a lollipop. He was in a Marx Brothers film, At the Circus, the same
+  year. Later he was one of the mole men in Superman and the Mole Men (1951), a child ape in Planet of the
+  Apes (1968), and for many years Little Oscar in advertising for Oscar Mayer. With Billy Barty he founded
+  Little People of America. From 2014 he was the last adult Munchkin living, and he died in 2018 at 98.
+timeline:
+- date: "1920-01-24"
+  text: "Born in Lynn, Massachusetts"
+- date: "1939"
+  text: "The Wizard of Oz, in the Lollipop Guild"
+- date: "1951"
+  text: "Superman and the Mole Men"
+- date: "1968"
+  text: "Planet of the Apes"
+- date: "1986-02-14"
+  text: "The Twilight Zone, \"Personal Demons\""
+- date: "2007"
+  text: "Short and Sweet, his memoir"
+- date: "2018-05-24"
+  text: "Dies in La Jolla, California"
 sources:
 - title: Jerry Maren - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerry_Maren
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Jerry Maren"
@@ -23,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

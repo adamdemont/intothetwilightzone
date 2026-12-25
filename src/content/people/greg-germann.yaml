@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1958-02-26'
 born_place: "Houston, Texas"
-bio: >-
-  Greg Germann guest-starred in "Sensuous Cindy" (2002), an episode of the UPN revival about a man obsessed with
-  a virtual-reality fantasy woman. He is best known as attorney Richard Fish on Ally McBeal and as Dr. Tom Koracick
-  on Grey's Anatomy.
 relevance: core
 ids:
   wikidata: Q740511
   imdb: nm0314524
+bio: >-
+  Greg Germann was Ben Baker in "Sensuous Cindy" (2002), in the 2002 series. Ben is an overworked magazine
+  writer who comes to like a woman in a virtual world better than the people in his real one. Born in
+  Houston, Texas, Germann has worked on stage, in films and on television. In 1990 he was John Hinckley in
+  Assassins at Playwrights Horizons in New York. He was in Clear and Present Danger (1994), and in the
+  comedy Ned and Stacey. He became best known as the lawyer Richard Fish in 112 episodes of Ally McBeal. He
+  was Hades in Once Upon a Time (2016), and the surgeon Tom Koracick in Grey's Anatomy.
+timeline:
+- date: "1958-02-26"
+  text: "Born in Houston, Texas"
+- date: "1990"
+  text: "Assassins, as John Hinckley"
+- date: "1994"
+  text: "Clear and Present Danger"
+- date: "1995"
+  text: "Ned and Stacey"
+- date: "1997"
+  text: "Ally McBeal, as Richard Fish, until 2002"
+- date: "2002-11-13"
+  text: "The Twilight Zone, \"Sensuous Cindy,\" as Ben Baker"
+- date: "2016"
+  text: "Once Upon a Time, as Hades"
+- date: "2017"
+  text: "Grey's Anatomy, as Tom Koracick"
 sources:
 - title: Greg Germann - Wikipedia
   url: https://en.wikipedia.org/wiki/Greg_Germann
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Greg Germann"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -4,16 +4,37 @@ roles:
 - model
 born: '1973-05-25'
 born_place: "Murray, Kentucky"
-bio: >-
-  Molly Sims starred in the 2003 remake of "Eye of the Beholder" for the UPN revival. A model turned actress, she
-  played Delinda Deline on Las Vegas and hosted Project Runway All Stars.
 relevance: core
 ids:
   wikidata: Q236537
   imdb: nm0801356
+bio: >-
+  Molly Sims was Janet Tyler in the new version of "Eye of the Beholder" (2003), in the 2002 series. It was
+  made from Rod Serling's original script. Janet lies in a hospital with her face in bandages, waiting to
+  learn if she can look like everyone else. Born in Murray, Kentucky, Sims went to Vanderbilt University to
+  study political science, and left in 1993 to be a model. She was on the covers of the Spanish and French
+  editions of Vogue, and in the swimsuit issue of Sports Illustrated five times. The year of her Twilight
+  Zone episode she started in the series Las Vegas, and she was Delinda Deline in it for 106 episodes, until
+  2008. Yes Man (2008), The Pink Panther 2 (2009) and The Wrong Missy (2020) are among her films.
+timeline:
+- date: "1973-05-25"
+  text: "Born in Murray, Kentucky"
+- date: "1993"
+  text: "Leaves college to be a model"
+- date: "1997"
+  text: "On the cover of the Spanish Vogue"
+- date: "2003"
+  text: "Las Vegas, as Delinda Deline"
+- date: "2003-04-30"
+  text: "The Twilight Zone, \"Eye of the Beholder,\" as Janet Tyler"
+- date: "2008"
+  text: "Yes Man"
+- date: "2020"
+  text: "The Wrong Missy"
 sources:
 - title: Molly Sims - Wikipedia
   url: https://en.wikipedia.org/wiki/Molly_Sims
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Molly Sims"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

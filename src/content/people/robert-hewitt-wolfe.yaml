@@ -2,19 +2,39 @@ name: Robert Hewitt Wolfe
 roles:
 - writer
 - producer
-born: '1964'
+born: "1964-10-28"
 born_place: "Waterbury, Connecticut"
-bio: >-
-  Robert Hewitt Wolfe wrote "Upgrade" (2002), an episode of the UPN revival. He was a key writer on Star Trek: Deep
-  Space Nine, developed Gene Roddenberry's Andromeda as its first showrunner, and later wrote for The Dead Zone
-  and Elementary.
 relevance: core
 ids:
   wikidata: Q9060576
   imdb: nm0938129
+bio: >-
+  Robert Hewitt Wolfe wrote "Upgrade" (2002), an episode of the 2002 series in which a dissatisfied wife
+  finds her family being replaced by better ones, one wish at a time. Born in Waterbury, Connecticut, he
+  studied film and then screenwriting at UCLA. He sold a story to Star Trek: The Next Generation, "A Fistful
+  of Datas" (1992), and it led to five years as a writer of Star Trek: Deep Space Nine, with a hand in more
+  than thirty episodes. He developed the series Gene Roddenberry's Andromeda, and was its head writer when
+  it began in 2000. He was an executive producer of The Dresden Files (2007) and Alphas (2011), and wrote 16
+  episodes of Elementary between 2014 and 2019.
+timeline:
+- date: "1964-10-28"
+  text: "Born in Waterbury, Connecticut"
+- date: "1992"
+  text: "Star Trek: The Next Generation, \"A Fistful of Datas\""
+- date: "1993"
+  text: "Star Trek: Deep Space Nine"
+- date: "2000"
+  text: "Gene Roddenberry's Andromeda"
+- date: "2002-10-30"
+  text: "The Twilight Zone, \"Upgrade\""
+- date: "2007"
+  text: "The Dresden Files"
+- date: "2014"
+  text: "Elementary"
 sources:
 - title: Robert Hewitt Wolfe - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Hewitt_Wolfe
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Robert Hewitt Wolfe"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers
 - people/producers

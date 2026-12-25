@@ -1,24 +1,45 @@
 name: Glynnis O'Connor
 born: '1955-11-19'
-born_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Glynnis O'Connor starred as the schoolteacher in "The Storyteller" (1986), the 1985-revival segment about a schoolboy
-  who keeps his great-great-grandfather alive with nightly stories. She starred in Ode to Billy Joe and Jeremy.
+born_place: "New Rochelle, New York"
 relevance: core
 ids:
   wikidata: Q459678
   imdb: nm0640344
+bio: >-
+  Glynnis O'Connor was the lead in "The Storyteller" (1986), in the second season of the 1980s revival. She
+  is Dorothy Livingston, a young teacher who learns that a boy in her class keeps a very old man alive with
+  a story that never ends. Born in New Rochelle, New York, she made her first film, Jeremy, in 1973. Ode to
+  Billy Joe (1976) followed. On television she was Emily in Our Town (1977), and the tennis champion Maureen
+  Connolly in Little Mo (1978). For Melanie (1982), made in Canada, she won a Genie Award as the best
+  foreign actress. She was also in the comedy Johnny Dangerously (1984).
+timeline:
+- date: "1955-11-19"
+  text: "Born in New Rochelle, New York"
+- date: "1973"
+  text: "Jeremy, her first film"
+- date: "1976"
+  text: "Ode to Billy Joe"
+- date: "1977"
+  text: "Our Town, as Emily Webb"
+- date: "1978"
+  text: "Little Mo, as Maureen Connolly"
+- date: "1982"
+  text: "Melanie"
+- date: "1986-10-11"
+  text: "The Twilight Zone, \"The Storyteller,\" as Dorothy Livingston"
 sources:
 - title: Glynnis O'Connor - Wikipedia
   url: https://en.wikipedia.org/wiki/Glynnis_O%27Connor
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Glynnis O'Connor"
   url: https://www.wikidata.org/wiki/Q459678
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

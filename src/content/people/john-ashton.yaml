@@ -5,17 +5,39 @@ born: '1948-02-22'
 died: '2024-09-26'
 born_place: "Springfield, Massachusetts"
 died_place: "Fort Collins, Colorado"
-bio: >-
-  John Ashton appeared in "Chameleon" (1985), a segment of the revival's second broadcast in which an astronaut
-  returns from orbit carrying an alien that can take on any form. He is best remembered as Sergeant Taggart in Beverly
-  Hills Cop and its sequel and as the bounty hunter Marvin Dorfler in Midnight Run.
 relevance: core
 ids:
   wikidata: Q955818
   imdb: nm0039226
+bio: >-
+  John Ashton was Chief Bradley Simmons in "Chameleon" (1985), one of the first stories of the 1980s
+  revival. A space shuttle comes home with something aboard that can take any shape. A year earlier he had
+  found the part he is remembered for, Sergeant Taggart, in Beverly Hills Cop (1984). He played him again in
+  the second film and, forty years after the first, in Beverly Hills Cop: Axel F (2024). Born in
+  Springfield, Massachusetts, he studied theater at the University of Southern California. He was the hero's
+  older brother in Breaking Away (1979), the bounty hunter Marvin Dorfler in Midnight Run (1988), and a
+  detective in Gone Baby Gone (2007).
+timeline:
+- date: "1948-02-22"
+  text: "Born in Springfield, Massachusetts"
+- date: "1979"
+  text: "Breaking Away"
+- date: "1984"
+  text: "Beverly Hills Cop, as Sergeant Taggart"
+- date: "1985-10-04"
+  text: "The Twilight Zone, \"Chameleon,\" as Chief Bradley Simmons"
+- date: "1988"
+  text: "Midnight Run"
+- date: "2007"
+  text: "Gone Baby Gone"
+- date: "2024"
+  text: "Beverly Hills Cop: Axel F"
+- date: "2024-09-26"
+  text: "Dies in Fort Collins, Colorado"
 sources:
 - title: John Ashton (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Ashton_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: John Ashton (actor)"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

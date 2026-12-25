@@ -4,18 +4,42 @@ roles:
 - producer
 born: '1948-04-30'
 born_place: "Jersey City, New Jersey"
-bio: >-
-  Allan Arkush directed "The Misfortune Cookie" (1986), the revival's adaptation of Charles E. Fritch's story about
-  a vicious food critic undone by a Chinese restaurant's fortune cookies. A Roger Corman alumnus, he directed Rock
-  'n' Roll High School (1979) and Get Crazy, then became a prolific television director and producer on Moonlighting,
-  Ally McBeal and Heroes.
 relevance: core
 ids:
   wikidata: Q2837668
   imdb: nm0035106
+bio: >-
+  Allan Arkush directed "The Misfortune Cookie" (1986), in the first season of the 1980s revival, in which a
+  cruel restaurant critic finds that the fortunes in the cookies come true. Born in Jersey City, New Jersey,
+  he went to film school at New York University, and then to work for Roger Corman, cutting trailers. There
+  he met Joe Dante, who would direct part of Twilight Zone: The Movie. The two directed their first film
+  together, Hollywood Boulevard (1976). On his own Arkush made Rock 'n' Roll High School (1979) and Get
+  Crazy (1983). He became a leading director for television, with 12 episodes of Moonlighting, and was an
+  executive producer of Crossing Jordan and Heroes. He was nominated for Emmy Awards for Moonlighting, The
+  Temptations and Ally McBeal.
+timeline:
+- date: "1948-04-30"
+  text: "Born in Jersey City, New Jersey"
+- date: "1967"
+  text: "Enters film school at New York University"
+- date: "1976"
+  text: "Hollywood Boulevard, with Joe Dante"
+- date: "1979"
+  text: "Rock 'n' Roll High School"
+- date: "1983"
+  text: "Get Crazy"
+- date: "1986"
+  text: "Moonlighting"
+- date: "1986-01-03"
+  text: "The Twilight Zone, \"The Misfortune Cookie\""
+- date: "2001"
+  text: "Crossing Jordan"
+- date: "2006"
+  text: "Heroes"
 sources:
 - title: Allan Arkush - Wikipedia
   url: https://en.wikipedia.org/wiki/Allan_Arkush
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Allan Arkush"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/producers

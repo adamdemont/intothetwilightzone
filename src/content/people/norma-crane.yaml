@@ -5,17 +5,37 @@ born: '1928-11-10'
 died: '1973-09-28'
 born_place: "New York City, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Norma Crane played Gretchen, the former lover who can expose a hidden Nazi war criminal (Richard Kiley), in "Escape
-  Route," the Rod Serling segment of the 1969 Night Gallery pilot film. She is best remembered as Golde, Tevye's
-  wife, in the film of Fiddler on the Roof (1971).
 relevance: related
 ids:
   wikidata: Q7051657
   imdb: nm0186408
+bio: >-
+  Norma Crane was Gretchen in "Escape Route," the last of the three stories in the film that began Night
+  Gallery in 1969. Rod Serling wrote it. A Nazi war criminal hiding in South America longs to escape into a
+  painting, and Gretchen is one of the people who could give him away. Born Norma Anna Bella Zuckerman in
+  New York City, she studied drama in Texas and was a member of the Actors Studio. She was in the film Tea
+  and Sympathy (1956), and was a familiar guest on Alfred Hitchcock Presents, Gunsmoke and Have Gun - Will
+  Travel. She was in They Call Me Mister Tibbs! (1970). The next year she had the part of her life, as
+  Golde, the wife of Tevye, in Fiddler on the Roof. She died two years later, at 44.
+timeline:
+- date: "1928-11-10"
+  text: "Born in New York City"
+- date: "1956"
+  text: "Tea and Sympathy"
+- date: "1958"
+  text: "Alfred Hitchcock Presents, \"The Equalizer\""
+- date: "1969-11-08"
+  text: "Night Gallery, \"Escape Route,\" as Gretchen"
+- date: "1970"
+  text: "They Call Me Mister Tibbs!"
+- date: "1971"
+  text: "Fiddler on the Roof, as Golde"
+- date: "1973-09-28"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Norma Crane - Wikipedia
   url: https://en.wikipedia.org/wiki/Norma_Crane
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Norma Crane"
@@ -23,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - night-gallery
 categories:

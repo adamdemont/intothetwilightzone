@@ -4,18 +4,37 @@ roles:
 - stunt performer
 born: '1955-04-08'
 born_place: "Auburn, California"
-bio: >-
-  Kane Hodder is credited in "Gramma" (1986), Harlan Ellison's adaptation of Stephen King's story about a boy left
-  alone with his monstrous grandmother, a segment directed by Bradford May. A veteran stunt performer, he became
-  the horror genre's most frequent Jason Voorhees, playing him in four Friday the 13th films, and later played Victor
-  Crowley in the Hatchet series.
 relevance: core
 ids:
   wikidata: Q465134
   imdb: nm0387987
+bio: >-
+  Kane Hodder was the monstrous grandmother in "Gramma" (1986), the story by Stephen King, adapted by Harlan
+  Ellison, of a boy left alone in the house with her. It was good practice. Two years later he put on the
+  hockey mask of Jason Voorhees in Friday the 13th Part VII: The New Blood, and he went on to be the killer
+  in three more films of the series, up to Jason X (2001). Born in Auburn, California, he has worked in
+  films since the 1970s, for much of that time as a stunt performer, and he doubled for Leatherface in the
+  third Texas Chainsaw Massacre film. He has a second monster of his own, Victor Crowley, in Hatchet (2006)
+  and its sequels. He told his story in the book Unmasked (2011).
+timeline:
+- date: "1955-04-08"
+  text: "Born in Auburn, California"
+- date: "1986-02-14"
+  text: "The Twilight Zone, \"Gramma\""
+- date: "1988"
+  text: "Friday the 13th Part VII: The New Blood, as Jason Voorhees"
+- date: "1990"
+  text: "Leatherface: The Texas Chainsaw Massacre III, as a stunt double"
+- date: "2001"
+  text: "Jason X"
+- date: "2006"
+  text: "Hatchet, as Victor Crowley"
+- date: "2011"
+  text: "Unmasked, his memoir"
 sources:
 - title: Kane Hodder - Wikipedia
   url: https://en.wikipedia.org/wiki/Kane_Hodder
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Kane Hodder"
@@ -23,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

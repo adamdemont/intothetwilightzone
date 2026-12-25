@@ -3,17 +3,38 @@ roles:
 - director
 born: '1979'
 born_place: "Berkeley, California"
-bio: >-
-  Josh Cooley directed Pixar's Toy Story 4 (2019), whose pull-string doll Gabby Gabby and her silent ventriloquist-dummy
-  henchmen recall the original series' killer-doll and dummy episodes. A Pixar story artist on The Incredibles and
-  Inside Out, he won the Academy Award for best animated feature for the film and later directed Transformers One.
 relevance: tangential
 ids:
   wikidata: Q22073999
   imdb: nm2155757
+bio: >-
+  Josh Cooley directed Toy Story 4 (2019). Its villain is Gabby Gabby, a talking doll from the 1950s, and
+  her silent helpers are ventriloquist's dummies. This site pairs it with "Living Doll," the episode about
+  Talky Tina. Cooley has another tie to the show. In 2021 he was named as the writer of a new film from the
+  ride The Twilight Zone Tower of Terror, which Disney has been developing for years. Born in Berkeley,
+  California, he was a story artist at Pixar on The Incredibles (2004), Cars, Ratatouille and Up (2009). He
+  was one of the writers of Inside Out (2015), and shared an Academy Award nomination for its script. Toy
+  Story 4 was his first feature as a director, and it won the Academy Award for best animated film. He
+  directed Transformers One in 2024.
+timeline:
+- date: "1979"
+  text: "Born in Berkeley, California"
+- date: "2004"
+  text: "The Incredibles, as a story artist"
+- date: "2009"
+  text: "Up, as a story artist"
+- date: "2015"
+  text: "Inside Out, as a writer"
+- date: "2019"
+  text: "Toy Story 4"
+- date: "2021"
+  text: "Named as the writer of a Tower of Terror film"
+- date: "2024"
+  text: "Transformers One"
 sources:
 - title: Josh Cooley - Wikipedia
   url: https://en.wikipedia.org/wiki/Josh_Cooley
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Toy Story 4 - Wikipedia
   url: https://en.wikipedia.org/wiki/Toy_Story_4
 - title: "Wikidata: Josh Cooley"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

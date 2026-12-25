@@ -2,19 +2,40 @@ name: Steve Oedekerk
 roles:
 - director
 - writer
+born_place: "Seattle, Washington"
 born: '1961-11-27'
-born_place: "Los Angeles, California"
-bio: >-
-  Steve Oedekerk wrote and directed Ace Ventura: When Nature Calls (1995), one of the many comedies that nod to
-  "Nightmare at 20,000 Feet." He co-wrote The Nutty Professor and Patch Adams, created the animated Jimmy Neutron,
-  and made the comedy Kung Pow! Enter the Fist.
 relevance: tangential
 ids:
   wikidata: Q562063
   imdb: nm0644203
+bio: >-
+  Steve Oedekerk wrote and directed Ace Ventura: When Nature Calls (1995), with Jim Carrey, which is listed
+  among the films with a joke on "Nightmare at 20,000 Feet." Born in Seattle, Washington, he went to school
+  and college in southern California, and was a stand-up comedian first, appearing on Star Search in 1983.
+  He became friends with Carrey when both were working on the television series In Living Color. He was one
+  of the writers of The Nutty Professor (1996) and wrote Patch Adams (1998). Jimmy Neutron: Boy Genius
+  (2001), which he wrote and produced, was nominated for an Academy Award. In Kung Pow! Enter the Fist
+  (2002) he directed himself as the hero. He also made a series of short parodies acted by thumbs, starting
+  with famous films such as Star Wars and Titanic.
+timeline:
+- date: "1961-11-27"
+  text: "Born in Seattle, Washington"
+- date: "1983"
+  text: "A contestant on Star Search"
+- date: "1995"
+  text: "Ace Ventura: When Nature Calls"
+- date: "1996"
+  text: "The Nutty Professor, as co-writer"
+- date: "2001"
+  text: "Jimmy Neutron: Boy Genius"
+- date: "2002"
+  text: "Kung Pow! Enter the Fist"
+- date: "2006"
+  text: "Barnyard"
 sources:
 - title: Steve Oedekerk - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Oedekerk
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Nightmare at 20,000 Feet - Wikipedia
   url: https://en.wikipedia.org/wiki/Nightmare_at_20,000_Feet
 - title: "Wikidata: Steve Oedekerk"
@@ -22,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

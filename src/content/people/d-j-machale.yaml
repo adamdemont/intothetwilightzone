@@ -3,19 +3,30 @@ roles:
 - writer
 - director
 - author
+born_place: "Port Chester, New York"
 born: '1956-03-11'
-born_place: "Greenwich, Connecticut"
-bio: >-
-  D. J. MacHale wrote and directed Tower of Terror (1997), the Disney television film built on the Twilight Zone
-  Tower of Terror theme-park ride, starring Steve Guttenberg and Kirsten Dunst. He co-created Nickelodeon's anthology
-  Are You Afraid of the Dark? and wrote the Pendragon fantasy novels.
 relevance: core
 ids:
   wikidata: Q2367724
   imdb: nm0532530
+bio: >-
+  D. J. MacHale wrote and directed Tower of Terror (1997), Disney's television film made from the ride The
+  Twilight Zone Tower of Terror. A reporter and his niece look into the night in 1939 when five people
+  vanished from a hotel elevator. Born Donald James MacHale in Port Chester, New York, he studied film at
+  New York University. He was one of the creators of Are You Afraid of the Dark?, and it won him a Canadian
+  Gemini Award. He won a Writers Guild award for Flight 29 Down. As a novelist he is known for the Pendragon
+  books, and has also written Morpheus Road, The SYLO Chronicles and The Library.
+timeline:
+- date: "1956-03-11"
+  text: "Born in Port Chester, New York"
+- date: "1997-10-26"
+  text: "Tower of Terror, as writer and director"
+- date: "2005"
+  text: "The Guide to the Territories of Halla, from the Pendragon books"
 sources:
 - title: D. J. MacHale - Wikipedia
   url: https://en.wikipedia.org/wiki/D._J._MacHale
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
 - title: "Wikidata: D. J. MacHale"
@@ -23,7 +34,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers
 - people/directors
