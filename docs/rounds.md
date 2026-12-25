@@ -188,3 +188,8 @@ accessibility, performance, security, rights and newcomer (11 seats).
 ## R20 The best-known names still short
 
 2026-12-25. Thirty-five more biographies, chosen by how likely a visitor is to look the person up, and one correction. 653 people records are now under 60 words.
+
+## R21 to R30: the biographies, finished
+
+2026-12-25. Every person whose record cites an article about them now has a full biography, apart from a few relatives of the makers. 251 of 1,872 people
+are still under 60 words, because no article about them was found. The Wikipedia button on a person's page now leads only to an article about that person.
