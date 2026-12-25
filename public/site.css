@@ -311,7 +311,7 @@ a.card:hover { border-color: var(--brass); color: var(--text); background: var(-
 .tz-art-motif { fill: none; stroke: var(--brass); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .tz-art-mono { font-family: var(--font-display); font-size: 46px; fill: var(--brass); letter-spacing: .04em; }
 .tz-figure-credit a:hover { color: var(--text); }
-.record-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--space-4); margin-top: var(--space-5); max-width: 640px; }
+.record-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); margin-top: var(--space-4); max-width: 420px; }
 .record-gallery-more { grid-column: 1 / -1; margin: 0; }
 .tz-figure-thumb img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 25%; }
 .tz-figure-thumb .tz-figure-title { font-size: var(--step--2); }
@@ -449,8 +449,11 @@ table.gt td:first-child > a { font-weight: 500; }
 .gt-more { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 .gt-more [hidden] { display: none; } /* .btn sets display, which would otherwise show "Show all 30" on a 30-row table */
 .gt-filters .gt-reset { align-self: end; }
+.gt-filters .gt-reset[hidden], .gt-on:empty { display: none; }
 .gt-filters .btn { border: 1px solid var(--line-strong); background: var(--bg); padding: 8px 18px; }
-.gt-filters .gt-toggle { display: none; }
+/* The filters fold behind one button, so a page opens with search, sort and the table. */
+.gt-filters .gt-toggle { align-self: end; }
+.gt-filters:not(.open) .gt-f { display: none; }
 .media-types li { margin: 2px 0; }
 .media-preview .count-pill { margin-left: 4px; }
 
@@ -578,7 +581,6 @@ table.gt td:first-child > a { font-weight: 500; }
   .record-head.has-figure > .record-gallery { grid-column: auto; grid-row: auto; }
   .record-head.has-figure .tz-figure-header { margin-top: var(--space-4); max-width: 420px; }
   .tz-figure-header img { max-height: 300px; }
-  .record-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
   .verb-head.has-art, .page-head.has-art { grid-template-columns: minmax(0, 1fr); }
   .verb-head.has-art .tz-art, .page-head.has-art .tz-art { display: none; }
   .record-head.has-figure .tz-art { margin-top: var(--space-4); max-width: 420px; }
@@ -609,9 +611,6 @@ table.gt td:first-child > a { font-weight: 500; }
   table.gt td:not(:first-child) { font-size: var(--step--1); }
   table.gt td.n { display: inline-block; margin-right: var(--space-4); }
   table.gt td.n:empty { display: none; }
-  /* The filters fold behind one button on phones, so the table starts near the top. */
-  .gt-filters .gt-toggle { display: inline-flex; align-self: end; }
-  .gt-filters:not(.open) .gt-f { display: none; }
   .preview-banner { font-size: .7rem; padding: 3px 10px; }
 }
 /* On phones the name, Search and Menu don't all fit: Search keeps its icon and its spoken name. */
@@ -720,6 +719,10 @@ table.gt td:first-child > a { font-weight: 500; }
 /* The moving sky takes the place of the theme's still texture, behind the page like it. */
 .zone-sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 :root.sky body::after { display: none; }
+/* Away from the home page the theme's texture is a fading band behind the title, which scrolls away with it, and there is no
+   grain over the words. */
+:root:root:root body:not(.home)::after { position: absolute; inset: 0 0 auto; height: 420px; opacity: .3; -webkit-mask: linear-gradient(var(--text), transparent); mask: linear-gradient(var(--text), transparent); }
+:root:root body:not(.home)::before { display: none; }
 .zone-snow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 150; pointer-events: none; image-rendering: pixelated; }
 /* Motion off, by the switch or by the device's own setting. */
 :root.still *, :root.still *::before, :root.still *::after { animation: none !important; transition: none !important; }
@@ -916,8 +919,7 @@ html[data-cat-tab="fans"] :is(#real-people, #characters) { display: none; }
 .type-tiles .count-pill { flex: none; white-space: nowrap; overflow-wrap: normal; }
 .type-tiles a:hover { border-color: var(--brass); background: var(--surface-2); }
 .type-tiles a[aria-current="page"] { border-color: var(--brass); box-shadow: inset 3px 0 0 var(--brass); background: var(--surface-2); }
-@media (max-width: 560px) { .type-tiles ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .type-tiles a { padding: 8px 10px; font-size: var(--step--1); overflow-wrap: anywhere; } }
-@media (max-width: 340px) { .type-tiles ul { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .type-tiles ul { display: flex; flex-wrap: wrap; gap: 6px; } .type-tiles a { min-height: 36px; padding: 4px 10px; font-size: var(--step--1); } }
 .type-top ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 4px var(--space-4); padding-left: 1.4em; margin: var(--space-2) 0 var(--space-4); }
 .sub-toggles { display: flex; gap: 6px; margin: 0 0 var(--space-4); border-bottom: 1px solid var(--line); }
 .sub-toggles a { display: inline-flex; align-items: center; color: var(--text-soft); border-bottom: 3px solid transparent; padding: 8px 16px; min-height: 44px; font-weight: 500; margin-bottom: -1px; text-decoration: none; }
@@ -938,24 +940,15 @@ html[data-cat-tab="fans"] :is(#real-people, #characters) { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { #toggle-panel[aria-busy="true"] { transition: none; } }
 /* Table chips (Play, Collect, Legacy), Surprise me, and the My Zone buttons on rows. */
-.gt-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: var(--space-3) 0 var(--space-4); }
-.gt-chip { min-height: 36px; padding: 4px 14px; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); background: var(--surface); color: var(--text-soft); font: inherit; font-size: var(--step--1); cursor: pointer; }
-.gt-chip:hover { color: var(--text); border-color: var(--brass); }
-.gt-chip[aria-pressed="true"] { color: var(--text); border-color: var(--brass); background: var(--surface-2); box-shadow: inset 0 -2px 0 var(--brass); }
-.gt-surprise { margin-left: auto; }
-.gt-act { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.gt-act { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 2px; }
+/* Quiet until wanted: a word with a plus, or a tick once pressed, so a hundred rows are not two hundred buttons. */
+.gt-act .mini { border: 0; background: none; padding: 0; min-height: 28px; gap: 5px; color: var(--muted); font-size: var(--step--2); }
+.gt-act .mini::before { content: '+'; content: '+' / ''; }
+.gt-act .mini[aria-pressed="true"]::before { content: '\2713'; content: '\2713' / ''; }
+.gt-act .mini:hover { color: var(--text); text-decoration: underline; }
 
 th.n { white-space: nowrap; }
-@media (max-width: 700px) { .gt-surprise { margin-left: 0; } }
-.gt-surprise { border-color: var(--brass); color: var(--text); font-weight: 600; }
 .gt-filters .gt-f select { max-width: 18rem; }
-@media (max-width: 900px) {
-  .gt-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(-1 * var(--space-4)); padding-right: var(--space-4); }
-  .gt-chips::-webkit-scrollbar { display: none; }
-  .gt-chip { flex: none; }
-}
-.gt-surprise { order: 99; }
-@media (max-width: 900px) { .gt-surprise { order: -1; position: sticky; left: 0; z-index: 1; background: var(--surface-2); } }
 
 /* More to explore (record pages, src/components/MoreToExplore.astro) */
 .more-explore li { margin: 0 0 var(--space-2); }

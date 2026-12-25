@@ -1,7 +1,8 @@
 // Motion on every page (decision 0027; plan docs/plans/sights-and-sounds-2026-12-25.md).
 //
-// 1. The moving sky: each era's background, redrawn slowly behind the page.
-// 2. The Motion switch in the header. It follows the device's reduced-motion setting until the visitor chooses, and the
+// 1. The moving sky: each era's background, redrawn slowly behind the home page. Every other page keeps still and plain, so
+//    nothing competes with the text (Adam, 2026-12-25).
+// 2. The Motion switch in the footer. It follows the device's reduced-motion setting until the visitor chooses, and the
 //    choice stays in this browser. The small script at the top of Base.astro puts the class "still" on <html> before the
 //    first paint; this file does the rest.
 // 3. The channel change: half a second of snow when the theme changes.
@@ -9,6 +10,7 @@
   const root = document.documentElement;
   const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
   const era = () => root.dataset.theme || '1959';
+  const home = document.body.classList.contains('home');
   const moving = () => !root.classList.contains('still');
   // ---- 1 and 2. The moving sky and its switch ----
   const canvas = document.createElement('canvas');
@@ -61,14 +63,14 @@
   // Twenty pictures a second are plenty for something this slow, and easy on a phone's battery.
   function frame(ms) { if (!moving() || document.hidden) { running = false; return; } if (ms - last > 48) { last = ms; draw(ms); } requestAnimationFrame(frame); }
   function sky() {
-    root.classList.toggle('sky', moving());
-    if (!moving()) { canvas.remove(); return; }
+    root.classList.toggle('sky', home && moving());
+    if (!home || !moving()) { canvas.remove(); return; }
     if (!canvas.isConnected) document.body.append(canvas);
     size(); tint(); draw(performance.now());
     if (!running) { running = true; requestAnimationFrame(frame); }
   }
-  addEventListener('resize', () => { if (moving()) { size(); draw(performance.now()); } });
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && moving()) sky(); });
+  addEventListener('resize', () => { if (home && moving()) { size(); draw(performance.now()); } });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && home && moving()) sky(); });
   document.querySelectorAll('[data-motion]').forEach((b) => b.addEventListener('click', () => {
     root.classList.toggle('still');
     save('tz-motion', moving() ? 'on' : 'off');

@@ -115,7 +115,7 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
     <script is:inline src="/zone.js" defer></script>
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
   </head>
-  <body>
+  <body class={Astro.url.pathname === '/' ? 'home' : undefined}>
     <a class="skip" href="#main">Skip to content</a>
     {preview && <div class="preview-banner" data-pagefind-ignore>Preview build: includes records still pending review. <a href="/review/">Open the review queue</a></div>}
     <header class="site-header">
@@ -129,7 +129,6 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
             </ul>
           </nav>
           <div class="util-end">
-            <button type="button" class="sense" data-motion>Motion <span class="is-on">on</span><span class="is-off">off</span></button>
             <label class="theme-pick">Theme <select data-theme-pick>{THEMES.map(([v, l]) => <option value={v}>{l}</option>)}</select></label>
             <AccountSlot />
           </div>
@@ -176,7 +175,6 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
             {nav.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
             <li><AccountSlot compact /></li>
             <li><label class="theme-pick">Theme <select data-theme-pick>{THEMES.map(([v, l]) => <option value={v}>{l}</option>)}</select></label></li>
-            <li class="senses"><button type="button" class="sense" data-motion>Motion <span class="is-on">on</span><span class="is-off">off</span></button></li>
           </ul>
         </nav>
         <a class="icon-btn header-search" href="/search/" aria-label="Search the site" aria-controls="quick-search" aria-expanded="false">
@@ -281,6 +279,7 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
             <span class="footer-lockup"><BrandDoor size={34} /><span class="brand-mark">Into <em>the</em> <span class="nw">Twilight Zone</span></span></span>
             <p>An independent, non-commercial fan history of The Twilight Zone and everything it inspired. Every fact carries a source.</p>
             <p><a href={correctionUrl(canonical.href, path)} rel="noopener">Suggest a correction to this page</a></p>
+            <p><button type="button" class="sense" data-motion>Motion <span class="is-on">on</span><span class="is-off">off</span></button></p>
           </div>
           {FOOTER_COLUMNS.map((col) => (
             <nav aria-label={col.title}>

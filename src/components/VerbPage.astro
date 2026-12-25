@@ -49,8 +49,7 @@ const SPLIT = 'Each category shows official items (made, licensed or published b
         {PLAY_NOW.map(([href, title], i) => <a class={i ? 'cta' : 'cta primary'} href={href}>{title}</a>)}
       </nav>
     )}
-    {hasTable && <p class="small"><a href="#gt-h">See everything in {v.title} in one table</a></p>}
-    {!isDir && <p class="small muted">{hasTable ? 'The table marks each item official (made, licensed or published by the franchise or by Rod Serling) or unofficial and inspired, in its own column.' : SPLIT} Reviews, interviews, clips and documents appear on the pages they belong to, and all together in the <a href="/media/">Media Library</a>.</p>}
+    {!isDir && !hasTable && <p class="small muted">{SPLIT} Reviews, interviews, clips and documents appear on the pages they belong to, and all together in the <a href="/media/">Media Library</a>.</p>}
     </div>
     <RecordArt title={v.title} motif={VERB_MOTIF[slug] ?? 'door'} />
   </header>
@@ -75,7 +74,7 @@ const SPLIT = 'Each category shows official items (made, licensed or published b
       </a>
     ))}
   </div>}
-  {hasTable && <GroupTable table={slug} heading={`Everything in ${v.title}, in one table`} />}
+  {hasTable && <GroupTable table={slug} heading={`Everything in ${v.title}`} />}
   {v.collections && (
     <>
       <h2 id="collections">Collections</h2>

@@ -293,6 +293,7 @@ Every finding becomes a record, a fix, or a "no" with a reason in [rounds.md](ro
 - [x] A page per type under People, Characters, Places and Organizations, real and from the stories (decision 0026).
 - [x] Sights and sounds that make the site feel like an experience: Adam tried a working preview and chose all six (decision 0027).
 - [x] The sound and the door removed at Adam's request (decision 0027), and a short opening animation for each theme (decision 0028).
+- [x] Calmer pages after an expert round on ease of use (decision 0029, docs/rounds.md R32).
 
 ## Exit checks
 

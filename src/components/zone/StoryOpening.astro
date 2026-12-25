@@ -11,7 +11,7 @@ const lines = (parse(readFileSync(resolve(process.cwd(), 'data/fan/openings.yaml
 ---
 {lines && (
   <div class="zone-tale" data-pagefind-ignore>
-    <button type="button" class="cta" data-tale-open>Begin in the dark</button> <span class="small muted">A short opening to the story, in our own words. It gives nothing away.</span>
+    <button type="button" class="cta" data-tale-open>Begin in the dark</button> <span class="small muted">A short opening with no spoilers.</span>
     <dialog class="tale" aria-label={`An opening to ${title}`}>
       <div class="tale-in">
         <div class="tale-lines" aria-live="polite">{[...lines, title].map((l, i, all) => <p class={i === all.length - 1 ? 'tale-title' : undefined}>{l}</p>)}</div>

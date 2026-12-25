@@ -135,14 +135,16 @@ async function zone(browser) {
   ok('room: nothing changes while you look', (await step()) === before);
   await p.evaluate(() => scrollTo(0, 0));
   ok('room: it changes when you look away', await p.waitForFunction((b) => document.querySelector('[data-room]').dataset.step !== b, before, { timeout: 4000 }).then(() => true, () => false));
-  await p.click('.util-end [data-motion]');
+  ok('sky: the home page has one', (await p.locator('.zone-sky').count()) === 1);
+  await p.click('[data-motion]');
   await p.goto(`${base}/episodes/1959/time-enough-at-last/`);
   ok('switches: the choice is kept', await p.evaluate(() => document.documentElement.classList.contains('still') && !document.querySelector('.zone-sky')));
   await p.click('[data-tale-open]');
   ok('opening: with motion off every line shows at once', (await p.locator('.tale-lines p:visible').count()) === 5);
   await p.keyboard.press('Escape');
-  await p.click('.util-end [data-motion]');
-  ok('switches: motion comes back on', (await p.locator('.zone-sky').count()) === 1);
+  await p.click('[data-motion]');
+  ok('switches: motion comes back on', !(await p.evaluate(() => document.documentElement.classList.contains('still'))));
+  ok('sky: only the home page has one', !(await p.locator('.zone-sky').count()));
   await p.click('[data-tale-open]');
   ok('opening: one line at a time, the title last', (await p.locator('.tale-lines p:visible').count()) === 1 && await p.locator('.tale-title').waitFor({ state: 'visible', timeout: 25000 }).then(() => true, () => false));
   await ctx.close();
@@ -150,6 +152,23 @@ async function zone(browser) {
   await q.goto(`${base}/`);
   ok('motion: a device set to reduce motion gets a still page', !(await q.locator('.zone-sky').count()));
   await c.close();
+}
+
+// Calm pages (decision 0029): a table opens with search, sort and one Filters button; an episode opens with its story.
+async function calm(browser) {
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 844 } }), p = await ctx.newPage();
+  await p.goto(`${base}/view/`);
+  ok('table: the filters start folded', !(await p.locator('#gt-form .gt-f:visible').count()) && await p.isHidden('.gt-reset'));
+  await p.click('.gt-toggle');
+  await p.locator('#gt-form .gt-f:visible select').first().selectOption({ index: 1 });
+  await p.waitForFunction(() => document.querySelector('.gt-on').textContent.includes('(1)'));
+  ok('table: Clear appears with something to clear', await p.isVisible('.gt-reset'));
+  await p.click('.gt-reset');
+  ok('table: Clear puts everything back', await p.waitForFunction(() => !document.querySelector('.gt-on').textContent && document.querySelector('.gt-reset').hidden, null, { timeout: 5000 }).then(() => true, () => false));
+  await p.goto(`${base}/episodes/1959/time-enough-at-last/`);
+  const top = (q) => p.locator(q).first().evaluate((e) => e.getBoundingClientRect().top);
+  ok('episode: the story comes before the checklist', (await top('.ep-story')) < (await top('.track')));
+  await ctx.close();
 }
 
 // The opening animation (decision 0028): it plays by itself on arrival, ends by itself, and stays out of the way.
@@ -190,7 +209,7 @@ async function intro(browser) {
 
 (async () => {
   const browser = await chromium.launch();
-  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser), pictures(browser), types(browser), zone(browser), intro(browser)]);
+  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser), pictures(browser), types(browser), zone(browser), intro(browser), calm(browser)]);
   await browser.close();
   fails.forEach((f) => console.log(`✗ ${f}`));
   console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search, the finder, the pictures table, the vote buttons, the type pages, the motion features and the opening animations work.');

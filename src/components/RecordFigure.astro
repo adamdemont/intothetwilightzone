@@ -4,8 +4,8 @@
 import { creditHref, licenseHref, type SiteImage } from '../lib/images';
 // `view` is the picture's place in its page's gallery (public/media-players.js): the picture becomes a link that opens
 // the viewer, or, without JavaScript, the picture itself.
-interface Props { img: SiteImage; eager?: boolean; size?: 'header' | 'thumb'; view?: number }
-const { img, eager = false, size = 'header', view } = Astro.props;
+interface Props { img: SiteImage; eager?: boolean; size?: 'header' | 'thumb'; view?: number; caption?: boolean }
+const { img, eager = false, size = 'header', view, caption = true } = Astro.props;
 const sizes = size === 'header' ? '(max-width: 700px) 100vw, 300px' : '160px';
 // The 320 px copy is only a real alternative when the original is wider than 320 px.
 const srcset = img.width > 320 ? `${img.small} 320w, ${img.src} ${Math.min(img.width, 640)}w` : undefined;
@@ -23,8 +23,8 @@ const srcset = img.width > 320 ? `${img.small} 320w, ${img.src} ${Math.min(img.w
       <span class="tz-figure-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"/></g></svg></span>
     </a>
   )}
-  <figcaption data-pagefind-ignore>
+  {caption && <figcaption data-pagefind-ignore>
     <span class="tz-figure-title">{img.title}{img.date && !img.title.includes(img.date) ? `, ${img.date}` : ''}</span>
     <span class="tz-figure-credit">{img.creator} · <a href={licenseHref(img)}>{img.license}</a> · <a href={img.source_url}>{img.source_name}</a> · <a href={creditHref(img.id)}>Credit</a></span>
-  </figcaption>
+  </figcaption>}
 </figure>

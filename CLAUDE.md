@@ -82,6 +82,8 @@ work: a changed expectation goes in the charter at once, a finished step in the 
   it takes each era's colours. Tab icons and the default share picture come from `npm run brand`.
 - Motion (decision 0027): `public/zone.js`, `src/components/zone/`. It follows the device's setting, and nothing is borrowed from
   the shows. The switch's class is `still` on `<html>`. The site has no sound of its own: Adam removed it on 2026-12-25.
+- Calm pages (decision 0029): the text comes first. Moving or patterned backgrounds only on the home page; a table opens with search,
+  sort and one Filters button; a record page opens with its name, one picture and what it is about. Add nothing above that.
 - Opening animation (decision 0028): `public/intro.js`, on the home page only, one per theme, under three seconds, silent, once a visit,
   ended by any key or touch. `/?intro=1985` replays one.
 - Themes: five only, one per era, all dark, in the header's Theme menu: 1959 series (the default for everyone),

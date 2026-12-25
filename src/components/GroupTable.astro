@@ -29,29 +29,22 @@ const cellText = (r: (typeof t.rows)[number], c: (typeof t.cols)[number]) => {
 };
 const sortLabel = (c: (typeof t.cols)[number], dir: 'asc' | 'desc') => c.sort === 'date' ? `${c.label}: ${dir === 'asc' ? 'earliest first' : 'latest first'}` : c.sort === 'num' ? `${c.label}: ${dir === 'desc' ? 'most first' : 'fewest first'}` : `${c.label}: ${dir === 'asc' ? 'A to Z' : 'Z to A'}`;
 const defSort = `${t.def.key}-${t.def.dir > 0 ? 'asc' : 'desc'}`;
-const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label, narrow: !!c.narrow, sort: c.sort ?? '', filter: !!c.filter, show: c.show !== false, link: !!c.link, first: c.first ?? (c.sort === 'num' ? 'desc' : 'asc') })), total: t.rows.length, page: FIRST, def: t.def, actions: t.actions, chips: t.chips ?? '', fan: t.actions.length > 0 };
+const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label, narrow: !!c.narrow, sort: c.sort ?? '', filter: !!c.filter, show: c.show !== false, link: !!c.link, first: c.first ?? (c.sort === 'num' ? 'desc' : 'asc') })), total: t.rows.length, page: FIRST, def: t.def, actions: t.actions, fan: t.actions.length > 0 };
 ---
 <section class="group-table" aria-labelledby="gt-h" data-pagefind-ignore>
   <h2 id="gt-h">{heading}</h2>
   <slot />
-  <p class="small muted">{n} {t.noun}, one row each, {t.def.key === 't' ? 'A to Z (ignoring a leading The, A or An)' : `by ${t.cols.find((c) => c.key === t.def.key)?.label.toLowerCase()}`}. Search, filter, or sort by a heading with arrows.{t.rows.some((r) => r.r) && ' Each row says why it is here; its page has the sources.'}</p>
-  {t.chips && (
-    <div class="gt-chips" role="group" aria-label={`${t.cols.find((c) => c.key === t.chips)?.label}: show one`}>
-      <button type="button" class="gt-chip" data-chip="" aria-pressed="true">All</button>
-      {t.options[t.chips].map((o) => <button type="button" class="gt-chip" data-chip={o} aria-pressed="false">{o}</button>)}
-      <button type="button" class="gt-chip gt-surprise" data-surprise>Surprise me</button>
-    </div>
-  )}
   <form class="lib-filters gt-filters" id="gt-form" data-no-submit aria-label={`Search and filter ${t.title}`}>
     <label class="lt-q">Search <input data-f="q" type="search" placeholder={`Search ${t.noun}`} /></label>
-    {filters.length > 0 && <button type="button" class="btn gt-toggle" aria-expanded="false" aria-controls="gt-form">Filters</button>}
+    {filters.length > 0 && <button type="button" class="btn gt-toggle" aria-expanded="false" aria-controls="gt-form">Filters<span class="gt-on"></span></button>}
     {filters.map((c) => <label class="gt-f">{c.label} <select data-f={c.key}><option value="">All</option>{t.options[c.key].map((o) => <option value={o}>{o}</option>)}</select></label>)}
     <label>Sort <select data-sort-select>
       <option value="t-asc">{t.first ?? 'Title'}: A to Z</option><option value="t-desc">{t.first ?? 'Title'}: Z to A</option>
       {sorts.flatMap((c) => (c.first === 'desc' || (!c.first && c.sort === 'num') ? ['desc', 'asc'] : ['asc', 'desc']).map((d) => <option value={`${c.key}-${d}`} selected={`${c.key}-${d}` === defSort}>{sortLabel(c, d as 'asc' | 'desc')}</option>))}
       {t.actions.length > 0 && <option value="fan-desc">Fan rating: highest first</option>}
     </select></label>
-    <button type="reset" class="btn gt-reset">Clear</button>
+    <button type="reset" class="btn gt-reset" hidden>Clear</button>
+    {t.chips && <button type="button" class="btn" data-surprise>Surprise me</button>}
     <span class="small muted gt-count" role="status" aria-live="polite">Showing {Math.min(FIRST, t.rows.length).toLocaleString('en-US')} of {n}</span>
   </form>
   <div class="table-wrap">
@@ -115,7 +108,6 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
     const fanCell = (r) => { const x = fan?.[r.k]; return `<td class="n">${x ? `<span class="cell-label">Fan rating: </span>${x > 0 ? '+' : '−'}${Math.abs(x)}` : ''}</td>`; };
     const acts = (r) => cfg.actions.length ? `<div class="gt-act">${cfg.actions.map(([list, label]) => `<button type="button" class="mini" data-track="${list}" data-key="${esc(r.k)}" aria-pressed="false">${esc(label)}</button>`).join('')}</div>` : '';
     const row = (r) => `<tr><td>${r.h ? `<a href="${esc(r.h)}"${r.x ? EXT : ''}>${esc(r.t)}</a>` : esc(r.t)}${r.r ? `<div class="small muted">${esc(r.r)}</div>` : ''}${acts(r)}</td>${shown.map((c) => cell(r, c)).join('')}${fan ? fanCell(r) : ''}</tr>`;
-    const chips = section.querySelectorAll('[data-chip]');
     let hits = [];
     let timer;
     const render = (push = true) => {
@@ -141,7 +133,11 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
       const ss = form.querySelector('[data-sort-select]'), sv = `${sort}-${dir > 0 ? 'asc' : 'desc'}`;
       if ([...ss.options].some((o) => o.value === sv)) ss.value = sv;
       for (const th of head.cells) { const k = th.querySelector('button')?.dataset.sort; if (k && k === sort) th.setAttribute('aria-sort', dir > 0 ? 'ascending' : 'descending'); else th.removeAttribute('aria-sort'); }
-      for (const ch of chips) ch.setAttribute('aria-pressed', String((want[cfg.chips] || '') === ch.dataset.chip));
+      const on = Object.values(want).filter(Boolean).length;
+      const mark = form.querySelector('.gt-on');
+      if (mark) mark.textContent = on ? ` (${on})` : '';
+      // Clear is there once there is something to clear.
+      form.querySelector('.gt-reset').hidden = !(on || q || sort !== cfg.def.key || dir !== cfg.def.dir);
       if (!push) return;
       const u = new URLSearchParams();
       if (q) u.set('q', q);
@@ -156,14 +152,13 @@ const cfg = { src: t.file, cols: t.cols.map((c) => ({ key: c.key, label: c.label
     form.addEventListener('focusin', () => { load(); }, { once: true });
     const tog = form.querySelector('.gt-toggle');
     tog?.addEventListener('click', () => { const on = form.classList.toggle('open'); tog.setAttribute('aria-expanded', String(on)); });
-    if (tog && fcols.some((c) => p.get(c.key) && c.key !== cfg.chips)) { form.classList.add('open'); tog.setAttribute('aria-expanded', 'true'); }
+    if (tog && fcols.some((c) => p.get(c.key))) { form.classList.add('open'); tog.setAttribute('aria-expanded', 'true'); }
     more.addEventListener('click', go(() => { limit += cfg.page; }));
     allBtn.addEventListener('click', go(() => { limit = Infinity; }));
     for (const b of table.tHead.querySelectorAll('button[data-sort]')) b.addEventListener('click', go(() => { const k = b.dataset.sort, c = cfg.cols.find((x) => x.key === k); dir = sort === k ? -dir : (c?.first === 'desc' ? -1 : 1); sort = k; }));
-    for (const ch of chips) ch.addEventListener('click', go(() => { limit = cfg.page; f(cfg.chips).value = ch.dataset.chip; }));
     // The rows the search and filters leave, for a page that offers them as a download (Sources' feed export).
     section.gtHits = () => load().then(() => { render(false); return hits; });
-    // Surprise me: a random row among those the filters and chips leave.
+    // Surprise me: a random row among those the filters leave.
     section.querySelector('[data-surprise]')?.addEventListener('click', () => load().then(() => { render(false); const pool = hits.filter((r) => r.h); const r = pool[Math.floor(Math.random() * pool.length)]; if (r) { if (r.x) window.open(r.h, '_blank', 'noopener'); else location.href = r.h; } }));
     if ([...p.keys()].some((k) => k === 'q' || k === 'sort' || fcols.some((c) => c.key === k))) go()();
   })();
