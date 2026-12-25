@@ -73,7 +73,7 @@ settings only reach new deployments.
    held forum posts, reports and copyright notices, and the **Votes below zero** list, where you keep a record or
    mark it for removal. To apply removals: **Download removals for decisions.json**, then
    `node scripts/apply-vote-removals.mjs <the file>` and merge the change (a Claude thread can do this for you).
-4. Optional: once you're admin, delete the `ADMIN_BOOTSTRAP_TOKEN` secret so the code can't be used again.
+4. Once you're admin, delete the `ADMIN_BOOTSTRAP_TOKEN` secret so the code can't be used again (done December 25, 2026).
    You can make other members moderators from Moderation → Members.
 
 ## Optional later

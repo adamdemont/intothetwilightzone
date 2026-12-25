@@ -28,7 +28,7 @@ Cost of all four: $0. None writes to the live database.
 
 ## Waiting on Adam
 
-- Settings in Cloudflare and GitHub, sent to him with exact clicks once step 1 is live.
+Nothing. He made the four settings in Cloudflare and GitHub on December 25, 2026.
 
 ## Found, for later
 
