@@ -44,7 +44,6 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 
 | # | Task | Blocks |
 |---|---|---|
-| 7 | Four settings, sent with exact clicks on 2026-12-25: a Cloudflare rate limit on `/api/` (50 requests in 10 seconds, per address); Dependabot alerts and security updates; a "Protect main" ruleset with only deletions and force pushes blocked, so the posts job can still save; removing `ADMIN_BOOTSTRAP_TOKEN` | Nothing; they harden what is live |
 | 6 | The other setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | Nothing; do them when convenient |
 | 3 | **On hold: Adam chose "Wait for now" on December 25, 2026; don't ask again until he raises it.** A street-style postal address and a phone for the copyright contact, never his home. Options compared December 25, 2026: a virtual mailbox (a real street address with a box number, about $8 to $10 a month plus a one-time notary fee of up to $25), or a USPS box ($41 to $225 for six months, small size) whose free Street Addressing may still count as a PO box. The [Copyright Office](https://www.copyright.gov/dmca-directory/faq.html) wants a street address for the site operator, allows a PO box only for the agent, grants waivers only for a threat to someone's safety, and charges $6 to change the registration. Phone: a personal Google Voice number is free. | Outreach to the Serling Foundation, which waits with it |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
@@ -59,6 +58,7 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 - The six questions of 2026-12-24
 - Database migrations 0003 to 0008 pasted and confirmed (2026-12-15)
 - Cloudflare Web Analytics turned off (2026-12-24)
+- The four hardening settings (2026-12-25): rate limit on `/api/`, Dependabot alerts and security updates, the "Protect main" ruleset, and the one-time admin code removed (admin access now comes from `ADMIN_EMAILS`, by signing in with that address)
 - The review template, `docs/REVIEW_TEMPLATE.md`, approved; he will write about ten reviews a month himself once the site is fully developed, and wants no drafts kept (2026-12-25)
 - Cloudflare budget alert: an email when usage charges reach $1 (2026-12-24). The new billing period began 2026-12-25 at $0, no rows written
 - The five priority setup checks: Bluehost auto-renew, card and lock (domain paid to 2027-04-13); Cloudflare two-factor and backup codes; GitHub two-factor and recovery codes; Microsoft sign-in methods; secret scanning and push protection, read as on from the repository settings (2026-12-24)
