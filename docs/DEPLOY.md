@@ -11,6 +11,9 @@ GitHub repository. The domain stays registered at Bluehost.
 | `www.intothetwilightzone.com`, `preview.intothetwilightzone.com` | redirect (301) to the bare domain | n/a |
 | `<branch>.intothetwilightzone-preview.pages.dev` | that branch, preview build | blocked |
 
+The build names each style and script file with its fingerprint (`/site.css?v=1a2b3c4d`, integrations/asset-versions.mjs), so a browser
+that keeps files for hours still gets the new ones with the new page.
+
 Everything runs in the one Cloudflare Pages project, `intothetwilightzone-preview` (the name is only a
 label; renaming a Pages project isn't possible without recreating it). That project already holds the fan
 accounts' D1 database, R2 bucket, Turnstile keys and secrets (docs/ACCOUNTS_SETUP.md), so the public site
