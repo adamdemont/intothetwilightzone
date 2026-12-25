@@ -45,13 +45,12 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 | # | Task | Blocks |
 |---|---|---|
 | 6 | The other setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | Nothing; do them when convenient |
-| 3 | **On hold: Adam chose "Wait for now" on December 25, 2026; don't ask again until he raises it.** A street-style postal address and a phone for the copyright contact, never his home. Options compared December 25, 2026: a virtual mailbox (a real street address with a box number, about $8 to $10 a month plus a one-time notary fee of up to $25), or a USPS box ($41 to $225 for six months, small size) whose free Street Addressing may still count as a PO box. The [Copyright Office](https://www.copyright.gov/dmca-directory/faq.html) wants a street address for the site operator, allows a PO box only for the agent, grants waivers only for a threat to someone's safety, and charges $6 to change the registration. Phone: a personal Google Voice number is free. | Outreach to the Serling Foundation, which waits with it |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
 
 ## Finished by Adam (never ask again)
 
 - Domain on Cloudflare, launch, redirects, Always Use HTTPS (2026-11-28)
-- DMCA agent registration (2026-11-25); shared mailboxes admin@, privacy@, help@ (2026-12-10)
+- DMCA agent registration, DMCA-1087440 (2026-11-25, renew by November 2029; $6). Adam decided on 2026-12-25 to spend nothing more on it: no mailbox and no change to the listing, and his address and phone stay off the site, so the copyright page gives dmca@ and the form. Don't raise it again; shared mailboxes admin@, privacy@, help@ (2026-12-10)
 - Google, Microsoft and email sign-in; DMARC record; sitemap sent to Google and Bing (2026-11-28)
 - Ko-fi page (confirmed 2026-12-01)
 - Reviews of the December 2 and December 10 workbooks; the presets of the December 4 and December 11 ones (2026-12-24)
@@ -59,6 +58,7 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 - Database migrations 0003 to 0008 pasted and confirmed (2026-12-15)
 - Cloudflare Web Analytics turned off (2026-12-24)
 - The four hardening settings (2026-12-25): rate limit on `/api/`, Dependabot alerts and security updates, the "Protect main" ruleset, and the one-time admin code removed (admin access now comes from `ADMIN_EMAILS`, by signing in with that address)
+- The old admin account @AdamdeMont deleted by Adam in the database console (2026-12-25); @IntoTheTwilightZone is the site's admin
 - The review template, `docs/REVIEW_TEMPLATE.md`, approved; he will write about ten reviews a month himself once the site is fully developed, and wants no drafts kept (2026-12-25)
 - Cloudflare budget alert: an email when usage charges reach $1 (2026-12-24). The new billing period began 2026-12-25 at $0, no rows written
 - The five priority setup checks: Bluehost auto-renew, card and lock (domain paid to 2027-04-13); Cloudflare two-factor and backup codes; GitHub two-factor and recovery codes; Microsoft sign-in methods; secret scanning and push protection, read as on from the repository settings (2026-12-24)
