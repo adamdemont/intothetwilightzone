@@ -75,7 +75,8 @@
   }
 
   // Thumbs up / thumbs down (docs/plans/fan-votes.md). Counts are public; voting needs an account so each
-  // fan counts once. The group stays hidden until the counts arrive, so it never shows where accounts are off.
+  // fan counts once. In a record's actions bar the thumbs show at once, waiting (disabled, no number) until the counts
+  // arrive, so there is no hole in the bar and nothing moves; beside a single link they stay hidden until then.
   // Icons: Feather (MIT license, feathericons.com).
   var KEY_RE = /^[a-z0-9][a-z0-9-]*(\/[a-z0-9][a-z0-9._-]*)+$/;
   var THUMB_UP = '<svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>';
@@ -86,7 +87,8 @@
       '<span class="vote-msg" aria-live="polite"></span>';
   }
   function voteGroup(key) {
-    return '<div class="vote" role="group" aria-label="Fan votes" data-vote-key="' + esc(key) + '" hidden>' + voteButtons('') + '</div>';
+    return '<div class="vote" role="group" aria-label="Fan votes" data-vote-key="' + esc(key) + '">' +
+      voteButtons('').replace(/<button /g, '<button disabled ').replace(/>0</g, '>–<').replace('data-vote="1"', 'data-vote="1" aria-label="Thumbs up, count loading"').replace('data-vote="-1"', 'data-vote="-1" aria-label="Thumbs down, count loading"') + '</div>';
   }
   // Single links (homages, references, adaptations): <span class="link-vote" data-vote-key="connections/..."> from
   // src/components/fan/LinkVote.astro. Smaller buttons, same behavior.
@@ -107,9 +109,21 @@
       b[0].querySelector('.vote-n').textContent = String(b[1]);
       b[0].setAttribute('aria-label', b[3] + what + ', ' + b[1] + (b[1] === 1 ? ' vote' : ' votes'));
       b[0].setAttribute('title', b[3] + what);
+      b[0].disabled = false;
       b[0].setAttribute('aria-pressed', v.mine === b[2] ? 'true' : 'false');
     });
     group.hidden = false;
+  }
+  // The counts did not come (votes switched off, or no connection): say so on the waiting thumbs.
+  function noVotes(keys) {
+    keys.forEach(function (k) {
+      groupsFor(k).forEach(function (g) {
+        g.querySelectorAll('.vote-btn[disabled]').forEach(function (b) {
+          var what = (b.getAttribute('data-vote') === '1' ? 'Thumbs up' : 'Thumbs down') + ', not available right now';
+          b.setAttribute('aria-label', what); b.setAttribute('title', what);
+        });
+      });
+    });
   }
   function groupsFor(key) {
     return Array.prototype.filter.call(document.querySelectorAll('.vote[data-vote-key]'), function (g) { return g.getAttribute('data-vote-key') === key; });
@@ -128,10 +142,10 @@
     fetch('/api/votes?items=' + keys.map(encodeURIComponent).join(',') + (handle ? '&me=1' : ''), { credentials: 'same-origin', cache: handle ? 'no-store' : 'default' })
       .then(function (r) { if (r.status === 503) votesOff = true; return r.ok ? r.json() : null; })
       .then(function (d) {
-        if (!d || !d.votes) return; // accounts not switched on here: leave the buttons hidden
+        if (!d || !d.votes) return noVotes(keys);
         keys.forEach(function (k) { var v = d.votes[k]; if (v) groupsFor(k).forEach(function (g) { paintVote(g, v); }); });
       })
-      .catch(function () { keys.forEach(function (k) { delete loaded[k]; }); });
+      .catch(function () { noVotes(keys); keys.forEach(function (k) { delete loaded[k]; }); });
   }
   function loadVotes(again) {
     setUpLinkVotes();

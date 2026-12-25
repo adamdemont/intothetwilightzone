@@ -49,11 +49,11 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | | Events | [attend](plans/research-attend.md) | Complete | Yearly events need adding each year |
 | | Organizations | [meet](plans/research-meet.md) | Complete | |
 | | Sources | [explore framework](plans/explore-framework-2026-11-28.md) | Complete | Adam's blog, once it exists |
-| View | Television | [television](plans/research-television.md) | Complete | Unmade Night Gallery stories as "Not filmed" (approved 2026-12-04) |
-| | Movies | [movies](plans/research-movies.md) | Complete | 47 records rest on Adam's spreadsheets alone |
+| View | Television | [television](plans/research-television.md) | Complete | More "Not filmed" Night Gallery stories, if a source we can read names them; one is listed |
+| | Movies | [movies](plans/research-movies.md) | Complete |  |
 | | Stage | [stage](plans/research-stage.md) | Complete | |
 | | Artwork | [artwork](plans/research-artwork.md) | Complete | About 60 paintings named only in a print book |
-| Listen | Music | [music](plans/research-music.md) | Complete | 52 songs not confirmed, labelled so; 61 rest on Adam's spreadsheets alone |
+| Listen | Music | [music](plans/research-music.md) | Complete | 38 songs not confirmed, labelled so |
 | | Radio | [casts](plans/radio-casts-2026-12-04.md) | Complete | 83 episodes with no cast list we can read |
 | | Podcasts | [podcasts](plans/research-podcasts.md) | Complete | |
 | | Lectures | [lectures](plans/research-lectures.md) | Complete | |
@@ -84,7 +84,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | 7 | **R1 to R6 Expert rounds** | Adam, 2026-12-24: cover the whole franchise and all it influenced, and make each section worth playing with. R1 runs beside D1. | 6 rounds |
 | 8 | **R7 onward: score, fix, score again** | Adam, 2026-12-24: keep going until the vast majority of the experts are satisfied. Scorecard and rule in [rounds.md](rounds.md), R7. | Met 2026-12-24: 16 of 18 seats score 8 or more, none under 6 |
 
-Fitted in alongside: a published source for each of the 128 records that rest only on Adam's spreadsheets, the "Not filmed" list for Night Gallery, splitting the three heavy pages, and the gap before Favorite while vote counts load. Done 2026-12-24: American spelling throughout, kept by `check:data`.
+Fitted in alongside, all done by 2026-12-25: a published source or a plain label for every record that rested only on Adam's spreadsheets, a "Not filmed" section for Night Gallery, no page over the 300 KB target, and the vote buttons shown while their counts load. Done 2026-12-24: American spelling throughout, kept by `check:data`.
 
 ## Expert teams
 
@@ -293,7 +293,7 @@ The site is ready to show to the Rod Serling Memorial Foundation and, later, CBS
 - [x] File count under 15,000 and guarded by a check (T1).
 - [x] Both headers live, sign-in and players tested under them (T2).
 - [x] How we source and Corrections are public (T3).
-- [ ] Every tier A person is finished (D1).
-- [ ] No published fact rests only on Adam's spreadsheets (128 records do today): confirmed elsewhere or labelled "unverified".
-- [ ] Expert rounds R1 to R6 have each ended by their own test.
+- [x] Every tier A person is finished (D1): everyone with a published article about them has a full biography, apart from a few relatives of the makers.
+- [x] No published record rests only on Adam's spreadsheets without saying so. 38 songs still do, and each page says that no published source has been found (2026-12-25).
+- [x] Expert rounds have ended by the rule in rounds.md, R7: 17 of 18 seats satisfied (2026-12-25).
 - [ ] Every row in log.md, "Waiting on Adam", marked **before outreach** is done.

@@ -1,19 +1,16 @@
 ---
 // A sortable, filterable table of Media Library items (one type per page). ?in=<category or category/sub>,
-// ?rights= and ?q= preset the filters; #<item id> highlights one item. Every row is in the page (so search, filters,
-// sorting and the site search see them all), but only the first 100 that match are shown, with Show more and Show all
-// buttons: laying out a thousand rows at once made long tables slow to open on phones.
+// ?rights= and ?q= preset the filters; #<item id> highlights one item. Only the first 100 rows that match are shown, with
+// Show more and Show all buttons: laying out a thousand rows at once made long tables slow to open on phones. A table of
+// more than 400 (the pictures) keeps its other rows in `rowsUrl`, read as soon as the page is open.
 import { catalog, type LibItem } from '../lib/catalog';
-import { sortKey } from '../lib/taxonomy.mjs';
-interface Props { items: LibItem[] }
-const { items } = Astro.props;
+import { mediaRow, RIGHTS, rightsOf, PAGE_ROWS, SPLIT_FROM } from '../lib/media-rows';
+interface Props { items: LibItem[]; rowsUrl?: string }
+const { items, rowsUrl } = Astro.props;
+const split = !!rowsUrl && items.length > SPLIT_FROM;
 const cats = [...(await catalog()).values()];
-const RIGHTS: Record<string, string> = { 'public-domain': 'Public domain', cc: 'Creative Commons', licensed: 'Rights holder', 'link-only': 'Link only', unknown: 'Unknown', summary: 'Summary, source linked', site: 'Kept on this site' };
-const rightsOf = (m: { external: boolean; rights?: string; recordKey?: string }) => (m.external ? m.rights ?? 'link-only' : m.recordKey ? 'summary' : 'site');
-const human = (s?: string) => s?.replace(/-/g, ' ');
 const usedCats = new Set(items.flatMap((i) => i.cats.map((c) => c.slug)));
 const usedRights = new Set(items.map(rightsOf));
-const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
 ---
 <form class="lib-filters" data-pagefind-ignore data-no-submit>
   <label>Appears in <select id="f-in"><option value="">Anywhere</option>{cats.map((c) => usedCats.has(c.slug) && <><option value={c.slug}>{c.title}</option>{c.subs.filter((s) => usedCats.has(`${c.slug}/${s.slug}`)).map((s) => <option value={`${c.slug}/${s.slug}`}>&nbsp;&nbsp;{c.title}: {s.title}</option>)}</>)}</select></label>
@@ -23,24 +20,11 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
 </form>
 <script is:inline>document.documentElement.classList.add('lib-paging');</script>
 <div class="table-wrap">
-  <table class="lib" id="lib">
+  <table class="lib" id="lib" data-total={items.length} data-rows={split ? rowsUrl : undefined}>
     <thead><tr>
       <th data-sort="title"><button type="button">Title</button></th><th data-sort="credit"><button type="button">Credit and source</button></th><th data-sort="date"><button type="button">Date</button></th><th>Rights</th><th data-sort="on"><button type="button">Appears on</button></th>
     </tr></thead>
-    <tbody>
-      {items.map((m) => (
-        <tr id={m.id} data-in={m.cats.map((c) => c.slug).join(' ')} data-rights={rightsOf(m)} data-title={sortKey(m.title)} data-date={m.date ?? ''} data-on={m.on.length}>
-          <td><a href={m.href} rel={m.external ? 'noopener' : undefined}>{m.title}</a>{m.subtype && <span class="tag">{human(m.subtype)}</span>}{m.note && <div class="small muted">{m.note.length > 140 ? m.note.slice(0, 137) + '…' : m.note}</div>}</td>
-          <td class="small">{m.creator}{m.creator && m.host && <br />}{m.host && <span class="muted">{m.host}</span>}</td>
-          <td class="small nowrap">{m.date}</td>
-          <td><span class={`tag nowrap rights-${rightsOf(m)}`}>{RIGHTS[rightsOf(m)]}</span></td>
-          <td class="small">
-            {m.on.length ? m.on.map((o, i) => <>{i > 0 && ' · '}{o.href ? <a href={o.href}>{o.title}</a> : o.title}</>) : <span class="muted">Not yet attached to a page</span>}
-            {subCats(m).length > 0 && <div class="muted">In: {subCats(m).slice(0, 3).map((c, i) => <>{i > 0 && ' · '}<a href={c.href}>{c.title}</a></>)}{subCats(m).length > 3 && ' …'}</div>}
-          </td>
-        </tr>
-      ))}
-    </tbody>
+    <tbody set:html={(split ? items.slice(0, PAGE_ROWS) : items).map((m) => mediaRow(m, !split)).join('')} />
   </table>
 </div>
 <p class="gt-more lib-more">
@@ -50,9 +34,13 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
 <script is:inline>
   (() => {
     const $ = (id) => document.getElementById(id);
-    const rows = [...document.querySelectorAll('#lib tbody tr')];
-    for (const r of rows) { r.dataset.text = r.textContent.toLowerCase(); r.dataset.credit = r.cells[1].textContent.trim().toLowerCase(); }
-    const tbody = document.querySelector('#lib tbody');
+    const table = $('lib'), tbody = table.tBodies[0];
+    let rows = [], waiting = !!table.dataset.rows;
+    const read = () => {
+      rows = [...tbody.rows];
+      for (const r of rows) if (r.dataset.text === undefined) { r.dataset.text = r.textContent.toLowerCase(); r.dataset.credit = r.cells[1].textContent.trim().toLowerCase(); }
+    };
+    read();
     const p = new URLSearchParams(location.search);
     $('f-in').value = p.get('in') || '';
     if ($('f-rights')) $('f-rights').value = p.get('rights') || '';
@@ -63,6 +51,7 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
       const keep = new Set(hits.slice(0, limit));
       for (const row of rows) row.hidden = !keep.has(row);
       const n = Math.min(limit, hits.length);
+      if (waiting) { $('f-count').textContent = `${n} of ${table.dataset.total} shown, loading the rest`; return; }
       $('f-count').textContent = hits.length === rows.length
         ? (n < rows.length ? `${n} of ${rows.length} shown` : `All ${rows.length} shown`)
         : `${hits.length} of ${rows.length} match${n < hits.length ? `, first ${n} shown` : ''}`;
@@ -70,11 +59,11 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
       $('lib-more').textContent = `Show ${Math.min(PAGE, hits.length - n)} more`;
       $('lib-all').textContent = `Show all ${hits.length}`;
     };
-    const apply = () => {
+    const apply = (keepLimit) => {
       const inn = $('f-in').value, r = $('f-rights')?.value || '', q = $('f-q').value.trim().toLowerCase();
       // Rows in their current (sorted) order.
       hits = [...tbody.rows].filter((row) => (!inn || row.dataset.in.split(' ').includes(inn)) && (!r || row.dataset.rights === r) && (!q || row.dataset.text.includes(q)));
-      limit = PAGE;
+      limit = keepLimit ? limit : PAGE;
       show();
       const u = new URLSearchParams();
       if (inn) u.set('in', inn); if (r) u.set('rights', r); if (q) u.set('q', q);
@@ -82,11 +71,15 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
     };
     $('lib-more').addEventListener('click', () => { const first = hits[limit]; limit += PAGE; show(); first?.querySelector('a')?.focus(); });
     $('lib-all').addEventListener('click', () => { const first = hits[limit]; limit = hits.length; show(); first?.querySelector('a')?.focus(); });
-    for (const id of ['f-in', 'f-rights']) $(id)?.addEventListener('change', apply);
-    $('f-q').addEventListener('input', apply);
+    for (const id of ['f-in', 'f-rights']) $(id)?.addEventListener('change', () => apply());
+    $('f-q').addEventListener('input', () => apply());
     let dir = 1, last = '';
     for (const th of document.querySelectorAll('#lib th[data-sort]')) th.querySelector('button').addEventListener('click', () => {
       const k = th.dataset.sort; dir = last === k ? -dir : 1; last = k;
+      sortRows();
+    });
+    const sortRows = () => {
+      const k = last, th = document.querySelector(`#lib th[data-sort="${k}"]`);
       const val = (r) => k === 'on' ? String(r.dataset.on).padStart(4, '0') : r.dataset[k] || '~';
       rows.sort((a, b) => val(a).localeCompare(val(b)) * dir).forEach((r) => tbody.appendChild(r));
       document.querySelectorAll('#lib th').forEach((x) => x.removeAttribute('aria-sort'));
@@ -94,9 +87,18 @@ const subCats = (m: LibItem) => m.cats.filter((c) => c.slug.includes('/'));
       const kept = new Set(hits);
       hits = [...tbody.rows].filter((row) => kept.has(row));
       show();
-    });
+    };
     apply();
     document.documentElement.classList.remove('lib-paging');
-    if (location.hash) { const r = document.getElementById(location.hash.slice(1)); if (r) { if (!hits.includes(r)) hits = [...hits, r]; limit = Math.max(limit, hits.indexOf(r) + 1); show(); r.classList.add('hit'); r.scrollIntoView({ block: 'center' }); } }
+    const toHash = () => { if (!location.hash) return false; const r = document.getElementById(location.hash.slice(1)); if (r) { if (!hits.includes(r)) hits = [...hits, r]; limit = Math.max(limit, hits.indexOf(r) + 1); show(); r.classList.add('hit'); r.scrollIntoView({ block: 'center' }); } return !!r; };
+    const found = toHash();
+    if (waiting) fetch(table.dataset.rows).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((html) => {
+      tbody.insertAdjacentHTML('beforeend', html);
+      waiting = false;
+      read();
+      apply(true);
+      if (last) sortRows();
+      if (!found) toHash();
+    }).catch(() => { $('f-count').textContent = `${rows.length} of ${table.dataset.total} shown. The rest did not load; reload the page to try again.`; });
   })();
 </script>

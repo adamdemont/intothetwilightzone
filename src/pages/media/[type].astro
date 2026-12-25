@@ -18,7 +18,7 @@ const others = MEDIA_TYPES.filter((x) => x.key !== t.key && all.some((i) => i.ty
   <p class="breadcrumb" data-pagefind-ignore><a href="/media/">Media Library</a></p>
   <h1>{t.label}</h1>
   <p class="lead">{items.length.toLocaleString('en-US')} {items.length === 1 ? 'item' : 'items'}: {t.what.charAt(0).toLowerCase() + t.what.slice(1)}. Sort by any column, or filter by where they appear and by rights.</p>
-  <MediaTable items={items} />
+  <MediaTable items={items} rowsUrl={`/media/${t.slug}-rows.json`} />
   <nav class="subnav siblings" aria-label="More in the Media Library" data-pagefind-ignore>
     <h2>More in the Media Library</h2>
     <ul>{others.map((x) => <li><a href={`/media/${x.slug}/`}>{x.label}</a> <span class="count-pill">{all.filter((i) => i.type === x.key).length}</span></li>)}</ul>

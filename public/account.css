@@ -89,6 +89,7 @@ details > summary { cursor: pointer; }
 .vote-btn[aria-pressed="true"] svg { fill: currentColor; fill-opacity: 0.25; }
 .vote-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .vote-btn[disabled] { cursor: progress; opacity: 0.7; }
+.vote-btn[disabled][title] { cursor: not-allowed; }
 .vote-msg { font-size: var(--step--1); color: var(--muted); }
 .vote-msg:empty { display: none; }
 .vote-sm { gap: 4px; vertical-align: middle; margin-left: 2px; }
