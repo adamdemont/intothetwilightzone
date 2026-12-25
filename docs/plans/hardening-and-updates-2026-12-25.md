@@ -12,6 +12,8 @@ income (half to go to the Rod Serling Memorial Foundation). He chose **"Stay non
 | 3 | A faster check for text-only changes, and one command that makes a record with its review decision | A text-only pull request finishes in under half today's 8 to 10 minutes and still runs the data, build and site checks |
 | 4 | Accepted fan suggestions become work | An accepted suggestion reaches the editing queue without retyping |
 
+Steps 1 (pull request 267) and 2 to 4 (pull request 269) are done, except that the first post waits for Adam.
+
 Cost of all four: $0. None writes to the live database.
 
 ## Decided here (Adam reviews later)
