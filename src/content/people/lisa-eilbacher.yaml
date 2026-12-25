@@ -3,22 +3,45 @@ born: '1956-05-05'
 born_place: "Dhahran, Saudi Arabia"
 roles:
 - actor
-bio: >-
-  Lisa Eilbacher appeared in "Nightsong," a 1986 revival segment about a disc jockey visited by a long-lost love.
-  She played Debra Winger's friend Casey Seeger in An Officer and a Gentleman and the art dealer Jenny Summers in
-  Beverly Hills Cop.
 relevance: core
 ids:
   wikidata: Q261797
   imdb: nm0002060
+bio: >-
+  Lisa Eilbacher was Andrea Fields, a late-night disc jockey whose lost love walks back into her life after
+  five years, in "Nightsong" (1986). Born in Dhahran, Saudi Arabia, she went to school in Beverly Hills and
+  began acting as a child, with a part on My Three Sons in 1969, though she never formally studied it. She
+  was Casey Seeger in An Officer and a Gentleman (1982). An amateur bodybuilder, she said the hardest part
+  of that role was pretending to be out of shape. She was the art dealer Jenny Summers in Beverly Hills Cop
+  (1984). On television she was in the miniseries The Winds of War (1983), as Madeline Henry, and the series
+  Midnight Caller (1990 to 1991).
+timeline:
+- date: "1956-05-05"
+  text: "Born in Dhahran, Saudi Arabia"
+- date: "1969"
+  text: "My Three Sons"
+- date: "1977"
+  text: "The Hardy Boys/Nancy Drew Mysteries, as Callie Shaw"
+- date: "1982"
+  text: "An Officer and a Gentleman, as Casey Seeger"
+- date: "1983"
+  text: "The Winds of War"
+- date: "1984"
+  text: "Beverly Hills Cop, as Jenny Summers"
+- date: "1986-10-11"
+  text: "The Twilight Zone, \"Nightsong\""
+- date: "1990"
+  text: "Midnight Caller, as Nicky Molloy"
 sources:
 - title: Lisa Eilbacher - Wikipedia
   url: https://en.wikipedia.org/wiki/Lisa_Eilbacher
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Lisa Eilbacher"
   url: https://www.wikidata.org/wiki/Q261797
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

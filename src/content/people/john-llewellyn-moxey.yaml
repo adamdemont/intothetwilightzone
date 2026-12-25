@@ -5,17 +5,40 @@ born: '1925-02-26'
 died: '2019-04-29'
 born_place: "Argentina"
 died_place: "University Place, Washington"
-bio: >-
-  John Llewellyn Moxey directed The Night Stalker (1972), the record-setting ABC television film written by Richard
-  Matheson that introduced reporter Carl Kolchak. Born in Argentina and trained in British film, he directed the
-  horror film City of the Dead (1960) and then dozens of American television films and series episodes.
 relevance: related
 ids:
   wikidata: Q267455
   imdb: nm0610303
+bio: >-
+  John Llewellyn Moxey directed The Night Stalker (1972), the television film written by Richard Matheson
+  that introduced the reporter Carl Kolchak, and set a ratings record in its day. Born in Argentina, he went
+  to school in England and to the military college at Sandhurst, and served with the British Army in the
+  Second World War. He began as an editor, then directed episodes of London Playhouse and The Adventures of
+  Tugboat Annie. His first feature film was The City of the Dead (1960), also known as Horror Hotel. In the
+  United States he directed one television film after another, among them A Taste of Evil (1971), Home for
+  the Holidays (1972) and Where Have All the People Gone? (1974). His series work includes Mission:
+  Impossible, Magnum, P.I., Murder, She Wrote and the pilot of Charlie's Angels.
+timeline:
+- date: "1925-02-26"
+  text: "Born in Argentina"
+- date: "1960"
+  text: "The City of the Dead, his first feature film"
+- date: "1966"
+  text: "Circus of Fear"
+- date: "1971"
+  text: "A Taste of Evil"
+- date: "1972"
+  text: "The Night Stalker"
+- date: "1973"
+  text: "Genesis II"
+- date: "1974"
+  text: "Where Have All the People Gone?"
+- date: "2019-04-29"
+  text: "Dies in University Place, Washington, aged 94"
 sources:
 - title: John Llewellyn Moxey - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Llewellyn_Moxey
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Night Stalker (1972 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Night_Stalker_(1972_film)
 - title: "Wikidata: John Llewellyn Moxey"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

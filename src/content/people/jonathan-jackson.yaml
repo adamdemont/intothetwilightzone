@@ -4,17 +4,41 @@ roles:
 - musician
 born: '1982-05-11'
 born_place: "Orlando, Florida"
-bio: >-
-  Jonathan Jackson starred in "Sunrise" (2003), an episode of the UPN Twilight Zone revival. He won five Daytime
-  Emmy Awards as Lucky Spencer on General Hospital, played the musician Avery Barkley on Nashville, and fronts the
-  rock band Enation.
 relevance: core
 ids:
   wikidata: Q525716
   imdb: nm0005044
+bio: >-
+  Jonathan Jackson was Marty, one of five college friends who must choose which of them to sacrifice to
+  bring back the sun, in "Sunrise" (2003). Born in Orlando, Florida, he was about 11 when he won the part of
+  Lucky Spencer in the daytime serial General Hospital. It has brought him six Daytime Emmy Awards, the
+  first in 1995 and the latest in 2025. His films include The Deep End of the Ocean (1999), with Michelle
+  Pfeiffer, Tuck Everlasting (2002), as Jesse Tuck, and Riding the Bullet (2004). He was Kyle Reese in
+  Terminator: The Sarah Connor Chronicles, and the musician Avery Barkley in 121 episodes of Nashville. He
+  is a musician off screen as well, the singer and guitarist of the band Enation.
+timeline:
+- date: "1982-05-11"
+  text: "Born in Orlando, Florida"
+- date: "1993"
+  text: "General Hospital, as Lucky Spencer"
+- date: "1994"
+  text: "Camp Nowhere, his first film"
+- date: "1995"
+  text: "Wins his first Daytime Emmy Award"
+- date: "1999"
+  text: "The Deep End of the Ocean"
+- date: "2002"
+  text: "Tuck Everlasting, as Jesse Tuck"
+- date: "2003-05-21"
+  text: "The Twilight Zone, \"Sunrise\""
+- date: "2012"
+  text: "Nashville, as Avery Barkley"
+- date: "2025"
+  text: "Wins his sixth Daytime Emmy Award"
 sources:
 - title: Jonathan Jackson (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jonathan_Jackson_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Jonathan Jackson (actor)"
@@ -22,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/composers

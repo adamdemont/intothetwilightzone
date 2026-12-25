@@ -5,23 +5,48 @@ born: '1919-11-03'
 died: '1994-08-02'
 born_place: "The Bronx, New York"
 died_place: "Sechelt, Canada"
-bio: >-
-  Bert Freed appeared in "Hunt the Man Down," an episode of Rod Serling's western The Loner (1965-66). A stocky
-  character actor, he appeared in Paths of Glory and Detective Story, starred as Rufe Ryker in the 1966 television
-  series Shane, and made many guest appearances on 1960s television.
 relevance: related
 ids:
   wikidata: Q2800403
   imdb: nm0293099
+bio: >-
+  Bert Freed was a guest star in "Hunt the Man Down" (1965), an episode of Rod Serling's western The Loner.
+  He holds a small place in television history: in 1960 he played Lieutenant Columbo in a live mystery play,
+  seven years before Peter Falk took the part. Born in the Bronx, New York, he began acting at Pennsylvania
+  State University and reached Broadway in 1942. After Army service in Europe he went into films, playing a
+  racist club owner in No Way Out (1950), Sergeant Boulanger in Paths of Glory (1957), the hangman in Hang
+  'Em High (1968) and Mr. Posner in Billy Jack (1971). On television he was Rufe Ryker in Shane (1966). He
+  retired in 1986.
+timeline:
+- date: "1919-11-03"
+  text: "Born in the Bronx, New York"
+- date: "1942"
+  text: "Makes his Broadway debut"
+- date: "1957"
+  text: "Paths of Glory, as Sergeant Boulanger"
+- date: "1960"
+  text: "The Chevy Mystery Show, as Lieutenant Columbo"
+- date: "1965-12-11"
+  text: "The Loner, \"Hunt the Man Down\""
+- date: "1966"
+  text: "Shane, as Rufe Ryker"
+- date: "1971"
+  text: "Billy Jack"
+- date: "1979"
+  text: "Norma Rae"
+- date: "1994-08-02"
+  text: "Dies in Sechelt, British Columbia, aged 74"
 sources:
 - title: Bert Freed - Wikipedia
   url: https://en.wikipedia.org/wiki/Bert_Freed
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Bert Freed"
   url: https://www.wikidata.org/wiki/Q2800403
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-loner
 categories:

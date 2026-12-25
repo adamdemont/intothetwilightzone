@@ -6,18 +6,39 @@ born: '1926-03-19'
 died: '2016-04-03'
 born_place: "Chicago, Illinois"
 died_place: "Los Angeles, California"
-bio: >-
-  Bill Henderson appeared in "Night of the Meek" (1985), the revival's remake of Rod Serling's Christmas episode,
-  with Richard Mulligan in Art Carney's old role as the department-store Santa. A jazz singer who recorded with
-  Horace Silver ("Senor Blues"), Henderson moved into acting and appeared in films such as Clue, City Slickers and
-  White Men Can't Jump.
 relevance: core
 ids:
   wikidata: Q862184
   imdb: nm0376347
+bio: >-
+  Bill Henderson was the older police officer in the 1985 version of "Night of the Meek," the story of the
+  drunken department-store Santa who finds a sack that can give anyone what they wish for. He was a jazz
+  singer before he was an actor. Born in Chicago, Illinois, he began singing professionally there in 1952,
+  with Ramsey Lewis, and moved to New York in 1958. His version of Horace Silver's "Señor Blues" was a
+  jukebox hit and one of the best-selling singles on the Blue Note label. He made an album with the Oscar
+  Peterson Trio in 1963, and sang with Count Basie. His films include Trouble Man (1972), City Slickers
+  (1991), White Men Can't Jump (1992) and Lethal Weapon 4 (1998).
+timeline:
+- date: "1926-03-19"
+  text: "Born in Chicago, Illinois"
+- date: "1952"
+  text: "Begins singing professionally in Chicago"
+- date: "1959"
+  text: "Bill Henderson Sings, an album"
+- date: "1963"
+  text: "Bill Henderson with the Oscar Peterson Trio"
+- date: "1972"
+  text: "Trouble Man"
+- date: "1985-12-20"
+  text: "The Twilight Zone, \"Night of the Meek\""
+- date: "1991"
+  text: "City Slickers"
+- date: "2016-04-03"
+  text: "Dies in Los Angeles, California, aged 90"
 sources:
 - title: Bill Henderson (performer) - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Henderson_(performer)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Bill Henderson (performer)"
@@ -25,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

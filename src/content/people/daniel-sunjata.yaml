@@ -3,22 +3,45 @@ born: '1971-12-30'
 born_place: "Evanston, Illinois"
 roles:
 - actor
-bio: >-
-  Daniel Sunjata appeared in "The Who of You," a 2019 episode of the Jordan Peele revival starring Billy Porter
-  as a body-hopping bank robber. He is known for playing firefighter Franco Rivera on Rescue Me and FBI agent Paul
-  Briggs on Graceland. On Broadway he earned a Tony nomination for Take Me Out.
 relevance: core
 ids:
   wikidata: Q648565
   imdb: nm0839326
+bio: >-
+  Daniel Sunjata was Detective Reece, on the trail of a thief who can jump from body to body, in "The Who of
+  You" (2020). Born in Evanston, Illinois, he studied at the University of Louisiana at Lafayette and took a
+  master's degree in acting at New York University. In 2003 he was on Broadway in Take Me Out, as Darren
+  Lemming. He won a Theatre World Award and was nominated for a Tony. From 2004 to 2011 he was the
+  firefighter Franco Rivera in Rescue Me. He has also been Langston Hughes in Brother to Brother (2004),
+  Reggie Jackson in The Bronx Is Burning (2007), the agent Paul Briggs in Graceland (2013 to 2015) and,
+  since 2024, Detective Adam Karadec in High Potential.
+timeline:
+- date: "1971-12-30"
+  text: "Born in Evanston, Illinois"
+- date: "2003"
+  text: "Take Me Out on Broadway, for which he is nominated for a Tony Award"
+- date: "2004"
+  text: "Rescue Me, as Franco Rivera"
+- date: "2006"
+  text: "The Devil Wears Prada, as James Holt"
+- date: "2007"
+  text: "The Bronx Is Burning, as Reggie Jackson"
+- date: "2013"
+  text: "Graceland, as Paul Briggs"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"The Who of You\""
+- date: "2024"
+  text: "High Potential, as Adam Karadec"
 sources:
 - title: Daniel Sunjata - Wikipedia
   url: https://en.wikipedia.org/wiki/Daniel_Sunjata
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Daniel Sunjata"
   url: https://www.wikidata.org/wiki/Q648565
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

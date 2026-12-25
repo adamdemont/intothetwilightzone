@@ -5,17 +5,41 @@ born: '1918-03-14'
 died: '2002-10-13'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Hollywood, California"
-bio: >-
-  Dennis Patrick appeared in "The Girl I Married" (1987), a late 1985 revival segment about a couple who each long
-  for the person the other used to be. He played Jason McGuire and Paul Stoddard on Dark Shadows, Vaughn Leland
-  on Dallas, and the father in the film Joe (1970).
 relevance: core
 ids:
   wikidata: Q1189412
   imdb: nm0665838
+bio: >-
+  Dennis Patrick was Marvin Weingrod in "The Girl I Married" (1987), the story of a couple who each miss the
+  idealist the other used to be. Born in Philadelphia, Pennsylvania, he made naval training films in the
+  Navy during the Second World War, and began acting on screen in 1949. He won a Theatre World Award for The
+  Wayward Saint, and played Marat in Marat/Sade on Broadway. Television was his main work. In the
+  supernatural serial Dark Shadows he played two parts, Jason McGuire and Paul Stoddard, and he was Vaughn
+  Leland on Dallas. He was also Keema, "The Golden Man," in an episode of Lost in Space (1966). His films
+  include The Time Travelers (1964) and Joe (1970).
+timeline:
+- date: "1918-03-14"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1949"
+  text: "C-Man, his first screen credit"
+- date: "1964"
+  text: "The Time Travelers"
+- date: "1967"
+  text: "Dark Shadows, as Jason McGuire"
+- date: "1970"
+  text: "Joe"
+- date: "1979"
+  text: "Dallas, as Vaughn Leland"
+- date: "1987-07-17"
+  text: "The Twilight Zone, \"The Girl I Married\""
+- date: "1994"
+  text: "The Air Up There, his last film"
+- date: "2002-10-13"
+  text: "Dies in Hollywood, California, aged 84"
 sources:
 - title: Dennis Patrick - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Patrick
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Dennis Patrick"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

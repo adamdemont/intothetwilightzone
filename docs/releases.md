@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Faces from The Loner, and one page per person
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 36 more people. Among them are guest stars and directors of Rod Serling's western The Loner, such as Nancy Gates, Tom Tully, Bert Freed and Larry Peerce; William F. Wu, J. Neil Schulman, Michael Reaves and Christy Marx, who wrote for the 1980s revival or saw their stories filmed by it; Rudy Larriva, who directed the animation of the show's first opening titles; and familiar faces such as Joe Santos, Dennis Haskins, Kenneth Welsh and Jonathan Jackson.
+- Find Martin E. Brooks, Peter Mark Richman and Robert L. Collins on one page each. Each had a second page under a shorter name; the old addresses lead to the right page.
+- See ten more mistakes put right on the Corrections page: eight facts and credits, and two source links.
+
+Known not to work yet:
+- 448 of the 1872 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — Familiar faces from all the revivals
 
 Visitors can now:

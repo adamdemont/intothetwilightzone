@@ -2,16 +2,37 @@ name: Cedric Smith
 born: '1943'
 roles:
 - actor
-bio: >-
-  Cedric Smith appeared in "The Curious Case of Edgar Witherspoon" (1988), a third-season episode of the 1985 revival.
-  The Canadian actor is known as Alec King on Road to Avonlea and as the voice of Professor X on X-Men: The Animated
-  Series.
+born_place: "Bournemouth, United Kingdom"
 relevance: core
+bio: >-
+  Cedric Smith was Dr. Jeremy Sinclair, the psychiatrist who visits an old man who says his contraption of
+  junk holds the world together, in "The Curious Case of Edgar Witherspoon" (1988). Born in Bournemouth,
+  England, he left high school in 1961 to become a folk singer. In the clubs he read from a large volume of
+  Shakespeare between sets. He was a member of the folk group Perth County Conspiracy, and wrote songs for
+  it. As an actor he is best known as Alec King in Road to Avonlea (1990 to 1996), for which he won a Gemini
+  Award in 1993. He is also the voice of Professor Xavier in X-Men: The Animated Series (1992 to 1997).
+timeline:
+- date: "1961"
+  text: "Leaves school to become a folk singer"
+- date: "1986"
+  text: "The Campbells, as Thomas Sims"
+- date: "1988-09-24"
+  text: "The Twilight Zone, \"The Curious Case of Edgar Witherspoon\""
+- date: "1990"
+  text: "Road to Avonlea, as Alec King"
+- date: "1992"
+  text: "X-Men: The Animated Series, as the voice of Professor Xavier"
+- date: "1993"
+  text: "Wins a Gemini Award for Road to Avonlea"
+- date: "2012"
+  text: "Copper, as Father Liam Burke"
 sources:
 - title: Cedric Smith - Wikipedia
-  url: https://en.wikipedia.org/wiki/Cedric_Smith
+  url: https://en.wikipedia.org/wiki/Cedric_Smith_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

@@ -6,9 +6,14 @@
 // against the built output (and its #fragment against the target page's ids) and unwraps
 // links that would 404. Links into /api/ (the accounts API in functions/) are left alone. It logs how many it
 // unwrapped.
+//
+// A credit under a name a person was once billed by (Mark Richman) links to that name's address, which has no page:
+// the credit folds into the person's own page through the record's `aka` (src/lib/data.ts). Those links are pointed there.
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { parse } from 'yaml';
+import { slugify } from '../src/lib/slug.ts';
 
 async function htmlFiles(dir) {
   const out = [];
@@ -16,6 +21,19 @@ async function htmlFiles(dir) {
     const p = join(dir, entry.name);
     if (entry.isDirectory()) out.push(...(await htmlFiles(p)));
     else if (entry.name.endsWith('.html')) out.push(p);
+  }
+  return out;
+}
+
+/** /people/<other name>/ -> /people/<record id>/ for every `aka` on a person's record. */
+async function otherNames() {
+  const dir = new URL('../src/content/people/', import.meta.url);
+  const out = new Map();
+  for (const file of await readdir(dir)) {
+    if (!file.endsWith('.yaml')) continue;
+    const text = await readFile(new URL(file, dir), 'utf8');
+    if (!/^aka:/m.test(text)) continue;
+    for (const name of parse(text).aka ?? []) out.set(`/people/${slugify(name)}/`, `/people/${file.slice(0, -5)}/`);
   }
   return out;
 }
@@ -52,11 +70,14 @@ export default function unlinkHidden() {
           if (!page) return false;
           return !frag || page.ids.has(decodeURIComponent(frag));
         };
+        const aliases = await otherNames();
         let unlinked = 0;
         const missing = new Map(); // target -> count, for the build log
         for (const page of pages.values()) {
           const next = page.html.replace(/<a\b([^>]*?)\shref="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (whole, _pre, href, _post, inner) => {
             if (exists(href)) return whole;
+            const own = aliases.get(href);
+            if (own && exists(own)) return whole.replace(`href="${href}"`, `href="${own}"`);
             unlinked++;
             missing.set(href, (missing.get(href) ?? 0) + 1);
             return `<span class="unlinked">${inner}</span>`;

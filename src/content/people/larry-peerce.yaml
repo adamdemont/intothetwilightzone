@@ -3,22 +3,45 @@ born: '1930-04-19'
 born_place: "The Bronx, New York"
 roles:
 - director
-bio: >-
-  Larry Peerce directed "The Burden of the Badge" (1966), an episode of Rod Serling's western The Loner. He went
-  on to direct One Potato, Two Potato, The Incident, Goodbye, Columbus and The Other Side of the Mountain; he is
-  the son of opera tenor Jan Peerce.
 relevance: related
 ids:
   wikidata: Q2309487
   imdb: nm0670282
+bio: >-
+  Larry Peerce directed "The Burden of the Badge" (1966), an episode of Rod Serling's western The Loner. He
+  had already made his name in the cinema with One Potato, Two Potato (1964), about an interracial marriage,
+  for which Barbara Barrie was named best actress at the Cannes festival. Born in the Bronx, New York, the
+  son of the opera tenor Jan Peerce, he went to the University of North Carolina. In the mid-1960s he also
+  directed episodes of Batman and Branded. The Incident (1967) starred Martin Sheen and Tony Musante, and
+  Goodbye, Columbus (1969) brought him a Directors Guild nomination. Later came The Other Side of the
+  Mountain (1975), Two-Minute Warning (1976) and a run of television miniseries.
+timeline:
+- date: "1930-04-19"
+  text: "Born in the Bronx, New York"
+- date: "1964"
+  text: "One Potato, Two Potato, his first film"
+- date: "1966-03-05"
+  text: "The Loner, \"The Burden of the Badge\""
+- date: "1967"
+  text: "The Incident"
+- date: "1969"
+  text: "Goodbye, Columbus"
+- date: "1975"
+  text: "The Other Side of the Mountain"
+- date: "1976"
+  text: "Two-Minute Warning"
+- date: "1991"
+  text: "A Woman Named Jackie"
 sources:
 - title: Larry Peerce - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Peerce
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Larry Peerce"
   url: https://www.wikidata.org/wiki/Q2309487
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

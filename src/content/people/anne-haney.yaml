@@ -5,17 +5,39 @@ born: '1934-03-04'
 died: '2001-05-26'
 born_place: "Memphis, Tennessee"
 died_place: "Studio City, California"
-bio: >-
-  Anne Haney played the mother of a profoundly disabled son who can summon any object he sees in "The Toys of Caliban"
-  (1986), George R. R. Martin's script for the 1985 revival. A character actress, she played the court-appointed
-  social worker in Mrs. Doubtfire and the judge in Liar Liar.
 relevance: core
 ids:
   wikidata: Q530627
   imdb: nm0359774
+bio: >-
+  Anne Haney was Mary Ross in "The Toys of Caliban" (1986), a mother who has spent years hiding a son with a
+  dangerous gift. Born in Memphis, Tennessee, she studied drama, radio and television at the University of
+  North Carolina. She began acting in 1970, in commercials and in local theaters in Atlanta, Jacksonville
+  and Norfolk. She was often someone with rules to enforce: the court's Mrs. Sellner in Mrs. Doubtfire
+  (1993), a judge on L.A. Law, and an arbitrator in the "Dax" episode of Star Trek: Deep Space Nine. She was
+  also Lyndon Johnson's mother in LBJ: The Early Years (1987), Elvis Presley's grandmother in Elvis and Me
+  (1988), and Greta in Liar Liar (1997).
+timeline:
+- date: "1934-03-04"
+  text: "Born in Memphis, Tennessee"
+- date: "1970"
+  text: "Begins acting, in commercials and local theater"
+- date: "1986-12-04"
+  text: "The Twilight Zone, \"The Toys of Caliban\""
+- date: "1989"
+  text: "Star Trek: The Next Generation, \"The Survivors\""
+- date: "1993"
+  text: "Mrs. Doubtfire, as Mrs. Sellner"
+- date: "1995"
+  text: "The American President"
+- date: "1997"
+  text: "Liar Liar, as Greta"
+- date: "2001-05-26"
+  text: "Dies in Studio City, California, aged 67"
 sources:
 - title: Anne Haney - Wikipedia
   url: https://en.wikipedia.org/wiki/Anne_Haney
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Anne Haney"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

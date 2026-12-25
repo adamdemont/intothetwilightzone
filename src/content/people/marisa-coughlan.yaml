@@ -1,24 +1,46 @@
 name: Marisa Coughlan
-born: '1974'
-born_place: "Minneapolis, Minnesota"
 roles:
 - actor
-bio: >-
-  Marisa Coughlan appeared in "Rewind" (2003), the 2002 revival episode about a gambler with a tape recorder that
-  turns back time. She is known for Teaching Mrs. Tingle, Freddy Got Fingered and Boston Legal.
+born: "1974-03-17"
+born_place: "Saint Paul, Minnesota"
 relevance: core
 ids:
   wikidata: Q135903
   imdb: nm0004846
+bio: >-
+  Marisa Coughlan was April Beech in "Rewind" (2003), in which a gambler finds a tape recorder that can turn
+  back time by five minutes. Born in Saint Paul, Minnesota, she went to school in Minneapolis. Her first
+  prominent part was in Teaching Mrs. Tingle (1999), the first film directed by Kevin Williamson, and she
+  had a main part in the television series Wasteland the same year. In 2001 she was the police officer
+  Ursula in Super Troopers and Betty in Freddy Got Fingered. On television she was Melissa Hughes in Boston
+  Legal and had a main part in Side Order of Life (2007). She is a writer as well: she wrote a pilot for ABC
+  in 2011, and wrote and starred in the film Days When the Rains Came (2022), with Beau Bridges.
+timeline:
+- date: "1974-03-17"
+  text: "Born in Saint Paul, Minnesota"
+- date: "1999"
+  text: "Teaching Mrs. Tingle"
+- date: "2001"
+  text: "Super Troopers, as Ursula"
+- date: "2003-02-05"
+  text: "The Twilight Zone, \"Rewind\""
+- date: "2006"
+  text: "Boston Legal, as Melissa Hughes"
+- date: "2007"
+  text: "Side Order of Life, as Jenny McIntyre"
+- date: "2022"
+  text: "Days When the Rains Came, as writer and star"
 sources:
 - title: Marisa Coughlan - Wikipedia
   url: https://en.wikipedia.org/wiki/Marisa_Coughlan
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Marisa Coughlan"
   url: https://www.wikidata.org/wiki/Q135903
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

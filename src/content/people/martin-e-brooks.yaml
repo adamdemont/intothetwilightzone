@@ -1,4 +1,6 @@
 name: Martin E. Brooks
+aka:
+- Martin Brooks
 roles:
 - actor
 born: '1925-11-30'
@@ -11,7 +13,8 @@ ids:
   imdb: nm0112138
 bio: >-
   Martin E. Brooks was Dr. Armstrong in "The Last Laurel" (1971) on Night Gallery, written by Rod Serling,
-  about a paralyzed former athlete who uses astral projection to try to murder his wife's lover. Born Martin
+  about a paralyzed former athlete who uses astral projection to try to murder his wife's lover. Five years earlier, billed as Martin Brooks,
+  he was Chris Meegan in "Pick Me Another Time to Die" (1966), an episode of Serling's western The Loner. Born Martin
   Baum in the Bronx, he went to Penn State and to the Dramatic Workshop of the New School in New York. On
   Broadway he won a Theatre World Award and a Donaldson Award for Burning Bright. He often played doctors:
   in the daytime serials Search for Tomorrow (1962–64) and General Hospital (1981), in the film Colossus:
@@ -23,6 +26,8 @@ timeline:
   text: "Born Martin Baum in the Bronx, New York"
 - date: "1962"
   text: "Search for Tomorrow, as Dr. Everett Moore"
+- date: "1966-02-26"
+  text: "The Loner, \"Pick Me Another Time to Die,\" as Chris Meegan"
 - date: "1970"
   text: "Colossus: The Forbin Project"
 - date: "1971-01-20"
@@ -38,6 +43,8 @@ timeline:
 - date: "2015-12-07"
   text: "Dies in Studio City, California, aged 90"
 sources:
+- title: The Loner (TV series) - Wikipedia
+  url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: Martin E. Brooks - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_E._Brooks
   note: "Career, dates and places. Read 2026-12-24."

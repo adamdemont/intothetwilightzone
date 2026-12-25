@@ -5,21 +5,45 @@ born_place: "Dallas, Texas"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Nancy Gates guest-starred on Rod Serling's western The Loner in "The House Rules at Mrs. Wayne's" (1965). She
-  starred in Suddenly opposite Frank Sinatra and in the westerns Comanche Station and The Brass Legend.
 relevance: related
 ids:
   wikidata: Q2025814
   imdb: nm0309607
+bio: >-
+  Nancy Gates was a guest star in "The House Rules at Mrs. Wayne's" (1965), an episode of The Loner written
+  by Rod Serling himself. Born in Dallas, Texas, she had her own radio program while she was still at Denton
+  High School, and by the age of 15 she had a contract with the RKO studio, which a court had to approve
+  because she was so young. Orson Welles gave her a screen test for The Magnificent Ambersons, but the part
+  went to Anne Baxter. Her best-known films came later: Suddenly (1954), Some Came Running (1958) and the
+  western Comanche Station (1960). She made about 34 films and serials and 55 television appearances,
+  including Maverick, Wagon Train and Alfred Hitchcock Presents, and retired from acting in 1969.
+timeline:
+- date: "1926-02-01"
+  text: "Born in Dallas, Texas"
+- date: "1942"
+  text: "The Great Gildersleeve, her first credited film role"
+- date: "1954"
+  text: "Suddenly, as Ellen Benson"
+- date: "1958"
+  text: "Some Came Running, as Edith Barclay"
+- date: "1960"
+  text: "Comanche Station, as Nancy Lowe"
+- date: "1965-11-06"
+  text: "The Loner, \"The House Rules at Mrs. Wayne's\""
+- date: "1969"
+  text: "Retires from acting"
+- date: "2019-03-24"
+  text: "Dies in Los Angeles, California, aged 93"
 sources:
 - title: Nancy Gates - Wikipedia
   url: https://en.wikipedia.org/wiki/Nancy_Gates
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Nancy Gates"
   url: https://www.wikidata.org/wiki/Q2025814
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

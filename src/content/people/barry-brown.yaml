@@ -5,23 +5,42 @@ born_place: "San Jose, California"
 died_place: "Silver Lake, California"
 roles:
 - actor
-bio: >-
-  Barry Brown appeared in "Clean Kills and Other Trophies," a first-season Night Gallery segment about a big-game
-  hunter who demands that his son make a kill. A promising young lead of the early 1970s, he starred opposite Jeff
-  Bridges in Bad Company (1972) and opposite Cybill Shepherd in Peter Bogdanovich's Daisy Miller (1974). He died
-  at 27.
 relevance: related
 ids:
   wikidata: Q3635219
   imdb: nm0113077
+bio: >-
+  Barry Brown was Archie Dittman Jr., the son whose father orders him to kill an animal or lose his
+  inheritance, in Rod Serling's "Clean Kills and Other Trophies" (1971) on Night Gallery. Born in San Jose,
+  California, he was acting by the age of five, and at ten he was on stage with Van Johnson in The Music
+  Man. He came to notice as Drew Dixon in the western Bad Company (1972), and was Frederick Winterbourne in
+  Daisy Miller (1974). Its director, Peter Bogdanovich, called him "the only American actor you can believe
+  ever read a book." He was a film historian as well, and wrote for the magazines Films in Review and Castle
+  of Frankenstein and for the book Scream Queens. His last films include Piranha (1978). He died that year,
+  at 27.
+timeline:
+- date: "1951-04-19"
+  text: "Born in San Jose, California"
+- date: "1970"
+  text: "Halls of Anger"
+- date: "1971-01-06"
+  text: "Night Gallery, \"Clean Kills and Other Trophies\""
+- date: "1972"
+  text: "Bad Company, as Drew Dixon"
+- date: "1974"
+  text: "Daisy Miller, as Frederick Winterbourne"
+- date: "1978-06-25"
+  text: "Dies in Silver Lake, California, aged 27"
 sources:
 - title: Barry Brown (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Brown_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Barry Brown (actor)"
   url: https://www.wikidata.org/wiki/Q3635219
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

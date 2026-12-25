@@ -6,17 +6,39 @@ born: '1953-04-16'
 died: '2019-08-10'
 born_place: "Forest Hills, New York"
 died_place: "Colorado Springs, Colorado"
-bio: >-
-  J. Neil Schulman wrote "Profile in Silver" (1986), the 1980s-revival segment in which a time-traveling historian
-  descended from John F. Kennedy saves the president in Dallas and must face the consequences. A libertarian novelist,
-  he won the Prometheus Award for Alongside Night and The Rainbow Cadenza.
 relevance: core
 ids:
   wikidata: Q29621
   imdb: nm0776090
+bio: >-
+  J. Neil Schulman wrote "Profile in Silver" (1986), in which a historian from the future goes to Dallas to
+  watch the death of his ancestor President Kennedy, and cannot stand by. He came back to the show's world
+  with "The Repossessed," a story in Carol Serling's anthology Adventures in the Twilight Zone (1995). Born
+  in Forest Hills, New York, he was a novelist first. Alongside Night (1979) and The Rainbow Cadenza (1983)
+  both received the Prometheus Award, which is given for libertarian fiction. He published a book of his
+  interview with Robert Heinlein. Later he made films: Lady Magdalene's, with Nichelle Nichols, and his own
+  version of Alongside Night (2014), with Kevin Sorbo. His last novel was The Fractal Man (2018).
+timeline:
+- date: "1953-04-16"
+  text: "Born in Forest Hills, New York"
+- date: "1979"
+  text: "Alongside Night, his first novel"
+- date: "1983"
+  text: "The Rainbow Cadenza"
+- date: "1986-03-07"
+  text: "The Twilight Zone, \"Profile in Silver,\" as writer"
+- date: "1995"
+  text: "\"The Repossessed,\" in Adventures in the Twilight Zone"
+- date: "2014"
+  text: "His film of Alongside Night opens"
+- date: "2018"
+  text: "The Fractal Man, his last novel"
+- date: "2019-08-10"
+  text: "Dies in Colorado Springs, Colorado, aged 66"
 sources:
 - title: J. Neil Schulman - Wikipedia
   url: https://en.wikipedia.org/wiki/J._Neil_Schulman
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: J. Neil Schulman"
@@ -24,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers
