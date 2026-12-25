@@ -2,21 +2,42 @@ name: David Hemblen
 roles:
 - actor
 - voice actor
-born: '1941'
-died: '2020'
+born: "1941-09-16"
+died: "2020-11-16"
 born_place: "London, United Kingdom"
 died_place: "Toronto, Canada"
-bio: >-
-  David Hemblen appeared in "20/20 Vision" (1988), a Toronto-filmed third-season episode of the 1985 revival about
-  a man whose new glasses let him see the near future. A British-born Canadian actor, he played Jonathan Doors on
-  Earth: Final Conflict, appeared in several Atom Egoyan films, and voiced Magneto in X-Men: The Animated Series.
 relevance: core
 ids:
   wikidata: Q719012
   imdb: nm0375959
+bio: >-
+  David Hemblen was Horace Cutler in "20/20 Vision" (1988), about a bank loan officer whose broken glasses
+  show him what is to come. Born in London, England, he grew up in Toronto, Canada. He had a master's degree
+  in English and was at work on a doctorate in medieval studies when a director from the Royal Shakespeare
+  Company noticed him at a university rehearsal. He acted or directed in more than 70 stage productions,
+  including four seasons at the Shaw Festival. On television he was Lord Dread in Captain Power and the
+  Soldiers of the Future (1987 to 1988) and Jonathan Doors in 68 episodes of Earth: Final Conflict. Younger
+  viewers knew his voice: he was Magneto in the 1990s cartoon of X-Men, and the Vaultkeeper in Tales from
+  the Cryptkeeper.
+timeline:
+- date: "1941-09-16"
+  text: "Born in London, England"
+- date: "1987"
+  text: "Family Viewing, and Captain Power and the Soldiers of the Future"
+- date: "1988-12-10"
+  text: "The Twilight Zone, \"20/20 Vision,\" as Horace Cutler"
+- date: "1992"
+  text: "X-Men: The Animated Series, as the voice of Magneto"
+- date: "1994"
+  text: "Exotica"
+- date: "1997"
+  text: "Earth: Final Conflict, as Jonathan Doors"
+- date: "2020-11-16"
+  text: "Dies in Toronto, Canada, aged 79"
 sources:
 - title: David Hemblen - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Hemblen
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: David Hemblen"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

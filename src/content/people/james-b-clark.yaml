@@ -1,19 +1,51 @@
 name: James B. Clark
-born: '1908'
-died: '2000'
 roles:
 - director
 - editor
-bio: >-
-  James B. Clark directed "A Question of Guilt" (1966), an episode of Rod Serling's western The Loner. A former
-  20th Century-Fox film editor, he directed family features such as Flipper and My Side of the Mountain and much
-  television.
+born: "1908-05-14"
+died: "2000-07-19"
+born_place: "Stillwater, Minnesota"
+died_place: "Woodland Hills, California"
 relevance: related
+bio: >-
+  James B. Clark directed "A Question of Guilt" (1966), an episode of Rod Serling's western The Loner. His
+  Wikipedia article says that he had also worked on The Twilight Zone itself, as associate director of the
+  six episodes that were made on videotape. Born in Stillwater, Minnesota, he worked in his family's
+  restaurants before he moved to California in 1937 and became a film editor at 20th Century Fox. He was
+  nominated for an Academy Award for How Green Was My Valley (1941). He began to direct in 1955, with an
+  episode of My Friend Flicka, and stories of children and animals became his mark: A Dog of Flanders
+  (1959), Misty (1961), Flipper (1963) and Island of the Blue Dolphins (1964). He also directed 15 episodes
+  of Batman, and shared a Directors Guild award for a television production of Death of a Salesman.
+timeline:
+- date: "1908-05-14"
+  text: "Born in Stillwater, Minnesota"
+- date: "1937"
+  text: "Becomes a film editor at 20th Century Fox"
+- date: "1941"
+  text: "How Green Was My Valley, as editor"
+- date: "1957"
+  text: "Under Fire, his first film as director"
+- date: "1959"
+  text: "A Dog of Flanders"
+- date: "1963"
+  text: "Flipper"
+- date: "1964"
+  text: "Island of the Blue Dolphins"
+- date: "1966"
+  text: "Batman, as director"
+- date: "1966-01-29"
+  text: "The Loner, \"A Question of Guilt,\" as director"
+- date: "1969"
+  text: "My Side of the Mountain"
+- date: "2000-07-19"
+  text: "Dies in Woodland Hills, California, aged 92"
 sources:
-- title: James B. Clark - Wikipedia
-  url: https://en.wikipedia.org/wiki/James_B._Clark
+- title: "James B. Clark (filmmaker) - Wikipedia"
+  url: https://en.wikipedia.org/wiki/James_B._Clark_(filmmaker)
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/crew

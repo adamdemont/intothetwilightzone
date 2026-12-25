@@ -1,21 +1,43 @@
 name: George R. Robertson
-born: '1933'
-died: '2023'
 born_place: "Brampton, Canada"
 died_place: "Toronto, Canada"
 roles:
 - actor
-bio: >-
-  Canadian actor George R. Robertson appeared in "The Wall" (1989), one of the last episodes of the Toronto-made
-  third season of the 1985 Twilight Zone revival. He is best known as Commissioner Henry Hurst in six Police Academy
-  films, and also appeared in Airport and many Canadian productions.
+born: "1933-04-20"
+died: "2023-01-29"
 relevance: core
 ids:
   wikidata: Q5543663
   imdb: nm0731849
+bio: >-
+  George R. Robertson was in "The Wall" (1989), about an officer sent through a doorway to an unknown place
+  after earlier volunteers have failed to come back. Born in Brampton, Canada, he was on screen from 1968 to
+  2017. He is best known as Commissioner Hurst in the first six Police Academy films (1984 to 1989). He also
+  had small parts in three films that were nominated for the Academy Award for best picture. In Airport
+  (1970) he was a passenger, in Norma Rae (1979) a farmer, and in JFK (1991) a man at the White House. On
+  television he played Dick Cheney in The Path to 9/11. He was given the Humanitarian Award at the Gemini
+  Awards in 2004.
+timeline:
+- date: "1933-04-20"
+  text: "Born in Brampton, Canada"
+- date: "1970"
+  text: "Airport"
+- date: "1979"
+  text: "Norma Rae"
+- date: "1984"
+  text: "Police Academy, as Hurst"
+- date: "1989-02-25"
+  text: "The Twilight Zone, \"The Wall\""
+- date: "1991"
+  text: "JFK"
+- date: "2004"
+  text: "Receives the Humanitarian Award at the Gemini Awards"
+- date: "2023-01-29"
+  text: "Dies in Toronto, Canada, aged 89"
 sources:
 - title: George R. Robertson - Wikipedia
   url: https://en.wikipedia.org/wiki/George_R._Robertson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: George R. Robertson (1933-2023), Police Academy's Chief Hurst - Legacy.com
   url: >-
     https://www.legacy.com/news/celebrity-deaths/george-r-robertson-1933-2023-police-academys-chief-hurst
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

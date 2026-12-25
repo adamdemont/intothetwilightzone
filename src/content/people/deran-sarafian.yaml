@@ -3,17 +3,38 @@ roles:
 - director
 born: '1958'
 born_place: "Los Angeles, California"
-bio: >-
-  Deran Sarafian directed "Mr. Motivation" (2002), an episode of the UPN revival of The Twilight Zone. The son of
-  director Richard C. Sarafian, he directed the features Terminal Velocity and Gunmen and became a prolific television
-  director, notably on House and CSI: Miami.
 relevance: core
 ids:
   wikidata: Q951523
   imdb: nm0764776
+bio: >-
+  Deran Sarafian directed "Mr. Motivation" (2002), in which a meek office worker gets a talking doll that
+  coaches him to stand up to his boss. His father, Richard C. Sarafian, directed "Living Doll" (1963), about
+  another doll that talks. He began by "ghost directing," as he called it: finishing films for directors who
+  could not. He made genre films in Spain and Italy, and then had a success with Death Warrant (1990),
+  starring Jean-Claude Van Damme. Gunmen, The Road Killers and Terminal Velocity all followed in 1994. Since
+  then he has mostly worked in television. He directed 23 episodes of House, and was one of its executive
+  producers from 2007 to 2009. He has also directed for Lost, Buffy the Vampire Slayer, Fringe and The
+  Strain, and has been nominated for two Emmy Awards.
+timeline:
+- date: "1986"
+  text: "The Falling"
+- date: "1987"
+  text: "Interzone"
+- date: "1989"
+  text: "To Die For"
+- date: "1990"
+  text: "Death Warrant"
+- date: "1994"
+  text: "Terminal Velocity and Gunmen"
+- date: "2002-11-20"
+  text: "The Twilight Zone, \"Mr. Motivation,\" as director"
+- date: "2007"
+  text: "House, as co-executive producer"
 sources:
 - title: Deran Sarafian - Wikipedia
   url: https://en.wikipedia.org/wiki/Deran_Sarafian
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Deran Sarafian"
@@ -21,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

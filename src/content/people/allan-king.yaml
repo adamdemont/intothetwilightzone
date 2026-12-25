@@ -5,18 +5,42 @@ born: '1930-02-06'
 died: '2009-06-15'
 born_place: "Vancouver, Canada"
 died_place: "Toronto, Canada"
-bio: >-
-  Allan King directed "Dream Me a Life" (1988), a third-season revival episode made in Toronto, about a widower
-  who helps a young woman haunted by her past. One of Canada's most important documentary filmmakers, he made the
-  pioneering observational films Warrendale (1967) and A Married Couple (1969), and also directed dramatic features
-  and television.
 relevance: core
 ids:
   wikidata: Q202240
   imdb: nm0454437
+bio: >-
+  Allan King directed "Dream Me a Life" (1988), in which a bitter widower shares the dream that holds a
+  silent woman captive. He was born in Vancouver, and was one of Canada's leading documentary makers. He
+  called his method "actuality drama," and filmed "spontaneously without direction, interviews or
+  narrative." For Warrendale (1967) he spent weeks with disturbed children in a Toronto institution before
+  he began to film. The CBC, which had ordered it, would not broadcast it because the children swore, so it
+  was shown in cinemas and at Cannes, and shared a BAFTA award with Blowup. A Married Couple (1969) watched
+  a real marriage in trouble. His first drama for the cinema, Who Has Seen the Wind (1977), won the Grand
+  Prix at the Paris festival. He became an Officer of the Order of Canada in 2002.
+timeline:
+- date: "1930-02-06"
+  text: "Born in Vancouver, Canada"
+- date: "1956"
+  text: "Skid Row"
+- date: "1967"
+  text: "Warrendale"
+- date: "1969"
+  text: "A Married Couple"
+- date: "1977"
+  text: "Who Has Seen the Wind"
+- date: "1988-10-22"
+  text: "The Twilight Zone, \"Dream Me a Life,\" as director"
+- date: "2002"
+  text: "Named an Officer of the Order of Canada"
+- date: "2003"
+  text: "Dying at Grace"
+- date: "2009-06-15"
+  text: "Dies in Toronto, Canada, aged 79"
 sources:
 - title: Allan King - Wikipedia
   url: https://en.wikipedia.org/wiki/Allan_King
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Allan King"
@@ -24,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

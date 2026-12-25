@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Directors of the revivals, and heroes of cult films
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 38 more people. Among them are directors of the revivals, such as Allan King, Bruce Bilson, Bruce Malmuth, Jim McBride and Aaron Moorhead; familiar faces such as Andre Gower of The Monster Squad, Erik King of Dexter, Adrian Holmes of Bel-Air and Herbert Jefferson Jr. of Battlestar Galactica; stars of the radio dramas, such as Andrea Evans and Bonnie Somerville; James B. Clark and Jack Donohue, who directed an episode of Rod Serling's The Loner and his film script Assault on a Queen; and the makers of Coherence, Triangle and M3GAN, films in the show's spirit.
+- See five more mistakes put right on the Corrections page: three facts and credits, and two source links.
+
+Known not to work yet:
+- 371 of the 1872 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — More faces and voices you know
 
 Visitors can now:

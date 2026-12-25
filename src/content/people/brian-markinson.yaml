@@ -3,22 +3,46 @@ born: '1961'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Brian Markinson appeared in "Another Life" (2003), an episode of the 2002 Twilight Zone revival. He is known for
-  Mad Men (Dr. Arnold Rosen), Continuum and Woody Allen's Sweet and Lowdown.
 relevance: core
 ids:
   wikidata: Q188100
   imdb: nm0548498
+bio: >-
+  Brian Markinson was Sinclair in "Another Life" (2003), about a hip-hop star who has visions of a life that
+  is not his. Born in New York City, he studied at the Royal Central School of Speech and Drama, and
+  graduated from the American Academy of Dramatic Arts in 1983. On Broadway he took over from Kevin Spacey
+  in Lost in Yonkers. Woody Allen used him in three films in a row: Sweet and Lowdown (1999), Small Time
+  Crooks (2000) and The Curse of the Jade Scorpion (2001). He was Police Chief Bill Jacobs in the Canadian
+  series Da Vinci's Inquest, and Dr. Arnold Rosen in Mad Men (2013). He was in the miniseries of Angels in
+  America (2003), and led a new staging of the play in Vancouver in 2016.
+timeline:
+- date: "1983"
+  text: "Graduates from the American Academy of Dramatic Arts"
+- date: "1990"
+  text: "China Beach"
+- date: "1999"
+  text: "Sweet and Lowdown"
+- date: "2003"
+  text: "Angels in America, as Martin Heller"
+- date: "2003-02-05"
+  text: "The Twilight Zone, \"Another Life,\" as Sinclair"
+- date: "2007"
+  text: "Charlie Wilson's War"
+- date: "2013"
+  text: "Mad Men, as Dr. Arnold Rosen"
+- date: "2014"
+  text: "Fargo, as Max Gold"
 sources:
 - title: Brian Markinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Brian_Markinson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Brian Markinson"
   url: https://www.wikidata.org/wiki/Q188100
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

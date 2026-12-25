@@ -2,19 +2,44 @@ name: Aaron Moorhead
 roles:
 - director
 - cinematographer
-born: '1987'
+born: "1987-03-03"
 born_place: "Tampa, Florida"
-bio: >-
-  Aaron Moorhead co-directed "8" (2020), a second-season episode of the Jordan Peele revival about Arctic researchers
-  and a highly intelligent octopus, with his filmmaking partner Justin Benson. The duo made the independent genre
-  films Resolution, Spring, The Endless and Synchronic, then directed episodes of Moon Knight and Loki.
 relevance: core
 ids:
   wikidata: Q17285309
   imdb: nm1823264
+bio: >-
+  Aaron Moorhead directed "8" (2020), about a cunning octopus under the Antarctic ice, with his film-making
+  partner Justin Benson. Born in Tampa, Florida, he directed his first film at 19, and he and Benson both
+  made short films and commercials before their first feature, Resolution (2012). Moorhead is also the
+  cinematographer of their films. They include Spring (2014), a horror romance that Guillermo del Toro
+  praised, The Endless (2017), Synchronic (2019) and Something in the Dirt, which they made during the
+  pandemic, with themselves as the stars, in Benson's apartment. They helped to found the company Rustic
+  Films in 2017. For Marvel the pair have directed two episodes of Moon Knight (2022) and led the directing
+  of the second season of Loki (2023), and have made episodes of Daredevil: Born Again.
+timeline:
+- date: "1987-03-03"
+  text: "Born in Tampa, Florida"
+- date: "2012"
+  text: "Resolution, his first feature with Justin Benson"
+- date: "2014"
+  text: "Spring"
+- date: "2017"
+  text: "The Endless opens at the Tribeca festival"
+- date: "2019"
+  text: "Synchronic"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"8,\" as co-director"
+- date: "2022"
+  text: "Moon Knight"
+- date: "2023"
+  text: "Loki, second season"
+- date: "2025"
+  text: "Daredevil: Born Again"
 sources:
 - title: Aaron Moorhead - Wikipedia
   url: https://en.wikipedia.org/wiki/Aaron_Moorhead
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
 - title: "Wikidata: Aaron Moorhead"
@@ -22,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/crew

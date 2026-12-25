@@ -5,17 +5,37 @@ born: '1908-08-14'
 died: '1984-09-06'
 born_place: "Detroit, Michigan"
 died_place: "Hollywood, California"
-bio: >-
-  E. J. André appeared in "The Little Black Bag" (1970), the Night Gallery adaptation of C. M. Kornbluth's story
-  about a disgraced alcoholic doctor (Burgess Meredith) who finds a medical kit from the future. A character actor
-  in films and television from the 1950s, he is best remembered as Eugene Bullock on Dallas.
 relevance: related
 ids:
   wikidata: Q97844616
   imdb: nm0029191
+bio: >-
+  E. J. André was Charlie Peterson in "The Little Black Bag" (1970), the Night Gallery story of a ruined
+  doctor who finds a medical bag from the future. Rod Serling wrote the script. Born in Detroit, Michigan,
+  André wrote and directed plays for the Nine O'Clock Players, a group that performed for disabled children.
+  He was 48 when, at his agent's urging, he made his first film, and it was a large one: he was the Sheik of
+  Hazerath in The Ten Commandments (1956). For the next 28 years he played uncles, grandfathers, doctors and
+  judges, in Bonanza, Gunsmoke, Wagon Train and many more. He was Uncle Jed in Little House on the Prairie
+  and Eugene Bullock in Dallas, and Merlin in the film Magic (1978).
+timeline:
+- date: "1908-08-14"
+  text: "Born in Detroit, Michigan"
+- date: "1956"
+  text: "The Ten Commandments, his first film"
+- date: "1961"
+  text: "Battle at Bloody Beach"
+- date: "1970-12-23"
+  text: "Night Gallery, \"The Little Black Bag,\" as Charlie Peterson"
+- date: "1973"
+  text: "Papillon"
+- date: "1978"
+  text: "Magic, as Merlin"
+- date: "1984-09-06"
+  text: "Dies in Hollywood, California, aged 76"
 sources:
 - title: E. J. André - Wikipedia
   url: https://en.wikipedia.org/wiki/E._J._André
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: E. J. André"
@@ -23,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1908-06-16 to 1908-08-14: Wikidata and the Wikipedia article (revision 1385842611) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - night-gallery
 categories:

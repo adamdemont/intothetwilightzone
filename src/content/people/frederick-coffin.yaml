@@ -5,17 +5,41 @@ born: '1943-01-16'
 died: '2003-07-31'
 born_place: "Detroit, Michigan"
 died_place: "Los Angeles, California"
-bio: >-
-  Frederick Coffin appeared in "The Misfortune Cookie" (1986), Harlan Ellison's adaptation of Charles E. Fritch's
-  story about a food critic undone by his fortune cookies. A stage-trained character actor, he appeared in films
-  including Mother's Boys and V. I. Warshawski and many television dramas.
 relevance: core
 ids:
   wikidata: Q4354022
   imdb: nm0168918
+bio: >-
+  Frederick Coffin was Max in "The Misfortune Cookie" (1986), about a spiteful food critic whose fortune
+  cookies come true. Born in Detroit, Michigan, he took a bachelor's degree and a master's in theater at the
+  University of Michigan. He made his screen debut in a television production of Much Ado About Nothing in
+  1973, and his first film was Dragonfly (1976). He was Officer Koharski in Wayne's World (1992), Lieutenant
+  O'Malley in Hard to Kill (1990) and Detective Varole in Identity (2003), one of his last films. He was in
+  six episodes of Dallas, and was "Big Zwey" in the miniseries Lonesome Dove. He was also a singer and
+  songwriter.
+timeline:
+- date: "1943-01-16"
+  text: "Born in Detroit, Michigan"
+- date: "1973"
+  text: "Much Ado About Nothing, on television"
+- date: "1976"
+  text: "Dragonfly, his first film"
+- date: "1986-01-03"
+  text: "The Twilight Zone, \"The Misfortune Cookie,\" as Max"
+- date: "1990"
+  text: "Hard to Kill"
+- date: "1992"
+  text: "Wayne's World, as Officer Koharski"
+- date: "1999"
+  text: "Zenon: Girl of the 21st Century"
+- date: "2003"
+  text: "Identity"
+- date: "2003-07-31"
+  text: "Dies in Los Angeles, California, aged 60"
 sources:
 - title: Frederick Coffin - Wikipedia
   url: https://en.wikipedia.org/wiki/Frederick_Coffin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Frederick Coffin"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

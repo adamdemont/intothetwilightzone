@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1962-04-03'
 born_place: "Phoenix, Arizona"
-bio: >-
-  Jennifer Rubin appeared in "Song of the Younger World" (1987), a late 1985 revival segment set in a 1940s reform
-  school, about two young lovers who escape into the bodies of wolves. She is known as Taryn in A Nightmare on Elm
-  Street 3: Dream Warriors and appeared in Bad Dreams and The Doors.
 relevance: core
 ids:
   wikidata: Q434795
   imdb: nm0748075
+bio: >-
+  Jennifer Rubin was Amy Hawkline, the warden's daughter who falls in love with a boy at a harsh reform
+  school in 1916, in "Song of the Younger World" (1987). Born in Phoenix, Arizona, she left the University
+  of Arizona to be a model in New York, and in 1984 the Ford agency named her its International Model of the
+  Year. She turned from modeling to acting, as Phoebe Cates had done. In the year of her Twilight Zone
+  episode she was Taryn White in A Nightmare on Elm Street 3: Dream Warriors. Bad Dreams and Permanent
+  Record followed in 1988. She was Edie Sedgwick in The Doors (1991), and was also in The Crush (1993) and
+  the science fiction film Screamers (1995).
+timeline:
+- date: "1962-04-03"
+  text: "Born in Phoenix, Arizona"
+- date: "1984"
+  text: "Named Ford International Model of the Year"
+- date: "1987"
+  text: "A Nightmare on Elm Street 3: Dream Warriors, as Taryn"
+- date: "1987-07-17"
+  text: "The Twilight Zone, \"Song of the Younger World,\" as Amy"
+- date: "1988"
+  text: "Bad Dreams"
+- date: "1991"
+  text: "The Doors, as Edie Sedgwick"
+- date: "1993"
+  text: "The Crush"
+- date: "1995"
+  text: "Screamers"
 sources:
 - title: Jennifer Rubin (actress) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jennifer_Rubin_(actress)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Jennifer Rubin (actress)"
@@ -21,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1962-05-03 to 1962-04-03: Wikidata and the Wikipedia article (revision 1385678471) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

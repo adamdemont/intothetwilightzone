@@ -3,17 +3,42 @@ born: '1951-04-15'
 born_place: "Heemstede, Netherlands"
 roles:
 - director
-bio: >-
-  Dick Maas directed the spy-themed music video for Golden Earring's 1982 hit "Twilight Zone," a song that borrows
-  the show's name, and the video became an early MTV staple. The Dutch filmmaker then made the horror film De Lift
-  (The Lift, 1983), the thriller Amsterdamned and the comedy Flodder.
 relevance: tangential
 ids:
   wikidata: Q1209738
   imdb: nm0530975
+bio: >-
+  Dick Maas directed the video for Golden Earring's song "Twilight Zone" (1982), which shares its name with
+  the series. The Dutch band gave him his start. He made its music videos, including the disputed "When the
+  Lady Smiles" (1984), before he was known for films. Born in Heemstede, in the Netherlands, he had his
+  first success in the cinema with De Lift (1983), a horror film about an elevator. The comedy Flodder
+  (1986) and the thriller Amsterdamned (1988) came next. He was a founder of the company First Floor
+  Features in 1984, and an executive producer of Karakter (1997), which won the Academy Award for best
+  foreign film. His film Prey (2016) became an unexpected hit in China three years later. Amsterdamned II
+  came out in 2025.
+timeline:
+- date: "1951-04-15"
+  text: "Born in Heemstede, Netherlands"
+- date: "1982"
+  text: "Directs the video for \"Twilight Zone\""
+- date: "1983"
+  text: "De Lift"
+- date: "1984"
+  text: "Co-founds First Floor Features"
+- date: "1986"
+  text: "Flodder"
+- date: "1988"
+  text: "Amsterdamned"
+- date: "1997"
+  text: "Karakter, as executive producer"
+- date: "2010"
+  text: "Sint"
+- date: "2016"
+  text: "Prey"
 sources:
 - title: Dick Maas - Wikipedia
   url: https://en.wikipedia.org/wiki/Dick_Maas
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Twilight Zone (Golden Earring song) - Wikipedia
   url: https://en.wikipedia.org/wiki/Twilight_Zone_(Golden_Earring_song)
 - title: "Wikidata: Dick Maas"
@@ -21,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

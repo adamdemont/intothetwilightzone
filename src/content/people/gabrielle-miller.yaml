@@ -3,16 +3,37 @@ roles:
 - actor
 born: '1973-11-09'
 born_place: "Vancouver, Canada"
-bio: >-
-  Gabrielle Miller is a Canadian actress from Vancouver who played Angela Perry in the 2002 revival episode "To
-  Protect and Serve". She is best known as Lacey Burrows on the sitcom Corner Gas and Bobbi Briggs on Robson
-  Arms.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Gabrielle_Miller
 relevance: core
 ids:
   wikidata: Q441617
   imdb: nm0588364
+bio: >-
+  Gabrielle Miller was Angela Perry, the woman a young police officer has sworn to protect from a ghost, in
+  "To Protect and Serve" (2002). Born in Vancouver, Canada, she has worked in television since 1993. She was
+  in Highlander: The Series, Stargate SG-1 and two episodes of The X-Files, as a different person in each.
+  She is best known in Canada as Lacey Burrows in the comedy Corner Gas (2004 to 2009), and she was the
+  voice of Lacey again in the cartoon version from 2018. At the same time she was Bobbi Briggs in Robson
+  Arms. The two series brought her three Leo Awards, and she shared in a Gemini Award for the cast of Corner
+  Gas. She has since been in Call Me Fitz, Good Witch and Yellowjackets.
+timeline:
+- date: "1973-11-09"
+  text: "Born in Vancouver, Canada"
+- date: "1993"
+  text: "Begins in television"
+- date: "1995"
+  text: "The X-Files"
+- date: "2002-11-06"
+  text: "The Twilight Zone, \"To Protect and Serve,\" as Angela Perry"
+- date: "2004"
+  text: "Corner Gas, as Lacey Burrows"
+- date: "2005"
+  text: "Robson Arms, as Bobbi Briggs"
+- date: "2007"
+  text: "Shares a Gemini Award for Corner Gas"
+- date: "2018"
+  text: "Corner Gas Animated"
 sources:
 - title: "Gabrielle Miller - Wikipedia"
   url: https://en.wikipedia.org/wiki/Gabrielle_Miller
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

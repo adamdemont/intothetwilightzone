@@ -4,23 +4,45 @@ born_place: "Clawson, Michigan"
 roles:
 - director
 - writer
-bio: >-
-  David Robert Mitchell wrote and directed The End of Oak Street (2026), about a suburban street dropped into a
-  prehistoric wilderness, a film whose coverage cites The Twilight Zone as an inspiration. He also made The Myth
-  of the American Sleepover, It Follows and Under the Silver Lake.
 relevance: tangential
 ids:
   wikidata: Q19815594
   imdb: nm1379002
+bio: >-
+  David Robert Mitchell wrote and directed The End of Oak Street (2026), in which a suburban street is torn
+  out of its time and dropped into a prehistoric wilderness. Coverage of the film cites The Twilight Zone as
+  an inspiration. Born in Clawson, Michigan, he studied at Wayne State University in Detroit, and then took
+  a master's degree in film production at Florida State University. A friend from film school, Adele
+  Romanski, produced his first feature, The Myth of the American Sleepover (2010), which he has said cost
+  about $50,000. It Follows (2014), a horror film also made on a small budget, brought him to wide notice.
+  He sat on the jury of Critics' Week at Cannes in 2016, and then made the noir comedy Under the Silver Lake
+  (2018), with Andrew Garfield.
+timeline:
+- date: "1974-10-19"
+  text: "Born in Clawson, Michigan"
+- date: "2002"
+  text: "Virgin, a short film"
+- date: "2010"
+  text: "The Myth of the American Sleepover"
+- date: "2014"
+  text: "It Follows"
+- date: "2016"
+  text: "Serves on the Critics' Week jury at Cannes"
+- date: "2018"
+  text: "Under the Silver Lake"
+- date: "2026"
+  text: "The End of Oak Street"
 sources:
 - title: David Robert Mitchell - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Robert_Mitchell
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: David Robert Mitchell"
   url: https://www.wikidata.org/wiki/Q19815594
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

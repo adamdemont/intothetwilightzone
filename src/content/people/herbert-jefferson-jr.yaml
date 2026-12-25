@@ -3,17 +3,40 @@ roles:
 - actor
 born: '1946-09-28'
 born_place: "Sandersville, Georgia"
-bio: >-
-  Herbert Jefferson Jr. appeared in "Clean Kills and Other Trophies" (1971), the first-season Night Gallery segment
-  about a wealthy hunter forcing his son to kill. He is best known as Lieutenant Boomer on the original Battlestar
-  Galactica.
 relevance: related
 ids:
   wikidata: Q1608534
   imdb: nm0420170
+bio: >-
+  Herbert Jefferson Jr. was in "Clean Kills and Other Trophies" (1971), Rod Serling's Night Gallery story of
+  a big-game hunter who insists that his son must kill. Born in Sandersville, Georgia, he was raised in
+  Jersey City, New Jersey. He graduated with honors from the American Academy of Dramatic Arts in 1969, and
+  also trained at the Actors Studio. His first film was Roger Corman's Private Duty Nurses (1971), and he
+  was in Black Gunn and The Slams with Jim Brown. On television he was the seaman Roy Dwyer in Rich Man,
+  Poor Man, and a defendant in The Law (1974), with Judd Hirsch. He is best known as Lieutenant Boomer in
+  the first Battlestar Galactica (1978), who had become a colonel by Galactica 1980. He was a reporter in
+  Apollo 13 (1995).
+timeline:
+- date: "1946-09-28"
+  text: "Born in Sandersville, Georgia"
+- date: "1969"
+  text: "Graduates from the American Academy of Dramatic Arts"
+- date: "1971-01-06"
+  text: "Night Gallery, \"Clean Kills and Other Trophies\""
+- date: "1972"
+  text: "Black Gunn"
+- date: "1974"
+  text: "The Law, as Maxwell Fall"
+- date: "1976"
+  text: "Rich Man, Poor Man, as Roy Dwyer"
+- date: "1978"
+  text: "Battlestar Galactica, as Lieutenant Boomer"
+- date: "1995"
+  text: "Apollo 13"
 sources:
 - title: Herbert Jefferson Jr. - Wikipedia
   url: https://en.wikipedia.org/wiki/Herbert_Jefferson_Jr.
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Herbert Jefferson Jr."
@@ -21,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

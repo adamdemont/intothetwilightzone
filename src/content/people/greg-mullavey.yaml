@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1939-09-10'
 born_place: "Buffalo, New York"
-bio: >-
-  Greg Mullavey played the husband of Melinda Dillon's character in "A Little Peace and Quiet" (1985), the revival's
-  first-night episode about a woman whose pendant can stop time. He is best known as Tom Hartman, the title character's
-  husband, on Mary Hartman, Mary Hartman (1976-77).
 relevance: core
 ids:
   wikidata: Q3211798
   imdb: nm0611976
+bio: >-
+  Greg Mullavey was Russell, the husband of a worn-out mother who finds she can stop time, in "A Little
+  Peace and Quiet" (1985), shown on the first night of the revival. Born in Buffalo, New York, he went to
+  Hobart College, and has been acting since 1963. He is best known as Tom Hartman, the husband of the title
+  character in Mary Hartman, Mary Hartman, in the 1970s. He was in the films Bob & Carol & Ted & Alice
+  (1969) and The Hindenburg (1975), and in the miniseries Centennial. He was also in Tales from the
+  Darkside, in 1985. He has acted in more than a hundred stage productions, on and off Broadway and around
+  the country. In 2015 he was in Clever Little Lies with Marlo Thomas in New York. Younger viewers may know
+  him as the grandfather in iCarly.
+timeline:
+- date: "1939-09-10"
+  text: "Born in Buffalo, New York"
+- date: "1969"
+  text: "Bob & Carol & Ted & Alice"
+- date: "1975"
+  text: "The Hindenburg"
+- date: "1976"
+  text: "Mary Hartman, Mary Hartman, as Tom Hartman"
+- date: "1985"
+  text: "Tales from the Darkside, \"Monsters in My Room\""
+- date: "1985-09-27"
+  text: "The Twilight Zone, \"A Little Peace and Quiet,\" as Russell"
+- date: "2015"
+  text: "Clever Little Lies, on stage in New York"
 sources:
 - title: Greg Mullavey - Wikipedia
   url: https://en.wikipedia.org/wiki/Greg_Mullavey
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Greg Mullavey"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -3,22 +3,46 @@ born: '1957-05-23'
 born_place: "Columbus, Ohio"
 roles:
 - actor
-bio: >-
-  Iona Morris appeared in "Chameleon" (1985), a 1985-revival episode about an alien that returns to Earth on a space
-  shuttle. She is the daughter of Mission: Impossible star Greg Morris and the sister of actor Phil Morris.
 relevance: core
 ids:
   wikidata: Q13560449
   imdb: nm0606599
+bio: >-
+  Iona Morris was Annie, one of the NASA team who study a visitor that can change its shape, in "Chameleon"
+  (1985). Born in Columbus, Ohio, she is the daughter of Greg Morris, the actor known for Mission:
+  Impossible. She was still a child when she had her first credited part, in "Miri," a 1966 episode of Star
+  Trek, and she came back to that world in 2001, as Umali in Star Trek: Voyager. She is best known as a
+  voice. She was Storm in X-Men: The Animated Series and in the Spider-Man cartoons of the 1990s, Claudia
+  Grant in Robotech (1985) and Medusa in Fantastic Four. She has also been heard in games, among them
+  Fallout 4 (2015). Her films include Once Upon a Time... When We Were Colored (1995).
+timeline:
+- date: "1957-05-23"
+  text: "Born in Columbus, Ohio"
+- date: "1966"
+  text: "Star Trek, \"Miri\""
+- date: "1985"
+  text: "Robotech, as the voice of Claudia Grant"
+- date: "1985-10-04"
+  text: "The Twilight Zone, \"Chameleon,\" as Annie"
+- date: "1992"
+  text: "X-Men: The Animated Series, as the voice of Storm"
+- date: "1995"
+  text: "Once Upon a Time... When We Were Colored"
+- date: "2001"
+  text: "Star Trek: Voyager, as Umali"
+- date: "2015"
+  text: "Fallout 4"
 sources:
 - title: Iona Morris - Wikipedia
   url: https://en.wikipedia.org/wiki/Iona_Morris
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Iona Morris"
   url: https://www.wikidata.org/wiki/Q13560449
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

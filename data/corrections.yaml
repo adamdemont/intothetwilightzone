@@ -8,6 +8,36 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/danny-cooksey
+  kind: credit
+  was: "Danny Cooksey was described as the boy who drives with his aunt in \"The Burning Man.\""
+  now: "He was the \"Young boy\"; Andre Gower played Doug, the nephew."
+  source: { title: "Andre Gower - Wikipedia", url: "https://en.wikipedia.org/wiki/Andre_Gower" }
+- date: "2026-12-25"
+  record: people/andre-gower
+  kind: credit
+  was: "Andre Gower's part in \"The Burning Man\" was named as Neal, and he was credited with Mr. Belvedere."
+  now: "The part is Doug, and he was a regular in Mr. President, not Mr. Belvedere."
+  source: { title: "Andre Gower - Wikipedia", url: "https://en.wikipedia.org/wiki/Andre_Gower" }
+- date: "2026-12-25"
+  record: people/bobby-slayton
+  kind: fact
+  was: "Bobby Slayton was born in New York City."
+  now: "He was born in Scarsdale, New York."
+  source: { title: "Bobby Slayton - Wikipedia", url: "https://en.wikipedia.org/wiki/Bobby_Slayton" }
+- date: "2026-12-25"
+  record: people/alastair-duncan
+  kind: link
+  was: "Alastair Duncan's source link led to a list of people with his name."
+  now: "It now leads to the article about him."
+  source: { title: "Alastair Duncan (Scottish actor) - Wikipedia", url: "https://en.wikipedia.org/wiki/Alastair_Duncan_(Scottish_actor)" }
+- date: "2026-12-25"
+  record: people/james-b-clark
+  kind: link
+  was: "James B. Clark's source link led to a list of people with his name."
+  now: "It now leads to the article about him."
+  source: { title: "James B. Clark (filmmaker) - Wikipedia", url: "https://en.wikipedia.org/wiki/James_B._Clark_(filmmaker)" }
+- date: "2026-12-25"
   record: people/bruce-kirby
   kind: fact
   was: "Bruce Kirby was born on April 24, 1925."

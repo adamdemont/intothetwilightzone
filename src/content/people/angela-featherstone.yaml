@@ -4,17 +4,36 @@ roles:
 - writer
 born: '1965-04-03'
 born_place: "Hamilton, Canada"
-bio: >-
-  Angela Featherstone is a Canadian actress, writer and curator from Hamilton, Ontario, who began as a fashion
-  model. She played Kate Graham in the 2002 revival episode "Burned". She is known for Linda in The Wedding
-  Singer, Chloe on Friends and the title role in the Seinfeld episode "The Maid", and later appeared on Girls
-  and Ray Donovan.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Angela_Featherstone
 relevance: core
 ids:
   wikidata: Q447036
   imdb: nm0004911
+bio: >-
+  Angela Featherstone was Kate Graham in "Burned" (2003), about a man visited by the ghosts of children who
+  died in a fire he started. Born in Hamilton, Canada, she became a leading fashion model there after she
+  was on the cover of the magazine Flare, and then signed with agencies in New York. Two comedies made her
+  face familiar: she was Chloe in two episodes of Friends (1997), and Linda in The Wedding Singer (1998).
+  She was also Cindy in "The Maid," an episode of Seinfeld, and Detective Hannah Tyler in 14 episodes of
+  Cracker. She studied writing at UCLA Extension, and has written for Time, Flare and the Huffington Post.
+  Her essay "God Said No" was nominated for the Pushcart Prize. In 2022 she directed her first short film,
+  L'Étranger.
+timeline:
+- date: "1965-04-03"
+  text: "Born in Hamilton, Canada"
+- date: "1997"
+  text: "Friends, as Chloe, and Cracker, as Hannah Tyler"
+- date: "1998"
+  text: "The Wedding Singer, as Linda"
+- date: "2003-05-21"
+  text: "The Twilight Zone, \"Burned,\" as Kate Graham"
+- date: "2013"
+  text: "Girls"
+- date: "2014"
+  text: "Publishes the essay \"God Said No\""
+- date: "2022"
+  text: "L'Étranger, as director"
 sources:
 - title: "Angela Featherstone - Wikipedia"
   url: https://en.wikipedia.org/wiki/Angela_Featherstone
@@ -26,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

@@ -2,16 +2,39 @@ name: Alastair Duncan
 roles:
 - actor
 - voice actor
-bio: >-
-  Alastair Duncan appeared in Disney's Tower of Terror (1997), the TV film built around the Twilight Zone Tower
-  of Terror ride, set in a Hollywood hotel where five guests vanished in an elevator in 1939. A Scottish actor,
-  he has done extensive voice work, including Mimir in the God of War video games.
+born: "1958-02-07"
+born_place: "Edinburgh, United Kingdom"
 relevance: core
+bio: >-
+  Alastair Duncan was Gilbert London in Disney's film Tower of Terror (1997), about five guests who vanished
+  from a hotel elevator on Halloween night in 1939. Born in Edinburgh, Scotland, he became known, as Neil
+  Duncan, for the part of Detective Sergeant Peter Livingstone in the Scottish police series Taggart, from
+  1985. His first film was Split Second (1992), and he moved to Los Angeles in 1994. He has been a guest in
+  Babylon 5, Buffy the Vampire Slayer and Westworld, but is heard more than he is seen. He was the voice of
+  Alfred in 50 episodes of The Batman (2004 to 2008), Celebrimbor in the game Middle-earth: Shadow of
+  Mordor, and Mímir in God of War (2018) and its sequel.
+timeline:
+- date: "1958-02-07"
+  text: "Born in Edinburgh, Scotland"
+- date: "1985"
+  text: "Taggart, as Peter Livingstone"
+- date: "1992"
+  text: "Split Second, his first film"
+- date: "1994"
+  text: "Moves to Los Angeles"
+- date: "1997-10-26"
+  text: "Tower of Terror, as Gilbert London"
+- date: "2004"
+  text: "The Batman, as the voice of Alfred"
+- date: "2018"
+  text: "God of War, as the voice of Mímir"
 sources:
-- title: Alastair Duncan - Wikipedia
-  url: https://en.wikipedia.org/wiki/Alastair_Duncan
+- title: "Alastair Duncan (Scottish actor) - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Alastair_Duncan_(Scottish_actor)
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - tower-of-terror
 categories:

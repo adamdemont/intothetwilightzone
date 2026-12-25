@@ -3,17 +3,39 @@ born: '1974-03-31'
 born_place: "Wrexham, United Kingdom"
 roles:
 - actor
-bio: >-
-  Adrian Holmes appeared in "Tagged," an episode of the 2002 UPN Twilight Zone revival, one of many Vancouver-based
-  actors cast in the series. Born in Wales and raised in Canada, he later starred as Detective Nick Barron in the
-  police drama 19-2 and played Frank Pike on Arrow, and has had recurring roles across North American television.
 relevance: core
 ids:
   wikidata: Q4685114
   imdb: nm0391738
+bio: >-
+  Adrian Holmes was String in "Tagged" (2003), about a graffiti artist haunted by a death he caused. Born in
+  Wrexham, Wales, he moved to Vancouver, Canada, when he was five. He studied nursing at Langara College,
+  partly to have something to fall back on, but was on television by 1991, in Neon Rider. In 2017 he won the
+  Canadian Screen Award for best actor in a drama series for his part as the police officer Nick Barron in
+  19-2. He was Frank Pike in 15 episodes of Arrow. From 2022 to 2025 he was Philip Banks, known as Uncle
+  Phil, in Bel-Air, a casting that Will Smith approved, and he is Admiral Robert April in Star Trek: Strange
+  New Worlds. His films include Elysium (2013) and Skyscraper (2018).
+timeline:
+- date: "1974-03-31"
+  text: "Born in Wrexham, Wales"
+- date: "1991"
+  text: "Neon Rider"
+- date: "2003-02-12"
+  text: "The Twilight Zone, \"Tagged,\" as String"
+- date: "2005"
+  text: "Smallville, as Griff Basqat"
+- date: "2013"
+  text: "Arrow, as Frank Pike"
+- date: "2014"
+  text: "19-2, as Nick Barron"
+- date: "2017"
+  text: "Wins a Canadian Screen Award for 19-2"
+- date: "2022"
+  text: "Bel-Air, as Philip Banks"
 sources:
 - title: Adrian Holmes - Wikipedia
   url: https://en.wikipedia.org/wiki/Adrian_Holmes
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Adrian Holmes"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
