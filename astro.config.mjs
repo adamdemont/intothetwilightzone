@@ -5,6 +5,7 @@ import plainDates from './integrations/plain-dates.mjs';
 import pageContents from './integrations/page-contents.mjs';
 import recordIndex from './integrations/record-index.mjs';
 import sitemap from './integrations/sitemap.mjs';
+import assetVersions from './integrations/asset-versions.mjs';
 import securityPolicy from './integrations/security-policy.mjs';
 import breadcrumbLd from './integrations/breadcrumb-ld.mjs';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -50,5 +51,5 @@ export default defineConfig({
   site: 'https://intothetwilightzone.com',
   trailingSlash: 'ignore',
   redirects,
-  integrations: [unlinkHidden(), breadcrumbLd(), externalLinks(), plainDates(), pageContents(), recordIndex(), sitemap(), securityPolicy()],
+  integrations: [unlinkHidden(), breadcrumbLd(), externalLinks(), plainDates(), pageContents(), recordIndex(), sitemap(), assetVersions(), securityPolicy()],
 });

@@ -3,6 +3,14 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Updates show at once
+
+- A returning visitor now gets every change straight away. Before, a browser could pair a new page with styles and scripts it had kept
+  from an earlier visit; that hid the opening animation for Adam except in a private window.
+
+Known not to work yet:
+- Nothing new.
+
 ## 2026-12-25 — Calmer pages
 
 - No more patterns moving behind the text. The rings, stars and orbits stay on the home page.

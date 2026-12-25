@@ -13,9 +13,12 @@
 //    300 KB are listed as warnings, the target in the Seymour quality plan.
 // 6. Link rule (Adam, 2026-11-21): every link to another website opens in a new tab with
 //    rel="noopener noreferrer" and the "opens in a new tab" note; no link within the site opens a new tab.
+// 7. Every page names the site's style and script files with their current fingerprint, so a returning visitor's browser
+//    never pairs a new page with old files (integrations/asset-versions.mjs).
 import fs from 'node:fs';
 import path from 'node:path';
 import { isExternal } from '../integrations/external-links.mjs';
+import { ASSET, versionOf } from '../integrations/asset-versions.mjs';
 
 const dist = path.resolve(process.argv[2] ?? 'dist');
 const MAX_HTML = 1536 * 1024;
@@ -69,7 +72,9 @@ function resolves(url) {
   return false;
 }
 
-const findings = { links: [], titles: [], structure: [], roles: [], weight: [], tabs: [] };
+const assetVersions = new Map();
+const assetVersion = (name) => { if (!assetVersions.has(name)) assetVersions.set(name, versionOf(fs.readFileSync(path.join(dist, name)))); return assetVersions.get(name); };
+const findings = { links: [], titles: [], structure: [], roles: [], weight: [], tabs: [], fresh: [] };
 const titles = new Map();
 
 for (const file of htmlFiles) {
@@ -80,6 +85,7 @@ for (const file of htmlFiles) {
   if (isRedirect) continue;
   if (rel.startsWith('/pagefind/')) continue;
 
+  for (const [, , name, v] of html.matchAll(ASSET)) if (fileSet.has(`/${name}`) && v !== `?v=${assetVersion(name)}`) findings.fresh.push(`${pageUrl}: /${name}${v ?? ''}`);
   const title = /<title>([^<]*)<\/title>/.exec(html)?.[1]?.trim();
   // Dates are written out (integrations/plain-dates.mjs). The words of links to other sites are theirs.
   const words = html.slice(html.indexOf('<main'), html.lastIndexOf('</main>')).replace(/<(script|style|code|option)\b[\s\S]*?<\/\1>|<a\b[^>]*target="_blank"[\s\S]*?<\/a>/g, ' ').replace(/<[^>]+>/g, '\n');
@@ -149,7 +155,7 @@ findings.files = files.length > MAX_FILES ? [`${files.length} files; the host ta
 if (files.length > WARN_FILES) console.log(`! ${files.length} files: close to the host's limit of 20,000`);
 
 let failed = 0;
-const LABELS = { files: 'Too many files to deploy', pictures: 'Pictures filed under records with no page', links: 'Broken internal links', titles: 'Duplicate page titles', structure: 'Page structure', roles: 'Repeated roles', weight: 'Pages over the size budget', tabs: 'Link rule (external new tab, internal same tab)' };
+const LABELS = { files: 'Too many files to deploy', pictures: 'Pictures filed under records with no page', links: 'Broken internal links', titles: 'Duplicate page titles', structure: 'Page structure', roles: 'Repeated roles', weight: 'Pages over the size budget', tabs: 'Link rule (external new tab, internal same tab)', fresh: 'Style and script addresses that would stay old after an update' };
 for (const [k, list] of Object.entries(findings)) {
   const uniq = [...new Set(list)];
   console.log(`${uniq.length ? '✗' : '✓'} ${LABELS[k]}: ${uniq.length}`);
