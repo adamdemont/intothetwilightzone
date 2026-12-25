@@ -1,15 +1,40 @@
 name: Leith Stevens
-bio: >-
-  Radio and film composer (Destination Moon, The Wild One) who was among those asked to audition a replacement main
-  title when CBS dropped Herrmann's theme after season one; his candidate went unused into the CBS library.
 roles:
 - composer
+born: "1909-09-13"
+died: "1970-07-23"
+born_place: "Mount Moriah, Missouri"
 tz_credits:
 - series: The Twilight Zone (1959-1964)
   work: Rejected candidate for the season-two main title (1960)
 relevance: related
 research_confidence: medium
+bio: >-
+  Leith Stevens was one of the composers CBS asked for a new main title in 1960, when it dropped Bernard
+  Herrmann's music for the first season of The Twilight Zone. His was not chosen. It went into the network's
+  music library, and the theme that everyone knows was made from two short pieces by Marius Constant. Born
+  in Mount Moriah, Missouri, Stevens was a gifted pianist as a child, and accompanied the singer Ernestine
+  Schumann-Heink. He was in radio by 1934 and an arranger for CBS. His film scores include the science
+  fiction films Destination Moon (1950) and The War of the Worlds (1953), and The Wild One (1953). He had an
+  Academy Award nomination for the title song of Julie (1956). For television he wrote the theme of Climax!
+  and supervised the music of Mannix and Mission: Impossible.
+timeline:
+- date: "1909-09-13"
+  text: "Born in Mount Moriah, Missouri"
+- date: "1950"
+  text: "Destination Moon"
+- date: "1953"
+  text: "The Wild One and The War of the Worlds"
+- date: "1956"
+  text: "Julie"
+- date: "1960"
+  text: "Writes a main title for The Twilight Zone that is not used"
+- date: "1970-07-23"
+  text: "Dies"
 sources:
+- title: "Leith Stevens - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Leith_Stevens
+  note: "Career, dates and places. Read 2026-12-25."
 - title: ClassicThemes – The Twilight Zone theme history
   url: https://classicthemes.com/50sTVThemes/themePages/twilightZone.html
 - title: Wikipedia – Leith Stevens
@@ -18,4 +43,5 @@ sources:
   url: https://mail.spaceagepop.com/stevens.htm
 - title: MMM Recordings – Leith Stevens
   url: https://mmmrecordings.com/Composers/Stevens/stevens.html
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'

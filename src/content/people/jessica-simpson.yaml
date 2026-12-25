@@ -1,6 +1,7 @@
 name: Jessica Simpson
 roles:
 - actor
+born_place: "Abilene, Texas"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: The Collection
@@ -8,11 +9,33 @@ tz_credits:
   ref: 2002/the-collection
 born: '1980-07-10'
 bio: >-
-  Jessica Simpson became a pop star with the 1999 album Sweet Kisses and reached a wider audience through
-  the MTV reality series Newlyweds, later building a large fashion business. Her Twilight Zone appearance
-  came in "The Collection," where she played a babysitter whose young charge keeps a very unusual set
-  of dolls.
+  Jessica Simpson was Miranda Evans in "The Collection" (2003), a babysitter in a house full of dolls who
+  begins to suspect what became of the sitters before her. It came in the year of her reality series
+  Newlyweds. Born in Abilene, Texas, she signed with Columbia Records in 1997. Her first album, Sweet
+  Kisses, came out in 1999, and Irresistible, In This Skin and A Public Affair followed. She was Daisy Duke
+  in the film of The Dukes of Hazzard (2005) and had leading parts in Employee of the Month and Blonde
+  Ambition. Later she was a judge and mentor on Fashion Star (2012–13). The fashion business she started in
+  2005 grew to sales of about a billion dollars a year. She returned to music in 2025.
+timeline:
+- date: "1980-07-10"
+  text: "Born in Abilene, Texas"
+- date: "1999"
+  text: "Sweet Kisses, her first album"
+- date: "2003"
+  text: "Newlyweds"
+- date: "2003-04-23"
+  text: "The Twilight Zone, \"The Collection,\" as Miranda Evans"
+- date: "2005"
+  text: "The Dukes of Hazzard; starts The Jessica Simpson Collection"
+- date: "2012"
+  text: "Fashion Star"
+- date: "2025"
+  text: "Nashville Canyon"
 sources:
+- title: "Jessica Simpson - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Jessica_Simpson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

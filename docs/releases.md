@@ -3,6 +3,14 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Stars, creators and rivals
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 38 more people. Among them are leads of the 2002 series, such as Amber Tamblyn, Jessica Simpson, Method Man, Penn Badgley, Jeremy Sisto and Eriq La Salle; John Collier, who wrote the story behind "The Chaser"; Leslie Stevens, who created The Outer Limits; William Dozier, who produced The Loner and Batman; and Leith Stevens, whose theme for the show was never used.
+
+Known not to work yet:
+- 565 of the 1876 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — Fifty famous names around the show
 
 Visitors can now:

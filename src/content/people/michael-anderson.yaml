@@ -5,23 +5,44 @@ born: '1920-01-30'
 died: '2018-04-25'
 born_place: "London, United Kingdom"
 died_place: "Vancouver, Canada"
-bio: >-
-  Michael Anderson directed Logan's Run (1976), MGM's film of the novel by William F. Nolan and Twilight Zone writer
-  George Clayton Johnson. The English director made The Dam Busters, earned an Academy Award nomination for Around
-  the World in 80 Days (1956), and directed 1984 (1956) and Orca.
 relevance: tangential
 ids:
   wikidata: Q539685
   imdb: nm0027183
+bio: >-
+  Michael Anderson directed Logan's Run (1976), from the novel by George Clayton Johnson and William F.
+  Nolan. Johnson had written "Kick the Can," "Nothing in the Dark" and other episodes of The Twilight Zone.
+  It was a great success and had a Hugo nomination. Born in London, Anderson began in the 1930s as an actor
+  and assistant director, and worked with Peter Ustinov after the war. The Dam Busters (1955) made him
+  known, and 1984 followed the next year. He was nominated for the Academy Award for Around the World in 80
+  Days (1956), which won best picture. He moved to Canada in 1981 and worked mostly on television
+  miniseries.
+timeline:
+- date: "1920-01-30"
+  text: "Born in London, England"
+- date: "1950"
+  text: "Waterfront"
+- date: "1955"
+  text: "The Dam Busters"
+- date: "1956"
+  text: "1984 and Around the World in 80 Days"
+- date: "1976"
+  text: "Logan's Run"
+- date: "1981"
+  text: "Moves to Canada"
+- date: "2018-04-25"
+  text: "Dies in Vancouver, Canada"
 sources:
 - title: Michael Anderson (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Anderson_(director)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Michael Anderson (director)"
   url: https://www.wikidata.org/wiki/Q539685
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - logans-run
 categories:

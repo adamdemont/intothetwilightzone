@@ -6,19 +6,46 @@ roles:
 - producer
 - director
 - inspired creator
-bio: >-
-  Leslie Stevens created The Outer Limits (ABC, 1963–65), the science-fiction anthology that became The Twilight
-  Zone's best-known rival and companion. He wrote and directed its pilot, "The Galaxy Being." A playwright and screenwriter,
-  he also directed the Esperanto-language horror film Incubus (1966), starring William Shatner, and later worked
-  on Buck Rogers in the 25th Century.
+born_place: "Washington, D.C."
+died_place: "Los Angeles, California"
 relevance: tangential
+bio: >-
+  Leslie Stevens created The Outer Limits (1963–65), the science fiction anthology that was the best-known
+  rival of The Twilight Zone, and wrote and directed its first episode, "The Galaxy Being." Born in
+  Washington, D.C., he began to study for the Naval Academy but turned to the theater. He served in the Army
+  Air Forces in the Second World War, and then went to the drama department at Yale. His plays include
+  Bullfight (1954), The Lovers, later filmed as The War Lord, and the Broadway comedy The Marriage-Go-Round.
+  For films he wrote The Left Handed Gun (1958), and he made Private Property (1960) and Incubus (1966),
+  which is spoken entirely in Esperanto. He also created the series Stoney Burke, produced Search (1972–73),
+  and wrote for the new Outer Limits in the 1990s.
+timeline:
+- date: "1924-02-03"
+  text: "Born in Washington, D.C."
+- date: "1954"
+  text: "Bullfight"
+- date: "1958"
+  text: "The Left Handed Gun, as writer"
+- date: "1960"
+  text: "Private Property"
+- date: "1962"
+  text: "Stoney Burke"
+- date: "1963"
+  text: "The Outer Limits"
+- date: "1966"
+  text: "Incubus, in Esperanto"
+- date: "1998-04-24"
+  text: "Dies in Los Angeles, California"
 sources:
+- title: "Leslie Stevens - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Leslie_Stevens
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Anthology series - Wikipedia
   url: https://en.wikipedia.org/wiki/Anthology_series
 - title: The Outer Limits (1963 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Outer_Limits_(1963_TV_series)
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - Inspired creators
 categories:

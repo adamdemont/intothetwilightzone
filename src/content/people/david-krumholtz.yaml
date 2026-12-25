@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1978-05-15'
 born_place: "New York City, New York"
-bio: >-
-  David Krumholtz appeared in "A Small Town" (2020), a second-season episode of Jordan Peele's revival in which
-  a grieving handyman discovers that repairs made to a model of his town come true in the real one. He is known
-  for Numb3rs, the Santa Clause films, 10 Things I Hate About You and Oppenheimer.
 relevance: core
 ids:
   wikidata: Q356086
   imdb: nm0472710
+bio: >-
+  David Krumholtz was Mayor Conway in "A Small Town" (2020). A church handyman, played by Damon Wayans Jr.,
+  finds a model of the town in the attic, and learns that whatever he mends in it is mended in the real
+  streets. Born in New York, Krumholtz was 13 when he won a part in the Broadway play Conversations with My
+  Father (1992). He was in Addams Family Values, and was the elf Bernard in The Santa Clause (1994). The Ice
+  Storm and 10 Things I Hate About You followed as he grew up. He was Charlie Eppes in Numb3rs (2005–10).
+  More recently he has been in The Deuce, on Broadway in Leopoldstadt (2022), and in Oppenheimer (2023) as
+  Isidor Rabi.
+timeline:
+- date: "1978-05-15"
+  text: "Born in New York City"
+- date: "1992"
+  text: "Conversations with My Father, on Broadway"
+- date: "1994"
+  text: "The Santa Clause"
+- date: "1999"
+  text: "10 Things I Hate About You"
+- date: "2005"
+  text: "Numb3rs, as Charlie Eppes"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"A Small Town,\" as Mayor Conway"
+- date: "2023"
+  text: "Oppenheimer, as Isidor Rabi"
 sources:
 - title: David Krumholtz - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Krumholtz
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: David Krumholtz"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

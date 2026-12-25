@@ -5,17 +5,37 @@ roles:
 - actor
 born: '1944-04-11'
 born_place: "St. Louis, Missouri"
-bio: >-
-  John Milius directed "Opening Day" (1985), a segment of the 1980s revival's first season, and made a cameo in
-  it. A screenwriter of Apocalypse Now (Oscar-nominated), Jeremiah Johnson and Magnum Force, he directed Big Wednesday,
-  Conan the Barbarian and Red Dawn and co-created HBO's Rome.
 relevance: core
 ids:
   wikidata: Q83859
   imdb: nm0587518
+bio: >-
+  John Milius directed "Opening Day" (1985), in which a man plots to kill his lover's husband on the first
+  morning of the duck season. Gerrit Graham and Chris Hubbell wrote it. Born in St. Louis, Missouri, Milius
+  studied film at the University of Southern California, and made his name as a writer. Jeremiah Johnson and
+  The Life and Times of Judge Roy Bean (both 1972) are from his scripts, and with Francis Ford Coppola he
+  had an Academy Award nomination for Apocalypse Now (1979). The films he directed include Dillinger (1973),
+  The Wind and the Lion (1975), Big Wednesday (1978), Conan the Barbarian (1982) and Red Dawn (1984), the
+  last of them the year before his Twilight Zone. He was one of the creators of the series Rome.
+timeline:
+- date: "1944-04-11"
+  text: "Born in St. Louis, Missouri"
+- date: "1972"
+  text: "Jeremiah Johnson, as a writer"
+- date: "1973"
+  text: "Dillinger, as director"
+- date: "1979"
+  text: "Apocalypse Now, as a writer"
+- date: "1982"
+  text: "Conan the Barbarian, as director"
+- date: "1984"
+  text: "Red Dawn, as director"
+- date: "1985-11-29"
+  text: "The Twilight Zone, \"Opening Day,\" as director"
 sources:
 - title: John Milius - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Milius
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: John Milius"
@@ -23,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

@@ -6,23 +6,44 @@ died_place: "Hollywood, California"
 roles:
 - actor
 - director
-bio: >-
-  Corey Allen guest-starred on Rod Serling's western The Loner in "Escort for a Dead Man" (1965). As an actor he
-  played the doomed gang leader Buzz in Rebel Without a Cause; he later became a television director, winning an
-  Emmy for Hill Street Blues and directing the pilot of Star Trek: The Next Generation.
 relevance: related
 ids:
   wikidata: Q1132617
   imdb: nm0001904
+bio: >-
+  Corey Allen was in "Escort for a Dead Man" (1965), an episode of Rod Serling's western The Loner. Born
+  Alan Cohen in Cleveland, Ohio, he took a degree at UCLA in 1954. The part he is remembered for came the
+  next year: Buzz, the gang leader in Rebel Without a Cause. Party Girl (1958) and The Chapman Report (1962)
+  are among his other films. He founded a touring theater company in 1959 and the Actors Theater in 1965,
+  taught acting, and in the 1960s began to direct for television. He won an Emmy in 1984 for an episode of
+  Hill Street Blues, and directed the first story of Star Trek: The Next Generation, and episodes of Deep
+  Space Nine.
+timeline:
+- date: "1934-06-29"
+  text: "Born in Cleveland, Ohio"
+- date: "1955"
+  text: "Rebel Without a Cause, as Buzz"
+- date: "1958"
+  text: "Party Girl"
+- date: "1965-12-18"
+  text: "The Loner, \"Escort for a Dead Man\""
+- date: "1984"
+  text: "Emmy for directing Hill Street Blues"
+- date: "1987"
+  text: "Star Trek: The Next Generation, as director"
+- date: "2010-06-27"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Corey Allen - Wikipedia
   url: https://en.wikipedia.org/wiki/Corey_Allen
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Corey Allen"
   url: https://www.wikidata.org/wiki/Q1132617
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

@@ -5,18 +5,38 @@ born: '1939-10-22'
 died: '2025-02-07'
 born_place: "Manhattan, New York"
 died_place: "Manhattan, New York"
-bio: >-
-  Tony Roberts appeared in Rod Serling's Night Gallery segment "The Messiah on Mott Street" (1971), about a dying
-  old man (Edward G. Robinson) awaiting the Messiah on Christmas Eve. A Tony-nominated Broadway actor, he was a
-  frequent Woody Allen collaborator in Annie Hall, Play It Again, Sam and Hannah and Her Sisters. He died in February
-  2025.
 relevance: related
 ids:
   wikidata: Q1235479
   imdb: nm0731634
+bio: >-
+  Tony Roberts was Dr. Morris Levine in "The Messiah on Mott Street" (1971), a Night Gallery story by Rod
+  Serling. The doctor looks after an old man, played by Edward G. Robinson, who is dying on the Lower East
+  Side of New York and waits for the Messiah to save him. Born in Manhattan, Roberts went to the High School
+  of Music & Art and Northwestern University, and was on Broadway from 1962. He had two Tony nominations,
+  for the musical How Now, Dow Jones (1968) and for the play Play It Again, Sam (1969). He was in the film
+  of that play, and then in Annie Hall (1977), as Rob, the best friend of Woody Allen's character, Stardust
+  Memories and Hannah and Her Sisters. His other films include Serpico, The Taking of Pelham One Two Three
+  and Amityville 3-D.
+timeline:
+- date: "1939-10-22"
+  text: "Born in Manhattan, New York"
+- date: "1962"
+  text: "Something About a Soldier, his Broadway debut"
+- date: "1968"
+  text: "Tony nomination for How Now, Dow Jones"
+- date: "1971-12-15"
+  text: "Night Gallery, \"The Messiah on Mott Street,\" as Dr. Morris Levine"
+- date: "1977"
+  text: "Annie Hall, as Rob"
+- date: "1986"
+  text: "Hannah and Her Sisters"
+- date: "2025-02-07"
+  text: "Dies in Manhattan, New York"
 sources:
 - title: Tony Roberts (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Roberts_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: Tony Roberts dead - Deadline
@@ -26,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

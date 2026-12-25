@@ -5,17 +5,39 @@ born: '1908-07-25'
 died: '1985-03-30'
 born_place: "San Leandro, California"
 died_place: "Torrance Memorial Medical Center, California"
-bio: >-
-  Harold Peary guest-starred in "The Sheriff of Fetterman's Crossing" (1965), a comic episode of Rod Serling's western
-  The Loner. He was famous for creating Throckmorton P. Gildersleeve on radio's Fibber McGee and Molly and its spin-off
-  The Great Gildersleeve.
 relevance: related
 ids:
   wikidata: Q3127630
   imdb: nm0669433
+bio: >-
+  Harold Peary was in "The Sheriff of Fetterman's Crossing" (1965), a comic episode of The Loner in which
+  Rod Serling makes fun of High Noon. Allan Sherman was the sheriff. Peary was one of the great voices of
+  radio. Born Harrold José Pereira de Faria in San Leandro, California, he was on the air there from 1923.
+  On Fibber McGee and Molly he created Throckmorton P. Gildersleeve, and the character got a program of his
+  own. The Great Gildersleeve began in 1941, and Peary was its star until 1950. He also played the part in
+  four films. He was later in A Tiger Walks (1964) and Clambake (1967), and was a voice in the Christmas
+  film Rudolph's Shiny New Year (1976).
+timeline:
+- date: "1908-07-25"
+  text: "Born in San Leandro, California"
+- date: "1923"
+  text: "First radio work"
+- date: "1938"
+  text: "Fibber McGee and Molly, as Gildersleeve"
+- date: "1941"
+  text: "The Great Gildersleeve"
+- date: "1950"
+  text: "The Harold Peary Show"
+- date: "1965-11-13"
+  text: "The Loner, \"The Sheriff of Fetterman's Crossing\""
+- date: "1976"
+  text: "Rudolph's Shiny New Year"
+- date: "1985-03-30"
+  text: "Dies in Torrance, California"
 sources:
 - title: Harold Peary - Wikipedia
   url: https://en.wikipedia.org/wiki/Harold_Peary
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Harold Peary"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

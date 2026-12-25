@@ -1,16 +1,46 @@
 name: William Dozier
 roles:
 - producer
-bio: Executive producer of Rod Serling's western The Loner (CBS, 1965–66).
+born: "1908-02-13"
+died: "1991-04-23"
+born_place: "Omaha, Nebraska"
+died_place: "Santa Monica, California"
 tz_credits:
 - series: The Loner
   work: The Loner
   role: executive producer
   ref: films/the-loner
+bio: >-
+  William Dozier was the executive producer of The Loner (1965–66), Rod Serling's western for CBS. In the
+  same season he created the series he is remembered for, Batman, which began in January 1966, and he was
+  himself its narrator, without a credit. He also made The Green Hornet. Born in Omaha, Nebraska, he
+  graduated from Creighton University in 1929. He was in charge of dramatic programs for CBS in the early
+  1950s, among them You Are There and Suspense, and was vice president for production at Screen Gems from
+  1959. As a film producer he helped to found Rampart Productions, which made Harriet Craig (1950). Now and
+  then he also acted.
+timeline:
+- date: "1908-02-13"
+  text: "Born in Omaha, Nebraska"
+- date: "1929"
+  text: "Graduates from Creighton University"
+- date: "1950"
+  text: "Harriet Craig"
+- date: "1959"
+  text: "Vice president for production at Screen Gems"
+- date: "1965-09-18"
+  text: "The Loner begins, with Dozier as executive producer"
+- date: "1966"
+  text: "Batman and The Green Hornet"
+- date: "1991-04-23"
+  text: "Dies in Santa Monica, California"
 sources:
+- title: "William Dozier - Wikipedia"
+  url: https://en.wikipedia.org/wiki/William_Dozier
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Wikipedia: The Loner (TV series)'
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 research_confidence: high
 relevance: related
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'
 locked: true

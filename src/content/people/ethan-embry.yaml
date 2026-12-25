@@ -1,6 +1,7 @@
 name: Ethan Embry
 roles:
 - actor
+born_place: "Huntington Beach, California"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: Time Lapse
@@ -8,10 +9,36 @@ tz_credits:
   ref: 2002/time-lapse
 born: '1978-06-13'
 bio: >-
-  Ethan Embry came up in 1990s films such as Empire Records, That Thing You Do! and Can't Hardly Wait,
-  and later had regular roles on Grace and Frankie and Once Upon a Time. In "Time Lapse" he played a hospital
-  orderly whose grasp of time begins to slip.
+  Ethan Embry has led an episode of two different revivals, and both are about one person in the body of
+  another. In "Time Lapse" (2002) he is Zack Walker, a hospital orderly who wakes from blackouts to learn
+  that a police officer has been using his body for an urgent mission. In "The Who of You" (2020) he is
+  Harry Pine, a struggling actor who robs a bank and finds he can jump from body to body to get away. Born
+  in Huntington Beach, California, Embry acted from childhood, and was in Dutch (1991), Empire Records
+  (1995), That Thing You Do! (1996), as the bass player, and Can't Hardly Wait (1998). On television he was
+  in FreakyLinks and Brotherhood, and was Coyote Bergstein through Grace and Frankie (2015–22). He played
+  the astronaut Pete Conrad in First Man (2018).
+timeline:
+- date: "1978-06-13"
+  text: "Born in Huntington Beach, California"
+- date: "1991"
+  text: "Dutch"
+- date: "1995"
+  text: "Empire Records"
+- date: "1998"
+  text: "Can't Hardly Wait"
+- date: "2002-10-09"
+  text: "The Twilight Zone, \"Time Lapse,\" as Zack Walker"
+- date: "2015"
+  text: "Grace and Frankie, as Coyote Bergstein"
+- date: "2018"
+  text: "First Man"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"The Who of You,\" as Harry Pine"
 sources:
+- title: "Ethan Embry - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Ethan_Embry
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

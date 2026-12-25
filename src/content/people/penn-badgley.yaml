@@ -1,6 +1,7 @@
 name: Penn Badgley
 roles:
 - actor
+born_place: "Baltimore, Maryland"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: Homecoming
@@ -8,9 +9,33 @@ tz_credits:
   ref: 2002/homecoming
 born: '1986-11-01'
 bio: >-
-  Penn Badgley found fame as Dan Humphrey on Gossip Girl and later starred as Joe Goldberg on the thriller
-  series You. As a teenager he played the son of a Delta Force officer in "Homecoming."
+  Penn Badgley was 16 when "Homecoming" was shown in 2003. He is Trace Malone, whose father, a discharged
+  Delta Force officer played by Gil Bellows, comes home and wants to make up for lost time, but has a secret
+  to hide. Born in Baltimore, Maryland, Badgley began in children's theater in Washington State and in voice
+  work. He was in the soap opera The Young and the Restless in 2000 and 2001, and had the lead in the comedy
+  Do Over (2002). He became known as Dan Humphrey in Gossip Girl (2007–12). His films include Easy A, Margin
+  Call, and Greetings from Tim Buckley, in which he plays the singer Jeff Buckley. He was Joe Goldberg, the
+  lead of the thriller You, from 2018 to 2025.
+timeline:
+- date: "1986-11-01"
+  text: "Born in Baltimore, Maryland"
+- date: "2000"
+  text: "The Young and the Restless"
+- date: "2002"
+  text: "Do Over"
+- date: "2003-05-07"
+  text: "The Twilight Zone, \"Homecoming,\" as Trace Malone"
+- date: "2007"
+  text: "Gossip Girl, as Dan Humphrey"
+- date: "2012"
+  text: "Greetings from Tim Buckley"
+- date: "2018"
+  text: "You, as Joe Goldberg"
 sources:
+- title: "Penn Badgley - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Penn_Badgley
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

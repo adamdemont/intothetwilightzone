@@ -1,6 +1,7 @@
 name: Amber Tamblyn
 roles:
 - actor
+born_place: "Santa Monica, California"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: Evergreen
@@ -8,11 +9,34 @@ tz_credits:
   ref: 2002/evergreen
 born: '1983-05-14'
 bio: >-
-  Amber Tamblyn started on General Hospital, earned an Emmy nomination for Joan of Arcadia and starred
-  in The Sisterhood of the Traveling Pants films, while also publishing poetry and fiction. She starred
-  in "Evergreen," the first segment of the 2002 series' premiere, as a rebellious teenager sent to an
-  eerily perfect gated community.
+  Amber Tamblyn was Jenna in "Evergreen" (2002), the first story of the first night of the 2002 series.
+  Jenna is a defiant teenager whose family moves to a spotless gated community, where the neighbors take her
+  small rebellions far more seriously than she expects. Born in Santa Monica, California, Tamblyn had been
+  on General Hospital as Emily Quartermaine from 1995 to 2001. The year after "Evergreen" she was the lead
+  of Joan of Arcadia, with nominations for an Emmy and a Golden Globe. Her films include The Sisterhood of
+  the Traveling Pants (2005), Stephanie Daley (2006) and 127 Hours (2010), and she was in the series House
+  and Two and a Half Men. She directed Paint It Black (2016). She is also a poet, with Free Stallion, Bang
+  Ditto and Dark Sparkler, and the author of the novel Any Man (2018).
+timeline:
+- date: "1983-05-14"
+  text: "Born in Santa Monica, California"
+- date: "1995"
+  text: "General Hospital, as Emily Quartermaine"
+- date: "2002-09-18"
+  text: "The Twilight Zone, \"Evergreen,\" as Jenna"
+- date: "2003"
+  text: "Joan of Arcadia"
+- date: "2005"
+  text: "The Sisterhood of the Traveling Pants; Free Stallion, poems"
+- date: "2016"
+  text: "Paint It Black, as director"
+- date: "2018"
+  text: "Any Man"
 sources:
+- title: "Amber Tamblyn - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Amber_Tamblyn
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

@@ -1,6 +1,7 @@
 name: Titus Welliver
 roles:
 - actor
+born_place: "New Haven, Connecticut"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: The Monsters Are on Maple Street
@@ -8,10 +9,33 @@ tz_credits:
   ref: 2002/the-monsters-are-on-maple-street
 born: '1962-03-12'
 bio: >-
-  Titus Welliver is a prolific character actor seen on Deadwood, Lost and Sons of Anarchy, and he played
-  the title detective on Bosch for seven seasons. He appeared in "The Monsters Are on Maple Street" as
-  one of the residents who turn on each other.
+  Titus Welliver was Dylan in "The Monsters Are on Maple Street" (2003), one of the neighbors who turn on a
+  newly arrived family when the power fails. Debbie Allen directed this new version of Rod Serling's story
+  of 1960. Born in New Haven, Connecticut, Welliver studied drama at New York University and took classes at
+  the HB Studio in New York. His first films were Navy SEALs (1990) and The Doors (1991). He was Silas Adams
+  in Deadwood (2004–06), Jimmy O'Phelan in Sons of Anarchy, and the Man in Black in Lost. His films include
+  Gone Baby Gone, The Town and Argo. He was the lead of Bosch, as Detective Harry Bosch, from 2014 to 2021,
+  and again in Bosch: Legacy until 2025.
+timeline:
+- date: "1962-03-12"
+  text: "Born in New Haven, Connecticut"
+- date: "1990"
+  text: "Navy SEALs"
+- date: "2003-02-19"
+  text: "The Twilight Zone, \"The Monsters Are on Maple Street,\" as Dylan"
+- date: "2004"
+  text: "Deadwood, as Silas Adams"
+- date: "2009"
+  text: "Lost, as the Man in Black"
+- date: "2010"
+  text: "The Town"
+- date: "2014"
+  text: "Bosch, as Harry Bosch"
 sources:
+- title: "Titus Welliver - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Titus_Welliver
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

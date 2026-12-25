@@ -5,17 +5,39 @@ born: '1926-09-17'
 died: '2007-05-06'
 born_place: "Los Angeles, California"
 died_place: "Hollywood Hills, California"
-bio: >-
-  Curtis Harrington directed "Voices in the Earth" (1987), a 1980s-revival segment about a scholar who returns to
-  a dead Earth and hears its ghosts. An experimental filmmaker turned genre director, he made Night Tide (1961),
-  What's the Matter with Helen? and Whoever Slew Auntie Roo?, plus television movies and episodes of Dynasty.
 relevance: core
 ids:
   wikidata: Q738839
   imdb: nm0364252
+bio: >-
+  Curtis Harrington directed "Voices in the Earth" (1987), written by Alan Brennert. An old historian,
+  played by Martin Balsam, joins an expedition to the ruined Earth, generations after the human race has
+  left it, and finds that it may not be empty. Born in Los Angeles, Harrington made his first short film,
+  Fall of the House of Usher, in 1942, and was one of the experimental filmmakers of the 1940s and 1950s. He
+  published a book on the director Josef von Sternberg in 1948. Night Tide (1961) was his first feature. His
+  other films include Queen of Blood, Games, Whoever Slew Auntie Roo? (1971), and for television The Cat
+  Creature and Killer Bees. He also directed episodes of Charlie's Angels, Wonder Woman and Dynasty.
+timeline:
+- date: "1926-09-17"
+  text: "Born in Los Angeles, California"
+- date: "1942"
+  text: "Fall of the House of Usher, a short film"
+- date: "1961"
+  text: "Night Tide, his first feature"
+- date: "1967"
+  text: "Games"
+- date: "1971"
+  text: "Whoever Slew Auntie Roo?"
+- date: "1973"
+  text: "The Cat Creature"
+- date: "1987-07-10"
+  text: "The Twilight Zone, \"Voices in the Earth,\" as director"
+- date: "2007-05-06"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Curtis Harrington - Wikipedia
   url: https://en.wikipedia.org/wiki/Curtis_Harrington
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Curtis Harrington"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
