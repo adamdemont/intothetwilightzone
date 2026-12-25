@@ -1,6 +1,6 @@
 # How we write a review
 
-Status: proposed 2026-12-25, waiting for Adam. The sample is `src/content/blog/time-enough-at-last-review.md`.
+Status: approved by Adam on December 25, 2026. The sample is `src/content/blog/time-enough-at-last-review.md`.
 Start one with `npm run new -- review 1959/walking-distance`. `npm run check:data` holds a published review to these rules.
 
 **Length:** up to 1,500 words of writing. A work with little to say about it gets 700 to 900 words, never padding.
