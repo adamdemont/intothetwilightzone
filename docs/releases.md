@@ -3,6 +3,14 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — No more sounds or door
+
+- The era sounds, the Sound switch, the read-aloud choice and the door on the home page are gone. The home page opens straight away.
+- The moving background, the Motion switch, the channel change, the sitting room and the story openings stay.
+
+Known not to work yet:
+- Nothing new.
+
 ## 2026-12-25 — The site has a door, a sky and a sound
 
 Visitors can now:

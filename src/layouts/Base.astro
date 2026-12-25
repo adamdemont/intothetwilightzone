@@ -85,15 +85,11 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
         if (t && OLD[t]) { t = OLD[t]; localStorage.setItem('tz-theme', t); }
         if (KNOWN.includes(t)) document.documentElement.dataset.theme = t; else if (t) localStorage.removeItem('tz-theme');
       } catch (e) {}
-      // The Sound and Motion switches (public/zone.js, decision 0027), also before the first paint. The door opens the
-      // home page once, for someone arriving at it from outside the site and not from a search engine, or at /?door.
+      // The Motion switch (public/zone.js, decision 0027), also before the first paint.
       {
-        const on = (c) => document.documentElement.classList.add(c), get = (k) => { try { return localStorage.getItem(k); } catch (e) { return ''; } };
-        const still = (get('tz-motion') || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')) === 'off';
-        if (still) on('still');
-        if (get('tz-sound') === 'on') on('sound-on');
-        const from = document.referrer, inside = from.startsWith(location.origin), searching = /\/\/([^/]*\.)?(google|bing|duckduckgo|yahoo|ecosia|brave|yandex|baidu|startpage|qwant)\./.test(from);
-        if (location.pathname === '/' && (location.search === '?door' || (!location.search && !still && get('tz-door') === null && !inside && !searching))) on('at-door');
+        let motion;
+        try { motion = localStorage.getItem('tz-motion'); } catch (e) {}
+        if ((motion || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')) === 'off') document.documentElement.classList.add('still');
       }
     </script>
     <link rel="stylesheet" href="/tokens.css" />
@@ -121,8 +117,6 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
             </ul>
           </nav>
           <div class="util-end">
-            <input class="zone-volume" data-volume type="range" min="5" max="100" step="5" value="60" aria-label="Volume" />
-            <button type="button" class="sense" data-sound>Sound <span class="is-on">on</span><span class="is-off">off</span></button>
             <button type="button" class="sense" data-motion>Motion <span class="is-on">on</span><span class="is-off">off</span></button>
             <label class="theme-pick">Theme <select data-theme-pick>{THEMES.map(([v, l]) => <option value={v}>{l}</option>)}</select></label>
             <AccountSlot />
@@ -170,7 +164,7 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
             {nav.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
             <li><AccountSlot compact /></li>
             <li><label class="theme-pick">Theme <select data-theme-pick>{THEMES.map(([v, l]) => <option value={v}>{l}</option>)}</select></label></li>
-            <li class="senses"><button type="button" class="sense" data-sound>Sound <span class="is-on">on</span><span class="is-off">off</span></button> <button type="button" class="sense" data-motion>Motion <span class="is-on">on</span><span class="is-off">off</span></button></li>
+            <li class="senses"><button type="button" class="sense" data-motion>Motion <span class="is-on">on</span><span class="is-off">off</span></button></li>
           </ul>
         </nav>
         <a class="icon-btn header-search" href="/search/" aria-label="Search the site" aria-controls="quick-search" aria-expanded="false">

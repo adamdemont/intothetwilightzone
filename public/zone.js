@@ -1,56 +1,16 @@
-// Sights and sounds on every page (decision 0027; plan docs/plans/sights-and-sounds-2026-12-25.md).
+// Motion on every page (decision 0027; plan docs/plans/sights-and-sounds-2026-12-25.md).
 //
-// 1. The Sound and Motion switches in the header. Sound is off until a visitor turns it on; Motion follows the device's
-//    reduced-motion setting until they choose. Both choices stay in this browser. The small script at the top of
-//    Base.astro puts the classes "still" and "sound-on" on <html> before the first paint; this file does the rest.
-// 2. The moving sky: each era's background, redrawn slowly behind the page.
+// 1. The moving sky: each era's background, redrawn slowly behind the page.
+// 2. The Motion switch in the header. It follows the device's reduced-motion setting until the visitor chooses, and the
+//    choice stays in this browser. The small script at the top of Base.astro puts the class "still" on <html> before the
+//    first paint; this file does the rest.
 // 3. The channel change: half a second of snow when the theme changes.
-// The door, the changing room and the story openings have their own components (src/components/zone/) and call
-// window.zone for motion and sound effects.
 (() => {
   const root = document.documentElement;
   const save = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
-  const read = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const era = () => root.dataset.theme || '1959';
   const moving = () => !root.classList.contains('still');
-  const soundOn = () => root.classList.contains('sound-on');
-
-  // ---- 1. Sound ----
-  let ctx, audio, loading;
-  const volume = () => Number(read('tz-volume') ?? 60) / 100;
-  const load = () => (loading ??= import('/zone-audio.js').then((m) => { audio = m.zoneAudio(ctx); audio.volume(volume()); return audio; }));
-  // A browser lets a page make sound only after the visitor has pressed something, so a saved "on" waits for that.
-  function startSound() {
-    const C = window.AudioContext || window.webkitAudioContext;
-    if (!C) return Promise.resolve();
-    ctx ??= new C();
-    ctx.resume();
-    return load().then(() => { if (soundOn() && !audio.playing()) audio.play(era()); });
-  }
-  const armed = () => { if (soundOn() && !audio?.playing()) startSound(); disarm(); };
-  const disarm = () => ['pointerdown', 'keydown'].forEach((t) => document.removeEventListener(t, armed, true));
-  function setSound(on, keep = true) {
-    root.classList.toggle('sound-on', on);
-    if (keep) save('tz-sound', on ? 'on' : 'off');
-    disarm();
-    return on ? startSound() : audio?.stop();
-  }
-  if (soundOn()) {
-    ['pointerdown', 'keydown'].forEach((t) => document.addEventListener(t, armed, true));
-    if (navigator.userActivation?.hasBeenActive) armed();
-  }
-  document.querySelectorAll('[data-sound]').forEach((b) => b.addEventListener('click', () => setSound(!soundOn())));
-  document.querySelectorAll('[data-volume]').forEach((r) => {
-    r.value = String(volume() * 100);
-    r.addEventListener('input', () => { save('tz-volume', r.value); audio?.volume(r.value / 100); });
-  });
-  document.addEventListener('visibilitychange', () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });
-  addEventListener('pagehide', () => ctx?.suspend());
-  addEventListener('pageshow', (e) => { if (e.persisted) ctx?.resume(); });
-  // A trailer, song or podcast on the page has the floor: the era's sound stops for this page.
-  document.addEventListener('click', (e) => { if (e.target.closest('[data-embed], [data-audio]') && soundOn()) setSound(false, false); });
-
-  // ---- 2. The moving sky ----
+  // ---- 1 and 2. The moving sky and its switch ----
   const canvas = document.createElement('canvas');
   canvas.className = 'zone-sky';
   canvas.setAttribute('aria-hidden', 'true');
@@ -133,10 +93,5 @@
   document.querySelectorAll('[data-theme-pick]').forEach((s) => s.addEventListener('change', () => {
     if (moving()) snow();
     tint();
-    if (audio?.playing()) { audio.tune(); audio.play(era()); }
   }));
-
-  // For the door, the changing room and the story openings.
-  window.zone = { moving, soundOn, setSound, sfx: (name) => { if (soundOn() && audio) audio[name](); } };
-  document.dispatchEvent(new Event('zone:ready'));
 })();
