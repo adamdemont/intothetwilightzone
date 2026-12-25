@@ -42,7 +42,6 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 
 | # | Task | Blocks |
 |---|---|---|
-| 2 | A Cloudflare budget alert (Manage Account > Billing > Billable Usage > Create budget alert). It emails him; it does not stop use. | Nothing; it warns before a repeat of the $222 bill |
 | 6 | The other setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | Nothing; do them when convenient |
 | 3 | A street-style postal address and a phone for the copyright contact, never his home. Claude owes him options with costs first: the [Copyright Office](https://copyright.gov/dmca-directory/faq.html) allows a PO box for the agent only, not for the site operator, unless it grants a waiver. | **Before outreach** |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
@@ -57,5 +56,6 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 - The six questions of 2026-12-24
 - Database migrations 0003 to 0008 pasted and confirmed (2026-12-15)
 - Cloudflare Web Analytics turned off (2026-12-24)
+- Cloudflare budget alert: an email when usage charges reach $1 (2026-12-24). The new billing period began 2026-12-25 at $0, no rows written
 - The five priority setup checks: Bluehost auto-renew, card and lock (domain paid to 2027-04-13); Cloudflare two-factor and backup codes; GitHub two-factor and recovery codes; Microsoft sign-in methods; secret scanning and push protection, read as on from the repository settings (2026-12-24)
 - Vote alerts to help@ (`VOTE_ALERT_EMAIL`), added in Cloudflare (2026-12-24)
