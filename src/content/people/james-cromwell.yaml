@@ -3,17 +3,41 @@ roles:
 - actor
 born: '1940-01-27'
 born_place: "Los Angeles, California"
-bio: >-
-  James Cromwell appeared in "A Message from Charity" (1985), a 1980s-revival segment about a modern boy who makes
-  telepathic contact with a girl in colonial Massachusetts. Known for his towering height, he earned an Academy
-  Award nomination for Babe and appeared in L.A. Confidential, The Green Mile and Succession.
 relevance: core
 ids:
   wikidata: Q299483
   imdb: nm0000342
+bio: >-
+  James Cromwell was Obediah Payne in "A Message from Charity" (1985), about a feverish boy of today who
+  shares his thoughts with a girl of the colonial era, Charity Payne. Alan Brennert wrote it. Born in Los
+  Angeles, Cromwell took a degree at Carnegie Mellon University in 1964 and trained at HB Studio. His first
+  television part was on The Rockford Files (1974) and his first film Murder by Death (1976). Ten years
+  after his Twilight Zone he played the farmer in Babe, and was nominated for an Oscar. Star Trek: First
+  Contact, L.A. Confidential and The Green Mile followed, and The Queen in 2006. He won an Emmy for American
+  Horror Story: Asylum in 2013, and had three nominations for Succession.
+timeline:
+- date: "1940-01-27"
+  text: "Born in Los Angeles, California"
+- date: "1974"
+  text: "The Rockford Files, his first television part"
+- date: "1976"
+  text: "Murder by Death, his first film"
+- date: "1985-11-01"
+  text: "The Twilight Zone, \"A Message from Charity,\" as Obediah Payne"
+- date: "1995"
+  text: "Babe; Oscar nomination"
+- date: "1996"
+  text: "Star Trek: First Contact"
+- date: "1997"
+  text: "L.A. Confidential"
+- date: "2013"
+  text: "Emmy for American Horror Story: Asylum"
+- date: "2018"
+  text: "Succession"
 sources:
 - title: James Cromwell - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Cromwell
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: James Cromwell"
@@ -21,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

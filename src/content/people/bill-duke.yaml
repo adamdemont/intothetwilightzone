@@ -4,17 +4,43 @@ roles:
 - actor
 born: '1943-02-26'
 born_place: "Poughkeepsie, New York"
-bio: >-
-  Bill Duke directed "The Junction" (1987), a 1980s-revival segment about two miners from different eras trapped
-  together underground. Known as an imposing screen actor in Commando and Predator, he became a respected director
-  of television and of features including A Rage in Harlem, Deep Cover and Sister Act 2.
 relevance: core
 ids:
   wikidata: Q722312
   imdb: nm0004886
+bio: >-
+  Bill Duke directed "The Junction" (1987), about a modern miner trapped by a cave-in who finds that he
+  shares the dark with a miner from 1912. Born in Poughkeepsie, New York, Duke studied at Boston University,
+  New York University and the American Film Institute. Most people first knew him as an actor, from Car Wash
+  (1976), American Gigolo (1980), Commando (1985) and Predator, which came out in the year of his Twilight
+  Zone. By then he had also directed The Killing Floor, which won a jury prize at the Sundance festival. He
+  went on to direct A Rage in Harlem (1991), which was in competition at Cannes, Deep Cover (1992) and
+  Sister Act 2 (1993), and the documentary Dark Girls (2011). He was Agent Odell in Black Lightning.
+timeline:
+- date: "1943-02-26"
+  text: "Born in Poughkeepsie, New York"
+- date: "1976"
+  text: "Car Wash, his first film"
+- date: "1984"
+  text: "Directs The Killing Floor"
+- date: "1985"
+  text: "Commando"
+- date: "1987"
+  text: "Predator"
+- date: "1987-02-21"
+  text: "The Twilight Zone, \"The Junction,\" as director"
+- date: "1991"
+  text: "Directs A Rage in Harlem"
+- date: "1992"
+  text: "Directs Deep Cover"
+- date: "1993"
+  text: "Directs Sister Act 2"
+- date: "2018"
+  text: "Black Lightning"
 sources:
 - title: Bill Duke - Wikipedia
   url: https://en.wikipedia.org/wiki/Bill_Duke
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Bill Duke"
@@ -22,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/actors

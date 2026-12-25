@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1961-04-02'
 born_place: "Washington, D.C., District of Columbia"
-bio: >-
-  Christopher Meloni starred with Jenna Elfman in "A Human Face" (2020), the second-season episode of the Jordan
-  Peele revival about grieving parents visited by an alien that takes their dead daughter's form. He is best known
-  as Detective Elliot Stabler on Law & Order: Special Victims Unit and Organized Crime, and as Chris Keller on Oz.
 relevance: core
 ids:
   wikidata: Q380095
   imdb: nm0005221
+bio: >-
+  Christopher Meloni was Robert in "A Human Face" (2020), a father clearing out his dead daughter's room
+  with his wife, played by Jenna Elfman, when a strange visitor turns up in the basement. It was in the
+  second season of the 2019 series. Born in Washington, D.C., Meloni took a degree in history at the
+  University of Colorado in 1983 and then studied acting under Sanford Meisner at the Neighborhood Playhouse
+  in New York. He was Chris Keller on Oz from 1998 to 2003, and at the same time Detective Elliot Stabler on
+  Law & Order: Special Victims Unit, with an Emmy nomination in 2006. He left in 2011 and brought Stabler
+  back ten years later in Organized Crime. Between them he was in True Blood, Man of Steel, The Handmaid's
+  Tale and Happy!, which he also helped produce.
+timeline:
+- date: "1961-04-02"
+  text: "Born in Washington, D.C."
+- date: "1998"
+  text: "Oz, as Chris Keller"
+- date: "1999"
+  text: "Law & Order: Special Victims Unit, as Elliot Stabler"
+- date: "2013"
+  text: "Man of Steel and 42"
+- date: "2017"
+  text: "Happy!"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"A Human Face,\" as Robert"
+- date: "2021"
+  text: "Law & Order: Organized Crime"
 sources:
 - title: Christopher Meloni - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Meloni
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2019 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2019_TV_series)_episodes
 - title: "Wikidata: Christopher Meloni"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

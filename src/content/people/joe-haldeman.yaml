@@ -3,17 +3,40 @@ roles:
 - author
 born: '1943-06-09'
 born_place: "Oklahoma City, Oklahoma"
-bio: >-
-  Joe Haldeman wrote the story "I of Newton," adapted by Alan Brennert for the 1985 revival segment in which a math
-  professor (Ron Glass) accidentally summons the Devil (Sherman Hemsley) and must stump him to save his soul. A
-  Vietnam veteran, Haldeman won Hugo and Nebula awards for The Forever War and was named an SFWA Grand Master.
 relevance: core
 ids:
   wikidata: Q347461
   imdb: nm0354807
+bio: >-
+  Joe Haldeman wrote the story behind "I of Newton" (1985), in which a mathematics professor carelessly
+  offers his soul for the answer to a problem, and a demon arrives to collect. Alan Brennert wrote the
+  script, with Sherman Hemsley as the professor and Ron Glass as the demon. It was one of Haldeman's first
+  stories, sold to Amazing Stories for $15. Born in Oklahoma City, he took a degree in physics and astronomy
+  at the University of Maryland, was drafted in 1967, and was wounded in Vietnam as a combat engineer. The
+  war is behind his most famous novel, The Forever War (1974), which won the Hugo, Nebula and Locus awards.
+  Forever Peace won the Hugo and Nebula in 1998. He taught writing at MIT from 1983 to 2014, wrote the film
+  Robot Jox, and is a Grand Master of the Science Fiction Writers of America.
+timeline:
+- date: "1943-06-09"
+  text: "Born in Oklahoma City, Oklahoma"
+- date: "1967"
+  text: "Drafted, and serves in Vietnam"
+- date: "1974"
+  text: "The Forever War"
+- date: "1983"
+  text: "Begins teaching writing at MIT"
+- date: "1985-12-13"
+  text: "The Twilight Zone, \"I of Newton,\" from his story"
+- date: "1998"
+  text: "Hugo and Nebula awards for Forever Peace"
+- date: "2010"
+  text: "Named Grand Master"
+- date: "2012"
+  text: "Science Fiction Hall of Fame"
 sources:
 - title: Joe Haldeman - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Haldeman
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Joe Haldeman"
@@ -21,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers

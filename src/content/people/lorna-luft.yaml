@@ -4,17 +4,38 @@ roles:
 - singer
 born: '1952-11-21'
 born_place: "Santa Monica, California"
-bio: >-
-  Lorna Luft appeared in "Children's Zoo" (1985), the 1980s-revival segment in which an unhappy girl gets to choose
-  new parents from a zoo of caged adults. The daughter of Judy Garland and Sid Luft, she is a cabaret and stage
-  performer who starred in Grease 2.
 relevance: core
 ids:
   wikidata: Q448983
   imdb: nm0005167
+bio: >-
+  Lorna Luft was Sheila Cunningham in "Children's Zoo" (1985), the mother of a lonely girl whose parents are
+  too busy quarreling to notice her, until an invitation comes to a very unusual zoo. Robert Downey Sr.
+  directed it. Born in Santa Monica, California, the daughter of Judy Garland and Sid Luft, she first
+  appeared on television at 11, on The Judy Garland Show, and sang with her mother at the Palace Theatre in
+  New York in 1967. She made her Broadway debut in Promises, Promises in 1971. She was in Grease 2 (1982),
+  and joined the cast of Trapper John, M.D. in the season of her Twilight Zone. Her memoir, Me and My
+  Shadows (1998), became an Emmy-winning miniseries that she helped produce. She has sung on stage for most
+  of her life, and made her first album in 2007.
+timeline:
+- date: "1952-11-21"
+  text: "Born in Santa Monica, California"
+- date: "1963"
+  text: "The Judy Garland Show"
+- date: "1971"
+  text: "Promises, Promises, her Broadway debut"
+- date: "1982"
+  text: "Grease 2"
+- date: "1985-10-11"
+  text: "The Twilight Zone, \"Children's Zoo,\" as Sheila Cunningham"
+- date: "1998"
+  text: "Me and My Shadows, her memoir"
+- date: "2007"
+  text: "Songs My Mother Taught Me, her first album"
 sources:
 - title: Lorna Luft - Wikipedia
   url: https://en.wikipedia.org/wiki/Lorna_Luft
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Lorna Luft"
@@ -22,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

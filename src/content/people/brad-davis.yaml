@@ -1,19 +1,46 @@
 name: Brad Davis
 roles:
 - actor
+born_place: "Tallahassee, Florida"
 born: '1949-11-06'
 died: '1991-09-08'
-bio: >-
-  Brad Davis played Arthur Lewis, the husband of a woman tempted to push a button that will kill a stranger, in
-  the 1986 adaptation of Richard Matheson's "Button, Button." He won a Golden Globe for Midnight Express and starred
-  in Chariots of Fire and Querelle before his death from AIDS-related illness.
 relevance: core
+bio: >-
+  Brad Davis was Arthur Lewis in "Button, Button" (1986), the husband in a couple short of money who are
+  left a box with a single button. Press it, and they will be rich, and someone they do not know will die.
+  Richard Matheson wrote it from his own story, and Mare Winningham played the wife. Born in Tallahassee,
+  Florida, Davis trained at the American Academy of Dramatic Arts. After the miniseries Roots he made his
+  film debut as Billy Hayes in Midnight Express (1978), and won a Golden Globe as the year's new star, with
+  BAFTA nominations too. He was the American runner Jackson Scholz in Chariots of Fire (1981) and had the
+  title role in Querelle (1982). On the stage he was Ned Weeks in The Normal Heart in 1985. He was Captain
+  Queeg in The Caine Mutiny Court-Martial (1988).
+timeline:
+- date: "1949-11-06"
+  text: "Born in Tallahassee, Florida"
+- date: "1976"
+  text: "Roots"
+- date: "1978"
+  text: "Midnight Express, as Billy Hayes"
+- date: "1981"
+  text: "Chariots of Fire"
+- date: "1982"
+  text: "Querelle"
+- date: "1985"
+  text: "The Normal Heart, as Ned Weeks"
+- date: "1986-03-07"
+  text: "The Twilight Zone, \"Button, Button,\" as Arthur Lewis"
+- date: "1988"
+  text: "The Caine Mutiny Court-Martial"
+- date: "1991-09-08"
+  text: "Dies in California"
 sources:
 - title: Brad Davis - Wikipedia
-  url: https://en.wikipedia.org/wiki/Brad_Davis
+  url: https://en.wikipedia.org/wiki/Brad_Davis_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

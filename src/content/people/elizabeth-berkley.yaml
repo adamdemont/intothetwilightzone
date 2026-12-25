@@ -3,16 +3,39 @@ roles:
 - actor
 born: '1972-07-28'
 born_place: "Farmington Hills, Michigan"
-bio: >-
-  Elizabeth Berkley appeared in "Sanctuary" (2002), an episode of the UPN Twilight Zone revival. She played Jessie
-  Spano on Saved by the Bell and starred in Paul Verhoeven's Showgirls (1995), and later appeared on CSI: Miami.
 relevance: core
 ids:
   wikidata: Q129831
   imdb: nm0000924
+bio: >-
+  Elizabeth Berkley was Marisa Sanborn in "Sanctuary" (2002), one of two agents who live in a timeless
+  paradise until an injured motorcyclist arrives with a cell phone. Rob Estes played her partner. Born in
+  Farmington Hills, Michigan, she danced from the age of four and studied ballet and acting in Detroit. She
+  was Jessie Spano on Saved by the Bell from 1989 to 1993. In 1995 she took the lead in Showgirls. She was
+  in The First Wives Club (1996), whose cast won an award from the National Board of Review, Any Given
+  Sunday, and Roger Dodger, which came out in the year of her Twilight Zone. She was later on CSI: Miami,
+  returned as Jessie in the new Saved by the Bell (2020–21), and was in Shell (2024).
+timeline:
+- date: "1972-07-28"
+  text: "Born in Farmington Hills, Michigan"
+- date: "1989"
+  text: "Saved by the Bell, as Jessie Spano"
+- date: "1995"
+  text: "Showgirls"
+- date: "1996"
+  text: "The First Wives Club"
+- date: "2002"
+  text: "Roger Dodger"
+- date: "2002-11-20"
+  text: "The Twilight Zone, \"Sanctuary,\" as Marisa Sanborn"
+- date: "2008"
+  text: "CSI: Miami"
+- date: "2020"
+  text: "Saved by the Bell returns"
 sources:
 - title: Elizabeth Berkley - Wikipedia
   url: https://en.wikipedia.org/wiki/Elizabeth_Berkley
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Elizabeth Berkley"
@@ -20,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Thirty-five well-known faces, and the other narrator
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 35 of the best-known people whose pages were still short, among them Debbie Allen, James Cromwell, Annie Potts, Gene Barry, Greta Lee, Jurnee Smollett and Chris O'Dowd, and the writers Greg Bear and Joe Haldeman.
+- Meet Robin Ward, who narrated the last 30 episodes of the 1985 series.
+- See one more mistake put right on the Corrections page: who played whom in "I of Newton".
+
+Known not to work yet:
+- 653 of the 1876 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — Fifty-one more people of the revivals
 
 Visitors can now:

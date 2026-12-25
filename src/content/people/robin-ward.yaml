@@ -7,15 +7,33 @@ tz_credits:
   role: narrator
 born: '1944-04-01'
 born_place: "Canada"
-bio: >-
-  Canadian actor and broadcaster Robin Ward replaced Charles Aidman as narrator for the 1985 revival's
-  Canadian-produced third season (1988–89), and also re-recorded Aidman's narrations when the earlier
-  episodes were re-edited into half-hour form for syndication.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Robin_Ward_(television_personality)
 ids:
   wikidata: Q3437138
   imdb: nm0911816
+bio: >-
+  Robin Ward is the narrator of the third season of the 1985 series, 30 half-hour episodes made in Canada
+  and shown from September 1988 to April 1989. He took over from Charles Aidman, and also recorded Aidman's
+  narrations again when the earlier episodes were cut into half-hours for syndication. Like Aidman, he is
+  heard and never seen. A Canadian broadcaster and actor, he sang in a Toronto folk group, the Allen-Ward
+  Trio, in the 1960s. His films include Explosion (1969), The Girl in Blue (1973), Sudden Fury (1975) and
+  Thrillkill (1984), and he was in the science fiction series The Starlost (1973–74). He was the host of To
+  Tell the Truth in 1980 and 1981 and of the Canadian game show Guess What from 1982 to 1988, and for years
+  a weather and entertainment reporter for CFTO in Toronto.
+timeline:
+- date: "1973"
+  text: "The Starlost"
+- date: "1980"
+  text: "Host of To Tell the Truth"
+- date: "1982"
+  text: "Host of Guess What"
+- date: "1988-09-24"
+  text: "The Twilight Zone, first of 30 episodes as narrator"
+- date: "1989-04-15"
+  text: "The Twilight Zone, \"Father and Son Game,\" his last as narrator"
+- date: "2010"
+  text: "Narrator of Greatest Tank Battles"
 sources:
 - title: The Twilight Zone (1985 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(1985_TV_series)
@@ -24,8 +42,10 @@ sources:
     https://professors-horror-host-tome.com/Hosts/USA/USA-Hosts-The_Twilight_Zone-Robin_Ward+Charles_Aidman.htm
 - title: Robin Ward (television personality) - Wikipedia
   url: https://en.wikipedia.org/wiki/Robin_Ward_(television_personality)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Robin Ward (television personality)"
   url: https://www.wikidata.org/wiki/Q3437138
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

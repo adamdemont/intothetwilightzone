@@ -7,6 +7,14 @@
 #   was, now one line each
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
+- date: 2026-12-25
+  record: people/joe-haldeman
+  kind: fact
+  was: 'In "I of Newton," Ron Glass played the professor and Sherman Hemsley the Devil.'
+  now: 'Sherman Hemsley played the professor and Ron Glass the demon.'
+  source:
+    title: 'Postcards from the Zone: 1.29, I of Newton'
+    url: http://postcardsfromthezone.blogspot.com/2006/01/129-i-of-newton.html
 - date: 2026-12-24
   record: people/scott-wilson
   kind: fact

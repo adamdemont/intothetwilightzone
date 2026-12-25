@@ -3,18 +3,40 @@ born: '1981-01-06'
 born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
-bio: >-
-  Betty Gabriel appeared in "Blurryman" (2019), the first-season finale of Jordan Peele's revival, in which Peele
-  as host is folded into the story and Rod Serling himself appears through archive footage. She is best known for
-  playing the housekeeper Georgina in Peele's Get Out (2017), and also appeared in Upgrade, Unfriended: Dark Web
-  and The Purge: Election Year.
 relevance: core
 ids:
   wikidata: Q28812610
   imdb: nm3340597
+bio: >-
+  Betty Gabriel plays herself in "Blurryman" (2019), the last episode of the first season of the 2019
+  series, set among the people who make the show. She had already worked with its host. In Get Out (2017),
+  Jordan Peele's first film as director, she was Georgina, the housekeeper in the house where the film's
+  horrors take place. A women critics' group gave her an award for it, and the cast was nominated by the
+  Screen Actors Guild. Born in Washington, D.C., she took a degree in animal science at Iowa State
+  University, studied modern dance in Chicago, and finished at the Juilliard School in 2014. She was in The
+  Purge: Election Year, Upgrade and Unfriended: Dark Web, and on television in Westworld, Counterpart,
+  Defending Jacob, Clickbait and Jack Ryan.
+timeline:
+- date: "1981-01-06"
+  text: "Born in Washington, D.C."
+- date: "2014"
+  text: "Finishes at the Juilliard School"
+- date: "2016"
+  text: "The Purge: Election Year"
+- date: "2017"
+  text: "Get Out, as Georgina"
+- date: "2018"
+  text: "Upgrade; Counterpart"
+- date: "2019-05-30"
+  text: "The Twilight Zone, \"Blurryman,\" as herself"
+- date: "2020"
+  text: "Defending Jacob"
+- date: "2022"
+  text: "Jack Ryan"
 sources:
 - title: Betty Gabriel - Wikipedia
   url: https://en.wikipedia.org/wiki/Betty_Gabriel
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: Betty Gabriel"
@@ -22,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

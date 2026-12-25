@@ -5,23 +5,49 @@ born_place: "New York City, New York"
 died_place: "Woodland Hills, California"
 roles:
 - actor
-bio: >-
-  Gene Barry appeared in "Time and Teresa Golowitz" (1987), a 1985-revival episode about a dead songwriter who bargains
-  with the Devil for one more chance at life. He starred in The War of the Worlds (1953) and the series Bat Masterson,
-  Burke's Law and The Name of the Game.
 relevance: core
 ids:
   wikidata: Q558368
   imdb: nm0058001
+bio: >-
+  Gene Barry was the Prince of Darkness in "Time and Teresa Golowitz" (1987), a smooth Devil who offers a
+  dead Broadway composer one night of his teenage years again. The part suited a man with songs in his own
+  past. Born Eugene Klass in New York City, he won a singing scholarship to the Chatham Square School of
+  Music and made his Broadway debut in The New Moon in 1942. Science fiction fans know him as the scientist
+  in The War of the Worlds (1953). He then starred in three television series in a row: Bat Masterson
+  (1958–61), Burke's Law (1963–66), which won him a Golden Globe, and The Name of the Game (1968–71). He
+  went back to Broadway in La Cage aux Folles in 1983 and was nominated for a Tony. Burke's Law returned
+  with him in 1994.
+timeline:
+- date: "1919-06-14"
+  text: "Born in New York City"
+- date: "1942"
+  text: "The New Moon, his Broadway debut"
+- date: "1953"
+  text: "The War of the Worlds"
+- date: "1958"
+  text: "Bat Masterson"
+- date: "1963"
+  text: "Burke's Law"
+- date: "1968"
+  text: "The Name of the Game"
+- date: "1983"
+  text: "La Cage aux Folles, on Broadway"
+- date: "1987-07-10"
+  text: "The Twilight Zone, \"Time and Teresa Golowitz,\" as the Prince of Darkness"
+- date: "2009-12-09"
+  text: "Dies in Woodland Hills, California"
 sources:
 - title: Gene Barry - Wikipedia
   url: https://en.wikipedia.org/wiki/Gene_Barry
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Gene Barry"
   url: https://www.wikidata.org/wiki/Q558368
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

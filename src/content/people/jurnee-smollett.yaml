@@ -3,23 +3,46 @@ born: '1986-10-01'
 born_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Jurnee Smollett starred in "Ovation" (2020), the 2019 revival episode about a struggling singer who becomes a
-  star after a stranger gives her a coin. She first won notice as a child in Eve's Bayou, and starred in Friday
-  Night Lights, Birds of Prey and Lovecraft Country.
 relevance: core
 ids:
   wikidata: Q2350967
   imdb: nm0810619
+bio: >-
+  Jurnee Smollett was Jasmine Delancey in "Ovation" (2020), a street singer who is handed a strange
+  medallion by a troubled star, and finds that the applause will not stop. Ana Lily Amirpour directed it.
+  Born in New York City, Smollett has acted since she was a child, with a recurring part on Full House and a
+  family comedy, On Our Own. Her first film was Jack (1996), and Eve's Bayou the next year won her a
+  Critics' Choice award for a young performer. She was in The Great Debaters (2007), and on television in
+  Friday Night Lights, True Blood and Underground. The year of her Twilight Zone was a full one: she was in
+  Birds of Prey, and starred in Lovecraft Country, with an Emmy nomination.
+timeline:
+- date: "1986-10-01"
+  text: "Born in New York City"
+- date: "1992"
+  text: "Full House"
+- date: "1997"
+  text: "Eve's Bayou"
+- date: "2007"
+  text: "The Great Debaters"
+- date: "2009"
+  text: "Friday Night Lights"
+- date: "2016"
+  text: "Underground"
+- date: "2020"
+  text: "Birds of Prey and Lovecraft Country"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"Ovation,\" as Jasmine Delancey"
 sources:
 - title: Jurnee Smollett - Wikipedia
   url: https://en.wikipedia.org/wiki/Jurnee_Smollett
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Jurnee Smollett"
   url: https://www.wikidata.org/wiki/Q2350967
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

@@ -2,15 +2,37 @@ name: John DeLancie
 born: '1948-03-20'
 roles:
 - actor
-bio: >-
-  John de Lancie appeared in "Dead Run," a 1986 revival segment written by Alan Brennert from a Greg Bear story,
-  about a trucker who finds himself hauling souls to Hell. He is best known as Q, the omnipotent trickster of Star
-  Trek: The Next Generation and its sequels, and voiced Discord on My Little Pony: Friendship Is Magic.
+born_place: "Philadelphia, Pennsylvania"
 relevance: core
+bio: >-
+  John de Lancie was the company executive in "Dead Run" (1986), about a trucker who takes a job hauling
+  souls to Hell and begins to question who is sent there. The next year he first played the part that made
+  him famous, Q, the all-powerful trickster of Star Trek: The Next Generation, and he has come back to it
+  many times since. Born in Philadelphia, he went to Kent State University and then won a scholarship to the
+  Juilliard School. He was Eugene Bradford on Days of Our Lives when he made his Twilight Zone. Later he was
+  Frank Simmons on Stargate SG-1 and Donald Margolis on Breaking Bad, and from 2011 to 2019 the voice of
+  Discord on My Little Pony: Friendship Is Magic.
+timeline:
+- date: "1948-03-20"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1982"
+  text: "Days of Our Lives, as Eugene Bradford"
+- date: "1986-02-21"
+  text: "The Twilight Zone, \"Dead Run,\" as the executive"
+- date: "1987"
+  text: "Star Trek: The Next Generation, as Q"
+- date: "2001"
+  text: "Stargate SG-1, as Frank Simmons"
+- date: "2009"
+  text: "Breaking Bad, as Donald Margolis"
+- date: "2011"
+  text: "My Little Pony: Friendship Is Magic, as the voice of Discord"
 sources:
 - title: John de Lancie - Wikipedia
   url: https://en.wikipedia.org/wiki/John_de_Lancie
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -3,22 +3,44 @@ born: '1940-07-24'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Dan Hedaya appeared in "Dealer's Choice," a 1985 revival segment in which a group of poker buddies realize a new
-  player is the Devil. He played the jealous husband in the Coen brothers' Blood Simple, Carla's ex-husband Nick
-  Tortelli on Cheers and Alicia Silverstone's father in Clueless.
 relevance: core
 ids:
   wikidata: Q724804
   imdb: nm0000445
+bio: >-
+  Dan Hedaya was Nick in "Dealer's Choice" (1985), one of a table of old friends who begin to suspect that
+  the new man in their poker game is the Devil. Wes Craven directed it, and Morgan Freeman, M. Emmet Walsh,
+  Garrett Morris and Barney Martin were the other players. Hedaya and Walsh had been in the Coen brothers'
+  first film, Blood Simple, the year before. Born in Brooklyn, New York, Hedaya first acted at Tufts
+  University, taught junior high school for many years, and studied at HB Studio. He was on Hill Street
+  Blues, and was Carla's former husband Nick Tortelli on Cheers and in its short-lived spinoff, The
+  Tortellis. In 1995 he was in Clueless, The Usual Suspects and Nixon, and in Dick (1999) he played Richard
+  Nixon. He was also in Mulholland Drive.
+timeline:
+- date: "1940-07-24"
+  text: "Born in Brooklyn, New York"
+- date: "1984"
+  text: "Blood Simple; Cheers, as Nick Tortelli"
+- date: "1985-11-15"
+  text: "The Twilight Zone, \"Dealer's Choice,\" as Nick"
+- date: "1987"
+  text: "The Tortellis"
+- date: "1995"
+  text: "Clueless, The Usual Suspects and Nixon"
+- date: "1999"
+  text: "Dick"
+- date: "2001"
+  text: "Mulholland Drive"
 sources:
 - title: Dan Hedaya - Wikipedia
   url: https://en.wikipedia.org/wiki/Dan_Hedaya
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Dan Hedaya"
   url: https://www.wikidata.org/wiki/Q724804
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
