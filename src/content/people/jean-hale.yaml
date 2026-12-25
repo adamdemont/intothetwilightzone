@@ -1,20 +1,43 @@
 name: Jean Hale
-born: '1938'
-died: '2021'
 born_place: "Salt Lake City, Utah"
 died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  Jean Hale guest-starred on Rod Serling's western The Loner in "A Question of Guilt" (1966). She is remembered
-  for In Like Flint (1967), The St. Valentine's Day Massacre and a guest role on the 1960s Batman series.
+born: "1938-12-27"
+died: "2021-08-03"
 relevance: related
 ids:
   wikidata: Q3172474
   imdb: nm0354933
+bio: >-
+  Jean Hale was a guest star in "A Question of Guilt" (1966), an episode of Rod Serling's western The Loner.
+  Born in Salt Lake City, Utah, she went to the University of Utah and to Skidmore College, moved to New
+  York, and studied at the Neighborhood Playhouse with Sydney Pollack. She began in commercials and as a
+  dancer on Sing Along with Mitch. Her film career was concentrated in a few years: Taggart (1964), The
+  Oscar (1966), and in 1967 both In Like Flint, as Lisa, and The St. Valentine's Day Massacre. On television
+  she was in Perry Mason, Batman, Bonanza, The Fugitive, Hogan's Heroes and The Wild Wild West. In the 1980s
+  she turned to producing, and from 2000 she had her own company.
+timeline:
+- date: "1938-12-27"
+  text: "Born in Salt Lake City, Utah"
+- date: "1964"
+  text: "Taggart"
+- date: "1965"
+  text: "Perry Mason"
+- date: "1966"
+  text: "The Oscar"
+- date: "1966-01-29"
+  text: "The Loner, \"A Question of Guilt\""
+- date: "1967"
+  text: "In Like Flint"
+- date: "1984"
+  text: "Co-founds a production company"
+- date: "2021-08-03"
+  text: "Dies in Santa Monica, California, aged 82"
 sources:
 - title: Jean Hale - Wikipedia
   url: https://en.wikipedia.org/wiki/Jean_Hale
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Jean Hale (1938-2021), actress known for In Like Flint, Batman - Legacy.com
   url: >-
     https://www.legacy.com/news/celebrity-deaths/jean-hale-1938-2021-actress-known-for-in-like-flint-batman
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -1,24 +1,46 @@
 name: Roger Cross
-born: '1969'
 born_place: "Christiana, Jamaica"
 roles:
 - actor
-bio: >-
-  Roger Cross appeared in "Eye of the Beholder" (2003), the 2002 revival's remake of the classic episode. The Jamaican-born
-  Canadian actor is known as Curtis Manning on 24 and for Continuum and Dark Matter.
+born: "1969-10-19"
 relevance: core
 ids:
   wikidata: Q1093611
   imdb: nm0003078
+bio: >-
+  Roger Cross was the Leader, of a society that will not accept difference, in the 2003 version of "Eye of
+  the Beholder." Born in Christiana, Jamaica, he took a degree in aviation at Trinity Western University in
+  Canada and was a professional pilot before he was an actor. He began in the 1990s with parts in The
+  X-Files, Sliders and Stargate SG-1, and had a lead in First Wave. He is best known as Curtis Manning in 24
+  (2005 to 2007). Since then he has been Travis Verta in Continuum, Six in Dark Matter, Staff Sergeant Bloom
+  in Motive and Detective McAvoy in Coroner (2019 to 2022), for which he was nominated for a Canadian Screen
+  Award. He is the voice of John Stewart in Justice League Dark films.
+timeline:
+- date: "1969-10-19"
+  text: "Born in Christiana, Jamaica"
+- date: "1998"
+  text: "First Wave, as Joshua Bridges"
+- date: "2003-04-30"
+  text: "The Twilight Zone, \"Eye of the Beholder,\" as the Leader"
+- date: "2005"
+  text: "24, as Curtis Manning"
+- date: "2012"
+  text: "Continuum, as Travis Verta"
+- date: "2015"
+  text: "Dark Matter, as Six"
+- date: "2019"
+  text: "Coroner, as Detective Donovan McAvoy"
 sources:
 - title: Roger Cross - Wikipedia
   url: https://en.wikipedia.org/wiki/Roger_Cross
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Roger Cross"
   url: https://www.wikidata.org/wiki/Q1093611
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

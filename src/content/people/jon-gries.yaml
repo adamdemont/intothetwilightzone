@@ -3,16 +3,40 @@ roles:
 - actor
 born: '1957-06-17'
 born_place: "Glendale, California"
-bio: >-
-  Jon Gries appeared in "Shelter Skelter" (1987), a 1980s-revival segment starring Joe Mantegna as a survivalist
-  in a fallout shelter. He is known as Uncle Rico in Napoleon Dynamite and as Roger Linus on Lost.
 relevance: core
 ids:
   wikidata: Q1319770
   imdb: nm0340973
+bio: >-
+  Jon Gries was Nick Gatlin, who is in the fallout shelter with a man who has been waiting for nuclear war,
+  in "Shelter Skelter" (1987). Born in Glendale, California, he was in his first film, the western Will
+  Penny (1968), when he was 11. He is best known as Uncle Rico in Napoleon Dynamite (2004). In the 1980s he
+  was Lazlo in Real Genius (1985), and a werewolf in The Monster Squad (1987). On television he was Shawn in
+  Martin, Broots in The Pretender and Roger Linus in Lost. He is Greg Hunt in The White Lotus, and was in
+  all three Taken films.
+timeline:
+- date: "1957-06-17"
+  text: "Born in Glendale, California"
+- date: "1968"
+  text: "Will Penny, his first film"
+- date: "1985"
+  text: "Real Genius"
+- date: "1987"
+  text: "The Monster Squad"
+- date: "1987-05-21"
+  text: "The Twilight Zone, \"Shelter Skelter,\" as Nick"
+- date: "1996"
+  text: "The Pretender, as Broots"
+- date: "2004"
+  text: "Napoleon Dynamite, as Uncle Rico"
+- date: "2007"
+  text: "Lost, as Roger Linus"
+- date: "2021"
+  text: "The White Lotus, as Greg Hunt"
 sources:
 - title: Jon Gries - Wikipedia
   url: https://en.wikipedia.org/wiki/Jon_Gries
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Jon Gries"
@@ -20,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

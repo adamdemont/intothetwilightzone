@@ -4,23 +4,44 @@ born_place: "Toronto, Canada"
 roles:
 - actor
 - voice actor
-bio: >-
-  Chris Diamantopoulos appeared in "Nightmare at 30,000 Feet" (2019), the 2019 revival's reimagining of the classic
-  episode, as an airline passenger alongside Adam Scott. He is known as Moe in The Three Stooges (2012), Russ Hanneman
-  on Silicon Valley and the voice of Mickey Mouse in the 2013 Mickey Mouse shorts.
 relevance: core
 ids:
   wikidata: Q311980
   imdb: nm0224565
+bio: >-
+  Chris Diamantopoulos was Joe Beaumont, the former pilot who befriends a frightened passenger, in
+  "Nightmare at 30,000 Feet" (2019). Born in Toronto, Canada, he was acting in commercials and on the stage
+  from the age of nine, and at 18 he was touring America in musicals. He sang on Broadway in The Full Monty,
+  in Les Misérables, as Marius, and in Waitress. He was Moe in The Three Stooges (2012) and Frank Sinatra in
+  The Kennedys (2011), and since 2013 he has been the voice of Mickey Mouse in new cartoons, in a style that
+  recalls the way Walt Disney spoke the part. It has brought him two Emmy nominations. He was also Russ
+  Hanneman in Silicon Valley (2015 to 2019).
+timeline:
+- date: "1975-05-09"
+  text: "Born in Toronto, Canada"
+- date: "2003"
+  text: "Les Misérables on Broadway, as Marius"
+- date: "2010"
+  text: "24, as Rob Weiss"
+- date: "2012"
+  text: "The Three Stooges, as Moe"
+- date: "2013"
+  text: "Mickey Mouse, as the voice of Mickey"
+- date: "2015"
+  text: "Silicon Valley, as Russ Hanneman"
+- date: "2019-04-01"
+  text: "The Twilight Zone, \"Nightmare at 30,000 Feet\""
 sources:
 - title: Chris Diamantopoulos - Wikipedia
   url: https://en.wikipedia.org/wiki/Chris_Diamantopoulos
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Chris Diamantopoulos"
   url: https://www.wikidata.org/wiki/Q311980
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

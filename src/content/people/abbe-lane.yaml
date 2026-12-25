@@ -10,22 +10,45 @@ born: '1931-12-14'
 died: '2026-04-25'
 born_place: "Brooklyn, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Abbe Lane was a singer and actress who rose to fame performing with bandleader Xavier Cugat and became
-  a star of Italian films and Broadway's Oh Captain!. She played the senior flight attendant trying to
-  calm John Lithgow's panicked passenger in the 'Nightmare at 20,000 Feet' segment.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Abbe_Lane
 ids:
   wikidata: Q3603296
   imdb: nm0485219
+bio: >-
+  Abbe Lane was the senior flight attendant who tries to calm John Lithgow in the "Nightmare at 20,000 Feet"
+  part of Twilight Zone: The Movie (1983). It was her last film. Born Abigail Francine Lassman in Brooklyn,
+  New York, she was a child performer in films and on radio from the age of four, and danced on Broadway in
+  1947. As a singer she was known for Latin music and for sultry glamour. She sang with the bandleader
+  Xavier Cugat, whom she married, and recorded with Tito Puente. She made many films in Europe, had her own
+  television program there, and starred in the Broadway musical Oh, Captain! (1958) with Tony Randall. She
+  wrote a novel based partly on her own life, But Where Is Love? (1992).
+timeline:
+- date: "1931-12-14"
+  text: "Born in Brooklyn, New York"
+- date: "1947"
+  text: "Barefoot Boy with Cheek, on Broadway"
+- date: "1954"
+  text: "Ride Clear of Diablo"
+- date: "1957"
+  text: "Be Mine Tonight, an album with Tito Puente"
+- date: "1958"
+  text: "Oh, Captain!, on Broadway"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie, her last film"
+- date: "1992"
+  text: "But Where Is Love?, a novel"
+- date: "2026-04-25"
+  text: "Dies in Los Angeles, California, aged 94"
 sources:
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: Abbe Lane - Wikipedia
   url: https://en.wikipedia.org/wiki/Abbe_Lane
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Abbe Lane"
   url: https://www.wikidata.org/wiki/Q3603296
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

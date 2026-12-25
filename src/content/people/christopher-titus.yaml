@@ -4,23 +4,44 @@ born_place: "Castro Valley, California"
 roles:
 - actor
 - writer
-bio: >-
-  Christopher Titus appeared in "Gabe's Story," an episode of the 2002 UPN Twilight Zone. The stand-up comedian
-  built the Fox sitcom Titus (2000-2002) out of his own dysfunctional family history and starred in it. His stand-up
-  specials include Norman Rockwell Is Bleeding.
 relevance: core
 ids:
   wikidata: Q718870
   imdb: nm0864541
+bio: >-
+  Christopher Titus was Gabe O'Brien in "Gabe's Story" (2002), as a delivery man who is suddenly able to see
+  what lies behind his endless bad luck. Hard luck was his subject already. He had just spent three years as
+  the star, co-creator and executive producer of Titus (2000 to 2002), a comedy on Fox that grew from his
+  own family history. Born in Castro Valley, California, he has performed since 1984. As Chris Titus he was
+  Bob McReed in the film Killer Klowns from Outer Space (1988). His stand-up specials began with Norman
+  Rockwell Is Bleeding (2004), and he has released a long run of them since. He wrote and directed the film
+  Special Unit (2017), and has had his own podcast since 2011.
+timeline:
+- date: "1964-10-01"
+  text: "Born in Castro Valley, California"
+- date: "1988"
+  text: "Killer Klowns from Outer Space"
+- date: "2000"
+  text: "Titus begins on Fox"
+- date: "2002-12-11"
+  text: "The Twilight Zone, \"Gabe's Story,\" as Gabe O'Brien"
+- date: "2004"
+  text: "Norman Rockwell Is Bleeding, a stand-up special"
+- date: "2011"
+  text: "Begins The Christopher Titus Podcast"
+- date: "2017"
+  text: "Special Unit, as writer, director and actor"
 sources:
 - title: Christopher Titus - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Titus
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Christopher Titus"
   url: https://www.wikidata.org/wiki/Q718870
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1964-09-05 to 1964-10-01: Wikidata and the Wikipedia article (revision 1383907688) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/writers

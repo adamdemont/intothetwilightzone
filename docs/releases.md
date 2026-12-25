@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — More faces and voices you know
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 39 more people. Among them are leads of the 2019 series, such as Allison Tolman, Amy Landecker and Chris Diamantopoulos; stars of the radio dramas, such as Hal Sparks, Bruce Kirby, Byron Mann and Tony Plana; guest stars of the 1980s revival, such as Ed Marinaro, Jon Gries, Chris Mulkey, Andrea Barber and Danny Nucci; Abbe Lane and Charles Hallahan of Twilight Zone: The Movie; and Arnold Laven, William Graham and Walter Doniger, who directed Rod Serling's scripts.
+- See eight more mistakes put right on the Corrections page: six facts and credits, and two source links.
+
+Known not to work yet:
+- 409 of the 1872 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — Faces from The Loner, and one page per person
 
 Visitors can now:

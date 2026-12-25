@@ -4,24 +4,47 @@ born_place: "Winnipeg, Canada"
 roles:
 - director
 - actor
-bio: >-
-  Canadian comedian David Steinberg directed "The Uncle Devil Show" (1985), a 1985-revival segment about a child
-  whose TV show teaches him the Devil's magic. A provocative stand-up of the 1960s (his sermons helped end The Smothers
-  Brothers Comedy Hour), he became a sitcom director of Seinfeld, Mad About You and Curb Your Enthusiasm and hosted
-  Inside Comedy.
 relevance: core
 ids:
   wikidata: Q3018825
   imdb: nm0825731
+bio: >-
+  David Steinberg directed "The Uncle Devil Show" (1985), a short story about a children's program hosted by
+  the Devil. He knew about offending viewers. In 1968 and 1969 his satirical sermons on The Smothers
+  Brothers Comedy Hour drew record complaints, and one that CBS never broadcast helped to end the show. Born
+  in Winnipeg, Canada, he studied theology in Israel and literature at the University of Chicago, saw Lenny
+  Bruce, and joined The Second City in 1964. He was on The Tonight Show more than 130 times. As a director
+  he made episodes of The Golden Girls, Designing Women, Seinfeld, Friends, Mad About You and Curb Your
+  Enthusiasm. He won two Emmy Awards for writing the Academy Awards broadcasts, and in 2016 was named a
+  Member of the Order of Canada.
+timeline:
+- date: "1942-08-09"
+  text: "Born in Winnipeg, Canada"
+- date: "1964"
+  text: "Joins The Second City"
+- date: "1968"
+  text: "Gives his first sermon on The Smothers Brothers Comedy Hour"
+- date: "1972"
+  text: "The David Steinberg Show"
+- date: "1985-11-29"
+  text: "The Twilight Zone, \"The Uncle Devil Show,\" as director"
+- date: "1991"
+  text: "Wins the first of two Emmy Awards"
+- date: "2012"
+  text: "Inside Comedy"
+- date: "2016"
+  text: "Named a Member of the Order of Canada"
 sources:
 - title: David Steinberg - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Steinberg
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: David Steinberg"
   url: https://www.wikidata.org/wiki/Q3018825
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

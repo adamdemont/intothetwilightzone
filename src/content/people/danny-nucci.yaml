@@ -3,22 +3,44 @@ born: '1968-09-15'
 born_place: "Klagenfurt am Wörthersee, Austria"
 roles:
 - actor
-bio: >-
-  Danny Nucci appeared as a teenager in "The Leprechaun-Artist" (1986), a comic 1985-revival segment in which three
-  boys capture a leprechaun. He later played Fabrizio in Titanic and appeared in Crimson Tide and The Rock.
 relevance: core
 ids:
   wikidata: Q89552
   imdb: nm0001572
+bio: >-
+  Danny Nucci was Buddy, one of three boys who catch a leprechaun and are not careful enough with their
+  wishes, in "The Leprechaun-Artist" (1986). Born in Klagenfurt, Austria, he went to high school in the San
+  Fernando Valley of California, and was on television by 1984. He was in 16 episodes of Falcon Crest, was
+  Hugo Díaz in Alive (1993), and was Petty Officer Rivetti in Crimson Tide (1995). Then he had a run of bad
+  luck on screen. Within 20 months his characters were killed off in The Rock, Eraser and Titanic (1997), in
+  which he is Fabrizio, Jack Dawson's Italian friend. On television he was Mike Foster in 87 episodes of The
+  Fosters (2013 to 2018).
+timeline:
+- date: "1968-09-15"
+  text: "Born in Klagenfurt, Austria"
+- date: "1986-02-21"
+  text: "The Twilight Zone, \"The Leprechaun-Artist,\" as Buddy"
+- date: "1988"
+  text: "Falcon Crest, as Gabriel Ortega"
+- date: "1993"
+  text: "Alive, as Hugo Díaz"
+- date: "1995"
+  text: "Crimson Tide"
+- date: "1997"
+  text: "Titanic, as Fabrizio"
+- date: "2013"
+  text: "The Fosters, as Mike Foster"
 sources:
 - title: Danny Nucci - Wikipedia
   url: https://en.wikipedia.org/wiki/Danny_Nucci
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Danny Nucci"
   url: https://www.wikidata.org/wiki/Q89552
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1968-02-15 to 1968-09-15: Wikidata and the Wikipedia article (revision 1380053922) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

@@ -8,6 +8,54 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/bruce-kirby
+  kind: fact
+  was: "Bruce Kirby was born on April 24, 1925."
+  now: "He was born on April 28, 1925."
+  source: { title: "Bruce Kirby (actor) - Wikipedia", url: "https://en.wikipedia.org/wiki/Bruce_Kirby_(actor)" }
+- date: "2026-12-25"
+  record: people/frank-mcrae
+  kind: fact
+  was: "Frank McRae was born in 1944."
+  now: "He was born on March 18, 1941."
+  source: { title: "Frank McRae - Wikipedia", url: "https://en.wikipedia.org/wiki/Frank_McRae" }
+- date: "2026-12-25"
+  record: people/walter-doniger
+  kind: fact
+  was: "Walter Doniger died on November 24, 2016."
+  now: "He died on November 24, 2011, aged 94."
+  source: { title: "Walter Doniger - Wikipedia", url: "https://en.wikipedia.org/wiki/Walter_Doniger" }
+- date: "2026-12-25"
+  record: people/william-graham
+  kind: fact
+  was: "William Graham was born on July 15, 1926."
+  now: "He was born on May 15, 1926."
+  source: { title: "William A. Graham (director) - Wikipedia", url: "https://en.wikipedia.org/wiki/William_A._Graham_(director)" }
+- date: "2026-12-25"
+  record: people/jeff-kober
+  kind: credit
+  was: "Jeff Kober was Jacob Hale Sr. in Sons of Anarchy."
+  now: "He was Jacob Hale Jr."
+  source: { title: "Jeff Kober - Wikipedia", url: "https://en.wikipedia.org/wiki/Jeff_Kober" }
+- date: "2026-12-25"
+  record: people/danny-cooksey
+  kind: credit
+  was: "Danny Cooksey was Tim Connor in Terminator 2."
+  now: "He was Tim, a friend of John Connor."
+  source: { title: "Danny Cooksey - Wikipedia", url: "https://en.wikipedia.org/wiki/Danny_Cooksey" }
+- date: "2026-12-25"
+  record: people/jackie-vernon
+  kind: link
+  was: "The source link for Jackie Vernon went to a list of people of that name."
+  now: "It goes to the comedian's own article."
+  source: { title: "Jackie Vernon (comedian) - Wikipedia", url: "https://en.wikipedia.org/wiki/Jackie_Vernon_(comedian)" }
+- date: "2026-12-25"
+  record: people/william-finley
+  kind: link
+  was: "The source link for William Finley went to a list of people of that name."
+  now: "It goes to the actor's own article."
+  source: { title: "William Finley (actor) - Wikipedia", url: "https://en.wikipedia.org/wiki/William_Finley_(actor)" }
+- date: "2026-12-25"
   record: people/pat-conway
   kind: fact
   was: "Pat Conway was the grandson of silent-film director Jack Conway."

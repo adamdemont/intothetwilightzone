@@ -3,23 +3,47 @@ born: '1965-12-03'
 born_place: "Chicago, Illinois"
 roles:
 - actor
-bio: >-
-  Steve Harris appeared in "Replay" (2019), the 2019 revival episode about a Black mother whose camcorder lets her
-  rewind a fateful traffic stop with a racist police officer. He is best known as defense attorney Eugene Young
-  on The Practice.
 relevance: core
 ids:
   wikidata: Q975919
   imdb: nm0004996
+bio: >-
+  Steve Harris was Neil Harrison in "Replay" (2019), in the story of a mother who keeps rewinding time to
+  get her son safely past a state trooper. Born in Chicago, Illinois, he played football at Northern
+  Illinois University until an ankle injury, and studied drama there. He then took a master's degree in
+  acting at the University of Delaware. His best-known part is the defense lawyer Eugene Young in all eight
+  seasons of The Practice (1997 to 2004), which brought him two Emmy nominations. His films include The Rock
+  (1996), Minority Report (2002) and Diary of a Mad Black Woman (2005). On television he has also been
+  Detective Freeman in Awake (2012), Nelson Gates in Legends, and Detective Bryant in BMF, from 2021 to
+  2025.
+timeline:
+- date: "1965-12-03"
+  text: "Born in Chicago, Illinois"
+- date: "1996"
+  text: "The Rock"
+- date: "1997"
+  text: "The Practice, as Eugene Young"
+- date: "2002"
+  text: "Minority Report"
+- date: "2005"
+  text: "Diary of a Mad Black Woman"
+- date: "2012"
+  text: "Awake, as Detective Freeman"
+- date: "2019-04-11"
+  text: "The Twilight Zone, \"Replay,\" as Neil Harrison"
+- date: "2021"
+  text: "BMF, as Detective Bryant"
 sources:
 - title: Steve Harris (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Harris_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Steve Harris (actor)"
   url: https://www.wikidata.org/wiki/Q975919
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

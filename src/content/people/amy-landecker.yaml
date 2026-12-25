@@ -3,16 +3,37 @@ roles:
 - actor
 born: '1969-09-30'
 born_place: "Chicago, Illinois"
-bio: >-
-  Amy Landecker appeared in "The Blue Scorpion" (2019), a first-season episode of Jordan Peele's revival, alongside
-  Chris O'Dowd. She is known for the Coens' A Serious Man and for playing Sarah Pfefferman on Transparent.
 relevance: core
 ids:
   wikidata: Q2844564
   imdb: nm0484541
+bio: >-
+  Amy Landecker was Anne Storck in "The Blue Scorpion" (2019), about a professor who becomes fixated on the
+  gun he finds in his dead father's house. Born in Chicago, Illinois, she studied theater at the University
+  of Wisconsin-Madison. For years she worked on the stage, including Off Broadway in Bug, and did not move
+  to Los Angeles until she was 38. She earned her union card with a single word, "ballet," in a commercial,
+  which paid her $10,000. The part of Mrs. Samsky in the Coen brothers' A Serious Man (2009) brought her to
+  notice. From 2014 to 2019 she was Sarah Pfefferman in Transparent. She has also been in Bombshell (2019)
+  and Your Honor (2020 to 2023).
+timeline:
+- date: "1969-09-30"
+  text: "Born in Chicago, Illinois"
+- date: "2006"
+  text: "All This Intimacy, on stage"
+- date: "2009"
+  text: "A Serious Man, as Mrs. Samsky"
+- date: "2011"
+  text: "The Paul Reiser Show"
+- date: "2014"
+  text: "Transparent, as Sarah Pfefferman"
+- date: "2019-05-23"
+  text: "The Twilight Zone, \"The Blue Scorpion,\" as Anne Storck"
+- date: "2020"
+  text: "Your Honor, as Nancy Costello"
 sources:
 - title: Amy Landecker - Wikipedia
   url: https://en.wikipedia.org/wiki/Amy_Landecker
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: Amy Landecker"
@@ -20,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:
