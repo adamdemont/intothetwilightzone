@@ -5,17 +5,39 @@ born: '1931-06-09'
 died: '2016-03-18'
 born_place: "Brooklyn, New York"
 died_place: "Santa Monica, California"
-bio: >-
-  Joe Santos appeared in "The Library" (1986), a revival episode in which a librarian finds that rewriting the books
-  of a strange archive rewrites people's lives. He was nominated for an Emmy as Sergeant Dennis Becker, Jim Rockford's
-  long-suffering police friend on The Rockford Files.
 relevance: core
 ids:
   wikidata: Q331381
   imdb: nm0764134
+bio: >-
+  Joe Santos was Doug Kelleher in "The Library" (1986), in which the books on the shelves hold the lives of
+  everyone on Earth and a struggling writer is tempted to change them. Born in Brooklyn, New York, he played
+  football at Fordham University and later semi-professionally, and held a string of blue-collar jobs while
+  he tried to act. His friend Al Pacino helped him to a part in The Panic in Needle Park (1971). From 1974
+  to 1980 he was Dennis Becker, Jim Rockford's friend on the police force, in The Rockford Files. He was
+  nominated for an Emmy Award for it in 1979 and played him again in eight television films. Later he was
+  Lieutenant Harper in Hardcastle and McCormick and Angelo Garepe in The Sopranos (2004).
+timeline:
+- date: "1931-06-09"
+  text: "Born in Brooklyn, New York"
+- date: "1971"
+  text: "The Panic in Needle Park"
+- date: "1973"
+  text: "The Friends of Eddie Coyle"
+- date: "1974"
+  text: "The Rockford Files begins, with Santos as Dennis Becker"
+- date: "1979"
+  text: "Nominated for an Emmy Award for The Rockford Files"
+- date: "1986-03-28"
+  text: "The Twilight Zone, \"The Library\""
+- date: "2004"
+  text: "The Sopranos, as Angelo Garepe"
+- date: "2016-03-18"
+  text: "Dies in Santa Monica, California, aged 84"
 sources:
 - title: Joe Santos - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Santos
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Joe Santos"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

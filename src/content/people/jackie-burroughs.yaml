@@ -1,21 +1,47 @@
 name: Jackie Burroughs
 roles:
 - actor
+born_place: "Southport, United Kingdom"
 born: '1939-02-02'
 died: '2010-09-22'
-born_place: "Lancashire, United Kingdom"
 died_place: "Toronto, Canada"
-bio: >-
-  Jackie Burroughs appeared in "Many, Many Monkeys" (1989), a final-season segment of the 1980s revival about an
-  epidemic of blindness. The English-born Canadian actress won a Genie Award for The Grey Fox and played Hetty King
-  on Road to Avonlea.
 relevance: core
 ids:
   wikidata: Q137634
   imdb: nm0123201
+bio: >-
+  Jackie Burroughs was Mrs. Reed in "Many, Many Monkeys" (1989), a patient who believes that an epidemic of
+  blindness is a punishment for people who refuse to see one another. Born in Southport, England, she came
+  to Canada in 1951. She acted at the University of Toronto, spent a season with a company in Chesterfield,
+  England, and made her Toronto debut in 1963. She worked at the Stratford and Shaw festivals, and was in
+  more than 100 films and television programs. Among them are The Grey Fox (1982), The Dead Zone (1983) and
+  A Winter Tan (1987), which she also helped to write and direct. She is best known as Hetty King in Road to
+  Avonlea (1990 to 1996). In 2005 she received a Governor General's award for her life's work.
+timeline:
+- date: "1939-02-02"
+  text: "Born in Southport, England"
+- date: "1951"
+  text: "Moves to Canada"
+- date: "1963"
+  text: "Arms and the Man, her Toronto debut"
+- date: "1982"
+  text: "The Grey Fox"
+- date: "1983"
+  text: "The Dead Zone, as Vera Smith"
+- date: "1987"
+  text: "A Winter Tan"
+- date: "1989-03-18"
+  text: "The Twilight Zone, \"Many, Many Monkeys\""
+- date: "1990"
+  text: "Road to Avonlea, as Hetty King"
+- date: "2005"
+  text: "Receives a Governor General's Performing Arts Award"
+- date: "2010-09-22"
+  text: "Dies in Toronto, Canada, aged 71"
 sources:
 - title: Jackie Burroughs - Wikipedia
   url: https://en.wikipedia.org/wiki/Jackie_Burroughs
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Jackie Burroughs"
@@ -23,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

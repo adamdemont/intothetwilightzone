@@ -3,22 +3,45 @@ born: '1952'
 born_place: "Las Vegas, Nevada"
 roles:
 - writer
-bio: >-
-  Christy Marx wrote "Cat and Mouse," a segment of the 1985 revival's final season, about a woman whose lover is
-  a cat transformed into a man. She created the animated series Jem and wrote for G.I. Joe, Teenage Mutant Ninja
-  Turtles and Babylon 5, and has written comics and video games, including the Sierra adventure series Conquests.
 relevance: core
 ids:
   wikidata: Q5113660
   imdb: nm0555601
+bio: >-
+  Christy Marx wrote "Cat and Mouse" (1989), about a shy woman whose charming new love is a cat by day. She
+  has written for television, comics, games and books. Her early work included Red Sonja stories for comics,
+  and she went on to make her own series, Sisterhood of Steel. In animation she is known for Jem (1985 to
+  1988), and she also wrote for G.I. Joe, Teenage Mutant Ninja Turtles and X-Men: Evolution, and for the
+  live-action Babylon 5. In 1990 she wrote and designed a computer game, Conquests of Camelot, which a games
+  magazine named the year's best adventure, and Conquests of the Longbow followed in 1991. In 2000 the
+  Writers Guild of America honored her work in animation.
+timeline:
+- date: "1978"
+  text: "The New Fantastic Four, her first animation scripts"
+- date: "1985"
+  text: "Jem begins"
+- date: "1989-03-04"
+  text: "The Twilight Zone, \"Cat and Mouse,\" as writer"
+- date: "1990"
+  text: "Conquests of Camelot"
+- date: "1991"
+  text: "Conquests of the Longbow"
+- date: "1994"
+  text: "Babylon 5"
+- date: "2000"
+  text: "Receives the Animation Writers Caucus award of the Writers Guild"
+- date: "2007"
+  text: "Writing for Animation, Comics, and Games"
 sources:
 - title: Christy Marx - Wikipedia
   url: https://en.wikipedia.org/wiki/Christy_Marx
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Christy Marx"
   url: https://www.wikidata.org/wiki/Q5113660
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers

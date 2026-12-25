@@ -1,24 +1,46 @@
 name: Lionel Lindon
 roles:
 - cinematographer
+born: "1905-09-02"
+died: "1971-09-20"
 tz_credits:
 - series: Night Gallery
   work: Night Gallery
   role: director of photography
   ref: films/night-gallery
-born: '1905'
-died: '1971'
 born_place: "San Francisco, California"
 died_place: "Van Nuys, California"
-bio: >-
-  Lionel Lindon was one of the directors of photography on Night Gallery at Universal. He won the Academy Award
-  for Around the World in 80 Days and shot John Frankenheimer's The Manchurian Candidate. He died in 1971.
 ids:
   wikidata: Q1827244
   imdb: nm0512068
+bio: >-
+  Lionel Lindon was one of the directors of photography on Night Gallery, among the last work of a career
+  that began in the 1920s. Born in San Francisco, California, he found a job as a general assistant at
+  Paramount Pictures soon after leaving school, moved into the camera department, and was a cameraman by
+  1930. Let's Face It! (1943) was his first film as director of photography. He was nominated for three
+  Academy Awards and won for Around the World in 80 Days (1956). He also filmed Going My Way (1944), The
+  Blue Dahlia (1946), the space film Destination Moon (1950), I Want to Live! (1958) and, for the director
+  John Frankenheimer, The Manchurian Candidate (1962) and Grand Prix (1966). From 1953 he worked in
+  television too, on 39 series, including Alfred Hitchcock Presents.
+timeline:
+- date: "1905-09-02"
+  text: "Born in San Francisco, California"
+- date: "1930"
+  text: "Becomes a cameraman at Paramount"
+- date: "1943"
+  text: "Let's Face It!, his first film as director of photography"
+- date: "1950"
+  text: "Destination Moon"
+- date: "1956"
+  text: "Around the World in 80 Days, for which he wins an Academy Award"
+- date: "1962"
+  text: "The Manchurian Candidate"
+- date: "1971-09-20"
+  text: "Dies in Van Nuys, California, aged 66"
 sources:
 - title: 'Wikipedia: Lionel Lindon'
   url: https://en.wikipedia.org/wiki/Lionel_Lindon
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: Night Gallery (1970-73) series credits'
   url: https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/
 - title: "Wikidata: Lionel Lindon"
@@ -27,6 +49,7 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: related
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/crew

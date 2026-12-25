@@ -1,21 +1,43 @@
 name: Tom Troupe
-born: '1928'
-died: 2025-07
 born_place: "North Kansas City, Missouri"
 died_place: "Beverly Hills, California"
 roles:
 - actor
-bio: >-
-  Tom Troupe appeared in "Clean Kills and Other Trophies" (1971), the Night Gallery segment about a big-game hunter
-  (Raymond Massey) and his son. A stage actor and teacher, he played Lt. Harold in Star Trek's "Arena" and was married
-  for decades to actress Carole Cook. He died in July 2025 at 97.
+born: "1928-07-15"
+died: "2025-07-20"
 relevance: related
 ids:
   wikidata: Q1322365
   imdb: nm0873773
+bio: >-
+  Tom Troupe was Pierce in "Clean Kills and Other Trophies" (1971) on Night Gallery, Rod Serling's story of
+  a big-game hunter who insists that his son make a kill before he can inherit. Born in North Kansas City,
+  Missouri, he received a Bronze Star for his service in the Korean War, studied with Uta Hagen in New York,
+  and made his Broadway debut in 1957 as Peter in the original production of The Diary of Anne Frank. He is
+  Lieutenant Harold in the Star Trek episode "Arena" (1967), and was in the war films The Devil's Brigade
+  (1968) and Kelly's Heroes (1970). With Charles Nelson Reilly he founded a Los Angeles acting school, The
+  Faculty. He and his wife, the actress Carole Cook, shared an Ovation Award in 2002 for career achievement.
+timeline:
+- date: "1928-07-15"
+  text: "Born in North Kansas City, Missouri"
+- date: "1957"
+  text: "The Diary of Anne Frank, his Broadway debut"
+- date: "1967"
+  text: "Star Trek, \"Arena,\" as Lieutenant Harold"
+- date: "1970"
+  text: "Kelly's Heroes, as Corporal Job"
+- date: "1971-01-06"
+  text: "Night Gallery, \"Clean Kills and Other Trophies,\" as Pierce"
+- date: "1991"
+  text: "My Own Private Idaho"
+- date: "2002"
+  text: "Shares an Ovation Award for career achievement with Carole Cook"
+- date: "2025-07-20"
+  text: "Dies in Beverly Hills, California, aged 97"
 sources:
 - title: Tom Troupe - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Troupe
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Tom Troupe
   url: >-
     https://www.broadwayworld.com/article/Tom-Troupe-Star-of-Stage-Screen-Husband-of-Carole-Cook-Has-Passed-20250720
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - night-gallery
 categories:

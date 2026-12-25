@@ -5,18 +5,39 @@ born: '1917-03-26'
 died: '1992-09-12'
 born_place: "New York City, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Ed Peck guest-starred in two episodes of Rod Serling's western The Loner, "The Kingdom of McComb" and "Pick Me
-  Another Time to Die." A stocky character actor usually cast as policemen and officers, he played Officer Kirk
-  on Happy Days and the Air Force colonel who discovers the Enterprise's crew in the Star Trek episode "Tomorrow
-  Is Yesterday."
 relevance: related
 ids:
   wikidata: Q3047198
   imdb: nm0669653
+bio: >-
+  Ed Peck was a guest star in two episodes of Rod Serling's western The Loner: "The Kingdom of McComb"
+  (1965), written by Serling, and "Pick Me Another Time to Die" (1966). He spent much of his career in
+  uniform. In 1951 he took over the title role of Major Dell Conway of the Flying Tigers, and in 1955 he
+  played a captain in No Time for Sergeants on Broadway. In the Star Trek episode "Tomorrow Is Yesterday"
+  (1967) he is the Air Force colonel who meets the crew of the Enterprise, and in the film Bullitt (1968) he
+  plays Westcott. He is best known as Officer Kirk, the policeman on Happy Days, from 1975 until 1983, when
+  he retired.
+timeline:
+- date: "1917-03-26"
+  text: "Born in New York City"
+- date: "1951"
+  text: "Major Dell Conway of the Flying Tigers, in the title role"
+- date: "1955"
+  text: "No Time for Sergeants, on Broadway"
+- date: "1965-10-09"
+  text: "The Loner, \"The Kingdom of McComb\""
+- date: "1966-02-26"
+  text: "The Loner, \"Pick Me Another Time to Die\""
+- date: "1967"
+  text: "Star Trek, \"Tomorrow Is Yesterday\""
+- date: "1975"
+  text: "Happy Days, as Officer Kirk"
+- date: "1992-09-12"
+  text: "Dies in Los Angeles, California, aged 75"
 sources:
 - title: Ed Peck - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Peck
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Ed Peck"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-loner
 categories:

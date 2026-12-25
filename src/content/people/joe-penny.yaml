@@ -1,19 +1,38 @@
 name: Joe Penny
 roles:
 - actor
+born_place: "Uxbridge, United Kingdom"
 born: '1956-06-24'
-born_place: "London, United Kingdom"
-bio: >-
-  Joe Penny starred in "The Convict's Piano" (1986), a revival episode in which a prison inmate finds that an old
-  piano lets him travel into the lives of the musicians who once played it. He is best known as Nick Ryder on Riptide
-  and Jake's partner Derek Mitchell on Jake and the Fatman.
 relevance: core
 ids:
   wikidata: Q1385662
   imdb: nm0672242
+bio: >-
+  Joe Penny was Ricky Frost, a prisoner who finds that an old piano can carry him back in time, in "The
+  Convict's Piano" (1986). Born in Uxbridge, England, he went to high school in Huntington Beach,
+  California, where he played football and basketball. His first credits date from 1977. He was the gangster
+  Bugsy Siegel in The Gangster Chronicles (1981), and then had two long-running parts: Nick Ryder in
+  Riptide, from 1984 to 1986, and the detective Jake Styles in 106 episodes of Jake and the Fatman, from
+  1987 to 1992. From 2005 he was in the Jane Doe television films with Lea Thompson. He has since retired.
+timeline:
+- date: "1956-06-24"
+  text: "Born in Uxbridge, England"
+- date: "1977"
+  text: "Forever Fernwood"
+- date: "1981"
+  text: "The Gangster Chronicles, as Bugsy Siegel"
+- date: "1984"
+  text: "Riptide, as Nick Ryder"
+- date: "1986-12-11"
+  text: "The Twilight Zone, \"The Convict's Piano\""
+- date: "1987"
+  text: "Jake and the Fatman, as Jake Styles"
+- date: "2005"
+  text: "The Jane Doe television films begin"
 sources:
 - title: Joe Penny - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Penny
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Joe Penny"
@@ -21,6 +40,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

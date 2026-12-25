@@ -1,31 +1,57 @@
 name: Morton Stevens
-bio: >-
-  Morton Stevens is listed by SoundtrackCollector among the composers of the 1985-89 Twilight Zone; which episodes
-  he scored was not established in this pass.
 roles:
 - composer
+born: "1929-01-30"
+died: "1991-11-11"
 tz_credits:
 - series: The Twilight Zone (1985-1989)
-  work: Episode score(s) — titles unconfirmed
+  work: The Beacon
+  role: composer
+  ref: 1985/the-beacon
 relevance: core
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 ids:
   wikidata: Q1305284
   imdb: nm0004022
+bio: >-
+  Morton Stevens wrote the score for "The Beacon" (1985), the story of a doctor stranded in a town that
+  lives in awe of its lighthouse. He is known above all for the theme of Hawaii Five-O. Born in Newark, New
+  Jersey, he graduated from the Juilliard School in 1950 and was soon arranging and conducting for Sammy
+  Davis Jr. In 1965 he became director of music for CBS on the West Coast. Hawaii Five-O brought him two
+  Emmy Awards, in 1970 and 1974, and he was nominated seven other times. He also wrote music for Gilligan's
+  Island, the theme for the CBS movie broadcasts, and scores for three Jerry Lewis films of the early 1980s.
+  He was the musical director when Davis, Frank Sinatra and Dean Martin toured together.
+timeline:
+- date: "1929-01-30"
+  text: "Born in Newark, New Jersey"
+- date: "1950"
+  text: "Graduates from the Juilliard School"
+- date: "1965"
+  text: "Becomes director of music for CBS on the West Coast"
+- date: "1968"
+  text: "Hawaii Five-O begins, with his theme"
+- date: "1970"
+  text: "Wins the first of two Emmy Awards for Hawaii Five-O"
+- date: "1974"
+  text: "Wins his second Emmy Award"
+- date: "1985-12-06"
+  text: "The Twilight Zone, \"The Beacon,\" as composer"
+- date: "1991-11-11"
+  text: "Dies in Encino, California, aged 62"
 sources:
 - title: SoundtrackCollector – Twilight Zone (1985) composers
   url: https://www.soundtrackcollector.com/title/28972/Twilight+Zone
 - title: 'Wikipedia: Morton Stevens'
   url: https://en.wikipedia.org/wiki/Morton_Stevens
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: The Twilight Zone (1985) credits'
   url: https://www.scifi-movies.com/en/credits/0000456/the-twilight-zone-1985/
 - title: "Wikidata: Morton Stevens"
   url: https://www.wikidata.org/wiki/Q1305284
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-born: '1929'
-died: '1991'
 born_place: "Newark, New Jersey"
 died_place: "Encino, California"
 categories:

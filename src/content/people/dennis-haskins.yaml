@@ -5,22 +5,44 @@ born_place: "Chattanooga, Tennessee"
 died_place: "Burbank, California"
 roles:
 - actor
-bio: >-
-  Dennis Haskins appeared in "Voices in the Earth" (1987), a 1985-revival episode about the last inhabitants of
-  a dead Earth. He is best known as principal Richard Belding on Saved by the Bell and its spin-offs.
 relevance: core
 ids:
   wikidata: Q741473
   imdb: nm0368172
+bio: >-
+  Dennis Haskins was Bledsoe in "Voices in the Earth" (1987), in which an expedition returns to the dead
+  planet that people once called home. He is best known as Mr. Belding, the school principal in Saved by the
+  Bell. He auditioned seven times for the part, and played it from the forerunner Good Morning, Miss Bliss
+  through Saved by the Bell (1989 to 1993) and The New Class (1993 to 2000). Born in Chattanooga, Tennessee,
+  he played basketball at the University of Tennessee at Chattanooga, which gave him an alumni award in
+  2000. His first acting work was in The Dukes of Hazzard. Later he was in It's Always Sunny in Philadelphia
+  (2005) and the film A Million Ways to Die in the West (2014).
+timeline:
+- date: "1950-11-18"
+  text: "Born in Chattanooga, Tennessee"
+- date: "1979"
+  text: "The Dukes of Hazzard, his first acting work"
+- date: "1987-07-10"
+  text: "The Twilight Zone, \"Voices in the Earth\""
+- date: "1989"
+  text: "Saved by the Bell, as Mr. Belding"
+- date: "1993"
+  text: "Saved by the Bell: The New Class"
+- date: "2014"
+  text: "A Million Ways to Die in the West"
+- date: "2026-09-27"
+  text: "Dies in Burbank, California, aged 75"
 sources:
 - title: Dennis Haskins - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Haskins
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Dennis Haskins"
   url: https://www.wikidata.org/wiki/Q741473
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

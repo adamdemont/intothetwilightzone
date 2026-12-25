@@ -8,6 +8,66 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/pat-conway
+  kind: fact
+  was: "Pat Conway was the grandson of silent-film director Jack Conway."
+  now: "He was Jack Conway's son. His grandfather was the actor Francis X. Bushman."
+  source: { title: "Pat Conway - Wikipedia", url: "https://en.wikipedia.org/wiki/Pat_Conway" }
+- date: "2026-12-25"
+  record: people/martin-e-brooks
+  kind: credit
+  was: "Martin E. Brooks played Arthur Bradshaw on Dallas."
+  now: "He was Edgar Randolph on Dallas. Dr. Arthur Bradshaw was his part on General Hospital."
+  source: { title: "Martin E. Brooks - Wikipedia", url: "https://en.wikipedia.org/wiki/Martin_E._Brooks" }
+- date: "2026-12-25"
+  record: people/peter-mark-richman
+  kind: fact
+  was: "His episode of The Loner, \"Incident in the Middle of Nowhere,\" was from 1965."
+  now: "It was broadcast on February 19, 1966."
+  source: { title: "The Loner (TV series) - Wikipedia", url: "https://en.wikipedia.org/wiki/The_Loner_(TV_series)" }
+- date: "2026-12-25"
+  record: people/larry-peerce
+  kind: fact
+  was: "Larry Peerce made One Potato, Two Potato after his episode of The Loner."
+  now: "The film came first, in 1964. The episode was broadcast in 1966."
+  source: { title: "Larry Peerce - Wikipedia", url: "https://en.wikipedia.org/wiki/Larry_Peerce" }
+- date: "2026-12-25"
+  record: people/anne-haney
+  kind: credit
+  was: "Anne Haney was the judge in Liar Liar."
+  now: "She was Greta in Liar Liar."
+  source: { title: "Anne Haney - Wikipedia", url: "https://en.wikipedia.org/wiki/Anne_Haney" }
+- date: "2026-12-25"
+  record: people/kenneth-welsh
+  kind: fact
+  was: "Kenneth Welsh died in Toronto."
+  now: "He died in Sandford, Ontario."
+  source: { title: "Kenneth Welsh - Wikipedia", url: "https://en.wikipedia.org/wiki/Kenneth_Welsh" }
+- date: "2026-12-25"
+  record: people/marisa-coughlan
+  kind: fact
+  was: "Marisa Coughlan was born in Minneapolis, Minnesota."
+  now: "She was born in Saint Paul, Minnesota."
+  source: { title: "Marisa Coughlan - Wikipedia", url: "https://en.wikipedia.org/wiki/Marisa_Coughlan" }
+- date: "2026-12-25"
+  record: people/joe-penny
+  kind: credit
+  was: "Joe Penny was Derek Mitchell in Jake and the Fatman."
+  now: "He was Jake Styles."
+  source: { title: "Joe Penny - Wikipedia", url: "https://en.wikipedia.org/wiki/Joe_Penny" }
+- date: "2026-12-25"
+  record: people/cedric-smith
+  kind: link
+  was: "The source link for Cedric Smith went to a list of people of that name."
+  now: "It goes to the actor's own article."
+  source: { title: "Cedric Smith (actor) - Wikipedia", url: "https://en.wikipedia.org/wiki/Cedric_Smith_(actor)" }
+- date: "2026-12-25"
+  record: people/sutton-roley
+  kind: link
+  was: "The source for Sutton Roley was a Wikipedia article that does not exist."
+  now: "The source is an obituary notice from March 2007."
+  source: { title: "TV director Sutton Roley dead at 84", url: "https://www.bcdb.com/forum/thread/2167-tv-director-sutton-roley-dead-at-84" }
+- date: "2026-12-25"
   record: people/steve-oedekerk
   kind: fact
   was: "Steve Oedekerk was born in Los Angeles, California."

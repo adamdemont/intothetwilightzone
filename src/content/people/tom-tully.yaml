@@ -5,21 +5,45 @@ born_place: "Durango, Colorado"
 died_place: "Newport Beach, California"
 roles:
 - actor
-bio: >-
-  Tom Tully guest-starred on Rod Serling's western The Loner in "Hunt the Man Down" (1965). He received an Academy
-  Award nomination as Captain DeVriess in The Caine Mutiny and co-starred on the police series The Lineup.
 relevance: related
 ids:
   wikidata: Q744381
   imdb: nm0876451
+bio: >-
+  Tom Tully was a guest star in "Hunt the Man Down" (1965), an episode of Rod Serling's western The Loner.
+  Born in Durango, Colorado, he served in the Navy and was a reporter for the Denver Post before he turned
+  to acting because it paid better. He worked in radio and on the stage, reaching Broadway in 1937. He was
+  nominated for an Academy Award as Captain De Vriess in The Caine Mutiny (1954), and played Inspector Matt
+  Grebb in the police series The Lineup from that year to 1960. He was also Rob Petrie's father on The Dick
+  Van Dyke Show. In 1966 he was in the television series Shane with Bert Freed, who is in the same episode
+  of The Loner. His last film was Charley Varrick (1973).
+timeline:
+- date: "1908-08-21"
+  text: "Born in Durango, Colorado"
+- date: "1937"
+  text: "Call Me Ziggy, his Broadway debut"
+- date: "1943"
+  text: "Northern Pursuit, his first film"
+- date: "1954"
+  text: "The Caine Mutiny, for which he is nominated for an Academy Award"
+- date: "1960"
+  text: "Receives a star on the Hollywood Walk of Fame"
+- date: "1965-12-11"
+  text: "The Loner, \"Hunt the Man Down\""
+- date: "1973"
+  text: "Charley Varrick, his last film"
+- date: "1982-04-27"
+  text: "Dies in Newport Beach, California, aged 73"
 sources:
 - title: Tom Tully - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_Tully
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Tom Tully"
   url: https://www.wikidata.org/wiki/Q744381
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

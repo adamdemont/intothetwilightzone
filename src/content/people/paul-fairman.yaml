@@ -4,19 +4,37 @@ roles:
 - editor
 born: '1909'
 died: '1977'
-bio: >-
-  Paul Fairman wrote "Brothers Beyond the Void" (1952), the story Rod Serling adapted as "People Are Alike All Over"
-  (1960), in which a timid astronaut (Roddy McDowall) lands on a welcoming Mars and finds himself caged in a zoo
-  exhibit. Fairman edited Amazing Stories and Fantastic, founded If magazine, and wrote prolifically under his own
-  name and house pseudonyms.
 relevance: core
+bio: >-
+  Paul Fairman wrote "Brothers Beyond the Void" (1952), the short story Rod Serling turned into "People Are
+  Alike All Over" (1960), in which an astronaut played by Roddy McDowall finds the Martians kind, welcoming
+  and not to be trusted. In the same year as the story, Fairman was the founding editor of the magazine If,
+  though he edited only four issues. He went on to edit Amazing Stories and Fantastic from 1955 to 1958, and
+  was managing editor of Ellery Queen's Mystery Magazine from 1958 to 1963. Two more of his stories became
+  science fiction films: "Deadly City" was made as Target Earth (1954), and "The Cosmic Frame" as Invasion
+  of the Saucer Men (1957). He also wrote under other names, among them Ivar Jorgensen.
+timeline:
+- date: "1947"
+  text: "\"Late Rain\" appears in Mammoth Detective"
+- date: "1952"
+  text: "\"Brothers Beyond the Void\" is published, and he is the founding editor of If"
+- date: "1954"
+  text: "Target Earth, from his story \"Deadly City\""
+- date: "1955"
+  text: "Becomes editor of Amazing Stories and Fantastic"
+- date: "1957"
+  text: "Invasion of the Saucer Men, from his story \"The Cosmic Frame\""
+- date: "1960-03-25"
+  text: "\"People Are Alike All Over,\" from his story, airs"
 sources:
 - title: Paul W. Fairman - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_W._Fairman
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers
 - people/crew

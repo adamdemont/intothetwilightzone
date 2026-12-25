@@ -1,24 +1,45 @@
 name: Michael Hogan
-born: '1949'
 born_place: "Kirkland Lake, Canada"
 roles:
 - actor
-bio: >-
-  Michael Hogan appeared in "The Hunters," an episode from the Toronto-produced final season of the 1985 revival.
-  The Canadian actor is best known as Colonel Saul Tigh, the hard-drinking executive officer of Battlestar Galactica
-  (2004-2009), and has worked widely in Canadian theater and television.
+born: "1949-03-13"
 relevance: core
 ids:
   wikidata: Q719134
   imdb: nm0389581
+bio: >-
+  Michael Hogan was Sheriff Roy in "The Hunters" (1988), who investigates when livestock are killed near a
+  cave with ancient paintings of a hunt. Born in Kirkland Lake, Ontario, he trained at the National Theatre
+  School of Canada and began his career in 1978, at the Shaw Festival and in the film High-Ballin'. He won a
+  Genie Award for Solitaire (1991). He is best known as Colonel Saul Tigh, second in command of the
+  Battlestar Galactica (2003 to 2009). He was also Gerard Argent in Teen Wolf (2012 to 2017) and Otto
+  Gerhardt in Fargo (2015). Video game players know his voice: he is Captain Bailey in Mass Effect 2 and 3,
+  and General Tullius in Skyrim.
+timeline:
+- date: "1949-03-13"
+  text: "Born in Kirkland Lake, Ontario"
+- date: "1978"
+  text: "High-Ballin', his first film"
+- date: "1988-10-15"
+  text: "The Twilight Zone, \"The Hunters,\" as Sheriff Roy"
+- date: "1991"
+  text: "Solitaire, for which he wins a Genie Award"
+- date: "2003"
+  text: "Battlestar Galactica, as Colonel Saul Tigh"
+- date: "2012"
+  text: "Teen Wolf, as Gerard Argent"
+- date: "2015"
+  text: "Fargo, as Otto Gerhardt"
 sources:
 - title: Michael Hogan (Canadian actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Hogan_(Canadian_actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Michael Hogan (Canadian actor)"
   url: https://www.wikidata.org/wiki/Q719134
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

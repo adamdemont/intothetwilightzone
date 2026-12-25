@@ -1,17 +1,38 @@
 name: Sutton Roley
 roles:
 - director
-bio: >-
-  Sutton Roley directed three episodes of The Sixth Sense (1972), "Coffin, Coffin, in the Sky," "Witness Within"
-  and "Once Upon a Chilling"; the series was later folded into the syndicated Night Gallery package. A prolific
-  television director of the 1960s and 1970s, he worked on series such as Mission: Impossible, Lost in Space and
-  The Wild Wild West.
+born: "1922-10-19"
+died: "2007-03"
+born_place: "Belle Vernon, Pennsylvania"
 relevance: related
+bio: >-
+  Sutton Roley directed three episodes of The Sixth Sense (1972): "Coffin, Coffin, in the Sky," "Witness
+  Within" and "Once Upon a Chilling." The series was later cut down and added to the Night Gallery reruns,
+  where the first of them became "Flying Sepulcher of Death." Born in Belle Vernon, Pennsylvania, he began
+  in live television, directing and sometimes writing Lights Out and The Kate Smith Show, and worked in film
+  and television for more than 35 years. His obituary praised his "exuberant visual sense," with skewed
+  angles, distorted lenses, long takes and elaborate tracking shots. He is best known for Combat! in the
+  1960s and Mannix in the early 1970s, and he also directed The Man from U.N.C.L.E., The Invaders, Lost in
+  Space and Voyage to the Bottom of the Sea.
+timeline:
+- date: "1922-10-19"
+  text: "Born in Belle Vernon, Pennsylvania"
+- date: "1972-09-23"
+  text: "The Sixth Sense, \"Coffin, Coffin, in the Sky\""
+- date: "1972-10-07"
+  text: "The Sixth Sense, \"Witness Within\""
+- date: "1972-10-28"
+  text: "The Sixth Sense, \"Once Upon a Chilling\""
+- date: "2007-03"
+  text: "Dies, aged 84"
 sources:
-- title: Sutton Roley - Wikipedia
-  url: https://en.wikipedia.org/wiki/Sutton_Roley
-research_confidence: low
-last_verified: '2026-11-20'
+- title: "TV director Sutton Roley dead at 84"
+  url: https://www.bcdb.com/forum/thread/2167-tv-director-sutton-roley-dead-at-84
+  publisher: Big Cartoon DataBase forum
+  note: "Obituary notice of March 7, 2007: birth, age and career. Read 2026-12-25."
+research_confidence: medium
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-sixth-sense
 categories:

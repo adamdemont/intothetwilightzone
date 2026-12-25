@@ -1,22 +1,43 @@
 name: Michael Reaves
 roles:
 - writer
-born: '1950'
-died: '2023'
+born: "1950-09-14"
+died: "2023-03-20"
 born_place: "San Bernardino, California"
 died_place: "Los Angeles, California"
-bio: >-
-  Michael Reaves wrote two segments of the 1980s revival, "Nightsong" (1986) and "Street of Shadows" (1989). He
-  was a central writer of 1990s animation, sharing an Emmy for Batman: The Animated Series and helping create Disney's
-  Gargoyles, and wrote fantasy novels and several Star Wars books. He died in 2023 after living with Parkinson's
-  disease.
 relevance: core
 ids:
   wikidata: Q1191315
   imdb: nm0714184
+bio: >-
+  Michael Reaves wrote two stories for the 1980s series: "Nightsong" (1986), about a disc jockey and the
+  musician who comes back to her, and "Street of Shadows" (1989), about a homeless man who wakes up as the
+  owner of the house he has broken into. Born in San Bernardino, California, he was publishing stories by
+  1976. He was one of the writers of Batman: The Animated Series, which brought him an Emmy Award in 1993,
+  and of the film Batman: Mask of the Phantasm, and he worked on Gargoyles. His books include Dragonworld
+  (1979), with Byron Preiss, InterWorld (2007), with Neil Gaiman, and several Star Wars novels. He had
+  Parkinson's disease, and wrote a blog about it.
+timeline:
+- date: "1950-09-14"
+  text: "Born in San Bernardino, California"
+- date: "1976"
+  text: "An early story, \"The sound of something dying,\" is published"
+- date: "1979"
+  text: "Dragonworld, with Byron Preiss"
+- date: "1986-10-11"
+  text: "The Twilight Zone, \"Nightsong,\" as writer"
+- date: "1989-01-21"
+  text: "The Twilight Zone, \"Street of Shadows,\" as writer"
+- date: "1993"
+  text: "Wins an Emmy Award for Batman: The Animated Series"
+- date: "2007"
+  text: "InterWorld, with Neil Gaiman"
+- date: "2023-03-20"
+  text: "Dies in Los Angeles, California, aged 72"
 sources:
 - title: Michael Reaves - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Reaves
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: Michael Reaves (1950-2023) - Locus
@@ -26,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers

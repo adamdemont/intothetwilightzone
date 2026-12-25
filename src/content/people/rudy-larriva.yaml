@@ -3,24 +3,40 @@ roles:
 - animator
 - title designer
 - director
+died: "2010-02-19"
 tz_credits:
 - series: The Twilight Zone (1959)
   work: series
   role: director and animator, season 1 title sequence (UPA)
 born: '1916-02-12'
-died: '2010'
 born_place: "El Paso, Texas"
 died_place: "Irvine, California"
-bio: >-
-  Rudy Larriva directed and animated the first-season title sequence of the original Twilight Zone, produced by
-  UPA. An animator who had worked under Chuck Jones at Warner Bros., he directed for UPA in the 1950s, including
-  Mr. Magoo, and later directed a series of Road Runner cartoons for Format Films. He died in 2010.
 ids:
   wikidata: Q3446799
   imdb: nm0488643
+bio: >-
+  Rudy Larriva directed the animation of the first opening titles of The Twilight Zone, used in the 1959 to
+  1960 season and made at the UPA studio. Born in El Paso, Texas, he studied commercial art at John C.
+  Fremont High School and never went to college. He began in 1939 as an animator in Chuck Jones's unit at
+  the Warner Bros. cartoon studio, and Jones considered him his top animator of those years. He also worked
+  for Walt Disney, Filmation and UPA, where the cartoons he worked on included Mr. Magoo, Gerald McBoing
+  Boing and The Unicorn in the Garden. Between 1965 and 1967 he directed 14 cartoons for Format Films, 11 of
+  them with Wile E. Coyote and the Road Runner, sometimes called the "Larriva Eleven."
+timeline:
+- date: "1916-02-12"
+  text: "Born in El Paso, Texas"
+- date: "1939"
+  text: "Joins Chuck Jones's unit at Warner Bros. as an animator"
+- date: "1959-10-02"
+  text: "The Twilight Zone begins, with the opening titles he animated"
+- date: "1965"
+  text: "Begins directing cartoons for Format Films"
+- date: "2010-02-19"
+  text: "Dies in Irvine, California, aged 94"
 sources:
 - title: 'Wikipedia: Rudy Larriva'
   url: https://en.wikipedia.org/wiki/Rudy_Larriva
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Twilight Zone Museum: The Twilight Zone title'
   url: https://web.archive.org/web/20250818184347/https://www.twilightzonemuseum.com/media/title.php
 - title: "Wikidata: Rudy Larriva"
@@ -29,7 +45,8 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1915 to 1916-02-12: Wikidata and the Wikipedia article (revision 1370515704) agree. Read 2026-11-29."
 research_confidence: medium
 relevance: core
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/crew
 - people/directors

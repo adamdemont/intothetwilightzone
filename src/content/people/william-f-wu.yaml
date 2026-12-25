@@ -1,19 +1,42 @@
 name: William F. Wu
 roles:
 - author
-born: '1951'
+born: "1951-03-13"
 born_place: "Kansas City, Missouri"
-bio: >-
-  William F. Wu wrote "Wong's Lost and Found Emporium" (1983), the story of a Chinese American man searching a timeless
-  shop for the compassion he has lost, adapted as a 1985 revival segment in 1985. A science-fiction author, he received
-  Hugo and Nebula nominations for the story and wrote books in the Isaac Asimov's Robots in Time series.
 relevance: core
 ids:
   wikidata: Q8008898
   imdb: nm0943188
+bio: >-
+  William F. Wu wrote "Wong's Lost and Found Emporium," the story of a shop that keeps everything people
+  have lost, even their compassion. It was published in 1983, was nominated for the Hugo, Nebula and World
+  Fantasy awards, and became an episode of the 1980s series in 1985. Alan Brennert wrote the teleplay, and
+  Wu was there for the filming. In 2009 he wrote a new story, "On the Road," for the anthology Twilight
+  Zone: 19 Original Stories on the 50th Anniversary. Born in Kansas City, Missouri, he took a doctorate in
+  American culture at the University of Michigan, and turned his thesis into The Yellow Peril (1982), a
+  study of how American fiction has portrayed Chinese Americans. His novels include Hong on the Range (1989)
+  and the six books of Isaac Asimov's Robots in Time.
+timeline:
+- date: "1951-03-13"
+  text: "Born in Kansas City, Missouri"
+- date: "1977"
+  text: "Publishes his first story"
+- date: "1982"
+  text: "The Yellow Peril"
+- date: "1983"
+  text: "\"Wong's Lost and Found Emporium\" is published"
+- date: "1985-11-22"
+  text: "The Twilight Zone, \"Wong's Lost and Found Emporium,\" from his story"
+- date: "1989"
+  text: "Hong on the Range"
+- date: "1993"
+  text: "Isaac Asimov's Robots in Time begins"
+- date: "2009"
+  text: "\"On the Road,\" in Twilight Zone: 19 Original Stories on the 50th Anniversary"
 sources:
 - title: William F. Wu - Wikipedia
   url: https://en.wikipedia.org/wiki/William_F._Wu
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: William F. Wu"
@@ -21,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 - source-author

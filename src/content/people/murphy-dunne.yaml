@@ -1,26 +1,46 @@
 name: Murphy Dunne
-born: '1942'
 born_place: "Chicago, Illinois"
 roles:
 - actor
 - musician
-bio: >-
-  Murphy Dunne appeared in "The Uncle Devil Show," a 1985 revival segment in which a boy's magic kit turns out to
-  belong to the Devil. A comic actor and keyboardist, he played Murph, the keyboard player of The Blues Brothers
-  band, in the 1980 film and its sequel, and appeared in Mel Brooks's High Anxiety.
+born: "1942-06-22"
 relevance: core
 ids:
   wikidata: Q965203
   imdb: nm0242886
+bio: >-
+  Murphy Dunne was the Devil with his own children's program in "The Uncle Devil Show" (1985), teaching
+  magic to a boy who has been left with a babysitter. He is best known as Murph, the keyboard player in The
+  Blues Brothers (1980), a part he got when Paul Shaffer was too busy to take it. He played it again in
+  Blues Brothers 2000. Born in Chicago, Illinois, he helped to produce the city's first Free Blues Festival
+  in 1969, a year after joining the improvising company The Second City. His other films include Oh, God!
+  and High Anxiety, both of 1977 and in the second as a lounge pianist, and The Mothman Prophecies (2002).
+timeline:
+- date: "1942-06-22"
+  text: "Born in Chicago, Illinois"
+- date: "1968"
+  text: "Joins The Second City"
+- date: "1969"
+  text: "Co-produces Chicago's first Free Blues Festival"
+- date: "1977"
+  text: "High Anxiety"
+- date: "1980"
+  text: "The Blues Brothers, as Murph"
+- date: "1985-11-29"
+  text: "The Twilight Zone, \"The Uncle Devil Show,\" as Uncle Devil"
+- date: "2002"
+  text: "The Mothman Prophecies"
 sources:
 - title: Murphy Dunne - Wikipedia
   url: https://en.wikipedia.org/wiki/Murphy_Dunne
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Murphy Dunne"
   url: https://www.wikidata.org/wiki/Q965203
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/composers
