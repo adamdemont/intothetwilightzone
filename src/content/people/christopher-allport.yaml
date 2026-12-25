@@ -5,17 +5,42 @@ born: '1947-06-17'
 died: '2008-01-25'
 born_place: "Boston, Massachusetts"
 died_place: "Wrightwood, California"
-bio: >-
-  Christopher Allport played the father of a boy facing a government intelligence test on his twelfth birthday in
-  "Examination Day" (1985), from Henry Slesar's story. A busy television actor, he appeared in Jack Frost and Dead
-  and Buried; he died in an avalanche while skiing in 2008.
 relevance: core
 ids:
   wikidata: Q2432123
   imdb: nm0021597
+bio: >-
+  Christopher Allport was Richard Jordan, a father who knows what the government's test may mean for his
+  clever son, in "Examination Day" (1985). Born in Boston, Massachusetts, he was on stage at nine, in a
+  children's theater in Connecticut. He worked with the director Paul Sills at Northwestern University, and
+  always kept up his work in the theater. In 2007 he wrote and starred in The Backroad Home, a memoir for
+  the stage with his own music. His films include To Live and Die in L.A. (1985), and he was the sheriff in
+  the horror film Jack Frost (1997) and its sequel. In 2007 he was Andrew Campbell in an episode of Mad Men.
+  He died in an avalanche in California in January 2008, and the episode in which his character dies is
+  dedicated to him.
+timeline:
+- date: "1947-06-17"
+  text: "Born in Boston, Massachusetts"
+- date: "1973"
+  text: "Another World, as Tim McGowan"
+- date: "1974"
+  text: "Man on a Swing"
+- date: "1985"
+  text: "To Live and Die in L.A."
+- date: "1985-11-01"
+  text: "The Twilight Zone, \"Examination Day,\" as Richard Jordan"
+- date: "1987"
+  text: "Dynasty, as Jesse Atkinson"
+- date: "1997"
+  text: "Jack Frost, as Sheriff Sam Tiler"
+- date: "2007"
+  text: "The Backroad Home, on stage, and Mad Men"
+- date: "2008-01-25"
+  text: "Dies near Wrightwood, California, aged 60"
 sources:
 - title: Christopher Allport - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Allport
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Christopher Allport"
@@ -23,6 +48,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

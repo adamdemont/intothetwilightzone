@@ -3,22 +3,46 @@ born: '1980-06-19'
 born_place: "Vancouver, Canada"
 roles:
 - actor
-bio: >-
-  Lauren Lee Smith appeared in "Sunrise" (2003), an episode of the 2002 Twilight Zone revival. The Canadian actress
-  is known for The L Word, CSI: Crime Scene Investigation, The Listener and Frontier.
 relevance: core
 ids:
   wikidata: Q262182
   imdb: nm0809049
+bio: >-
+  Lauren Lee Smith was Eve in "Sunrise" (2003), as one of five college friends who must choose who will die
+  so that the sun can rise. Born in Vancouver, Canada, she moved to Los Angeles at 14 and became a model. At
+  19 she was cast in the new version of Get Carter (2000). She was Christy Huddleston in two television
+  films from the novel Christy, and Emma DeLauro in Mutant X. She was Lara Perkins in The L Word, Riley
+  Adams in the ninth season of CSI, and Michelle McCluskey in The Listener. From 2017 to 2021 she had the
+  lead in Frankie Drake Mysteries, as Frankie Drake. She was also in The Shape of Water (2017). She has won
+  three Leo Awards.
+timeline:
+- date: "1980-06-19"
+  text: "Born in Vancouver, Canada"
+- date: "2000"
+  text: "Get Carter, and Christy: The Movie"
+- date: "2001"
+  text: "Mutant X, as Emma DeLauro"
+- date: "2003-05-21"
+  text: "The Twilight Zone, \"Sunrise,\" as Eve"
+- date: "2004"
+  text: "The L Word, as Lara Perkins"
+- date: "2008"
+  text: "CSI: Crime Scene Investigation, as Riley Adams"
+- date: "2011"
+  text: "The Listener, as Michelle McCluskey"
+- date: "2017"
+  text: "Frankie Drake Mysteries, and The Shape of Water"
 sources:
 - title: Lauren Lee Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Lauren_Lee_Smith
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Lauren Lee Smith"
   url: https://www.wikidata.org/wiki/Q262182
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

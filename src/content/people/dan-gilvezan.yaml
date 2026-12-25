@@ -1,26 +1,47 @@
 name: Dan Gilvezan
-born: '1950'
 born_place: "St. Louis, Missouri"
 roles:
 - actor
 - voice actor
-bio: >-
-  Dan Gilvezan appeared in "Shatterday," the Harlan Ellison story that opened the 1985 revival, starring Bruce Willis
-  as a man who calls his own apartment and reaches himself. He is best known as a voice actor, providing the voice
-  of Peter Parker in Spider-Man and His Amazing Friends and of Bumblebee in the original Transformers cartoon.
+born: "1950-10-26"
 relevance: core
 ids:
   wikidata: Q3013086
   imdb: nm0319737
+bio: >-
+  Dan Gilvezan was the bartender in "Shatterday" (1985), the story by Harlan Ellison that opened the 1980s
+  revival, with Bruce Willis as a man who telephones himself. Born in St. Louis, Missouri, he took degrees
+  in drama at Webster University and the Catholic University of America, and toured with the National
+  Players. In 1980 an agency signed him after a commercial, and his first part as a voice was a famous one:
+  Spider-Man, in Spider-Man and His Amazing Friends (1981). He then became Bumblebee in The Transformers
+  (1984 to 1987) and its film. He has written about it in Bumblebee and Me. He came back to Bumblebee, and
+  to a Spider-Man of the future, in later games, and was seen as well as heard in She-Wolf of London.
+timeline:
+- date: "1950-10-26"
+  text: "Born in St. Louis, Missouri"
+- date: "1981"
+  text: "Spider-Man and His Amazing Friends, as the voice of Spider-Man"
+- date: "1984"
+  text: "The Transformers, as the voice of Bumblebee"
+- date: "1985-09-27"
+  text: "The Twilight Zone, \"Shatterday,\" as the bartender"
+- date: "1986"
+  text: "The Transformers: The Movie"
+- date: "2010"
+  text: "Spider-Man: Shattered Dimensions"
+- date: "2015"
+  text: "Transformers: Devastation"
 sources:
 - title: Dan Gilvezan - Wikipedia
   url: https://en.wikipedia.org/wiki/Dan_Gilvezan
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Dan Gilvezan"
   url: https://www.wikidata.org/wiki/Q3013086
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

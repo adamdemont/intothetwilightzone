@@ -5,23 +5,48 @@ born_place: "Beaumont, Texas"
 died_place: "Encino, California"
 roles:
 - director
-bio: >-
-  Kelly Asbury directed the animated musical UglyDolls (2019), whose identical "Perfect" dolls carry the model number
-  12, a nod to the conformity-of-beauty episode "Number 12 Looks Just Like You." He was nominated for an Academy
-  Award as co-director of Shrek 2 and also co-directed Spirit: Stallion of the Cimarron and directed Gnomeo & Juliet
-  and Smurfs: The Lost Village.
 relevance: tangential
 ids:
   wikidata: Q269497
   imdb: nm0038432
+bio: >-
+  Kelly Asbury directed UglyDolls (2019), in which the uniform, "perfect" dolls carry the model number 12.
+  It is a nod to "Number 12 Looks Just Like You," the Twilight Zone episode about a world where everyone
+  must be beautiful. Born in Beaumont, Texas, he studied animation at the California Institute of the Arts,
+  and worked at Disney from 1983 to 1995. He drew storyboards for The Little Mermaid and Beauty and the
+  Beast, worked on the story of Toy Story, and was assistant art director of The Nightmare Before Christmas.
+  As a director he made Spirit: Stallion of the Cimarron (2002) and Shrek 2 (2004), both with others, Gnomeo
+  & Juliet (2011) and Smurfs: The Lost Village (2017). He wrote and illustrated twelve books for children,
+  and Dummy Days (2003), about ventriloquists.
+timeline:
+- date: "1960-01-15"
+  text: "Born in Beaumont, Texas"
+- date: "1983"
+  text: "Joins Walt Disney Feature Animation"
+- date: "1993"
+  text: "The Nightmare Before Christmas, as assistant art director"
+- date: "2002"
+  text: "Spirit: Stallion of the Cimarron"
+- date: "2003"
+  text: "Publishes Dummy Days"
+- date: "2004"
+  text: "Shrek 2"
+- date: "2011"
+  text: "Gnomeo & Juliet"
+- date: "2019"
+  text: "UglyDolls"
+- date: "2020-06-26"
+  text: "Dies in Encino, California, aged 60"
 sources:
 - title: Kelly Asbury - Wikipedia
   url: https://en.wikipedia.org/wiki/Kelly_Asbury
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Kelly Asbury"
   url: https://www.wikidata.org/wiki/Q269497
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

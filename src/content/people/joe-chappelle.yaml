@@ -4,22 +4,46 @@ born_place: "New Jersey, United States"
 roles:
 - director
 - producer
-bio: >-
-  Joe Chappelle directed two episodes of the 2002 Twilight Zone revival, "Upgrade" and "To Protect and Serve." He
-  directed Halloween: The Curse of Michael Myers and Phantoms and became a director-producer on The Wire and Fringe.
 relevance: core
 ids:
   wikidata: Q1381885
   imdb: nm0152640
+bio: >-
+  Joe Chappelle directed two episodes of the 2002 series. In "Upgrade" a woman's idle wishes begin to change
+  her family, and in "To Protect and Serve" a police officer is haunted by a man he has shot. Born in New
+  Jersey, he took a master's degree in film at Northwestern University, and worked in advertising in
+  Chicago. His first film was Thieves Quartet (1994), which he also wrote. Halloween: The Curse of Michael
+  Myers (1995) and Phantoms (1998) followed. He directed six episodes of The Wire, as many as anyone, and
+  was a co-executive producer of its last three seasons. He did the same work on Fringe and Chicago Fire. In
+  2019 he went back to films with An Acceptable Loss.
+timeline:
+- date: "1961"
+  text: "Born in New Jersey"
+- date: "1994"
+  text: "Thieves Quartet, his first film"
+- date: "1995"
+  text: "Halloween: The Curse of Michael Myers"
+- date: "1998"
+  text: "Phantoms"
+- date: "2002-10-30"
+  text: "The Twilight Zone, \"Upgrade,\" as director"
+- date: "2002-11-06"
+  text: "The Twilight Zone, \"To Protect and Serve,\" as director"
+- date: "2012"
+  text: "Chicago Fire, as executive producer"
+- date: "2019"
+  text: "An Acceptable Loss"
 sources:
 - title: Joe Chappelle - Wikipedia
   url: https://en.wikipedia.org/wiki/Joe_Chappelle
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Joe Chappelle"
   url: https://www.wikidata.org/wiki/Q1381885
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

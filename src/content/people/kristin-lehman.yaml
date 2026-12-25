@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1972-05-03'
 born_place: "New Westminster, Canada"
-bio: >-
-  Kristin Lehman has appeared in two Twilight Zone revivals: "Dead Man's Eyes" (2002) on the UPN series and "Meet
-  in the Middle" (2020) on the Jordan Peele series. The Canadian actress starred in Poltergeist: The Legacy, the
-  Canadian crime drama Motive and the American remake of The Killing, and appeared in Altered Carbon.
 relevance: core
 ids:
   wikidata: Q470092
   imdb: nm0005138
+bio: >-
+  Kristin Lehman was Becca Niles in "Dead Man's Eyes" (2002), in which a widow puts on her late husband's
+  glasses and sees his last moments. She has also worked on the 2019 series, in "Meet in the Middle" (2020).
+  Born in New Westminster, Canada, she studied classical ballet for eight years, and has been acting since
+  1995. She was in Forever Knight and Due South, and then a regular in Poltergeist: The Legacy (1998 to
+  1999). She was Gwen Eaton in The Killing (2011 to 2012), and had the lead, as Detective Angie Flynn, in
+  Motive (2013 to 2016), which brought her a Leo Award. She was Miriam Bancroft in the first season of
+  Altered Carbon (2018). She is also a television director. Her films include The Way of the Gun (2000).
+timeline:
+- date: "1972-05-03"
+  text: "Born in New Westminster, Canada"
+- date: "1995"
+  text: "The Commish"
+- date: "1998"
+  text: "Poltergeist: The Legacy, as Kristin Adams"
+- date: "2002-10-09"
+  text: "The Twilight Zone, \"Dead Man's Eyes,\" as Becca Niles"
+- date: "2011"
+  text: "The Killing, as Gwen Eaton"
+- date: "2013"
+  text: "Motive, as Angie Flynn"
+- date: "2018"
+  text: "Altered Carbon, as Miriam Bancroft"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"Meet in the Middle\""
 sources:
 - title: Kristin Lehman - Wikipedia
   url: https://en.wikipedia.org/wiki/Kristin_Lehman
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: Kristin Lehman"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

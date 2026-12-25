@@ -1,20 +1,42 @@
 name: John R. Leonetti
-born: '1956'
 born_place: "Los Angeles, California"
 roles:
 - director
 - cinematographer
-bio: >-
-  John R. Leonetti directed Annabelle (2014), the Conjuring spin-off whose possessed doll critics place in a killer-doll
-  lineage that runs back to the original series' Talky Tina. A cinematographer on The Conjuring and Insidious, he
-  also directed Mortal Kombat Annihilation and Wish Upon.
+born: "1956-07-04"
 relevance: tangential
 ids:
   wikidata: Q361290
   imdb: nm0502954
+bio: >-
+  John R. Leonetti directed Annabelle (2014), about a doll with an evil spirit. Critics have placed it in a
+  line of killer dolls that goes back to Talky Tina, in the Twilight Zone episode "Living Doll." He grew up
+  with film. As a teenager he worked for the motion picture equipment business founded by his father, who
+  was a gaffer, a chief lighting technician. From 1981 to 2013 he was a cinematographer, and photographed
+  another film about a doll, Child's Play 3 (1991), as well as The Mask, Mortal Kombat, Insidious and The
+  Conjuring. He directed his first feature, Mortal Kombat: Annihilation, in 1997. His later films as
+  director include The Butterfly Effect 2 (2006), Wish Upon (2017), The Silence (2019) and Lullaby (2022).
+timeline:
+- date: "1956-07-04"
+  text: "Born in California"
+- date: "1991"
+  text: "Child's Play 3, as cinematographer"
+- date: "1994"
+  text: "The Mask, as cinematographer"
+- date: "1997"
+  text: "Mortal Kombat: Annihilation, as director"
+- date: "2013"
+  text: "The Conjuring, as cinematographer"
+- date: "2014"
+  text: "Annabelle, as director"
+- date: "2017"
+  text: "Wish Upon"
+- date: "2019"
+  text: "The Silence"
 sources:
 - title: John R. Leonetti - Wikipedia
   url: https://en.wikipedia.org/wiki/John_R._Leonetti
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Annabelle (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Annabelle_(film)
 - title: "Wikidata: John R. Leonetti"
@@ -22,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/crew

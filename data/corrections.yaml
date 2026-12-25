@@ -8,6 +8,60 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/barbara-stock
+  kind: fact
+  was: "Barbara Stock was born in Los Angeles, California."
+  now: "She was born in Downers Grove, Illinois."
+  source: { title: "Barbara Stock - Wikipedia", url: "https://en.wikipedia.org/wiki/Barbara_Stock" }
+- date: "2026-12-25"
+  record: people/george-wilson
+  kind: fact
+  was: "George Wilson was born in Columbus, Ohio, and died on December 7, 1999."
+  now: "He was born in Buffalo, New York, and died on December 7, 1998."
+  source: { title: "George Wilson (artist) - Wikipedia", url: "https://en.wikipedia.org/wiki/George_Wilson_(artist)" }
+- date: "2026-12-25"
+  record: people/john-erick-dowdle
+  kind: fact
+  was: "John Erick Dowdle was born in 1973."
+  now: "He was born on December 9, 1972."
+  source: { title: "John Erick Dowdle - Wikipedia", url: "https://en.wikipedia.org/wiki/John_Erick_Dowdle" }
+- date: "2026-12-25"
+  record: people/paula-newsome
+  kind: fact
+  was: "Paula Newsome was born on January 15, 1961."
+  now: "She was born on October 7, 1961."
+  source: { title: "Paula Newsome - Wikipedia", url: "https://en.wikipedia.org/wiki/Paula_Newsome" }
+- date: "2026-12-25"
+  record: people/pat-crawford-brown
+  kind: fact
+  was: "Pat Crawford Brown died in Corona, California."
+  now: "She died in Woodland Hills, California."
+  source: { title: "Pat Crawford Brown - Wikipedia", url: "https://en.wikipedia.org/wiki/Pat_Crawford_Brown" }
+- date: "2026-12-25"
+  record: people/jim-byrnes
+  kind: credit
+  was: "Jim Byrnes played Joe Dunn in Wiseguy."
+  now: "He played the agent Daniel Burroughs, called Lifeguard."
+  source: { title: "Jim Byrnes (actor) - Wikipedia", url: "https://en.wikipedia.org/wiki/Jim_Byrnes_(actor)" }
+- date: "2026-12-25"
+  record: people/frank-john-hughes
+  kind: credit
+  was: "Frank John Hughes played Tom Baker in 24."
+  now: "He played Tim Woods."
+  source: { title: "Frank John Hughes - Wikipedia", url: "https://en.wikipedia.org/wiki/Frank_John_Hughes" }
+- date: "2026-12-25"
+  record: people/jim-byrnes
+  kind: link
+  was: "Jim Byrnes's source link led to a list of people with his name."
+  now: "It now leads to the article about him."
+  source: { title: "Jim Byrnes (actor) - Wikipedia", url: "https://en.wikipedia.org/wiki/Jim_Byrnes_(actor)" }
+- date: "2026-12-25"
+  record: people/michael-mcshane
+  kind: link
+  was: "Michael McShane's source link led to a list of people with his name."
+  now: "It now leads to the article about him."
+  source: { title: "Mike McShane - Wikipedia", url: "https://en.wikipedia.org/wiki/Mike_McShane" }
+- date: "2026-12-25"
   record: people/danny-cooksey
   kind: credit
   was: "Danny Cooksey was described as the boy who drives with his aunt in \"The Burning Man.\""

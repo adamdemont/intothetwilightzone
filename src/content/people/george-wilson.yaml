@@ -1,21 +1,39 @@
 name: George Wilson
 born: '1921-08-02'
-died: '1999-12-07'
-born_place: "Columbus, Ohio"
-bio: >-
-  Painter of many of Western Publishing's Dell and Gold Key covers, nicknamed 'Gold Key's Rembrandt'. He painted
-  the cover of Gold Key's The Twilight Zone #1 (1962) and many later issues; his original gouache for #24 (1968)
-  sold at Hake's in 2019.
 roles:
 - artist
 - comic cover painter
+died: "1998-12-07"
+born_place: "Buffalo, New York"
 relevance: core
 research_confidence: medium
 ids:
   wikidata: Q99359232
+bio: >-
+  George Wilson painted the covers of The Twilight Zone comic for most of its life, from the first Gold Key
+  number in 1962 until 1979. Among the best remembered is the one for number 24, in 1968, and the original
+  of that sold at auction in 2019. Born in Buffalo, New York, he studied at the Pratt Institute. In the
+  Second World War he served in the 603rd Engineer Camouflage Battalion, part of the "Ghost Army," and went
+  to Normandy in June 1944. He began to paint covers for Dell in 1955. For Gold Key he painted most of the
+  line, from Tarzan and Turok to Star Trek, and admirers have called him "Gold Key's Rembrandt." Later he
+  painted covers for paperback novels. A book, The Art of George Wilson, came out in 2025.
+timeline:
+- date: "1921-08-02"
+  text: "Born in Buffalo, New York"
+- date: "1942"
+  text: "Enlists in the United States Army"
+- date: "1955"
+  text: "Begins painting covers for Dell Comics"
+- date: "1962"
+  text: "Paints the cover of The Twilight Zone number 1 for Gold Key"
+- date: "1998-12-07"
+  text: "Dies, aged 77"
+- date: "2025"
+  text: "The Art of George Wilson is published"
 sources:
 - title: Wikipedia - George Wilson (artist)
   url: https://en.wikipedia.org/wiki/George_Wilson_(artist)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Twilight Zone Vortex - The Twilight Zone in Four Colors
   url: https://twilightzonevortex.blogspot.com/2013/01/the-twilight-zone-in-four-colors.html
 - title: '13th Dimension - Gold Key''s Rembrandt: 13 essential covers by George Wilson'
@@ -24,4 +42,5 @@ sources:
   url: https://www.wikidata.org/wiki/Q99359232
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'

@@ -1,19 +1,41 @@
 name: John Franklin
-born: '1959'
 born_place: "Blue Island, Illinois"
 roles:
 - actor
-bio: >-
-  John Franklin played one of the ghostly guests in Tower of Terror (1997), Disney's TV film based on The Twilight
-  Zone Tower of Terror theme-park ride. He is best known as the boy preacher Isaac in Children of the Corn and as
-  Cousin Itt in the Addams Family films.
+born: "1959-06-16"
 relevance: core
 ids:
   wikidata: Q1647693
   imdb: nm0291463
+bio: >-
+  John Franklin was Dewey Todd in Disney's film Tower of Terror (1997), about five people who vanished from
+  a hotel elevator on Halloween night in 1939. Born John Paul Salapatek in Blue Island, Illinois, he studied
+  theater and teaching at the University of Illinois. He moved to Los Angeles in 1983, and soon had the part
+  that made his name, the boy preacher Isaac in Children of the Corn (1984), from the story by Stephen King.
+  He played Isaac again in 1999, in a sequel that he helped to write. He was also Cousin Itt in The Addams
+  Family (1991) and Addams Family Values (1993). Later he taught English at a high school in Santa Clarita,
+  California, until he retired in 2016 to act and write again.
+timeline:
+- date: "1959-06-16"
+  text: "Born in Blue Island, Illinois"
+- date: "1984"
+  text: "Children of the Corn, as Isaac"
+- date: "1986"
+  text: "Highway to Heaven"
+- date: "1991"
+  text: "The Addams Family, as Cousin Itt"
+- date: "1997-10-26"
+  text: "Tower of Terror, as Dewey Todd"
+- date: "1999"
+  text: "Children of the Corn 666: Isaac's Return, as Isaac and co-writer"
+- date: "2000"
+  text: "Star Trek: Voyager"
+- date: "2016"
+  text: "Retires from teaching"
 sources:
 - title: John Franklin (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Franklin_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
 - title: "Wikidata: John Franklin (actor)"
@@ -21,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - tower-of-terror
 categories:

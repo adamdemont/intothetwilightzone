@@ -3,22 +3,45 @@ born: '1989-01-30'
 born_place: "Hamilton, Canada"
 roles:
 - actor
-bio: >-
-  Kylie Bunbury starred in "Try, Try" (2020), the 2019 revival episode about a woman who meets a man who seems to
-  know everything about her day. She is known for Pitch, When They See Us and Big Sky.
 relevance: core
 ids:
   wikidata: Q13858351
   imdb: nm3954896
+bio: >-
+  Kylie Bunbury was Claudia in "Try, Try" (2020), as a woman who slowly sees what is wrong with a charming
+  man who always knows what she will say. Born in Canada, she was a model, and began to act because her
+  agency suggested it. Her first part was in Days of Our Lives in 2010, and the films Prom and The Sitter
+  came the year after. She was Lacey Porter in Twisted and was in the third season of Under the Dome. In
+  Pitch (2016) she had the lead as Ginny Baker. She was in the miniseries When They See Us (2019), and was
+  Cassie Dewell, the lead in Big Sky, from 2020 to 2023.
+timeline:
+- date: "1989-01-30"
+  text: "Born in Canada"
+- date: "2010"
+  text: "Days of Our Lives"
+- date: "2011"
+  text: "Prom and The Sitter"
+- date: "2013"
+  text: "Twisted, as Lacey Porter"
+- date: "2016"
+  text: "Pitch, as Ginny Baker"
+- date: "2019"
+  text: "When They See Us, as Angie Richardson"
+- date: "2020"
+  text: "Big Sky, as Cassie Dewell"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"Try, Try,\" as Claudia"
 sources:
 - title: Kylie Bunbury - Wikipedia
   url: https://en.wikipedia.org/wiki/Kylie_Bunbury
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Kylie Bunbury"
   url: https://www.wikidata.org/wiki/Q13858351
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

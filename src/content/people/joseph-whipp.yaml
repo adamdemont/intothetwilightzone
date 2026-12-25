@@ -3,16 +3,36 @@ born: '1941-07-12'
 born_place: "San Francisco, California"
 roles:
 - actor
-bio: >-
-  Joseph Whipp appeared in "Wordplay" (1985), the Wes Craven-directed premiere segment of the 1985 revival. He also
-  played Sergeant Parker in Craven's A Nightmare on Elm Street (1984).
 relevance: core
 ids:
   wikidata: Q255676
   imdb: nm0924178
+bio: >-
+  Joseph Whipp was Doug Seaver in "Wordplay" (1985), in which a salesman finds that words no longer mean
+  what they did. The director was Wes Craven, who used him three times. He is Sergeant Parker in A Nightmare
+  on Elm Street (1984) and Sheriff Burke in Scream (1996), and horror films are what he is best known for.
+  He taught drama at Carlmont High School in California in the 1970s, and was in films by 1973. His first
+  credited part was as a guard in Escape from Alcatraz (1979), with Clint Eastwood. He was also in The
+  Hidden (1987) and Death Spa (1988), and in the daytime serials Days of Our Lives and Generations.
+timeline:
+- date: "1973"
+  text: "Magnum Force"
+- date: "1979"
+  text: "Escape from Alcatraz, his first credited part"
+- date: "1984"
+  text: "A Nightmare on Elm Street, as Sergeant Parker"
+- date: "1985-10-04"
+  text: "The Twilight Zone, \"Wordplay,\" as Doug Seaver"
+- date: "1987"
+  text: "The Hidden"
+- date: "1989"
+  text: "Generations, as Charles Mullin"
+- date: "1996"
+  text: "Scream, as Sheriff Burke"
 sources:
 - title: Joseph Whipp - Wikipedia
   url: https://en.wikipedia.org/wiki/Joseph_Whipp
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Joseph Whipp"
@@ -20,7 +40,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

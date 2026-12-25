@@ -3,16 +3,42 @@ roles:
 - actor
 born: '1980-03-22'
 born_place: "Durban, South Africa"
-bio: >-
-  Kandyse McClure appeared in "Fair Warning" (2003), an episode of the UPN revival filmed in Vancouver. She is best
-  known as Anastasia Dualla on the reimagined Battlestar Galactica and also appeared in Hemlock Grove.
 relevance: core
 ids:
   wikidata: Q269104
   imdb: nm0565973
+bio: >-
+  Kandyse McClure was Gwen, a young florist followed by a dangerous admirer, in "Fair Warning" (2003). Born
+  in Durban, South Africa, she was cast at 17 in a production of Athol Fugard's play Valley Song. Her first
+  part on television was a lead, in the film In a Class of His Own (1999), with Lou Diamond Phillips. She
+  was Kat Cabot in Higher Ground (2000) and Sue Snell in the television version of Carrie (2002). She is
+  best known as Anastasia Dualla, called Dee, in the new Battlestar Galactica, from 2003 to 2009. Since then
+  she has been in Persons Unknown (2010), Hemlock Grove (2013) and Ghost Wars, and she has been Kaia Bryant
+  in Virgin River since 2023. She also had the lead in the South African film Sew the Winter to My Skin
+  (2018).
+timeline:
+- date: "1980-03-22"
+  text: "Born in Durban, South Africa"
+- date: "1999"
+  text: "In a Class of His Own"
+- date: "2000"
+  text: "Higher Ground, as Kat Cabot"
+- date: "2002"
+  text: "Carrie, as Sue Snell"
+- date: "2003"
+  text: "Battlestar Galactica, as Anastasia Dualla"
+- date: "2003-01-08"
+  text: "The Twilight Zone, \"Fair Warning,\" as Gwen"
+- date: "2010"
+  text: "Persons Unknown"
+- date: "2013"
+  text: "Hemlock Grove"
+- date: "2023"
+  text: "Virgin River, as Kaia Bryant"
 sources:
 - title: Kandyse McClure - Wikipedia
   url: https://en.wikipedia.org/wiki/Kandyse_McClure
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Kandyse McClure"
@@ -20,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

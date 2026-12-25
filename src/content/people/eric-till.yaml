@@ -3,17 +3,42 @@ roles:
 - director
 born: '1929-11-24'
 born_place: "London, United Kingdom"
-bio: >-
-  Eric Till directed "Cat and Mouse" (1989), a segment of the 1980s revival's Canadian-produced final season. The
-  English-born director became one of Canada's leading film and television directors, with features including Hot
-  Millions (1968) and Luther (2003) and the miniseries Bethune.
 relevance: core
 ids:
   wikidata: Q460719
   imdb: nm0863254
+bio: >-
+  Eric Till directed "Cat and Mouse" (1989), in which a lonely woman falls for a man with a strange curse.
+  Born in London, England, he moved to Toronto, Canada, and has worked in film and television there, in
+  Britain and in the United States since the 1960s. For the cinema he directed the comedy Hot Millions
+  (1968), The Walking Stick (1970) and It Shouldn't Happen to a Vet. In Canada he made Bethune, and Glory
+  Enough for All, about the discovery of insulin. He worked with Jim Henson's company on Fraggle Rock, The
+  Christmas Toy (1986) and A Muppet Family Christmas. He has also filmed ballets for the National Ballet of
+  Canada and the Bolshoi. He received the Governor General's award for lifetime achievement in the
+  performing arts in 2005.
+timeline:
+- date: "1929-11-24"
+  text: "Born in London, England"
+- date: "1968"
+  text: "Hot Millions"
+- date: "1970"
+  text: "The Walking Stick"
+- date: "1984"
+  text: "Fraggle Rock"
+- date: "1986"
+  text: "The Christmas Toy"
+- date: "1989-03-04"
+  text: "The Twilight Zone, \"Cat and Mouse,\" as director"
+- date: "1992"
+  text: "To Catch a Killer"
+- date: "2005"
+  text: "Receives a Governor General's Performing Arts Award"
+- date: "2008"
+  text: "Receives a Lifetime Achievement Award from the Directors Guild of Canada"
 sources:
 - title: Eric Till - Wikipedia
   url: https://en.wikipedia.org/wiki/Eric_Till
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Eric Till"
@@ -21,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1929-09-24 to 1929-11-24: Wikidata and the Wikipedia article (revision 1388288671) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

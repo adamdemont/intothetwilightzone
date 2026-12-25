@@ -3,22 +3,43 @@ born: '1952-08-01'
 born_place: "Montreal, Canada"
 roles:
 - actor
-bio: >-
-  Nicky Guadagni appeared in "The Cold Equations," a 1989 episode from the revival's Toronto-produced final season,
-  adapted from Tom Godwin's classic science-fiction story about a stowaway on an emergency spaceship. The Canadian
-  stage and screen actress is known to cult film fans as Holloway, the doctor in Vincenzo Natali's Cube (1997).
 relevance: core
 ids:
   wikidata: Q4951210
   imdb: nm0309914
+bio: >-
+  Nicky Guadagni was the clerk in "The Cold Equations" (1989), the story of a pilot who finds a stowaway on
+  a ship with no fuel to spare. Born in Montreal, Canada, she studied drama at Dawson College there and at
+  the Royal Academy of Dramatic Art in London. Her first part after that was Miranda in The Tempest in
+  London's West End, with Paul Scofield as Prospero. In Canada she was in Hamlet, Mother Courage and The
+  Seagull, and in 2002 she wrote her first play, In the Wings. Followers of science fiction know her from
+  Cube (1997). She played 13 parts in A Nero Wolfe Mystery (2001 to 2002), and was Helene Le Domas in the
+  horror film Ready or Not (2019). She has won two Gemini Awards, and has taught acting in Toronto.
+timeline:
+- date: "1989-01-07"
+  text: "The Twilight Zone, \"The Cold Equations,\" as the clerk"
+- date: "1997"
+  text: "Cube"
+- date: "1998"
+  text: "Wins a Gemini Award for Major Crime"
+- date: "2001"
+  text: "A Nero Wolfe Mystery"
+- date: "2002"
+  text: "In the Wings, as playwright"
+- date: "2004"
+  text: "Wins a second Gemini Award, for Blue Murder"
+- date: "2019"
+  text: "Ready or Not, as Helene Le Domas"
 sources:
 - title: Nicky Guadagni - Wikipedia
   url: https://en.wikipedia.org/wiki/Nicky_Guadagni
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Nicky Guadagni"
   url: https://www.wikidata.org/wiki/Q4951210
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -3,22 +3,45 @@ born: '1951-10-03'
 born_place: "Philadelphia, Pennsylvania"
 roles:
 - actor
-bio: >-
-  Joel Polis appeared in "The Uncle Devil Show," a 1985 revival segment about a boy whose magic kit belongs to the
-  Devil. He is best known as Fuchs, the young biologist of the Antarctic research team, in John Carpenter's The
-  Thing (1982), and has made many television appearances.
 relevance: core
 ids:
   wikidata: Q330349
   imdb: nm0689177
+bio: >-
+  Joel Polis was the father in "The Uncle Devil Show" (1985), about a boy who learns magic from a children's
+  program with the Devil as its host. Born in Philadelphia, Pennsylvania, he studied at the University of
+  Southern California and took a master's degree at Yale. His first film part was Fuchs, the biologist at
+  the Antarctic station, in John Carpenter's The Thing (1982). On television he was Gary, the owner of the
+  rival bar, in Cheers, and the president of Binford Tools in Home Improvement. He has also been a guest in
+  Alien Nation, Star Trek: Voyager and Seinfeld, in "The Comeback" (1997). He has been in many plays, at the
+  Old Globe, the Mark Taper Forum and South Coast Repertory in California, and in New York.
+timeline:
+- date: "1951-10-03"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1982"
+  text: "The Thing, as Fuchs"
+- date: "1985"
+  text: "Cheers, as Gary"
+- date: "1985-11-29"
+  text: "The Twilight Zone, \"The Uncle Devil Show,\" as the father"
+- date: "1989"
+  text: "True Believer"
+- date: "1993"
+  text: "Home Improvement, as Wes Davidson"
+- date: "1995"
+  text: "Star Trek: Voyager"
+- date: "1997"
+  text: "Seinfeld, \"The Comeback\""
 sources:
 - title: Joel Polis - Wikipedia
   url: https://en.wikipedia.org/wiki/Joel_Polis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Joel Polis"
   url: https://www.wikidata.org/wiki/Q330349
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

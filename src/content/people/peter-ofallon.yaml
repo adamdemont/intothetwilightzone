@@ -3,22 +3,37 @@ born_place: "Denver, Colorado"
 roles:
 - director
 - writer
-bio: >-
-  Peter O'Fallon directed two episodes of the 2002 Twilight Zone revival, "Dream Lover" and "One Night at Mercy."
-  He directed the film Suicide Kings (1997) and many episodes of network television drama.
 relevance: core
 ids:
   wikidata: Q7176168
   imdb: nm0640964
+bio: >-
+  Peter O'Fallon directed two episodes of the 2002 series: "One Night at Mercy," in which Death is a tired
+  patient who wants to give up his work, and "Dream Lover," about an artist whose ideal woman steps off the
+  page. "One Night at Mercy" was shown on the first night of the new series. Born in Denver, Colorado, he
+  took a degree in film studies at the University of Colorado, and began with commercials. He became one of
+  the most successful directors of pilots, the first episodes on which a series is sold. Thirteen of his
+  first fourteen were taken up, among them American Gothic, Eureka and Blade. He directed the film Suicide
+  Kings, with Christopher Walken, and was one of the creators of Legit, for which he helped to write all 26
+  episodes.
+timeline:
+- date: "1989"
+  text: "Begins his career in film and television"
+- date: "2002-09-18"
+  text: "The Twilight Zone, \"One Night at Mercy,\" as director"
+- date: "2002-09-25"
+  text: "The Twilight Zone, \"Dream Lover,\" as director"
 sources:
 - title: Peter O'Fallon - Wikipedia
   url: https://en.wikipedia.org/wiki/Peter_O%27Fallon
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Peter O'Fallon"
   url: https://www.wikidata.org/wiki/Q7176168
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:
