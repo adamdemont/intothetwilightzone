@@ -1,6 +1,7 @@
 name: Rory Culkin
 roles:
 - actor
+born_place: "New York City"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: Azoth the Avenger Is a Friend of Mine
@@ -8,10 +9,34 @@ tz_credits:
   ref: 2002/azoth-the-avenger-is-a-friend-of-mine
 born: '1989-07-21'
 bio: >-
-  Rory Culkin, the younger brother of Macaulay and Kieran Culkin, grew up acting in films such as You
-  Can Count On Me, Signs and Mean Creek. As a child he starred in "Azoth the Avenger Is a Friend of Mine"
-  as a boy whose favorite comic book hero seems to come to life.
+  Rory Culkin was Craig Hansen in "Azoth the Avenger Is a Friend of Mine" (2002), a lonely, bullied boy
+  whose favorite comic-book hero comes to life to defend him. Patrick Warburton was the hero. Culkin was 13.
+  Born in New York City, the younger brother of the actors Macaulay and Kieran Culkin, he first appeared in
+  films as a small child, in The Good Son and Richie Rich. He won a Young Artist Award for You Can Count on
+  Me (2000), and in the year of his Twilight Zone he was in M. Night Shyamalan's Signs. The young cast of
+  Mean Creek (2004) shared an Independent Spirit Award. Since then he has had the lead in Gabriel (2014) and
+  Lords of Chaos (2018), and has been in Under the Banner of Heaven and in an episode of Black Mirror,
+  "Beyond the Sea" (2023).
+timeline:
+- date: "1989-07-21"
+  text: "Born in New York City"
+- date: "2000"
+  text: "You Can Count on Me"
+- date: "2002"
+  text: "Signs, as Morgan Hess"
+- date: "2002-10-16"
+  text: "The Twilight Zone, \"Azoth the Avenger Is a Friend of Mine,\" as Craig Hansen"
+- date: "2004"
+  text: "Mean Creek"
+- date: "2018"
+  text: "Lords of Chaos"
+- date: "2023"
+  text: "Black Mirror, \"Beyond the Sea\""
 sources:
+- title: "Rory Culkin - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Rory_Culkin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

@@ -5,22 +5,45 @@ born_place: "Kupchyntsi, Ukraine"
 died_place: "Glendale, California"
 roles:
 - actor
-bio: >-
-  Mike Mazurki guest-starred in "Pick Me Another Time to Die," an episode of Rod Serling's western The Loner. A
-  former professional wrestler with a famously battered face, he played the hulking Moose Malloy in Murder, My Sweet
-  (1944) and gangsters and heavies in films such as Night and the City and Some Like It Hot.
 relevance: related
 ids:
   wikidata: Q1859510
   imdb: nm0563417
+bio: >-
+  Mike Mazurki was in "Pick Me Another Time to Die" (1966), a late episode of Rod Serling's western The
+  Loner. At six feet five, with the face of the professional wrestler he had been, he was one of Hollywood's
+  busiest thugs and gangsters. Born Markiian Mazurkevych in a village that is now in Ukraine, he graduated
+  from Manhattan College in New York in 1930, where he played football and basketball, and he had also
+  studied law. He came to acting by way of a job as Mae West's bodyguard. His best-known part is Moose
+  Malloy, in Murder, My Sweet (1944). He was Splitface in Dick Tracy (1945), a wrestler called the Strangler
+  in Night and the City (1950), and one of the gangster's men in Some Like It Hot (1959).
+timeline:
+- date: "1907-12-25"
+  text: "Born in Kupchyntsi, now in Ukraine"
+- date: "1930"
+  text: "Graduates from Manhattan College"
+- date: "1944"
+  text: "Murder, My Sweet, as Moose Malloy"
+- date: "1945"
+  text: "Dick Tracy, as Splitface"
+- date: "1950"
+  text: "Night and the City"
+- date: "1959"
+  text: "Some Like It Hot"
+- date: "1966-02-26"
+  text: "The Loner, \"Pick Me Another Time to Die\""
+- date: "1990-12-09"
+  text: "Dies in Glendale, California"
 sources:
 - title: Mike Mazurki - Wikipedia
   url: https://en.wikipedia.org/wiki/Mike_Mazurki
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Mike Mazurki"
   url: https://www.wikidata.org/wiki/Q1859510
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

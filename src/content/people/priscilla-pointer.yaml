@@ -10,21 +10,41 @@ born: '1924-05-18'
 died: '2025-04-28'
 born_place: "New York City, New York"
 died_place: "Ridgefield, Connecticut"
-bio: >-
-  Priscilla Pointer was a stage and screen actress whose credits include Carrie, Blue Velvet and a recurring
-  role on Dallas; she was also the mother of Amy Irving. She appeared alongside her daughter in "The Theatre"
-  segment of Lost Classics.
 ids:
   wikidata: Q271109
   imdb: nm0688467
+bio: >-
+  Priscilla Pointer was in "The Theatre," the first story of Rod Serling's Lost Classics (1994), the
+  television film made from two scripts found after his death. The lead was Amy Irving, her daughter. Born
+  in New York, Pointer began on Broadway and on tour in the late 1940s, in plays such as A Streetcar Named
+  Desire, The Country Wife and The Condemned of Altona. In films she was Mrs. Snell in Carrie (1976), and
+  she was in Mommie Dearest, Blue Velvet (1986), and the third A Nightmare on Elm Street, as Dr. Simms. On
+  television she was Rebecca Wentworth in 44 episodes of Dallas (1981–83). She lived to be 100.
+timeline:
+- date: "1924-05-18"
+  text: "Born in New York City"
+- date: "1972"
+  text: "Where the Heart Is"
+- date: "1976"
+  text: "Carrie, as Mrs. Snell"
+- date: "1981"
+  text: "Dallas, as Rebecca Wentworth"
+- date: "1986"
+  text: "Blue Velvet"
+- date: "1994"
+  text: "Rod Serling's Lost Classics, \"The Theatre\""
+- date: "2025-04-28"
+  text: "Dies in Ridgefield, Connecticut"
 sources:
 - title: 'Twilight Zone: Rod Serling''s Lost Classics (1994) credits - Sci-Fi-Movies'
   url: >-
     https://scifi-movies.com/en/credits/0001933/twilight-zone-rod-serling-s-lost-classics-1994/
 - title: Priscilla Pointer - Wikipedia
   url: https://en.wikipedia.org/wiki/Priscilla_Pointer
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Priscilla Pointer"
   url: https://www.wikidata.org/wiki/Q271109
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

@@ -3,23 +3,41 @@ roles:
 - actor
 born: '1950-02-03'
 born_place: "Yokohama, Japan"
-bio: >-
-  Pamela Franklin played the medium Florence Tanner in The Legend of Hell House (1973), scripted by Richard Matheson
-  from his novel Hell House. She made her debut as Flora in The Innocents (1961) and appeared in The Prime of Miss
-  Jean Brodie and The Food of the Gods.
 relevance: tangential
 ids:
   wikidata: Q447688
   imdb: nm0291512
+bio: >-
+  Pamela Franklin was the young medium Florence Tanner in The Legend of Hell House (1973), which Richard
+  Matheson, one of the main writers of The Twilight Zone, wrote from his own novel. Her first film, at 11,
+  was The Innocents (1961), as Flora. Born in Yokohama, Japan, she had trained at the Elmhurst ballet school
+  in England. She was in The Nanny (1965) with Bette Davis, and had an Emmy nomination for Eagle in a Cage
+  in the same year. As Sandy in The Prime of Miss Jean Brodie (1969), she won the National Board of Review's
+  award for supporting actress and had a BAFTA nomination.
+timeline:
+- date: "1950-02-03"
+  text: "Born in Yokohama, Japan"
+- date: "1961"
+  text: "The Innocents, as Flora"
+- date: "1965"
+  text: "The Nanny and Eagle in a Cage"
+- date: "1969"
+  text: "The Prime of Miss Jean Brodie, as Sandy"
+- date: "1972"
+  text: "Necromancy"
+- date: "1973"
+  text: "The Legend of Hell House, as Florence Tanner"
 sources:
 - title: Pamela Franklin - Wikipedia
   url: https://en.wikipedia.org/wiki/Pamela_Franklin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Pamela Franklin"
   url: https://www.wikidata.org/wiki/Q447688
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - matheson
 categories:

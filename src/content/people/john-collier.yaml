@@ -6,18 +6,39 @@ born: '1901-05-03'
 died: '1980-04-06'
 born_place: "London, United Kingdom"
 died_place: "Pacific Palisades, California"
-bio: >-
-  John Collier wrote "The Chaser," the short short story about a love potion and its sinister sequel that became
-  the first-season episode of the same name (1960), adapted by Robert Presnell Jr. The British-born writer was celebrated
-  for sly, macabre tales collected in Fancies and Goodnights, which won an International Fantasy Award, and also
-  wrote novels and Hollywood screenplays.
 relevance: core
 ids:
   wikidata: Q2305122
   imdb: nm0171924
+bio: >-
+  John Collier wrote the short story behind "The Chaser" (1960). A young man buys a love potion for very
+  little, and the old man who sells it mentions that he also has a poison no one can detect, at a much
+  higher price. Robert Presnell Jr. wrote the episode from it, with John McIntire as the seller and George
+  Grizzard as the buyer. Born in London, Collier published His Monkey Wife in 1930. He was admired for sly,
+  macabre stories, and the collection Fancies and Goodnights (1951) won both the International Fantasy Award
+  and an Edgar in 1952. He also wrote for films, among them Sylvia Scarlett, Elephant Boy, Deception, I Am a
+  Camera and The War Lord, and worked on The African Queen without a credit.
+timeline:
+- date: "1901-05-03"
+  text: "Born in London, England"
+- date: "1930"
+  text: "His Monkey Wife"
+- date: "1935"
+  text: "Sylvia Scarlett, as a screenwriter"
+- date: "1951"
+  text: "Fancies and Goodnights"
+- date: "1952"
+  text: "International Fantasy Award and Edgar Award"
+- date: "1960-05-13"
+  text: "The Twilight Zone, \"The Chaser,\" from his story"
+- date: "1972"
+  text: "The John Collier Reader"
+- date: "1980-04-06"
+  text: "Dies in Pacific Palisades, California"
 sources:
 - title: John Collier (fiction writer) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Collier_(fiction_writer)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1959 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1959_TV_series)_episodes
 - title: "Wikidata: John Collier (fiction writer)"
@@ -25,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers

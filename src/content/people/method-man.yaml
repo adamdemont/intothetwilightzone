@@ -1,6 +1,7 @@
 name: Method Man
 roles:
 - actor
+born_place: "Hempstead, New York"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: The Path
@@ -8,10 +9,33 @@ tz_credits:
   ref: 2002/the-path
 born: '1971-03-02'
 bio: >-
-  Clifford Smith Jr., known as Method Man, rose to fame with the Wu-Tang Clan and won a Grammy for his
-  duet with Mary J. Blige before turning to acting in The Wire and Power Book II: Ghost. He played a fortune
-  teller in "The Path."
+  Method Man was Kneigh, the fortune teller, in "The Path" (2003). A tabloid writer, played by Linda
+  Cardellini, sets out to expose him, and is caught when what he tells her keeps coming true. Born Clifford
+  Smith Jr. in Hempstead, New York, he is a rapper and a member of the Wu-Tang Clan, and also half of a duo
+  with Redman. His first album of his own, Tical (1994), reached number four. "I'll Be There for You/You're
+  All I Need to Get By," from it, recorded with Mary J. Blige, won a Grammy. His films include Belly (1998),
+  How High (2001), with Redman, Garden State (2004) and Keanu (2016). On television he was Tug Daniels in
+  Oz, Cheese Wagstaff in The Wire, and Davis MacLean in Power Book II: Ghost.
+timeline:
+- date: "1971-03-02"
+  text: "Born in Hempstead, New York"
+- date: "1994"
+  text: "Tical, his first solo album"
+- date: "1998"
+  text: "Belly"
+- date: "2001"
+  text: "How High"
+- date: "2003-01-08"
+  text: "The Twilight Zone, \"The Path,\" as Kneigh"
+- date: "2004"
+  text: "Garden State"
+- date: "2016"
+  text: "Keanu"
 sources:
+- title: "Method Man - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Method_Man
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

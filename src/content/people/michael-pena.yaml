@@ -8,12 +8,36 @@ tz_credits:
   ref: 2002/sunrise
 born: '1976-01-13'
 born_place: "Chicago, Illinois"
-bio: 'Michael Peña built a film career in Crash, World Trade Center, End of Watch and Ant-Man, and played Kiki Camarena
-  on Narcos: Mexico. Early in that career he played one of a group of college students in "Sunrise."'
 ids:
   wikidata: Q359488
   imdb: nm0671567
+bio: >-
+  Michael Peña was Noah in "Sunrise" (2003), one of five college friends who set off a curse at an ancient
+  Aztec site and have until morning to decide which of them will be sacrificed. Tim Matheson directed it.
+  Born in Chicago, Peña had been acting since 1996. The next year Crash (2004) made him known, as Daniel,
+  and World Trade Center (2006) and Shooter followed. He starred with Jake Gyllenhaal in End of Watch
+  (2012), with an Independent Spirit nomination, and the title figure of Cesar Chavez (2014). In 2015 he was
+  in both The Martian and Ant-Man, as Luis. On television he was the drug agent Kiki Camarena in Narcos:
+  Mexico (2018), and Domingo Chavez in Jack Ryan.
+timeline:
+- date: "1976-01-13"
+  text: "Born in Chicago, Illinois"
+- date: "2003-05-21"
+  text: "The Twilight Zone, \"Sunrise,\" as Noah"
+- date: "2004"
+  text: "Crash"
+- date: "2006"
+  text: "World Trade Center, as Will Jimeno"
+- date: "2012"
+  text: "End of Watch"
+- date: "2015"
+  text: "Ant-Man and The Martian"
+- date: "2018"
+  text: "Narcos: Mexico, as Kiki Camarena"
 sources:
+- title: "Michael Peña - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Michael_Pe%C3%B1a
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: Michael Peña - Wikipedia
@@ -22,7 +46,8 @@ sources:
   url: https://www.wikidata.org/wiki/Q359488
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'
 relevance: core
 research_confidence: medium
 tags:

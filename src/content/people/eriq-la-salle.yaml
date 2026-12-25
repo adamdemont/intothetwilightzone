@@ -1,6 +1,7 @@
 name: Eriq La Salle
 roles:
 - actor
+born_place: "Hartford, Connecticut"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: Memphis
@@ -8,12 +9,35 @@ tz_credits:
   ref: 2002/memphis
 born: '1962-07-23'
 bio: >-
-  Eriq La Salle became known to millions as Dr. Peter Benton on ER and has since built a second career
-  as a television director and producer. He starred in "Memphis" as Ray Ellison, a man thrown back into
-  the era of the civil rights movement just before the assassination of Martin Luther King Jr.
+  Eriq La Salle wrote, directed and starred in "Memphis" (2003). He is Ray Ellison, a law clerk with a brain
+  tumor who is thrown back to Memphis in April 1968, on the day Martin Luther King Jr. is to be killed, and
+  has to choose what to do with what he knows. Born in Hartford, Connecticut, he trained for two years at
+  Juilliard and took a degree at New York University in 1984. He was in Coming to America (1988), and became
+  famous as Dr. Peter Benton in ER, from 1994, with three Emmy nominations. He has directed since 1996, much
+  of it episodes of Law & Order: SVU and Chicago P.D. He also writes thrillers, beginning with Laws of
+  Depravity (2012).
+timeline:
+- date: "1962-07-23"
+  text: "Born in Hartford, Connecticut"
+- date: "1988"
+  text: "Coming to America"
+- date: "1994"
+  text: "ER, as Dr. Peter Benton"
+- date: "1996"
+  text: "Rebound, the first film he directs"
+- date: "2003-02-26"
+  text: "The Twilight Zone, \"Memphis,\" as writer, director and Ray Ellison"
+- date: "2012"
+  text: "Laws of Depravity"
+- date: "2017"
+  text: "Logan"
 sources:
+- title: "Eriq La Salle - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Eriq_La_Salle
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Memphis - Twilight Zone Wiki (Fandom)
   url: https://twilightzone.fandom.com/wiki/Memphis
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

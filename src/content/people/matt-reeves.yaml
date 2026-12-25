@@ -4,17 +4,39 @@ roles:
 - writer
 born: '1966-04-27'
 born_place: "Rockville Centre, New York"
-bio: >-
-  Matt Reeves was hired by Warner Bros. in 2011 to direct a new Twilight Zone feature film, one of several directors
-  attached to the long-stalled project before he left it. He co-created Felicity and directed Cloverfield, Let Me
-  In, Dawn and War for the Planet of the Apes and The Batman (2022).
 relevance: core
 ids:
   wikidata: Q931613
   imdb: nm0716257
+bio: >-
+  Matt Reeves signed in 2011 to direct a new Twilight Zone film for Warner Bros. He left the next year, one
+  of several directors who have been attached to a film that has not been made. Born in Rockville Centre,
+  New York, he studied screenwriting at the University of Southern California. With J.J. Abrams he created
+  the television drama Felicity (1998–2002). He became known as a director with Cloverfield (2008), a
+  monster film, and Let Me In (2010), about a vampire. Instead of The Twilight Zone he turned to a series
+  with roots in Rod Serling's work: he made Dawn of the Planet of the Apes (2014) and War for the Planet of
+  the Apes (2017). The Batman followed in 2022.
+timeline:
+- date: "1966-04-27"
+  text: "Born in Rockville Centre, New York"
+- date: "1998"
+  text: "Felicity"
+- date: "2008"
+  text: "Cloverfield"
+- date: "2010"
+  text: "Let Me In"
+- date: "2011"
+  text: "Signs to direct a Twilight Zone film"
+- date: "2012"
+  text: "Leaves the Twilight Zone film"
+- date: "2014"
+  text: "Dawn of the Planet of the Apes"
+- date: "2022"
+  text: "The Batman"
 sources:
 - title: Matt Reeves - Wikipedia
   url: https://en.wikipedia.org/wiki/Matt_Reeves
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Empire - Joseph Kosinski off to The Twilight Zone
   url: https://empireonline.com/movies/news/joseph-kosinski-twilight-zone
 - title: "Wikidata: Matt Reeves"
@@ -22,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - in-development
 categories:

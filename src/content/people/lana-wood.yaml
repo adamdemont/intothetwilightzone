@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1946-03-01'
 born_place: "Santa Monica, California"
-bio: >-
-  Lana Wood appeared in "You Can't Get Help Like That Anymore" (1972), the Night Gallery segment about a cruel couple
-  and their android servants. She played Plenty O'Toole in Diamonds Are Forever, appeared as a child in The Searchers,
-  and is the younger sister of Natalie Wood.
 relevance: related
 ids:
   wikidata: Q242749
   imdb: nm0939836
+bio: >-
+  Lana Wood was in "You Can't Get Help Like That Anymore" (1972), a Night Gallery story by Rod Serling about
+  a cruel couple and the android servants they abuse. Broderick Crawford and Cloris Leachman were the
+  couple. Born Svetlana Gurdin in Santa Monica, California, she is the younger sister of Natalie Wood, and
+  made her debut as a child in The Searchers (1956), as Debbie. She was Eula in the series of The Long, Hot
+  Summer (1965–66), and then Sandy Webber in 80 episodes of Peyton Place. Film audiences know her as Plenty
+  O'Toole in the James Bond film Diamonds Are Forever (1971). She has written two books about her sister,
+  Natalie (1984) and Little Sister (2021).
+timeline:
+- date: "1946-03-01"
+  text: "Born in Santa Monica, California"
+- date: "1956"
+  text: "The Searchers, as the young Debbie"
+- date: "1966"
+  text: "Peyton Place, as Sandy Webber"
+- date: "1971"
+  text: "Diamonds Are Forever, as Plenty O'Toole"
+- date: "1972-02-23"
+  text: "Night Gallery, \"You Can't Get Help Like That Anymore\""
+- date: "1984"
+  text: "Natalie: A Memoir by Her Sister"
+- date: "2021"
+  text: "Little Sister"
 sources:
 - title: Lana Wood - Wikipedia
   url: https://en.wikipedia.org/wiki/Lana_Wood
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Lana Wood"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - night-gallery
 categories:

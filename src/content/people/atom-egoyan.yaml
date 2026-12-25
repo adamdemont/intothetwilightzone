@@ -3,23 +3,43 @@ born: '1960-07-19'
 born_place: "Cairo, Egypt"
 roles:
 - director
-bio: >-
-  Atom Egoyan directed "The Wall," an episode of the 1985 revival's Toronto-produced final season, early in his
-  career. The Egyptian-born Canadian filmmaker of Armenian heritage became internationally known for Exotica and
-  The Sweet Hereafter (1997), which earned him Academy Award nominations for directing and adapted screenplay. His
-  other films include Ararat and Chloe, and he has directed opera.
 relevance: core
 ids:
   wikidata: Q212167
   imdb: nm0000382
+bio: >-
+  Atom Egoyan directed "The Wall" (1989), one of the episodes of the 1985 series that were made in Canada. A
+  military experiment has opened a doorway to an unknown place, no one sent through has come back, and an
+  officer played by John Beck volunteers to go. J. Michael Straczynski wrote it. Egoyan was 28, and had made
+  Next of Kin (1984). Born in Cairo to an Armenian family, he studied at the University of Toronto and
+  became a leading figure of the Toronto New Wave. Exotica (1994) won the critics' prize at Cannes, and The
+  Sweet Hereafter (1997) won the Grand Prix there and brought him two Academy Award nominations. Ararat,
+  Chloe, Remember and Seven Veils are among his later films. He is a Companion of the Order of Canada.
+timeline:
+- date: "1960-07-19"
+  text: "Born in Cairo, Egypt"
+- date: "1984"
+  text: "Next of Kin"
+- date: "1989-02-25"
+  text: "The Twilight Zone, \"The Wall,\" as director"
+- date: "1994"
+  text: "Exotica"
+- date: "1997"
+  text: "The Sweet Hereafter"
+- date: "2002"
+  text: "Ararat"
+- date: "2015"
+  text: "Companion of the Order of Canada"
 sources:
 - title: Atom Egoyan - Wikipedia
   url: https://en.wikipedia.org/wiki/Atom_Egoyan
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Atom Egoyan"
   url: https://www.wikidata.org/wiki/Q212167
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1982-10-19'
 born_place: "Pittsburgh, Pennsylvania"
-bio: >-
-  Gillian Jacobs starred in "Meet in the Middle" (2020), a second-season episode of the 2019 Twilight Zone about
-  a lonely man who hears the thoughts of a woman he has never met. She is best known as Britta Perry on Community
-  and Mickey Dobbs on the Netflix series Love.
 relevance: core
 ids:
   wikidata: Q439800
   imdb: nm1843026
+bio: >-
+  Gillian Jacobs was Annie Mitchell in "Meet in the Middle" (2020), the voice that a lonely man, played by
+  Jimmi Simpson, begins to hear in his head. The two fall into a romance without ever having met, and it
+  becomes his whole world. Emily C. Chang and Sara Amini wrote it. Born in Pittsburgh, Jacobs graduated from
+  the Juilliard School in 2004. She is best known as Britta Perry in the comedy Community (2009–15). She was
+  Mimi-Rose Howard in Girls and Mickey Dobbs in Love (2016–18), and more recently she has been in The Bear
+  and Transatlantic (2023), and is the voice of Atom Eve in Invincible. She also directs, and made The Queen
+  of Code (2015), a short documentary about the computer pioneer Grace Hopper.
+timeline:
+- date: "1982-10-19"
+  text: "Born in Pittsburgh, Pennsylvania"
+- date: "2004"
+  text: "Graduates from the Juilliard School"
+- date: "2009"
+  text: "Community, as Britta Perry"
+- date: "2015"
+  text: "The Queen of Code, as director"
+- date: "2016"
+  text: "Love, as Mickey Dobbs"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"Meet in the Middle,\" as Annie Mitchell"
+- date: "2022"
+  text: "The Bear"
 sources:
 - title: Gillian Jacobs - Wikipedia
   url: https://en.wikipedia.org/wiki/Gillian_Jacobs
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: Gillian Jacobs"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -4,18 +4,39 @@ roles:
 - singer
 born: '1949-10-03'
 born_place: "Chicago, Illinois"
-bio: >-
-  Jessica Harper starred as the singer Phoenix in Brian De Palma's rock-horror musical Phantom of the Paradise (1974),
-  whose opening narration is spoken, uncredited, by Rod Serling. She went on to star in Dario Argento's Suspiria
-  (1977), Woody Allen's Stardust Memories and Pennies from Heaven, and later wrote children's books and recorded
-  children's music.
 relevance: related
 ids:
   wikidata: Q469866
   imdb: nm0363888
+bio: >-
+  Jessica Harper is Phoenix, the singer, in Phantom of the Paradise (1974), Brian De Palma's horror film set
+  to rock music. Rod Serling speaks its opening narration, without a credit. Born in Chicago, she went to
+  Sarah Lawrence College and was a replacement in the cast of Hair. After Phantom she was in Love and Death
+  (1975), and then the lead of Dario Argento's Suspiria (1977), as Suzy Bannion. Stardust Memories (1980)
+  and My Favorite Year (1982) followed, and on television It's Garry Shandling's Show. She was in Minority
+  Report (2002), and more recently in Bones and All (2022) and Nightbitch (2024). She has also made seven
+  albums of music for children, and written eleven children's books and a cookbook, The Crabby Cook.
+timeline:
+- date: "1949-10-03"
+  text: "Born in Chicago, Illinois"
+- date: "1974-10-31"
+  text: "Phantom of the Paradise, as Phoenix"
+- date: "1975"
+  text: "Love and Death"
+- date: "1977"
+  text: "Suspiria"
+- date: "1982"
+  text: "My Favorite Year"
+- date: "1988"
+  text: "It's Garry Shandling's Show"
+- date: "2002"
+  text: "Minority Report"
+- date: "2022"
+  text: "Bones and All"
 sources:
 - title: Jessica Harper - Wikipedia
   url: https://en.wikipedia.org/wiki/Jessica_Harper
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Phantom of the Paradise - Wikipedia
   url: https://en.wikipedia.org/wiki/Phantom_of_the_Paradise
 - title: "Wikidata: Jessica Harper"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

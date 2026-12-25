@@ -1,6 +1,7 @@
 name: Shannon Elizabeth
 roles:
 - actor
+born_place: "Houston, Texas"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: Dream Lover
@@ -8,10 +9,33 @@ tz_credits:
   ref: 2002/dream-lover
 born: '1973-09-07'
 bio: >-
-  Shannon Elizabeth gained fame in American Pie and went on to roles in Scary Movie and Jay and Silent
-  Bob Strike Back, as well as a notable career as a poker player and wildlife conservationist. In "Dream
-  Lover" she played the ideal woman who seems to step out of a graphic novelist's imagination.
+  Shannon Elizabeth was Sondra Lomax in "Dream Lover" (2002), a graphic novelist's ideal woman, who steps
+  off the page and into his life. Adrian Pasdar played the artist, who can no longer tell which world he
+  belongs to. Born in Houston, Texas, she was a model before she acted. She became known as Nadia in
+  American Pie (1999), and returned in American Pie 2. She was in Scary Movie (2000) and Love Actually
+  (2003), and on television in That '70s Show and as a lead of Cuts (2005–06). She has been a serious poker
+  player as well: she won a celebrity tournament in Las Vegas in 2006 and reached the semifinals of a
+  national contest on NBC in 2007. She helped to found Animal Avengers, which rescues animals.
+timeline:
+- date: "1973-09-07"
+  text: "Born in Houston, Texas"
+- date: "1999"
+  text: "American Pie, as Nadia"
+- date: "2000"
+  text: "Scary Movie"
+- date: "2002-09-25"
+  text: "The Twilight Zone, \"Dream Lover,\" as Sondra Lomax"
+- date: "2003"
+  text: "Love Actually"
+- date: "2005"
+  text: "Cuts"
+- date: "2007"
+  text: "Semifinalist, National Heads-Up Poker Championship"
 sources:
+- title: "Shannon Elizabeth - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Shannon_Elizabeth
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

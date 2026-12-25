@@ -4,17 +4,38 @@ roles:
 - author
 born: '1966-05-17'
 born_place: "Iowa City, Iowa"
-bio: >-
-  Hill Harper appeared in "Shades of Guilt" (2002), an episode of the UPN Twilight Zone revival about a bigoted
-  man who wakes to find himself Black. He played the medical examiner Sheldon Hawkes on CSI: NY and Dr. Marcus Andrews
-  on The Good Doctor, and has written several advice books for young people.
 relevance: core
 ids:
   wikidata: Q463536
   imdb: nm0004991
+bio: >-
+  Hill Harper was John Woodrell in "Shades of Guilt" (2002). When a white man stands by while skinheads
+  attack Woodrell, a Black professor, he wakes to find that everyone around him sees a Black man too.
+  Vincent Ventresca was the bystander, and Ira Steven Behr wrote it. Born in Iowa City, Iowa, Harper has a
+  degree from Brown University and two from Harvard, in law and in public administration. His films include
+  Beloved (1998) and The Visit (2000), for which he had an Independent Spirit nomination. He was Dr. Sheldon
+  Hawkes in CSI: NY from 2004 to 2013, with three NAACP Image Awards, and Dr. Marcus Andrews in The Good
+  Doctor from 2017 to 2024. He has written books of advice, the first of them Letters to a Young Brother
+  (2006).
+timeline:
+- date: "1966-05-17"
+  text: "Born in Iowa City, Iowa"
+- date: "1992"
+  text: "Graduates from Harvard Law School"
+- date: "2000"
+  text: "The Visit"
+- date: "2002-09-25"
+  text: "The Twilight Zone, \"Shades of Guilt,\" as John Woodrell"
+- date: "2004"
+  text: "CSI: NY, as Sheldon Hawkes"
+- date: "2006"
+  text: "Letters to a Young Brother"
+- date: "2017"
+  text: "The Good Doctor, as Marcus Andrews"
 sources:
 - title: Hill Harper - Wikipedia
   url: https://en.wikipedia.org/wiki/Hill_Harper
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Hill Harper"
@@ -22,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/writers

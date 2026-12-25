@@ -5,23 +5,45 @@ roles:
 - director
 born: '1940-08-23'
 born_place: "San Diego, California"
-bio: >-
-  Tony Bill appeared in "An Echo of Bugles," the first episode of Rod Serling's western The Loner (1965), opposite
-  Lloyd Bridges. After acting in Come Blow Your Horn and other 1960s films, he co-produced The Sting, which won
-  the Academy Award for Best Picture, and directed My Bodyguard (1980) and Five Corners.
 relevance: related
 ids:
   wikidata: Q588745
   imdb: nm0082300
+bio: >-
+  Tony Bill was in "An Echo of Bugles" (1965), the first episode of Rod Serling's western The Loner, with
+  Lloyd Bridges. Born in San Diego, California, he graduated from the University of Notre Dame in 1962, and
+  the next year was in the film Come Blow Your Horn. He had parts in films for many years after, among them
+  Shampoo (1975) and Pee-wee's Big Adventure (1985). But his larger career has been behind the camera. He
+  was one of the three producers of The Sting (1973), and shared its Academy Award for best picture with
+  Michael and Julia Phillips. The first film he directed was My Bodyguard (1980). Six Weeks, Crazy People
+  and Flyboys (2006) followed, with films for television. He explained the private language of film crews in
+  his book Movie Speak (2009).
+timeline:
+- date: "1962"
+  text: "Graduates from the University of Notre Dame"
+- date: "1963"
+  text: "Come Blow Your Horn"
+- date: "1965-09-18"
+  text: "The Loner, \"An Echo of Bugles\""
+- date: "1973"
+  text: "The Sting, as producer"
+- date: "1980"
+  text: "My Bodyguard, the first film he directs"
+- date: "2006"
+  text: "Flyboys, as director"
+- date: "2009"
+  text: "Movie Speak"
 sources:
 - title: Tony Bill - Wikipedia
   url: https://en.wikipedia.org/wiki/Tony_Bill
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Tony Bill"
   url: https://www.wikidata.org/wiki/Q588745
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-loner
 categories:

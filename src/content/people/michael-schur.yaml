@@ -4,17 +4,37 @@ roles:
 - producer
 born: '1975-10-29'
 born_place: "Ann Arbor, Michigan"
-bio: >-
-  Michael Schur created The Good Place (2016-2020), the NBC comedy whose first-season twist, that the heavenly afterlife
-  is really a subtle hell, echoes the original series' "A Nice Place to Visit." A former Saturday Night Live writer
-  and producer of The Office, he co-created Parks and Recreation and Brooklyn Nine-Nine.
 relevance: tangential
 ids:
   wikidata: Q1929297
   imdb: nm1321658
+bio: >-
+  Michael Schur created The Good Place (2016–20), a comedy set in the afterlife. The surprise at the end of
+  its first season is close to that of "A Nice Place to Visit," the Twilight Zone episode of 1960 in which a
+  crook gets everything he wants after his death and learns where he really is. Born in Ann Arbor, Michigan,
+  Schur graduated from Harvard in 1997, where he led the Harvard Lampoon. He wrote for Saturday Night Live
+  from 1998 to 2004, and then for The Office, as writer and producer. He was one of the creators of Parks
+  and Recreation (2009–15), Brooklyn Nine-Nine (2013–21) and Rutherford Falls, and created A Man on the
+  Inside (2024). He has won three Emmys, for Saturday Night Live, The Office and Hacks.
+timeline:
+- date: "1975-10-29"
+  text: "Born in Ann Arbor, Michigan"
+- date: "1998"
+  text: "Saturday Night Live, as a writer"
+- date: "2005"
+  text: "The Office, as a writer"
+- date: "2009"
+  text: "Parks and Recreation"
+- date: "2013"
+  text: "Brooklyn Nine-Nine"
+- date: "2016"
+  text: "The Good Place"
+- date: "2024"
+  text: "A Man on the Inside"
 sources:
 - title: Michael Schur - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Schur
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Good Place - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Good_Place
 - title: "Wikidata: Michael Schur"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers
 - people/producers

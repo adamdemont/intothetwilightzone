@@ -2,25 +2,48 @@ name: Alexander Courage
 roles:
 - orchestrator
 - composer
+born: "1919-12-10"
+died: "2008-05-15"
 tz_credits:
 - series: 'Twilight Zone: The Movie (1983)'
   work: 'Twilight Zone: The Movie'
   role: orchestrator
   ref: films/twilight-zone-the-movie
-born: '1919'
-died: '2008'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Pacific Palisades, California"
-bio: >-
-  Alexander Courage orchestrated music for Twilight Zone: The Movie (1983), working on Jerry Goldsmith's score and
-  its treatment of the series theme. He wrote the theme for Star Trek and spent decades as one of Hollywood's leading
-  orchestrators, often for Goldsmith.
 ids:
   wikidata: Q1394107
   imdb: nm0006021
+bio: >-
+  Alexander Courage orchestrated music for Twilight Zone: The Movie (1983), where Jerry Goldsmith wrote the
+  score and used the theme of the series in it. Courage is best known for a television theme of his own, the
+  one for Star Trek. Born in Philadelphia, he studied piano at the Eastman School of Music and graduated in
+  1941. He was an orchestrator at MGM, on musicals such as Show Boat, The Band Wagon and Gigi, and went on
+  with that work for the rest of his career, on Superman (1978), Jurassic Park and Mulan among many others.
+  The film scores he composed himself include The Left Handed Gun (1958), Day of the Outlaw (1959) and
+  Superman IV (1987). In 1988 he won an Emmy for the music direction of a Christmas program with Julie
+  Andrews.
+timeline:
+- date: "1919-12-10"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1941"
+  text: "Graduates from the Eastman School of Music"
+- date: "1951"
+  text: "Show Boat, as orchestrator"
+- date: "1958"
+  text: "The Left Handed Gun, as composer"
+- date: "1966"
+  text: "Star Trek begins, with his theme"
+- date: "1983"
+  text: "Twilight Zone: The Movie, as orchestrator"
+- date: "1988"
+  text: "Emmy for Julie Andrews: The Sound of Christmas"
+- date: "2008-05-15"
+  text: "Dies in Pacific Palisades, California"
 sources:
 - title: 'Wikipedia: Alexander Courage'
   url: https://en.wikipedia.org/wiki/Alexander_Courage
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
 - title: "Wikidata: Alexander Courage"
@@ -29,6 +52,7 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: core
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/composers
