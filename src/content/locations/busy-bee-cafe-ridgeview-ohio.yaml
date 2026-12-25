@@ -1,17 +1,33 @@
 name: Busy Bee Cafe, Ridgeview, Ohio
 kind: in-story
+setting: business
 filmed:
 - ref: 1959/nick-of-time
   note: The diner with the penny fortune-telling machine.
+- ref: 2019/replay
+  note: The diner Nina and Dorian go back to is the Busy Bee Diner.
+- ref: 2019/downtime
+  note: Its sign is glimpsed.
+- ref: 2019/a-small-town
+  note: The Busy Bee again, with a fresh coat of paint.
 episodes:
 - 1959/nick-of-time
+- 2019/replay
+- 2019/downtime
+- 2019/a-small-town
 notes: A small-town diner where honeymooners Don and Pat Carter wait while their car is repaired on the way to New
   York City. Don becomes hooked on the "Mystic Seer," a bobble-headed napkin-holder fortune machine on their booth.
   The machine survives as a replica collectible and the diner as a recognisable Shatner-era image.
 sources:
+- title: 'GameSpot: 2019 Twilight Zone Easter eggs, season 1'
+  url: https://www.gamespot.com/gallery/jordan-peeles-new-twilight-zone-26-easter-eggs-ref/2900-2684/
+  note: The Busy Bee Diner in "Replay". Read 2026-12-25.
+- title: 'TV Guide: The Twilight Zone season 2 Easter eggs'
+  url: https://www.tvguide.com/galleries/the-twilight-zone-season-2-easter-eggs/
+  note: The Busy Bee in "Downtime" and "A Small Town". Read 2026-12-25.
 - title: 'Wikipedia: Nick of Time (The Twilight Zone)'
   url: https://en.wikipedia.org/wiki/Nick_of_Time_(The_Twilight_Zone)
 research_confidence: high
 relevance: core
-last_verified: '2026-11-20'
+last_verified: '2026-12-25'
 locked: true

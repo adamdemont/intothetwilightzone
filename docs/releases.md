@@ -3,6 +3,18 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — A page for every kind of person, place and organization
+
+Visitors can now:
+- Open People and go straight to a kind: actors and actresses, writers, directors, producers, creators and showrunners, narrators and hosts, composers, cinematographers and eleven more. Each page lists everyone with their credits and the parts they played.
+- See each person's kinds of work as links under the name, with their full credits before the timeline.
+- Do the same with Characters, Places and Organizations, where the real ones and the ones from the stories sit side by side.
+- Meet the organizations of the stories, such as Global Airlines, Whipple, the New Life Corporation, the Hoboken Zephyrs and the State, and fourteen more story places, from the Happy Daze Café to Satler's department store.
+- Find the mailing address of the Rod Serling Memorial Foundation, and the address, telephone and hours of the Rod Serling Archive in Binghamton.
+
+Known not to work yet:
+- The story organizations and places come from published summaries, so names seen only on screen are missing.
+
 ## 2026-12-25 — Sources for the last unsourced records, and faster long pages
 
 Visitors can now:

@@ -532,6 +532,8 @@ const quotes = defineCollection({
   }),
 });
 
+// Organizations that exist only in the stories (Global Airlines, the Dansburg Courier), decision 0026.
+const STORY_ORG_KINDS = ['story-airline', 'story-company', 'story-news', 'story-government', 'story-society', 'story-institution'] as const;
 const locations = defineCollection({
   loader: yaml('locations'),
   schema: z.object({
@@ -542,6 +544,13 @@ const locations = defineCollection({
     status: z.string().optional(),
     // in-story: a fictional place (Willoughby, Peaksville); its `filmed` entries list where it appears.
     kind: z.enum(['backlot-set', 'filming-location', 'serling-place', 'attraction', 'museum-exhibit', 'memorial', 'archive', 'event-venue', 'in-story']).optional(),
+    // in-story places only: the kind of setting, for the types under Places (decision 0026). `real` is a real place a story visits.
+    setting: z.enum(['town', 'building', 'business', 'craft', 'world', 'beyond', 'land', 'real']).optional(),
+    // An in-story place that is also an organization (a newspaper, a school): it is listed with that type under Organizations.
+    organization_kind: z.enum(STORY_ORG_KINDS).optional(),
+    phone: z.string().optional(),
+    website: z.string().url().optional(),
+    hours: z.string().optional(),
     episodes: names,
     city: z.string().optional(),
     region: z.string().optional(),
@@ -625,10 +634,15 @@ const organizations = defineCollection({
   schema: z.object({
     name: z.string(),
     aka: names,
-    kind: z.enum(['network', 'studio', 'streamer', 'production-company', 'publisher', 'licensee', 'record-label', 'game-company', 'toy-company', 'home-video', 'sponsor', 'advertiser', 'archive', 'library', 'museum', 'foundation', 'society', 'award-body', 'school', 'fan-group', 'website', 'auction-house', 'other']),
+    kind: z.enum(['network', 'studio', 'streamer', 'production-company', 'publisher', 'licensee', 'record-label', 'game-company', 'toy-company', 'home-video', 'sponsor', 'advertiser', 'archive', 'library', 'museum', 'foundation', 'society', 'award-body', 'school', 'fan-group', 'website', 'auction-house', 'other', ...STORY_ORG_KINDS]),
+    appears_in: names, // story-* kinds only: the episodes and films it is in
     founded: z.string().optional(),
     ended: z.string().optional(),
     location: z.string().optional(),
+    address: z.string().optional(), // the public address the organization itself gives, never a person's
+    address_note: z.string().optional(),
+    phone: z.string().optional(),
+    contact_url: z.string().url().optional(),
     website: z.string().url().optional(),
     description: z.string().optional(),
     parent: z.string().optional(), // another organization's name, e.g. Western Publishing for Gold Key

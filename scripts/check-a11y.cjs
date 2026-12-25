@@ -37,7 +37,7 @@ const axeSource = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8'
     await ctx.close();
   }
   // The other era themes (design/tokens.json): axe on a sample of page types in each; the 320 px check in all four.
-  const SAMPLE = ['/', '/view/', '/collect/', '/episodes/1959/time-enough-at-last/', '/people/rod-serling/', '/media/', '/search/', '/community/'];
+  const SAMPLE = ['/', '/view/', '/collect/', '/episodes/1959/time-enough-at-last/', '/people/rod-serling/', '/discover/people/writers/', '/media/', '/search/', '/community/'];
   for (const theme of ['1983', '1985', '2002', '2019']) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     await ctx.addInitScript((t) => { try { localStorage.setItem('tz-theme', t); } catch (e) {} }, theme);

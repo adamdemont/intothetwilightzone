@@ -21,6 +21,7 @@ What visitors gained is in [releases.md](releases.md).
 | 2026-12-24 | Adam approves whatever the expert teams decide; money still needs his specific yes. Rounds go on until most experts are satisfied: at least 15 of 18 seats at 8 or more, none under 6. Met with 16 after round 17. | His message of 17:20 UTC. The scores are our own, each with its evidence in rounds.md. |
 | 2026-12-24 | The single Community page was built after all (pull request 234). | The experts chose it under that approval; Adam was told and it is easy to undo. |
 | 2026-12-25 | No TMDB data on the site; the token asked for on 2026-12-24 is dropped. | Its API terms (2023-10-20, pasted by Adam) forbid keeping data over 6 months, and our repository keeps its history for good; they count use on a "destination" website as commercial, and never mention donations. "Where to watch" is re-read by hand from the JustWatch page each show cites. |
+| 2026-12-25 | People, Characters, Places and Organizations each get a page per type, real and from the stories ([decision 0026](decisions/0026-types-under-discover.md)). | Adam asked for the hierarchy. |
 
 ## Money
 

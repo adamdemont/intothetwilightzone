@@ -28,12 +28,11 @@ const subLinks = (c: CatInfo, keep: (slug: string) => boolean = () => true): Nav
 const subCount = (c: CatInfo, keep: (slug: string) => boolean) => new Set(c.subs.filter((s) => keep(s.slug)).flatMap((s) => s.entries.map((e) => e.key))).size;
 const col = (c: CatInfo, keep?: (slug: string) => boolean): NavCol => ({ title: c.title, href: catHref(c.slug), n: keep ? subCount(c, keep) : countOf(c), isNew: c.isNew, blurb: c.description, subs: subLinks(c, keep) });
 
-// Places (in Discover, called Meet 2026-11-27 to 11-28) has two tabs, Real places and Settings: the kinds of real place
-// A to Z, then Settings last, pointing at its tab.
+// Places: the kinds of real place A to Z, then the places in the stories last (decision 0026).
 const placesCol = (pl: CatInfo): NavCol => {
   const st = pl.subs.find((s) => s.slug === 'in-story');
-  const c = col(pl);
-  return { ...c, subs: [...c.subs.filter((s) => s.href !== '/places/in-story/'), { title: 'Settings in the stories', href: '/places/#settings', n: st?.entries.length ?? 0 }] };
+  const c = col(pl), at = catHref('places', 'in-story');
+  return { ...c, subs: [...c.subs.filter((s) => s.href !== at), { title: 'Places in the stories', href: at, n: st?.entries.length ?? 0 }] };
 };
 
 let cache: NavVerb[] | undefined;

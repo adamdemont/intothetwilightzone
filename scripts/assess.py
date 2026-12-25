@@ -656,6 +656,8 @@ ORG_OFFICIAL_KINDS = {"network", "studio", "streamer", "production-company", "sp
 
 
 def a_organization(rid, d):
+    if str(d.get("kind", "")).startswith("story-"):  # decision 0026
+        return result(d.get("description"), "core", "It exists only in the stories.", "include", "The source linked below names it in the story.", d)
     desc = first_sentence(d.get("description"), 300) or f"{d.get('name')}: an organization named in records on this site."
     kind = d.get("kind", "other")
     official = d.get("official")

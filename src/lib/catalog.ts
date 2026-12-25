@@ -246,6 +246,12 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
     orgs.set(r.id, o);
     for (const n of [o.name, ...o.aka]) orgAlias.set(orgNorm(n), r.id);
   }
+  // An organization in the stories names the episodes and films it appears in (decision 0026).
+  const isStoryOrg = (o: Org) => o.kind.startsWith('story-');
+  for (const o of orgs.values()) for (const ref of isStoryOrg(o) ? o.record.data.appears_in ?? [] : []) {
+    const key = /^\d{4}\//.test(ref) ? `episodes/${ref}` : ref, at = describeKey(key);
+    if (at) o.links.push({ key, title: at.title, href: at.href, role: 'Appears in' });
+  }
   // Remarks in brackets describe the credit, not the organization ("Trevco (CBS license)"), and are dropped from its name.
   const ORG_REMARK = /\s*\((unconfirmed|reported|proposed|promotional|auction|collection|CBS license|user-generated|itch\.io|distributed by [^)]*)\)\s*$/i;
   const reserved = new Set(CATEGORY.organizations.subs.map((x: any) => x.slug));
@@ -429,7 +435,7 @@ export async function catalog(): Promise<Map<string, CatInfo>> {
   const contentKeys = new Set(parentsOf.keys());
   for (const o of orgs.values()) {
     if (!o.links.length && !o.record) continue;
-    if (typeof o.official !== 'boolean') o.official = OFFICIAL_KINDS.has(o.kind) || o.links.some((l) => l.official === true && !contentKeys.has(l.key));
+    if (typeof o.official !== 'boolean' && !isStoryOrg(o)) o.official = OFFICIAL_KINDS.has(o.kind) || o.links.some((l) => l.official === true && !contentKeys.has(l.key));
     const okey = `organizations/${o.slug}`;
     for (const l of o.links) {
       if (!contentKeys.has(l.key)) continue;

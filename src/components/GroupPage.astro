@@ -7,6 +7,7 @@
 import Base from '../layouts/Base.astro';
 import GroupTable from './GroupTable.astro';
 import SourcesPanel from './SourcesPanel.astro';
+import TypeTiles from './TypeTiles.astro';
 import { catalog } from '../lib/catalog';
 import { groupTables } from '../lib/group-table';
 import { VERBS, togglesOf, catHref, CATEGORY } from '../lib/taxonomy.mjs';
@@ -47,7 +48,7 @@ const title = bare ? v.title : posts ? 'Posts from every source' : label;
   </nav>
   <div id="toggle-panel" data-toggle-panel={sub} data-title={label}>
     {cat === 'sources' ? <SourcesPanel intro={intro} view={Astro.props.view} /> : (
-      <GroupTable table={keyOf(cur)} heading={label}><p class="toggle-intro">{intro}</p></GroupTable>
+      <GroupTable table={keyOf(cur)} heading={label}><p class="toggle-intro">{intro}</p>{group === 'discover' && cat !== 'events' && <TypeTiles dir={cat} />}</GroupTable>
     )}
   </div>
 </Base>

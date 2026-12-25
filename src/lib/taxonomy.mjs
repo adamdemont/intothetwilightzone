@@ -163,6 +163,7 @@ export const TAXONOMY = [
       { slug: 'schools', title: 'Schools and universities', blurb: 'Where Serling studied and taught, and where the show is studied.', side: 'unofficial' },
       { slug: 'fan-groups', title: 'Fan clubs and communities', blurb: 'Fan clubs, forums, wikis and other communities devoted to the show.', side: 'unofficial' },
       { slug: 'other-organizations', title: 'Other organizations', blurb: 'Organizations that fit no other group.' },
+      { slug: 'in-story', title: 'In the stories', blurb: 'Global Airlines, the Hoboken Zephyrs, the State and the other organizations that exist only in the stories.', intro: 'Organizations that exist only in the stories: airlines, companies, newspapers, clubs and governments, each with the episodes it appears in.' },
     ],
   },
   {
@@ -579,7 +580,9 @@ export function catHref(cat, sub) {
   const g = verbOf(cat);
   if (!g) return '/';
   const base = `/${g.slug}/${TOGGLE_SLUG[cat] ?? cat}/`;
-  return title ? `${base}${q('shelf', cat === 'places' && sub === 'in-story' ? 'Settings in the stories' : title)}` : base;
+  // People, Places and Organizations have a page per type (decision 0026, src/lib/types.mjs).
+  if (title && ['people', 'places', 'organizations'].includes(cat)) return `${base}${sub}/`;
+  return title ? `${base}${q('shelf', title)}` : base;
 }
 /** Kept for the callers that knew it by this name. */
 export const tableHref = catHref;
@@ -1120,6 +1123,7 @@ export function isUpcoming(d, today = new Date().toISOString().slice(0, 10)) {
 /** organizations.kind -> subcategory */
 export const ORG_KINDS = ['network', 'studio', 'streamer', 'production-company', 'publisher', 'licensee', 'record-label', 'game-company', 'toy-company', 'home-video', 'sponsor', 'advertiser', 'archive', 'library', 'museum', 'foundation', 'society', 'award-body', 'school', 'fan-group', 'website', 'auction-house', 'other'];
 const ORG_SUB = {
+  'story-airline': 'in-story', 'story-company': 'in-story', 'story-news': 'in-story', 'story-government': 'in-story', 'story-society': 'in-story', 'story-institution': 'in-story',
   network: 'networks-studios', studio: 'networks-studios', streamer: 'networks-studios', 'production-company': 'production-companies',
   publisher: 'publishers', licensee: 'licensees', 'record-label': 'licensees', 'game-company': 'licensees', 'toy-company': 'licensees', 'home-video': 'licensees',
   sponsor: 'sponsors', advertiser: 'sponsors', archive: 'archives-libraries', library: 'archives-libraries', museum: 'museums',

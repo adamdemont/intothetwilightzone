@@ -1,0 +1,26 @@
+---
+// The types under one of Discover's directories (decision 0026): links to each type's page with its count, the real
+// ones first and then the ones from the stories. People and Characters show each other's types, since characters are
+// the people of the stories.
+import { groupTables } from '../lib/group-table';
+import { DIRECTORIES, typeHref } from '../lib/types.mjs';
+interface Props { dir: string; current?: string }
+const { dir, current } = Astro.props;
+type Dir = { title: string; href: string; real?: string; story?: string; types: { slug: string; title: string; blurb?: string; story?: boolean }[] };
+const D = DIRECTORIES as unknown as Record<string, Dir>;
+const tables = await groupTables();
+const tiles = (d: string, story?: boolean) => D[d].types.filter((t) => story === undefined || Boolean(t.story) === story)
+  .map((t) => ({ ...t, href: typeHref(d, t.slug), n: tables.get(`${d}/${t.slug}`)?.rows.length ?? 0, here: d === dir && t.slug === current })).filter((t) => t.n);
+const sets: { title: string; items: ReturnType<typeof tiles> }[] = dir === 'people' || dir === 'characters'
+  ? [{ title: D.people.real!, items: tiles('people') }, { title: D.characters.story!, items: tiles('characters') }]
+  : [{ title: D[dir].real!, items: tiles(dir, false) }, { title: D[dir].story!, items: tiles(dir, true) }];
+if (dir === 'characters') sets.reverse();
+---
+<nav class="type-tiles" aria-label={`Kinds of ${D[dir].title.toLowerCase()}`} data-pagefind-ignore>
+  {sets.map((s) => (
+    <div class="type-set">
+      <h3>{s.title}</h3>
+      <ul>{s.items.map((t) => <li><a href={t.href} aria-current={t.here ? 'page' : undefined}><span>{t.title}</span> <span class="count-pill">{t.n.toLocaleString('en-US')}</span></a></li>)}</ul>
+    </div>
+  ))}
+</nav>
