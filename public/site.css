@@ -712,6 +712,11 @@ table.gt td:first-child > a { font-weight: 500; }
 .sense .is-on, .sense .is-off { color: var(--text); }
 :root.still [data-motion] .is-on, :root:not(.still) [data-motion] .is-off { display: none; }
 @media (max-width: 1100px) { .util-end { gap: 8px; } .util-end .account-slot { white-space: nowrap; } .util-bar .theme-pick { font-size: 0; } }
+/* The opening animation on the home page (decision 0028; public/intro.js). The cover goes by itself if the script fails. */
+.at-intro::before { content: ''; position: fixed; inset: 0; z-index: 1000; background: var(--bg); animation: intro-give-up 0s 4s forwards; }
+@keyframes intro-give-up { to { visibility: hidden; } }
+.zone-intro { position: fixed; inset: 0; z-index: 1000; width: 100%; height: 100%; }
+.zone-intro.leaving { opacity: 0; transition: opacity .2s; }
 /* The moving sky takes the place of the theme's still texture, behind the page like it. */
 .zone-sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 :root.sky body::after { display: none; }
