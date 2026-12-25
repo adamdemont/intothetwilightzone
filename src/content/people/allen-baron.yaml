@@ -1,22 +1,44 @@
 name: Allen Baron
-born: '1927'
 born_place: "Brooklyn, New York"
 roles:
 - director
 - writer
 - actor
-bio: >-
-  Allen Baron directed episodes of The Sixth Sense (1972), the ABC parapsychology series whose episodes were later
-  cut down and syndicated with Rod Serling introductions as part of Night Gallery. He is best known for writing,
-  directing and starring in the independent noir Blast of Silence (1961), and later directed a great deal of episodic
-  television.
+born: "1927-04-14"
 relevance: related
 ids:
   wikidata: Q970442
   imdb: nm0056191
+bio: >-
+  Allen Baron directed two episodes of The Sixth Sense (1972), the series that was later cut down and shown
+  with introductions by Rod Serling as part of Night Gallery. They are "I Did Not Mean to Slay Thee" and
+  "Five Widows Weeping." Born in New York City and raised in Brooklyn, he was an art student, a taxi driver,
+  and an illustrator who drew romance and science fiction comics. He took his first acting class at 25, and
+  a visit to a Paramount sound stage made him want to work in films. He wrote and directed Blast of Silence
+  (1961), and played its lead, a hired killer. He went on to direct more than 200 episodes of television,
+  among them Room 222, Kolchak: The Night Stalker, Charlie's Angels and The Love Boat. He published a memoir
+  in 2013.
+timeline:
+- date: "1927-04-14"
+  text: "Born in New York City"
+- date: "1959"
+  text: "Cuban Rebel Girls, as assistant director"
+- date: "1961"
+  text: "Blast of Silence, as writer, director and star"
+- date: "1964"
+  text: "Terror in the City"
+- date: "1972-11-11"
+  text: "The Sixth Sense, \"I Did Not Mean to Slay Thee\""
+- date: "1972-12-09"
+  text: "The Sixth Sense, \"Five Widows Weeping\""
+- date: "1982"
+  text: "Foxfire Light"
+- date: "2013"
+  text: "Publishes Blast of Silence: A Memoir"
 sources:
 - title: Allen Baron - Wikipedia
   url: https://en.wikipedia.org/wiki/Allen_Baron
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
 - title: "Wikidata: Allen Baron"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

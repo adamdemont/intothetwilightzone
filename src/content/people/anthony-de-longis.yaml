@@ -4,17 +4,40 @@ roles:
 - fight choreographer
 born: '1950-03-23'
 born_place: "Glendale, California"
-bio: >-
-  Anthony De Longis appeared in "The Convict's Piano" (1986), a 1980s-revival segment about a prisoner whose piano
-  carries him back to the lives of great composers. He is a swordsman, whip expert and fight choreographer as well
-  as an actor, known for Blade in Masters of the Universe (1987) and for work on Highlander: The Series.
 relevance: core
 ids:
   wikidata: Q573123
   imdb: nm0209815
+bio: >-
+  Anthony De Longis was Thompson in "The Convict's Piano" (1986), about a prisoner whose old piano offers
+  him a way out. Born in Glendale, California, he studied at the state university in Northridge, and was in
+  films from 1969. He is as well known for fighting as for acting. In Masters of the Universe (1987) he was
+  the villain Blade, and also Frank Langella's stunt double. He fought Patrick Swayze in Road House (1989),
+  and faced Jet Li as a swordsman in Fearless (2006). He taught Michelle Pfeiffer to use a bullwhip for
+  Batman Returns (1992), and trained Harrison Ford with one for Indiana Jones and the Kingdom of the Crystal
+  Skull (2008). He was the swordmaster of the first episodes of Queen of Swords, and Maje Culluh in five
+  episodes of Star Trek: Voyager.
+timeline:
+- date: "1950-03-23"
+  text: "Born in Glendale, California"
+- date: "1969"
+  text: "The Gay Deceivers"
+- date: "1986-12-11"
+  text: "The Twilight Zone, \"The Convict's Piano,\" as Thompson"
+- date: "1987"
+  text: "Masters of the Universe, as Blade"
+- date: "1989"
+  text: "Road House, as Gary Ketchum"
+- date: "1995"
+  text: "Star Trek: Voyager, as Maje Culluh"
+- date: "2006"
+  text: "Fearless"
+- date: "2010"
+  text: "Red Dead Redemption, as the voice of Marshal Johnson"
 sources:
 - title: Anthony De Longis - Wikipedia
   url: https://en.wikipedia.org/wiki/Anthony_De_Longis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Anthony De Longis"
@@ -22,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1950-05-16 to 1950-03-23: Wikidata and the Wikipedia article (revision 1386675186) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

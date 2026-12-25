@@ -5,17 +5,39 @@ born_place: "Brooklyn, New York"
 died_place: "Marina del Rey, California"
 roles:
 - director
-bio: >-
-  Jack Donohue directed Assault on a Queen (1966), the Frank Sinatra caper film that Rod Serling adapted from Jack
-  Finney's novel. A former dancer and choreographer, he directed musicals and comedies and much television, including
-  The Red Skelton Show and Chico and the Man.
 relevance: related
 ids:
   wikidata: Q774661
   imdb: nm0232902
+bio: >-
+  Jack Donohue directed Assault on a Queen (1966), a caper film with Frank Sinatra and a script by Rod
+  Serling. He became a dancer by accident. Born in New York City, he was an iron worker who broke his leg,
+  and doctors told him to dance to make it stronger. In 1927 he joined the Ziegfeld Follies. In Hollywood he
+  taught Shirley Temple to tap for Bright Eyes and to dance the hula for Curly Top, and on Broadway he
+  arranged the dances for Top Banana and Mr. Wonderful. His first film as a director was Close-Up (1948). On
+  television he directed The Frank Sinatra Show, The Red Skelton Show, The Lucy Show and 69 episodes of
+  Chico and the Man. He also directed Disney's Babes in Toyland (1961).
+timeline:
+- date: "1908-11-03"
+  text: "Born in New York City"
+- date: "1927"
+  text: "Joins the Ziegfeld Follies"
+- date: "1948"
+  text: "Close-Up, his first film as director"
+- date: "1961"
+  text: "Babes in Toyland"
+- date: "1965"
+  text: "Marriage on the Rocks"
+- date: "1966-06-15"
+  text: "Assault on a Queen"
+- date: "1975"
+  text: "Chico and the Man"
+- date: "1984-03-27"
+  text: "Dies in Marina del Rey, California, aged 75"
 sources:
 - title: Jack Donohue (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jack_Donohue_(director)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Assault on a Queen - Wikipedia
   url: https://en.wikipedia.org/wiki/Assault_on_a_Queen
 - title: "Wikidata: Jack Donohue (director)"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

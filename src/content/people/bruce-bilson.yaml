@@ -1,22 +1,42 @@
 name: Bruce Bilson
 roles:
 - director
-born: '1928'
+born: "1928-05-19"
 died: '2026-01-16'
 born_place: "New York City, New York"
 died_place: "Los Angeles, California"
-bio: >-
-  Bruce Bilson directed "Welcome to Winfield" (1986), a comic 1980s-revival segment about the Angel of Death chasing
-  a runaway patient to a sleepy Western town. He won an Emmy for directing Get Smart and directed hundreds of sitcom
-  episodes, including Hogan's Heroes and The Andy Griffith Show; he was the grandfather of actress Rachel Bilson.
-  He died at 97.
 relevance: core
 ids:
   wikidata: Q991544
   imdb: nm0082676
+bio: >-
+  Bruce Bilson directed "Welcome to Winfield" (1986), in which an agent of Death comes to a sleepy western
+  town and meets more trouble than he expected. He was one of the regular directors of Get Smart, and in
+  1968 he won an Emmy Award for its episode "Maxwell Smart, Private Eye." Born in New York City, he was the
+  son of a screenwriter, Hattie Bilson, and a producer and director, George Bilson. He graduated from the
+  film school at UCLA in 1950, and was working by 1955. For the cinema he directed The North Avenue
+  Irregulars (1979) and Chattanooga Choo Choo (1984). He went on working until 2006, and lived to be 97.
+timeline:
+- date: "1928-05-19"
+  text: "Born in New York City"
+- date: "1950"
+  text: "Graduates from UCLA"
+- date: "1968"
+  text: "Wins an Emmy Award for Get Smart"
+- date: "1974"
+  text: "The Girl Who Came Gift-Wrapped"
+- date: "1979"
+  text: "The North Avenue Irregulars"
+- date: "1984"
+  text: "Chattanooga Choo Choo"
+- date: "1986-02-07"
+  text: "The Twilight Zone, \"Welcome to Winfield,\" as director"
+- date: "2026-01-16"
+  text: "Dies in Los Angeles, California, aged 97"
 sources:
 - title: Bruce Bilson - Wikipedia
   url: https://en.wikipedia.org/wiki/Bruce_Bilson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Bruce Bilson"
@@ -30,6 +50,7 @@ media:
   type: interview
   rights: link-only
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

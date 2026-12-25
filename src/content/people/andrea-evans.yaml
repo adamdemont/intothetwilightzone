@@ -6,17 +6,39 @@ born: '1957-06-18'
 died: '2023-07-09'
 born_place: "Aurora, Illinois"
 died_place: "Pasadena, California"
-bio: >-
-  Andrea Evans voiced roles in The Twilight Zone Radio Dramas adaptations of "Twenty-Two" and "Cavender Is Coming."
-  She was best known as the schemer Tina Lord on the soap opera One Life to Live, and also appeared on The Bold
-  and the Beautiful and Passions.
 relevance: related
 ids:
   wikidata: Q2686976
   imdb: nm0262529
+bio: >-
+  Andrea Evans starred in two of The Twilight Zone Radio Dramas, both from scripts by Rod Serling. She is
+  Liz Powell, the dancer with a recurring nightmare, in "Twenty-Two," and Agnes Grep, the clumsy woman with
+  a guardian angel, in "Cavender Is Coming." Born in Aurora, Illinois, she was in regional theater and
+  commercials when young, and was an extra in The Fury (1978) while a student at the University of Illinois.
+  The same year she became Tina Lord in the daytime serial One Life to Live, the part she is best known for.
+  She left it in 1990, after a stalker broke into the studios in New York, and came back for visits in 2008
+  and 2011. She was also Rebecca Hotchkiss in Passions, from 2000 to 2008.
+timeline:
+- date: "1957-06-18"
+  text: "Born in Aurora, Illinois"
+- date: "1978"
+  text: "One Life to Live, as Tina Lord"
+- date: "1983"
+  text: "The Young and the Restless, as Patty Williams"
+- date: "1988"
+  text: "Nominated for a Daytime Emmy Award"
+- date: "1999"
+  text: "The Bold and the Beautiful, as Tawny Moore"
+- date: "2000"
+  text: "Passions, as Rebecca Hotchkiss"
+- date: "2015"
+  text: "Wins an Indie Series Award"
+- date: "2023-07-09"
+  text: "Dies in Pasadena, California, aged 66"
 sources:
 - title: Andrea Evans - Wikipedia
   url: https://en.wikipedia.org/wiki/Andrea_Evans
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Andrea Evans"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1957-03-18 to 1957-06-18: Wikidata and the Wikipedia article (revision 1363960861) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - radio-dramas
 categories:

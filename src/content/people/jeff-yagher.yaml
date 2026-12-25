@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1961-01-18'
 born_place: "Lawrence, Kansas"
-bio: >-
-  Jeff Yagher starred in "The Once and Future King" (1986), playing both an Elvis impersonator thrown back to 1954
-  and the young Elvis Presley he accidentally kills and must replace. He is known for playing Kyle Bates on V: The
-  Series (1984-85).
 relevance: core
 ids:
   wikidata: Q684640
   imdb: nm0944891
+bio: >-
+  Jeff Yagher played both leads in "The Once and Future King" (1986). He is Gary Pitkin, an Elvis Presley
+  impersonator thrown back in time, and also the young Elvis whom Gary meets, and a split screen lets the
+  two of them share the scene. Born in Lawrence, Kansas, he graduated from Ohio State University and went on
+  to the Yale School of Drama. His first television part was a lead, as Kyle Bates in V (1984 to 1985). He
+  was Tommy Hanson in the pilot of 21 Jump Street. He was a guest in Seinfeld, in "The Rye" (1996), as a
+  jazz musician who goes out with Elaine, and was Hoyt in six episodes of Six Feet Under. His films include
+  Shag (1989) and My Fellow Americans (1996).
+timeline:
+- date: "1961-01-18"
+  text: "Born in Lawrence, Kansas"
+- date: "1984"
+  text: "V, as Kyle Bates"
+- date: "1986-09-27"
+  text: "The Twilight Zone, \"The Once and Future King,\" as Gary Pitkin and Elvis Presley"
+- date: "1987"
+  text: "Big Bad Mama II"
+- date: "1989"
+  text: "Shag, as Jimmy Valentine"
+- date: "1996"
+  text: "Seinfeld, \"The Rye\""
+- date: "2004"
+  text: "Six Feet Under, as Hoyt"
+- date: "2012"
+  text: "Atlas Shrugged: Part II"
 sources:
 - title: Jeff Yagher - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Yagher
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Jeff Yagher"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1962-01-18 to 1961-01-18: Wikidata and the Wikipedia article (revision 1341747811) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

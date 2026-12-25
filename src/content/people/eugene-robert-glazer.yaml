@@ -3,22 +3,46 @@ born: '1942-12-16'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Eugene Robert Glazer appeared in "Father and Son Game" (1989), a third-season episode of the 1985 revival. He
-  is best known as Operations, the head of Section One, on La Femme Nikita.
 relevance: core
 ids:
   wikidata: Q1353700
   imdb: nm0322239
+bio: >-
+  Eugene Robert Glazer was Michael Stevens, whose dying father has his mind moved into an artificial body so
+  that he can go on living, in "Father and Son Game" (1989). Born and raised in Brooklyn, New York, he held
+  various jobs, moved to Los Angeles in the 1970s to become an actor, and worked in live theater before he
+  was on screen. He is best known as Operations, the head of the secret Section One, in 96 episodes of La
+  Femme Nikita (1997 to 2001). He was also in the Canadian series E.N.G. and, in 2003, in two episodes of
+  24. His films include Parts: The Clonus Horror (1979), Hollywood Shuffle (1987), Harlem Nights (1989) and
+  The Five Heartbeats (1991).
+timeline:
+- date: "1942-12-16"
+  text: "Born in Brooklyn, New York"
+- date: "1979"
+  text: "Parts: The Clonus Horror"
+- date: "1987"
+  text: "Hollywood Shuffle"
+- date: "1989-04-15"
+  text: "The Twilight Zone, \"Father and Son Game,\" as Michael Stevens"
+- date: "1990"
+  text: "E.N.G."
+- date: "1991"
+  text: "The Five Heartbeats"
+- date: "1997"
+  text: "La Femme Nikita, as Operations"
+- date: "2003"
+  text: "24, as Alexander Trepkos"
 sources:
 - title: Eugene Robert Glazer - Wikipedia
   url: https://en.wikipedia.org/wiki/Eugene_Robert_Glazer
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Eugene Robert Glazer"
   url: https://www.wikidata.org/wiki/Q1353700
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

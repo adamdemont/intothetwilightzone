@@ -3,16 +3,37 @@ roles:
 - actor
 born: '1973-04-27'
 born_place: "Los Angeles, California"
-bio: >-
-  Andre Gower played Neal, the boy who with his aunt picks up a strange hitchhiker during a heat wave, in Ray Bradbury's
-  "The Burning Man" (1985). He is best known as Sean, leader of The Monster Squad (1987), and as Wesley on Mr. Belvedere.
 relevance: core
 ids:
   wikidata: Q2846270
   imdb: nm0332967
+bio: >-
+  Andre Gower was Doug, the boy whose drive to the lake with his aunt is spoiled by a strange hitchhiker, in
+  Ray Bradbury's "The Burning Man" (1985). Piper Laurie played the aunt. Born in Los Angeles, California, he
+  began acting at five, and had a part in The Young and the Restless from 1981 to 1982. He was a guest in
+  The A-Team, Knight Rider and St. Elsewhere, and a regular in Mr. President (1987 to 1989). He is best
+  known as Sean, the leader of the children in The Monster Squad (1987), and he has stayed close to it. He
+  directed Wolfman's Got Nards (2018), a documentary about the film and its fans, and has been a host of a
+  podcast about it since 2016.
+timeline:
+- date: "1973-04-27"
+  text: "Born in Los Angeles, California"
+- date: "1981"
+  text: "The Young and the Restless, as Brooks Prentiss"
+- date: "1985-11-15"
+  text: "The Twilight Zone, \"The Burning Man,\" as Doug"
+- date: "1987"
+  text: "The Monster Squad, as Sean Crenshaw"
+- date: "1988"
+  text: "The Hogan Family, as Steve Traeger"
+- date: "2016"
+  text: "Begins co-hosting a podcast about The Monster Squad"
+- date: "2018"
+  text: "Wolfman's Got Nards, as director"
 sources:
 - title: Andre Gower - Wikipedia
   url: https://en.wikipedia.org/wiki/Andre_Gower
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Andre Gower"
@@ -20,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

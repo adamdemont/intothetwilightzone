@@ -3,23 +3,46 @@ born: '1941-09-16'
 born_place: "New York City, New York"
 roles:
 - director
-bio: >-
-  Jim McBride directed "The Once and Future King" (1986), the 1985-revival episode about an Elvis impersonator who
-  travels back in time and meets the young Elvis Presley. His films include David Holzman's Diary, Breathless (1983),
-  The Big Easy and Great Balls of Fire!.
 relevance: core
 ids:
   wikidata: Q1670475
   imdb: nm0564319
+bio: >-
+  Jim McBride directed "The Once and Future King" (1986), in which an Elvis Presley impersonator travels
+  back in time and meets the real one. Born in New York City, he made his name with David Holzman's Diary
+  (1967), which won the grand prize at the Mannheim festival. For that film above all, the critic Richard
+  Brody of The New Yorker named him one of the twelve greatest living makers of narrative films. He directed
+  Breathless (1983) and The Big Easy (1986), which won the grand prize at the Cognac festival of crime
+  films, and Great Balls of Fire! (1989). For television he directed episodes of The Wonder Years, Fallen
+  Angels and Six Feet Under.
+timeline:
+- date: "1941-09-16"
+  text: "Born in New York City"
+- date: "1967"
+  text: "David Holzman's Diary"
+- date: "1983"
+  text: "Breathless"
+- date: "1986"
+  text: "The Big Easy"
+- date: "1986-09-27"
+  text: "The Twilight Zone, \"The Once and Future King,\" as director"
+- date: "1989"
+  text: "Great Balls of Fire!"
+- date: "1990"
+  text: "The Wonder Years"
+- date: "1997"
+  text: "The Informant"
 sources:
 - title: Jim McBride - Wikipedia
   url: https://en.wikipedia.org/wiki/Jim_McBride
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Jim McBride"
   url: https://www.wikidata.org/wiki/Q1670475
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

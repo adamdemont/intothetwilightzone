@@ -1,20 +1,42 @@
 name: Bonnie Somerville
-born: '1974'
 born_place: "Brooklyn, New York"
 roles:
 - actor
 - voice actor
-bio: >-
-  Bonnie Somerville appeared in the 2002 revival episode "How Much Do You Love Your Kid?" (2003) and voiced roles
-  in the Twilight Zone Radio Dramas versions of "Nightmare as a Child" and "Number 12 Looks Just Like You." She
-  is known for NYPD Blue, Cold Case and Friends, where she played Ross's girlfriend Mona.
+born: "1974-02-26"
 relevance: core
 ids:
   wikidata: Q262332
   imdb: nm0813887
+bio: >-
+  Bonnie Somerville was Donna, a mother who has to compete on a cruel television game show to get her
+  kidnapped son back, in "How Much Do You Love Your Kid?" (2003). She also starred in two of The Twilight
+  Zone Radio Dramas, as Helen Foley in "Nightmare as a Child" and Marilyn Cuberle in "Number 12 Looks Just
+  Like You." Born in Brooklyn, New York, she studied musical theater at Boston College, and began as an
+  extra in City Hall (1996). At 22 she moved to Los Angeles and formed a band. She was Mona, Ross's
+  girlfriend, in seven episodes of Friends, then Detective Laura Murphy in NYPD Blue and Dr. Christa
+  Lorenson in Code Black. Her song "Winding Road" is on the soundtrack of Garden State.
+timeline:
+- date: "1974-02-26"
+  text: "Born in Brooklyn, New York"
+- date: "1996"
+  text: "City Hall, as an extra"
+- date: "1999"
+  text: "Shake, Rattle and Roll: An American Love Story"
+- date: "2001"
+  text: "Friends, as Mona"
+- date: "2003-02-26"
+  text: "The Twilight Zone, \"How Much Do You Love Your Kid?\""
+- date: "2004"
+  text: "NYPD Blue, as Detective Laura Murphy"
+- date: "2009"
+  text: "Songs from Another Life, an EP"
+- date: "2015"
+  text: "Code Black, as Dr. Christa Lorenson"
 sources:
 - title: Bonnie Somerville - Wikipedia
   url: https://en.wikipedia.org/wiki/Bonnie_Somerville
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Bonnie Somerville"
@@ -22,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

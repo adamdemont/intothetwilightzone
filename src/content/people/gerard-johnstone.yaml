@@ -4,23 +4,45 @@ born_place: "Invercargill, New Zealand"
 roles:
 - director
 - writer
-bio: >-
-  Gerard Johnstone directed M3GAN (2022), whose murderous AI companion doll reviewers repeatedly compared to Talky
-  Tina of "Living Doll." The New Zealand filmmaker had earlier made the horror comedy Housebound (2014), and he
-  also directed the sequel M3GAN 2.0.
 relevance: tangential
 ids:
   wikidata: Q22987973
   imdb: nm2067421
+bio: >-
+  Gerard Johnstone directed M3GAN, about an artificial companion, a doll, that guards an orphaned girl too
+  well. Writers have often compared it to Talky Tina, the doll of "Living Doll." Born in Invercargill, New
+  Zealand, he came up through television there in the early 2000s, helped to found a production company, and
+  wrote and directed the comedy The Jaquie Brown Diaries (from 2008). His first film was Housebound (2014),
+  which opened at the South by Southwest festival. The way it balanced horror and comedy led the producer
+  James Wan to choose him for M3GAN. The film came out in January 2023, and took more than $30 million in
+  its first weekend. In between he directed episodes of The New Legends of Monkey (2018). He was a writer
+  and the director of the sequel, M3GAN 2.0 (2025).
+timeline:
+- date: "1976-03-04"
+  text: "Born in Invercargill, New Zealand"
+- date: "2008"
+  text: "The Jaquie Brown Diaries"
+- date: "2014"
+  text: "Housebound, his first film"
+- date: "2016"
+  text: "Terry Teo"
+- date: "2018"
+  text: "The New Legends of Monkey"
+- date: "2023"
+  text: "M3GAN is released"
+- date: "2025"
+  text: "M3GAN 2.0"
 sources:
 - title: Gerard Johnstone - Wikipedia
   url: https://en.wikipedia.org/wiki/Gerard_Johnstone
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Gerard Johnstone"
   url: https://www.wikidata.org/wiki/Q22987973
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - homage
 categories:

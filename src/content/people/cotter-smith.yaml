@@ -3,17 +3,39 @@ born: '1949-05-29'
 born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
-bio: >-
-  Cotter Smith starred as Mitchell Chaplin, a man sentenced to a year of invisibility in which society must ignore
-  him, in "To See the Invisible Man" (1986), the 1985 revival's adaptation of Robert Silverberg's story, scripted
-  by Steven Barnes. He is an American stage and television actor.
 relevance: core
 ids:
   wikidata: Q785863
   imdb: nm0807767
+bio: >-
+  Cotter Smith was Mitchell Chaplin, a man sentenced to a year in which nobody may notice him, in "To See
+  the Invisible Man" (1986), from the story by Robert Silverberg. Born in Washington, D.C., he took a degree
+  in literature at Trinity College in Hartford in 1972, and was a teacher before he was an actor. He began
+  in New York in 1978, and studied with Stella Adler and at the Actors Studio. On Broadway he was in the
+  first productions of Burn This, An American Daughter and Next Fall. His first television part was Robert
+  Kennedy in the miniseries Blood Feud (1983). He was a regular in Equal Justice and, as Tony Vincenzo, in
+  Night Stalker (2005). He was the president in X2: X-Men United, and was in The Post (2017).
+timeline:
+- date: "1949-05-29"
+  text: "Born in Washington, D.C."
+- date: "1978"
+  text: "Begins acting in New York"
+- date: "1983"
+  text: "Blood Feud, as Robert Kennedy"
+- date: "1986-01-31"
+  text: "The Twilight Zone, \"To See the Invisible Man,\" as Mitchell Chaplin"
+- date: "1990"
+  text: "Equal Justice, as Gene Rogan"
+- date: "1996"
+  text: "Wins a Los Angeles Drama Critics Circle award for The Tavern"
+- date: "2005"
+  text: "Night Stalker, as Tony Vincenzo"
+- date: "2017"
+  text: "The Post"
 sources:
 - title: Cotter Smith - Wikipedia
   url: https://en.wikipedia.org/wiki/Cotter_Smith
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Cotter Smith"
@@ -21,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

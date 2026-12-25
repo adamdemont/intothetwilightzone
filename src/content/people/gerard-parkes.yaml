@@ -1,21 +1,43 @@
 name: Gerard Parkes
 roles:
 - actor
-born: '1924'
-died: '2014'
+born: "1924-10-16"
+died: "2014-10-19"
 born_place: "Dublin, Ireland"
 died_place: "Toronto, Canada"
-bio: >-
-  Gerard Parkes appeared in "The Crossing" (1988), a third-season segment of the 1980s revival about a priest haunted
-  by a long-ago death. The Irish-born Canadian actor was a stage veteran and is remembered as Doc on Jim Henson's
-  Fraggle Rock (North American version).
 relevance: core
 ids:
   wikidata: Q5550123
   imdb: nm0662730
+bio: >-
+  Gerard Parkes was the monsignor in "The Crossing" (1988), about a priest who keeps seeing a burning car
+  and the woman trapped inside it. Born in Dublin, Ireland, he moved to Toronto, Canada, in 1956, and was
+  often heard on CBC radio from 1959. In 1968 he won the Canadian Film Award for best actor, the year he was
+  Uncle Matthew in Isabel. He is remembered as Doc in the North American version of Jim Henson's Fraggle
+  Rock. He was another Doc, a bartender, in The Boondock Saints and its sequel. He was Jonathan Swift in
+  Handel's Last Chance (1996), and won a Dora Award for the play Kilt in 1999. He died three days after his
+  90th birthday.
+timeline:
+- date: "1924-10-16"
+  text: "Born in Dublin, Ireland"
+- date: "1956"
+  text: "Moves to Toronto, Canada"
+- date: "1968"
+  text: "Wins the Canadian Film Award for best actor"
+- date: "1976"
+  text: "Of the Fields, Lately, on television"
+- date: "1988-10-08"
+  text: "The Twilight Zone, \"The Crossing,\" as the monsignor"
+- date: "1991"
+  text: "The Adjuster"
+- date: "1999"
+  text: "Wins a Dora Award for Kilt"
+- date: "2014-10-19"
+  text: "Dies in Toronto, Canada, aged 90"
 sources:
 - title: Gerard Parkes - Wikipedia
   url: https://en.wikipedia.org/wiki/Gerard_Parkes
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Gerard Parkes"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

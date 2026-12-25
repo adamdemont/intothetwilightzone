@@ -5,18 +5,40 @@ roles:
 - inspired creator
 born: '1972-07-01'
 born_place: "Bristol, United Kingdom"
-bio: >-
-  Christopher Smith wrote and directed Triangle (2009), a looping nightmare about yacht passengers who board a deserted
-  ocean liner, which critics often describe as a Twilight Zone-style film. The English filmmaker also made the London
-  Underground horror Creep (2004), the office-retreat horror comedy Severance (2006) and the plague-era drama Black
-  Death (2010).
 relevance: tangential
 ids:
   wikidata: Q966124
   imdb: nm1247462
+bio: >-
+  Christopher Smith wrote and directed Triangle (2009), in which passengers from a yacht board an empty
+  ocean liner and are caught in a loop of time. He has described its idea as "that classic Twilight Zone
+  thing of running into yourself." Born in Bristol, England, he made two short films, The 10000th Day (1997)
+  and The Day Grandad Went Blind (1998), before his first feature, the horror film Creep (2004). Severance
+  (2006), Triangle and Black Death (2010) followed. He has also made a family comedy, Get Santa (2014), and
+  the thriller Detour (2016), and gone back to horror with The Banishing (2020) and Consecration (2023). For
+  television he directed the miniseries Labyrinth (2012), two episodes of Alex Rider (2020) and four of
+  Video Nasty (2025).
+timeline:
+- date: "1972-07-01"
+  text: "Born in Bristol, England"
+- date: "1997"
+  text: "The 10000th Day, a short film"
+- date: "2004"
+  text: "Creep, his first feature"
+- date: "2006"
+  text: "Severance"
+- date: "2009"
+  text: "Triangle"
+- date: "2010"
+  text: "Black Death"
+- date: "2014"
+  text: "Get Santa"
+- date: "2023"
+  text: "Consecration"
 sources:
 - title: Christopher Smith (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Christopher_Smith_(director)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Christopher Smith - IMDb
   url: https://m.imdb.com/name/nm1247462
 - title: "Wikidata: Christopher Smith (director)"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1970 to 1972-07-01: Wikidata and the Wikipedia article (revision 1382234556) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - inspired-by
 categories:
