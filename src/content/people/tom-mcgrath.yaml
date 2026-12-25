@@ -4,18 +4,39 @@ roles:
 - voice actor
 born: '1964-08-07'
 born_place: "Lynnwood, Washington"
-bio: >-
-  Tom McGrath co-directed DreamWorks Animation's Madagascar (2005), which slips in a Twilight Zone joke: a panicked
-  lemur waves a book titled "To Serve Lemur" and shrieks that it is a cookbook, the punchline of the episode "To
-  Serve Man." McGrath also voices Skipper of the film's penguins, and directed the sequels, Megamind (2010) and
-  The Boss Baby (2017).
 relevance: tangential
 ids:
   wikidata: Q74227
   imdb: nm0569891
+bio: >-
+  Tom McGrath directed Madagascar (2005) with Eric Darnell, and they put a joke for Twilight Zone fans in
+  it. A frightened lemur holds up a book with the title "To Serve Lemur," and cries that it is a cookbook.
+  McGrath is also the voice of the penguin Skipper in that film, its sequels and Penguins of Madagascar
+  (2014). Born in Lynnwood, Washington, he studied industrial design at the University of Washington, and
+  then character animation at the California Institute of the Arts. He was an animator on Cool World (1992)
+  and Space Jam (1996), and drew storyboards for How the Grinch Stole Christmas (2000). On his own he has
+  directed Megamind (2010), and The Boss Baby (2017) and its sequel.
+timeline:
+- date: "1964-08-07"
+  text: "Born in Lynnwood, Washington"
+- date: "1992"
+  text: "Cool World, as an animator"
+- date: "1996"
+  text: "Space Jam, as an animator"
+- date: "2005"
+  text: "Madagascar"
+- date: "2010"
+  text: "Megamind"
+- date: "2014"
+  text: "Penguins of Madagascar, as the voice of Skipper"
+- date: "2017"
+  text: "The Boss Baby"
+- date: "2021"
+  text: "The Boss Baby: Family Business"
 sources:
 - title: Tom McGrath (animator) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tom_McGrath_(animator)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Madagascar (2005 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Madagascar_(2005_film)
 - title: "Wikidata: Tom McGrath (animator)"
@@ -23,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - reference
 categories:

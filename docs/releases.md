@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Familiar faces from all the revivals
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 38 more people. Among them are guest stars of the 1980s revival, such as Ben Murphy, John Ashton, John Beck, Glynnis O'Connor and the Munchkins Jerry Maren and Billy Curtis; leads of the 2002 series, such as Molly Sims, Frank Whaley, Greg Germann and Sticky Fingaz; Grant Williams, star of Richard Matheson's The Incredible Shrinking Man; the makers of Madagascar and Toy Story 4; and D. J. MacHale, who made the Tower of Terror film.
+- See five more mistakes put right on the Corrections page: four birthplaces and one link.
+
+Known not to work yet:
+- 487 of the 1876 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — Directors who borrowed, and voices on the radio
 
 Visitors can now:

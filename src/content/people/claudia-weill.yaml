@@ -3,18 +3,39 @@ roles:
 - director
 born: '1947'
 born_place: "New York City, New York"
-bio: >-
-  Claudia Weill directed "A Small Talent for War" (1986), a 1985 revival segment in which an alien envoy tells the
-  United Nations that humanity has been engineered for war and must prove its worth. Her independent feature Girlfriends
-  (1978) became a landmark of American women's filmmaking, and she later directed It's My Turn and episodes of thirtysomething
-  and Girls.
 relevance: core
 ids:
   wikidata: Q5129279
   imdb: nm0918041
+bio: >-
+  Claudia Weill directed "A Small Talent for War" (1986), a short story in the first season of the 1980s
+  revival. A visitor from space gives the world one day to prove that it deserves to go on. Born in New York
+  City, she graduated from Harvard in 1969 and began with documentaries. The Other Half of the Sky: A China
+  Memoir (1975) was nominated for an Academy Award. Her first feature, Girlfriends (1978), won prizes at
+  festivals. It was placed in the National Film Registry in 2019. She followed it with It's My Turn (1980).
+  She won a Drama Desk Award for directing Found a Peanut on the stage, and has directed many films and
+  episodes for television.
+timeline:
+- date: "1947"
+  text: "Born in New York City"
+- date: "1969"
+  text: "Graduates from Harvard University"
+- date: "1975"
+  text: "The Other Half of the Sky: A China Memoir"
+- date: "1978"
+  text: "Girlfriends"
+- date: "1980"
+  text: "It's My Turn"
+- date: "1984"
+  text: "Found a Peanut, at the Public Theater"
+- date: "1986-01-24"
+  text: "The Twilight Zone, \"A Small Talent for War\""
+- date: "2019"
+  text: "Girlfriends enters the National Film Registry"
 sources:
 - title: Claudia Weill - Wikipedia
   url: https://en.wikipedia.org/wiki/Claudia_Weill
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Claudia Weill"
@@ -22,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

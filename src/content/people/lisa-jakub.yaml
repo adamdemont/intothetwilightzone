@@ -4,23 +4,44 @@ born_place: "Toronto, Canada"
 roles:
 - actor
 - author
-bio: >-
-  Lisa Jakub appeared as a child in "Street of Shadows," an episode of the 1985 revival's Toronto-produced final
-  season. The Canadian actress is best known as Lydia Hillard, the eldest daughter, in Mrs. Doubtfire, and appeared
-  in Independence Day. She later left acting and wrote the memoir You Look Like That Girl.
 relevance: core
 ids:
   wikidata: Q253785
   imdb: nm0004356
+bio: >-
+  Lisa Jakub was ten when "Street of Shadows" (1989) was shown. She is Lisa, in an episode from the third
+  season of the 1980s revival, which was made in her home town of Toronto, Canada. It is about a man without
+  a home who wakes up living a rich man's life. She had been acting since Eleni (1985). In 1993 she was
+  Lydia, the eldest of the three children in Mrs. Doubtfire, and she was in Joe Dante's Matinee. She was in
+  Independence Day (1996) and A Walk on the Moon (1999). She then gave up acting, and became a writer. You
+  Look Like That Girl (2015) is about her life as a child actor and after it, and Not Just Me (2017)
+  followed.
+timeline:
+- date: "1978-12-27"
+  text: "Born in Toronto, Canada"
+- date: "1985"
+  text: "Eleni"
+- date: "1989-01-21"
+  text: "The Twilight Zone, \"Street of Shadows,\" as Lisa"
+- date: "1993"
+  text: "Mrs. Doubtfire, as Lydia"
+- date: "1996"
+  text: "Independence Day"
+- date: "1999"
+  text: "A Walk on the Moon"
+- date: "2015"
+  text: "You Look Like That Girl"
 sources:
 - title: Lisa Jakub - Wikipedia
   url: https://en.wikipedia.org/wiki/Lisa_Jakub
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Lisa Jakub"
   url: https://www.wikidata.org/wiki/Q253785
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/writers

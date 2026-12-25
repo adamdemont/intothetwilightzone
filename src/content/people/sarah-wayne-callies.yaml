@@ -4,17 +4,37 @@ roles:
 - voice actor
 born: '1977-06-01'
 born_place: "La Grange, Illinois"
-bio: >-
-  Sarah Wayne Callies voiced roles in The Twilight Zone Radio Dramas versions of "Ring-a-Ding Girl" and "Spur of
-  the Moment." She is best known as Dr. Sara Tancredi on Prison Break and as Lori Grimes in the first seasons of
-  The Walking Dead, and later starred in Colony.
 relevance: related
 ids:
   wikidata: Q201181
   imdb: nm0915637
+bio: >-
+  Sarah Wayne Callies starred in two of The Twilight Zone Radio Dramas. In "Ring-a-Ding Girl" she is the
+  movie star Bunny Blake, called back to her home town by a ring, and in "Spur of the Moment" she is Anne
+  Henderson, chased by a screaming woman on horseback on the eve of her engagement. Born in La Grange,
+  Illinois, she grew up in Honolulu, Hawaii. She studied drama at Dartmouth College, and took a master's
+  degree at the National Theatre Conservatory in 2002. She has been a lead in one series after another: the
+  prison doctor Sara Tancredi in Prison Break (2005 to 2009), Lori Grimes in the first three seasons of The
+  Walking Dead (2010), and Katie Bowman in Colony (2016 to 2018).
+timeline:
+- date: "1977-06-01"
+  text: "Born in La Grange, Illinois"
+- date: "1999"
+  text: "Graduates from Dartmouth College"
+- date: "2005"
+  text: "Prison Break, as Sara Tancredi"
+- date: "2010"
+  text: "The Walking Dead, as Lori Grimes"
+- date: "2014"
+  text: "Into the Storm"
+- date: "2016"
+  text: "Colony, as Katie Bowman"
+- date: "2020"
+  text: "Council of Dads"
 sources:
 - title: Sarah Wayne Callies - Wikipedia
   url: https://en.wikipedia.org/wiki/Sarah_Wayne_Callies
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Sarah Wayne Callies"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - radio-dramas
 categories:

@@ -5,22 +5,47 @@ born_place: "Brooklyn, New York"
 died_place: "New Haven, Connecticut"
 roles:
 - actor
-bio: >-
-  Ina Balin guest-starred on Rod Serling's western The Loner in "To the West of Eden" (1966). She appeared in The
-  Black Orchid, The Comancheros and The Greatest Story Ever Told, and helped airlift orphans out of Saigon in 1975,
-  a story later dramatized in The Children of An Lac.
 relevance: related
 ids:
   wikidata: Q510363
   imdb: nm0000839
+bio: >-
+  Ina Balin was the guest star of "To the West of Eden" (1966), an episode of Rod Serling's western The
+  Loner. Born Ina Rosenberg in Brooklyn, New York, she came to films from Broadway, where she won a Theatre
+  World Award for A Majority of One in 1959. She won a Golden Globe as a newcomer for From the Terrace
+  (1960), and was in The Comancheros (1961), The Patsy (1964), The Greatest Story Ever Told (1965) and
+  Charro! (1969). In 1966 she made the first of several trips to entertain troops in Vietnam. In 1975 she
+  helped to bring orphans out of Saigon as the city fell, and she adopted three children. She played herself
+  in a television film about it, The Children of An Lac (1980).
+timeline:
+- date: "1937-11-12"
+  text: "Born in Brooklyn, New York"
+- date: "1958"
+  text: "The Black Orchid"
+- date: "1959"
+  text: "Theatre World Award for A Majority of One"
+- date: "1960"
+  text: "From the Terrace"
+- date: "1961"
+  text: "The Comancheros"
+- date: "1966-01-01"
+  text: "The Loner, \"To the West of Eden\""
+- date: "1975"
+  text: "Helps to bring orphans out of Saigon"
+- date: "1980"
+  text: "The Children of An Lac, as herself"
+- date: "1990-06-20"
+  text: "Dies in New Haven, Connecticut"
 sources:
 - title: Ina Balin - Wikipedia
   url: https://en.wikipedia.org/wiki/Ina_Balin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Ina Balin"
   url: https://www.wikidata.org/wiki/Q510363
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -4,18 +4,39 @@ roles:
 - singer
 born: '1961-12-10'
 born_place: "Hollywood, California"
-bio: >-
-  Nia Peeples appeared in Disney's Tower of Terror (1997), the television film based on the Twilight Zone Tower
-  of Terror theme-park ride, about five guests who vanished from a Hollywood hotel elevator in 1939. She played
-  Nicole Chapman on the series Fame, had a dance hit with "Trouble" (1988), and starred in Walker, Texas Ranger
-  and Pretty Little Liars.
 relevance: related
 ids:
   wikidata: Q17566665
   imdb: nm0001604
+bio: >-
+  Nia Peeples was in Tower of Terror (1997), Disney's television film about five guests who vanished from a
+  Hollywood hotel elevator on Halloween night in 1939. It was made from the theme park ride The Twilight
+  Zone Tower of Terror. Born in Hollywood, California, she became known as Nicole Chapman in the series
+  Fame, from 1983, and then as a singer. Her record "Trouble" was number one on the dance chart in 1988, and
+  "Street of Dreams" was a hit in 1991. She was a host of the British music show Top of the Pops, and of a
+  dance show of her own, The Party Machine. She was Sydney Cooke in Walker, Texas Ranger, from 1999 to 2001,
+  and Pam Fields in Pretty Little Liars.
+timeline:
+- date: "1961-12-10"
+  text: "Born in Hollywood, California"
+- date: "1983"
+  text: "Fame, as Nicole Chapman"
+- date: "1987"
+  text: "North Shore"
+- date: "1988"
+  text: "\"Trouble\""
+- date: "1991"
+  text: "\"Street of Dreams\""
+- date: "1997-10-26"
+  text: "Tower of Terror"
+- date: "1999"
+  text: "Walker, Texas Ranger, as Sydney Cooke"
+- date: "2010"
+  text: "Pretty Little Liars, as Pam Fields"
 sources:
 - title: Nia Peeples - Wikipedia
   url: https://en.wikipedia.org/wiki/Nia_Peeples
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
 - title: "Wikidata: Nia Peeples"
@@ -23,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - tower-of-terror
 categories:

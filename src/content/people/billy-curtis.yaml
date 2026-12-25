@@ -5,22 +5,44 @@ born_place: "Springfield, Massachusetts"
 died_place: "Dayton, Nevada"
 roles:
 - actor
-bio: >-
-  Billy Curtis appeared in "Personal Demons," a 1985 revival segment in which a blocked writer is plagued by small
-  demons only he can see. A little-person actor in Hollywood from the 1930s, he was one of the Munchkins in The
-  Wizard of Oz and played the dwarf barber-turned-sheriff Mordecai in Clint Eastwood's High Plains Drifter.
 relevance: core
 ids:
   wikidata: Q863063
   imdb: nm0193260
+bio: >-
+  Billy Curtis was one of the creatures that follow a blocked writer in "Personal Demons" (1986), in the
+  first season of the 1980s revival. It was near the end of a career of almost fifty years. Born Luigi Curto
+  in Springfield, Massachusetts, he was the hero of the western The Terror of Tiny Town (1938). The next
+  year he was one of the Munchkins in The Wizard of Oz. He was in Alfred Hitchcock's Saboteur (1942), and
+  Superman and the Mole Men (1951). In Clint Eastwood's High Plains Drifter (1973) he is Mordecai, a barber
+  who becomes the sheriff. In the same year he was Slick Bender in Little Cigars.
+timeline:
+- date: "1909-06-27"
+  text: "Born in Springfield, Massachusetts"
+- date: "1938"
+  text: "The Terror of Tiny Town"
+- date: "1939"
+  text: "The Wizard of Oz"
+- date: "1942"
+  text: "Saboteur"
+- date: "1951"
+  text: "Superman and the Mole Men"
+- date: "1973"
+  text: "High Plains Drifter, as Mordecai"
+- date: "1986-02-14"
+  text: "The Twilight Zone, \"Personal Demons\""
+- date: "1988-11-09"
+  text: "Dies in Dayton, Nevada"
 sources:
 - title: Billy Curtis - Wikipedia
   url: https://en.wikipedia.org/wiki/Billy_Curtis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Billy Curtis"
   url: https://www.wikidata.org/wiki/Q863063
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

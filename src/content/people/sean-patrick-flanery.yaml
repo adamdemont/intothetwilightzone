@@ -3,16 +3,39 @@ roles:
 - actor
 born: '1965-10-11'
 born_place: "Lake Charles, Louisiana"
-bio: >-
-  Sean Patrick Flanery appeared in "Cold Fusion" (2003), an episode of the UPN Twilight Zone revival. He played
-  the title role in The Young Indiana Jones Chronicles (1992-93) and Connor MacManus in The Boondock Saints.
 relevance: core
 ids:
   wikidata: Q447967
   imdb: nm0001218
+bio: >-
+  Sean Patrick Flanery was Paul Thorson in "Cold Fusion" (2003), in the 2002 series. Paul is a gifted
+  physicist sent to help finish a source of energy without limit, and finds himself in a deadly contest with
+  another scientist. Born in Lake Charles, Louisiana, Flanery grew up in Houston, Texas, and went to the
+  University of St. Thomas there. He became known as the young hero of The Young Indiana Jones Chronicles
+  (1992 and 1993). He had the title part in Powder (1995), and was Connor MacManus in The Boondock Saints
+  (1999) and its sequel. He was Greg Stillson in the series made from Stephen King's The Dead Zone. In 2016
+  he published a novel, Jane Two.
+timeline:
+- date: "1965-10-11"
+  text: "Born in Lake Charles, Louisiana"
+- date: "1992"
+  text: "The Young Indiana Jones Chronicles"
+- date: "1995"
+  text: "Powder"
+- date: "1999"
+  text: "The Boondock Saints"
+- date: "2002"
+  text: "The Dead Zone, as Greg Stillson"
+- date: "2003-04-02"
+  text: "The Twilight Zone, \"Cold Fusion,\" as Paul Thorson"
+- date: "2010"
+  text: "Saw 3D"
+- date: "2016"
+  text: "Jane Two, a novel"
 sources:
 - title: Sean Patrick Flanery - Wikipedia
   url: https://en.wikipedia.org/wiki/Sean_Patrick_Flanery
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Sean Patrick Flanery"
@@ -20,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

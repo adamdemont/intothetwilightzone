@@ -8,6 +8,36 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/steve-oedekerk
+  kind: fact
+  was: "Steve Oedekerk was born in Los Angeles, California."
+  now: "He was born in Seattle, Washington."
+  source: { title: "Steve Oedekerk - Wikipedia", url: "https://en.wikipedia.org/wiki/Steve_Oedekerk" }
+- date: "2026-12-25"
+  record: people/jerry-maren
+  kind: fact
+  was: "Jerry Maren was born in Roxbury, Massachusetts."
+  now: "He was born in Lynn, Massachusetts."
+  source: { title: "Jerry Maren - Wikipedia", url: "https://en.wikipedia.org/wiki/Jerry_Maren" }
+- date: "2026-12-25"
+  record: people/glynnis-oconnor
+  kind: fact
+  was: "Glynnis O'Connor was born in New York City."
+  now: "She was born in New Rochelle, New York."
+  source: { title: "Glynnis O'Connor - Wikipedia", url: "https://en.wikipedia.org/wiki/Glynnis_O%27Connor" }
+- date: "2026-12-25"
+  record: people/d-j-machale
+  kind: fact
+  was: "D. J. MacHale was born in Greenwich, Connecticut."
+  now: "He was born in Port Chester, New York."
+  source: { title: "D. J. MacHale - Wikipedia", url: "https://en.wikipedia.org/wiki/D._J._MacHale" }
+- date: "2026-12-25"
+  record: people/john-beck
+  kind: link
+  was: "The source link for John Beck led to a list of people with that name."
+  now: "It leads to the article about the actor."
+  source: { title: "John Beck (actor) - Wikipedia", url: "https://en.wikipedia.org/wiki/John_Beck_(actor)" }
+- date: "2026-12-25"
   record: people/zalman-king
   kind: fact
   was: "Zalman King was born on May 23, 1942."

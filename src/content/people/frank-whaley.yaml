@@ -4,22 +4,46 @@ born_place: "Syracuse, New York"
 roles:
 - actor
 - director
-bio: >-
-  Frank Whaley appeared in "Future Trade" (2002), the 2002 revival episode about a man who buys a new life in a
-  world of his choosing. He is known for The Doors, Career Opportunities, Pulp Fiction and Swimming with Sharks.
 relevance: core
 ids:
   wikidata: Q240774
   imdb: nm0001844
+bio: >-
+  Frank Whaley was Martin Donner in "Future Trade" (2002), in the 2002 series. Martin is stuck in a job in a
+  store and swaps his future for a rich man's, wife and all. Born in Syracuse, New York, Whaley graduated
+  from the state university at Albany. He was the hero as a young man in Ironweed (1987), and Archie
+  "Moonlight" Graham in Field of Dreams (1989). Born on the Fourth of July (1989), The Doors (1991), in
+  which he is Robby Krieger, and JFK (1991) followed. He is Brett in Pulp Fiction (1994), and Guy in
+  Swimming with Sharks (1994). He has written and directed four films, the first of them Joe the King
+  (1999).
+timeline:
+- date: "1963-07-20"
+  text: "Born in Syracuse, New York"
+- date: "1987"
+  text: "Ironweed"
+- date: "1989"
+  text: "Field of Dreams"
+- date: "1991"
+  text: "The Doors, as Robby Krieger"
+- date: "1994"
+  text: "Pulp Fiction and Swimming with Sharks"
+- date: "1999"
+  text: "Joe the King, as writer and director"
+- date: "2002-11-27"
+  text: "The Twilight Zone, \"Future Trade,\" as Martin Donner"
+- date: "2006"
+  text: "World Trade Center"
 sources:
 - title: Frank Whaley - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_Whaley
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Frank Whaley"
   url: https://www.wikidata.org/wiki/Q240774
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

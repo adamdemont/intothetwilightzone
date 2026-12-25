@@ -4,17 +4,37 @@ roles:
 - musician
 born: '1973-11-03'
 born_place: "Kings County Hospital Center, New York"
-bio: >-
-  Rapper and actor Sticky Fingaz appeared in "Harsh Mistress" (2002), an episode of the UPN Twilight Zone revival.
-  A founding member of the hip-hop group Onyx, known for "Slam" (1993), he played the title role in Blade: The Series
-  (2006) and acted in films such as Clockers and Next Friday.
 relevance: core
 ids:
   wikidata: Q704742
   imdb: nm0277727
+bio: >-
+  Sticky Fingaz was Rickey in "Harsh Mistress" (2002), in the 2002 series, about a would-be rock star and a
+  guitar that wants all of him. He knew something about music already. Born Kirk Jones in Brooklyn, New
+  York, he is a member of Onyx, the rap group signed by Jam Master Jay. Its first album, Bacdafucup (1993),
+  with the song "Slam," sold in the millions. His own first album, Black Trash: The Autobiography of Kirk
+  Jones, came out in 2001. He has acted since 1993, in Clockers (1995), Next Friday (2000) and the police
+  series The Shield. He was a soldier in Over There (2005), and had the title part in Blade: The Series
+  (2006).
+timeline:
+- date: "1973-11-03"
+  text: "Born in Brooklyn, New York"
+- date: "1993"
+  text: "Bacdafucup, the first album by Onyx"
+- date: "1995"
+  text: "Clockers"
+- date: "2001"
+  text: "Black Trash: The Autobiography of Kirk Jones"
+- date: "2002-10-30"
+  text: "The Twilight Zone, \"Harsh Mistress,\" as Rickey"
+- date: "2005"
+  text: "Over There"
+- date: "2006"
+  text: "Blade: The Series"
 sources:
 - title: Sticky Fingaz - Wikipedia
   url: https://en.wikipedia.org/wiki/Sticky_Fingaz
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Sticky Fingaz"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/composers

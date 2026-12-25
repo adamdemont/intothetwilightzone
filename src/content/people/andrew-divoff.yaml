@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1955-07-02'
 born_place: "Anzoátegui, Venezuela"
-bio: >-
-  Andrew Divoff appeared in "Red Snow" (1986), the 1980s revival's story of a KGB investigator who finds vampires
-  in a remote Siberian town. A multilingual character actor often cast as villains, he played the Djinn in Wishmaster
-  (1997) and its sequel and the Russian Mikhail Bakunin on Lost.
 relevance: core
 ids:
   wikidata: Q465628
   imdb: nm0228678
+bio: >-
+  Andrew Divoff was Vladimir in "Red Snow" (1986), in the first season of the 1980s revival. A Soviet
+  officer is sent to a town in Siberia where the night lasts for months and people are dying strangely. It
+  was one of his first parts. Born in San Tomé, Venezuela, he speaks eight languages, Russian among them,
+  and drove a limousine before he could live by acting. He has made a career of dangerous men. He was Cherry
+  Ganz in Another 48 Hrs. (1990), Luis Cali in Toy Soldiers (1991), and Boris Bazylev in Air Force One
+  (1997). In Wishmaster (1997) and its first sequel he is the evil spirit called the Djinn. In Lost he was
+  the Russian Mikhail Bakunin.
+timeline:
+- date: "1955-07-02"
+  text: "Born in San Tomé, Venezuela"
+- date: "1986-03-21"
+  text: "The Twilight Zone, \"Red Snow,\" as Vladimir"
+- date: "1990"
+  text: "Another 48 Hrs."
+- date: "1991"
+  text: "Toy Soldiers"
+- date: "1997"
+  text: "Air Force One and Wishmaster"
+- date: "2006"
+  text: "Lost, as Mikhail Bakunin"
+- date: "2008"
+  text: "CSI: Miami"
 sources:
 - title: Andrew Divoff - Wikipedia
   url: https://en.wikipedia.org/wiki/Andrew_Divoff
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Andrew Divoff"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

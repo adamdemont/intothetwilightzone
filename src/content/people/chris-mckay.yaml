@@ -3,16 +3,36 @@ born: '1973-11-11'
 born_place: "Winter Park, Florida"
 roles:
 - director
-bio: >-
-  Chris McKay directed The Lego Batman Movie (2017), which includes a spoof of "Nightmare at 20,000 Feet" with a
-  gremlin on an airplane wing. He also directed Robot Chicken episodes and The Tomorrow War.
 relevance: tangential
 ids:
   wikidata: Q20676250
   imdb: nm0003021
+bio: >-
+  Chris McKay directed The Lego Batman Movie (2017), in which one of the jokes is a spoof of "Nightmare at
+  20,000 Feet," gremlin and all. It was his first feature as a director. Born in Winter Park, Florida, he
+  studied film at Southern Illinois University and Columbia College Chicago. He directed 19 episodes of
+  Moral Orel and 42 of Robot Chicken, and one of its Star Wars specials. Then he was an animation director
+  and the editor of The Lego Movie (2014). He has since directed The Tomorrow War (2021) and Renfield
+  (2023).
+timeline:
+- date: "1973-11-11"
+  text: "Born in Winter Park, Florida"
+- date: "2006"
+  text: "Moral Orel, as a director"
+- date: "2007"
+  text: "Robot Chicken, as a director"
+- date: "2014"
+  text: "The Lego Movie, as animation co-director and editor"
+- date: "2017"
+  text: "The Lego Batman Movie"
+- date: "2021"
+  text: "The Tomorrow War"
+- date: "2023"
+  text: "Renfield"
 sources:
 - title: Chris McKay - Wikipedia
   url: https://en.wikipedia.org/wiki/Chris_McKay
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Lego Batman Movie - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Lego_Batman_Movie
 - title: "Wikidata: Chris McKay"
@@ -20,6 +40,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

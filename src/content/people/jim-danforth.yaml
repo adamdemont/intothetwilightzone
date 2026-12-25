@@ -8,16 +8,38 @@ tz_credits:
   work: Nightmare at 20,000 Feet
   role: visual effects (Miller segment)
   ref: films/twilight-zone-the-movie
-bio: >-
-  Jim Danforth worked on the visual effects for George Miller's Nightmare at 20,000 Feet segment of Twilight Zone:
-  The Movie (1983). A stop-motion animator and matte painter, he had been nominated for Academy Awards for 7 Faces
-  of Dr. Lao and When Dinosaurs Ruled the Earth.
 ids:
   wikidata: Q1681112
   imdb: nm0199453
+bio: >-
+  Jim Danforth worked on the visual effects of "Nightmare at 20,000 Feet," the last story in Twilight Zone:
+  The Movie (1983). He was an animator of models and a painter of backgrounds. He started with Art Clokey,
+  the maker of clay animation. While still very young he helped with the effects of The Time Machine (1960),
+  and he animated the dragon in The Wonderful World of the Brothers Grimm (1962). He made monsters and
+  effects for The Outer Limits. He was nominated for Academy Awards for 7 Faces of Dr. Lao (1964) and When
+  Dinosaurs Ruled the Earth (1970). In Clash of the Titans (1981) he animated the Kraken and most of the
+  flying horse. He has written a long memoir, Dinosaurs, Dragons, and Drama.
+timeline:
+- date: "1940-07-13"
+  text: "Born in Ohio"
+- date: "1960"
+  text: "The Time Machine, assisting with the effects"
+- date: "1962"
+  text: "The Wonderful World of the Brothers Grimm"
+- date: "1963"
+  text: "The Outer Limits"
+- date: "1964"
+  text: "7 Faces of Dr. Lao"
+- date: "1970"
+  text: "When Dinosaurs Ruled the Earth"
+- date: "1981"
+  text: "Clash of the Titans"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie, \"Nightmare at 20,000 Feet\""
 sources:
 - title: 'Wikipedia: Jim Danforth'
   url: https://en.wikipedia.org/wiki/Jim_Danforth
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
 - title: "Wikidata: Jim Danforth"
@@ -26,6 +48,7 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: core
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/crew

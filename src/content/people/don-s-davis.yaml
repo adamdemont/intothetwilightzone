@@ -5,17 +5,39 @@ born: '1942-08-04'
 died: '2008-06-29'
 born_place: "Aurora, Missouri"
 died_place: "Gibsons, Canada"
-bio: >-
-  Don S. Davis guest-starred in "Memphis" (2003), an episode of the UPN revival about a reporter thrown back to
-  the day of Martin Luther King Jr.'s assassination. A former college theater professor, he played Major Garland
-  Briggs on Twin Peaks and General George Hammond on Stargate SG-1.
 relevance: core
 ids:
   wikidata: Q313814
   imdb: nm0204493
+bio: >-
+  Don S. Davis was Dr. Tate in "Memphis" (2003), in the 2002 series, about a dying man who is sent back to
+  the day Martin Luther King Jr. was killed. Born in Aurora, Missouri, Davis was a captain in the U.S. Army
+  in the 1960s, took a doctorate in theater, and taught at universities, the last of them in Vancouver,
+  British Columbia. There he began to work in films and television, first as a double for Dana Elcar in
+  MacGyver, and gave up teaching for it in 1987. He was Major Garland Briggs in Twin Peaks (1990), and
+  Captain William Scully in The X-Files. From 1997 he was General Hammond in Stargate SG-1. He was also a
+  painter and wood carver all his life.
+timeline:
+- date: "1942-08-04"
+  text: "Born in Aurora, Missouri"
+- date: "1987"
+  text: "Gives up teaching to act"
+- date: "1990"
+  text: "Twin Peaks, as Major Garland Briggs"
+- date: "1992"
+  text: "A League of Their Own"
+- date: "1994"
+  text: "The X-Files, as Captain William Scully"
+- date: "1997"
+  text: "Stargate SG-1, as General George Hammond"
+- date: "2003-02-26"
+  text: "The Twilight Zone, \"Memphis,\" as Dr. Tate"
+- date: "2008-06-29"
+  text: "Dies in Gibsons, British Columbia, Canada"
 sources:
 - title: Don S. Davis - Wikipedia
   url: https://en.wikipedia.org/wiki/Don_S._Davis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Don S. Davis"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -1,19 +1,43 @@
 name: John Beck
 roles:
 - actor
+born_place: "Chicago, Illinois"
 born: '1943-01-28'
-bio: >-
-  John Beck appeared in "The Wall" (1989), a third-season episode of the 1985 revival about an experimental mission
-  through a mysterious wall to another world. He starred in Rollerball (1975) and Sleeper, and played Mark Graison
-  on Dallas.
 relevance: core
+bio: >-
+  John Beck was Major Alex McAndrews in "The Wall" (1989), in the third season of the 1980s revival. The
+  army has opened a gate to another world, and the major offers to go through it after the men who never
+  came back. Born in Chicago, Beck was first on television in I Dream of Jeannie in 1965. He had his first
+  regular part with James Garner in the western series Nichols (1971). He was much in demand in the films of
+  the 1970s: Woody Allen's Sleeper and Pat Garrett and Billy the Kid, both in 1973, Rollerball (1975), in
+  which he is the player Moonpie, and The Other Side of Midnight (1977), in which he had a leading role.
+  From 1983 to 1986 he was Mark Graison in 67 episodes of Dallas.
+timeline:
+- date: "1943-01-28"
+  text: "Born in Chicago, Illinois"
+- date: "1965"
+  text: "I Dream of Jeannie, his first television part"
+- date: "1971"
+  text: "Nichols"
+- date: "1973"
+  text: "Sleeper, and Pat Garrett and Billy the Kid"
+- date: "1975"
+  text: "Rollerball"
+- date: "1977"
+  text: "The Other Side of Midnight"
+- date: "1983"
+  text: "Dallas, as Mark Graison"
+- date: "1989-02-25"
+  text: "The Twilight Zone, \"The Wall,\" as Major Alex McAndrews"
 sources:
 - title: John Beck - Wikipedia
-  url: https://en.wikipedia.org/wiki/John_Beck
+  url: https://en.wikipedia.org/wiki/John_Beck_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:
