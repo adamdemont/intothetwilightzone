@@ -1,24 +1,47 @@
 name: William deVry
-born: '1968'
 born_place: "Montreal, Canada"
 roles:
 - actor
-bio: >-
-  William deVry appeared in "Dead Man's Eyes," an episode of the 2002 UPN Twilight Zone. The Canadian actor is known
-  for soap-opera roles including Julian Jerome on General Hospital and Michael Bourne on Days of Our Lives. He has
-  worked extensively in Canadian-shot film and television.
+born: "1968-04-20"
 relevance: core
 ids:
   wikidata: Q364510
   imdb: nm0222989
+bio: >-
+  William deVry was Nick Janus, a murdered man whose eyeglasses show his widow what he saw, in "Dead Man's
+  Eyes" (2002). Born in Montreal, Canada, he has been an actor since 1994, and was in the science fiction
+  series Earth: Final Conflict and Stargate SG-1. In the year of his Twilight Zone episode he began the work
+  for which he is best known, in daytime serials. He was Tim Dolan in Port Charles, and Michael Cambias in
+  All My Children, for which he was nominated for a Daytime Emmy Award in 2004. He was then Storm Logan in
+  The Bold and the Beautiful, and Julian Jerome in General Hospital from 2013 to 2020. He has also been in
+  the comedy InSecurity and in Nikita.
+timeline:
+- date: "1968-04-20"
+  text: "Born in Montreal, Canada"
+- date: "1994"
+  text: "Begins his career"
+- date: "2002"
+  text: "Port Charles, as Tim Dolan"
+- date: "2002-10-09"
+  text: "The Twilight Zone, \"Dead Man's Eyes,\" as Nick Janus"
+- date: "2003"
+  text: "All My Children, as Michael Cambias"
+- date: "2006"
+  text: "The Bold and the Beautiful, as Storm Logan"
+- date: "2011"
+  text: "InSecurity"
+- date: "2013"
+  text: "General Hospital, as Julian Jerome"
 sources:
 - title: William deVry - Wikipedia
   url: https://en.wikipedia.org/wiki/William_deVry
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: William deVry"
   url: https://www.wikidata.org/wiki/Q364510
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

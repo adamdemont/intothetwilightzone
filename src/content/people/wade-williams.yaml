@@ -1,20 +1,43 @@
 name: Wade Williams
-born: '1961'
 roles:
 - actor
 - voice actor
-bio: >-
-  Wade Williams voiced roles in The Twilight Zone Radio Dramas versions of "A Game of Pool" and "Mute." He is best
-  known as the corrections officer Brad Bellick on Prison Break. His other television work includes Ghost Whisperer,
-  Erased and many guest roles.
+born: "1961-12-24"
+born_place: "Tulsa, Oklahoma"
 relevance: core
+bio: >-
+  Wade Williams had the lead in two of The Twilight Zone Radio Dramas. He is Fats Brown in "A Game of Pool"
+  and Holger Nielsen in "Mute." Born in Tulsa, Oklahoma, he has been on television since 1997. He is best
+  known as the prison officer Brad Bellick in Prison Break (2005 to 2008). He was Father Cronin in The
+  Bernie Mac Show and Silas Bullen in Mercy Street, and his films include Erin Brockovich (2000), Ali (2001)
+  and The Dark Knight Rises (2012). In cartoons about Batman he has been the voice of Black Mask and of
+  Two-Face.
+timeline:
+- date: "1961-12-24"
+  text: "Born in Tulsa, Oklahoma"
+- date: "1997"
+  text: "Profiler"
+- date: "2000"
+  text: "Erin Brockovich"
+- date: "2001"
+  text: "Ali, and The Bernie Mac Show"
+- date: "2005"
+  text: "Prison Break, as Brad Bellick"
+- date: "2010"
+  text: "Batman: Under the Red Hood, as the voice of Black Mask"
+- date: "2012"
+  text: "The Dark Knight Rises"
+- date: "2016"
+  text: "Mercy Street, as Silas Bullen"
 sources:
 - title: Wade Williams - Wikipedia
   url: https://en.wikipedia.org/wiki/Wade_Williams
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

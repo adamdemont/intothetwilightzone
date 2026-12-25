@@ -41,7 +41,17 @@ const span = yearSpan(p.credits);
 const intro = rec?.bio ? undefined : creditLine(p.name, groups);
 const age = ageAt(rec?.born, rec?.died);
 const colleagues = await workedWith(p.slug);
-const wikipedia = rec?.links?.wikipedia ?? rec?.sources.find((s) => /en\.wikipedia\.org\/wiki\//.test(s.url ?? ''))?.url;
+// Only an article about this person: a source may also be the article on a show, an episode list or a relative. The address
+// must begin like one of the person's names, or share the surname and the first initial (Mike for Michael). Anything else
+// can be given in the record as links.wikipedia.
+const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const knownAs = [p.name, ...(rec?.aka ?? [])].map((n) => plain(n.replace(/,?\s+(Jr|Sr|II|III|IV)\.?$/, '')));
+const aboutThem = (url: string) => {
+  const title = plain(decodeURIComponent(url.split('/wiki/')[1] ?? '').replace(/[_ ]\(.*$/, ''));
+  const squashed = title.replaceAll(' ', '');
+  return knownAs.some((n) => n.replaceAll(' ', '').startsWith(squashed) || (n[0] === title[0] && title.split(' ').includes(n.split(' ').pop()!)));
+};
+const wikipedia = rec?.links?.wikipedia ?? rec?.sources.find((s) => /en\.wikipedia\.org\/wiki\//.test(s.url ?? '') && aboutThem(s.url!))?.url;
 const imdb = rec?.ids?.imdb && /^nm\d+$/.test(rec.ids.imdb) ? `https://www.imdb.com/name/${rec.ids.imdb}/` : undefined;
 const wikidata = rec?.ids?.wikidata ? `https://www.wikidata.org/wiki/${rec.ids.wikidata}` : undefined;
 const elsewhere = [['Wikipedia', wikipedia], ['IMDb', imdb], ['Wikidata', wikidata]].filter(([, u]) => u) as [string, string][];

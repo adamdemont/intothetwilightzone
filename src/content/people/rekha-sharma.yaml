@@ -3,22 +3,44 @@ born: '1970'
 born_place: "Vancouver, Canada"
 roles:
 - actor
-bio: >-
-  Rekha Sharma appeared in "Found and Lost" (2002), an episode of the 2002 Twilight Zone revival. The Canadian actress
-  is best known as Tory Foster on Battlestar Galactica and appeared in Star Trek: Discovery.
 relevance: core
 ids:
   wikidata: Q651681
   imdb: nm0788907
+bio: >-
+  Rekha Sharma was Kate in "Found and Lost" (2002), about a businessman who is given the chance to win back
+  a woman he let go years before. Born in Vancouver, Canada, she began to act in her twenties, and has
+  worked on the stage as well. Science fiction has made her name. She is best known as Tory Foster in
+  Battlestar Galactica (2006 to 2009). She was also Dr. Harden in Smallville, Dr. Beverly Shankar in Dark
+  Angel, Sarita Malik in V, and Commander Ellen Landry in Star Trek: Discovery (from 2017). In the year of
+  her Twilight Zone episode she joined the cast of John Doe. Her films include The Core (2003) and Aliens
+  vs. Predator: Requiem (2007).
+timeline:
+- date: "2001"
+  text: "Dark Angel, as Dr. Beverly Shankar"
+- date: "2002"
+  text: "John Doe, and Smallville"
+- date: "2002-11-27"
+  text: "The Twilight Zone, \"Found and Lost,\" as Kate"
+- date: "2003"
+  text: "The Core"
+- date: "2006"
+  text: "Battlestar Galactica, as Tory Foster"
+- date: "2009"
+  text: "V, as Sarita Malik"
+- date: "2017"
+  text: "Star Trek: Discovery, as Commander Ellen Landry"
 sources:
 - title: Rekha Sharma - Wikipedia
   url: https://en.wikipedia.org/wiki/Rekha_Sharma
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Rekha Sharma"
   url: https://www.wikidata.org/wiki/Q651681
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

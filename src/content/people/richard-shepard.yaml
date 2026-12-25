@@ -4,23 +4,45 @@ born_place: "New York City, New York"
 roles:
 - director
 - writer
-bio: >-
-  Richard Shepard directed "The Wunderkind" (2019), the 2019 revival episode in which a political consultant helps
-  a child YouTuber win the presidency. He wrote and directed The Matador and The Hunting Party, and won an Emmy
-  for directing the pilot of Ugly Betty.
 relevance: core
 ids:
   wikidata: Q1446528
   imdb: nm0791672
+bio: >-
+  Richard Shepard directed "The Wunderkind" (2019), in which a campaign manager tries to make an
+  eleven-year-old boy president of the United States. Born in New York City, he wrote and co-directed his
+  first film, Cool Blue, in 1989. The Linguini Incident (1991) followed. He is best known for The Matador
+  (2005), The Hunting Party (2007) and Dom Hemingway (2013). For the first episode of Ugly Betty he won both
+  an Emmy Award and a Directors Guild award in 2007. He has directed 12 episodes of Girls, and also for The
+  Handmaid's Tale. His later films include The Perfection (2018).
+timeline:
+- date: "1965"
+  text: "Born in New York City"
+- date: "1989"
+  text: "Cool Blue, his first film"
+- date: "1991"
+  text: "The Linguini Incident"
+- date: "2005"
+  text: "The Matador"
+- date: "2007"
+  text: "Wins an Emmy Award for Ugly Betty"
+- date: "2013"
+  text: "Dom Hemingway"
+- date: "2018"
+  text: "The Perfection"
+- date: "2019-04-25"
+  text: "The Twilight Zone, \"The Wunderkind,\" as director"
 sources:
 - title: Richard Shepard - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_Shepard
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Richard Shepard"
   url: https://www.wikidata.org/wiki/Q1446528
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

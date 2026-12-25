@@ -3,17 +3,39 @@ born: '1944-03-11'
 roles:
 - director
 - writer
-bio: >-
-  Rick Friedberg directed "Wish Bank" (1985), a short comic segment of the 1985 revival in which a woman finds a
-  lamp and has to fill out paperwork at a bureaucratic bank of wishes. He later directed the spoof Spy Hard (1996)
-  with Leslie Nielsen.
 relevance: core
 ids:
   wikidata: Q22083824
   imdb: nm0295007
+bio: >-
+  Rick Friedberg directed "Wish Bank" (1985), a short comedy in which a woman rubs a lamp, and finds that
+  wishes have to be applied for on the right forms. Comedy is his field. His first feature film was Pray TV
+  (1980), with Dabney Coleman, and Off the Wall (1983) came next. With Leslie Nielsen he made two videos
+  about how to play golf badly, Bad Golf Made Easier (1993) and Bad Golf My Way (1994), and then the spy
+  comedy Spy Hard (1996). He has also directed music videos and episodes of New Monkees (1987), and was a
+  producer of The Real Housewives of Orange County. In 2014 he and Dick Chudnow published a book of
+  memories, Hollywood War Stories.
+timeline:
+- date: "1944-03-11"
+  text: "Born"
+- date: "1980"
+  text: "Pray TV, his first feature film"
+- date: "1983"
+  text: "Off the Wall"
+- date: "1985-10-18"
+  text: "The Twilight Zone, \"Wish Bank,\" as director"
+- date: "1987"
+  text: "New Monkees"
+- date: "1993"
+  text: "Leslie Nielsen's Bad Golf Made Easier"
+- date: "1996"
+  text: "Spy Hard"
+- date: "2014"
+  text: "Hollywood War Stories, a book"
 sources:
 - title: Rick Friedberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Rick_Friedberg
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Rick Friedberg"
@@ -21,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

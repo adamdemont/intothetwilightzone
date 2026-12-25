@@ -2,16 +2,31 @@ name: Patrick R. Norris
 roles:
 - director
 - costume designer
-bio: >-
-  Patrick Norris is an American television director credited on the 2002 revival episodes "Hunted" and
-  "Sanctuary". He won two Emmys for costuming thirtysomething and has directed
-  episodes of The O.C., Friday Night Lights, Gossip Girl, Chuck, Bones and The Vampire Diaries.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Patrick_Norris
 relevance: core
 ids:
   wikidata: Q7147341
   imdb: nm0606845
+bio: >-
+  Patrick Norris directed two episodes of the 2002 series that were shown a week apart. "Hunted" is about
+  soldiers of a peaceful future who are sent to kill a dangerous creature, and "Sanctuary" about two agents
+  in a paradise where time seems to stand still. He came to directing by an unusual road. He has worked in
+  television since 1979, and won two Emmy Awards, in 1989 and 1991, for the costumes of the drama
+  Thirtysomething. As a director he has worked mostly on series about the young, among them Party of Five,
+  Dawson's Creek, Roswell, The O.C., Friday Night Lights, Gossip Girl and The Vampire Diaries. He has also
+  directed for Xena: Warrior Princess, Star Trek: Enterprise, Bones and Chuck.
+timeline:
+- date: "1979"
+  text: "Begins his career"
+- date: "1989"
+  text: "Wins an Emmy Award for the costumes of Thirtysomething"
+- date: "1991"
+  text: "Wins a second Emmy Award for Thirtysomething"
+- date: "2002-11-13"
+  text: "The Twilight Zone, \"Hunted,\" as director"
+- date: "2002-11-20"
+  text: "The Twilight Zone, \"Sanctuary,\" as director"
 sources:
 - title: "Patrick Norris - Wikipedia"
   url: https://en.wikipedia.org/wiki/Patrick_Norris
@@ -23,7 +38,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 tags:

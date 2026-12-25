@@ -4,10 +4,6 @@ roles:
 - writer
 - producer
 born: '1955'
-bio: >-
-  Paul Shapiro is a Canadian television director credited on "The Pool Guy" in the 2002 UPN revival. He has
-  directed episodes of The X-Files, Millennium, Dark Angel, Smallville, 24, Heroes and Supernatural, and the
-  feature The Lotus Eaters (1993).
 links:
   wikipedia: https://en.wikipedia.org/wiki/Paul_Shapiro_(director)
   imdb: https://www.imdb.com/name/nm0788610/
@@ -15,6 +11,29 @@ relevance: core
 ids:
   wikidata: Q7153544
   imdb: nm0788610
+bio: >-
+  Paul Shapiro is credited, with Brad Turner, as a director of "The Pool Guy" (2002), about a pool cleaner
+  who dreams again and again that a stranger shoots him. A Canadian, he was still at high school in Toronto
+  when he was one of the makers of Life Times Nine (1973), a set of short films by students that was
+  nominated for an Academy Award. He then studied at Ryerson, and made his first television film there. His
+  television films include Hockey Night (1984) and Miracle at Moreaux (1986), and he directed the feature
+  The Lotus Eaters (1993). For television series he has worked on Road to Avonlea, The X-Files, Millennium,
+  Dark Angel, Smallville, 24, Heroes, Supernatural and many others.
+timeline:
+- date: "1955"
+  text: "Born"
+- date: "1973"
+  text: "Life Times Nine"
+- date: "1976"
+  text: "The Understudy"
+- date: "1984"
+  text: "Hockey Night"
+- date: "1986"
+  text: "Miracle at Moreaux"
+- date: "1993"
+  text: "The Lotus Eaters, a feature film"
+- date: "2002-10-16"
+  text: "The Twilight Zone, \"The Pool Guy,\" as co-director"
 sources:
 - title: Paul Shapiro (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Shapiro_(director)
@@ -27,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 tags:

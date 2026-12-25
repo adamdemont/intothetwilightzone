@@ -5,17 +5,43 @@ born: '1946-04-29'
 died: '2011-04-04'
 born_place: "Vancouver, Canada"
 died_place: "Toronto, Canada"
-bio: >-
-  Wayne Robson appeared in "Crazy as a Soup Sandwich" (1989), Harlan Ellison's late episode for the 1985 revival,
-  about a small-time crook who makes a deal with a demon. The Canadian character actor played the escape artist
-  Rennes in Cube and Mike Hamar on The Red Green Show.
 relevance: core
 ids:
   wikidata: Q2094939
   imdb: nm0733500
+bio: >-
+  Wayne Robson was Arky Lochner, a small-time crook who has sold his soul for tips on horses, in "Crazy as a
+  Soup Sandwich" (1989), by Harlan Ellison. Born in Vancouver, Canada, he began on the stage there, and then
+  moved to Toronto. He was in McCabe & Mrs. Miller (1971) and Popeye (1980). The Grey Fox (1982) brought him
+  a Genie nomination. He is best known for two parts: Mike Hamar, an ex-convict and sometime thief, in the
+  comedy The Red Green Show, and Rennes, the escape artist, in the science fiction film Cube (1997). He was
+  also the voice of Professor Calculus in The Adventures of Tintin. He died in 2011, while he was rehearsing
+  The Grapes of Wrath for the Stratford festival.
+timeline:
+- date: "1946-04-29"
+  text: "Born in Vancouver, Canada"
+- date: "1971"
+  text: "McCabe & Mrs. Miller"
+- date: "1980"
+  text: "Popeye"
+- date: "1982"
+  text: "The Grey Fox"
+- date: "1989-04-01"
+  text: "The Twilight Zone, \"Crazy as a Soup Sandwich,\" as Arky Lochner"
+- date: "1991"
+  text: "The Adventures of Tintin, as the voice of Professor Calculus"
+- date: "1993"
+  text: "The Red Green Show, as Mike Hamar"
+- date: "1995"
+  text: "Dolores Claiborne"
+- date: "1997"
+  text: "Cube, as Rennes"
+- date: "2011-04-04"
+  text: "Dies, aged 64"
 sources:
 - title: Wayne Robson - Wikipedia
   url: https://en.wikipedia.org/wiki/Wayne_Robson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Wayne Robson"
@@ -23,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

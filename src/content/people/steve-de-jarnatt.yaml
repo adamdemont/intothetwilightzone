@@ -3,18 +3,40 @@ born: '1952'
 roles:
 - director
 - writer
-bio: >-
-  Steve De Jarnatt wrote and directed Miracle Mile (1988), about a man who learns from a misdialed phone call that
-  nuclear war will begin within the hour; his script circulated for years and was at one point considered for Twilight
-  Zone: The Movie. He also directed Cherry 2000 and episodes of many television series, and later published fiction.
 relevance: tangential
+bio: >-
+  Steve De Jarnatt wrote and directed Miracle Mile (1988), in which a man learns from a misdialed call that
+  a nuclear war is about to begin. The script was famous before it was filmed. In 1983 the magazine American
+  Film named it one of the ten best in Hollywood that no one had made, and it is said to have been thought
+  of for Twilight Zone: The Movie. De Jarnatt studied at The Evergreen State College and the American Film
+  Institute. He was one of the writers of Strange Brew (1983), and directed Cherry 2000. For television he
+  has directed episodes of The X-Files, ER and Alfred Hitchcock Presents. He now writes fiction: a story of
+  his was chosen for The Best American Short Stories in 2009, and a collection, Grace for Grace, came out in
+  2020.
+timeline:
+- date: "1974"
+  text: "Graduates from The Evergreen State College"
+- date: "1983"
+  text: "Strange Brew, as co-writer"
+- date: "1987"
+  text: "Cherry 2000, as director"
+- date: "1988"
+  text: "Miracle Mile, as writer and director"
+- date: "1998"
+  text: "Futuresport, as writer"
+- date: "2009"
+  text: "A story in The Best American Short Stories"
+- date: "2020"
+  text: "Grace for Grace, a collection of stories"
 sources:
 - title: Steve De Jarnatt - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_De_Jarnatt
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Miracle Mile (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Miracle_Mile_(film)
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

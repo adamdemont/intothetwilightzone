@@ -1,24 +1,45 @@
 name: Patrick Gallagher
-born: '1968'
-born_place: "Chilliwack, Canada"
 roles:
 - actor
-bio: >-
-  Patrick Gallagher appeared in "A Traveler," a 2019 episode of the Jordan Peele revival, set at an Alaska police
-  station on Christmas Eve. The Canadian actor is known as Attila the Hun in the Night at the Museum films and as
-  football coach Ken Tanaka on Glee.
+born: "1968-02-21"
+born_place: "New Westminster, Canada"
 relevance: core
 ids:
   wikidata: Q119966
   imdb: nm0302466
+bio: >-
+  Patrick Gallagher was Jack Mongoyak, a man locked up at a police station in Alaska on Christmas Eve, in "A
+  Traveler" (2019). Born in New Westminster, Canada, he graduated from the National Theatre School of
+  Canada, and has been on screen since 1994. He is best known as Attila the Hun in the three Night at the
+  Museum films (2006 to 2014), and as Ken Tanaka, the football coach, in the first season of Glee. He was
+  Awkward Davies in Master and Commander: The Far Side of the World (2003), the bartender Gary in Sideways
+  (2004), and Hugo in the series Endgame (2011). As the voice of Khotun Khan in the game Ghost of Tsushima
+  (2020) he was nominated for a BAFTA award.
+timeline:
+- date: "1968-02-21"
+  text: "Born in New Westminster, Canada"
+- date: "2003"
+  text: "Master and Commander: The Far Side of the World"
+- date: "2004"
+  text: "Sideways"
+- date: "2006"
+  text: "Night at the Museum, as Attila the Hun"
+- date: "2009"
+  text: "Glee, as Ken Tanaka"
+- date: "2019-04-18"
+  text: "The Twilight Zone, \"A Traveler,\" as Jack Mongoyak"
+- date: "2020"
+  text: "Ghost of Tsushima, as the voice of Khotun Khan"
 sources:
 - title: Patrick Gallagher (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Patrick_Gallagher_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Patrick Gallagher (actor)"
   url: https://www.wikidata.org/wiki/Q119966
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -5,16 +5,38 @@ roles:
 - director
 born: '1980-10-30'
 born_place: "Toronto, Canada"
-bio: >-
-  Sarah Carter is a Canadian actress, writer and director from Toronto who played Amber, one of the five cursed
-  students, in the 2002 revival episode "Sunrise". She is known for Alicia Baker on Smallville, Madeleine Poe on
-  Shark and Maggie on Falling Skies, and she wrote and directed the feature In Her Name.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Sarah_Carter
 relevance: core
 ids:
   wikidata: Q238319
   imdb: nm0141931
+bio: >-
+  Sarah Carter was Amber, one of five students who bring a curse on themselves at an Aztec site, in
+  "Sunrise" (2003). Born in Toronto, Canada, she went to school in Winnipeg, studied art in Switzerland for
+  a year, and then studied acting at Ryerson in Toronto. She was in Final Destination 2 in the year of her
+  Twilight Zone episode, and was Alicia Baker in Smallville. She has had long parts in Shark (2006 to 2008),
+  as Madeleine Poe, and in Falling Skies (2011 to 2015), as Maggie. In The Flash she was Cicada II. She
+  wrote and directed her first feature film, In Her Name, in 2022.
+timeline:
+- date: "1980-10-30"
+  text: "Born in Toronto, Canada"
+- date: "2003"
+  text: "Final Destination 2"
+- date: "2003-05-21"
+  text: "The Twilight Zone, \"Sunrise,\" as Amber"
+- date: "2004"
+  text: "Smallville, as Alicia Baker"
+- date: "2006"
+  text: "Shark, as Madeleine Poe"
+- date: "2011"
+  text: "Falling Skies, as Maggie"
+- date: "2015"
+  text: "Rogue"
+- date: "2019"
+  text: "The Flash, as Cicada II"
+- date: "2022"
+  text: "In Her Name, as writer and director"
 sources:
 - title: "Sarah Carter - Wikipedia"
   url: https://en.wikipedia.org/wiki/Sarah_Carter
@@ -26,7 +48,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

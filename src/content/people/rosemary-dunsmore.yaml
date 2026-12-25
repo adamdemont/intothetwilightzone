@@ -1,25 +1,49 @@
 name: Rosemary Dunsmore
-born: '1952'
 born_place: "Edmonton, Canada"
 roles:
 - actor
 - director
-bio: >-
-  Rosemary Dunsmore appeared in "Appointment on Route 17" (1988), a third-season episode of the 1985 revival. She
-  is a Canadian actress and director with a long career in Toronto-made film, television and theater.
+born: "1952-07-13"
 relevance: core
 ids:
   wikidata: Q1614266
   imdb: nm0243024
+bio: >-
+  Rosemary Dunsmore was Elise in "Appointment on Route 17" (1988), about a businessman with a new heart who
+  is drawn to a roadside diner. Born in Edmonton, Canada, she studied drama at York University, and began
+  her career in 1975 on a tour of the play Ten Lost Years. She has often been at the Stratford festival, and
+  won prizes in Toronto and Edinburgh for her show Straight Ahead/Blind Dancers (1982). On television she is
+  remembered as Katherine Brooke in the second of the Anne of Green Gables films (1987), and she had the
+  lead in Mom P.I. (1990 to 1992). Her films include Twins (1988), Total Recall (1990) and Cliffhanger
+  (1993). The Baby Formula brought her the ACTRA Award for best actress.
+timeline:
+- date: "1952-07-13"
+  text: "Born in Edmonton, Canada"
+- date: "1975"
+  text: "Ten Lost Years, on tour"
+- date: "1980"
+  text: "The Littlest Hobo, her first screen part"
+- date: "1982"
+  text: "Straight Ahead/Blind Dancers"
+- date: "1987"
+  text: "Anne of Green Gables: The Sequel, as Katherine Brooke"
+- date: "1988-12-31"
+  text: "The Twilight Zone, \"Appointment on Route 17,\" as Elise"
+- date: "1990"
+  text: "Mom P.I., and Total Recall"
+- date: "1993"
+  text: "Cliffhanger"
 sources:
 - title: Rosemary Dunsmore - Wikipedia
   url: https://en.wikipedia.org/wiki/Rosemary_Dunsmore
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Rosemary Dunsmore"
   url: https://www.wikidata.org/wiki/Q1614266
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

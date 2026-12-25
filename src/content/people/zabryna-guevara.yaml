@@ -3,17 +3,38 @@ born: '1972-01-12'
 born_place: "United States"
 roles:
 - actor
-bio: >-
-  Zabryna Guevara played Yoli, the housekeeper whose detention by immigration agents sets the story in motion, in
-  "Point of Origin" (2019), a first-season episode of Jordan Peele's revival. She played Captain Sarah Essen on
-  Gotham and has appeared in Burn Notice and the film Sweet Thing.
 relevance: core
 ids:
   wikidata: Q18390633
   imdb: nm1478285
+bio: >-
+  Zabryna Guevara was Anna Fuentes, the housekeeper whose arrest sets the story in motion, in "Point of
+  Origin" (2019). She has been on screen since 1997, when she was in an episode of Law & Order and in the
+  film The Hotel Manor Inn. She was in the medical series 3 lbs (2006), and on the stage in New York in
+  Water by the Spoonful (2013). She is best known as Captain Sarah Essen in the first years of Gotham (2014
+  to 2015). She has since been Dr. Abby Fraiser in Emergence (2019 to 2020), and Sheila Rivera in Daredevil:
+  Born Again, which began in 2025. She was also in X-Men: Days of Future Past (2014).
+timeline:
+- date: "1972-01-12"
+  text: "Born"
+- date: "1997"
+  text: "Law & Order, and The Hotel Manor Inn"
+- date: "2006"
+  text: "3 lbs"
+- date: "2013"
+  text: "Water by the Spoonful, on the stage"
+- date: "2014"
+  text: "Gotham, as Sarah Essen"
+- date: "2019"
+  text: "Emergence, as Dr. Abby Fraiser"
+- date: "2019-05-16"
+  text: "The Twilight Zone, \"Point of Origin,\" as Anna Fuentes"
+- date: "2025"
+  text: "Daredevil: Born Again, as Sheila Rivera"
 sources:
 - title: Zabryna Guevara - Wikipedia
   url: https://en.wikipedia.org/wiki/Zabryna_Guevara
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: Zabryna Guevara"
@@ -21,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

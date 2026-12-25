@@ -2,17 +2,41 @@ name: Toby Haynes
 born: '1977-10'
 roles:
 - director
-bio: >-
-  Toby Haynes directed "USS Callister" (2017), the Emmy-winning Black Mirror episode about a petty programmer who
-  rules digital copies of his coworkers like a god, often compared to "It's a Good Life." The British director has
-  worked on Doctor Who, Sherlock, Jonathan Strange & Mr Norrell and Andor.
 relevance: tangential
 ids:
   wikidata: Q5321636
   imdb: nm1595284
+bio: >-
+  Toby Haynes directed "USS Callister" (2017), the episode of Black Mirror in which a programmer keeps
+  copies of the people he works with inside a game, and rules them like a god. It has often been compared
+  with "It's a Good Life." He returned to the story in 2025 with "USS Callister: Into Infinity." A graduate
+  of the National Film and Television School in Britain, he directed for Hollyoaks and Being Human before he
+  was given five episodes of Doctor Who. Two of them won him a Hugo Award. He has since directed "The
+  Reichenbach Fall" for Sherlock (2012), Jonathan Strange & Mr Norrell (2015), Utopia (2020), the film
+  Brexit: The Uncivil War (2019), and part of the Star Wars series Andor (2022).
+timeline:
+- date: "1977-10"
+  text: "Born"
+- date: "2009"
+  text: "Being Human"
+- date: "2010"
+  text: "Doctor Who, \"The Pandorica Opens\""
+- date: "2012"
+  text: "Sherlock, \"The Reichenbach Fall\""
+- date: "2015"
+  text: "Jonathan Strange & Mr Norrell"
+- date: "2017"
+  text: "Black Mirror, \"USS Callister\""
+- date: "2019"
+  text: "Brexit: The Uncivil War"
+- date: "2022"
+  text: "Andor"
+- date: "2025"
+  text: "Black Mirror, \"USS Callister: Into Infinity\""
 sources:
 - title: Toby Haynes - Wikipedia
   url: https://en.wikipedia.org/wiki/Toby_Haynes
+  note: "Career, dates and places. Read 2026-12-25."
 - title: USS Callister - Wikipedia
   url: https://en.wikipedia.org/wiki/USS_Callister
 - title: "Wikidata: Toby Haynes"
@@ -20,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

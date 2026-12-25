@@ -1,20 +1,47 @@
 name: Ron Soble
 roles:
 - actor
+died_place: "Los Angeles, California"
 born: '1928-03-28'
 died: '2002-05-02'
 born_place: "Chicago, Illinois"
-bio: >-
-  Ron Soble guest-starred in "The Vespers," the second episode of Rod Serling's western The Loner (1965). A gaunt
-  character actor often cast in westerns, he played Dirty Jim on The Monroes and Wyatt Earp in the Star Trek episode
-  "Spectre of the Gun."
 relevance: related
 ids:
   wikidata: Q62029804
   imdb: nm0811824
+bio: >-
+  Ron Soble was in "The Vespers" (1965), the second episode of Rod Serling's western The Loner. Born in
+  Chicago, Illinois, he acted in films and television for about 45 years, and Westerns were his home. He was
+  Dirty Jim in The Monroes (1966 to 1967), Captain Finch in True Grit (1969) and Charley Bowdre in Chisum
+  (1970). Science fiction gave him one more Western part. He was Wyatt Earp in "Spectre of the Gun," an
+  episode of Star Trek (1968). He was also the gangster John Scalisi in Al Capone (1959), and was in The
+  Cincinnati Kid (1965) and Papillon (1973). His last film was Deuce Bigalow: Male Gigolo (1999), as a
+  judge.
+timeline:
+- date: "1928-03-28"
+  text: "Born in Chicago, Illinois"
+- date: "1959"
+  text: "Al Capone, as John Scalisi"
+- date: "1965"
+  text: "The Cincinnati Kid"
+- date: "1965-09-25"
+  text: "The Loner, \"The Vespers\""
+- date: "1966"
+  text: "The Monroes, as Dirty Jim"
+- date: "1968"
+  text: "Star Trek, \"Spectre of the Gun,\" as Wyatt Earp"
+- date: "1969"
+  text: "True Grit"
+- date: "1970"
+  text: "Chisum"
+- date: "1973"
+  text: "Papillon"
+- date: "2002-05-02"
+  text: "Dies in Los Angeles, California, aged 74"
 sources:
 - title: Ron Soble - Wikipedia
   url: https://en.wikipedia.org/wiki/Ron_Soble
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Ron Soble"
@@ -22,7 +49,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects died from 2002-05-03 to 2002-05-02: Wikidata and the Wikipedia article (revision 1381703285) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-loner
 categories:
