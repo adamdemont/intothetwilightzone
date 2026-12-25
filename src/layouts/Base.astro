@@ -34,7 +34,9 @@ const ogImage = imagesFor(ogKey)[0];
 // the default. OLD_THEMES carries a choice saved under an earlier theme's name over to its era.
 const THEMES: [string, string][] = [['1959', '1959 series'], ['1983', '1983 movie'], ['1985', '1985 series'], ['2002', '2002 series'], ['2019', '2019 series']];
 const OLD_THEMES: Record<string, string> = { original: '1959', neon: '1985', steel: '2002', crimson: '2019' };
-import { UTILITY_LINKS, FOOTER_COLUMNS, FOOTER_LINKS, BRAND_TAGLINE } from '../lib/site-links';
+import { UTILITY_LINKS, FOOTER_LINKS, BRAND_TAGLINE } from '../lib/site-links';
+import { footerColumns } from '../lib/blog';
+const footer = await footerColumns();
 import AccountSlot from '../components/AccountSlot.astro';
 import Icon from '../components/Icon.astro';
 import BrandDoor from '../components/BrandDoor.astro';
@@ -282,7 +284,7 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
             <p><a href={correctionUrl(canonical.href, path)} rel="noopener">Suggest a correction to this page</a></p>
             <p><button type="button" class="sense" data-motion>Motion <span class="is-on">on</span><span class="is-off">off</span></button></p>
           </div>
-          {FOOTER_COLUMNS.map((col) => (
+          {footer.map((col) => (
             <nav aria-label={col.title}>
               <h2>{col.title}</h2>
               <ul>

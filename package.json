@@ -9,6 +9,7 @@
     "import": "python3 scripts/import_spreadsheets.py",
     "build": "astro build && pagefind --site dist --max-fragments 500",
     "preview": "astro preview",
+    "new": "node scripts/new.mjs",
     "check": "astro check",
     "build:preview": "REVIEW_MODE=preview astro build && pagefind --site dist --max-fragments 500",
     "review:export": "python3 scripts/review.py export",

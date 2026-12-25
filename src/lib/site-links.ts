@@ -24,6 +24,9 @@ export const FOOTER_COLUMNS: { title: string; links: [string, string][] }[] = [
   { title: 'This site', links: [['About', '/about/'], ['How we source', '/policy/'], ['Corrections', '/corrections/'], ['Community', '/community/'], ['Support hosting', '/support/'], ['My Zone', '/my-zone/']] },
 ];
 
+/** The site's own blog (src/content/blog). It joins the "This site" column once a post is published, never before. */
+export const BLOG_LINK: [string, string] = ['Blog', '/blog/'];
+
 /** Extra footer links (terms, privacy, image credits). The accounts work adds its pages here. */
 export const FOOTER_LINKS: [string, string][] = [
   ['Terms of use', '/terms/'],

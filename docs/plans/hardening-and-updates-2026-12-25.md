@@ -16,6 +16,8 @@ Cost of all four: $0. None writes to the live database.
 
 ## Decided here (Adam reviews later)
 
+- The blog's link sits in the footer beside About, not in the seven-group menu, which is Adam's. It appears with the first post.
+- `/blog/` used to redirect home, as the old WordPress address did; that redirect is gone.
 - No online editor: it would need a key that can write to the repository, kept in a browser. Drafts come through the project thread.
 - Workflow steps stay on version tags, not fingerprints, because those repositories can't be read from here. Dependabot can pin them later.
 - Income stays off the site. CBS owns the rights to the name ([the foundation's own answer](https://rodserling.com/faqs)), and a domain panel asks that a
@@ -24,6 +26,7 @@ Cost of all four: $0. None writes to the live database.
 
 ## Waiting on Adam
 
+- Approve or change the first blog post, a draft in his name: `src/content/blog/why-this-site-exists.md`.
 - Settings in Cloudflare and GitHub, sent to him with exact clicks once step 1 is live.
 
 ## Found, for later

@@ -25,7 +25,6 @@ const redirects = {
   '/television/1985-series': '/series/1985/',
   '/television/2002-series': '/series/2002/',
   '/television/2019-series': '/series/2019/',
-  '/blog': '/',
   '/contact': '/about/#contact',
   // 2026-12-10 reorganization (docs/plans/reorganize-2026-12-10.md); public/_redirects sends the same with a status.
   '/paths': '/start/#paths',

@@ -5,7 +5,9 @@
 import Base from '../layouts/Base.astro';
 import { navModel } from '../lib/nav';
 import { groupTables } from '../lib/group-table';
-import { FOOTER_COLUMNS, FOOTER_LINKS } from '../lib/site-links';
+import { FOOTER_LINKS } from '../lib/site-links';
+import { footerColumns } from '../lib/blog';
+const footer = await footerColumns();
 const verbs = await navModel();
 const tables = await groupTables();
 const fmt = (n: number) => n.toLocaleString('en-US');
@@ -32,7 +34,7 @@ const BLURB: Record<string, string> = {
         )}
       </section>
     ))}
-    {FOOTER_COLUMNS.map((col) => (
+    {footer.map((col) => (
       <section>
         <h2>{col.title}</h2>
         <p class="small muted">{BLURB[col.title]}</p>

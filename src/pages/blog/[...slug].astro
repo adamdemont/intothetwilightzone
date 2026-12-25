@@ -1,0 +1,66 @@
+---
+// The blog: /blog/ lists the posts, /blog/<slug>/ is one post. Neither exists until there is a post to show.
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { blogPosts } from '../../lib/blog';
+import { formatDate, resolveRef } from '../../lib/data';
+
+export async function getStaticPaths() {
+  const posts = await blogPosts();
+  if (!posts.length) return [];
+  return [{ params: { slug: undefined }, props: { post: null } }, ...posts.map((post) => ({ params: { slug: post.id }, props: { post } }))];
+}
+const { post } = Astro.props;
+const posts = await blogPosts();
+const Content = post && (await render(post)).Content;
+const about = post ? (await Promise.all(post.data.about.map(resolveRef))).filter((x) => !!x) : [];
+const d = post?.data;
+const jsonld = d && {
+  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, datePublished: d.date, dateModified: d.updated ?? d.date,
+  author: { '@type': 'Person', name: d.author }, description: d.summary, url: new URL(Astro.url.pathname, Astro.site).href,
+};
+---
+{post && d && Content ? (
+  <Base title={`${d.title} · Blog`} description={d.summary} jsonld={jsonld} noindex={d.draft}>
+    <article>
+      <p class="breadcrumb"><a href="/blog/">Blog</a> / {d.title}</p>
+      <h1>{d.title}</h1>
+      <p class="muted">{d.author} · {formatDate(d.date)}{d.updated && ` · Updated ${formatDate(d.updated)}`}{d.draft && ' · Draft, not published'}</p>
+      <div class="prose"><Content /></div>
+      {about.length > 0 && (
+        <section>
+          <h2>In this post</h2>
+          <ul>{about.map((a) => <li><a href={a.url}>{a.title}</a></li>)}</ul>
+        </section>
+      )}
+      {d.sources.length > 0 && (
+        <section>
+          <h2>Sources</h2>
+          <ul>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.publisher && `, ${s.publisher}`}</li>)}</ul>
+        </section>
+      )}
+    </article>
+  </Base>
+) : (
+  <Base title="Blog" description="Posts from the maker of IntoTheTwilightZone.com: what's new, what we found, and the stories behind the records.">
+    <h1>Blog</h1>
+    <p class="lead">What's new here, what we found, and the stories behind the records.</p>
+    <ul class="plain posts">
+      {posts.map((p) => (
+        <li>
+          <h2><a href={`/blog/${p.id}/`}>{p.data.title}</a></h2>
+          <p class="small muted">{formatDate(p.data.date)}{p.data.draft && ' · Draft, not published'}</p>
+          <p>{p.data.summary}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="small"><a href="/blog/feed.xml">Follow the blog in a feed reader</a></p>
+  </Base>
+)}
+<style>
+  .posts > li { padding: var(--space-3) 0; border-bottom: 1px solid var(--line); max-width: var(--layout-measure); }
+  .posts h2 { margin: 0; }
+  .posts p { margin: var(--space-1) 0 0; }
+  .prose :global(blockquote) { margin: var(--space-3) 0; padding-left: var(--space-3); border-left: 2px solid var(--accent); }
+  .prose :global(:is(ul, ol, blockquote)) { max-width: var(--layout-measure); }
+</style>
