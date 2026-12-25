@@ -11,5 +11,5 @@ module.exports = [
   '/media/', '/media/reviews/', '/podcasts/episodes/', '/search/', '/timeline/', '/timeline/1960s/', '/rod-serling/', '/night-gallery/', '/categories/', '/about/', '/policy/', '/corrections/', '/my-zone/', '/map/', '/finder/', '/themes/', '/themes/the-uncanny/', '/404.html',
   '/account/', '/community/', '/community/guidelines/', '/community/uploads/', '/contribute/suggest/', '/contribute/share/', '/moderation/', '/privacy/', '/support/', '/terms/', '/copyright/', '/credits/images/', '/credits/images/r/',
   // The blog exists once it has a post to show (a preview shows drafts).
-  ...(fs.existsSync(path.join(__dirname, '../dist/blog')) ? ['/blog/', '/blog/why-this-site-exists/', '/blog/time-enough-at-last-review/'].filter((p) => fs.existsSync(path.join(__dirname, '../dist', p))) : []),
+  ...(fs.existsSync(path.join(__dirname, '../dist/blog')) ? ['/blog/', ...fs.readdirSync(path.join(__dirname, '../dist/blog'), { withFileTypes: true }).filter((d) => d.isDirectory()).slice(0, 2).map((d) => `/blog/${d.name}/`)].filter((p) => fs.existsSync(path.join(__dirname, '../dist', p))) : []),
 ];

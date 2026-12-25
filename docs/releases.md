@@ -10,7 +10,7 @@ known not to work yet.
 - An episode or film with a published review links to it.
 
 Known not to work yet:
-- No review is published; the template and the first sample wait for Adam.
+- No review is published. Adam approved the template and will write the reviews himself later, so the sample drafts were removed.
 
 ## 2026-12-25 — Room for a blog, and quicker updates
 
@@ -19,7 +19,7 @@ Known not to work yet:
 - Behind the scenes: one command adds a page with its reason and source, and changes to words alone go live sooner.
 
 Known not to work yet:
-- No post is published; the first is a draft for Adam to approve.
+- No post is published, and no drafts are kept.
 
 ## 2026-12-25 — Safer sign-in
 
