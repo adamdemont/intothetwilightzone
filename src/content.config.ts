@@ -675,6 +675,8 @@ const blog = defineCollection({
     author: z.string(),
     summary: z.string().max(300),
     about: z.array(ref).default([]), // the records it is about, linked under the post
+    // A review (docs/REVIEW_TEMPLATE.md): the record reviewed, the verdict, one line saying why, and who it suits.
+    review: z.object({ of: ref, verdict: z.enum(['essential', 'recommended', 'completists']), line: z.string().max(200), for: z.string().max(120) }).strict().optional(),
     sources: z.array(source).default([]),
     draft: z.boolean().default(true),
   }).strict(),

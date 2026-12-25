@@ -3,6 +3,9 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { blogPosts } from '../../lib/blog';
+import ReviewHead from '../../components/ReviewHead.astro';
+import ReviewShelf from '../../components/ReviewShelf.astro';
+import { reviewExtras, VERDICTS } from '../../lib/reviews';
 import { formatDate, resolveRef } from '../../lib/data';
 
 export async function getStaticPaths() {
@@ -15,9 +18,13 @@ const posts = await blogPosts();
 const Content = post && (await render(post)).Content;
 const about = post ? (await Promise.all(post.data.about.map(resolveRef))).filter((x) => !!x) : [];
 const d = post?.data;
+const review = d?.review;
+const extras = review ? await reviewExtras(review.of) : undefined;
+const schemaOf = !extras ? undefined : extras.series ? 'TVEpisode' : review!.of.startsWith('films/') && extras.subject.kind.includes('ilm') ? 'Movie' : 'CreativeWork';
 const jsonld = d && {
-  '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, datePublished: d.date, dateModified: d.updated ?? d.date,
+  '@context': 'https://schema.org', '@type': extras ? 'Review' : 'BlogPosting', headline: d.title, datePublished: d.date, dateModified: d.updated ?? d.date,
   author: { '@type': 'Person', name: d.author }, description: d.summary, url: new URL(Astro.url.pathname, Astro.site).href,
+  ...(extras && { itemReviewed: { '@type': schemaOf, name: extras.subject.title, url: new URL(extras.subject.url, Astro.site).href }, reviewBody: review!.line }),
 };
 ---
 {post && d && Content ? (
@@ -26,10 +33,12 @@ const jsonld = d && {
       <p class="breadcrumb"><a href="/blog/">Blog</a> / {d.title}</p>
       <h1>{d.title}</h1>
       <p class="muted">{d.author} · {formatDate(d.date)}{d.updated && ` · Updated ${formatDate(d.updated)}`}{d.draft && ' · Draft, not published'}</p>
+      {review && extras && <ReviewHead review={review} extras={extras} />}
       <div class="prose"><Content /></div>
+      {review && extras && <ReviewShelf review={review} extras={extras} />}
       {about.length > 0 && (
         <section>
-          <h2>In this post</h2>
+          <h2>{review ? 'More on this site' : 'In this post'}</h2>
           <ul>{about.map((a) => <li><a href={a.url}>{a.title}</a></li>)}</ul>
         </section>
       )}
@@ -49,7 +58,7 @@ const jsonld = d && {
       {posts.map((p) => (
         <li>
           <h2><a href={`/blog/${p.id}/`}>{p.data.title}</a></h2>
-          <p class="small muted">{formatDate(p.data.date)}{p.data.draft && ' · Draft, not published'}</p>
+          <p class="small muted">{p.data.review && `Review: ${VERDICTS[p.data.review.verdict]} · `}{formatDate(p.data.date)}{p.data.draft && ' · Draft, not published'}</p>
           <p>{p.data.summary}</p>
         </li>
       ))}
@@ -63,4 +72,6 @@ const jsonld = d && {
   .posts p { margin: var(--space-1) 0 0; }
   .prose :global(blockquote) { margin: var(--space-3) 0; padding-left: var(--space-3); border-left: 2px solid var(--accent); }
   .prose :global(:is(ul, ol, blockquote)) { max-width: var(--layout-measure); }
+  .prose :global(.spoiler-line) { display: flex; align-items: center; gap: var(--space-3); max-width: var(--layout-measure); margin: var(--space-6) 0; color: var(--accent); font-family: var(--font-ui); font-weight: 600; }
+  .prose :global(.spoiler-line)::before, .prose :global(.spoiler-line)::after { content: ''; flex: 1; border-top: 1px solid var(--line); }
 </style>

@@ -1,0 +1,28 @@
+---
+// The lists under a review, made from the records: everything that echoes the work, what was made of it, and where to
+// watch it.
+import WhereToWatch from './WhereToWatch.astro';
+import { watchFor } from '../lib/watch';
+import type { reviewExtras } from '../lib/reviews';
+interface Props { review: { of: string }; extras: Awaited<ReturnType<typeof reviewExtras>> }
+const { extras: x } = Astro.props;
+const count = (l: typeof x.echoes) => l.reduce((n, [, g]) => n + g.length, 0);
+const lists = [
+  ['echoes', 'Every echo we know of', 'Films, shows, songs, books, games and more that adapt, spoof, honor or mention it.', x.echoes],
+  ['shelf', 'Everything made of it', 'Toys, art and other pieces based on it. We sell nothing and earn nothing from these.', x.shelf],
+] as const;
+const visit = [...x.radio, ...x.places];
+---
+{lists.map(([id, h, intro, groups]) => groups.length > 0 && (
+  <section id={id}>
+    <h2>{h} <span class="muted small">({count(groups)})</span></h2>
+    <p class="small muted">{intro}</p>
+    <dl class="facts">
+      {groups.map(([m, list]) => (
+        <><dt>{m}</dt><dd><ul class="plain">{list.map((e) => <li><a href={e.url}>{e.title}</a> {id === 'echoes' && <span class="small muted">{e.how.toLowerCase()}{e.fan && ', noted by fans'}</span>}</li>)}</ul></dd></>
+      ))}
+    </dl>
+  </section>
+))}
+{visit.length > 0 && <section><h2>Hear it, visit it</h2><ul>{visit.map((v) => <li><a href={v.url}>{v.title}</a></li>)}</ul></section>}
+{x.series && <WhereToWatch as="section" info={watchFor({ series: x.series })} />}

@@ -6,6 +6,7 @@ import InCategories from '../../components/InCategories.astro';
 import Media from '../../components/Media.astro';
 import Related from '../../components/Related.astro';
 import Sources from '../../components/Sources.astro';
+import ReviewLink from '../../components/ReviewLink.astro';
 import StoryOpening from '../../components/zone/StoryOpening.astro';
 import EpisodeActions from '../../components/fan/EpisodeActions.astro';
 import EpisodeExtras from '../../components/fan/EpisodeExtras.astro';
@@ -111,7 +112,7 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
   <StoryOpening id={e.id} title={d.title} />
 
   {/* Round 7: the story comes before the credits. */}
-  <section class="ep-story"><h2>The story</h2>{d.synopsis ? <p class="lead">{d.synopsis}</p> : <p class="notice">A synopsis for this episode has not been written yet.</p>}</section>
+  <section class="ep-story"><h2>The story</h2>{d.synopsis ? <p class="lead">{d.synopsis}</p> : <p class="notice">A synopsis for this episode has not been written yet.</p>}<ReviewLink of={e.id} /></section>
 
   {/* The checklist follows the story, so the page opens with what the episode is about (Adam, 2026-12-25). */}
   <EpisodeActions id={e.id} />

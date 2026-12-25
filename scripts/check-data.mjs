@@ -18,6 +18,8 @@
 // 10. A credited name has one spelling ("H.M. Wynant" and "H. M. Wynant" would make two people pages).
 // 11. Our own prose uses American spelling (quoted words, capitalized names and source titles keep theirs),
 //     and dates put the month first (October 2, 1959).
+// 12. A published review follows docs/REVIEW_TEMPLATE.md: its sections in order, its length, a short plot, a spoiler
+//     line, sources, and no note to Adam left in it. A draft gets the same as a warning.
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -69,6 +71,27 @@ for (const [key, d] of records) {
   if (dayFirst) findings.push(`${key}: "${dayFirst[0]}" should be written month first, like October 2, 1959`);
   if (split) findings.push(`${key}: word split after its hyphen: "${split[0]}"`);
   if (col === 'episodes') for (const n of Object.keys(d.cast_roles ?? {})) if (!d.cast?.includes(n)) findings.push(`${key}: cast_roles names ${n}, who is not in the cast`);
+}
+
+const SECTIONS = ['The setup', 'What works', 'What doesn’t', 'The ending', 'From page to screen', 'Then and now', 'My take', 'What it left behind', 'On the shelf', 'Watch next', 'Your turn'];
+const OPTIONAL = new Set(['From page to screen', 'Then and now', 'On the shelf']);
+const words = (t) => t.replace(/<[^>]*>/g, '').replace(/\]\([^)]*\)/g, ']').split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+for (const name of fs.readdirSync(path.join(content, 'blog')).filter((n) => n.endsWith('.md'))) {
+  const [, head, body] = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/.exec(fs.readFileSync(path.join(content, 'blog', name), 'utf8')) ?? [];
+  const post = YAML.parse(head ?? '') ?? {};
+  if (!post.review) continue;
+  const say = (m) => (post.draft === false ? findings : warnings).push(`blog/${name}: ${m}`);
+  const parts = new Map(body.split(/^## /m).slice(1).map((s) => [s.split('\n')[0].trim().replace(/'/g, '’'), s.slice(s.indexOf('\n'))]));
+  const have = [...parts.keys()];
+  for (const s of SECTIONS) if (!parts.has(s) && !OPTIONAL.has(s)) say(`the section "${s}" is missing`);
+  if (have.some((s) => !SECTIONS.includes(s))) say(`"${have.find((s) => !SECTIONS.includes(s))}" is not a section of the template`);
+  if (have.filter((s) => SECTIONS.includes(s)).some((s, i, l) => i && SECTIONS.indexOf(s) < SECTIONS.indexOf(l[i - 1]))) say('the sections are out of order');
+  const n = words(body), plot = words(parts.get('The setup') ?? '');
+  if (n < 700 || n > 1600) say(`${n} words; a review is 700 to 1,600`);
+  if (plot > 180) say(`the setup is ${plot} words; keep the plot under 180 (a long retelling is not fair use)`);
+  if (!/class="spoiler-line"/.test((parts.get('What doesn’t') ?? ''))) say('no spoiler line before "The ending"');
+  if (/<p class="notice">Adam:/.test(body)) say('a note to Adam is still in the text');
+  if ((post.sources ?? []).length < 2) say('a review needs at least two sources');
 }
 
 const seen = new Map();

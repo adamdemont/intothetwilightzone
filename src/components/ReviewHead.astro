@@ -1,0 +1,29 @@
+---
+// The top of a review: the picture, the verdict and the facts, with nothing that gives the story away.
+import RecordFigure from './RecordFigure.astro';
+import { imagesFor } from '../lib/images';
+import { VERDICTS, type reviewExtras } from '../lib/reviews';
+interface Props { review: { of: string; verdict: keyof typeof VERDICTS; line: string; for: string }; extras: Awaited<ReturnType<typeof reviewExtras>> }
+const { review, extras } = Astro.props;
+const [img] = imagesFor(review.of.startsWith('films/') ? review.of : `episodes/${review.of}`);
+---
+<div class:list={['review-head', { pictured: img }]}>
+  {img && <RecordFigure img={img} eager />}
+  <div>
+    <p class="verdict"><strong>{VERDICTS[review.verdict]}</strong></p>
+    <p class="lead">{review.line}</p>
+    <dl class="facts">
+      <dt>Best for</dt><dd>{review.for}</dd>
+      {extras.facts.map((f) => <><dt>{f.k}</dt><dd>{f.v}{f.people?.map((p, i) => <>{i > 0 && ', '}<a href={p.url}>{p.name}</a></>)}</dd></>)}
+    </dl>
+    <p><a href={extras.subject.url}>Full record of {extras.series ? 'the episode' : 'it'}</a></p>
+  </div>
+</div>
+<style>
+  .review-head { margin: var(--space-5) 0; display: grid; gap: var(--space-5); }
+  /* On a phone the verdict comes before the picture. */
+  @media (max-width: 799px) { .review-head > div { order: -1; } }
+  .verdict { margin: 0; color: var(--accent); font-size: var(--step-2); }
+  .review-head .lead { margin-top: var(--space-1); }
+  @media (min-width: 800px) { .pictured { grid-template-columns: 260px minmax(0, 1fr); align-items: start; } }
+</style>

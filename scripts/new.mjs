@@ -3,6 +3,7 @@
 //
 //   npm run new -- records.yaml              one or more records, separated by ---
 //   npm run new -- blog "The title" [author]
+//   npm run new -- review 1959/walking-distance     a draft review with every section (docs/REVIEW_TEMPLATE.md)
 //
 // Each record in the file has the collection's own fields (src/content.config.ts) plus three that are taken out again:
 //   collection: books          where it goes
@@ -27,6 +28,19 @@ if (what === 'blog') {
   if (fs.existsSync(file)) stop(`${path.relative(root, file)} already exists`);
   fs.writeFileSync(file, `---\n${YAML.stringify({ title, date: today, author, summary: 'One or two sentences.', about: [], draft: true }, { version: '1.1' })}---\n\n`);
   console.log(`✓ ${path.relative(root, file)} (a draft: set draft: false to publish)`);
+  process.exit(0);
+}
+
+if (what === 'review') {
+  const file = title?.startsWith('films/') ? `src/content/${title}.yaml` : `src/content/episodes/${title}.yaml`;
+  if (!title || !fs.existsSync(path.join(root, file))) stop(`No record at ${file}. Name an episode (1959/walking-distance) or a film (films/the-mist)`);
+  const name = YAML.parse(fs.readFileSync(path.join(root, file), 'utf8')).title;
+  const out = path.join(root, 'src/content/blog', `${slugify(name)}-review.md`);
+  if (fs.existsSync(out)) stop(`${path.relative(root, out)} already exists`);
+  const plan = fs.readFileSync(path.join(root, 'docs/REVIEW_TEMPLATE.md'), 'utf8').split('<!-- template -->')[1].trim();
+  const head = { title: `“${name}”: the point in one line`, date: today, author, summary: 'One or two sentences for search results.', review: { of: title, verdict: 'recommended', line: 'The verdict in one or two sentences, with no spoilers.', for: 'Who will enjoy it.' }, about: [], sources: [], draft: true };
+  fs.writeFileSync(out, `---\n${YAML.stringify(head, { version: '1.1' })}---\n${plan}\n`);
+  console.log(`✓ ${path.relative(root, out)} (a draft: set draft: false to publish)`);
   process.exit(0);
 }
 
