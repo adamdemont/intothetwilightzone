@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { PRIVACY_EMAIL } from '../lib/site-email';
-const updated = 'December 10, 2026';
+const updated = 'December 25, 2026';
 ---
 <Base title="Privacy notice" description="What IntoTheTwilightZone.com collects, why, how long it keeps it, and how to download or delete your data.">
   <article class="legal">
@@ -32,12 +32,13 @@ const updated = 'December 10, 2026';
     <p>We don't store your IP address with your account. To stop abuse, rate limits use a one-way code made from your IP address that changes every day and is deleted within two days.</p>
 
     <h2>Cookies</h2>
-    <p>Signing in sets two cookies, and only these:</p>
+    <p>Signing in sets these cookies, and no others:</p>
     <ul>
       <li><code>__Host-tz_s</code>: keeps you signed in (30 days, renewed while you use the site). Scripts on the page can't read it. We store only a scrambled (hashed) copy of it.</li>
       <li><code>tz_hint</code>: holds only your username, so pages know to load your account. Deleted when you sign out.</li>
+      <li><code>__Host-tz_o</code>: only while you sign in with Google or Microsoft. It makes sure the sign-in ends in the same browser it began in, and it's deleted when you come back (after 10 minutes at most).</li>
     </ul>
-    <p>Both are strictly necessary for the account you asked for, so there is no cookie banner.</p>
+    <p>All are strictly necessary for the account you asked for, so there is no cookie banner.</p>
 
     <h2>The "I am human" check</h2>
     <p>Forms that create accounts or send content use Cloudflare Turnstile to stop automated spam. When it runs, Cloudflare processes information about your browser and device to tell people from bots, as described in the <a href="https://www.cloudflare.com/turnstile-privacy-policy/" rel="noopener">Turnstile privacy addendum</a>.</p>

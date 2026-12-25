@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Safer sign-in
+
+- Signing in with Google or Microsoft now only finishes in the browser that started it.
+- Anyone who finds a security problem can see where to report it, at /.well-known/security.txt.
+- The tools that build the site were updated; none has a known security flaw.
+
+Known not to work yet:
+- Nothing new.
+
 ## 2026-12-25 — Updates show at once
 
 - A returning visitor now gets every change straight away. Before, a browser could pair a new page with styles and scripts it had kept

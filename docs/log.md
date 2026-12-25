@@ -22,6 +22,7 @@ What visitors gained is in [releases.md](releases.md).
 | 2026-12-24 | The single Community page was built after all (pull request 234). | The experts chose it under that approval; Adam was told and it is easy to undo. |
 | 2026-12-25 | No TMDB data on the site; the token asked for on 2026-12-24 is dropped. | Its API terms (2023-10-20, pasted by Adam) forbid keeping data over 6 months, and our repository keeps its history for good; they count use on a "destination" website as commercial, and never mention donations. "Where to watch" is re-read by hand from the JustWatch page each show cites. |
 | 2026-12-25 | People, Characters, Places and Organizations each get a page per type, real and from the stories ([decision 0026](decisions/0026-types-under-discover.md)). | Adam asked for the hierarchy. |
+| 2026-12-25 | The site stays non-commercial; any income is earned elsewhere (Adam's choice on a decision card). | [Plan](plans/hardening-and-updates-2026-12-25.md). |
 
 ## Money
 

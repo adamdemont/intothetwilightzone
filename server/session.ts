@@ -6,6 +6,8 @@ import { USER_COLS, ms, ts } from './db';
 export const SESSION_COOKIE = '__Host-tz_s';
 /** Readable by page scripts: holds only the handle, so pages know to ask "who am I?" without calling the API for every visitor. */
 export const HINT_COOKIE = 'tz_hint';
+/** Ties a Google or Microsoft sign-in to the browser that started it: holds the flow's state until the callback. */
+const OIDC_COOKIE = '__Host-tz_o';
 const DAY = 86_400_000;
 const SESSION_DAYS = 30;
 
@@ -38,6 +40,16 @@ export interface Ctx {
 
 function cookie(name: string, value: string, maxAgeSec: number, httpOnly: boolean) {
   return `${name}=${encodeURIComponent(value)}; Path=/; Max-Age=${maxAgeSec}; Secure; SameSite=Lax${httpOnly ? '; HttpOnly' : ''}`;
+}
+
+export function setOidcState(ctx: Ctx, state: string, maxAgeSec: number) {
+  ctx.setCookies.push(cookie(OIDC_COOKIE, state, maxAgeSec, true));
+}
+/** True when this browser started the flow. The cookie is cleared either way: a flow is finished once. */
+export function takeOidcState(ctx: Ctx, state: string) {
+  const mine = getCookie(ctx.req, OIDC_COOKIE);
+  ctx.setCookies.push(cookie(OIDC_COOKIE, '', 0, true));
+  return !!mine && mine === state;
 }
 
 function deviceLabel(ua: string) {
