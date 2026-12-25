@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1944-01-10'
 born_place: "Memphis, Tennessee"
-bio: >-
-  William Sanderson appeared in "The Call" (1988), a third-season revival episode about a lonely man whose random
-  phone call reaches a woman who wants to be with him. He played the genetic designer J. F. Sebastian in Blade Runner
-  (1982), Larry of "Larry, Darryl and Darryl" on Newhart, and the hotel owner E. B. Farnum on Deadwood.
 relevance: core
 ids:
   wikidata: Q1372770
   imdb: nm0761836
+bio: >-
+  William Sanderson was Norman in "The Call" (1988), a lonely man who dials a wrong number and falls for the
+  voice that answers. J. Michael Straczynski wrote it. The A.V. Club, naming ten segments of the 1985 series
+  to see, called his performance "beautiful, touching." Born in Memphis, Tennessee, he served in the Army
+  and took degrees in business and in law at Memphis State University before he turned to acting. He was the
+  gentle toymaker J. F. Sebastian in Blade Runner (1982), and Larry, who introduced his brother Darryl and
+  his other brother Darryl, in 91 episodes of Newhart. He was the hotel keeper E. B. Farnum in Deadwood
+  (2004–06), and Sheriff Bud Dearborne in True Blood. He announced his retirement in 2020.
+timeline:
+- date: "1944-01-10"
+  text: "Born in Memphis, Tennessee"
+- date: "1971"
+  text: "Law degree, Memphis State University"
+- date: "1982"
+  text: "Blade Runner, as J. F. Sebastian, and Newhart, as Larry"
+- date: "1988-11-19"
+  text: "The Twilight Zone, \"The Call,\" as Norman"
+- date: "2004"
+  text: "Deadwood, as E. B. Farnum"
+- date: "2008"
+  text: "True Blood, as Sheriff Dearborne"
+- date: "2019"
+  text: "Autobiography, Yes, I'm That Guy"
 sources:
 - title: William Sanderson - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Sanderson
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: William Sanderson"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

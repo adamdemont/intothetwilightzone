@@ -3,16 +3,37 @@ roles:
 - actor
 born: '1953-12-24'
 born_place: "Washington, D.C., District of Columbia"
-bio: >-
-  Timothy Carhart appeared in "Upgrade" (2002), an episode of the UPN revival. He played Harlan, the would-be rapist
-  shot by Louise in Thelma & Louise, and Eddie Willows on CSI: Crime Scene Investigation.
 relevance: core
 ids:
   wikidata: Q941712
   imdb: nm0137114
+bio: >-
+  Timothy Carhart was Philip, the husband in "Upgrade" (2002), an episode of the 2002 series in which a
+  housewife's private wishes reshape her family one improvement at a time. Born Timothy Grunig in
+  Washington, D.C., he went to school in Evanston, Illinois, traveled abroad, and then studied theater. His
+  first television work was the miniseries The Awakening Land (1978). He was in Ghostbusters (1984) and
+  Witness (1985), had a Drama Desk nomination in 1988 for The Day Room, and was a regular on Island Son. In
+  Thelma & Louise (1991) he played Harlan, and the next year he was in the Broadway revival of A Streetcar
+  Named Desire. When he made "Upgrade" he was also appearing on CSI: Crime Scene Investigation and in 24.
+timeline:
+- date: "1953-12-24"
+  text: "Born in Washington, D.C."
+- date: "1978"
+  text: "The Awakening Land, his first television role"
+- date: "1984"
+  text: "Ghostbusters"
+- date: "1988"
+  text: "Drama Desk nomination for The Day Room"
+- date: "1991"
+  text: "Thelma & Louise"
+- date: "1992"
+  text: "A Streetcar Named Desire, on Broadway"
+- date: "2002-10-30"
+  text: "The Twilight Zone, \"Upgrade,\" as Philip"
 sources:
 - title: Timothy Carhart - Wikipedia
   url: https://en.wikipedia.org/wiki/Timothy_Carhart
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Timothy Carhart"
@@ -20,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

@@ -3,22 +3,43 @@ born: '1947-03-06'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Martin Kove appeared in "Opening Day," a 1985 revival segment about a murder plotted for the first day of duck
-  season. He is best known as the ruthless karate sensei John Kreese in The Karate Kid films and Cobra Kai, and
-  as Detective Victor Isbecki on Cagney & Lacey.
 relevance: core
 ids:
   wikidata: Q508795
   imdb: nm0184392
+bio: >-
+  Martin Kove was Joe in "Opening Day" (1985), a segment of the 1985 series about a man who plots to kill
+  his friend on a duck-hunting trip, then finds that the morning does not go as planned. John Milius
+  directed it. Born in Brooklyn, Kove was a regular in the police drama Cagney & Lacey (1982–88), as
+  Detective Victor Isbecki. He is best known as John Kreese, the merciless karate teacher of The Karate Kid
+  (1984) and its sequels, a part he took up again in Cobra Kai (2018–25). He has studied karate, kendo and
+  taekwondo himself. He was also in Rambo: First Blood Part II and Once Upon a Time in Hollywood, and has
+  been honored for his work in Westerns.
+timeline:
+- date: "1947-03-06"
+  text: "Born in Brooklyn, New York"
+- date: "1982"
+  text: "Cagney & Lacey, as Detective Isbecki"
+- date: "1984"
+  text: "The Karate Kid, as John Kreese"
+- date: "1985"
+  text: "Rambo: First Blood Part II"
+- date: "1985-11-29"
+  text: "The Twilight Zone, \"Opening Day,\" as Joe"
+- date: "2018"
+  text: "Cobra Kai begins"
+- date: "2019"
+  text: "Once Upon a Time in Hollywood"
 sources:
 - title: Martin Kove - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Kove
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Martin Kove"
   url: https://www.wikidata.org/wiki/Q508795
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1946-03-06 to 1947-03-06: Wikidata and the Wikipedia article (revision 1381812208) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

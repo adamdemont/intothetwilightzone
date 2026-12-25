@@ -3,17 +3,36 @@ born: '1946-12-16'
 born_place: "Richland, Washington"
 roles:
 - actor
-bio: >-
-  Terence Knox played Barton, the pilot who must decide the fate of a stowaway aboard his emergency ship, in "The
-  Cold Equations" (1989), the 1985 revival's adaptation of Tom Godwin's story. He played Dr. Peter White on St.
-  Elsewhere and Sergeant Zeke Anderson on Tour of Duty.
 relevance: core
 ids:
   wikidata: Q432454
   imdb: nm0461679
+bio: >-
+  Terence Knox was Thomas Barton in "The Cold Equations" (1989), the pilot of an emergency supply ship who
+  finds a stowaway aboard and does not have the fuel to carry both of them. Alan Brennert adapted it from
+  Tom Godwin's well-known story, and Martin Lavut directed. Knox made it during the run of his best-known
+  series, Tour of Duty (1987–90), in which he was Sergeant Zeke Anderson in 58 episodes. Born in Richland,
+  Washington, he took a degree in English at Washington State University and a master's in acting at
+  Portland State, and worked as a substitute teacher. His first film was Used Cars (1980). He was Dr. Peter
+  White on St. Elsewhere from 1982 to 1984, and the lead in Children of the Corn II. In later years he acted
+  on the stage in his home town.
+timeline:
+- date: "1946-12-16"
+  text: "Born in Richland, Washington"
+- date: "1980"
+  text: "Used Cars, his first film"
+- date: "1982"
+  text: "St. Elsewhere, as Dr. Peter White"
+- date: "1987"
+  text: "Tour of Duty, as Sergeant Zeke Anderson"
+- date: "1989-01-07"
+  text: "The Twilight Zone, \"The Cold Equations,\" as Thomas Barton"
+- date: "1992"
+  text: "Children of the Corn II: The Final Sacrifice"
 sources:
 - title: Terence Knox - Wikipedia
   url: https://en.wikipedia.org/wiki/Terence_Knox
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Terence Knox"
@@ -21,7 +40,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

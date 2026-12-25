@@ -1,19 +1,37 @@
 name: Vincent Ventresca
 roles:
 - actor
-born: '1966'
+born: "1966-04-29"
 born_place: "Indianapolis, Indiana"
-bio: >-
-  Vincent Ventresca guest-starred in "Shades of Guilt" (2002), an early episode of the UPN revival. He starred as
-  Darien Fawkes in the Sci Fi Channel series The Invisible Man (2000-2002) and has appeared in many other television
-  series.
 relevance: core
 ids:
   wikidata: Q2032366
   imdb: nm0893283
+bio: >-
+  Vincent Ventresca was Matt McGreevey in "Shades of Guilt" (2002), a white man who stands by while a Black
+  professor is attacked, and wakes to find that everyone now sees him as Black. Ira Steven Behr, who ran the
+  2002 series, wrote it. Ventresca had just finished The Invisible Man (2000–02), the series in which he was
+  Darien Fawkes for 46 episodes. Born in Indianapolis, he took a double degree in theater and psychology at
+  Indiana University. He was Fun Bobby in two episodes of Friends, and Professor Jack Reed in Boston Common
+  (1996–97). His films include Romy and Michele's High School Reunion (1997). Later work includes True
+  Jackson, VP, Criminal Minds and The Rookie.
+timeline:
+- date: "1966-04-29"
+  text: "Born in Indianapolis, Indiana"
+- date: "1994"
+  text: "Friends, as Fun Bobby"
+- date: "1996"
+  text: "Boston Common, as Jack Reed"
+- date: "1997"
+  text: "Romy and Michele's High School Reunion"
+- date: "2000"
+  text: "The Invisible Man, as Darien Fawkes"
+- date: "2002-09-25"
+  text: "The Twilight Zone, \"Shades of Guilt,\" as Matt McGreevey"
 sources:
 - title: Vincent Ventresca - Wikipedia
   url: https://en.wikipedia.org/wiki/Vincent_Ventresca
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Vincent Ventresca"
@@ -21,6 +39,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

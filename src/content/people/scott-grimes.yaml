@@ -4,16 +4,41 @@ roles:
 - singer
 born: '1971-07-09'
 born_place: "Lowell, Massachusetts"
-bio: >-
-  Scott Grimes appeared as a child actor in "Little Boy Lost" (1985), an early segment of the 1980s revival. He
-  went on to Critters, Band of Brothers, ER and The Orville, and voices Steve Smith on American Dad!
 relevance: core
 ids:
   wikidata: Q316231
   imdb: nm0342241
+bio: >-
+  Scott Grimes was 14 when he played Kenny, the boy who keeps turning up beside a photographer with a choice
+  to make, in "Little Boy Lost" (1985). Born in Lowell, Massachusetts, he had already been in the television
+  film It Came Upon the Midnight Clear with Mickey Rooney. The horror comedy Critters followed in 1986. As
+  an adult he was Will McCorkle in Party of Five, Donald Malarkey in Band of Brothers (2001) and Dr. Archie
+  Morris in ER (2003–09). He has been the voice of Steve Smith in American Dad! since 2005, and was the
+  pilot Gordon Malloy in The Orville (2017–22). He is a singer too: he released his first album in 1989, and
+  "Sunset Blvd" reached Billboard's Adult Contemporary chart in 2005.
+timeline:
+- date: "1971-07-09"
+  text: "Born in Lowell, Massachusetts"
+- date: "1984"
+  text: "It Came Upon the Midnight Clear, with Mickey Rooney"
+- date: "1985-10-18"
+  text: "The Twilight Zone, \"Little Boy Lost,\" as Kenny"
+- date: "1986"
+  text: "Critters"
+- date: "1989"
+  text: "First album, Scott Grimes"
+- date: "2001"
+  text: "Band of Brothers, as Donald Malarkey"
+- date: "2003"
+  text: "ER, as Dr. Archie Morris"
+- date: "2005"
+  text: "American Dad! voice of Steve Smith"
+- date: "2017"
+  text: "The Orville, as Gordon Malloy"
 sources:
 - title: Scott Grimes - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Grimes
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Scott Grimes"
@@ -21,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

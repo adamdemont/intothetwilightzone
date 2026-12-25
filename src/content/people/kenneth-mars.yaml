@@ -6,23 +6,45 @@ died_place: "Granada Hills, California"
 roles:
 - actor
 - voice actor
-bio: >-
-  Kenneth Mars appeared in "Tooth and Consequences" (1986), a 1985-revival comedy about a dentist who meets the
-  Tooth Fairy. He played the Nazi playwright Franz Liebkind in The Producers and Inspector Kemp in Young Frankenstein,
-  and voiced King Triton in The Little Mermaid.
 relevance: core
 ids:
   wikidata: Q1356690
   imdb: nm0550318
+bio: >-
+  Kenneth Mars was the Tooth Fairy in "Tooth and Consequences" (1986), an impish visitor who offers a
+  miserable dentist a way to change his life. It was one of the comedies of the 1985 series, directed by
+  Robert Downey Sr. Born in Chicago, Mars studied fine arts and acting at Northwestern University. In 1962
+  he made his television debut on Car 54, Where Are You? and appeared on Broadway in The Affair. Mel Brooks
+  gave him his two most famous parts, the playwright Franz Liebkind in The Producers (1967) and Inspector
+  Kemp in Young Frankenstein (1974). He was also in What's Up, Doc? and a regular on Fernwood 2 Night.
+  Children know his voice as King Triton in The Little Mermaid (1989). He was on Malcolm in the Middle from
+  2002 to 2004, and retired in 2008.
+timeline:
+- date: "1935-04-04"
+  text: "Born in Chicago, Illinois"
+- date: "1962"
+  text: "Car 54, Where Are You?, his television debut"
+- date: "1967"
+  text: "The Producers, as Franz Liebkind"
+- date: "1974"
+  text: "Young Frankenstein, as Inspector Kemp"
+- date: "1986-01-31"
+  text: "The Twilight Zone, \"Tooth and Consequences,\" as the Tooth Fairy"
+- date: "1989"
+  text: "The Little Mermaid, as the voice of King Triton"
+- date: "2011-02-12"
+  text: "Dies in Granada Hills, California"
 sources:
 - title: Kenneth Mars - Wikipedia
   url: https://en.wikipedia.org/wiki/Kenneth_Mars
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Kenneth Mars"
   url: https://www.wikidata.org/wiki/Q1356690
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1935-04-14 to 1935-04-04: Wikidata and the Wikipedia article (revision 1386239790) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

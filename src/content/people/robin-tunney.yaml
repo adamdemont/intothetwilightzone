@@ -3,22 +3,47 @@ born: '1972-06-19'
 born_place: "Chicago, Illinois"
 roles:
 - actor
-bio: >-
-  Robin Tunney appeared in "Developing," an episode of the 2002 UPN Twilight Zone. She is known for playing Sarah
-  in The Craft (1996), for End of Days and Vertical Limit, and for seven seasons as CBI agent Teresa Lisbon on The
-  Mentalist.
 relevance: core
 ids:
   wikidata: Q209094
   imdb: nm0000677
+bio: >-
+  Robin Tunney was Edie Durant in "Developing" (2003), an episode of the 2002 series about a grieving
+  photographer who finds her late fiancé in pictures that could not contain him. Born in Chicago, she went
+  to the Chicago Academy for the Arts. Her first film was Encino Man (1992), and Empire Records followed.
+  She led the teenage witches of The Craft (1996), and the next year won the Volpi Cup for best actress at
+  Venice for Niagara, Niagara. She was in End of Days. On television she was in Prison Break, and was the
+  agent Teresa Lisbon through seven seasons of The Mentalist (2008–15). She led the legal drama The Fix in
+  2019.
+timeline:
+- date: "1972-06-19"
+  text: "Born in Chicago, Illinois"
+- date: "1992"
+  text: "First film, Encino Man"
+- date: "1996"
+  text: "The Craft"
+- date: "1997"
+  text: "Volpi Cup at Venice for Niagara, Niagara"
+- date: "1999"
+  text: "End of Days"
+- date: "2003-04-30"
+  text: "The Twilight Zone (2002), \"Developing,\" as Edie Durant"
+- date: "2005"
+  text: "Prison Break"
+- date: "2008"
+  text: "The Mentalist, as Teresa Lisbon"
+- date: "2019"
+  text: "The Fix"
 sources:
 - title: Robin Tunney - Wikipedia
   url: https://en.wikipedia.org/wiki/Robin_Tunney
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Robin Tunney"
   url: https://www.wikidata.org/wiki/Q209094
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

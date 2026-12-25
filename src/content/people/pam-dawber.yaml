@@ -3,23 +3,45 @@ born: '1951-10-18'
 born_place: "Detroit, Michigan"
 roles:
 - actor
-bio: >-
-  Pam Dawber starred in "But Can She Type?" (1985), a 1985-revival segment about an overworked secretary who escapes
-  into a world where secretaries are treated like celebrities. She is best known as Mindy on Mork & Mindy and as
-  the star of My Sister Sam.
 relevance: core
 ids:
   wikidata: Q373216
   imdb: nm0001118
+bio: >-
+  Pam Dawber was Karen Billings in "But Can She Type?" (1985), a comic segment of the 1985 series in which a
+  photocopier carries an unappreciated secretary to a world where secretaries are celebrities. Born in
+  Detroit, she began as a fashion model with the Wilhelmina agency. She became a star at once as Mindy
+  McConnell, opposite Robin Williams, in Mork & Mindy (1978–82). In 1982 she was Mabel in The Pirates of
+  Penzance in New York. She led a second comedy, My Sister Sam (1986–88), and was in the film Stay Tuned
+  (1992). She acted with Williams again in The Crazy Ones in 2014, and had a recurring part in NCIS in 2021.
+timeline:
+- date: "1951-10-18"
+  text: "Born in Detroit, Michigan"
+- date: "1978"
+  text: "Mork & Mindy, as Mindy McConnell"
+- date: "1982"
+  text: "The Pirates of Penzance in New York"
+- date: "1985-12-20"
+  text: "The Twilight Zone, \"But Can She Type?\" as Karen Billings"
+- date: "1986"
+  text: "My Sister Sam"
+- date: "1992"
+  text: "Stay Tuned"
+- date: "2014"
+  text: "The Crazy Ones"
+- date: "2021"
+  text: "NCIS, as Marcie Warren"
 sources:
 - title: Pam Dawber - Wikipedia
   url: https://en.wikipedia.org/wiki/Pam_Dawber
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Pam Dawber"
   url: https://www.wikidata.org/wiki/Q373216
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1985-series
 categories:

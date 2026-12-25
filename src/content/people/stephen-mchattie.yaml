@@ -3,17 +3,41 @@ roles:
 - actor
 born: '1947-02-03'
 born_place: "Antigonish, Canada"
-bio: >-
-  Stephen McHattie appeared in "Rendezvous in a Dark Place" (1989), a third-season revival episode about a woman
-  who haunts funerals and falls for Death. The Canadian actor, known for his gaunt intensity, starred in Pontypool
-  (2008), played the original Nite Owl, Hollis Mason, in Watchmen, and appeared in A History of Violence.
 relevance: core
 ids:
   wikidata: Q1321265
   imdb: nm0565569
+bio: >-
+  Stephen McHattie was Death in "Rendezvous in a Dark Place" (1989), an episode of the 1985 series by J.
+  Michael Straczynski about an elderly woman who has long hoped to meet him. A review of the season singled
+  out his performance. Born in Antigonish, Nova Scotia, he moved to New York at 19 and studied at the
+  American Academy of Dramatic Arts. He made his Broadway debut in 1968, played James Dean in a television
+  film of 1976, and won an Obie for Mensch Meier in 1984. In Canada he won a Gemini for Life with Billy and
+  a Genie for The Rocket. His later films include A History of Violence, Watchmen and Pontypool. He was also
+  Senator Vreenak in Star Trek: Deep Space Nine.
+timeline:
+- date: "1947-02-03"
+  text: "Born in Antigonish, Nova Scotia"
+- date: "1968"
+  text: "Broadway debut, The American Dream"
+- date: "1976"
+  text: "James Dean, in the title part"
+- date: "1984"
+  text: "Obie Award for Mensch Meier"
+- date: "1989-03-11"
+  text: "The Twilight Zone, \"Rendezvous in a Dark Place,\" as Death"
+- date: "1995"
+  text: "Gemini Award for Life with Billy"
+- date: "2005"
+  text: "A History of Violence"
+- date: "2007"
+  text: "Genie Award for The Rocket"
+- date: "2009"
+  text: "Watchmen"
 sources:
 - title: Stephen McHattie - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_McHattie
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Stephen McHattie"
@@ -21,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

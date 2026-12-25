@@ -5,17 +5,38 @@ born: '1939-04-23'
 died: '2022-04-27'
 born_place: "Washington, D.C., District of Columbia"
 died_place: "Santa Monica, California"
-bio: >-
-  David Birney appeared in "Tooth and Consequences" (1986), a revival comedy about a miserable dentist and the Tooth
-  Fairy. He starred in the sitcom Bridget Loves Bernie (1972-73), as the title character of the short-lived Serpico
-  series, and as Dr. Ben Samuels on St. Elsewhere.
 relevance: core
 ids:
   wikidata: Q1173755
   imdb: nm0083709
+bio: >-
+  David Birney was Dr. Myron Mandel in "Tooth and Consequences" (1986), a miserable dentist, fed up with his
+  practice and his patients, who is visited by the Tooth Fairy. Born in Washington, D.C., he took a degree
+  in English at Dartmouth College and a master's in theater arts at UCLA. He won the Barter Theatre Award in
+  1965 and spent the next season with that company in Virginia. He became known in 1972 as half of the
+  couple in the comedy Bridget Loves Bernie, and was in the historical series The Adams Chronicles (1976).
+  He was Dr. Ben Samuels in the first season of St. Elsewhere, and in the miniseries Master of the Game
+  (1984). He worked on the stage as well, and he read audiobooks, winning an Audie Award for The Christmas
+  Tree.
+timeline:
+- date: "1939-04-23"
+  text: "Born in Washington, D.C."
+- date: "1965"
+  text: "Barter Theatre Award"
+- date: "1972"
+  text: "Bridget Loves Bernie"
+- date: "1976"
+  text: "The Adams Chronicles"
+- date: "1982"
+  text: "St. Elsewhere, as Dr. Ben Samuels"
+- date: "1986-01-31"
+  text: "The Twilight Zone, \"Tooth and Consequences,\" as Dr. Myron Mandel"
+- date: "2022-04-27"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: David Birney - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Birney
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: David Birney"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2022-04-29 to 2022-04-27: Wikidata and the Wikipedia article (revision 1387458301) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

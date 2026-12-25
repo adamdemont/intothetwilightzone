@@ -4,17 +4,36 @@ roles:
 - director
 born: '1950-02-13'
 born_place: "Steubenville, Ohio"
-bio: >-
-  Scott Paulin played Price, the shell-shocked Vietnam veteran whose memories take deadly physical form in a roadside
-  diner, in William Friedkin's "Nightcrawlers" (1985), from Robert R. McCammon's story. He played astronaut Deke
-  Slayton in The Right Stuff and later directed television.
 relevance: core
 ids:
   wikidata: Q1974435
   imdb: nm0667182
+bio: >-
+  Scott Paulin was Price in "Nightcrawlers" (1985), the jittery Vietnam veteran who walks into a roadside
+  diner on a stormy night and warns that something born of the war is following him. William Friedkin
+  directed it. Born in Steubenville, Ohio, Paulin took a degree in political science at Pomona College, and
+  later studied theater and music at Ohio State University. From 1977 to 1985 he was the voice of Jasper T.
+  Jowls, a character at the Chuck E. Cheese restaurants. He was noticed in the television film Vampire
+  (1979), and was in Cat People (1982). In The Right Stuff (1983) he played the astronaut Deke Slayton.
+  Later films include Teen Wolf, The Accused, Turner & Hooch and I Am Sam, and he was the Red Skull in
+  Captain America (1990).
+timeline:
+- date: "1950-02-13"
+  text: "Born in Steubenville, Ohio"
+- date: "1979"
+  text: "Vampire"
+- date: "1983"
+  text: "The Right Stuff, as Deke Slayton"
+- date: "1985-10-18"
+  text: "The Twilight Zone, \"Nightcrawlers,\" as Price"
+- date: "1988"
+  text: "The Accused"
+- date: "1990"
+  text: "Captain America, as the Red Skull"
 sources:
 - title: Scott Paulin - Wikipedia
   url: https://en.wikipedia.org/wiki/Scott_Paulin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Scott Paulin"
@@ -22,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

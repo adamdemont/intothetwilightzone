@@ -3,23 +3,46 @@ born: '1965-03-11'
 born_place: "Fort Worth, Texas"
 roles:
 - actor
-bio: >-
-  Wallace Langham appeared in two Twilight Zone revivals: "Time and Teresa Golowitz" (1987) in the 1985 series and
-  "Mr. Motivation" (2002) in the 2002 series. He is best known as lab tech David Hodges on CSI: Crime Scene Investigation
-  and for The Larry Sanders Show.
 relevance: core
 ids:
   wikidata: Q562069
   imdb: nm0005120
+bio: >-
+  Wallace Langham appeared in two of the revivals. In "Time and Teresa Golowitz" (1987) he was Nelson, in a
+  story about a composer sent back to one night of his teenage years. In "Mr. Motivation" (2002) he was the
+  lead, Charlie, a meek office worker who takes advice from a talking self-help doll. Born in Fort Worth,
+  Texas, he was first credited as Wally Ward, the name he used in Weird Science (1985). He was Phil on The
+  Larry Sanders Show from 1992 to 1998, and Josh Blair on Veronica's Closet from 1997 to 2000. His longest
+  part has been David Hodges, the laboratory technician of CSI: Crime Scene Investigation until 2015, and
+  again in CSI: Vegas. He was also in The Social Network.
+timeline:
+- date: "1965-03-11"
+  text: "Born in Fort Worth, Texas"
+- date: "1985"
+  text: "Weird Science, as Wally Ward"
+- date: "1987-07-10"
+  text: "The Twilight Zone, \"Time and Teresa Golowitz,\" as Nelson"
+- date: "1992"
+  text: "The Larry Sanders Show, as Phil"
+- date: "1997"
+  text: "Veronica's Closet, as Josh Blair"
+- date: "2002-11-20"
+  text: "The Twilight Zone, \"Mr. Motivation,\" as Charlie"
+- date: "2010"
+  text: "The Social Network"
+- date: "2021"
+  text: "CSI: Vegas, as David Hodges"
 sources:
 - title: Wallace Langham - Wikipedia
   url: https://en.wikipedia.org/wiki/Wallace_Langham
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Wallace Langham"
   url: https://www.wikidata.org/wiki/Q562069
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 - 2002-series

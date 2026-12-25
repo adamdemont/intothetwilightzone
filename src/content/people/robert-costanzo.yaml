@@ -4,23 +4,42 @@ born_place: "Brooklyn, New York"
 roles:
 - actor
 - voice actor
-bio: >-
-  Robert Costanzo appeared in "Healer," a 1985 revival segment in which a petty thief steals an ancient stone with
-  healing powers. A character actor in Saturday Night Fever, Die Hard 2 and City Slickers II, he is best known as
-  the voice of Detective Harvey Bullock in Batman: The Animated Series and its successors.
 relevance: core
 ids:
   wikidata: Q1889355
   imdb: nm0182456
+bio: >-
+  Robert Costanzo was Joseph Rubello in "Healer" (1985), about a small-time burglar who steals an ancient
+  stone with the power to heal. Born in Brooklyn, New York, he went to St. Francis Preparatory School and
+  St. Francis College. His first film was Dog Day Afternoon (1975), without credit, and Saturday Night Fever
+  followed in 1977. He was in three episodes of Barney Miller, then in Total Recall, Die Hard 2, Dick Tracy
+  and City Slickers in 1990 and 1991, and Joey's father on Friends in 1995. Many know only his voice. He was
+  Detective Harvey Bullock in Batman: The Animated Series from 1992, and again in the game Batman: Arkham
+  Origins, and Philoctetes in the Hercules series.
+timeline:
+- date: "1942-10-20"
+  text: "Born in Brooklyn, New York"
+- date: "1975"
+  text: "Dog Day Afternoon, his first film"
+- date: "1977"
+  text: "Saturday Night Fever"
+- date: "1985-10-11"
+  text: "The Twilight Zone, \"Healer,\" as Joseph Rubello"
+- date: "1990"
+  text: "Total Recall, Die Hard 2 and Dick Tracy"
+- date: "1992"
+  text: "Batman: The Animated Series, as the voice of Harvey Bullock"
 sources:
 - title: Robert Costanzo - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Costanzo
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Robert Costanzo"
   url: https://www.wikidata.org/wiki/Q1889355
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

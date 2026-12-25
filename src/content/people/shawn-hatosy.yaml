@@ -3,22 +3,47 @@ born: '1975-12-29'
 born_place: "Frederick, Maryland"
 roles:
 - actor
-bio: >-
-  Shawn Hatosy appeared in "The Pharaoh's Curse" (2003), an episode of the 2002 Twilight Zone revival. He is known
-  for The Faculty, Southland, Animal Kingdom and The Pitt.
 relevance: core
 ids:
   wikidata: Q723027
   imdb: nm0004999
+bio: >-
+  Shawn Hatosy was Mario Devlin in "The Pharaoh's Curse" (2003), an ambitious young illusionist who worms
+  his way into the lives of a veteran magician and his wife to learn the secret of their act. Bob Balaban
+  directed. Born in Frederick County, Maryland, Hatosy acted in school plays from the age of 10, and left
+  community college after one semester to try it as a career. His first film was Home for the Holidays
+  (1995). In & Out (1997) brought him notice, and Outside Providence (1999) was his first lead. The Cooler
+  came out in the year of his Twilight Zone. He was in the police drama Southland from 2009 to 2013, which
+  won a Peabody Award, and in Animal Kingdom from 2016 to 2022. He won an Emmy in 2025 as a guest actor in
+  The Pitt.
+timeline:
+- date: "1975-12-29"
+  text: "Born in Frederick County, Maryland"
+- date: "1995"
+  text: "Home for the Holidays, his first film"
+- date: "1997"
+  text: "In & Out"
+- date: "1999"
+  text: "Outside Providence"
+- date: "2003-04-23"
+  text: "The Twilight Zone, \"The Pharaoh's Curse,\" as Mario Devlin"
+- date: "2009"
+  text: "Southland"
+- date: "2016"
+  text: "Animal Kingdom"
+- date: "2025"
+  text: "Emmy for The Pitt"
 sources:
 - title: Shawn Hatosy - Wikipedia
   url: https://en.wikipedia.org/wiki/Shawn_Hatosy
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Shawn Hatosy"
   url: https://www.wikidata.org/wiki/Q723027
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

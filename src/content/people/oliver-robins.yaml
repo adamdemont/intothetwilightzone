@@ -2,19 +2,37 @@ name: Oliver Robins
 roles:
 - actor
 - director
-born: '1971'
+born: "1971-08-17"
 born_place: "United States"
-bio: >-
-  Oliver Robins played Toby, the monster-obsessed boy who discovers the new neighbor is a vampire, in "Monsters!"
-  (1986). He is best known as Robbie Freeling, the boy attacked by the clown doll and the tree, in Poltergeist (1982)
-  and Poltergeist II.
 relevance: core
 ids:
   wikidata: Q2020510
   imdb: nm0732319
+bio: >-
+  Oliver Robins was Toby Michaels in "Monsters!" (1986), a boy who lives for horror movies and begins to
+  suspect that the kindly old man next door is hiding a dark secret. Robert Crais wrote it and B. W. L.
+  Norton directed. Horror fans already knew Robins well. He was Robbie Freeling, the boy with the tree
+  outside his window, in Poltergeist (1982), and came back for Poltergeist II: The Other Side in the year of
+  his Twilight Zone. He was also in two television films of 1982, Million Dollar Infield and Don't Go to
+  Sleep, and in Airplane II: The Sequel. He gave up acting after 1986 and became a filmmaker. He wrote and
+  directed Dumped (2000), Roomies (2004) and Celebrity Crush (2019).
+timeline:
+- date: "1971-08-17"
+  text: "Born"
+- date: "1982"
+  text: "Poltergeist, as Robbie Freeling"
+- date: "1986"
+  text: "Poltergeist II: The Other Side"
+- date: "1986-01-24"
+  text: "The Twilight Zone, \"Monsters!,\" as Toby Michaels"
+- date: "2000"
+  text: "Writes and directs Dumped"
+- date: "2019"
+  text: "Writes and directs Celebrity Crush"
 sources:
 - title: Oliver Robins - Wikipedia
   url: https://en.wikipedia.org/wiki/Oliver_Robins
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Oliver Robins"
@@ -22,7 +40,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

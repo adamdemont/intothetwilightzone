@@ -4,23 +4,44 @@ born_place: "Philadelphia, Pennsylvania"
 roles:
 - actor
 - director
-bio: >-
-  Melanie Mayron appeared in "Acts of Terror" (1988), a third-season episode of the 1985 Twilight Zone revival about
-  an abused wife and a mysterious statue. She won an Emmy as Melissa Steadman on thirtysomething and starred in
-  Girlfriends (1978); she has since become a prolific television director.
 relevance: core
 ids:
   wikidata: Q267243
   imdb: nm0563039
+bio: >-
+  Melanie Mayron was Louise Simonson in "Acts of Terror" (1988), a timid wife under the thumb of an abusive
+  husband who finds a statuette of a Doberman that seems to be watching over her. J. Michael Straczynski
+  wrote it. Born in Philadelphia, she graduated from the American Academy of Dramatic Arts in 1972 and went
+  on to the Actors Studio. Her first film was Harry and Tonto (1974), and she played Sandy Franks on Rhoda.
+  Girlfriends (1978) won her the Bronze Leopard at Locarno and a BAFTA nomination. She was Melissa Steadman
+  on thirtysomething, and won an Emmy for it in 1989, the year after her Twilight Zone. She has since worked
+  widely as a director, from The Baby-Sitters Club (1995) to Jane the Virgin, in which she also acted.
+timeline:
+- date: "1952-10-20"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1974"
+  text: "Harry and Tonto, her first film"
+- date: "1978"
+  text: "Girlfriends; Bronze Leopard at Locarno"
+- date: "1987"
+  text: "thirtysomething, as Melissa Steadman"
+- date: "1988-12-03"
+  text: "The Twilight Zone, \"Acts of Terror,\" as Louise Simonson"
+- date: "1989"
+  text: "Emmy for thirtysomething"
+- date: "1995"
+  text: "Directs The Baby-Sitters Club"
 sources:
 - title: Melanie Mayron - Wikipedia
   url: https://en.wikipedia.org/wiki/Melanie_Mayron
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Melanie Mayron"
   url: https://www.wikidata.org/wiki/Q267243
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

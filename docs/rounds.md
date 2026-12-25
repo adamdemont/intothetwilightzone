@@ -179,3 +179,8 @@ accessibility, performance, security, rights and newcomer (11 seats).
 ## R18 Leading people of the revivals
 
 2026-12-24. Twenty people who led revival episodes have full biographies; two mistakes corrected. The biographer stays at 7 until most of the other 300 or so are done.
+
+## R19 More people of the revivals
+
+2026-12-25. Fifty-one more biographies of actors and a director of the 1985 and 2002 series, each read against a published source and our own cast lists.
+688 of 1876 people records are now under 60 words (759 at the third scorecard).

@@ -3,16 +3,35 @@ roles:
 - actor
 born: '1963-07-22'
 born_place: "Norfolk, Virginia"
-bio: >-
-  Rob Estes guest-starred in "Sanctuary" (2002), an episode of the UPN revival. He starred on Silk Stalkings and
-  Melrose Place and played Harry Wilson on the 2008 reboot of 90210.
 relevance: core
 ids:
   wikidata: Q468871
   imdb: nm0004900
+bio: >-
+  Rob Estes was Scott Turner in "Sanctuary" (2002), one of two agents living in an idyllic, timeless
+  paradise until an injured motorcyclist arrives with a cell phone. James Crocker, who had also written for
+  the 1985 series, wrote it. Estes became interested in acting while he was training to be a stunt double.
+  He was Glenn Gallagher on Days of Our Lives in 1986 and 1987, then Sergeant Chris Lorenzo on Silk
+  Stalkings from 1991 to 1995. He joined the main cast of Melrose Place as Kyle McBride in 1996, and was
+  Oliver Browne on Suddenly Susan. After his Twilight Zone he starred in The Evidence and Women's Murder
+  Club, appeared in CSI: Miami, and played Harry Wilson on 90210 from 2008 to 2010.
+timeline:
+- date: "1963-07-22"
+  text: "Born in Norfolk, Virginia"
+- date: "1986"
+  text: "Days of Our Lives"
+- date: "1991"
+  text: "Silk Stalkings, as Chris Lorenzo"
+- date: "1996"
+  text: "Melrose Place, as Kyle McBride"
+- date: "2002-11-20"
+  text: "The Twilight Zone, \"Sanctuary,\" as Scott Turner"
+- date: "2008"
+  text: "90210, as Harry Wilson"
 sources:
 - title: Rob Estes - Wikipedia
   url: https://en.wikipedia.org/wiki/Rob_Estes
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Rob Estes"
@@ -20,6 +39,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

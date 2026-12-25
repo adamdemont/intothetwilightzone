@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1945-09-22'
 born_place: "Rahway, New Jersey"
-bio: >-
-  Paul Le Mat starred in "Appointment on Route 17" (1988), a third-season revival episode about a heart transplant
-  recipient drawn to the life of his donor. He played the hot-rodder John Milner in American Graffiti (1973), winning
-  a Golden Globe for new star of the year, and starred in Melvin and Howard (1980).
 relevance: core
 ids:
   wikidata: Q2060901
   imdb: nm0494432
+bio: >-
+  Paul Le Mat was Tom Bennett in "Appointment on Route 17" (1988), an executive who, after a heart
+  transplant, is drawn to a roadside diner and a waitress there he has never met. Born in Rahway, New
+  Jersey, and schooled in California, he served in the Navy during the Vietnam War. His first film, American
+  Graffiti (1973), in which he was the hot-rodder John Milner, won him a Golden Globe as a new star. He was
+  nominated again for Melvin and Howard (1980), and won a second for the television film The Burning Bed
+  (1984). He was also in Aloha, Bobby and Rose, Handle with Care, Puppet Master and American History X.
+timeline:
+- date: "1945-09-22"
+  text: "Born in Rahway, New Jersey"
+- date: "1973"
+  text: "American Graffiti, as John Milner"
+- date: "1977"
+  text: "Handle with Care"
+- date: "1980"
+  text: "Melvin and Howard"
+- date: "1984"
+  text: "The Burning Bed, which wins him a Golden Globe"
+- date: "1988-12-31"
+  text: "The Twilight Zone, \"Appointment on Route 17,\" as Tom Bennett"
+- date: "1989"
+  text: "Puppet Master"
+- date: "1998"
+  text: "American History X"
 sources:
 - title: Paul Le Mat - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Le_Mat
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Paul Le Mat"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

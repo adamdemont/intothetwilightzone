@@ -1,19 +1,37 @@
 name: Nicholas Turturro
 roles:
 - actor
-born: '1962'
+born: "1962-01-29"
 born_place: "Brooklyn, New York"
-bio: >-
-  Nicholas Turturro appeared in "Chosen" (2002), an episode of the UPN Twilight Zone revival hosted by Forest Whitaker.
-  He is best known as Detective James Martinez on NYPD Blue (1993-2000), and later starred in Blue Bloods; he is
-  the younger brother of actor John Turturro.
 relevance: core
 ids:
   wikidata: Q2342292
   imdb: nm0878155
+bio: >-
+  Nicholas Turturro was Speed Moorcock in "Chosen" (2002), an episode of the 2002 series about a string of
+  disappearances and a pair of traveling evangelists whose promises grow stranger the closer anyone looks.
+  Ira Steven Behr wrote it and Winrich Kolbe directed. Born in Brooklyn, New York, he is the younger brother
+  of the actor John Turturro. He began in Spike Lee's Do the Right Thing (1989), the first of six films for
+  Lee, the latest of them BlacKkKlansman (2018). He was Detective James Martinez in the first seven seasons
+  of NYPD Blue, with two Emmy nominations and a share in the cast's Screen Actors Guild award of 1995. He
+  was in The Longest Yard (2005), and was Sergeant Anthony Renzulli on Blue Bloods from 2010 to 2016.
+timeline:
+- date: "1962-01-29"
+  text: "Born in Brooklyn, New York"
+- date: "1989"
+  text: "Do the Right Thing"
+- date: "1993"
+  text: "NYPD Blue, as James Martinez"
+- date: "1995"
+  text: "Screen Actors Guild award, with the cast of NYPD Blue"
+- date: "2002-11-06"
+  text: "The Twilight Zone, \"Chosen,\" as Speed Moorcock"
+- date: "2010"
+  text: "Blue Bloods, as Anthony Renzulli"
 sources:
 - title: Nicholas Turturro - Wikipedia
   url: https://en.wikipedia.org/wiki/Nicholas_Turturro
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Nicholas Turturro"
@@ -21,6 +39,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

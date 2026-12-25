@@ -3,16 +3,37 @@ roles:
 - actor
 born: '1975-02-03'
 born_place: "Edmonton, Canada"
-bio: >-
-  Terry Chen appeared in "The Executions of Grady Finch" (2003), a late episode of the UPN revival. A Canadian actor,
-  he has appeared in Almost Famous, Snakes on a Plane, Jessica Jones, House of Cards and Continuum.
 relevance: core
 ids:
   wikidata: Q2405582
   imdb: nm0155389
+bio: >-
+  Terry Chen was Nathan Park in "The Executions of Grady Finch" (2003), about a death-row inmate who
+  survives one execution after another as some unknown force steps in. It was among the last episodes of the
+  2002 series. Born in Edmonton, Alberta, he studied for a short time at the University of Calgary and then
+  moved to Vancouver to act. His breakthrough was in Almost Famous (2000), as the real-life Rolling Stone
+  editor Ben Fong-Torres. He was in The Chronicles of Riddick and I, Robot in 2004, and Snakes on a Plane in
+  2006. On television he has been Curtis Chen in Continuum, Xander Feng in House of Cards, Praxidike Meng in
+  The Expanse, and Pryce Cheng in Jessica Jones.
+timeline:
+- date: "1975-02-03"
+  text: "Born in Edmonton, Canada"
+- date: "2000"
+  text: "Almost Famous, as Ben Fong-Torres"
+- date: "2003-05-07"
+  text: "The Twilight Zone, \"The Executions of Grady Finch,\" as Nathan Park"
+- date: "2006"
+  text: "Snakes on a Plane"
+- date: "2012"
+  text: "Continuum, as Curtis Chen"
+- date: "2014"
+  text: "House of Cards, as Xander Feng"
+- date: "2017"
+  text: "The Expanse, as Praxidike Meng"
 sources:
 - title: Terry Chen - Wikipedia
   url: https://en.wikipedia.org/wiki/Terry_Chen
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Terry Chen"
@@ -20,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1975-07-03 to 1975-02-03: Wikidata and the Wikipedia article (revision 1388198778) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:
