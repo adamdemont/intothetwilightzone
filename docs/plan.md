@@ -20,7 +20,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | 4 Foundation | Yes, with two gaps | Checks, themes, data model and accounts work. Gap: security headers (T2). Room for files (T1) was made on 2026-12-24. |
 | 5 Build | Mostly | 7,136 records published. Thin people pages are the main gap (D1). |
 | 6 Connect and polish | Mostly | 7,981 HTML files, 0 broken internal links, 0 duplicate titles. |
-| 7 Harden | **No** | T1, T2; the account setup checks have not come back. |
+| 7 Harden | Mostly | T1 and T2 are done. The five priority account checks came back fine on 2026-12-24; the rest are optional. |
 | 8 Ready for people | **No** | The exit checks at the end of this file. |
 | 9 Launch and rounds | Live since 2026-11-28 | Rounds continue under this plan. |
 
