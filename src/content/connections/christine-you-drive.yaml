@@ -1,11 +1,17 @@
 from: films/christine
 to: 1959/you-drive
 kind: compared
-confidence: fan-noted
-summary: This site's own research pairs Christine with "You Drive".
-evidence: Both feature a car with a will of its own. No source links Stephen King's Christine to the episode.
+confidence: documented
+summary: "Critics call \"You Drive\" a forerunner of Christine."
+evidence: "Peter Martin of Screen Anarchy suggests the episode \"may actually be the grandfather of Christine\", and Debopriyaa Dutta of /Film calls it a precursor to Stephen King's novel. Both feature a car with a will of its own. We have found no statement from King or John Carpenter linking them."
 sources:
+- title: "Exploring The Twilight Zone, Episode #134: You Drive - Screen Anarchy (Peter Martin, January 5, 2012)"
+  url: https://screenanarchy.com/2012/01/exploring-the-twilight-zone-episode-134-you-drive.html
+  note: "Read 2026-12-25."
+- title: "How The Twilight Zone Used '60s Movie Magic To Create A Self-Driving Car - /Film (Debopriyaa Dutta, March 16, 2024)"
+  url: https://www.slashfilm.com/1536673/the-twilight-zone-you-drive-autonomous-car-special-effect/
+  note: "Read 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-last_verified: '2026-11-20'
+last_verified: '2026-12-25'
 locked: true

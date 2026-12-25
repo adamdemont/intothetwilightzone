@@ -7,10 +7,14 @@ year: 1978
 tz_connection: lyric-mention
 ids:
   amazon_asin: B000TECO5G
-single_source: "No published source yet for the tie to the show. If you know the lyric or where it is written about, please tell us."
 sources:
+- title: "Do What You Do lyrics - Lyrics On Demand"
+  url: https://lyricsondemand.com/xtc/do_what_you_do
+  note: "The lyric, checked 2026-12-25."
+- title: "White Music - Wikipedia"
+  url: https://en.wikipedia.org/wiki/White_Music
+  note: "The track, its writer and the album."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-research_confidence: low
-description: A song by XTC from White Music (1978). The original research lists it for a lyric that mentions the
-  Twilight Zone; the exact line has not yet been checked against a lyric source.
+research_confidence: medium
+description: "A song by XTC from White Music (January 20, 1978), written by Colin Moulding. The singer says he is on his way to the twilight zone."

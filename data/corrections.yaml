@@ -8,6 +8,18 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: magazines/famous-monsters-of-filmland-259
+  kind: credit
+  was: "The issue's publisher was given as Warren Publishing."
+  now: "It is Movieland Classics, which revived the magazine."
+  source: { title: "Famous Monsters of Filmland #259 - Midtown Comics", url: "https://www.midtowncomics.com/product/1412438" }
+- date: "2026-12-25"
+  record: comics/the-twilight-zone-mini-comic-1
+  kind: fact
+  was: "The mini comic was described as a promotional giveaway."
+  now: "It was sold in bags of 18 mini comics for trick-or-treaters."
+  source: { title: "Twilight Zone Mini Comic (1976) - MyComicShop", url: "https://www.mycomicshop.com/search?TID=551131" }
+- date: "2026-12-25"
   record: people/patrick-gallagher
   kind: fact
   was: "Patrick Gallagher was born in Chilliwack, Canada."

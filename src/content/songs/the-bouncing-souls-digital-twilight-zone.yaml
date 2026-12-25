@@ -7,10 +7,12 @@ year: 2016
 tz_connection: lyric-mention
 ids:
   amazon_asin: B01HOIRCSI
-single_source: "No published source yet for the tie to the show. If you know the lyric or where it is written about, please tell us."
+single_source: "The title is confirmed by the album's track list. We have found no source that says what the song has to do with the show."
 sources:
+- title: "Simplicity (The Bouncing Souls album) - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Simplicity_(The_Bouncing_Souls_album)
+  note: "The track and the album."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
 research_confidence: low
-description: A song by The Bouncing Souls from Simplicity (2016). The original research lists it for a lyric that
-  mentions the Twilight Zone; the exact line has not yet been checked against a lyric source.
+description: "The fourth track on Simplicity (July 29, 2016), by The Bouncing Souls. Its title borrows the show's name; we have not found a lyric sheet to check for more."

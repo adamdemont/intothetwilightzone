@@ -7,10 +7,14 @@ year: 1969
 tz_connection: lyric-mention
 ids:
   amazon_asin: B001ET2E1Y
-single_source: "No published source yet for the tie to the show. If you know the lyric or where it is written about, please tell us."
 sources:
+- title: "Twilight Zone lyrics - Lyrics On Demand"
+  url: https://lyricsondemand.com/dr_john/twilight_zone
+  note: "The lyric, checked 2026-12-25."
+- title: "Babylon - Rolling Stone (May 31, 1969)"
+  url: https://www.rollingstone.com/music/albumreviews/babylon-19690531
+  note: "Review of the album."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-research_confidence: low
-description: A song by Dr. John from Babylon (1969). The original research lists it for a lyric that mentions the
-  Twilight Zone; the exact line has not yet been checked against a lyric source.
+research_confidence: medium
+description: "The longest song on Dr. John's Babylon (1969). Its lyric names the Twilight Zone, and Rolling Stone's review at the time described it as a science-fiction ballad."

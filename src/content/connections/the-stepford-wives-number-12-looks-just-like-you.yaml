@@ -1,12 +1,17 @@
 from: films/the-stepford-wives
 to: 1959/number-12-looks-just-like-you
 kind: compared
-confidence: fan-noted
-summary: This site's own research pairs The Stepford Wives with "Number 12 Looks Just Like You".
-evidence: 'Both satirize forced conformity through artificial perfection. No source links them: Wikipedia''s article on
-  the episode lists no Stepford connection, and the film is credited to Ira Levin''s 1972 novel.'
+confidence: documented
+summary: "Critics compare The Stepford Wives with \"Number 12 Looks Just Like You\"."
+evidence: "Dawn Keetley of Horror Homeroom finds the parallels \"obvious\", and Zack Handlen of The A.V. Club was reminded of Ira Levin's novel. Both stories satirize forced conformity through artificial perfection. The film is credited to Levin's 1972 novel, and we have found no statement that the episode influenced it."
 sources:
+- title: "5 Twilight Zone Episodes That Influenced Modern Horror Film - Horror Homeroom (Dawn Keetley, July 19, 2018)"
+  url: https://www.horrorhomeroom.com/5-twilight-zone-episodes-that-influenced-modern-horror-film/
+  note: "Read 2026-12-25."
+- title: "The Twilight Zone: \"Number 12 Looks Just Like You\" - The A.V. Club (Zack Handlen, August 9, 2014)"
+  url: https://www.avclub.com/the-twilight-zone-the-self-improvement-of-salvadore-r-1798181095
+  note: "Read 2026-12-25."
 - title: IntoTheTwilightZone research spreadsheets
   note: Imported from Adam's research spreadsheets; not yet verified against a primary source.
-last_verified: '2026-11-20'
+last_verified: '2026-12-25'
 locked: true
