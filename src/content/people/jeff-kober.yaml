@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1953-12-18'
 born_place: "Billings, Montana"
-bio: >-
-  Jeff Kober appeared in the 1985 remake of "Night of the Meek," starring Richard Mulligan as a down-and-out department-store
-  Santa. He is known as Dodger on China Beach, Jacob Hale Sr. on Sons of Anarchy and the demon Rack on Buffy the
-  Vampire Slayer.
 relevance: core
 ids:
   wikidata: Q1469565
   imdb: nm0462116
+bio: >-
+  Jeff Kober was the younger of two police officers in the 1985 version of "Night of the Meek," one of his
+  first parts on television. Born and raised in Billings, Montana, he moved to Los Angeles in his twenties
+  and studied acting there. He is best known as Dodger, in the Vietnam War series China Beach (1988 to
+  1991). He was Patrick Channing in The First Power (1990), and since then he has played Daedalus in
+  Kindred: The Embraced, Jacob Hale Jr. in Sons of Anarchy and Joe in The Walking Dead. In 2020 he joined
+  the daytime serial General Hospital as Cyrus Renault, for which he won a Daytime Emmy in 2022.
+timeline:
+- date: "1953-12-18"
+  text: "Born in Billings, Montana"
+- date: "1985-12-20"
+  text: "The Twilight Zone, \"Night of the Meek\""
+- date: "1988"
+  text: "China Beach, as Dodger"
+- date: "1990"
+  text: "The First Power, as Patrick Channing"
+- date: "1996"
+  text: "Kindred: The Embraced, as Daedalus"
+- date: "2009"
+  text: "Sons of Anarchy, as Jacob Hale Jr."
+- date: "2014"
+  text: "The Walking Dead, as Joe"
+- date: "2022"
+  text: "Wins a Daytime Emmy for General Hospital"
 sources:
 - title: Jeff Kober - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeff_Kober
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Jeff Kober"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

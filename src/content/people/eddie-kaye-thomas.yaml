@@ -3,22 +3,45 @@ born: '1980-10-31'
 born_place: "Staten Island, New York"
 roles:
 - actor
-bio: >-
-  Eddie Kaye Thomas appeared in "Rewind," an episode of the 2002 UPN Twilight Zone about a gambler with a tape recorder
-  that turns back time. He is best known as Paul Finch in the American Pie films and Rosenberg in the Harold & Kumar
-  films, and starred in the CBS series Scorpion.
 relevance: core
 ids:
   wikidata: Q350811
   imdb: nm0858776
+bio: >-
+  Eddie Kaye Thomas was Jonah Beech, a gambler in debt who finds a tape recorder that turns back time by
+  five minutes, in "Rewind" (2003). Born in New York City, he was a child actor on the stage. He was on
+  Broadway in Four Baboons Adoring the Sun (1992) and with Natalie Portman in The Diary of Anne Frank
+  (1997). He is best known as Paul Finch in American Pie (1999) and its three sequels. He was also Andy
+  Rosenberg in the Harold & Kumar films, and had the title role in Freddy Got Fingered (2001), with Marisa
+  Coughlan, who is April Beech in "Rewind." On television he was Toby Curtis in Scorpion (2014 to 2018), and
+  he has been the voice of Barry in American Dad! since 2005.
+timeline:
+- date: "1980-10-31"
+  text: "Born in New York City"
+- date: "1992"
+  text: "Four Baboons Adoring the Sun"
+- date: "1997"
+  text: "The Diary of Anne Frank"
+- date: "1999"
+  text: "American Pie, as Paul Finch"
+- date: "2003-02-05"
+  text: "The Twilight Zone, \"Rewind,\" as Jonah Beech"
+- date: "2004"
+  text: "Harold & Kumar Go to White Castle"
+- date: "2005"
+  text: "Begins as the voice of Barry in American Dad!"
+- date: "2014"
+  text: "Scorpion, as Toby Curtis"
 sources:
 - title: Eddie Kaye Thomas - Wikipedia
   url: https://en.wikipedia.org/wiki/Eddie_Kaye_Thomas
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Eddie Kaye Thomas"
   url: https://www.wikidata.org/wiki/Q350811
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

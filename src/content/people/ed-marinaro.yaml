@@ -3,17 +3,36 @@ roles:
 - actor
 born: '1950-03-31'
 born_place: "New York City, New York"
-bio: >-
-  Ed Marinaro starred in "Father and Son Game" (1989), a third-season revival episode about a dying tycoon who transfers
-  his mind into an android body. A record-setting Cornell running back and Heisman Trophy runner-up who played in
-  the NFL, he became an actor and played Officer Joe Coffey on Hill Street Blues.
 relevance: core
 ids:
   wikidata: Q1155535
   imdb: nm0547544
+bio: >-
+  Ed Marinaro was Darius Stephens, a dying tycoon whose mind is moved into a young artificial body, in
+  "Father and Son Game" (1989). Born in New York City, he had been a star of college football. At Cornell
+  University he was the first running back to gain 4,000 yards in a career, and in 1971 he was runner-up for
+  the Heisman Trophy. He played professionally from 1972 to 1977, and was in two Super Bowls with the
+  Minnesota Vikings. Then he turned to acting. He was Officer Joe Coffey in Hill Street Blues from 1981 to
+  1986, and later was a regular in Sisters and, as a football coach, in Blue Mountain State (2010 to 2011).
+timeline:
+- date: "1950-03-31"
+  text: "Born in New York City"
+- date: "1971"
+  text: "Runner-up for the Heisman Trophy"
+- date: "1972"
+  text: "Joins the Minnesota Vikings"
+- date: "1981"
+  text: "Hill Street Blues, as Officer Joe Coffey"
+- date: "1989-04-15"
+  text: "The Twilight Zone, \"Father and Son Game,\" as Darius Stephens"
+- date: "1991"
+  text: "Enters the College Football Hall of Fame, and joins the cast of Sisters"
+- date: "2010"
+  text: "Blue Mountain State, as Coach Marty Daniels"
 sources:
 - title: Ed Marinaro - Wikipedia
   url: https://en.wikipedia.org/wiki/Ed_Marinaro
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Ed Marinaro"
@@ -21,6 +40,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

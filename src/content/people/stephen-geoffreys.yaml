@@ -3,17 +3,36 @@ roles:
 - actor
 born: '1964-11-22'
 born_place: "Cincinnati, Ohio"
-bio: >-
-  Stephen Geoffreys played one of two brothers who discover the grotesque results of their father's growth experiments
-  in "The Elevator" (1986), from a Ray Bradbury story. He is best known as Evil Ed in Fright Night (1985) and for
-  976-EVIL.
 relevance: core
 ids:
   wikidata: Q956761
   imdb: nm0313267
+bio: >-
+  Stephen Geoffreys was Will, one of two brothers who go to look for their father in his abandoned
+  laboratory, in "The Elevator" (1986), written by Ray Bradbury. Born in Cincinnati, Ohio, he began on the
+  stage. For the Broadway musical The Human Comedy (1984) he was nominated for a Tony and won a Theatre
+  World Award. In 1985 he was in three films, and one of them is the one he is best known for: he is Evil Ed
+  in Fright Night. He turned down the sequel. He was Aggie in At Close Range (1986) and had the lead in
+  976-EVIL (1988). Later films include Sick Girl (2007).
+timeline:
+- date: "1964-11-22"
+  text: "Born in Cincinnati, Ohio"
+- date: "1984"
+  text: "The Human Comedy, for which he is nominated for a Tony Award"
+- date: "1985"
+  text: "Fright Night, as Evil Ed"
+- date: "1986"
+  text: "At Close Range"
+- date: "1986-01-31"
+  text: "The Twilight Zone, \"The Elevator,\" as Will"
+- date: "1988"
+  text: "976-EVIL"
+- date: "2007"
+  text: "Sick Girl"
 sources:
 - title: Stephen Geoffreys - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_Geoffreys
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Stephen Geoffreys"
@@ -21,6 +40,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -5,17 +5,36 @@ born: '1917-03-11'
 died: '2003-11-30'
 born_place: "Minneapolis, Minnesota"
 died_place: "Albuquerque, New Mexico"
-bio: >-
-  Earl Bellamy directed "Echo of a Distant Scream" (1972), an episode of ABC's The Sixth Sense, a series later cut
-  down for the syndicated Night Gallery package. A prolific television director, he worked on westerns such as Wagon
-  Train and sitcoms including The Munsters and Leave It to Beaver.
 relevance: related
 ids:
   wikidata: Q524386
   imdb: nm0068691
+bio: >-
+  Earl Bellamy directed "Echo of a Distant Scream" (1972), an episode of The Sixth Sense, the series that
+  was later added to the Night Gallery reruns. Born in Minneapolis, Minnesota, he went to Hollywood High
+  School and took a job as a messenger at Columbia. In about four years he had become a second assistant
+  director. He served in the Navy's photographic unit during the Second World War. He was one of the busiest
+  directors in television, and was especially good at westerns, among them Wagon Train and the lighthearted
+  Laredo. He could turn his hand to almost anything: Lassie, Leave It to Beaver, The Munsters, Get Smart,
+  The Andy Griffith Show, M*A*S*H, Fantasy Island and Hart to Hart. He retired in 1986, and in 2002 received
+  the Golden Boot Award for his westerns.
+timeline:
+- date: "1917-03-11"
+  text: "Born in Minneapolis, Minnesota"
+- date: "1935"
+  text: "Graduates from Hollywood High School"
+- date: "1972-04-01"
+  text: "The Sixth Sense, \"Echo of a Distant Scream\""
+- date: "1986"
+  text: "Retires"
+- date: "2002"
+  text: "Receives the Golden Boot Award"
+- date: "2003-11-30"
+  text: "Dies in Albuquerque, New Mexico, aged 86"
 sources:
 - title: Earl Bellamy - Wikipedia
   url: https://en.wikipedia.org/wiki/Earl_Bellamy
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
 - title: "Wikidata: Earl Bellamy"
@@ -23,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

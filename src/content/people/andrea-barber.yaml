@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1976-07-03'
 born_place: "Los Angeles, California"
-bio: >-
-  Andrea Barber appeared as a child in "If She Dies" (1985), a 1980s-revival segment in which a father whose daughter
-  lies in a coma meets a strange girl through an antique bed. She later became known as Kimmy Gibbler on Full House
-  and Fuller House.
 relevance: core
 ids:
   wikidata: Q267393
   imdb: nm0053347
+bio: >-
+  Andrea Barber was Cathy, the little girl who appears to a grieving father after he buys an old bed from an
+  orphanage, in "If She Dies" (1985). Born in Los Angeles, California, she was already a professional, with
+  two awards from Soap Opera Digest for her part as Carrie Brady in Days of Our Lives (1982 to 1986). In
+  1987 she began as Kimmy Gibbler, in Full House, and stayed until the show ended in 1995. She has a degree
+  in English from Whittier College and a master's in women's studies from the University of York, in
+  England. She was Kimmy again in Fuller House (2016 to 2020), and has since been Principal Willingham in
+  That Girl Lay Lay.
+timeline:
+- date: "1976-07-03"
+  text: "Born in Los Angeles, California"
+- date: "1982"
+  text: "Days of Our Lives, as Carrie Brady"
+- date: "1985-10-25"
+  text: "The Twilight Zone, \"If She Dies,\" as Cathy"
+- date: "1987"
+  text: "Full House, as Kimmy Gibbler"
+- date: "1999"
+  text: "Graduates from Whittier College"
+- date: "2016"
+  text: "Fuller House"
+- date: "2021"
+  text: "That Girl Lay Lay"
 sources:
 - title: Andrea Barber - Wikipedia
   url: https://en.wikipedia.org/wiki/Andrea_Barber
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Andrea Barber"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

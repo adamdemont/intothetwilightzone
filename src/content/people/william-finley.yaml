@@ -1,20 +1,47 @@
 name: William Finley
 roles:
 - actor
+born_place: "New York City, New York"
+died_place: "New York City, New York"
 born: '1940-09-20'
 died: '2012-04-14'
-bio: >-
-  William Finley played the disfigured composer Winslow Leach in Brian De Palma's Phantom of the Paradise (1974),
-  a film introduced by Rod Serling's uncredited opening narration, one of his last film jobs. A friend of De Palma
-  since college, he also appeared in Sisters, The Fury and Dressed to Kill.
 relevance: tangential
+bio: >-
+  William Finley was Winslow Leach, the songwriter who becomes the Phantom, in Phantom of the Paradise
+  (1974), the horror musical that opens with Rod Serling's voice. Born in New York City, he went to Columbia
+  University, and was in the student films of Brian De Palma, beginning with Woton's Wake (1962). They
+  worked together for more than forty years, in Murder à la Mod (1968), Sisters (1973), The Fury (1978) and
+  The Black Dahlia (2006), and he is an uncredited voice in Dressed to Kill (1980). He also acted for Tobe
+  Hooper, in Eaten Alive, The Funhouse (1981), as Marco the Magnificent, and Night Terrors. He also wrote
+  the screenplay of The First Time (1983) and was co-author of a book about racewalking.
+timeline:
+- date: "1940-09-20"
+  text: "Born in New York City"
+- date: "1962"
+  text: "Woton's Wake, by Brian De Palma"
+- date: "1963"
+  text: "Graduates from Columbia University"
+- date: "1973"
+  text: "Sisters"
+- date: "1974-10-31"
+  text: "Phantom of the Paradise, as Winslow Leach"
+- date: "1978"
+  text: "The Fury"
+- date: "1981"
+  text: "The Funhouse"
+- date: "2006"
+  text: "The Black Dahlia"
+- date: "2012-04-14"
+  text: "Dies in New York City, aged 71"
 sources:
 - title: William Finley - Wikipedia
-  url: https://en.wikipedia.org/wiki/William_Finley
+  url: https://en.wikipedia.org/wiki/William_Finley_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Phantom of the Paradise - Wikipedia
   url: https://en.wikipedia.org/wiki/Phantom_of_the_Paradise
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - serling-films
 categories:

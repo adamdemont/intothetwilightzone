@@ -7,23 +7,46 @@ roles:
 - actor
 - voice actor
 - musician
-bio: >-
-  Hamilton Camp appeared in "The Little People of Killany Woods" (1986), J.D. Feigelson's 1985-revival episode set
-  in an Irish village. A folk singer of the early 1960s turned character actor, he voiced characters in Smurfs and
-  DuckTales and appeared in Star Trek: Deep Space Nine.
 relevance: core
 ids:
   wikidata: Q323503
   imdb: nm0131985
+bio: >-
+  Hamilton Camp was Liam O'Shaughnessy, the village drinker who swears he has seen the little people, in
+  "The Little People of Killany Woods" (1986). Born in London, England, he was sent to the United States
+  during the Second World War, and was acting by the age of 12. He was a folk singer first of all. He sang
+  at the Newport Folk Festival in 1960, made records with Bob Gibson, and wrote "Pride of Man," which Gordon
+  Lightfoot and others recorded. One of the songs he sang with Gibson opens the first album by Simon and
+  Garfunkel. He joined the comedy troupes The Second City and The Committee, was in the series He & She, and
+  was the voice of Gizmoduck in DuckTales. His last album was finished shortly before he died.
+timeline:
+- date: "1934-10-30"
+  text: "Born in London, England"
+- date: "1946"
+  text: "Begins acting, at 12"
+- date: "1960"
+  text: "Sings at the Newport Folk Festival"
+- date: "1964"
+  text: "Writes \"Pride of Man,\" and is on Broadway in The Committee"
+- date: "1967"
+  text: "He & She"
+- date: "1986-01-03"
+  text: "The Twilight Zone, \"The Little People of Killany Woods\""
+- date: "2005"
+  text: "Sweet Joy, his last album"
+- date: "2005-10-02"
+  text: "Dies in Los Angeles, California, aged 70"
 sources:
 - title: Hamilton Camp - Wikipedia
   url: https://en.wikipedia.org/wiki/Hamilton_Camp
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Hamilton Camp"
   url: https://www.wikidata.org/wiki/Q323503
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

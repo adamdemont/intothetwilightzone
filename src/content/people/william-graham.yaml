@@ -1,19 +1,42 @@
 name: William Graham
 roles:
 - director
-born: '1926-07-15'
+born: "1926-05-15"
 died: '2013-09-12'
-bio: >-
-  William Graham (William A. Graham) directed The Doomsday Flight (1966), Rod Serling's NBC thriller about an extortionist
-  who plants an altitude-triggered bomb on an airliner. A prolific director of television films, he also made Elvis
-  Presley's last feature, Change of Habit, and Return to the Blue Lagoon.
 relevance: related
+bio: >-
+  William Graham directed The Doomsday Flight (1966), Rod Serling's television film about a bomb on an
+  airliner set off by altitude. He began directing in 1958, and made television of every sort: live drama
+  for Kraft Television Theatre and Omnibus, and episodes of Naked City, The Fugitive, 12 O'Clock High,
+  Batman and, much later, The X-Files. In 1980 he was nominated for an Emmy Award for Guyana Tragedy: The
+  Story of Jim Jones. For the cinema he directed Change of Habit (1969), the last feature film Elvis Presley
+  made as an actor, Where the Lilies Bloom (1974) and Return to the Blue Lagoon (1991). He is often credited
+  as William A. Graham.
+timeline:
+- date: "1926-05-15"
+  text: "Born"
+- date: "1958"
+  text: "Begins directing for television"
+- date: "1966-12-13"
+  text: "The Doomsday Flight"
+- date: "1969"
+  text: "Change of Habit, with Elvis Presley"
+- date: "1974"
+  text: "Where the Lilies Bloom"
+- date: "1980"
+  text: "Guyana Tragedy, for which he is nominated for an Emmy Award"
+- date: "1991"
+  text: "Return to the Blue Lagoon"
+- date: "2013-09-12"
+  text: "Dies in California, aged 87"
 sources:
 - title: William A. Graham - Wikipedia
-  url: https://en.wikipedia.org/wiki/William_A._Graham
+  url: https://en.wikipedia.org/wiki/William_A._Graham_(director)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Doomsday Flight - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Doomsday_Flight
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

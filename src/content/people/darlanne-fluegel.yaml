@@ -5,17 +5,41 @@ born: '1953-11-25'
 died: '2017-12-15'
 born_place: "Wilkes-Barre, Pennsylvania"
 died_place: "Orlando, Florida"
-bio: >-
-  Darlanne Fluegel played the mother who leaves her son alone with his monstrous grandmother in "Gramma" (1986),
-  Harlan Ellison's adaptation of Stephen King's story for the 1985 revival. She appeared in Once Upon a Time in
-  America, To Live and Die in L.A. and Running Scared, and on television in Crime Story.
 relevance: core
 ids:
   wikidata: Q460646
   imdb: nm0283311
+bio: >-
+  Darlanne Fluegel was the mother who has to leave her young son alone with his terrible grandmother in
+  "Gramma" (1986), from the story by Stephen King. Born in Wilkes-Barre, Pennsylvania, she became a model at
+  16, and was hired by Eileen Ford's agency when she moved to New York. She studied with Stella Adler, and
+  her first film was Eyes of Laura Mars (1978). She was Robert De Niro's girlfriend in Once Upon a Time in
+  America (1984), Ruth in To Live and Die in L.A. (1985) and Billy Crystal's former wife in Running Scared
+  (1986). On television she was in Crime Story and, as Officer Molenski, in Hunter. She later taught at the
+  film school of the University of Central Florida.
+timeline:
+- date: "1953-11-25"
+  text: "Born in Wilkes-Barre, Pennsylvania"
+- date: "1978"
+  text: "Eyes of Laura Mars, her first film"
+- date: "1980"
+  text: "Battle Beyond the Stars, as Nanelia"
+- date: "1984"
+  text: "Once Upon a Time in America, as Eve"
+- date: "1985"
+  text: "To Live and Die in L.A."
+- date: "1986-02-14"
+  text: "The Twilight Zone, \"Gramma\""
+- date: "1990"
+  text: "Hunter, as Officer Molenski"
+- date: "2002"
+  text: "Begins teaching at the University of Central Florida"
+- date: "2017-12-15"
+  text: "Dies in Orlando, Florida, aged 64"
 sources:
 - title: Darlanne Fluegel - Wikipedia
   url: https://en.wikipedia.org/wiki/Darlanne_Fluegel
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Darlanne Fluegel"
@@ -23,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

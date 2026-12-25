@@ -5,17 +5,39 @@ born: '1943-07-29'
 died: '1997-11-25'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Los Angeles, California"
-bio: >-
-  Charles Hallahan played one of Bill Connor's bar companions in "Time Out," John Landis's segment of Twilight Zone:
-  The Movie (1983). A stage-trained character actor, he appeared in John Carpenter's The Thing and played Captain
-  Charlie Devane on the police drama Hunter.
 relevance: core
 ids:
   wikidata: Q730943
   imdb: nm0356251
+bio: >-
+  Charles Hallahan was Ray, one of Bill Connor's companions in the bar in the first story of Twilight Zone:
+  The Movie (1983), in the part directed by John Landis. Born in Philadelphia, Pennsylvania, he was a Navy
+  hospital corpsman before he took a master's degree at Temple University. He acted with the American
+  Conservatory Theater and helped to found the Matrix Theatre Company in Los Angeles in 1977. He won three
+  awards from the Los Angeles drama critics. In John Carpenter's The Thing (1982) he is Norris, and in the
+  police series Hunter he was Captain Charlie Devane, in 110 episodes from 1986 to 1991. His later films
+  include Dante's Peak (1997). He had been cast in an episode of Star Trek: Deep Space Nine when he died.
+timeline:
+- date: "1943-07-29"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1977"
+  text: "Co-founds the Matrix Theatre Company"
+- date: "1982"
+  text: "The Thing, as Norris"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie, as Ray"
+- date: "1985"
+  text: "Vision Quest, as Coach Ratta"
+- date: "1986"
+  text: "Hunter, as Captain Devane"
+- date: "1997"
+  text: "Dante's Peak"
+- date: "1997-11-25"
+  text: "Dies in Los Angeles, California, aged 54"
 sources:
 - title: Charles Hallahan - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Hallahan
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: "Wikidata: Charles Hallahan"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -1,27 +1,48 @@
 name: Dennis Fimple
-born: '1940'
-died: '2002'
 born_place: "Taft, California"
 died_place: "Frazier Park, California"
 roles:
 - actor
-bio: >-
-  Dennis Fimple appeared in "Welcome to Winfield" (1986), the 1985-revival comedy in which the Angel of Death is
-  lured into a town where no one dies. A character actor in westerns and comedies, he is remembered as Grandpa Hugo
-  in Rob Zombie's House of 1000 Corpses.
+born: "1940-11-11"
+died: "2002-08-23"
 relevance: core
 ids:
   wikidata: Q5258412
   imdb: nm0277344
+bio: >-
+  Dennis Fimple was Ray Bob, one of the townspeople who make things hard for an agent of Death, in the comic
+  western "Welcome to Winfield" (1986). He was at home in the setting: he is best known as Kyle Murtry of
+  the Devil's Hole Gang in Alias Smith and Jones. Born in Taft, California, he trained as a teacher at San
+  Jose State University, with drama as his main subject. He was a guest on television for thirty years, from
+  Petticoat Junction to ER, and his films include The Apple Dumpling Gang (1975), King Kong (1976) and
+  Maverick (1994). He shared the lead in Creature from Black Lake (1976). His last part, as Grandpa Hugo in
+  Rob Zombie's House of 1000 Corpses, was seen in 2003, after his death.
+timeline:
+- date: "1940-11-11"
+  text: "Born in Taft, California"
+- date: "1971"
+  text: "Alias Smith and Jones, as Kyle Murtry"
+- date: "1976"
+  text: "Creature from Black Lake"
+- date: "1986-02-07"
+  text: "The Twilight Zone, \"Welcome to Winfield,\" as Ray Bob"
+- date: "1993"
+  text: "Harts of the West"
+- date: "2002-08-23"
+  text: "Dies in Frazier Park, California, aged 61"
+- date: "2003"
+  text: "House of 1000 Corpses is released"
 sources:
 - title: Dennis Fimple - Wikipedia
   url: https://en.wikipedia.org/wiki/Dennis_Fimple
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Dennis Fimple"
   url: https://www.wikidata.org/wiki/Q5258412
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

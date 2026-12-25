@@ -3,21 +3,44 @@ born: '1978-04-29'
 born_place: "Brampton, Canada"
 roles:
 - actor
-bio: >-
-  Tyler Labine appeared in "Sunrise," an episode of the 2002 UPN Twilight Zone. The Canadian actor co-starred in
-  the horror comedy Tucker & Dale vs. Evil and the series Reaper, and played Dr. Iggy Frome on New Amsterdam.
 relevance: core
 ids:
   wikidata: Q934467
   imdb: nm0479527
+bio: >-
+  Tyler Labine was Wesley, one of five college friends caught in an Aztec curse, in "Sunrise" (2003). Born
+  in Brampton, Canada, he has been acting on television since 1991, and was Jimmy in 44 episodes of Breaker
+  High (1997 to 1998). He became better known as Sock in Reaper (2007 to 2009). In the comedy Tucker & Dale
+  vs. Evil (2010) he is Dale, his best-known film part. He had the lead in Deadbeat (2014 to 2016), was the
+  voice of Hunk in Voltron: Legendary Defender, and was the psychiatrist Iggy Frome in New Amsterdam (2018
+  to 2023). He was also in Rise of the Planet of the Apes (2011).
+timeline:
+- date: "1978-04-29"
+  text: "Born in Brampton, Canada"
+- date: "1991"
+  text: "Street Legal, his first listed credit"
+- date: "1997"
+  text: "Breaker High, as Jimmy Farrell"
+- date: "2003-05-21"
+  text: "The Twilight Zone, \"Sunrise,\" as Wesley"
+- date: "2007"
+  text: "Reaper, as Sock"
+- date: "2010"
+  text: "Tucker & Dale vs. Evil, as Dale"
+- date: "2016"
+  text: "Voltron: Legendary Defender, as the voice of Hunk"
+- date: "2018"
+  text: "New Amsterdam, as Dr. Iggy Frome"
 sources:
 - title: Tyler Labine - Wikipedia
   url: https://en.wikipedia.org/wiki/Tyler_Labine
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Tyler Labine"
   url: https://www.wikidata.org/wiki/Q934467
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

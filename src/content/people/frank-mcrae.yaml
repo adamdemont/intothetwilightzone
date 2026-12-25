@@ -1,26 +1,49 @@
 name: Frank McRae
-born: '1944-03-18'
 died: '2021-04-29'
 born_place: "Memphis, Tennessee"
 died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  Frank McRae appeared in "Opening Day," a 1985 revival segment about a murder plotted for the first day of duck
-  season. A former NFL player, he became a familiar action-film character actor, as Captain Haden in 48 Hrs., Sharkey
-  in the James Bond film Licence to Kill and Lieutenant Dekker in Last Action Hero.
+born: "1941-03-18"
 relevance: core
 ids:
   wikidata: Q461691
   imdb: nm0574433
+bio: >-
+  Frank McRae was the sheriff in "Opening Day" (1985), about a man who plans to murder his friend on a duck
+  hunt. Born in Memphis, Tennessee, he studied drama and history at Tennessee State University and played
+  six games as a tackle for the Chicago Bears in 1967. By 1973 he was in films, as a bank robber in
+  Dillinger. He made four with Sylvester Stallone, including Rocky II. He was the shouting police captain in
+  48 Hrs. (1982), and made fun of the part in Last Action Hero and Loaded Weapon 1 (both 1993). He was also
+  the history teacher in Red Dawn (1984), the former boxing champion in Batteries Not Included (1987) and
+  James Bond's friend Sharkey in Licence to Kill (1989).
+timeline:
+- date: "1941-03-18"
+  text: "Born in Memphis, Tennessee"
+- date: "1967"
+  text: "Plays for the Chicago Bears"
+- date: "1973"
+  text: "Dillinger, as Reed Youngblood"
+- date: "1979"
+  text: "Rocky II"
+- date: "1982"
+  text: "48 Hrs., as Captain Haden"
+- date: "1985-11-29"
+  text: "The Twilight Zone, \"Opening Day\""
+- date: "1989"
+  text: "Licence to Kill, as Sharkey"
+- date: "2021-04-29"
+  text: "Dies in Santa Monica, California, aged 80"
 sources:
 - title: Frank McRae - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_McRae
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Frank McRae"
   url: https://www.wikidata.org/wiki/Q461691
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

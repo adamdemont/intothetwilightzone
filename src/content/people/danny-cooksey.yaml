@@ -5,23 +5,44 @@ roles:
 - actor
 - voice actor
 - musician
-bio: >-
-  Danny Cooksey appeared as a boy in "The Burning Man" (1985), the 1985-revival adaptation of Ray Bradbury's story
-  about an aunt and nephew who meet a strange hitchhiker on a scorching day. He played Tim Connor in Terminator
-  2, voiced Jack Spicer on Xiaolin Showdown, and fronts the band Bad4Good.
 relevance: core
 ids:
   wikidata: Q3015230
   imdb: nm0177528
+bio: >-
+  Danny Cooksey was the boy who goes for a drive with his aunt on a sweltering day, and picks up a strange
+  hitchhiker, in Ray Bradbury's "The Burning Man" (1985). Born in Moore, Oklahoma, he began acting in 1983.
+  From 1984 to 1986 he was Sam McKinney in the last three seasons of Diff'rent Strokes, and he was Budnick
+  in Salute Your Shorts. In Terminator 2: Judgment Day (1991) he is Tim, the friend of John Connor. His
+  voice is as well known as his face: he was Montana Max in Tiny Toon Adventures, Jack Spicer in Xiaolin
+  Showdown and Dave in Dave the Barbarian. He was also the singer of the young rock band Bad4Good, which
+  made an album in 1992.
+timeline:
+- date: "1975-11-02"
+  text: "Born in Moore, Oklahoma"
+- date: "1984"
+  text: "Diff'rent Strokes, as Sam McKinney"
+- date: "1985-11-15"
+  text: "The Twilight Zone, \"The Burning Man\""
+- date: "1990"
+  text: "Tiny Toon Adventures, as the voice of Montana Max"
+- date: "1991"
+  text: "Terminator 2: Judgment Day"
+- date: "1992"
+  text: "Refugee, the album of his band Bad4Good"
+- date: "2003"
+  text: "Xiaolin Showdown, as the voice of Jack Spicer"
 sources:
 - title: Danny Cooksey - Wikipedia
   url: https://en.wikipedia.org/wiki/Danny_Cooksey
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Danny Cooksey"
   url: https://www.wikidata.org/wiki/Q3015230
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:
