@@ -178,7 +178,7 @@ async function intro(browser) {
   }
   await ctx.close();
   const c = await browser.newContext(), q = await c.newPage();
-  await q.goto(`${base}/people/`);
+  await q.goto(`${base}/discover/`);
   await q.click('.site-header a[href="/"]');
   ok('intro: not when coming from another page of the site', !(await playing(q)));
   await c.close();
