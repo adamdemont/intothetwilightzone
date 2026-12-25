@@ -1,19 +1,41 @@
 name: Greta Lee
 roles:
 - actor
-born: '1983'
+born: "1983-03-07"
 born_place: "Los Angeles, California"
-bio: >-
-  Greta Lee appeared in "You Might Also Like" (2020), the second-season finale of the 2019 Twilight Zone, a consumer-culture
-  satire that brings back the Kanamits of "To Serve Man." She is known for Russian Doll and The Morning Show, and
-  received a Golden Globe nomination for starring in Celine Song's Past Lives (2023).
 relevance: core
 ids:
   wikidata: Q19517962
   imdb: nm2336966
+bio: >-
+  Greta Lee was Mrs. Ellen Jones in "You Might Also Like" (2020), a neighbor in a pastel world of perfect
+  comfort where everyone is waiting for a product called the Egg. Osgood Perkins wrote and directed it, and
+  it brings back the Kanamits of "To Serve Man." Born in Los Angeles, Lee studied theater at Northwestern
+  University. She made her television debut on Law & Order: SVU in 2006 and her Broadway debut the next year
+  in The 25th Annual Putnam County Spelling Bee. She was in Russian Doll from 2019 to 2022, and joined The
+  Morning Show in 2021, with an Emmy nomination. In 2023 she had the lead in Past Lives and was nominated
+  for a Golden Globe. She is the voice of Lilypad in Toy Story 5.
+timeline:
+- date: "1983-03-07"
+  text: "Born in Los Angeles, California"
+- date: "2006"
+  text: "Law & Order: SVU, her television debut"
+- date: "2007"
+  text: "Broadway debut"
+- date: "2019"
+  text: "Russian Doll"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"You Might Also Like,\" as Mrs. Ellen Jones"
+- date: "2021"
+  text: "The Morning Show"
+- date: "2023"
+  text: "Past Lives"
+- date: "2026"
+  text: "Toy Story 5, as the voice of Lilypad"
 sources:
 - title: Greta Lee - Wikipedia
   url: https://en.wikipedia.org/wiki/Greta_Lee
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: Greta Lee"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

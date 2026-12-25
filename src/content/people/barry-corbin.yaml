@@ -3,22 +3,45 @@ born: '1940-10-16'
 born_place: "Lamesa, Texas"
 roles:
 - actor
-bio: >-
-  Barry Corbin appeared in "Dead Run," the 1986 revival segment about a trucker who discovers he is hauling souls
-  to Hell. A Texas-born character actor, he played Maurice Minnifield on Northern Exposure and appeared in Urban
-  Cowboy, WarGames, Lonesome Dove and No Country for Old Men.
 relevance: core
 ids:
   wikidata: Q607678
   imdb: nm0179224
+bio: >-
+  Barry Corbin was Pete in "Dead Run" (1986), about an out-of-work trucker who takes a job hauling the souls
+  of the dead to Hell. Born in Lamesa, Texas, Corbin studied theater at Texas Tech, served in the Marine
+  Corps Reserve, and began as an actor of Shakespeare in the 1960s. He was in Dallas from 1979 to 1984 and
+  in WarGames (1983). He is best known as Maurice Minnifield of Northern Exposure (1990–95), with Emmy
+  nominations in 1993 and 1994. He was in No Country for Old Men (2007), and in long runs of One Tree Hill,
+  The Closer and The Ranch. In his eighties he has been in Yellowstone and Tulsa King. He was named to the
+  Texas Film Hall of Fame in 2012.
+timeline:
+- date: "1940-10-16"
+  text: "Born in Lamesa, Texas"
+- date: "1979"
+  text: "Dallas"
+- date: "1983"
+  text: "WarGames"
+- date: "1986-02-21"
+  text: "The Twilight Zone, \"Dead Run,\" as Pete"
+- date: "1990"
+  text: "Northern Exposure, as Maurice Minnifield"
+- date: "2007"
+  text: "No Country for Old Men"
+- date: "2012"
+  text: "Texas Film Hall of Fame"
+- date: "2022"
+  text: "Tulsa King"
 sources:
 - title: Barry Corbin - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Corbin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Barry Corbin"
   url: https://www.wikidata.org/wiki/Q607678
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -5,17 +5,39 @@ born: '1947-12-16'
 died: '2020-08-18'
 born_place: "London, United Kingdom"
 died_place: "Vienna, Austria"
-bio: >-
-  Ben Cross starred in "Devil's Alphabet" (1986), the 1980s revival's adaptation of Arthur Gray's ghost story about
-  a Victorian Cambridge club whose members swear to keep meeting after death. The English actor is best known as
-  Olympic sprinter Harold Abrahams in Chariots of Fire and played Sarek in Star Trek (2009).
 relevance: core
 ids:
   wikidata: Q708256
   imdb: nm0002027
+bio: >-
+  Ben Cross was Frederick in "Devil's Alphabet" (1986), about a circle of young friends in Victorian England
+  who swear to meet every year forever, a vow that binds them in ways they never imagined. Robert Hunter
+  wrote it from a story by Arthur Gray. Born in London, Cross entered the Royal Academy of Dramatic Art at
+  22. He was in A Bridge Too Far, and was the first Billy Flynn of Chicago in the West End, in 1978. He
+  became known around the world as the runner Harold Abrahams in Chariots of Fire (1981). He led two British
+  miniseries, The Citadel and The Far Pavilions. In 1991 he played the vampire Barnabas Collins in a new
+  version of Dark Shadows. He was Sarek, Spock's father, in Star Trek (2009), and Mr. Rabbit in Banshee.
+timeline:
+- date: "1947-12-16"
+  text: "Born in London, England"
+- date: "1978"
+  text: "Chicago, in the West End, as Billy Flynn"
+- date: "1981"
+  text: "Chariots of Fire, as Harold Abrahams"
+- date: "1983"
+  text: "The Citadel"
+- date: "1986-03-28"
+  text: "The Twilight Zone, \"Devil's Alphabet,\" as Frederick"
+- date: "1991"
+  text: "Dark Shadows, as Barnabas Collins"
+- date: "2009"
+  text: "Star Trek, as Sarek"
+- date: "2020-08-18"
+  text: "Dies in Vienna, Austria"
 sources:
 - title: Ben Cross - Wikipedia
   url: https://en.wikipedia.org/wiki/Ben_Cross
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Ben Cross"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

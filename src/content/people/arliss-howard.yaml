@@ -4,23 +4,46 @@ born_place: "Independence, Missouri"
 roles:
 - actor
 - director
-bio: >-
-  Arliss Howard starred in "Kentucky Rye" (1985), a 1985-revival segment about a drunk driver who enters a bar he
-  can never leave. He played Cowboy in Full Metal Jacket and appeared in The Lost World: Jurassic Park and Moneyball;
-  he is married to actress Debra Winger.
 relevance: core
 ids:
   wikidata: Q675776
   imdb: nm0397124
+bio: >-
+  Arliss Howard was the Stranger in "Kentucky Rye" (1985), about a businessman who wrecks his car after a
+  night of drinking and wanders into a tavern whose regulars seem eager to have him stay. John D. Hancock
+  directed it. Born in Independence, Missouri, Howard took a degree in English literature at Columbia
+  College in Missouri. Two years after his Twilight Zone he was Cowboy in Stanley Kubrick's Full Metal
+  Jacket. Natural Born Killers, The Lost World: Jurassic Park and Amistad followed in the 1990s. He directed
+  Big Bad Love (2001) and Dawn Anna. He was in the Broadway revival of Joe Turner's Come and Gone in 2009
+  and the series Rubicon. Later films include Moneyball (2011) and Mank (2020).
+timeline:
+- date: "1954-10-18"
+  text: "Born in Independence, Missouri"
+- date: "1985-10-11"
+  text: "The Twilight Zone, \"Kentucky Rye,\" as the Stranger"
+- date: "1987"
+  text: "Full Metal Jacket"
+- date: "1997"
+  text: "The Lost World: Jurassic Park and Amistad"
+- date: "2001"
+  text: "Directs Big Bad Love"
+- date: "2010"
+  text: "Rubicon"
+- date: "2011"
+  text: "Moneyball"
+- date: "2020"
+  text: "Mank"
 sources:
 - title: Arliss Howard - Wikipedia
   url: https://en.wikipedia.org/wiki/Arliss_Howard
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Arliss Howard"
   url: https://www.wikidata.org/wiki/Q675776
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

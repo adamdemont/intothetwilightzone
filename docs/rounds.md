@@ -184,3 +184,7 @@ accessibility, performance, security, rights and newcomer (11 seats).
 
 2026-12-25. Fifty-one more biographies of actors and a director of the 1985 and 2002 series, each read against a published source and our own cast lists.
 688 of 1876 people records are now under 60 words (759 at the third scorecard).
+
+## R20 The best-known names still short
+
+2026-12-25. Thirty-five more biographies, chosen by how likely a visitor is to look the person up, and one correction. 653 people records are now under 60 words.

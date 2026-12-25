@@ -1,18 +1,41 @@
 name: Zeljko Ivanek
 roles:
 - actor
+born_place: "Ljubljana, Slovenia"
 born: '1957-08-15'
-bio: >-
-  Zeljko Ivanek appeared in "The Lineman" (2002), the UPN revival episode directed by Jonathan Frakes. The Slovenian-born
-  American actor won an Emmy for Damages, played Assistant State's Attorney Ed Danvers on Homicide: Life on the
-  Street, and appeared in Three Billboards Outside Ebbing, Missouri.
 relevance: core
+bio: >-
+  Željko Ivanek was the head of the emergency room in "The Lineman" (2002), about a telephone lineman,
+  played by Jeremy Piven, who survives a lightning strike and finds that he can hear what other people
+  think. Jonathan Frakes directed it. Born in Ljubljana, in what is now Slovenia, Ivanek studied theater at
+  Yale and then at the London Academy of Music and Dramatic Art. He won a Drama Desk Award for Cloud 9 in
+  1981, the year of his Broadway debut, and has had three Tony nominations. On television he was the
+  prosecutor Ed Danvers on Homicide: Life on the Street, Governor Devlin on Oz, and Andre Drazen in the
+  first season of 24. He won an Emmy in 2008 as Ray Fiske in Damages. Later work includes Madam Secretary
+  and The Walking Dead: Dead City.
+timeline:
+- date: "1957-08-15"
+  text: "Born in Ljubljana, Slovenia"
+- date: "1981"
+  text: "Drama Desk Award for Cloud 9"
+- date: "1993"
+  text: "Homicide: Life on the Street, as Ed Danvers"
+- date: "1997"
+  text: "Oz, as Governor Devlin"
+- date: "2002-10-23"
+  text: "The Twilight Zone, \"The Lineman,\" as the ER chief"
+- date: "2008"
+  text: "Emmy for Damages"
+- date: "2014"
+  text: "Madam Secretary"
 sources:
 - title: Zeljko Ivanek - Wikipedia
   url: https://en.wikipedia.org/wiki/Zeljko_Ivanek
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

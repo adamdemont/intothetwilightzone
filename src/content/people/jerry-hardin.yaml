@@ -3,17 +3,36 @@ roles:
 - actor
 born: '1929-11-20'
 born_place: "Dallas, Texas"
-bio: >-
-  Jerry Hardin appeared in "Profile in Silver" (1986), the 1980s-revival segment in which a time-traveling historian
-  intervenes in the Kennedy assassination. A prolific character actor, he is best known as the informant Deep Throat
-  on The X-Files and appeared in Tightrope and The Firm.
 relevance: core
 ids:
   wikidata: Q2733992
   imdb: nm0362222
+bio: >-
+  Jerry Hardin was Lyndon B. Johnson in "Profile in Silver" (1986), in which a historian from the future
+  goes to see the assassination of President Kennedy and is tempted to stop it. Andrew Robinson was Kennedy
+  and Lane Smith the historian. Born in Dallas, Texas, where the story is set, Hardin won a scholarship to
+  Southwestern University and then trained in London at the Royal Academy of Dramatic Art, which he left
+  with a diploma in 1953. His first notable film was Thunder Road (1958). He was in Reds, Cujo, Big Trouble
+  in Little China and The Firm. Television viewers know him best as Deep Throat, the informant who helps
+  Agent Mulder in the first season of The X-Files (1993–94). He was also a guest on Star Trek: The Next
+  Generation and Voyager.
+timeline:
+- date: "1929-11-20"
+  text: "Born in Dallas, Texas"
+- date: "1953"
+  text: "Diploma, Royal Academy of Dramatic Art"
+- date: "1958"
+  text: "Thunder Road"
+- date: "1981"
+  text: "Reds"
+- date: "1986-03-07"
+  text: "The Twilight Zone, \"Profile in Silver,\" as Lyndon B. Johnson"
+- date: "1993"
+  text: "The X-Files, as Deep Throat; The Firm"
 sources:
 - title: Jerry Hardin - Wikipedia
   url: https://en.wikipedia.org/wiki/Jerry_Hardin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Jerry Hardin"
@@ -21,6 +40,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

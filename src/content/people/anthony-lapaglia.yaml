@@ -3,17 +3,36 @@ roles:
 - actor
 born: '1959-01-31'
 born_place: "Adelaide, Australia"
-bio: >-
-  Anthony LaPaglia appeared early in his career in "The Last Defender of Camelot" (1986), George R. R. Martin's
-  revival adaptation of Roger Zelazny's story in which an immortal Lancelot faces Morgan le Fay in the present day.
-  The Australian actor starred as Jack Malone on Without a Trace and won an Emmy as Daphne's brother Simon on Frasier.
 relevance: core
 ids:
   wikidata: Q308124
   imdb: nm0001439
+bio: >-
+  Anthony LaPaglia had one of his first parts in "The Last Defender of Camelot" (1986), as a punk in a story
+  that brings Lancelot, Morgan le Fay and Merlin into the present day. George R. R. Martin wrote it from
+  Roger Zelazny's story. Born in Adelaide, Australia, LaPaglia moved to the United States around 1982, and
+  his earliest screen credit is of 1985. He won a Tony in 1998 for A View from the Bridge. He won an Emmy as
+  Simon Moon, Daphne's brother, on Frasier, and a Golden Globe as Jack Malone, the lead of Without a Trace
+  (2002–09). In Australia he has won three awards from its film academy, for Lantana, Balibo and Nitram.
+timeline:
+- date: "1959-01-31"
+  text: "Born in Adelaide, Australia"
+- date: "1986-04-11"
+  text: "The Twilight Zone, \"The Last Defender of Camelot,\" as a punk"
+- date: "1998"
+  text: "Tony for A View from the Bridge"
+- date: "2001"
+  text: "Lantana"
+- date: "2002"
+  text: "Emmy for Frasier; Without a Trace, as Jack Malone"
+- date: "2004"
+  text: "Golden Globe for Without a Trace"
+- date: "2009"
+  text: "Balibo"
 sources:
 - title: Anthony LaPaglia - Wikipedia
   url: https://en.wikipedia.org/wiki/Anthony_LaPaglia
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Anthony LaPaglia"
@@ -21,6 +40,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

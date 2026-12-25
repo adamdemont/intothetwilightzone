@@ -4,17 +4,38 @@ born_place: "Vancouver, Canada"
 roles:
 - actor
 - director
-bio: >-
-  Jason Priestley appeared as himself in "Blurryman," the 2019 first-season finale of the Jordan Peele revival,
-  an episode set behind the scenes of The Twilight Zone itself. The Canadian actor became a teen idol as Brandon
-  Walsh on Beverly Hills, 90210, and later directed television and starred in Call Me Fitz and Private Eyes.
 relevance: core
 ids:
   wikidata: Q311769
   imdb: nm0000594
+bio: >-
+  Jason Priestley plays himself in "Blurryman" (2019), the last episode of the first season of the 2019
+  series. The story is set among the people who make The Twilight Zone, and follows a writer who sees a
+  blurry figure in the background of the show's own footage. Born in Vancouver, Canada, the son of an actor
+  and acting coach, Priestley had a guest part on Airwolf in 1987 and was a regular on Sister Kate. He was
+  Brandon Walsh on Beverly Hills, 90210 from 1990, with two Golden Globe nominations. His films include Love
+  and Death on Long Island (1997). He starred in the Canadian comedy Call Me Fitz and the detective series
+  Private Eyes, directed his first feature, Cas & Dylan, in 2013, and was named to Canada's Walk of Fame in
+  2016.
+timeline:
+- date: "1969-08-28"
+  text: "Born in Vancouver, Canada"
+- date: "1990"
+  text: "Beverly Hills, 90210, as Brandon Walsh"
+- date: "1997"
+  text: "Love and Death on Long Island"
+- date: "2010"
+  text: "Call Me Fitz"
+- date: "2013"
+  text: "Directs Cas & Dylan"
+- date: "2016"
+  text: "Private Eyes; Canada's Walk of Fame"
+- date: "2019-05-30"
+  text: "The Twilight Zone, \"Blurryman,\" as himself"
 sources:
 - title: Jason Priestley - Wikipedia
   url: https://en.wikipedia.org/wiki/Jason_Priestley
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019) - Jason Priestley - TVmaze
   url: https://www.tvmaze.com/characters/629889/the-twilight-zone-jason-priestley
 - title: "Wikidata: Jason Priestley"
@@ -22,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

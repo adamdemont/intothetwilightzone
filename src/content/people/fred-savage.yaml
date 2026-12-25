@@ -4,17 +4,36 @@ roles:
 - director
 born: '1976-07-09'
 born_place: "Chicago, Illinois"
-bio: >-
-  Fred Savage made one of his first screen appearances in "What Are Friends For?" (1986), the 1985 revival segment
-  in which a boy's imaginary friend turns out to have once been his father's. He played Kevin Arnold on The Wonder
-  Years and the grandson in The Princess Bride, and later directed episodes of many television comedies.
 relevance: core
 ids:
   wikidata: Q447392
   imdb: nm0000625
+bio: >-
+  Fred Savage was ten when he played Jeff Mattingly in "What Are Friends For?" (1986), a boy at a lakeside
+  cabin whose new playmate in the woods turns out to be someone his father knew as a child. Tom Skerritt
+  played the father and Lukas Haas the friend, and J. Michael Straczynski wrote it. It was among Savage's
+  first parts. Born in Chicago, he was the grandson in The Princess Bride the next year, and in Vice Versa
+  won a Saturn Award. As Kevin Arnold on The Wonder Years, from 1988 to 1993, he had two Emmy nominations
+  and two for the Golden Globe. He took a degree in English at Stanford in 1999. He directed his first
+  episode on his own comedy, Working, and went on to direct a great deal of television. Later acting work
+  includes The Grinder and Friends from College.
+timeline:
+- date: "1976-07-09"
+  text: "Born in Chicago, Illinois"
+- date: "1986-10-04"
+  text: "The Twilight Zone, \"What Are Friends For?,\" as Jeff Mattingly"
+- date: "1987"
+  text: "The Princess Bride"
+- date: "1988"
+  text: "The Wonder Years, as Kevin Arnold"
+- date: "1997"
+  text: "Working, where he first directs"
+- date: "2015"
+  text: "The Grinder"
 sources:
 - title: Fred Savage - Wikipedia
   url: https://en.wikipedia.org/wiki/Fred_Savage
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Fred Savage"
@@ -22,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 - child-actor

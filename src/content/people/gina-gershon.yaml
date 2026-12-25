@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1962-06-10'
 born_place: "Los Angeles, California"
-bio: >-
-  Gina Gershon appeared early in her career in "Time and Teresa Golowitz" (1987), a revival episode in which a dying
-  songwriter bargains with the Devil to relive a night from his youth. She went on to star in Bound (1996), Face/Off
-  (1997) and Showgirls, and on Broadway played Sally Bowles in Cabaret.
 relevance: core
 ids:
   wikidata: Q229325
   imdb: nm0000153
+bio: >-
+  Gina Gershon was Laura in "Time and Teresa Golowitz" (1987), in which a Broadway composer who has just
+  died is offered one night of his teenage years again. Alan Brennert wrote it, and it came early in her
+  career. Born in Los Angeles, she took a degree at New York University in 1983 and studied at the Circle in
+  the Square school. She had been in Pretty in Pink the year before, and Cocktail and Red Heat came the year
+  after. She is best known for three films in three years: Showgirls (1995), Bound (1996), by the
+  Wachowskis, and Face/Off (1997). Later films include The Insider, Killer Joe, which won her an award from
+  the Toronto critics, and Emily the Criminal. On television she has been in Rescue Me and Riverdale.
+timeline:
+- date: "1962-06-10"
+  text: "Born in Los Angeles, California"
+- date: "1986"
+  text: "Pretty in Pink"
+- date: "1987-07-10"
+  text: "The Twilight Zone, \"Time and Teresa Golowitz,\" as Laura"
+- date: "1995"
+  text: "Showgirls"
+- date: "1996"
+  text: "Bound"
+- date: "1997"
+  text: "Face/Off"
+- date: "2011"
+  text: "Killer Joe"
+- date: "2022"
+  text: "Emily the Criminal"
 sources:
 - title: Gina Gershon - Wikipedia
   url: https://en.wikipedia.org/wiki/Gina_Gershon
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Gina Gershon"
@@ -21,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

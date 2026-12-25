@@ -3,23 +3,44 @@ born: '1953-12-31'
 born_place: "Boston, Massachusetts"
 roles:
 - actor
-bio: >-
-  James Remar appeared in "Cradle of Darkness" (2002), the 2002 revival episode in which a woman travels back in
-  time to kill the infant Adolf Hitler. He is known for The Warriors, 48 Hrs., Dexter (Harry Morgan) and Sex and
-  the City.
 relevance: core
 ids:
   wikidata: Q441913
   imdb: nm0001664
+bio: >-
+  James Remar was Alois Hitler, the father, in "Cradle of Darkness" (2002), in which a woman from the future
+  takes a job in a house in Austria in 1889, where there is a newborn named Adolf. Katherine Heigl played
+  the woman, and Jean de Segonzac directed. Born in Boston, Remar studied at the Neighborhood Playhouse in
+  New York. He came to notice in The Warriors (1979) and 48 Hrs. (1982), and was in The Cotton Club (1984).
+  He had a recurring part on Sex and the City when he made his Twilight Zone. He is best known now as Harry
+  Morgan, the father on Dexter (2006–13), and came back to the role in Dexter: Resurrection (2025). Other
+  late work includes Black Lightning and Oppenheimer.
+timeline:
+- date: "1953-12-31"
+  text: "Born in Boston, Massachusetts"
+- date: "1979"
+  text: "The Warriors"
+- date: "1982"
+  text: "48 Hrs."
+- date: "2001"
+  text: "Sex and the City"
+- date: "2002-10-02"
+  text: "The Twilight Zone, \"Cradle of Darkness,\" as Alois Hitler"
+- date: "2006"
+  text: "Dexter, as Harry Morgan"
+- date: "2023"
+  text: "Oppenheimer"
 sources:
 - title: James Remar - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Remar
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: James Remar"
   url: https://www.wikidata.org/wiki/Q441913
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

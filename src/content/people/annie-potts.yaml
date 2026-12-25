@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1952-10-28'
 born_place: "Nashville, Tennessee"
-bio: >-
-  Annie Potts played the wife of a salesman (Robert Klein) whose world's words suddenly change meaning in "Wordplay"
-  (1985), the first segment broadcast by the 1980s revival. She is known as Janine in Ghostbusters, Mary Jo on Designing
-  Women, the voice of Bo Peep in Toy Story and Meemaw on Young Sheldon.
 relevance: core
 ids:
   wikidata: Q253536
   imdb: nm0001633
+bio: >-
+  Annie Potts was Kathy Lowery in "Wordplay" (1985), the wife of a salesman to whom everyone's words have
+  stopped making sense, hers among them. Wes Craven directed it, and it was one of the stories of the
+  opening night of the 1985 series. Born in Nashville, Tennessee, she took a theater degree at Stephens
+  College in Missouri. Corvette Summer (1978), her first film, brought a Golden Globe nomination, and
+  Heartaches won her a Genie in Canada. She was Janine in Ghostbusters (1984) and has come back in its
+  sequels. She starred in Designing Women from 1986 to 1993, and had an Emmy nomination for Love & War.
+  Since 1995 she has been the voice of Bo Peep in the Toy Story films, and from 2017 to 2024 she was the
+  grandmother on Young Sheldon.
+timeline:
+- date: "1952-10-28"
+  text: "Born in Nashville, Tennessee"
+- date: "1978"
+  text: "Corvette Summer, her first film"
+- date: "1984"
+  text: "Ghostbusters, as Janine Melnitz"
+- date: "1985-10-04"
+  text: "The Twilight Zone, \"Wordplay,\" as Kathy Lowery"
+- date: "1986"
+  text: "Designing Women"
+- date: "1995"
+  text: "Toy Story, as the voice of Bo Peep"
+- date: "2017"
+  text: "Young Sheldon"
 sources:
 - title: Annie Potts - Wikipedia
   url: https://en.wikipedia.org/wiki/Annie_Potts
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Annie Potts"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

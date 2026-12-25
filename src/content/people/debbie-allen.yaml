@@ -8,20 +8,44 @@ tz_credits:
   ref: 2002/the-monsters-are-on-maple-street
 born: '1950-01-16'
 born_place: "Houston, Texas"
-bio: >-
-  Dancer, choreographer, actress and director Debbie Allen directed The Monsters Are on Maple Street for
-  the 2002 revival, an update of Serling's 1960 parable of mob paranoia recast in a post-9/11 suburb.
-  She is best known for Fame and for producing and directing A Different World and Grey's Anatomy.
 ids:
   wikidata: Q263501
   imdb: nm0000739
+bio: >-
+  Debbie Allen directed "The Monsters Are on Maple Street" (2003), which moves Rod Serling's story of 1960
+  to a suburb of the 2000s, where frightened neighbors take a newly arrived family for terrorists. Born in
+  Houston, Texas, she trained at the Houston Ballet Academy, took a degree at Howard University and studied
+  acting at HB Studio in New York. She made her Broadway debut in Purlie (1970) and created the part of
+  Beneatha in Raisin (1973). She was in the film of Fame (1980), and in the series (1982–87) as actor and
+  choreographer, with a Golden Globe and Emmys. She produced and directed A Different World, 83 episodes of
+  it, and has worked on Grey's Anatomy since 2011. She founded the Debbie Allen Dance Academy in 2001 and
+  was a Kennedy Center honoree in 2020.
+timeline:
+- date: "1950-01-16"
+  text: "Born in Houston, Texas"
+- date: "1970"
+  text: "Purlie, her Broadway debut"
+- date: "1982"
+  text: "Fame, as actor and choreographer"
+- date: "1988"
+  text: "A Different World, as producer and director"
+- date: "2001"
+  text: "Founds the Debbie Allen Dance Academy"
+- date: "2003-02-19"
+  text: "The Twilight Zone, \"The Monsters Are on Maple Street,\" as director"
+- date: "2011"
+  text: "Grey's Anatomy"
+- date: "2020"
+  text: "Kennedy Center honoree"
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: Debbie Allen - Wikipedia
   url: https://en.wikipedia.org/wiki/Debbie_Allen
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Debbie Allen"
   url: https://www.wikidata.org/wiki/Q263501
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

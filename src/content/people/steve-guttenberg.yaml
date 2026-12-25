@@ -3,17 +3,38 @@ born: '1958-08-24'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Steve Guttenberg starred as Buzzy Crocker, a disgraced reporter investigating a 1939 elevator disappearance, in
-  Tower of Terror (1997), Disney's TV film based on The Twilight Zone Tower of Terror ride. He is best known for
-  Police Academy, Cocoon, Three Men and a Baby and Short Circuit.
 relevance: core
 ids:
   wikidata: Q318685
   imdb: nm0000430
+bio: >-
+  Steve Guttenberg starred in Tower of Terror (1997), the Disney television film based on The Twilight Zone
+  Tower of Terror ride. He was Buzzy Crocker, a disgraced reporter who looks into the people who vanished
+  from a hotel elevator on Halloween night in 1939. Born in Brooklyn, New York, he studied in a summer
+  program at the Juilliard School under John Houseman while he was still in high school. Diner (1982)
+  brought him notice, and he was then one of the busiest actors of the 1980s: four Police Academy films from
+  1984, Cocoon (1985), Short Circuit (1986) and Three Men and a Baby (1987), which won a People's Choice
+  Award. Later he had recurring parts on Veronica Mars, Ballers and The Goldbergs. He has had a star on the
+  Hollywood Walk of Fame since 2011.
+timeline:
+- date: "1958-08-24"
+  text: "Born in Brooklyn, New York"
+- date: "1982"
+  text: "Diner"
+- date: "1984"
+  text: "Police Academy"
+- date: "1985"
+  text: "Cocoon"
+- date: "1987"
+  text: "Three Men and a Baby"
+- date: "1997"
+  text: "Tower of Terror, as Buzzy Crocker"
+- date: "2011"
+  text: "Star on the Hollywood Walk of Fame"
 sources:
 - title: Steve Guttenberg - Wikipedia
   url: https://en.wikipedia.org/wiki/Steve_Guttenberg
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Tower of Terror (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Tower_of_Terror_(1997_film)
 - title: "Wikidata: Steve Guttenberg"
@@ -21,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - tower-of-terror
 categories:

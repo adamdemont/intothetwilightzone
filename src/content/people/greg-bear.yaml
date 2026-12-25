@@ -4,17 +4,42 @@ roles:
 born: '1951-08-20'
 died: '2022-11-19'
 born_place: "San Diego, California"
-bio: >-
-  Greg Bear wrote the story "Dead Run," about a trucker hired to haul souls to Hell, which became a 1986 segment
-  of the 1980s revival adapted by Alan Brennert. A multiple Hugo and Nebula winner, he wrote Blood Music, Eon, The
-  Forge of God and Darwin's Radio.
 relevance: core
 ids:
   wikidata: Q317491
   imdb: nm1095177
+bio: >-
+  Greg Bear wrote the story behind "Dead Run" (1986), about a trucker who hauls the souls of the dead to
+  Hell and begins to ask who is being sent there. Alan Brennert wrote the script, and Steve Railsback played
+  the driver. Born in San Diego, California, Bear sold his first story in 1967, while still in his teens,
+  and took a degree at San Diego State University. He was one of the founders of San Diego Comic-Con. His
+  breakthrough came with "Blood Music," which won the Hugo and the Nebula in 1984, and which he made into a
+  novel the next year. "Tangents" won both awards again in 1987. The novels Moving Mars and Darwin's Radio
+  each won a Nebula. Others include Eon, The Forge of God and Queen of Angels. The Unfinished Land (2021)
+  was his last.
+timeline:
+- date: "1951-08-20"
+  text: "Born in San Diego, California"
+- date: "1967"
+  text: "Sells his first story"
+- date: "1984"
+  text: "Hugo and Nebula awards for \"Blood Music\""
+- date: "1985"
+  text: "Eon, and the novel of Blood Music"
+- date: "1986-02-21"
+  text: "The Twilight Zone, \"Dead Run,\" from his story"
+- date: "1987"
+  text: "Hugo and Nebula awards for \"Tangents\""
+- date: "1995"
+  text: "Nebula Award for Moving Mars"
+- date: "2001"
+  text: "Nebula Award for Darwin's Radio"
+- date: "2022-11-19"
+  text: "Dies, aged 71"
 sources:
 - title: Greg Bear - Wikipedia
   url: https://en.wikipedia.org/wiki/Greg_Bear
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Greg Bear"
@@ -22,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers

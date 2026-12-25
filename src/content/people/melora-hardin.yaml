@@ -3,23 +3,46 @@ roles:
 - actor
 born: '1967-06-29'
 born_place: "Houston, Texas"
-bio: >-
-  Melora Hardin appeared in Disney's Tower of Terror (1997), the TV film based on the Twilight Zone Tower of Terror
-  ride, set around five people who vanished from a Hollywood hotel elevator on Halloween 1939. She played Jan Levinson
-  on The Office and Tammy Cashman on Transparent, and was an early child actor in Little House on the Prairie.
 relevance: core
 ids:
   wikidata: Q269901
   imdb: nm0002124
+bio: >-
+  Melora Hardin was in Tower of Terror (1997), the Disney television film based on The Twilight Zone Tower
+  of Terror ride, about the people who vanished from a hotel elevator on Halloween night in 1939. Born in
+  Houston, Texas, she was a child actor, with a series of her own, Thunder, in 1977 and 1978. She is a
+  graduate of Sarah Lawrence College. She was Trudy on Monk, and Jan Levinson on The Office, whose cast won
+  two Screen Actors Guild awards while she was in it. She was Tammy Cashman on Transparent, with an Emmy
+  nomination in 2016, and Jacqueline Carlyle on The Bold Type (2017–21). She made her Broadway debut in
+  Chicago in 2008 and returned in McNeal in 2024.
+timeline:
+- date: "1967-06-29"
+  text: "Born in Houston, Texas"
+- date: "1977"
+  text: "Thunder"
+- date: "1997"
+  text: "Tower of Terror"
+- date: "2004"
+  text: "Monk, as Trudy Monk"
+- date: "2005"
+  text: "The Office, as Jan Levinson"
+- date: "2008"
+  text: "Chicago, her Broadway debut"
+- date: "2014"
+  text: "Transparent, as Tammy Cashman"
+- date: "2017"
+  text: "The Bold Type"
 sources:
 - title: Melora Hardin - Wikipedia
   url: https://en.wikipedia.org/wiki/Melora_Hardin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Melora Hardin"
   url: https://www.wikidata.org/wiki/Q269901
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - tower-of-terror
 categories:

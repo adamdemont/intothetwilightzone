@@ -3,17 +3,40 @@ roles:
 - writer
 born: '1953-12-15'
 born_place: "Brooklyn, New York"
-bio: >-
-  J. M. DeMatteis wrote "The Girl I Married" (1987), one of the short episodes of the revival's final CBS season.
-  He is best known as a comic book writer: Kraven's Last Hunt for Spider-Man, the comic-relief Justice League International
-  with Keith Giffen, and the painted fantasy Moonshadow. He has also written widely for animated series.
 relevance: core
 ids:
   wikidata: Q354298
   imdb: nm0218204
+bio: >-
+  J. M. DeMatteis wrote "The Girl I Married" (1987), in which a husband and wife each miss the idealist they
+  once married, until those younger selves begin to appear. Philip DeGuere, who ran the 1985 series,
+  directed it, with James Whitmore Jr. and Linda Kelsey. Born in Brooklyn, New York, DeMatteis is above all
+  a writer of comic books. His first story for DC, "The Blood Boat!", came out in Weird War Tales in 1978.
+  At Marvel he wrote The Defenders and Captain America, and Moonshadow (1985), a painted fantasy. In the
+  year of his Twilight Zone he wrote "Kraven's Last Hunt," one of the best known of all Spider-Man stories,
+  and began Justice League International. He won an Eisner Award in 2004. San Diego Comic-Con gave him its
+  Inkpot Award in 2025.
+timeline:
+- date: "1953-12-15"
+  text: "Born in Brooklyn, New York"
+- date: "1978"
+  text: "\"The Blood Boat!\" in Weird War Tales"
+- date: "1980"
+  text: "The Defenders"
+- date: "1985"
+  text: "Moonshadow"
+- date: "1987"
+  text: "Kraven's Last Hunt; Justice League International"
+- date: "1987-07-17"
+  text: "The Twilight Zone, \"The Girl I Married,\" as writer"
+- date: "2004"
+  text: "Eisner Award"
+- date: "2025"
+  text: "Inkpot Award"
 sources:
 - title: J. M. DeMatteis - Wikipedia
   url: https://en.wikipedia.org/wiki/J._M._DeMatteis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: J. M. DeMatteis"
@@ -21,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers

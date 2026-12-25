@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1963-10-14'
 born_place: "Chattanooga, Tennessee"
-bio: >-
-  Lori Petty starred in "The Library" (1986), the 1985 revival segment in which a temporary librarian finds the
-  books of a strange library hold the life stories of everyone alive and can be rewritten. She is known for Point
-  Break, A League of Their Own and Tank Girl, and later played Lolly Whitehill on Orange Is the New Black.
 relevance: core
 ids:
   wikidata: Q261639
   imdb: nm0001614
+bio: >-
+  Lori Petty was Lori Pendleton, the sister of the main character, in "The Library" (1986), about a place
+  whose books hold the life of everyone on Earth and can be rewritten. It was one of her first parts. Born
+  in Chattanooga, Tennessee, she went to high school in Sioux City, Iowa, and worked as a graphic designer
+  in Omaha before she acted. She made her debut on All My Children in 1985. She was in Point Break (1991), A
+  League of Their Own (1992) and Free Willy, and had the title role in Tank Girl (1995). She created and
+  starred in the comedy Lush Life, and wrote and directed The Poker House (2008). She was Lolly on Orange Is
+  the New Black, and has since been in Station Eleven and NCIS: Origins.
+timeline:
+- date: "1985"
+  text: "All My Children, her debut"
+- date: "1986-03-28"
+  text: "The Twilight Zone, \"The Library,\" as Lori Pendleton"
+- date: "1991"
+  text: "Point Break"
+- date: "1992"
+  text: "A League of Their Own"
+- date: "1995"
+  text: "Tank Girl"
+- date: "2008"
+  text: "Writes and directs The Poker House"
+- date: "2014"
+  text: "Orange Is the New Black"
+- date: "2021"
+  text: "Station Eleven"
 sources:
 - title: Lori Petty - Wikipedia
   url: https://en.wikipedia.org/wiki/Lori_Petty
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Lori Petty"
@@ -21,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:
