@@ -1,6 +1,7 @@
 name: Andrew McCarthy
 roles:
 - actor
+born_place: "Westfield, New Jersey"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: The Monsters Are on Maple Street
@@ -8,10 +9,34 @@ tz_credits:
   ref: 2002/the-monsters-are-on-maple-street
 born: '1962-11-29'
 bio: >-
-  Andrew McCarthy was a core member of the 1980s Brat Pack in Pretty in Pink and St. Elmo's Fire, later
-  becoming a television director and an award-winning travel writer. He starred in "The Monsters Are on
-  Maple Street," the 2002 series' updating of Rod Serling's classic tale of neighborly suspicion.
+  Andrew McCarthy was Will Marshall in "The Monsters Are on Maple Street" (2003), which moves Rod Serling's
+  story of 1960 to a suburb of the 2000s. The power fails, and the neighbors turn on a family who have just
+  moved in. Born in Westfield, New Jersey, he studied at New York University for two years. He was one of
+  the young actors the press called the Brat Pack, in Class (1983), St. Elmo's Fire (1985) and Pretty in
+  Pink (1986), and then in Mannequin and Weekend at Bernie's. On Broadway he was in The Boys of Winter and
+  Side Man. He has directed episodes of Gossip Girl, White Collar, The Blacklist and Orange Is the New
+  Black. As a travel writer he was named Travel Journalist of the Year in 2010, and his books include The
+  Longest Way Home and Brat: An '80s Story.
+timeline:
+- date: "1962-11-29"
+  text: "Born in Westfield, New Jersey"
+- date: "1983"
+  text: "Class"
+- date: "1985"
+  text: "St. Elmo's Fire"
+- date: "1986"
+  text: "Pretty in Pink"
+- date: "2003-02-19"
+  text: "The Twilight Zone, \"The Monsters Are on Maple Street,\" as Will Marshall"
+- date: "2012"
+  text: "The Longest Way Home"
+- date: "2021"
+  text: "Brat: An '80s Story"
 sources:
+- title: "Andrew McCarthy - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Andrew_McCarthy
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

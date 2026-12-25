@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1936-06-04'
 born_place: "Chicago, Illinois"
-bio: >-
-  Bruce Dern guest-starred in "To Hang a Dead Man" (1966), an episode of Rod Serling's western The Loner, early
-  in a career of volatile character parts. He earned Academy Award nominations for Coming Home and Nebraska, the
-  latter also winning him Cannes's best-actor prize.
 relevance: related
 ids:
   wikidata: Q357001
   imdb: nm0001136
+bio: >-
+  Bruce Dern was Lud Grant in "To Hang a Dead Man" (1966), the last episode of Rod Serling's western The
+  Loner. Born in Chicago, he trained at the Actors Studio in New York with Elia Kazan and Lee Strasberg. He
+  had a small part as the sailor in Marnie (1964), and was in The Trip and They Shoot Horses, Don't They? He
+  was Asa Watts in The Cowboys (1972), and in the same year Freeman Lowell in the science fiction film
+  Silent Running. He was Tom Buchanan in The Great Gatsby (1974). He had an Academy Award nomination for
+  Coming Home (1978) and another, as best actor, for Nebraska (2013), which also won him the acting prize at
+  Cannes.
+timeline:
+- date: "1936-06-04"
+  text: "Born in Chicago, Illinois"
+- date: "1964"
+  text: "Marnie"
+- date: "1966-03-12"
+  text: "The Loner, \"To Hang a Dead Man,\" as Lud Grant"
+- date: "1972"
+  text: "Silent Running and The Cowboys"
+- date: "1978"
+  text: "Coming Home"
+- date: "1983"
+  text: "Silver Bear at Berlin for That Championship Season"
+- date: "2013"
+  text: "Nebraska, and the best actor prize at Cannes"
 sources:
 - title: Bruce Dern - Wikipedia
   url: https://en.wikipedia.org/wiki/Bruce_Dern
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Bruce Dern"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

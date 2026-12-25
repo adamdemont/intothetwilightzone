@@ -5,17 +5,38 @@ born: '1931-07-04'
 died: '1977-06-02'
 born_place: "Glengormley, United Kingdom"
 died_place: "Northridge, California"
-bio: >-
-  Stephen Boyd starred as agent Grant in Fantastic Voyage (1966), based on a story by Twilight Zone writer Jerome
-  Bixby and Otto Klement. The Northern Irish actor won a Golden Globe as Messala in Ben-Hur and appeared in The
-  Fall of the Roman Empire.
 relevance: related
 ids:
   wikidata: Q683299
   imdb: nm0000963
+bio: >-
+  Stephen Boyd was the lead of Fantastic Voyage (1966), as Grant, the agent sent along with a medical crew
+  made small enough to travel through a human body. The story was by Otto Klement and Jerome Bixby, whose
+  short story "It's a Good Life" Rod Serling had made into a Twilight Zone episode. Born William Millar in
+  County Antrim, Northern Ireland, Boyd left school at 14 and learned the theater with the Ulster Group
+  Theatre. In 1950 he toured the United States as Stanley in A Streetcar Named Desire. The Man Who Never Was
+  (1956) made him known, and he won a Golden Globe as Messala in Ben-Hur (1959). Billy Rose's Jumbo, The
+  Fall of the Roman Empire, Genghis Khan and Shalako are among his other films. A plaque near his birthplace
+  has honored him since 2018.
+timeline:
+- date: "1931-07-04"
+  text: "Born in County Antrim, Northern Ireland"
+- date: "1956"
+  text: "The Man Who Never Was"
+- date: "1959"
+  text: "Ben-Hur, as Messala"
+- date: "1962"
+  text: "Billy Rose's Jumbo"
+- date: "1964"
+  text: "The Fall of the Roman Empire"
+- date: "1966"
+  text: "Fantastic Voyage, as Grant"
+- date: "1977-06-02"
+  text: "Dies in Northridge, California"
 sources:
 - title: Stephen Boyd - Wikipedia
   url: https://en.wikipedia.org/wiki/Stephen_Boyd
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Fantastic Voyage - Wikipedia
   url: https://en.wikipedia.org/wiki/Fantastic_Voyage
 - title: "Wikidata: Stephen Boyd"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

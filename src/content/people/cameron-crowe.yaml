@@ -4,18 +4,38 @@ roles:
 - writer
 born: '1957-07-13'
 born_place: "Palm Springs, California"
-bio: >-
-  Cameron Crowe directed Vanilla Sky (2001), in which a television in the hero's nightmare plays a Twilight Zone
-  episode, foreshadowing the film's own dream-trap reveal. A former Rolling Stone writer, he wrote Fast Times at
-  Ridgemont High, directed Say Anything and Jerry Maguire, and won the Academy Award for the screenplay of Almost
-  Famous.
 relevance: tangential
 ids:
   wikidata: Q318287
   imdb: nm0001081
+bio: >-
+  Cameron Crowe directed Vanilla Sky (2001). In a nightmare of its hero's, a television is playing "Shadow
+  Play," the Twilight Zone episode about a man trapped in a dream that keeps coming back, which quietly
+  gives away the secret of the film. Born in Palm Springs, California, Crowe was still a teenager when he
+  began to write for Rolling Stone in 1973, and he went on to interview many of the rock musicians of the
+  time. He posed as a student for a book about a San Diego high school, and turned it into the screenplay of
+  Fast Times at Ridgemont High (1982). He wrote and directed Say Anything..., Singles and Jerry Maguire.
+  Almost Famous (2000), drawn from his years at the magazine, won him the Academy Award for original
+  screenplay, and he later helped to make it a Broadway musical.
+timeline:
+- date: "1957-07-13"
+  text: "Born in Palm Springs, California"
+- date: "1973"
+  text: "Begins to write for Rolling Stone"
+- date: "1982"
+  text: "Fast Times at Ridgemont High, his first screenplay"
+- date: "1989"
+  text: "Say Anything..."
+- date: "1996"
+  text: "Jerry Maguire"
+- date: "2000"
+  text: "Almost Famous, and an Academy Award"
+- date: "2001"
+  text: "Vanilla Sky"
 sources:
 - title: Cameron Crowe - Wikipedia
   url: https://en.wikipedia.org/wiki/Cameron_Crowe
+  note: "Career, dates and places. Read 2026-12-25."
 - title: TV Tropes - Referenced By / The Twilight Zone
   url: https://tvtropes.org/pmwiki/pmwiki.php/ReferencedBy/TheTwilightZone
 - title: "Wikidata: Cameron Crowe"
@@ -23,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

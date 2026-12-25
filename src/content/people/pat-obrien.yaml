@@ -1,18 +1,40 @@
 name: Pat O'Brien
-born: '1948-03-30'
 roles:
 - voice actor
 - broadcaster
-bio: >-
-  Broadcaster Pat O'Brien voiced the talking self-help doll in "Mr. Motivation" (2002), a role that played on his
-  familiar television voice. He spent years as a CBS Sports host and reporter before co-anchoring the entertainment
-  news shows Access Hollywood and The Insider.
+born: "1948-02-14"
+born_place: "Sioux Falls, South Dakota"
 relevance: core
+bio: >-
+  Pat O'Brien is the voice of the doll in "Mr. Motivation" (2002), a talking self-help toy that teaches a
+  meek office worker, played by Wallace Langham, to stand up to his boss, and has plans of its own. The part
+  made use of a voice viewers knew from sports and entertainment news. Born in Sioux Falls, South Dakota, he
+  began at the radio and television station KSOO there, and worked for NBC News and for WMAQ in Chicago. At
+  KNXT in Los Angeles, from 1977, he won four local Emmys. He was a sportscaster for CBS from 1981 to 1997,
+  at the Super Bowl and the World Series, and a host of its coverage of the Winter Olympics in 1992 and
+  1994. He was a host of Access Hollywood from 1997 to 2004, and then of The Insider until 2008.
+timeline:
+- date: "1948-02-14"
+  text: "Born in Sioux Falls, South Dakota"
+- date: "1977"
+  text: "KNXT, Los Angeles"
+- date: "1981"
+  text: "CBS Sports"
+- date: "1997"
+  text: "Access Hollywood"
+- date: "2002-11-20"
+  text: "The Twilight Zone, \"Mr. Motivation,\" as the voice of the doll"
+- date: "2004"
+  text: "The Insider"
 sources:
+- title: "Pat O'Brien (radio and television personality) - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Pat_O%27Brien_(radio_and_television_personality)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/voice-actors
 - people/actors

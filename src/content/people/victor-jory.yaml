@@ -5,23 +5,46 @@ born: '1902-11-23'
 died: '1982-02-12'
 born_place: "Dawson City, Canada"
 died_place: "Santa Monica, California"
-bio: >-
-  Victor Jory appeared in "The Burden of the Badge," a late episode of Rod Serling's western The Loner (1966). He
-  played Oberon in A Midsummer Night's Dream (1935), the overseer Jonas Wilkerson in Gone with the Wind, and starred
-  in the syndicated police series Manhunt.
 relevance: related
 ids:
   wikidata: Q1367933
   imdb: nm0430460
+bio: >-
+  Victor Jory was Old Man Ridley in "The Burden of the Badge" (1966), one of the last episodes of Rod
+  Serling's western The Loner. Born in Dawson City, in the Yukon, he trained at a theater school in Los
+  Angeles, toured with stage companies and played on Broadway before he came to films in 1930. He began as a
+  romantic lead but was soon cast mostly as villains. He was Oberon in A Midsummer Night's Dream (1935),
+  Injun Joe in The Adventures of Tom Sawyer (1938), and Jonas Wilkerson, the overseer, in Gone with the Wind
+  (1939). He led the serial The Shadow (1940) as Lamont Cranston, and the police series Manhunt from 1959 to
+  1961. He was also Captain Keller, the father, in The Miracle Worker (1962).
+timeline:
+- date: "1902-11-23"
+  text: "Born in Dawson City, Yukon, Canada"
+- date: "1935"
+  text: "A Midsummer Night's Dream, as Oberon"
+- date: "1939"
+  text: "Gone with the Wind, as Jonas Wilkerson"
+- date: "1940"
+  text: "The Shadow, as Lamont Cranston"
+- date: "1959"
+  text: "Manhunt"
+- date: "1962"
+  text: "The Miracle Worker"
+- date: "1966-03-05"
+  text: "The Loner, \"The Burden of the Badge,\" as Old Man Ridley"
+- date: "1982-02-12"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Victor Jory - Wikipedia
   url: https://en.wikipedia.org/wiki/Victor_Jory
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Victor Jory"
   url: https://www.wikidata.org/wiki/Q1367933
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - the-loner
 categories:

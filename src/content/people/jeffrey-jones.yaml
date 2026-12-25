@@ -3,22 +3,42 @@ born: '1946-09-28'
 born_place: "Buffalo, New York"
 roles:
 - actor
-bio: >-
-  Jeffrey Jones appeared in "Opening Day," a 1985 revival segment about a man who plans to murder his lover's husband
-  on the first day of duck season. He is known for playing Emperor Joseph II in Amadeus, the dean Ed Rooney in Ferris
-  Bueller's Day Off and Charles Deetz in Beetlejuice, and he had a recurring role on Deadwood.
 relevance: core
 ids:
   wikidata: Q377662
   imdb: nm0000470
+bio: >-
+  Jeffrey Jones was Carl in "Opening Day" (1985), about a man who plots to kill his lover's husband on the
+  first morning of the duck season, and finds that the day does not go as planned. John Milius directed it.
+  Born in Buffalo, New York, Jones studied at Lawrence University and the London Academy of Music and
+  Dramatic Art, and Tyrone Guthrie brought him into the Guthrie Theater in Minneapolis. He was Emperor
+  Joseph II in Amadeus (1984), with a Golden Globe nomination, the school dean in Ferris Bueller's Day Off
+  (1986), and Charles Deetz in Beetlejuice (1988). The Hunt for Red October and The Devil's Advocate
+  followed. On television he was the newspaper publisher A. W. Merrick in Deadwood (2004–06), and again in
+  the film of 2019.
+timeline:
+- date: "1946-09-28"
+  text: "Born in Buffalo, New York"
+- date: "1984"
+  text: "Amadeus, as Emperor Joseph II"
+- date: "1985-11-29"
+  text: "The Twilight Zone, \"Opening Day,\" as Carl"
+- date: "1986"
+  text: "Ferris Bueller's Day Off"
+- date: "1988"
+  text: "Beetlejuice, as Charles Deetz"
+- date: "2004"
+  text: "Deadwood, as A. W. Merrick"
 sources:
 - title: Jeffrey Jones - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeffrey_Jones
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Jeffrey Jones"
   url: https://www.wikidata.org/wiki/Q377662
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

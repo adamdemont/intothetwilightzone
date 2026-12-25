@@ -5,17 +5,40 @@ born_place: "Tokyo, Japan"
 died_place: "Santa Monica, California"
 roles:
 - director
-bio: >-
-  Franklin J. Schaffner directed Planet of the Apes (1968), whose screenplay Rod Serling co-wrote with Michael Wilson;
-  the film's famous Statue of Liberty ending is often traced to Serling. Schaffner came out of live television,
-  winning Emmys for Studio One's Twelve Angry Men, and later won the Academy Award for directing Patton.
 relevance: related
 ids:
   wikidata: Q51503
   imdb: nm0769874
+bio: >-
+  Franklin J. Schaffner directed Planet of the Apes (1968). Rod Serling wrote the early drafts from Pierre
+  Boulle's novel, with the Statue of Liberty at the end, and Michael Wilson, who rewrote them, shares the
+  credit. Like Serling, Schaffner had made his name in the television drama of the 1950s, on Studio One and
+  Playhouse 90. He won Emmys for "Twelve Angry Men," "The Caine Mutiny Court-Martial" and The Defenders.
+  Born in Tokyo, he went to Franklin and Marshall College and served in the Navy in the Second World War.
+  His films include The Stripper (1963) and The Best Man. He won the Academy Award for Patton (1970), and
+  made Nicholas and Alexandra, Papillon and The Boys from Brazil after it. He was president of the Directors
+  Guild of America from 1987 until his death.
+timeline:
+- date: "1920-05-30"
+  text: "Born in Tokyo, Japan"
+- date: "1955"
+  text: "Emmy for \"Twelve Angry Men\" on Studio One"
+- date: "1963"
+  text: "The Stripper"
+- date: "1968-02-08"
+  text: "Planet of the Apes"
+- date: "1970"
+  text: "Patton, and an Academy Award"
+- date: "1973"
+  text: "Papillon"
+- date: "1987"
+  text: "President of the Directors Guild of America"
+- date: "1989-07-02"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Franklin J. Schaffner - Wikipedia
   url: https://en.wikipedia.org/wiki/Franklin_J._Schaffner
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Planet of the Apes (1968 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Planet_of_the_Apes_(1968_film)
 - title: "Wikidata: Franklin J. Schaffner"
@@ -23,6 +46,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

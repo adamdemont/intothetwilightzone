@@ -6,18 +6,37 @@ died_place: "Beverly Hills, California"
 roles:
 - director
 - producer
-bio: >-
-  George Pal directed 7 Faces of Dr. Lao (1964), with a screenplay by Twilight Zone writer Charles Beaumont from
-  Charles G. Finney's novel; William Tuttle won an honorary Oscar for its makeup. The Hungarian-born animator of
-  the Puppetoons produced Destination Moon, When Worlds Collide and The War of the Worlds, and directed The Time
-  Machine (1960).
 relevance: related
 ids:
   wikidata: Q731331
   imdb: nm0657162
+bio: >-
+  George Pal produced and directed 7 Faces of Dr. Lao (1964), which Charles Beaumont, one of the main
+  writers of The Twilight Zone, wrote from the novel by Charles G. Finney. Tony Randall is the star. William
+  Tuttle, who made up the faces of many Twilight Zone episodes, won an honorary Academy Award for his work
+  on it. Born Gyula György Marczincsak in Cegléd, Hungary, Pal graduated from the Hungarian University of
+  Fine Arts in 1928 and patented a way of animating puppets. The short films he made with it in America, the
+  Puppetoons, brought him an honorary Oscar in 1944. In the 1950s he produced Destination Moon, When Worlds
+  Collide and The War of the Worlds. He directed The Time Machine (1960).
+timeline:
+- date: "1908-02-01"
+  text: "Born in Cegléd, Hungary"
+- date: "1944"
+  text: "Honorary Academy Award for the Puppetoons"
+- date: "1950"
+  text: "Destination Moon, as producer"
+- date: "1953"
+  text: "The War of the Worlds, as producer"
+- date: "1960"
+  text: "The Time Machine, as director"
+- date: "1964"
+  text: "7 Faces of Dr. Lao"
+- date: "1980-05-02"
+  text: "Dies in Beverly Hills, California"
 sources:
 - title: George Pal - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Pal
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 7 Faces of Dr. Lao - Wikipedia
   url: https://en.wikipedia.org/wiki/7_Faces_of_Dr._Lao
 - title: "Wikidata: George Pal"
@@ -25,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/producers

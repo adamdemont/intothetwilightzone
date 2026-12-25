@@ -5,18 +5,35 @@ born: '1911-12-09'
 died: '1986-04-26'
 born_place: "Philadelphia, Pennsylvania"
 died_place: "Rancho Mirage, California"
-bio: >-
-  Broderick Crawford starred with Cloris Leachman as the wealthy couple who brutalize their android servants in
-  the Night Gallery segment "You Can't Get Help Like That Anymore" (1972). He won the Academy Award for Best Actor
-  as Willie Stark in All the King's Men (1949) and starred as Dan Mathews on the syndicated police series Highway
-  Patrol.
 relevance: related
 ids:
   wikidata: Q182349
   imdb: nm0002024
+bio: >-
+  Broderick Crawford was Joseph Fulton in "You Can't Get Help Like That Anymore" (1972), a Night Gallery
+  story by Rod Serling. Fulton and his wife, played by Cloris Leachman, abuse their android servants, who
+  are not as passive as they seem. Born in Philadelphia, he was the son of vaudeville performers and worked
+  on stage with them. He made his name on Broadway in 1937 as Lennie in Of Mice and Men. After years of
+  smaller films he won the Academy Award, a Golden Globe and the New York critics' prize as the politician
+  Willie Stark in All the King's Men (1949), and made Born Yesterday the next year. Television viewers knew
+  him best as Dan Mathews of Highway Patrol (1955–59). He later led King of Diamonds and was in The Interns.
+timeline:
+- date: "1911-12-09"
+  text: "Born in Philadelphia, Pennsylvania"
+- date: "1937"
+  text: "Of Mice and Men, on Broadway"
+- date: "1949"
+  text: "All the King's Men, and an Academy Award"
+- date: "1955"
+  text: "Highway Patrol, as Dan Mathews"
+- date: "1972-02-23"
+  text: "Night Gallery, \"You Can't Get Help Like That Anymore,\" as Joseph Fulton"
+- date: "1986-04-26"
+  text: "Dies in Rancho Mirage, California"
 sources:
 - title: Broderick Crawford - Wikipedia
   url: https://en.wikipedia.org/wiki/Broderick_Crawford
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Broderick Crawford"
@@ -24,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - night-gallery
 categories:

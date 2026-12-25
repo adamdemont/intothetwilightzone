@@ -7,17 +7,38 @@ born: '1944-11-21'
 died: '2014-02-24'
 born_place: "Chicago, Illinois"
 died_place: "Chicago, Illinois"
-bio: >-
-  Harold Ramis directed and co-wrote Groundhog Day (1993), the time-loop comedy often paired with the original series'
-  "Shadow Play," about a man condemned to relive his execution dream night after night. He co-wrote Animal House
-  and Ghostbusters, played Egon Spengler, and directed Caddyshack and Analyze This.
 relevance: tangential
 ids:
   wikidata: Q286890
   imdb: nm0000601
+bio: >-
+  Harold Ramis directed Groundhog Day (1993) and wrote it with Danny Rubin, which won them a BAFTA. A
+  weatherman lives one day over and over, and MeTV points people who like the film to "Shadow Play," the
+  Twilight Zone episode about a man caught in the same dream of his execution every night. Born in Chicago,
+  he studied English literature at Washington University in St. Louis and performed with the Second City
+  troupe. He was a performer and the head writer in the first years of SCTV. He wrote National Lampoon's
+  Animal House (1978), Meatballs and Stripes with others, and Ghostbusters (1984), in which he is Egon
+  Spengler. As a director he also made Caddyshack, National Lampoon's Vacation and Analyze This. The Writers
+  Guild gave him its Laurel Award after his death.
+timeline:
+- date: "1944-11-21"
+  text: "Born in Chicago, Illinois"
+- date: "1976"
+  text: "SCTV, as performer and head writer"
+- date: "1978"
+  text: "National Lampoon's Animal House"
+- date: "1980"
+  text: "Caddyshack, as director"
+- date: "1984"
+  text: "Ghostbusters, as Egon Spengler"
+- date: "1993"
+  text: "Groundhog Day"
+- date: "2014-02-24"
+  text: "Dies at his home on the North Shore of Chicago"
 sources:
 - title: Harold Ramis - Wikipedia
   url: https://en.wikipedia.org/wiki/Harold_Ramis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Groundhog Day (film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Groundhog_Day_(film)
 - title: "Wikidata: Harold Ramis"
@@ -25,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

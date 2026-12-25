@@ -3,18 +3,38 @@ roles:
 - actor
 born: '1940-01-29'
 born_place: "Hollywood, California"
-bio: >-
-  Katharine Ross guest-starred in "Widow on the Evening Stage" (1965), an episode of Rod Serling's post-Civil War
-  western series The Loner, early in her career. Soon after, she earned an Academy Award nomination as Elaine Robinson
-  in The Graduate and played Etta Place in Butch Cassidy and the Sundance Kid; she also starred in The Stepford
-  Wives.
 relevance: related
 ids:
   wikidata: Q232837
   imdb: nm0001684
+bio: >-
+  Katharine Ross was the guest star of "Widow on the Evening Stage" (1965), written by Rod Serling for his
+  western The Loner. She was still at the start of her career. Born in Los Angeles, she had trained at the
+  Actor's Workshop in San Francisco for about three years. Two years after The Loner she was Elaine Robinson
+  in The Graduate (1967), with an Academy Award nomination and a Golden Globe as a new star. In 1969 she was
+  Etta Place in Butch Cassidy and the Sundance Kid and played a Native American woman in Tell Them Willie
+  Boy Is Here, and won a BAFTA. She led The Stepford Wives (1975), for which she has a Saturn Award, and won
+  another Golden Globe for Voyage of the Damned. Later parts include The Colbys on television and Donnie
+  Darko (2001).
+timeline:
+- date: "1940-01-29"
+  text: "Born in Los Angeles, California"
+- date: "1965-10-30"
+  text: "The Loner, \"Widow on the Evening Stage\""
+- date: "1967"
+  text: "The Graduate, as Elaine Robinson"
+- date: "1969"
+  text: "Butch Cassidy and the Sundance Kid, as Etta Place"
+- date: "1975"
+  text: "The Stepford Wives"
+- date: "1985"
+  text: "The Colbys"
+- date: "2001"
+  text: "Donnie Darko"
 sources:
 - title: Katharine Ross - Wikipedia
   url: https://en.wikipedia.org/wiki/Katharine_Ross
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Katharine Ross"
@@ -22,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

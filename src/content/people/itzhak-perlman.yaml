@@ -1,23 +1,44 @@
 name: Itzhak Perlman
 roles:
 - musician
+born: "1945-08-31"
 tz_credits:
 - series: 'Twilight Zone: The Movie (1983)'
   work: 'Twilight Zone: The Movie'
   role: violin solos
   ref: films/twilight-zone-the-movie
-born: '1945'
 born_place: "Tel Aviv, Israel"
-bio: >-
-  Itzhak Perlman played the violin solos in Jerry Goldsmith's score for Twilight Zone: The Movie (1983). One of
-  the most celebrated violinists of his time, he later played the solos in John Williams's score for Schindler's
-  List.
 ids:
   wikidata: Q215905
   imdb: nm0674221
+bio: >-
+  Itzhak Perlman played the violin solos in Jerry Goldsmith's music for Twilight Zone: The Movie (1983).
+  Born in Tel Aviv, he studied there at the Academy of Music, and came to the United States at 13 to study
+  at Juilliard with Ivan Galamian and Dorothy DeLay. American viewers first saw him on The Ed Sullivan Show
+  in 1958. He first played at Carnegie Hall in 1963, and won the Leventritt Competition the next year. In
+  films he is also heard in John Williams's score for Schindler's List (1993), which won the Academy Award,
+  and with the cellist Yo-Yo Ma in Memoirs of a Geisha (2005). He played at the inauguration of President
+  Obama in 2009. He has won 16 Grammys, one of them for his life's work, and four Emmys, and was given the
+  Presidential Medal of Freedom in 2015.
+timeline:
+- date: "1945-08-31"
+  text: "Born in Tel Aviv"
+- date: "1958"
+  text: "The Ed Sullivan Show"
+- date: "1963"
+  text: "Carnegie Hall debut"
+- date: "1964"
+  text: "Wins the Leventritt Competition"
+- date: "1983"
+  text: "Twilight Zone: The Movie, violin solos"
+- date: "1993"
+  text: "Schindler's List, violin solos"
+- date: "2015"
+  text: "Presidential Medal of Freedom"
 sources:
 - title: 'Wikipedia: Itzhak Perlman'
   url: https://en.wikipedia.org/wiki/Itzhak_Perlman
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
 - title: "Wikidata: Itzhak Perlman"
@@ -26,6 +47,7 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: core
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/composers

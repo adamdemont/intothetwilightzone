@@ -3,23 +3,45 @@ born: '1944-08-07'
 born_place: "Kingston, New York"
 roles:
 - actor
-bio: >-
-  John Glover played the alien envoy in "A Small Talent for War" (1986), the 1985-revival episode in which aliens
-  judge humanity's fitness to survive. He is known as Lionel Luthor on Smallville and for Gremlins 2, Scrooged and
-  the Broadway Love! Valour! Compassion!, which won him a Tony.
 relevance: core
 ids:
   wikidata: Q281621
   imdb: nm0001278
+bio: >-
+  John Glover was the alien ambassador in "A Small Talent for War" (1986), who tells the United Nations that
+  the human race has disappointed its makers and has one day to prove itself. Claudia Weill directed it,
+  from a script by Carter Scholz and Alan Brennert. Born in Kingston, New York, and raised in Salisbury,
+  Maryland, he began at the Barter Theatre in Virginia. He was in Annie Hall (1977), and had an Emmy
+  nomination for An Early Frost (1985). Scrooged (1988) and Gremlins 2 (1990), where he is the tycoon Daniel
+  Clamp, followed. He won a Tony for the play Love! Valour! Compassion! and was nominated for another for
+  Waiting for Godot. He was the voice of the Riddler in Batman: The Animated Series, and Lionel Luthor in
+  Smallville from 2001.
+timeline:
+- date: "1944-08-07"
+  text: "Born in Kingston, New York"
+- date: "1977"
+  text: "Annie Hall"
+- date: "1985"
+  text: "An Early Frost"
+- date: "1986-01-24"
+  text: "The Twilight Zone, \"A Small Talent for War,\" as the alien ambassador"
+- date: "1990"
+  text: "Gremlins 2: The New Batch"
+- date: "2001"
+  text: "Smallville, as Lionel Luthor"
+- date: "2019"
+  text: "Shazam!"
 sources:
 - title: John Glover (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Glover_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: John Glover (actor)"
   url: https://www.wikidata.org/wiki/Q281621
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

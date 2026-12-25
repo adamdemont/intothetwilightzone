@@ -4,23 +4,44 @@ roles:
 - writer
 born: '1967-12-29'
 born_place: "Chicago, Illinois"
-bio: >-
-  Lilly Wachowski co-wrote and co-directed The Matrix (1999) with her sister Lana, a film critics often grouped
-  with the Twilight Zone-style false-reality stories of its era. The Wachowskis also made Bound, the Matrix sequels,
-  Cloud Atlas and the series Sense8.
 relevance: tangential
 ids:
   wikidata: Q9544977
   imdb: nm0905152
+bio: >-
+  Lilly Wachowski wrote and directed The Matrix (1999) with her sister Lana. Its hero learns that the world
+  he knows is false, and the site Flicks names it as one of the films in the style of The Twilight Zone from
+  its time. The sisters won the Saturn Award as best director for it. Born in Chicago, they wrote comic
+  books for Marvel in the early 1990s and the script that became Assassins, and first directed with Bound
+  (1996). Together they made two Matrix sequels in 2003, Speed Racer, Cloud Atlas (with Tom Tykwer) and
+  Jupiter Ascending. Lilly helped to create the series Sense8 and worked on its first season. On her own she
+  was a writer, director and showrunner of the comedy Work in Progress, which began on Showtime in 2019.
+timeline:
+- date: "1967-12-29"
+  text: "Born in Chicago, Illinois"
+- date: "1996"
+  text: "Bound, the first film the sisters direct"
+- date: "1999"
+  text: "The Matrix"
+- date: "2003"
+  text: "The Matrix Reloaded and The Matrix Revolutions"
+- date: "2012"
+  text: "Cloud Atlas"
+- date: "2015"
+  text: "Sense8 and Jupiter Ascending"
+- date: "2019"
+  text: "Work in Progress"
 sources:
 - title: Lilly Wachowski - Wikipedia
   url: https://en.wikipedia.org/wiki/Lilly_Wachowski
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Lilly Wachowski"
   url: https://www.wikidata.org/wiki/Q9544977
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - homage
 categories:

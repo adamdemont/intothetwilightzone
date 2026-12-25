@@ -6,17 +6,38 @@ born: '1946-01-20'
 died: '2025-01-16'
 born_place: "Missoula, Montana"
 died_place: "Los Angeles, California"
-bio: >-
-  David Lynch directed Mulholland Drive (2001), which critics have ranked among the great Twilight Zone-style films
-  for its dream logic and identity-swapping Hollywood mystery. His work includes Eraserhead, The Elephant Man, Blue
-  Velvet and Twin Peaks, and he received an honorary Academy Award in 2019.
 relevance: tangential
 ids:
   wikidata: Q2071
   imdb: nm0000186
+bio: >-
+  David Lynch directed Mulholland Drive (2001), a Hollywood mystery that follows the logic of a dream and
+  lets its people change identities. Flickering Myth ranks it among its ten great films in the style of The
+  Twilight Zone. Born in Missoula, Montana, Lynch trained as a painter at the Pennsylvania Academy of the
+  Fine Arts and then studied at the American Film Institute's school in Los Angeles. Eraserhead (1977) was
+  his first feature. The Elephant Man (1980), Blue Velvet (1986) and Wild at Heart (1990), which won the top
+  prize at Cannes, followed, and with Mark Frost he created Twin Peaks for television. He was named best
+  director at Cannes for Mulholland Drive. He also received an honorary Academy Award and the Golden Lion of
+  the Venice festival for his life's work.
+timeline:
+- date: "1946-01-20"
+  text: "Born in Missoula, Montana"
+- date: "1977"
+  text: "Eraserhead, his first feature"
+- date: "1980"
+  text: "The Elephant Man"
+- date: "1990"
+  text: "Twin Peaks; Wild at Heart wins the Palme d'Or"
+- date: "2001"
+  text: "Mulholland Drive"
+- date: "2006"
+  text: "Inland Empire"
+- date: "2025-01-16"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: David Lynch - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Lynch
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 10 Great Twilight Zone Style Movies - Flickering Myth
   url: https://www.flickeringmyth.com/10-great-twilight-zone-style-movies/
 - title: "Wikidata: David Lynch"
@@ -24,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Corrects died from 2025-01-15 to 2025-01-16: Wikidata and the Wikipedia article (revision 1388592706) agree. Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

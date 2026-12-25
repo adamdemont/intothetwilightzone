@@ -3,17 +3,37 @@ born: '1942-04-06'
 born_place: "Baltimore, Maryland"
 roles:
 - director
-bio: >-
-  Barry Levinson directed Good Morning, Vietnam (1987), in which Robin Williams's disc jockey hums the Twilight
-  Zone theme and spoofs Serling's opening narration on the air. Levinson won the Academy Award for directing Rain
-  Man and also made Diner, The Natural and Wag the Dog, and produced Homicide: Life on the Street.
 relevance: tangential
 ids:
   wikidata: Q269692
   imdb: nm0001469
+bio: >-
+  Barry Levinson directed Good Morning, Vietnam (1987). Robin Williams, as a disc jockey, hums the Twilight
+  Zone theme on the air and does Rod Serling's opening narration, with the Demilitarized Zone in place of
+  the other one. Born in Baltimore, Levinson studied broadcast journalism and began as a comedy writer,
+  working with Mel Brooks on Silent Movie and High Anxiety. Diner (1982) brought him an Academy Award
+  nomination for its screenplay. He made The Natural in 1984, and won the Academy Award as best director for
+  Rain Man (1988), which also took the Golden Bear at Berlin. Bugsy and Wag the Dog followed. He has won
+  four Emmys, and the Writers Guild gave him its Laurel Award in 2010.
+timeline:
+- date: "1942-04-06"
+  text: "Born in Baltimore, Maryland"
+- date: "1976"
+  text: "Silent Movie, as a writer"
+- date: "1982"
+  text: "Diner, as writer and director"
+- date: "1984"
+  text: "The Natural"
+- date: "1987"
+  text: "Good Morning, Vietnam"
+- date: "1988"
+  text: "Rain Man, and an Academy Award"
+- date: "1997"
+  text: "Wag the Dog"
 sources:
 - title: Barry Levinson - Wikipedia
   url: https://en.wikipedia.org/wiki/Barry_Levinson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Good Morning, Vietnam - Wikipedia
   url: https://en.wikipedia.org/wiki/Good_Morning,_Vietnam
 - title: "Wikidata: Barry Levinson"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

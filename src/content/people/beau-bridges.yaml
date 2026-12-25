@@ -3,18 +3,37 @@ born: '1941-12-09'
 born_place: "Hollywood, California"
 roles:
 - actor
-bio: >-
-  Beau Bridges guest-starred in the two-part The Loner episode "The Mourners for Johnny Sharp" (1966), opposite
-  his father Lloyd Bridges, who starred in Rod Serling's western. The elder brother of Jeff Bridges, he won Emmys
-  for Without Warning: The James Brady Story and The Second Civil War and starred in The Fabulous Baker Boys and
-  Stargate SG-1.
 relevance: related
 ids:
   wikidata: Q309640
   imdb: nm0000977
+bio: >-
+  Beau Bridges played the title part in "The Mourners for Johnny Sharp" (1966), written by Rod Serling, the
+  only two-part story of his western The Loner. The star of the series was his father, Lloyd Bridges. Beau
+  had been in films as a child from 1948. He is also the lead of "The Sandkings" (1995), the two-part first
+  story of the revived Outer Limits, as Dr. Simon Kress. His films include Norma Rae (1979) and The Fabulous
+  Baker Boys (1989), with his brother Jeff. On television he won Emmys in 1992, 1993 and 1997 and two Golden
+  Globes, and was Hank Landry in Stargate SG-1 (2005–07) and Tom Miller in The Millers. He shared a Grammy
+  in 2009 for the recording of An Inconvenient Truth.
+timeline:
+- date: "1941-12-09"
+  text: "Born in Los Angeles, California"
+- date: "1948"
+  text: "First films, as a child"
+- date: "1966-02-05"
+  text: "The Loner, \"The Mourners for Johnny Sharp\""
+- date: "1979"
+  text: "Norma Rae"
+- date: "1989"
+  text: "The Fabulous Baker Boys"
+- date: "1995"
+  text: "The Outer Limits, \"The Sandkings\""
+- date: "2005"
+  text: "Stargate SG-1, as Hank Landry"
 sources:
 - title: Beau Bridges - Wikipedia
   url: https://en.wikipedia.org/wiki/Beau_Bridges
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Beau Bridges"
@@ -22,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

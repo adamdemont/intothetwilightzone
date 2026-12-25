@@ -5,17 +5,38 @@ born: '1897-08-31'
 died: '1975-04-14'
 born_place: "Racine, Wisconsin"
 died_place: "Los Angeles, California"
-bio: >-
-  Fredric March played President Jordan Lyman, who uncovers a military coup plot, in Seven Days in May (1964), the
-  political thriller Rod Serling adapted from the Knebel-Bailey novel for director John Frankenheimer. March won
-  two Academy Awards, for Dr. Jekyll and Mr. Hyde and The Best Years of Our Lives, and two Tonys.
 relevance: related
 ids:
   wikidata: Q181819
   imdb: nm0545298
+bio: >-
+  Fredric March was President Jordan Lyman in Seven Days in May (1964), the film Rod Serling wrote from the
+  novel by Fletcher Knebel and Charles W. Bailey II. Lyman has signed a nuclear disarmament treaty, and
+  learns that his generals mean to remove him. The part brought March a Golden Globe nomination. Born Ernest
+  Frederick McIntyre Bickel in Racine, Wisconsin, he studied at the University of Wisconsin and worked in a
+  bank before he turned to acting, first as a film extra in 1920. He won two Academy Awards, for Dr. Jekyll
+  and Mr. Hyde (1931) and The Best Years of Our Lives (1946), and two Tonys, for Years Ago and Long Day's
+  Journey into Night. His films also include A Star Is Born (1937), Death of a Salesman (1951) and Inherit
+  the Wind (1960).
+timeline:
+- date: "1897-08-31"
+  text: "Born in Racine, Wisconsin"
+- date: "1926"
+  text: "Broadway debut"
+- date: "1931"
+  text: "Dr. Jekyll and Mr. Hyde, his first Academy Award"
+- date: "1946"
+  text: "The Best Years of Our Lives, his second"
+- date: "1957"
+  text: "Tony Award for Long Day's Journey into Night"
+- date: "1964-02-12"
+  text: "Seven Days in May, as President Jordan Lyman"
+- date: "1975-04-14"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Fredric March - Wikipedia
   url: https://en.wikipedia.org/wiki/Fredric_March
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Seven Days in May - Wikipedia
   url: https://en.wikipedia.org/wiki/Seven_Days_in_May
 - title: "Wikidata: Fredric March"
@@ -23,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

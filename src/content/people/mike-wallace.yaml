@@ -2,26 +2,46 @@ name: Mike Wallace
 born: '1918-05-09'
 died: '2012-04-07'
 born_place: "Brookline, Massachusetts"
-died_place: "New Haven, Connecticut"
 roles:
 - journalist
-bio: >-
-  Mike Wallace appears in the 1995 PBS American Masters documentary Rod Serling: Submitted for Your Approval, which
-  uses his famous September 1959 interview with Serling, just before The Twilight Zone premiered, in which Serling
-  talked about sponsor interference and his move into a weekly fantasy series. A longtime 60 Minutes correspondent,
-  Wallace won numerous Emmys and Peabodys.
+died_place: "New Canaan, Connecticut"
 relevance: related
 ids:
   wikidata: Q325487
   imdb: nm0908794
+bio: >-
+  Mike Wallace interviewed Rod Serling in September 1959, just before The Twilight Zone began. Serling
+  talked about the changes sponsors had forced on his plays, and about his move to a weekly series of
+  fantasy. The documentary Rod Serling: Submitted for Your Approval (1995) uses the film of it. Born in
+  Brookline, Massachusetts, Wallace graduated from the University of Michigan in 1939 and worked as a radio
+  announcer. His hard questions on Night Beat, in New York, led to The Mike Wallace Interview on ABC
+  (1957–58). He joined 60 Minutes when it began in 1968, and was one of its regular correspondents until
+  2006. He won 21 Emmys, one of them for his life's work, and three Peabody Awards.
+timeline:
+- date: "1918-05-09"
+  text: "Born in Brookline, Massachusetts"
+- date: "1955"
+  text: "Night Beat, New York"
+- date: "1957"
+  text: "The Mike Wallace Interview"
+- date: "1959-09"
+  text: "Interviews Rod Serling before The Twilight Zone begins"
+- date: "1968"
+  text: "60 Minutes begins"
+- date: "2003"
+  text: "Lifetime Achievement Emmy"
+- date: "2012-04-07"
+  text: "Dies in New Canaan, Connecticut"
 sources:
 - title: Mike Wallace - Wikipedia
   url: https://en.wikipedia.org/wiki/Mike_Wallace
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Mike Wallace"
   url: https://www.wikidata.org/wiki/Q325487
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - documentary

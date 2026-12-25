@@ -1,6 +1,7 @@
 name: Jeffrey Combs
 roles:
 - actor
+born_place: "Oxnard, California"
 tz_credits:
 - series: The Twilight Zone (2002)
   work: The Placebo Effect
@@ -8,10 +9,33 @@ tz_credits:
   ref: 2002/the-placebo-effect
 born: '1954-09-09'
 bio: >-
-  Jeffrey Combs is a horror and science fiction favorite, famous as Herbert West in Re-Animator and for
-  several recurring roles across the Star Trek franchise. He played a hypochondriac patient in "The Placebo
-  Effect" during the UPN revival.
+  Jeffrey Combs was Harry Raditch in "The Placebo Effect" (2003), a man who is sure he has caught a disease
+  that exists only in a science fiction novel. Sydney Tamiia Poitier played the doctor who tries to prove
+  him wrong. Born in Oxnard, California, he trained at the Pacific Conservatory of the Performing Arts and
+  the University of Washington. He is best known as Herbert West in Re-Animator (1985) and its sequels. He
+  made eight films with the director Stuart Gordon, among them From Beyond (1986). He was in The Frighteners
+  (1996). On Star Trek he played Weyoun and Brunt in Deep Space Nine and Shran in Enterprise. He was the
+  voice of the Scarecrow in The New Batman Adventures.
+timeline:
+- date: "1954-09-09"
+  text: "Born in Oxnard, California"
+- date: "1985"
+  text: "Re-Animator, as Herbert West"
+- date: "1986"
+  text: "From Beyond"
+- date: "1994"
+  text: "Star Trek: Deep Space Nine"
+- date: "1996"
+  text: "The Frighteners"
+- date: "2001"
+  text: "Star Trek: Enterprise, as Shran"
+- date: "2003-04-02"
+  text: "The Twilight Zone, \"The Placebo Effect,\" as Harry Raditch"
 sources:
+- title: "Jeffrey Combs - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Jeffrey_Combs
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

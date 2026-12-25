@@ -5,17 +5,39 @@ born: '1906-11-13'
 died: '1986-08-19'
 born_place: "Broseley, United Kingdom"
 died_place: "Los Angeles, California"
-bio: >-
-  Hermione Baddeley appeared in "A Feast of Blood" (1972), a Night Gallery segment about a woman given a sinister
-  fur brooch by a rejected suitor. The English actress was nominated for an Academy Award for a few minutes on screen
-  in Room at the Top (1959), played the maid Ellen in Mary Poppins, and was Mrs. Naugatuck on Maude.
 relevance: related
 ids:
   wikidata: Q443030
   imdb: nm0045968
+bio: >-
+  Hermione Baddeley was in "A Feast of Blood" (1972), a Night Gallery story about a woman who turns down a
+  suitor and accepts his parting gift, a fur brooch with a life of its own. Sondra Locke and Norman Lloyd
+  were in it too. Born in Broseley, in Shropshire, England, Baddeley was on the London stage from 1923 and
+  in films from 1927. She was Ida in Brighton Rock (1948) and Mrs. Cratchit in Scrooge (1951). A short part
+  in Room at the Top (1959) brought her an Academy Award nomination, and she had a Tony nomination in 1963
+  for The Milk Train Doesn't Stop Here Anymore. Many know her best as Ellen, the maid in Mary Poppins
+  (1964), or as the voice of Madame Bonfamille in The Aristocats. She won a Golden Globe for Maude in 1975.
+timeline:
+- date: "1906-11-13"
+  text: "Born in Broseley, England"
+- date: "1923"
+  text: "The Likes of Her, her first stage part in London"
+- date: "1948"
+  text: "Brighton Rock"
+- date: "1959"
+  text: "Room at the Top"
+- date: "1964"
+  text: "Mary Poppins, as Ellen"
+- date: "1972-01-12"
+  text: "Night Gallery, \"A Feast of Blood\""
+- date: "1975"
+  text: "Golden Globe for Maude"
+- date: "1986-08-19"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Hermione Baddeley - Wikipedia
   url: https://en.wikipedia.org/wiki/Hermione_Baddeley
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Hermione Baddeley"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - night-gallery
 categories:
