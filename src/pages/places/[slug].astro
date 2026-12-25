@@ -58,6 +58,9 @@ const jsonld = {
   <dl class="facts">
     {d.address && <><dt>Address</dt><dd>{d.address}</dd></>}
     {d.kind !== 'in-story' && <><dt>Where</dt><dd>{placeLine(d) || 'Not known'}</dd></>}
+    {d.phone && <><dt>Telephone</dt><dd><a href={`tel:+1${d.phone.replace(/\D/g, '')}`}>{d.phone}</a></dd></>}
+    {d.hours && <><dt>Hours</dt><dd>{d.hours}</dd></>}
+    {d.website && <><dt>Website</dt><dd><a href={d.website} rel="noopener">{d.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a></dd></>}
     {tie && <><dt>Tie to the show</dt><dd>{tie}</dd></>}
     {d.status && <><dt>Today</dt><dd>{statusText(d.status)}</dd></>}
     {d.opened && <><dt>Opened</dt><dd>{formatDate(d.opened)}</dd></>}

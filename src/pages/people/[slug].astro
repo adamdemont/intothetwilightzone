@@ -10,6 +10,8 @@ import Sources from '../../components/Sources.astro';
 import { getCollection } from 'astro:content';
 import { allPeople, formatDate, resolveRef, type Person } from '../../lib/data';
 import { slugify } from '../../lib/slug';
+import { peopleTypes } from '../../lib/group-table';
+import { ROLE_TYPE, typeHref } from '../../lib/types.mjs';
 import { filmographyOnly } from '../../lib/filmography';
 import { groupCredits, yearSpan, ageAt, workedWith, roleLabel, creditLine, BROAD_ROLE } from '../../lib/people';
 
@@ -37,6 +39,13 @@ for (const r of rec?.roles ?? []) if (!roleCounts.has(roleLabel(r))) roleCounts.
 const LINE_ROLE: Record<string, string> = { ...BROAD_ROLE, 'Series creator': 'Creator', 'Original story': 'Writer', 'Teleplay printed': 'Writer' };
 const roles = [...new Set([...roleCounts.entries()].sort((a, b) => b[1] - a[1]).map(([r]) => LINE_ROLE[r] ?? r))];
 const roleLine = roles.map((r, i) => (i ? r.toLowerCase() : r)).join(', ');
+// Each kind of contribution links to its page under People (decision 0026), with how many works here it covers.
+const types: string[] = (await peopleTypes()).get(p.slug) ?? [];
+const typeFor = (r: string) => { const s = (ROLE_TYPE as Record<string, string>)[r] ?? (/cinematograph|photography/i.test(r) ? 'cinematographers' : /singer|musician/i.test(r) ? 'musicians' : types.includes('crew') ? 'crew' : undefined); return s && types.includes(s) ? s : undefined; };
+const broadCount = (r: string) => groups.reduce((n, g) => n + g.rows.filter((x) => x.roles.some((y) => (LINE_ROLE[y] ?? y) === r)).length, 0);
+const jobs = roles.map((r) => ({ label: r, type: typeFor(r), n: broadCount(r) }));
+for (const [s, label] of [['creators-showrunners', 'Creator or showrunner'], ['scholars-historians', 'Scholar or historian'], ['family', "Rod Serling's family"], ['fans', 'Fan and admirer'], ['inspired-creators', 'Creator it inspired'], ['game-makers', 'Game maker']] as const)
+  if (types.includes(s) && !jobs.some((j) => j.type === s)) jobs.push({ label, type: s, n: 0 });
 const span = yearSpan(p.credits);
 const intro = rec?.bio ? undefined : creditLine(p.name, groups);
 const age = ageAt(rec?.born, rec?.died);
@@ -57,6 +66,7 @@ const wikidata = rec?.ids?.wikidata ? `https://www.wikidata.org/wiki/${rec.ids.w
 const elsewhere = [['Wikipedia', wikipedia], ['IMDb', imdb], ['Wikidata', wikidata]].filter(([, u]) => u) as [string, string][];
 const toc = [
   groups.length > 0 && ['credits', 'Credits'],
+  (rec?.timeline.length ?? 0) > 0 && ['timeline', 'Timeline'],
   colleagues.length > 0 && ['worked-with', 'Worked with'],
   quotes.length > 0 && ['in-their-words', 'In their own words'],
   outside.length > 0 && ['other-films', 'Other films'],
@@ -85,7 +95,11 @@ const description = rec?.bio
 <Base title={p.name} description={description} jsonld={jsonld}>
   <InCategories recKey={`people/${p.slug}`} />
   <RecordHeader type="Person" title={p.name} recKey={`people/${p.slug}`}>
-    {roleLine && <p class="record-roles">{roleLine}</p>}
+    {jobs.length > 0 && (
+      <ul class="role-links" aria-label="Contributions">
+        {jobs.map((j) => { const text = <>{j.label}{j.n > 1 && <span class="n"> {j.n}<span class="visually-hidden"> works</span></span>}</>; return <li>{j.type ? <a href={typeHref('people', j.type)}>{text}</a> : <span>{text}</span>}</li>; })}
+      </ul>
+    )}
   </RecordHeader>
   <div class="person-layout">
     <div class="person-intro">
@@ -113,14 +127,6 @@ const description = rec?.bio
       )}
     </aside>
     <div class="person-main">
-      {rec && rec.timeline.length > 0 && (
-        <section>
-          <h2>Timeline</h2>
-          <dl class="facts">
-            {rec.timeline.map((t) => <><dt>{formatDate(t.date)}</dt><dd>{t.text}</dd></>)}
-          </dl>
-        </section>
-      )}
       {groups.length > 0 && (
         <section id="credits" class="person-credits">
           <h2>Credits <span class="muted small">({works})</span></h2>
@@ -141,6 +147,14 @@ const description = rec?.bio
           {played.some((c) => !groups.some((g) => g.rows.some((r) => r.characters.some((x) => x.url === c.url)))) && (
             <p class="small">Also played: {played.filter((c) => !groups.some((g) => g.rows.some((r) => r.characters.some((x) => x.url === c.url)))).map((c, i) => <>{i > 0 && ', '}<a href={c.url}>{c.name}</a></>)}.</p>
           )}
+        </section>
+      )}
+      {rec && rec.timeline.length > 0 && (
+        <section id="timeline">
+          <h2>Timeline</h2>
+          <dl class="facts">
+            {rec.timeline.map((t) => <><dt>{formatDate(t.date)}</dt><dd>{t.text}</dd></>)}
+          </dl>
         </section>
       )}
       {colleagues.length > 0 && (

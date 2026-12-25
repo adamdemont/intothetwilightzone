@@ -10,6 +10,7 @@ import { allOrganizations, type Org } from '../../lib/catalog';
 import { sortKey, OFFICIAL_LABEL } from '../../lib/taxonomy.mjs';
 import { formatDate } from '../../lib/data';
 import { assess, TIER_LABEL } from '../../lib/assessments';
+import { STORY_ORG_LABEL } from '../../lib/types.mjs';
 
 export async function getStaticPaths() {
   return (await allOrganizations()).map((o) => ({ params: { slug: o.slug }, props: { o } }));
@@ -18,6 +19,8 @@ interface Props { o: Org }
 const { o } = Astro.props;
 const d = o.record?.data ?? {};
 const key = `organizations/${o.slug}`;
+// An organization that exists only in the stories (decision 0026).
+const story: string | undefined = (STORY_ORG_LABEL as Record<string, string>)[o.kind];
 const KIND: Record<string, string> = {
   network: 'Television network', studio: 'Studio', streamer: 'Streaming service', 'production-company': 'Production company', publisher: 'Publisher',
   licensee: 'Licensee', 'record-label': 'Record label', 'game-company': 'Game company', 'toy-company': 'Toy and collectibles maker', 'home-video': 'Home video label',
@@ -46,25 +49,28 @@ const did = [...new Set(o.links.map((l) => l.role))].map((role) => {
   return `${DID[role] ?? 'is named with'} ${list.format(shown)}`;
 });
 const text: string = d.description ?? `${o.name} ${list.format(did)}.`;
-const jsonld = { '@context': 'https://schema.org', '@type': 'Organization', name: o.name, ...(d.description ? { description: d.description.slice(0, 300) } : {}), url: new URL(Astro.url.pathname, 'https://intothetwilightzone.com').href };
+const jsonld = story ? undefined : { '@context': 'https://schema.org', '@type': 'Organization', name: o.name, ...(d.description ? { description: d.description.slice(0, 300) } : {}), url: new URL(Astro.url.pathname, 'https://intothetwilightzone.com').href };
 ---
-<Base title={`${o.name} (organization)`} description={text.slice(0, 155)} jsonld={jsonld}>
+<Base title={`${o.name} (${story ? 'in the stories' : 'organization'})`} description={text.slice(0, 155)} jsonld={jsonld}>
   <InCategories recKey={key} />
-  <RecordHeader type={KIND[o.kind] ?? 'Organization'} title={o.name} recKey={key} />
-  <p class="muted">{o.official ? <span class="tag">{OFFICIAL_LABEL}</span> : <span class="tag">Related</span>}</p>
+  <RecordHeader type={story ? `${story} in the stories` : KIND[o.kind] ?? 'Organization'} title={o.name} recKey={key} />
+  {!story && <p class="muted">{o.official ? <span class="tag">{OFFICIAL_LABEL}</span> : <span class="tag">Related</span>}</p>}
   <p class="lead">{text}</p>
-  {(o.aka.length > 0 || d.founded || d.location || d.website || d.parent) && (
+  {(o.aka.length > 0 || d.founded || d.location || d.website || d.address || d.parent) && (
     <dl class="facts">
       {o.aka.length > 0 && <><dt>Also named</dt><dd>{o.aka.join('; ')}</dd></>}
       {d.parent && <><dt>Part of</dt><dd>{d.parent}</dd></>}
       {d.founded && <><dt>Founded</dt><dd>{d.founded}{d.ended && `, ended ${d.ended}`}</dd></>}
       {d.location && <><dt>Based in</dt><dd>{d.location}</dd></>}
+      {d.address && <><dt>Address</dt><dd>{d.address}{d.address_note && <span class="muted small"> {d.address_note}</span>}</dd></>}
+      {d.phone && <><dt>Telephone</dt><dd><a href={`tel:+1${d.phone.replace(/\D/g, '')}`}>{d.phone}</a></dd></>}
+      {d.contact_url && <><dt>Contact</dt><dd><a href={d.contact_url} rel="noopener">Contact page</a></dd></>}
       {d.website && <><dt>Website</dt><dd><a href={d.website} rel="noopener">{d.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}</a></dd></>}
     </dl>
   )}
   <aside class="tz-link">
     <h2>Twilight Zone connection</h2>
-    <p>{o.official ? 'It made, broadcast, licensed, published or paid for official Twilight Zone material.' : 'Related to the franchise: it holds, honors, studies or writes about it, or published work by others about the show.'}</p>
+    <p>{story ? 'It exists only in the stories. Each one it appears in is listed here.' : o.official ? 'It made, broadcast, licensed, published or paid for official Twilight Zone material.' : 'Related to the franchise: it holds, honors, studies or writes about it, or published work by others about the show.'}</p>
     {a?.tier && <p class="small muted">Relevance: {TIER_LABEL[a.tier]}. {a.tier_reason}</p>}
   </aside>
   {[...roles.entries()].sort((x, y) => y[1].length - x[1].length).map(([role, list]) => (

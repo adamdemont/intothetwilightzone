@@ -1,0 +1,15 @@
+name: Global Airlines
+kind: story-airline
+appears_in:
+- 1959/the-odyssey-of-flight-33
+description: The airline whose Flight 33, bound for New York, rides a tailwind out of its own time.
+relevance: core
+sources:
+- title: 'Wikipedia: The Odyssey of Flight 33'
+  url: https://en.wikipedia.org/wiki/The_Odyssey_of_Flight_33
+  note: Names it in the story. Read 2026-12-25.
+- title: 'TV Tropes: The Twilight Zone (1959), tropes Q to Z'
+  url: https://tvtropes.org/pmwiki/pmwiki.php/TheTwilightZone1959/TropesQToZ
+  note: Names it in the story. Read 2026-12-25.
+research_confidence: medium
+last_verified: '2026-12-25'

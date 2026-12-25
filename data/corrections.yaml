@@ -8,6 +8,12 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/philip-deguere
+  kind: fact
+  was: "He had two pages here, and one said he died in 1995."
+  now: "One page, and he died on January 24, 2005."
+  source: { title: "Philip DeGuere Jr. - IMDb", url: "https://www.imdb.com/name/nm0214880/bio" }
+- date: "2026-12-25"
   record: magazines/famous-monsters-of-filmland-259
   kind: credit
   was: "The issue's publisher was given as Warren Publishing."

@@ -3,13 +3,14 @@
 // Feeds. Each table has its own columns, chosen for what it holds: which columns filter, which headings sort, which
 // show a link. Every record is one row. GroupTable.astro renders the first rows into the page; the rest come from
 // /tables/<key>.json, built here, so pages stay small.
-import { BROAD_ROLE } from './people';
+import { BROAD_ROLE, parseRole } from './people';
 import { getCollection } from 'astro:content';
 import { catalog, entityRows, type CatInfo, type Entry } from './catalog';
 import { VERBS, COLLECT_FROM, LEGACY_FROM, READ_ORDER, READ_COLLECTIONS, sortKey, storySeries } from './taxonomy.mjs';
 import { READ_LABEL, unofficialOf } from './nav';
 import { allPeople } from './data';
 import { slugify } from './slug';
+import { DIRECTORIES, SETTING_LABEL, SETTING_TYPE, STORY_ORG_LABEL, STORY_ORG_TYPE, CHARACTER_TYPE } from './types.mjs';
 import { THEME, themesOfTags } from './themes';
 import { watchFor, watchShort } from './watch';
 import { AVAILABILITY } from './works';
@@ -184,10 +185,17 @@ export async function groupTables(): Promise<Map<string, Table>> {
     const KIND: Record<string, string> = { 'production-company': 'Production company', licensee: 'Product licensee', 'record-label': 'Record label', 'game-company': 'Game company', 'toy-company': 'Toy company', 'home-video': 'Home video label', 'award-body': 'Award body', 'fan-group': 'Fan club or community', 'auction-house': 'Auction house' };
     for (const s of shelvesOf(c)) for (const e of s.entries) {
       const d = rec(e)?.data ?? {};
-      b.add(e, { v: { kind: d.kind ? KIND[d.kind] ?? human(d.kind) : s.title, where: d.location ? d.location.split(/,\s*/).pop() : undefined, parent: d.parent },
+      const story = STORY_ORG_LABEL[d.kind as keyof typeof STORY_ORG_LABEL];
+      b.add(e, { v: { real: story ? 'In the stories' : 'Real', type: story ? ['in-story', STORY_ORG_TYPE[d.kind as keyof typeof STORY_ORG_TYPE]] : s.slug, kind: story ?? (d.kind ? KIND[d.kind] ?? human(d.kind) : s.title), where: d.location ? d.location.split(/,\s*/).pop() : undefined, parent: d.parent },
         o: { founded: iso(d.founded), n: ent.get(e.key)?.records } });
     }
+    // Places in the stories that are organizations too (the Dansburg Courier, Rock Spring School) keep their place page.
+    for (const e of get('places').subs.find((x) => x.slug === 'in-story')?.entries ?? []) {
+      const d = rec(e)?.data ?? {}; const k = d.organization_kind as keyof typeof STORY_ORG_LABEL | undefined;
+      if (k) b.add({ ...e, official: undefined }, { v: { real: 'In the stories', type: ['in-story', STORY_ORG_TYPE[k]], kind: STORY_ORG_LABEL[k] }, o: { n: d.episodes?.length || d.filmed?.length || undefined } });
+    }
     finish('organizations', 'Organizations', 'organizations', b, [
+      { key: 'real', label: 'Real or in a story', filter: true, narrow: true },
       { key: 'kind', label: 'Kind', filter: true }, { key: 'founded', label: 'Founded', sort: 'date', narrow: true }, { key: 'where', label: 'Based in', filter: true, narrow: true },
       { key: 'parent', label: 'Part of', narrow: true }, { key: 'n', label: 'Records', sort: 'num', narrow: true, first: 'desc' }, off], { first: 'Name' });
   }
@@ -209,7 +217,15 @@ export async function groupTables(): Promise<Map<string, Table>> {
       const er = ent.get(e.key);
       const APPEARS: Record<string, string> = { episodes: 'Television', films: 'Movies', radio: 'Radio', comics: 'Read' };
       const charWhere = isChar ? [...new Set(list(d.appears_in).map((x) => (/^\d{4}\//.test(x) ? 'Television' : APPEARS[x.split('/')[0]])).filter(Boolean))] : [];
-      b.add(e, { v: { kind: isChar ? 'Character' : s.slug === 'fans' ? 'Fan' : 'Real person', role: isChar ? [] : [...roles], where: isChar ? charWhere : er?.where.filter((w) => !w.slug.includes('/') && w.slug !== 'people').map((w) => ({ 'Legacy by relationship': 'Legacy', Reading: 'Read' } as Record<string, string>)[w.title] ?? w.title) },
+      // The type pages this person is on: the shelf, and every job the credits and the record name (decision 0026).
+      const types = new Set<string>([s.slug]);
+      for (const r of roles) { const t = ({ Actor: 'actors', 'Voice actor': 'voice-actors', Writer: 'writers', Director: 'directors', Producer: 'producers', Composer: 'composers', Narrator: 'narrators-hosts', Host: 'narrators-hosts', Artist: 'artists', Illustrator: 'artists' } as Record<string, string>)[r]; if (t) types.add(t); }
+      const said = [...list(d.roles), ...(p?.credits ?? []).map((x) => x.role)].map((x) => x.toLowerCase());
+      if (said.some((x) => /^(series )?creator$|^developer\b|showrunner/.test(x)) && !types.has('game-makers')) types.add('creators-showrunners');
+      if (said.some((x) => /cinematographer|director of photography/.test(x))) types.add('cinematographers');
+      if (said.some((x) => /^(musician|singer|bandleader|theme music)\b/.test(x))) types.add('musicians');
+      if (types.size > 1) types.delete('other-people');
+      b.add(e, { v: { type: [...types], kind: isChar ? 'Character' : s.slug === 'fans' ? 'Fan' : 'Real person', role: isChar ? [] : [...roles], where: isChar ? charWhere : er?.where.filter((w) => !w.slug.includes('/') && w.slug !== 'people').map((w) => ({ 'Legacy by relationship': 'Legacy', Reading: 'Read' } as Record<string, string>)[w.title] ?? w.title) },
         o: { born: iso(d.born), died: iso(d.died), n: isChar ? undefined : er?.records } });
     }
     finish('people', 'People', 'people', b, [
@@ -225,7 +241,7 @@ export async function groupTables(): Promise<Map<string, Table>> {
     for (const e of get('people').subs.find((x) => x.slug === 'characters')?.entries ?? []) {
       const d = rec(e)?.data ?? {};
       const at = list(d.appears_in);
-      b.add(e, { v: { kind: KIND[d.kind] ?? 'Other', played: list(d.played_by), where: [...new Set(at.map(whereOf).filter(Boolean) as string[])], first: at.map(titleAt).filter(Boolean).slice(0, 3) as string[] },
+      b.add(e, { v: { type: CHARACTER_TYPE[d.kind as keyof typeof CHARACTER_TYPE] ?? 'others', kind: KIND[d.kind] ?? 'Other', played: list(d.played_by), where: [...new Set(at.map(whereOf).filter(Boolean) as string[])], first: at.map(titleAt).filter(Boolean).slice(0, 3) as string[] },
         o: { n: at.length || undefined } });
     }
     finish('characters', 'Characters', 'characters', b, [
@@ -239,14 +255,16 @@ export async function groupTables(): Promise<Map<string, Table>> {
     for (const s of shelvesOf(c)) for (const e of s.entries) {
       const d = rec(e)?.data ?? {};
       const status = d.closed ? 'Closed' : /demolish/i.test(d.status ?? '') ? 'Demolished' : /closed/i.test(d.status ?? '') ? 'Closed' : d.kind === 'in-story' ? undefined : d.status ? 'Open' : undefined;
-      b.add(e, { v: { kind: d.kind ? KIND[d.kind] : s.slug === 'in-story' ? 'Setting in a story' : s.title, city: d.city, region: d.region, country: d.country, status },
-        o: { country: d.country, n: (d.filmed?.length ?? 0) || undefined },
+      const setting = d.kind === 'in-story' ? (d.setting as keyof typeof SETTING_LABEL | undefined) : undefined;
+      b.add(e, { v: { real: d.kind === 'in-story' ? 'In the stories' : 'Real', type: setting ? ['in-story', SETTING_TYPE[setting]] : s.slug, kind: setting ? SETTING_LABEL[setting] : d.kind ? KIND[d.kind] : s.title, city: d.city, region: d.region, country: d.country, status },
+        o: { country: d.country, n: (d.kind === 'in-story' ? Math.max(d.filmed?.length ?? 0, d.episodes?.length ?? 0) : d.filmed?.length ?? 0) || undefined },
         l: { map: d.lat != null && d.lng != null ? ['Map', `/map/#${e.key.split('/').pop()}`] : undefined } });
     }
     finish('places', 'Places', 'places', b, [
+      { key: 'real', label: 'Real or in a story', filter: true, narrow: true },
       { key: 'kind', label: 'Kind', filter: true }, { key: 'city', label: 'City', narrow: true }, { key: 'region', label: 'State or region', filter: true, narrow: true },
       { key: 'country', label: 'Country', filter: true, sort: 'text', narrow: true }, { key: 'status', label: 'Status', filter: true, narrow: true },
-      { key: 'n', label: 'Filmed here', sort: 'num', narrow: true, first: 'desc' }, { key: 'map', label: 'Map', link: true, narrow: true }], { first: 'Name' });
+      { key: 'n', label: 'Episodes and films', sort: 'num', narrow: true, first: 'desc' }, { key: 'map', label: 'Map', link: true, narrow: true }], { first: 'Name' });
   }
   {
     // Events: by date, because order is the point. Each kind separate.
@@ -264,6 +282,37 @@ export async function groupTables(): Promise<Map<string, Table>> {
     finish('events', 'Events', 'events', b, [
       { key: 'date', label: 'Date', sort: 'date', narrow: true }, { key: 'kind', label: 'Kind', filter: true }, { key: 'place', label: 'Place', narrow: true },
       { key: 'series', label: 'Series', filter: true, narrow: true }, { key: 'status', label: 'Coming up or past', filter: true, show: false }, off], { def: { key: 'date', dir: 1 }, first: 'Event' });
+  }
+
+  // ---------- The types under People, Characters, Places and Organizations (decision 0026) ----------
+  for (const [dir, D] of Object.entries(DIRECTORIES)) {
+    const parent = out.get(dir)!;
+    for (const T of D.types as { slug: string; title: string; credits?: string[]; story?: boolean }[]) {
+      const b = new Builder();
+      for (let r of parent.rows) {
+        if (!r.v.type?.includes(T.slug)) continue;
+        const v = { ...r.v };
+        if (dir === 'people') {
+          // The works beside each name: the credits this type is about, each with the part played; all of them if none are.
+          const cs = (people.get(r.key.replace(/^people\//, ''))?.credits ?? []).map((c) => ({ c, r: parseRole(c.role) }));
+          const mine = T.credits?.length ? cs.filter(({ c, r: x }) => T.credits!.some((k) => (BROAD_ROLE[c.role] ?? x.label) === k || x.label.includes(k))) : cs;
+          const works = new Map<string, Set<string>>();
+          for (const { c, r: x } of mine.length ? mine : cs) {
+            // A record's own credit list says "series", "Seasons 1–2" or "43 episodes": name the show.
+            const name = c.detail && /^(series\b|seasons?\b|\d+ (episodes|issues))/i.test(c.title) ? c.detail : c.title;
+            const parts = works.get(name) ?? new Set<string>(); const part = x.character ?? c.part; if (part) parts.add(part); works.set(name, parts); }
+          const shown = [...works].slice(0, 6).map(([t, parts]) => (parts.size ? `${t} (${[...parts].join(', ')})` : t));
+          if (shown.length) v.known = [shown.join('; ') + (works.size > 6 ? `; and ${works.size - 6} more` : '')];
+          if (mine.length) r = { ...r, o: { ...r.o, n: works.size } };
+        }
+        b.rows.set(r.key, { ...r, v });
+      }
+      if (!b.rows.size) continue;
+      const cols = dir === 'people' ? [{ key: 'known', label: 'Credits here' }, ...parent.cols.filter((c) => !['kind', 'where'].includes(c.key))] : parent.cols;
+      // A column whose filter has one value for every row says nothing on its own type's page.
+      const same = (k: string) => { const vals = new Set([...b.rows.values()].map((r) => (r.v[k] ?? []).join('|'))); return vals.size < 2; };
+      finish(`${dir}/${T.slug}`, T.title, D.noun, b, cols.filter((c) => !(c.filter && same(c.key))) as Col[], { first: parent.first });
+    }
   }
 
   // ---------- View ----------
@@ -825,4 +874,10 @@ export async function groupTables(): Promise<Map<string, Table>> {
   }
   cache = out;
   return out;
+}
+
+let typesCache: Map<string, string[]> | undefined;
+/** The type pages each person is on, by slug (decision 0026). */
+export async function peopleTypes(): Promise<Map<string, string[]>> {
+  return (typesCache ??= new Map((await groupTables()).get('people')!.rows.map((r) => [r.key.replace(/^people\//, ''), r.v.type ?? []])));
 }

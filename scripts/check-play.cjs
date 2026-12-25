@@ -106,11 +106,26 @@ async function pictures(browser) {
   await ctx.close();
 }
 
+// A type's page (decision 0026): its table loads its own rows, and a person's page links to every type they are on.
+async function types(browser) {
+  const p = await browser.newPage();
+  await p.goto(`${base}/people/burgess-meredith/`);
+  const links = await p.locator('.role-links a').evaluateAll((l) => l.map((a) => a.getAttribute('href')));
+  ok('types: a person links to each kind of work', ['actors', 'narrators-hosts'].every((s) => links.includes(`/discover/people/${s}/`)), links.join(' '));
+  await p.goto(`${base}/discover/people/actors/?q=burgess+meredith`);
+  const row = p.locator('#gt tbody tr', { hasText: 'Burgess Meredith' });
+  await row.first().waitFor({ timeout: 10000 }).catch(() => {});
+  ok('types: the row names his parts', /Time Enough at Last \(Henry Bemis\)/.test(await row.first().textContent().catch(() => '')), await p.textContent('.gt-count'));
+  await p.goto(`${base}/discover/organizations/?real=In+the+stories&q=whipple`);
+  ok('types: the filter finds an organization of the stories', await p.waitForFunction(() => { const r = document.querySelectorAll('#gt tbody tr'); return r.length === 1 && /Whipple/.test(r[0].textContent); }, null, { timeout: 10000 }).then(() => true, () => false));
+  await p.close();
+}
+
 (async () => {
   const browser = await chromium.launch();
-  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser), pictures(browser)]);
+  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser), pictures(browser), types(browser)]);
   await browser.close();
   fails.forEach((f) => console.log(`✗ ${f}`));
-  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search, the finder, the pictures table and the vote buttons work.');
+  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search, the finder, the pictures table, the vote buttons and the type pages work.');
   process.exit(fails.length ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });

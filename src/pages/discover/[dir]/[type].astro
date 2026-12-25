@@ -1,0 +1,41 @@
+---
+// A type's page under People, Characters, Places or Organizations (decision 0026): what the type is, the best
+// represented names in it, its table, and the way to every other type.
+import Base from '../../../layouts/Base.astro';
+import GroupTable from '../../../components/GroupTable.astro';
+import TypeTiles from '../../../components/TypeTiles.astro';
+import { groupTables } from '../../../lib/group-table';
+import { DIRECTORIES } from '../../../lib/types.mjs';
+
+type T = { slug: string; title: string; blurb: string; intro: string; story?: boolean };
+type D = { title: string; noun: string; href: string; types: T[] };
+export async function getStaticPaths() {
+  const tables = await groupTables();
+  return Object.entries(DIRECTORIES as unknown as Record<string, D>).flatMap(([dir, d]) => d.types.filter((t) => tables.has(`${dir}/${t.slug}`)).map((t) => ({ params: { dir, type: t.slug }, props: { d, t } })));
+}
+interface Props { d: D; t: T }
+const { d, t } = Astro.props;
+const { dir } = Astro.params;
+const table = (await groupTables()).get(`${dir}/${t.slug}`)!;
+const n = (r: (typeof table.rows)[number]) => Number(r.o.n ?? 0);
+// The names with the most here, where the type is long enough for a short list to help.
+const UNIT: Record<string, [string, string]> = { people: ['credit', 'credits'], characters: ['appearance', 'appearances'], places: ['episode or film', 'episodes and films'], organizations: ['record', 'records'] };
+const top = table.rows.length > 20 ? [...table.rows].sort((a, b) => n(b) - n(a) || a.s.localeCompare(b.s)).slice(0, 8).filter((r) => n(r) > 1) : [];
+const where = t.story || dir === 'characters' ? 'in the stories of The Twilight Zone' : 'connected to The Twilight Zone';
+---
+<Base title={t.story && !/stories/i.test(t.title) ? `${t.title} in the stories` : t.title} description={`${t.title}: ${table.rows.length.toLocaleString('en-US')} ${d.noun} ${where}. ${t.blurb}`}>
+  <p class="breadcrumb" data-pagefind-ignore><a href="/discover/">Discover</a> / <a href={d.href}>{d.title}</a> / <span aria-current="page">{t.title}</span></p>
+  <header class="verb-head">
+    <h1>{t.title}</h1>
+    <p class="lead">{t.intro}</p>
+  </header>
+  {top.length >= 4 && (
+    <section class="type-top" aria-labelledby="top-h">
+      <h2 id="top-h">Most often here</h2>
+      <ol>{top.map((r) => <li><a href={r.h}>{r.t}</a> <span class="muted small">{n(r).toLocaleString('en-US')} {UNIT[dir!][n(r) === 1 ? 0 : 1]}</span></li>)}</ol>
+    </section>
+  )}
+  <GroupTable table={`${dir}/${t.slug}`} heading={`All ${t.title.replace(/^Every /, '').replace(/^\w/, (c) => c.toLowerCase())}`} />
+  <h2>More kinds of {d.title.toLowerCase()}</h2>
+  <TypeTiles dir={dir!} current={t.slug} />
+</Base>

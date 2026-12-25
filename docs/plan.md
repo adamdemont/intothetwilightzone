@@ -286,6 +286,13 @@ Every finding becomes a record, a fix, or a "no" with a reason in [rounds.md](ro
   the server. An idea that would need the live database or a paid service stops for Adam's yes.
 - **These are viewpoints taken on in turn, not real people.** Where a real professional should check something, the log says so.
 
+## Added 2026-12-25 (Adam's message of 10:27 UTC)
+
+- [x] Addresses of the Rod Serling Memorial Foundation and the Rod Serling Archive on their pages; the statue's was right.
+- [x] Kinds of work as links, and credits first, on every person's page.
+- [x] A page per type under People, Characters, Places and Organizations, real and from the stories (decision 0026).
+- [ ] Sights and sounds that make the site feel like an experience: shown to Adam as a working preview before anything is built.
+
 ## Exit checks
 
 The site is ready to show to the Rod Serling Memorial Foundation and, later, CBS/Paramount when:
