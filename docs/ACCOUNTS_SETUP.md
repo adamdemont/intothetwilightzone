@@ -91,6 +91,7 @@ settings only reach new deployments.
   The code also accepts a Cloudflare Email Service `send_email` binding named `EMAIL` in place of Resend,
   where Cloudflare offers that binding to the project.
   Optionally add `ADMIN_EMAILS` (your address) so confirming that email makes you admin.
+  Signing up from that address may also take the username IntoTheTwilightZone, which is reserved for everyone else.
   Replies to these emails go to help@intothetwilightzone.com (the help@ shared mailbox); set text variable
   `EMAIL_REPLY_TO` only to send them somewhere else. Never turn on Cloudflare Email **Routing** for this domain: it
   replaces the Microsoft 365 MX records and incoming mail would stop reaching Exchange.

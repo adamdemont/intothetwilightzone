@@ -146,6 +146,12 @@ export async function putChallenge(env: Env, id: string, kind: string, data: unk
   await env.DB!.prepare('INSERT INTO AuthChallenges (ChallengeHash, Kind, Purpose, UserID, Email, DataJSON, ExpiresAt) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)')
     .bind(await sha256(id), kind, PURPOSE[kind] ?? 'Other', who.userId ?? null, who.email ?? null, JSON.stringify(data), ts(now() + ttlMs)).run();
 }
+/** Read an unused, unexpired challenge and leave it usable. */
+export async function peekChallenge<T>(env: Env, id: unknown, kind: string): Promise<T | null> {
+  if (typeof id !== 'string' || !id || id.length > 200) return null;
+  const row = await env.DB!.prepare('SELECT DataJSON AS data FROM AuthChallenges WHERE ChallengeHash = ?1 AND Kind = ?2 AND UsedAt IS NULL AND ExpiresAt >= ?3').bind(await sha256(id), kind, ts()).first<{ data: string }>();
+  return row ? JSON.parse(row.data) as T : null;
+}
 export async function takeChallenge<T>(env: Env, id: unknown, kind: string): Promise<T> {
   if (typeof id !== 'string' || !id || id.length > 200) throw new HttpError(400, 'expired', 'That has expired. Please start again.');
   const row = await env.DB!.prepare('UPDATE AuthChallenges SET UsedAt = ?3 WHERE ChallengeHash = ?1 AND Kind = ?2 AND UsedAt IS NULL RETURNING DataJSON AS data, ExpiresAt AS expires_at').bind(await sha256(id), kind, ts()).first<{ data: string; expires_at: string }>();

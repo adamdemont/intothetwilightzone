@@ -9,7 +9,7 @@ import { SITE_NAME, HELP_EMAIL, features, type Env } from './env';
 import { HttpError, b64url, fromB64url, newId, now, randomToken, readJson, sha256, str } from './http';
 import { ipKey, rateLimit, verifyTurnstile } from './guard';
 import { USER_COLS, USER_FROM, ts } from './db';
-import { type Ctx, type User, putChallenge, requireUser, setOidcState, startSession, takeChallenge, takeOidcState } from './session';
+import { type Ctx, type User, putChallenge, requireUser, setOidcState, startSession, peekChallenge, takeChallenge, takeOidcState } from './session';
 import { sendEmail } from './email';
 
 const MIN = 60_000;
@@ -19,10 +19,16 @@ const RESERVED = new Set([
   'deleted', 'deleted-member', 'anonymous', 'me', 'you', 'everyone', 'webmaster', 'postmaster', 'abuse', 'security', 'privacy', 'copyright', 'dmca',
 ]);
 
-export function checkHandle(v: unknown): string {
+/** The site's own name: kept for whoever proves an ADMIN_EMAILS address while signing up, so nobody else can pose as the site. */
+const SITE_HANDLE = 'intothetwilightzone';
+
+const isAdminEmail = (env: Env, email: string | null | undefined) =>
+  !!email && (env.ADMIN_EMAILS ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean).includes(email.toLowerCase());
+
+export function checkHandle(v: unknown, siteAdmin = false): string {
   const h = typeof v === 'string' ? v.trim() : '';
   if (!/^[A-Za-z0-9][A-Za-z0-9_-]{2,23}$/.test(h)) throw new HttpError(400, 'bad_handle', 'Usernames are 3 to 24 letters, numbers, - or _, starting with a letter or number.', { field: 'handle' });
-  if (RESERVED.has(h.toLowerCase())) throw new HttpError(400, 'handle_reserved', 'That username is reserved. Please pick another.', { field: 'handle' });
+  if (RESERVED.has(h.toLowerCase()) && !(siteAdmin && h.toLowerCase() === SITE_HANDLE)) throw new HttpError(400, 'handle_reserved', 'That username is reserved. Please pick another.', { field: 'handle' });
   return h;
 }
 
@@ -53,8 +59,7 @@ type SignUpMethod = 'Passkey' | 'Email' | 'Google' | 'Microsoft';
 /** A new account: a Users row and its public Profile, made together (a D1 batch is one transaction). */
 async function createUser(env: Env, webauthnId: string, handle: string, displayName: string, email: string | null, method: SignUpMethod): Promise<User> {
   const t = ts();
-  const admins = (env.ADMIN_EMAILS ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
-  const role = email && admins.includes(email) ? 'Admin' : 'Member';
+  const role = isAdminEmail(env, email) ? 'Admin' : 'Member';
   const db = env.DB!;
   try {
     await db.batch([
@@ -70,8 +75,8 @@ async function createUser(env: Env, webauthnId: string, handle: string, displayN
   return (await db.prepare(`SELECT ${USER_COLS} FROM ${USER_FROM} WHERE U.WebAuthnUserID = ?1`).bind(webauthnId).first<User>())!;
 }
 
-function profileFields(body: Record<string, unknown>) {
-  const handle = checkHandle(body.handle);
+function profileFields(body: Record<string, unknown>, siteAdmin = false) {
+  const handle = checkHandle(body.handle, siteAdmin);
   const displayName = str(body, 'displayName', { max: 50, label: 'display name' }) || handle;
   if (body.agree !== true) throw new HttpError(400, 'must_agree', 'Please confirm you are 13 or older and agree to the terms.', { field: 'agree' });
   return { handle, displayName };
@@ -244,15 +249,16 @@ export async function emailVerify(ctx: Ctx) {
 }
 
 async function maybePromote(env: Env, userId: number, email: string) {
-  const admins = (env.ADMIN_EMAILS ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
-  if (admins.includes(email)) await env.DB!.prepare("UPDATE Users SET Role = 'Admin' WHERE ID = ?1").bind(userId).run();
+  if (isAdminEmail(env, email)) await env.DB!.prepare("UPDATE Users SET Role = 'Admin' WHERE ID = ?1").bind(userId).run();
 }
 
 /** Finish creating an account that started with an email link or Google. */
 export async function completeSignup(ctx: Ctx) {
   const { env, req } = ctx;
   const body = await readJson(req);
-  const { handle, displayName } = profileFields(body);
+  // Look at the ticket without using it up, so a refused username can be corrected on the same page.
+  const siteAdmin = isAdminEmail(env, (await peekChallenge<{ email: string | null }>(env, body.ticket, 'signup'))?.email);
+  const { handle, displayName } = profileFields(body, siteAdmin);
   if (await handleTaken(env, handle)) throw new HttpError(409, 'handle_taken', 'That username is taken. Please pick another.', { field: 'handle' });
   const t = await takeChallenge<{ email: string | null; provider: string | null; subject: string | null; idEmail?: string | null; idVerified?: boolean }>(env, body.ticket, 'signup');
   if (t.email && (await env.DB!.prepare('SELECT 1 FROM Users WHERE Email = ?1').bind(t.email).first())) throw new HttpError(409, 'email_taken', 'An account with that email already exists. Please sign in instead.');
