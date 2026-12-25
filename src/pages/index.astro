@@ -2,6 +2,8 @@
 import Icon from '../components/Icon.astro';
 import { VERB_ICON } from '../lib/verb-icons';
 import Base from '../layouts/Base.astro';
+import Door from '../components/zone/Door.astro';
+import Room from '../components/zone/Room.astro';
 import TodayPanel from '../components/fan/TodayPanel.astro';
 import { catalog, mediaLibrary } from '../lib/catalog';
 import { LIBRARY_TYPES } from '../lib/taxonomy.mjs';
@@ -55,6 +57,7 @@ const jsonld = {
 };
 ---
 <Base title="Home" jsonld={jsonld}>
+  <Door />
   <section class="hero home-hero">
     <div class="home-hero-text">
       <p class="kicker">The Twilight Zone · 1959 to today</p>
@@ -72,6 +75,7 @@ const jsonld = {
         <a class="cta primary" href="/start/">New to the Zone? Start here</a>
         <a class="cta" href="/start/#paths">Viewing paths</a>
         <a class="cta" href="/finder/">Episode finder</a>
+        <a class="cta" href="/?door">Come in by the door</a>
       </nav>
       <ul class="hero-stats" aria-label="What's here">
         <li><strong>{fmt(episodes.length)}</strong><span>Episodes</span></li>
@@ -176,6 +180,8 @@ const jsonld = {
       </div>
     </>
   )}
+
+  <Room />
 
   <div class="section-head">
     <h2>Features</h2>

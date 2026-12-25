@@ -291,7 +291,7 @@ Every finding becomes a record, a fix, or a "no" with a reason in [rounds.md](ro
 - [x] Addresses of the Rod Serling Memorial Foundation and the Rod Serling Archive on their pages; the statue's was right.
 - [x] Kinds of work as links, and credits first, on every person's page.
 - [x] A page per type under People, Characters, Places and Organizations, real and from the stories (decision 0026).
-- [ ] Sights and sounds that make the site feel like an experience: shown to Adam as a working preview before anything is built.
+- [x] Sights and sounds that make the site feel like an experience: Adam tried a working preview and chose all six (decision 0027).
 
 ## Exit checks
 

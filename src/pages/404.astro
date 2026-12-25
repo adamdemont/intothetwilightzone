@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { navModel } from '../lib/nav';
+import Room from '../components/zone/Room.astro';
 import RecordArt from '../components/RecordArt.astro';
 import { getCollection } from 'astro:content';
 const verbs = await navModel();
@@ -42,6 +43,7 @@ const v0 = versions[0];
   <div class="grid">
     {verbs.map((v) => <a class="card" href={v.href}><h3>{v.title}</h3><p class="small muted">{v.blurb}</p></a>)}
   </div>
+  <Room />
   <p>Or go to the <a href="/">home page</a>, <a href="/start/">start here</a>, or <a href="/categories/">everything A to Z</a>.</p>
   <script is:inline define:vars={{ versions }}>
     // One of the ten versions at random.

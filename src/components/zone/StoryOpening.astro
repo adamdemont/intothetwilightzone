@@ -1,0 +1,63 @@
+---
+// "Begin in the dark": a few lines of our own, one at a time on a black screen, then the episode's title (decision 0027).
+// The lines are in data/fan/openings.yaml. Never automatic: the visitor presses the button. All the lines are in the
+// page's dialog for a screen reader or a print-out of the code; motion off shows them all at once.
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { parse } from 'yaml';
+interface Props { id: string; title: string }
+const { id, title } = Astro.props;
+const lines = (parse(readFileSync(resolve(process.cwd(), 'data/fan/openings.yaml'), 'utf8')) as Record<string, string[]>)[id];
+---
+{lines && (
+  <div class="zone-tale" data-pagefind-ignore>
+    <button type="button" class="cta" data-tale-open>Begin in the dark</button> <span class="small muted">A short opening to the story, in our own words. It gives nothing away.</span>
+    <dialog class="tale" aria-label={`An opening to ${title}`}>
+      <div class="tale-in">
+        <div class="tale-lines" aria-live="polite">{[...lines, title].map((l, i, all) => <p class={i === all.length - 1 ? 'tale-title' : undefined}>{l}</p>)}</div>
+        <p class="tale-ways"><button type="button" class="cta primary" data-tale-close>Go to the story</button> <label><input type="checkbox" data-tale-voice /> Read aloud by this device</label></p>
+      </div>
+    </dialog>
+  </div>
+)}
+<style>
+  .zone-tale { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: var(--space-3) 0; }
+  .tale { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; margin: 0; background: var(--bg); color: var(--text); }
+  .tale[open] { display: grid; place-items: center; }
+  .tale::backdrop { background: var(--bg); }
+  .tale-in { display: grid; gap: var(--space-6); justify-items: center; text-align: center; padding: 24px max(5vw, 16px); }
+  .tale-lines { display: grid; align-items: center; min-height: 34vh; font-family: var(--font-display); font-weight: var(--theme-display-weight); font-size: var(--step-3); line-height: 1.35; }
+  .tale-lines p { margin: 0; max-width: 26ch; text-wrap: balance; }
+  .tale-lines .tale-title { font-size: var(--step-4); }
+  .tale.playing .tale-lines p { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .8s, visibility 0s .8s; justify-self: center; }
+  .tale.playing .tale-lines p.now { opacity: 1; visibility: visible; transition: opacity .8s .5s; }
+  .tale:not(.playing) .tale-lines { gap: var(--space-3); justify-items: center; }
+  .tale-ways { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 20px; margin: 0; }
+  .tale-ways label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+  .tale-ways input { width: 20px; height: 20px; accent-color: var(--brass); }
+</style>
+{lines && <script is:inline>
+  (() => {
+    const box = document.querySelector('.zone-tale'), dlg = box.querySelector('dialog'), lines = [...dlg.querySelectorAll('.tale-lines p')];
+    const voice = dlg.querySelector('[data-tale-voice]'), talk = window.speechSynthesis;
+    if (!talk) voice.closest('label').remove();
+    let timer = 0, at = 0;
+    const say = (text) => { if (!talk || !voice.checked) return; talk.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.85; u.pitch = 0.8; talk.speak(u); };
+    const next = () => {
+      lines.forEach((l, i) => l.classList.toggle('now', i === at));
+      say(lines[at].textContent);
+      if (++at < lines.length) timer = setTimeout(next, 2200 + lines[at - 1].textContent.length * 55);
+    };
+    box.querySelector('[data-tale-open]').addEventListener('click', () => {
+      const plays = !document.documentElement.classList.contains('still');
+      dlg.classList.toggle('playing', plays);
+      dlg.showModal();
+      at = 0;
+      if (plays) next();
+    });
+    // Turned on part-way, the voice joins at the line on screen (or reads them all when they are all there).
+    voice.addEventListener('change', () => { if (!voice.checked) talk.cancel(); else say(dlg.classList.contains('playing') ? lines[at - 1].textContent : lines.map((l) => l.textContent).join(' ')); });
+    dlg.querySelector('[data-tale-close]').addEventListener('click', () => dlg.close());
+    dlg.addEventListener('close', () => { clearTimeout(timer); talk?.cancel(); });
+  })();
+</script>}

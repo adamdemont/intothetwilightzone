@@ -3,6 +3,7 @@
 // One episode of the day, the same for everyone, then as many as the visitor likes. The clues are our own records
 // rather than Serling's narrations, which are copyrighted. The day's result stays in this browser.
 import Base from '../layouts/Base.astro';
+import Room from '../components/zone/Room.astro';
 import { SERIES_LABEL } from '../lib/fan';
 ---
 <Base title="Guess the episode" description="Guess the Twilight Zone episode from six clues, the hardest first. One episode a day, the same for everyone, and as many more as you like.">
@@ -35,6 +36,7 @@ import { SERIES_LABEL } from '../lib/fan';
     </div>
   </div>
   <noscript><p>The game needs JavaScript. The <a href="/finder/">Episode finder</a> lists every episode.</p></noscript>
+  <Room />
   <p class="small muted">The clues come from the episode records. A blank (_____) hides a word of the title. Your result for the day is kept in this browser only.</p>
 
   <script>

@@ -22,7 +22,7 @@ const axeSource = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8'
   // Every page in the default theme (the 1959 series) and in the 2019 series, which shares its faces (decision 0014).
   for (const scheme of ['1959', '2019']) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
-    await ctx.addInitScript((t) => { try { localStorage.setItem('tz-theme', t); } catch (e) {} }, scheme);
+    await ctx.addInitScript((t) => { try { localStorage.setItem('tz-theme', t); localStorage.setItem('tz-door', 'opened'); } catch (e) {} }, scheme);
     const page = await ctx.newPage();
     for (const p of PAGES) {
       const res = await page.goto(base + p, { waitUntil: 'load' });
@@ -37,10 +37,10 @@ const axeSource = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8'
     await ctx.close();
   }
   // The other era themes (design/tokens.json): axe on a sample of page types in each; the 320 px check in all four.
-  const SAMPLE = ['/', '/view/', '/collect/', '/episodes/1959/time-enough-at-last/', '/people/rod-serling/', '/discover/people/writers/', '/media/', '/search/', '/community/'];
+  const SAMPLE = ['/', '/?door', '/view/', '/collect/', '/episodes/1959/time-enough-at-last/', '/people/rod-serling/', '/discover/people/writers/', '/media/', '/search/', '/community/'];
   for (const theme of ['1983', '1985', '2002', '2019']) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
-    await ctx.addInitScript((t) => { try { localStorage.setItem('tz-theme', t); } catch (e) {} }, theme);
+    await ctx.addInitScript((t) => { try { localStorage.setItem('tz-theme', t); localStorage.setItem('tz-door', 'opened'); } catch (e) {} }, theme);
     const page = await ctx.newPage();
     for (const p of SAMPLE) {
       await page.goto(base + p, { waitUntil: 'load' });
@@ -53,7 +53,7 @@ const axeSource = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8'
     }
     // The era themes' display faces are wider or heavier: nothing may run past the edge at 320 px in them either.
     const narrow = await browser.newContext({ viewport: { width: 320, height: 640 } });
-    await narrow.addInitScript((t) => { try { localStorage.setItem('tz-theme', t); } catch (e) {} }, theme);
+    await narrow.addInitScript((t) => { try { localStorage.setItem('tz-theme', t); localStorage.setItem('tz-door', 'opened'); } catch (e) {} }, theme);
     const np = await narrow.newPage();
     for (const p of SAMPLE) {
       await np.goto(base + p, { waitUntil: 'load' });

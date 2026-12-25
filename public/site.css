@@ -557,6 +557,7 @@ table.gt td:first-child > a { font-weight: 500; }
   .mega-cols, .mega.flat .mega-cols { grid-template-columns: 1fr 1fr; gap: var(--space-3) var(--space-4); }
   .verbs > ul.mobile-util { display: flex; flex-wrap: wrap; gap: 4px 18px; list-style: none; padding: var(--space-4) 20px var(--space-5); margin: 0; }
   .mobile-util li { margin: 0; }
+  .mobile-util .sense { min-height: 36px; }
   .mobile-util a { color: var(--text-soft); text-decoration: none; display: inline-block; padding: 6px 0; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-brand { grid-column: 1 / -1; }
@@ -704,6 +705,25 @@ table.gt td:first-child > a { font-weight: 500; }
 :root[data-theme="2019"] main h1 { color: var(--text); text-shadow: 0 0 22px color-mix(in srgb, var(--glow) 55%, transparent); }
 :root[data-theme="2019"] .card:hover { box-shadow: 0 0 0 1px var(--brass), 0 12px 30px color-mix(in srgb, var(--glow) 30%, transparent); }
 
+/* Sights and sounds (decision 0027; public/zone.js). The switches sit beside the Theme menu; their words follow the
+   classes set before the first paint, so nothing moves as the page loads. */
+.sense { font-size: var(--step--2); color: var(--muted); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius-pill); padding: 4px 10px; min-height: 30px; white-space: nowrap; cursor: pointer; }
+.sense:hover { border-color: var(--brass); color: var(--text); }
+.sense .is-on, .sense .is-off { color: var(--text); }
+:root:not(.sound-on) [data-sound] .is-on, :root.sound-on [data-sound] .is-off, :root.still [data-motion] .is-on, :root:not(.still) [data-motion] .is-off { display: none; }
+.zone-volume { width: 76px; height: 30px; margin: 0; accent-color: var(--brass); }
+:root:not(.sound-on) .zone-volume { display: none; }
+/* On a narrow window the device's own volume does the job, and the row stays one line. */
+@media (max-width: 1100px) { .zone-volume { display: none; } .util-end { gap: 8px; } .util-end .account-slot { white-space: nowrap; } .util-bar .theme-pick { font-size: 0; } }
+.senses { display: flex; gap: 8px; }
+/* The moving sky takes the place of the theme's still texture, behind the page like it. */
+.zone-sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+:root.sky body::after { display: none; }
+.zone-snow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 150; pointer-events: none; image-rendering: pixelated; }
+/* Motion off, by the switch or by the device's own setting. */
+:root.still *, :root.still *::before, :root.still *::after { animation: none !important; transition: none !important; }
+:root.still::view-transition-group(*), :root.still::view-transition-old(*), :root.still::view-transition-new(*) { animation: none !important; }
+
 /* Motion: page-to-page cross-fade, cards that lift, menus that unfold, colors that ease between themes. */
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
@@ -724,7 +744,7 @@ table.gt td:first-child > a { font-weight: 500; }
 
 /* ---------- 11. Print ---------- */
 @media print {
-  .site-header, .site-footer, .preview-banner, .record-actions, .track, .fan-ctas, body::before, body::after { display: none !important; }
+  .site-header, .site-footer, .preview-banner, .record-actions, .track, .fan-ctas, body::before, body::after, .zone-sky, .zone-room, .zone-tale { display: none !important; }
   a { color: var(--text); }
   .record-head, .tz-figure, .card, dl.facts > div { break-inside: avoid; }
 }

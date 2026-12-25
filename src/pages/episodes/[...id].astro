@@ -6,6 +6,7 @@ import InCategories from '../../components/InCategories.astro';
 import Media from '../../components/Media.astro';
 import Related from '../../components/Related.astro';
 import Sources from '../../components/Sources.astro';
+import StoryOpening from '../../components/zone/StoryOpening.astro';
 import EpisodeActions from '../../components/fan/EpisodeActions.astro';
 import EpisodeExtras from '../../components/fan/EpisodeExtras.astro';
 import WhereToWatch from '../../components/WhereToWatch.astro';
@@ -108,6 +109,8 @@ const description = `"${d.title}" (${d.series} series, ${episodeNumber(d)}), fir
   {d.aka.length > 0 && <p class="muted">Also known as {d.aka.join(', ')}</p>}
   <div hidden data-pagefind-ignore><span data-pagefind-filter="Series">{d.series} series</span>{d.air_date && <span data-pagefind-filter="Decade">{d.air_date.slice(0, 3)}0s</span>}{[...d.writers, ...d.source_authors].map((n) => <span data-pagefind-filter="Writer">{n}</span>)}{themes.map((t) => <span data-pagefind-filter="Theme">{THEME.get(t)!.label}</span>)}</div>
   <EpisodeActions id={e.id} />
+
+  <StoryOpening id={e.id} title={d.title} />
 
   {/* Round 7: the story comes before the credits. */}
   <section class="ep-story"><h2>The story</h2>{d.synopsis ? <p class="lead">{d.synopsis}</p> : <p class="notice">A synopsis for this episode has not been written yet.</p>}</section>

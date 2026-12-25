@@ -1,0 +1,73 @@
+---
+// A picture of a sitting room in which one thing changes each time nobody is looking: when it scrolls out of sight, or
+// the visitor goes to another tab or page (decision 0027). Nothing on the page points it out. Only on pages that hold no
+// facts: home, the page for a wrong address, and the guessing game. All of it is drawn here, in the theme's own colors.
+---
+<figure class="zone-room" data-pagefind-ignore>
+  <svg viewBox="0 0 640 440" role="img" aria-label="A dim sitting room at night: a clock, a portrait, a window, a shelf, an armchair and a door" data-room>
+    <defs>
+      <linearGradient id="rm-wall" x2="0" y2="1"><stop class="s-wall" /><stop offset="1" class="s-wall2" /></linearGradient>
+      <linearGradient id="rm-night" x2="0" y2="1"><stop class="s-night" /><stop offset="1" class="s-night2" /></linearGradient>
+      <radialGradient id="rm-lamp"><stop class="s-lamp" stop-opacity=".5" /><stop offset="1" class="s-lamp" stop-opacity="0" /></radialGradient>
+    </defs>
+    <rect width="640" height="330" fill="url(#rm-wall)" /><rect y="322" width="640" height="8" class="dark" /><rect y="330" width="640" height="110" class="ground" />
+    <ellipse cx="330" cy="388" rx="210" ry="34" class="cloth" /><ellipse cx="330" cy="388" rx="180" ry="26" class="trim" />
+    <g><rect x="258" y="66" width="124" height="150" class="dark" /><rect x="266" y="74" width="108" height="134" fill="url(#rm-night)" /><circle cx="346" cy="102" r="13" class="pale" /><path d="M266 190q30-22 58-8t50-6v32H266z" class="dark" />
+      <path data-s="figure" d="M286 208v-34q0-14 12-17a10 11 0 1 1 10 0q12 3 12 17v34z" class="black" /><path d="M320 74v134M266 141h108" class="bar" />
+      <path d="M250 58h26q-2 90-22 170h-14zM390 58h-26q2 90 22 170h14z" class="drape" /><rect x="238" y="52" width="164" height="8" class="brass" /></g>
+    <g><rect x="60" y="58" width="112" height="136" class="brass" /><rect x="70" y="68" width="92" height="116" class="canvas" />
+      <g data-s="sitter"><path d="M78 184q2-40 38-42q36 2 38 42z" class="black" /><ellipse cx="116" cy="112" rx="19" ry="25" class="skin" /><path d="M95 110q0-32 21-32t21 32q-6-16-21-16t-21 16z" class="black" /><path d="M107 112h6M119 112h6M110 126h12" class="ink" /><path d="M109 141h14l-7 22z" class="pale" /></g></g>
+    <g><circle cx="452" cy="98" r="35" class="brass" /><circle cx="452" cy="98" r="28" class="pale" /><path d="M452 74v6M452 116v6M428 98h6M470 98h6" class="ink" /><path data-hand="hour" d="M452 98V83" class="ink wide" /><path data-hand="minute" d="M452 98V77" class="ink" /><circle cx="452" cy="98" r="3" class="black" /></g>
+    <g><rect x="514" y="112" width="100" height="212" class="dark" />
+      <g data-s="ajar"><rect x="522" y="120" width="84" height="204" class="lit" /><path d="M522 330h84l44 110H452z" class="lit" opacity=".22" /><path d="M522 120l50 12v182l-50 10z" class="wood" /></g>
+      <g data-h="ajar"><rect x="522" y="120" width="84" height="204" class="wood" /><path d="M534 134h60v70h-60zM534 220h60v88h-60z" class="panel" /><circle cx="596" cy="226" r="4.5" class="brass" /></g></g>
+    <g><rect x="50" y="244" width="140" height="9" class="wood" /><path d="M62 253v14M178 253v14" class="panel" /><path d="M66 244v-34h9v34zM77 244v-40h11v40zM90 244v-30h8v30z" class="drape" /><path d="M77 212h11M66 218h9" class="trim" /></g>
+    <g><path d="M262 372v-88q0-30 34-30h36q34 0 34 30v88z" class="chair" /><path d="M276 330v-42q0-20 22-20h32q22 0 22 20v42z" class="chair2" /><rect x="256" y="326" width="116" height="34" rx="9" class="chair2" /><path d="M250 300h20v62h-20zM358 300h20v62h-20z" class="chair3" /><path d="M262 362v22M366 362v22" class="leg" /></g>
+    <g data-doll transform="translate(146 244)"><path d="M-7 0h5v-6h4v6h5l-2-14h-10z" class="skin" /><path d="M-12-6L-5-26H7L14-6z" class="dress" /><path d="M-5-24l-10 12M7-24l10 12" class="arm" /><circle cx="1" cy="-34" r="10" class="skin" /><path d="M-10-34q0-13 11-13t11 13q-4-7-11-7t-11 7z" class="black" /><circle cx="-3" cy="-33" r="1.6" class="black" /><circle cx="5" cy="-33" r="1.6" class="black" /></g>
+    <ellipse cx="320" cy="210" rx="330" ry="230" fill="url(#rm-lamp)" opacity=".28" />
+  </svg>
+</figure>
+<style>
+  .zone-room { margin: var(--space-7) auto 0; max-width: 640px; }
+  .zone-room svg { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius-md);
+    --wood: color-mix(in srgb, var(--brass-soft) 26%, var(--bg)); --fabric: color-mix(in srgb, var(--glow) 34%, var(--bg)); }
+  .s-wall { stop-color: color-mix(in srgb, var(--line) 78%, var(--glow)); } .s-wall2 { stop-color: var(--surface-3); }
+  .s-night { stop-color: var(--bg); } .s-night2 { stop-color: color-mix(in srgb, var(--glow) 45%, var(--bg)); } .s-lamp { stop-color: var(--brass); }
+  .dark { fill: var(--surface); } .ground { fill: var(--bg); } .black { fill: var(--on-brass); }
+  .cloth { fill: color-mix(in srgb, var(--glow) 24%, var(--bg)); } .trim { fill: none; stroke: color-mix(in srgb, var(--glow) 60%, var(--bg)); stroke-width: 2; }
+  .pale { fill: var(--text-soft); } .skin { fill: color-mix(in srgb, var(--text) 78%, var(--brass-soft)); } .lit { fill: var(--brass); }
+  .bar { fill: none; stroke: var(--surface); stroke-width: 6; } .ink { fill: none; stroke: var(--on-brass); stroke-width: 2.4; stroke-linecap: round; } .wide { stroke-width: 4; }
+  .drape { fill: var(--fabric); } .dress { fill: color-mix(in srgb, var(--brass) 55%, var(--glow)); } .arm { fill: none; stroke: var(--text-soft); stroke-width: 4; stroke-linecap: round; }
+  .brass { fill: color-mix(in srgb, var(--brass-soft) 72%, var(--bg)); } .canvas { fill: var(--surface-2); }
+  .wood { fill: var(--wood); } .panel { fill: none; stroke: color-mix(in srgb, var(--wood) 60%, var(--bg)); stroke-width: 3; }
+  .chair { fill: color-mix(in srgb, var(--line-strong) 62%, var(--bg)); } .chair2 { fill: color-mix(in srgb, var(--line-strong) 80%, var(--bg)); } .chair3 { fill: color-mix(in srgb, var(--line-strong) 48%, var(--bg)); } .leg { stroke: var(--bg); stroke-width: 8; }
+</style>
+<script is:inline>
+  (() => {
+    const svg = document.querySelector('[data-room]'), KEY = 'tz-room';
+    let step = 0, minutes = 0;
+    try { step = Number(sessionStorage.getItem(KEY)) || 0; } catch (e) {}
+    const show = (sel, on) => svg.querySelectorAll(sel).forEach((el) => (el.style.display = on ? '' : 'none'));
+    // One more thing is different at each step; after the last, the room is as it was.
+    const paint = () => {
+      show('[data-s="sitter"]', step < 2);
+      svg.querySelector('[data-doll]').setAttribute('transform', step < 3 ? 'translate(146 244)' : 'translate(312 326) scale(1.25)');
+      show('[data-s="figure"]', step >= 4);
+      show('[data-s="ajar"]', step >= 5); show('[data-h="ajar"]', step < 5);
+      svg.dataset.step = String(step);
+    };
+    const hands = () => { const m = 613 + minutes; svg.querySelector('[data-hand="minute"]').setAttribute('transform', `rotate(${m * 6} 452 98)`); svg.querySelector('[data-hand="hour"]').setAttribute('transform', `rotate(${m / 2} 452 98)`); };
+    paint(); hands();
+    let seen = false;
+    const away = () => { if (!seen) return; seen = false; step = (step + 1) % 6; try { sessionStorage.setItem(KEY, String(step)); } catch (e) {} paint(); };
+    let inView = false;
+    // "Seen" means at least 60% of the picture was in view for two seconds or more.
+    let timer = 0;
+    const look = () => { clearTimeout(timer); if (inView && !document.hidden) timer = setTimeout(() => (seen = true), 2000); };
+    new IntersectionObserver(([e]) => { inView = e.intersectionRatio >= 0.6; if (!e.isIntersecting) away(); look(); }, { threshold: [0, 0.6] }).observe(svg);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) away(); look(); });
+    addEventListener('pagehide', away);
+    // The clock keeps time of a sort: a minute every four seconds, and backward once the room has begun to change.
+    setInterval(() => { if (inView && !document.hidden && !document.documentElement.classList.contains('still')) { minutes += step ? -1 : 1; hands(); } }, 4000);
+  })();
+</script>
