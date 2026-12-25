@@ -92,11 +92,23 @@ const hereVerb = verbs.find((v) => path.startsWith(v.href) || v.cols.some((c) =>
         if ((motion || (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on')) === 'off') document.documentElement.classList.add('still');
       }
     </script>
+    {Astro.url.pathname === '/' && <script is:inline>
+      // The opening animation (public/intro.js, decision 0028): once a visit, on arriving from outside, and never with
+      // Motion off. The class covers the page before the first paint. /?intro replays it; /?intro=1985 plays that era's.
+      try {
+        const root = document.documentElement, ask = new URLSearchParams(location.search).get('intro');
+        const fresh = !sessionStorage.getItem('tz-intro') && !location.hash && !document.referrer.startsWith(location.origin + '/');
+        sessionStorage.setItem('tz-intro', 'seen');
+        if (/^(1959|1983|1985|2002|2019)$/.test(ask)) root.dataset.theme = ask;
+        if (!root.classList.contains('still') && (ask !== null || fresh)) root.classList.add('at-intro');
+      } catch (e) {}
+    </script>}
     <link rel="stylesheet" href="/tokens.css" />
     <link rel="stylesheet" href="/site.css" />
     <link rel="stylesheet" href="/fan.css" />
     <link rel="stylesheet" href="/account.css" />
     <link rel="stylesheet" href="/media-players.css" />
+    {Astro.url.pathname === '/' && <script is:inline src="/intro.js" defer></script>}
     <script is:inline src="/fan.js" defer></script>
     <script is:inline src="/account.js" defer></script>
     <script is:inline src="/media-players.js" defer></script>

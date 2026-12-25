@@ -70,7 +70,7 @@ work: a changed expectation goes in the charter at once, a finished step in the 
 | `npm run build` and `npm run build:preview` | The schema accepts every record (public and preview modes) |
 | `npm run check:site` | External links open in a new tab and internal ones do not; no broken internal links, no duplicate page titles, one h1 and a description per page, headings that never skip a level, no repeated roles, no computer-style dates (2026-12-24) in the text, no page over 1.5 MB (300 KB is the target) |
 | `npm run check:a11y` | axe-core finds no WCAG 2.2 AA violations on one page of every type in the 1959 and 2019 themes, and on a sample in the other three; at 320 x 640 nothing scrolls sideways or runs past the right edge and the h1 starts in the top third, also with wider text spacing on a sample; on a slow phone connection no sample page shifts its layout by more than 0.1 |
-| `npm run check:play` | The marathon planner ends its chosen episode at midnight and its link reopens the same program; the guessing game scores and keeps the day; the echoes page shows every work with a reason; search puts the episode or person itself first; the pictures table loads all its rows; a person links to each kind of work and a type's table names the parts; the vote buttons show before their counts; the Motion switch, the changing room and the story openings work |
+| `npm run check:play` | The marathon planner ends its chosen episode at midnight and its link reopens the same program; the guessing game scores and keeps the day; the echoes page shows every work with a reason; search puts the episode or person itself first; the pictures table loads all its rows; a person links to each kind of work and a type's table names the parts; the vote buttons show before their counts; the Motion switch, the changing room, the story openings and the five opening animations work |
 | `npm run check:csp` | Under the enforced security policy, one page of every type, search and the players work, and an injected script is blocked. New outside players or services must be added in `integrations/security-policy.mjs`; no inline event attributes (`onclick="..."`) |
 | `npm run check:live` | Not in every run: on a pull request that touches the policy, a dozen pages of the live site carry the headers and meet nothing unexpected |
 
@@ -82,6 +82,8 @@ work: a changed expectation goes in the charter at once, a finished step in the 
   it takes each era's colours. Tab icons and the default share picture come from `npm run brand`.
 - Motion (decision 0027): `public/zone.js`, `src/components/zone/`. It follows the device's setting, and nothing is borrowed from
   the shows. The switch's class is `still` on `<html>`. The site has no sound of its own: Adam removed it on 2026-12-25.
+- Opening animation (decision 0028): `public/intro.js`, on the home page only, one per theme, under three seconds, silent, once a visit,
+  ended by any key or touch. `/?intro=1985` replays one.
 - Themes: five only, one per era, all dark, in the header's Theme menu: 1959 series (the default for everyone),
   1983 movie, 1985 series, 2002 series and 2019 series, each drawn from its era's key art
   (decisions 0010 and 0014). They evoke an era by palette, type and texture only, never the shows' logos, title

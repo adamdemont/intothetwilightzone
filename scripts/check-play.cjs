@@ -152,11 +152,47 @@ async function zone(browser) {
   await c.close();
 }
 
+// The opening animation (decision 0028): it plays by itself on arrival, ends by itself, and stays out of the way.
+async function intro(browser) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } }), p = await ctx.newPage();
+  const playing = (q = p) => q.locator('.zone-intro').count().then((n) => n > 0);
+  const gone = (ms, q = p) => q.waitForFunction(() => !document.querySelector('.zone-intro, .at-intro'), null, { timeout: ms }).then(() => true, () => false);
+  await p.goto(`${base}/`, { waitUntil: 'domcontentloaded' });
+  ok('intro: it plays on arrival', await playing());
+  ok('intro: it ends by itself', await gone(8000));
+  await p.reload();
+  ok('intro: once a visit', !(await playing()));
+  for (const era of ['1959', '1983', '1985', '2002', '2019']) {
+    await p.goto(`${base}/?intro=${era}`, { waitUntil: 'domcontentloaded' });
+    ok(`intro: ${era} plays in its own theme`, await playing() && (await p.evaluate(() => document.documentElement.dataset.theme || '1959')) === era);
+    await p.keyboard.press('Shift');
+    ok(`intro: a key ends ${era} at once`, await gone(1500));
+    // Each era's drawing covers the page at the start and has uncovered nearly all of it by the end.
+    const seen = await p.evaluate((e) => {
+      const skip = window.zoneIntro(e), c = document.querySelector('.zone-intro'), g = c.getContext('2d');
+      const covered = (u) => { skip.at(u); const d = g.getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) n += d[i]; return n / (d.length / 4) / 255; };
+      const out = [covered(0.4), covered(0.99)]; skip(); return out;
+    }, era);
+    ok(`intro: ${era} covers the page, then uncovers it (${seen.map((n) => n.toFixed(2))})`, seen[0] > 0.99 && seen[1] < 0.1);
+    await gone(1500);
+  }
+  await ctx.close();
+  const c = await browser.newContext(), q = await c.newPage();
+  await q.goto(`${base}/discover/`);
+  await q.click('.site-header a[href="/"]');
+  ok('intro: not when coming from another page of the site', !(await playing(q)));
+  await c.close();
+  const s = await browser.newContext({ reducedMotion: 'reduce' }), r = await s.newPage();
+  await r.goto(`${base}/?intro`, { waitUntil: 'domcontentloaded' });
+  ok('intro: never with reduced motion', !(await playing(r)));
+  await s.close();
+}
+
 (async () => {
   const browser = await chromium.launch();
-  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser), pictures(browser), types(browser), zone(browser)]);
+  await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser), pictures(browser), types(browser), zone(browser), intro(browser)]);
   await browser.close();
   fails.forEach((f) => console.log(`✗ ${f}`));
-  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search, the finder, the pictures table, the vote buttons, the type pages, and the motion features work.');
+  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search, the finder, the pictures table, the vote buttons, the type pages, the motion features and the opening animations work.');
   process.exit(fails.length ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });
