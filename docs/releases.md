@@ -3,6 +3,20 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — The site has a door, a sky and a sound
+
+Visitors can now:
+- Come in by a door on a first visit to the home page, open it with sound or quietly, or go straight in. "Come in by the door" on the home page brings it back.
+- Turn on a quiet, uneasy sound for each era with the Sound switch beside the theme menu. It is always off until then.
+- See the background move slowly behind every page, a different way for each era, and stop it with the Motion switch.
+- Change era like changing channel, with half a second of snow.
+- Press "Begin in the dark" on 19 of the best-known episodes for a short opening in our own words, which their device can read aloud.
+- Look twice at the sitting room on the home page.
+
+Known not to work yet:
+- Some phones let a page make sound only after a tap, so on each new page the sound waits for the first one.
+- The openings cover the original series only.
+
 ## 2026-12-25 — A page for every kind of person, place and organization
 
 Visitors can now:
