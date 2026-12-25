@@ -44,7 +44,6 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 |---|---|---|
 | 2 | Setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | **Before outreach** |
 | 3 | A street-style postal address and a phone for the copyright contact, never his home. Claude owes him options with costs first: the [Copyright Office](https://copyright.gov/dmca-directory/faq.html) allows a PO box for the agent only, not for the site operator, unless it grants a waiver. | **Before outreach** |
-| 4 | Add `VOTE_ALERT_EMAIL` in Cloudflare (row CF-12) | Nothing; alerts go to his admin address until then |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
 
 ## Finished by Adam (never ask again)
@@ -57,3 +56,4 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 - The six questions of 2026-12-24
 - Database migrations 0003 to 0008 pasted and confirmed (2026-12-15)
 - Cloudflare Web Analytics turned off (2026-12-24)
+- Vote alerts to help@ (`VOTE_ALERT_EMAIL`), added in Cloudflare (2026-12-24)
