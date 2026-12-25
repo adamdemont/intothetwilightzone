@@ -43,7 +43,7 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 | # | Task | Blocks |
 |---|---|---|
 | 6 | The other setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | Nothing; do them when convenient |
-| 3 | A street-style postal address and a phone for the copyright contact, never his home. Claude owes him options with costs first: the [Copyright Office](https://copyright.gov/dmca-directory/faq.html) allows a PO box for the agent only, not for the site operator, unless it grants a waiver. | **Before outreach** |
+| 3 | Choose a street-style postal address and a phone for the copyright contact, never his home. Options compared December 25, 2026: a virtual mailbox (a real street address with a box number, about $8 to $10 a month plus a one-time notary fee of up to $25), or a USPS box ($41 to $225 for six months, small size) whose free Street Addressing may still count as a PO box. The [Copyright Office](https://www.copyright.gov/dmca-directory/faq.html) wants a street address for the site operator, allows a PO box only for the agent, grants waivers only for a threat to someone's safety, and charges $6 to change the registration. Phone: a personal Google Voice number is free. | **Before outreach** |
 | 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
 
 ## Finished by Adam (never ask again)
