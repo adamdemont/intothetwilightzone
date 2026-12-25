@@ -3,8 +3,9 @@
 // For content (an advertisement, archival holding, quote or link), it also names the records it belongs to.
 import { placesOf, parentsOfContent } from '../lib/catalog';
 // `via` replaces the first place's shelf in the trail (episodes go through their series' parent page).
-interface Props { recKey: string; extra?: [string, string][]; via?: [string, string] }
-const { recKey, extra = [], via } = Astro.props;
+interface Props { recKey: string; extra?: [string, string][]; via?: [string, string]; brief?: boolean }
+// `brief` leaves out the other places, for pages that already show them (a person's roles).
+const { recKey, extra = [], via, brief = false } = Astro.props;
 const places = await placesOf(recKey);
 const parents = (await parentsOfContent(recKey)) ?? [];
 const [first, ...rest] = places;
@@ -18,6 +19,6 @@ const [first, ...rest] = places;
 {parents.length > 0 && (
   <p class="also-in small" data-pagefind-ignore>Part of: {parents.map((p, i) => <>{i > 0 && ' · '}{p.href ? <a href={p.href}>{p.title}</a> : p.title}</>)}</p>
 )}
-{rest.length > 0 && (
+{!brief && rest.length > 0 && (
   <p class="also-in small muted" data-pagefind-ignore>Also listed in: {rest.map((p, i) => <>{i > 0 && ' · '}<a href={p.href}>{p.catTitle}: {p.subTitle}</a></>)}</p>
 )}

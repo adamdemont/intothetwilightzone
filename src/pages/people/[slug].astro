@@ -93,7 +93,7 @@ const description = rec?.bio
   : intro && intro.length < 155 ? intro : `${p.name}: ${roleLine.toLowerCase() || 'credits'} connected to The Twilight Zone.`;
 ---
 <Base title={p.name} description={description} jsonld={jsonld}>
-  <InCategories recKey={`people/${p.slug}`} />
+  <InCategories recKey={`people/${p.slug}`} brief />
   <RecordHeader type="Person" title={p.name} recKey={`people/${p.slug}`}>
     {jobs.length > 0 && (
       <ul class="role-links" aria-label="Contributions">

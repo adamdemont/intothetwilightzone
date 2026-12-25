@@ -3,6 +3,17 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Calmer pages
+
+- No more patterns moving behind the text. The rings, stars and orbits stay on the home page.
+- An episode's story comes right after its title and picture, with the checklist below it.
+- Tables open with search, sort and one Filters button, so the first rows are in sight sooner.
+- The Watched and Want buttons in tables are quieter, and small pictures no longer carry long captions; open one to read them.
+- The Motion switch is at the bottom of every page.
+
+Known not to work yet:
+- Nothing new.
+
 ## 2026-12-25 — The home page opens with a short animation
 
 - Arriving at the home page plays an opening of under three seconds, different in each of the five themes. It needs no click, makes

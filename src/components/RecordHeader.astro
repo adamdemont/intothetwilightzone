@@ -28,8 +28,9 @@ const all = img ? [img, ...more] : [];
   ) : recKey && <RecordArt col={recKey.split('/')[0]} type={type} title={title} />}
   {more.length > 0 && (
     <section class="record-gallery" aria-label="More pictures">
-      {more.slice(0, GALLERY).map((m, i) => <RecordFigure img={m} size="thumb" view={i + 1} />)}
-      {more.length > GALLERY && <p class="small record-gallery-more"><button type="button" class="btn record-gallery-all" data-view="0" hidden>View all {all.length} pictures</button> <a href={`/credits/images/${recKey!.startsWith('people/') ? `${recKey!.slice(7, 8)}/` : ''}?for=${encodeURIComponent(recKey!)}`}>Credits for all {all.length}</a></p>}
+      {/* Small pictures without captions: each opens large with its caption and credit, and the credits are one link away. */}
+      {more.slice(0, GALLERY).map((m, i) => <RecordFigure img={m} size="thumb" view={i + 1} caption={false} />)}
+      <p class="small record-gallery-more">{more.length > GALLERY && <button type="button" class="btn record-gallery-all" data-view="0" hidden>View all {all.length} pictures</button>} <a href={`/credits/images/${recKey!.startsWith('people/') ? `${recKey!.slice(7, 8)}/` : ''}?for=${encodeURIComponent(recKey!)}`}>Picture credits</a></p>
     </section>
   )}
 </header>

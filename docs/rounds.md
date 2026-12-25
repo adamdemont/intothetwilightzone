@@ -213,3 +213,18 @@ went from 775 KB to 91 KB, with the other rows read after the page opens; the 19
 | Community host | 6 | 6 | No change | Members, which time and outreach bring |
 
 The other twelve seats keep their scores. **Satisfied: 17 of 18, and none under 6.** The one seat left needs people, not building. The scores are our own.
+
+## R32 A calmer, simpler site
+
+2026-12-25. Adam: "as intuitive and non-distractive as possible." Twelve kinds of page were looked at on a computer and a phone, before and after.
+
+| Seat | Found | Done |
+|---|---|---|
+| Visual designer | Rings, orbits and stars ran behind the text of every page, and moved | Only on the home page; elsewhere a faint band behind the title |
+| First-time visitor | On an episode, two rows of buttons, picture licenses and a path list came before the story | The story comes right after the title and picture |
+| Interaction designer | Tables opened with up to eight menus; Play and Legacy also had a row of buttons for the same choice | Search, sort and one Filters button; the duplicate row is gone |
+| Plain-language writer | A paragraph above every table explained searching and sorting | Removed; the controls say it |
+| Accessibility specialist | Up to 200 outlined buttons on a table page, and grain over the words | Quiet words with a plus or tick; no grain |
+| Phone user | The types of people took more than a screen | They flow in short rows |
+
+Kept on purpose: the types under People, Places and Organizations, which Adam asked for the same day.
