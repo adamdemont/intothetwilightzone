@@ -7,17 +7,48 @@ born: '1914-11-08'
 died: '2021-05-11'
 born_place: "Jersey City, New Jersey"
 died_place: "Brentwood, California"
-bio: >-
-  Norman Lloyd appeared in "A Feast of Blood" (1972), a Night Gallery segment about a gift brooch that turns predatory.
-  An original member of Orson Welles's Mercury Theatre, he played the saboteur who falls from the Statue of Liberty
-  in Hitchcock's Saboteur, produced Alfred Hitchcock Presents, and played Dr. Auschlander on St. Elsewhere.
 relevance: related
 ids:
   wikidata: Q1999640
   imdb: nm0516093
+bio: >-
+  Norman Lloyd acted in both of the shows that carry Rod Serling's name. On Night Gallery he was Henry
+  Mallory, who gives a young woman a brooch that turns on her, in "A Feast of Blood" (1972). In the 1985
+  series he was Merlin in "The Last Defender of Camelot" (1986). Born Norman Perlmutter in Jersey City, he
+  was an apprentice at Eva Le Gallienne's Civic Repertory Theatre at 17 and a charter member of Orson
+  Welles's Mercury Theatre. Alfred Hitchcock cast him as the title character of Saboteur (1942), who falls
+  from the Statue of Liberty, and later made him an associate producer of Alfred Hitchcock Presents. He was
+  Dr. Daniel Auschlander in St. Elsewhere (1982–88). His last film was Trainwreck (2015), made when he was
+  about 100.
+timeline:
+- date: "1914-11-08"
+  text: "Born Norman Perlmutter in Jersey City, New Jersey"
+- date: "1932"
+  text: "Apprentice at the Civic Repertory Theatre"
+- date: "1935"
+  text: "Broadway debut, Noah"
+- date: "1937"
+  text: "Caesar, with the Mercury Theatre"
+- date: "1942"
+  text: "Saboteur, for Alfred Hitchcock"
+- date: "1957"
+  text: "Associate producer of Alfred Hitchcock Presents"
+- date: "1972-01-12"
+  text: "Night Gallery, \"A Feast of Blood,\" as Henry Mallory"
+- date: "1982"
+  text: "St. Elsewhere, as Dr. Auschlander"
+- date: "1986-04-11"
+  text: "The Twilight Zone, \"The Last Defender of Camelot,\" as Merlin"
+- date: "1989"
+  text: "Dead Poets Society"
+- date: "2015"
+  text: "Last film, Trainwreck"
+- date: "2021-05-11"
+  text: "Dies in Brentwood, California, aged 106"
 sources:
 - title: Norman Lloyd - Wikipedia
   url: https://en.wikipedia.org/wiki/Norman_Lloyd
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of Night Gallery episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_Night_Gallery_episodes
 - title: "Wikidata: Norman Lloyd"
@@ -25,7 +56,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
 - people/producers

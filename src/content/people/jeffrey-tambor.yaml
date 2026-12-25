@@ -3,22 +3,45 @@ born: '1944-07-08'
 born_place: "San Francisco, California"
 roles:
 - actor
-bio: >-
-  Jeffrey Tambor appeared in two segments of the 1985 revival, "The World Next Door" and "Dead Woman's Shoes." He
-  is known as Hank Kingsley on The Larry Sanders Show and George Bluth Sr. on Arrested Development, and won two
-  Emmys for Transparent.
 relevance: core
 ids:
   wikidata: Q320204
   imdb: nm0001787
+bio: >-
+  Jeffrey Tambor was in the 1985 series twice: as Stephen Montgomery in "Dead Woman's Shoes" (1985), with
+  Helen Mirren, and as Milt in "The World Next Door" (1986), about a tinkerer who finds a door to a kinder
+  life in his basement. Born in San Francisco, he studied acting at San Francisco State University and took
+  a master's degree at Wayne State University. He made his Broadway debut in Sly Fox (1976) and his film
+  debut in ...And Justice for All (1979). He became known on television in Hill Street Blues, as Hank
+  Kingsley in The Larry Sanders Show (1992–98), and as George Bluth Sr. in Arrested Development. He won
+  Emmys in 2015 and 2016 for Transparent.
+timeline:
+- date: "1944-07-08"
+  text: "Born in San Francisco, California"
+- date: "1976"
+  text: "Broadway debut, Sly Fox"
+- date: "1981"
+  text: "Hill Street Blues"
+- date: "1985-11-22"
+  text: "The Twilight Zone, \"Dead Woman's Shoes,\" as Stephen Montgomery"
+- date: "1986-10-18"
+  text: "The Twilight Zone, \"The World Next Door,\" as Milt"
+- date: "1992"
+  text: "The Larry Sanders Show, as Hank Kingsley"
+- date: "2003"
+  text: "Arrested Development, as George Bluth Sr."
+- date: "2015"
+  text: "First Emmy for Transparent"
 sources:
 - title: Jeffrey Tambor - Wikipedia
   url: https://en.wikipedia.org/wiki/Jeffrey_Tambor
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Jeffrey Tambor"
   url: https://www.wikidata.org/wiki/Q320204
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

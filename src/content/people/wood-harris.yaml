@@ -3,22 +3,46 @@ born: '1969-10-17'
 born_place: "Chicago, Illinois"
 roles:
 - actor
-bio: >-
-  Wood Harris appeared in "Another Life" (2003), an episode of the 2002 Twilight Zone revival. He is best known
-  as drug kingpin Avon Barksdale on The Wire and for Remember the Titans and the Creed films.
 relevance: core
 ids:
   wikidata: Q1321005
   imdb: nm0365445
+bio: >-
+  Wood Harris had two parts in "Another Life" (2003), an episode of the 2002 series: Marvin Gardens, a
+  hip-hop star haunted by visions of a different life, and Dwayne, the man he sees there. Born Sherwin David
+  Harris in Chicago, he studied theater at Northern Illinois University and took a master's degree at New
+  York University. His first film was Above the Rim (1994). In 2000 he was Julius Campbell in Remember the
+  Titans and Jimi Hendrix in the television film Hendrix. He is best known as Avon Barksdale in The Wire
+  (2002–08). He has been Tony "Little Duke" Evers in the three Creed films, and appeared in Blade Runner
+  2049 and One Battle After Another.
+timeline:
+- date: "1969-10-17"
+  text: "Born in Chicago, Illinois"
+- date: "1994"
+  text: "First film, Above the Rim"
+- date: "2000"
+  text: "Remember the Titans, and Hendrix as Jimi Hendrix"
+- date: "2002"
+  text: "The Wire, as Avon Barksdale"
+- date: "2003-02-05"
+  text: "The Twilight Zone (2002), \"Another Life,\" as Marvin Gardens and Dwayne"
+- date: "2015"
+  text: "Creed"
+- date: "2017"
+  text: "Blade Runner 2049"
+- date: "2025"
+  text: "One Battle After Another"
 sources:
 - title: Wood Harris - Wikipedia
   url: https://en.wikipedia.org/wiki/Wood_Harris
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Wood Harris"
   url: https://www.wikidata.org/wiki/Q1321005
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 2002-series
 categories:

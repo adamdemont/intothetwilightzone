@@ -3,23 +3,50 @@ roles:
 - actor
 born: '1952-12-20'
 born_place: "Taunton, United Kingdom"
-bio: >-
-  Jenny Agutter played Jessica 6 in Logan's Run (1976), MGM's film of the novel by William F. Nolan and Twilight
-  Zone writer George Clayton Johnson. She starred in Walkabout, The Railway Children and An American Werewolf in
-  London, won a BAFTA for Equus, and plays Sister Julienne on Call the Midwife.
-relevance: tangential
+relevance: core
 ids:
   wikidata: Q234883
   imdb: nm0000256
+bio: >-
+  Jenny Agutter was in the 1985 series twice: as Morgan le Fay in "The Last Defender of Camelot" (1986), who
+  asks an aging Lancelot to stop Merlin, and as Jacinda Carlyle in "Voices in the Earth" (1987), about an
+  expedition to a dead Earth. She has another tie to the Zone: she played Jessica 6 in Logan's Run (1976),
+  from the novel by William F. Nolan and Twilight Zone writer George Clayton Johnson. Born in Taunton,
+  England, she trained at Elmhurst Ballet School. She became known in The Railway Children (1970) and
+  Walkabout (1971), won an Emmy for The Snow Goose and a BAFTA for Equus, and starred in An American
+  Werewolf in London (1981). Since 2012 she has been Sister Julienne in Call the Midwife.
+timeline:
+- date: "1952-12-20"
+  text: "Born in Taunton, England"
+- date: "1970"
+  text: "The Railway Children"
+- date: "1971"
+  text: "Walkabout"
+- date: "1972"
+  text: "Emmy for The Snow Goose"
+- date: "1976"
+  text: "Logan's Run, as Jessica 6"
+- date: "1977"
+  text: "Equus, which wins her a BAFTA"
+- date: "1981"
+  text: "An American Werewolf in London"
+- date: "1986-04-11"
+  text: "The Twilight Zone, \"The Last Defender of Camelot,\" as Morgan le Fay"
+- date: "1987-07-10"
+  text: "The Twilight Zone, \"Voices in the Earth,\" as Jacinda Carlyle"
+- date: "2012"
+  text: "Call the Midwife begins; appointed OBE"
 sources:
 - title: Jenny Agutter - Wikipedia
   url: https://en.wikipedia.org/wiki/Jenny_Agutter
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Jenny Agutter"
   url: https://www.wikidata.org/wiki/Q234883
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - logans-run
 categories:

@@ -3,23 +3,48 @@ born: '1941-04-05'
 born_place: "Detroit, Michigan"
 roles:
 - actor
-bio: >-
-  Michael Moriarty starred in "20/20 Vision" (1988), a 1985-revival episode about a man whose new eyeglasses let
-  him see the near future. He won Emmys for The Glass Menagerie and Holocaust, a Tony for Find Your Way Home, and
-  played prosecutor Ben Stone in the first four seasons of Law & Order.
 relevance: core
 ids:
   wikidata: Q531869
   imdb: nm0605363
+bio: >-
+  Michael Moriarty was Warren Cribbens in "20/20 Vision" (1988), an episode of the 1985 series about a
+  soft-hearted bank loan officer who sees what lies ahead for a struggling farm through his cracked glasses.
+  Born in Detroit, he took a degree in theater at Dartmouth College and went to the London Academy of Music
+  and Dramatic Art on a Fulbright scholarship. In 1974 he won both a Tony, for Find Your Way Home, and an
+  Emmy, for The Glass Menagerie. He won Emmys again for Holocaust (1978), as an SS officer, and for James
+  Dean (2001). His films include Bang the Drum Slowly, Q, Pale Rider and The Stuff. He was prosecutor Ben
+  Stone in the first four seasons of Law & Order (1990–94).
+timeline:
+- date: "1941-04-05"
+  text: "Born in Detroit, Michigan"
+- date: "1963"
+  text: "Graduates from Dartmouth College"
+- date: "1973"
+  text: "Bang the Drum Slowly"
+- date: "1974"
+  text: "Tony for Find Your Way Home and Emmy for The Glass Menagerie"
+- date: "1978"
+  text: "Emmy for Holocaust"
+- date: "1985"
+  text: "Pale Rider and The Stuff"
+- date: "1988-12-10"
+  text: "The Twilight Zone, \"20/20 Vision,\" as Warren Cribbens"
+- date: "1990"
+  text: "Law & Order, as Ben Stone"
+- date: "2002"
+  text: "Emmy for James Dean"
 sources:
 - title: Michael Moriarty - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Moriarty
+  note: "Career, dates and places. Read 2026-12-24."
 - title: "Wikidata: Michael Moriarty"
   url: https://www.wikidata.org/wiki/Q531869
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1985-series
 categories:

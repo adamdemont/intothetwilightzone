@@ -3,17 +3,39 @@ roles:
 - actor
 born: '1956-06-22'
 born_place: "Washington, D.C., District of Columbia"
-bio: >-
-  Tim Russ appeared in two segments of the 1985 revival: "Kentucky Rye" (1985), about a drunk driver trapped in
-  a ghostly bar, and "Voices in the Earth" (1987). He is best known as the Vulcan security officer Tuvok on Star
-  Trek: Voyager.
 relevance: core
 ids:
   wikidata: Q452232
   imdb: nm0750913
+bio: >-
+  Tim Russ had two small parts in the 1985 series, years before Star Trek made his name: a police officer in
+  "Kentucky Rye" (1985), about a drunk driver and a ghostly bar, and Archer in "Voices in the Earth" (1987),
+  about an expedition to a dead Earth. Born in Washington, D.C., he took a degree in theater arts at St.
+  Edward's University. He was the blues musician Robert Johnson in Crossroads (1986) and a trooper combing
+  the desert in Spaceballs (1987). After several Star Trek guest parts he became Tuvok, the Vulcan security
+  officer of Star Trek: Voyager (1995–2001), in 172 episodes, and returned as Captain Tuvok in Star Trek:
+  Picard in 2023. He won an Emmy in 2014 for public service announcements.
+timeline:
+- date: "1956-06-22"
+  text: "Born in Washington, D.C."
+- date: "1985-10-11"
+  text: "The Twilight Zone, \"Kentucky Rye,\" as a police officer"
+- date: "1986"
+  text: "Crossroads, as Robert Johnson"
+- date: "1987"
+  text: "Spaceballs"
+- date: "1987-07-10"
+  text: "The Twilight Zone, \"Voices in the Earth,\" as Archer"
+- date: "1995"
+  text: "Star Trek: Voyager, as Tuvok"
+- date: "2014"
+  text: "Emmy for public service announcements"
+- date: "2023"
+  text: "Star Trek: Picard, as Captain Tuvok"
 sources:
 - title: Tim Russ - Wikipedia
   url: https://en.wikipedia.org/wiki/Tim_Russ
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Tim Russ"
@@ -21,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1985-series
 categories:

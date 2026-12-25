@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-24 — Twenty leading people of the revivals
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 20 people who led episodes of the 1985, 2002 and 2019 series, among them Richard Mulligan, Norman Lloyd, Sherman Hemsley, Ron Glass, Jenny Agutter, Peter Coyote, Victor Garber and Scott Wilson.
+- See two more mistakes we have put right on the Corrections page: who wrote "The Toys of Caliban", and where Scott Wilson was born.
+
+Known not to work yet:
+- About 300 other people of the revivals still have a short page.
+
 ## 2026-12-24 — What critics and makers said about the revivals
 
 Visitors can now:

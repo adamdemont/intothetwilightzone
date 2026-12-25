@@ -5,19 +5,43 @@ born: '1945-07-10'
 died: '2016-11-25'
 born_place: "Evansville, Indiana"
 died_place: "Los Angeles, California"
-bio: >-
-  Ron Glass played the demon a mathematics professor summons by a careless remark in "I of Newton" (1985),
-  from Joe Haldeman's story. He was Emmy-nominated as Detective Ron Harris on Barney Miller and played Shepherd
-  Book on Firefly and in Serenity.
 relevance: core
 ids:
   wikidata: Q951335
   imdb: nm0322002
+bio: >-
+  Ron Glass was the demon in "I of Newton" (1985), who comes to collect the soul of a mathematics professor,
+  played by Sherman Hemsley, and offers him a contest of wits for his freedom. Alan Brennert wrote it from a
+  story by Joe Haldeman. Born in Evansville, Indiana, Glass studied drama and literature at the University
+  of Evansville and first acted professionally at the Guthrie Theater in Minneapolis. He was Detective Ron
+  Harris in Barney Miller (1975–82), in 164 episodes, and was nominated for an Emmy. He was then Felix Unger
+  in The New Odd Couple. Science fiction viewers know him best as Shepherd Book in Firefly (2002) and its
+  film, Serenity (2005).
+timeline:
+- date: "1945-07-10"
+  text: "Born in Evansville, Indiana"
+- date: "1972"
+  text: "Sanford and Son, among his first television parts"
+- date: "1975"
+  text: "Barney Miller, as Detective Ron Harris"
+- date: "1982"
+  text: "The New Odd Couple, as Felix Unger"
+- date: "1985-12-13"
+  text: "The Twilight Zone, \"I of Newton,\" as the demon"
+- date: "2002"
+  text: "Firefly, as Shepherd Book"
+- date: "2005"
+  text: "Serenity"
+- date: "2010"
+  text: "Death at a Funeral"
+- date: "2016-11-25"
+  text: "Dies in Los Angeles, aged 71"
 sources:
 - title: "CTVA: The Twilight Zone (1985), season 1"
   url: https://ctva.biz/US/Anthology/TwilightZone2_01_(1985-86).htm
 - title: Ron Glass - Wikipedia
   url: https://en.wikipedia.org/wiki/Ron_Glass
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Ron Glass"
@@ -25,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

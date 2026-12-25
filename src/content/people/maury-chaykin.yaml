@@ -5,17 +5,41 @@ born: '1949-07-27'
 died: '2010-07-27'
 born_place: "Brooklyn, New York"
 died_place: "Toronto, Canada"
-bio: >-
-  Maury Chaykin played James Howard "Fats" Brown, the dead pool champion summoned for a match, opposite Esai Morales
-  in the 1989 remake of "A Game of Pool," which used George Clayton Johnson's original ending. The Canadian actor
-  appeared in Dances with Wolves and The Sweet Hereafter, and starred as Nero Wolfe in the A&E series.
 relevance: core
 ids:
   wikidata: Q951634
   imdb: nm0001999
+bio: >-
+  Maury Chaykin was Fats Brown, the dead champion who comes back for one more match, in the 1989 version of
+  "A Game of Pool," opposite Esai Morales. The episode used George Clayton Johnson's script for the original
+  with the ending Johnson first wrote. Born in Brooklyn, Chaykin studied drama at the University at Buffalo,
+  where he helped to found the Swamp Fox Theater Group, and made his career in Canada. He appeared in
+  WarGames, My Cousin Vinny, Devil in a Blue Dress and The Sweet Hereafter. He won a Genie Award for his
+  first starring part, in Whale Music (1994). He was the detective Nero Wolfe in A Nero Wolfe Mystery
+  (2000–02), and starred in the comedy Less Than Kind.
+timeline:
+- date: "1949-07-27"
+  text: "Born in Brooklyn, New York"
+- date: "1983"
+  text: "WarGames"
+- date: "1989-02-04"
+  text: "The Twilight Zone, \"A Game of Pool,\" as Fats Brown"
+- date: "1992"
+  text: "My Cousin Vinny"
+- date: "1994"
+  text: "Whale Music, which wins him a Genie Award"
+- date: "1997"
+  text: "The Sweet Hereafter"
+- date: "2000"
+  text: "First appears as Nero Wolfe, in The Golden Spiders"
+- date: "2008"
+  text: "Less Than Kind"
+- date: "2010-07-27"
+  text: "Dies in Toronto on his 61st birthday"
 sources:
 - title: Maury Chaykin - Wikipedia
   url: https://en.wikipedia.org/wiki/Maury_Chaykin
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Maury Chaykin"
@@ -23,6 +47,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1967-06-28'
 born_place: "Vancouver, Canada"
-bio: >-
-  Gil Bellows has appeared in two Twilight Zone revivals: "Homecoming" (2003) on the UPN series and "You Might Also
-  Like" (2020), the second-season finale of the Jordan Peele series. The Canadian actor played the young convict
-  Tommy Williams in The Shawshank Redemption (1994) and Billy Thomas on Ally McBeal.
 relevance: core
 ids:
   wikidata: Q360313
   imdb: nm0004743
+bio: >-
+  Gil Bellows is one of the few actors to appear in two of the revivals. In the 2002 series he was Rob
+  Malone, a soldier come home, in "Homecoming" (2003), and he had a part in "You Might Also Like" (2020),
+  the last episode of Jordan Peele's series. Born in Vancouver, he studied at the American Academy of
+  Dramatic Arts in Los Angeles. He was the young convict Tommy in The Shawshank Redemption (1994) and had
+  his first leading part in Love and a .45 the same year. He is best known as Billy Thomas in Ally McBeal
+  (1997–2002). He is a producer too, and shared an Emmy and a Peabody Award for the television film Temple
+  Grandin (2010).
+timeline:
+- date: "1967-06-28"
+  text: "Born in Vancouver, British Columbia"
+- date: "1994"
+  text: "The Shawshank Redemption, as Tommy"
+- date: "1997"
+  text: "Ally McBeal, as Billy Thomas"
+- date: "2003-05-07"
+  text: "The Twilight Zone (2002), \"Homecoming,\" as Rob Malone"
+- date: "2010"
+  text: "Emmy as a producer of Temple Grandin"
+- date: "2015"
+  text: "Executive producer of Patriot"
+- date: "2020-06-25"
+  text: "The Twilight Zone (2019), \"You Might Also Like\""
 sources:
 - title: Gil Bellows - Wikipedia
   url: https://en.wikipedia.org/wiki/Gil_Bellows
+  note: "Career, dates and places. Read 2026-12-24."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 - title: "Wikidata: Gil Bellows"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors

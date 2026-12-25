@@ -82,7 +82,7 @@ Measured on 2026-12-24 from `main` (432289e), a fresh public build, and the live
 | 5 | **D1 People in depth** | The biggest content gap. | Batches of about 40 people |
 | 6 | **P1 Play, second pass** | Built 2026-12-24: availability on all 17 licensed games, second sources or a stated reason for the rest. `ages`, `contents` and `playtime` were left out: the details already hold them. | Done |
 | 7 | **R1 to R6 Expert rounds** | Adam, 2026-12-24: cover the whole franchise and all it influenced, and make each section worth playing with. R1 runs beside D1. | 6 rounds |
-| 8 | **R7 onward: score, fix, score again** | Adam, 2026-12-24: keep going until the vast majority of the experts are satisfied. Scorecard and rule in [rounds.md](rounds.md), R7. | Until 15 of 18 seats score 8 or more |
+| 8 | **R7 onward: score, fix, score again** | Adam, 2026-12-24: keep going until the vast majority of the experts are satisfied. Scorecard and rule in [rounds.md](rounds.md), R7. | Met 2026-12-24: 16 of 18 seats score 8 or more, none under 6 |
 
 Fitted in alongside: a published source for each of the 128 records that rest only on Adam's spreadsheets, the "Not filmed" list for Night Gallery, splitting the three heavy pages, and the gap before Favorite while vote counts load. Done 2026-12-24: American spelling throughout, kept by `check:data`.
 

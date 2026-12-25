@@ -3,17 +3,41 @@ roles:
 - actor
 born: '1949-03-16'
 born_place: "London, Canada"
-bio: >-
-  Victor Garber starred in "A Day in Beaumont" (1986), the 1985 revival's affectionate homage to 1950s science-fiction
-  movies, in which a young couple in a small town discover an alien invasion. He played Jesus in the film
-  of Godspell, Thomas Andrews in Titanic and Jack Bristow on Alias, and has earned four Tony nominations.
 relevance: core
 ids:
   wikidata: Q270664
   imdb: nm0001255
+bio: >-
+  Victor Garber was Dr. Kevin Carlson in "A Day in Beaumont" (1986), David Gerrold's tribute to the science
+  fiction films of the 1950s, in which a young couple in a small town discover an alien invasion. Born in
+  London, Ontario, he began acting at nine at the Grand Theatre there, and later studied at HB Studio in New
+  York. He was Jesus in the film of Godspell (1973). On Broadway he was in Sweeney Todd, Noises Off, Lend Me
+  a Tenor, Arcadia and Art, and he has been nominated four times for a Tony. His films include Sleepless in
+  Seattle, Titanic and Argo. On television he was Jack Bristow in Alias (2001–06) and Martin Stein in The
+  Flash and Legends of Tomorrow. He became an Officer of the Order of Canada in 2022.
+timeline:
+- date: "1949-03-16"
+  text: "Born in London, Ontario"
+- date: "1973"
+  text: "Godspell, as Jesus"
+- date: "1979"
+  text: "Sweeney Todd on Broadway"
+- date: "1986-04-11"
+  text: "The Twilight Zone, \"A Day in Beaumont,\" as Dr. Kevin Carlson"
+- date: "1997"
+  text: "Titanic"
+- date: "2001"
+  text: "Alias, as Jack Bristow"
+- date: "2012"
+  text: "Argo"
+- date: "2015"
+  text: "The Flash, as Martin Stein"
+- date: "2022"
+  text: "Officer of the Order of Canada"
 sources:
 - title: Victor Garber - Wikipedia
   url: https://en.wikipedia.org/wiki/Victor_Garber
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Victor Garber"
@@ -21,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 tags:
 - 1985-series
 categories:

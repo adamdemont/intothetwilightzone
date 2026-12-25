@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1953-02-21'
 born_place: "Evanston, Illinois"
-bio: >-
-  William L. Petersen starred in "Need to Know" (1986), a 1980s-revival segment written by Sidney Sheldon's daughter
-  Mary Sheldon, about a census taker investigating a town where a secret drives people mad. He starred in To Live
-  and Die in L.A. and Manhunter and later played Gil Grissom on CSI: Crime Scene Investigation.
 relevance: core
 ids:
   wikidata: Q311892
   imdb: nm0676973
+bio: >-
+  William L. Petersen was Edward Sayers in "Need to Know" (1986), sent to a small town where a secret passed
+  from person to person drives everyone who hears it mad. Frances McDormand starred with him, and Mary
+  Sheldon wrote it from a story by Sidney Sheldon. Born in Evanston, Illinois, Petersen went to Idaho State
+  University on a football scholarship, took an acting course there, and later studied Shakespeare's plays
+  in the Basque country. Back in Chicago he helped to found the Remains Theater Ensemble. He came to notice
+  in To Live and Die in L.A. (1985) and as Will Graham in Manhunter (1986). He is best known as Gil Grissom
+  in CSI: Crime Scene Investigation, which he also helped to produce, and returned to the part in CSI: Vegas
+  in 2021.
+timeline:
+- date: "1953-02-21"
+  text: "Born in Evanston, Illinois"
+- date: "1981"
+  text: "First film, Thief"
+- date: "1985"
+  text: "To Live and Die in L.A."
+- date: "1986-03-21"
+  text: "The Twilight Zone, \"Need to Know,\" as Edward Sayers"
+- date: "2000"
+  text: "CSI: Crime Scene Investigation, as Gil Grissom"
+- date: "2009"
+  text: "Star on the Hollywood Walk of Fame"
+- date: "2021"
+  text: "Returns as Grissom in CSI: Vegas"
 sources:
 - title: William Petersen - Wikipedia
   url: https://en.wikipedia.org/wiki/William_Petersen
+  note: "Career, dates and places. Read 2026-12-24."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: William Petersen"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-24'
 categories:
 - people/actors
