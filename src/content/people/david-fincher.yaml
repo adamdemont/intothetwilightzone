@@ -3,17 +3,37 @@ born: '1962-08-28'
 born_place: "Denver, Colorado"
 roles:
 - director
-bio: >-
-  David Fincher directed The Game (1997), the reality-warping thriller about a banker drawn into a birthday "game,"
-  which critics often list among Twilight Zone-style films. His films include Se7en, Fight Club, Zodiac, The Social
-  Network and Gone Girl.
 relevance: tangential
 ids:
   wikidata: Q184903
   imdb: nm0000399
+bio: >-
+  David Fincher directed The Game (1997), in which a wealthy banker is drawn into a birthday "game" that
+  bends his reality. Flickering Myth counts it among films in the style of The Twilight Zone. Born in
+  Denver, he did not go to film school. He made 8 mm films as a boy, worked at Industrial Light & Magic in
+  1983, and directed music videos and commercials, winning two Grammys for videos. His first feature was
+  Alien 3 (1992), and Seven (1995) made his name. Fight Club, Zodiac, Gone Girl and The Killer are among the
+  others. He has been nominated for the Academy Award for The Curious Case of Benjamin Button, The Social
+  Network and Mank, and won an Emmy for the first episode of House of Cards.
+timeline:
+- date: "1962-08-28"
+  text: "Born in Denver, Colorado"
+- date: "1983"
+  text: "Works at Industrial Light & Magic"
+- date: "1992"
+  text: "Alien 3, his first feature"
+- date: "1995"
+  text: "Seven"
+- date: "1997"
+  text: "The Game"
+- date: "2010"
+  text: "The Social Network"
+- date: "2013"
+  text: "House of Cards, and an Emmy"
 sources:
 - title: David Fincher - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Fincher
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Game (1997 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Game_(1997_film)
 - title: "Wikidata: David Fincher"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

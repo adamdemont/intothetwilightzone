@@ -3,17 +3,38 @@ roles:
 - director
 born: '1942-11-17'
 born_place: "Queens, New York"
-bio: >-
-  Martin Scorsese directed After Hours (1985) and Shutter Island (2010), two films critics have grouped among movies
-  with a Twilight Zone flavor of nightmare logic and unreliable perception. One of the most celebrated American
-  directors, he made Taxi Driver, Raging Bull and Goodfellas and won the Academy Award for The Departed.
 relevance: tangential
 ids:
   wikidata: Q41148
   imdb: nm0000217
+bio: >-
+  Martin Scorsese directed two films that Flickering Myth put on its list of movies in the style of The
+  Twilight Zone: After Hours (1985), where one man's night in SoHo turns into a chain of nightmare
+  coincidences, and Shutter Island (2010), where a marshal at an island asylum begins to doubt his own mind.
+  The comparison is the critics'. Born in Queens, New York, he took two degrees at New York University and
+  made his name with Mean Streets (1973) and Taxi Driver, which won the top prize at Cannes in 1976. Raging
+  Bull, Goodfellas, The Irishman and Killers of the Flower Moon are among his other films. The Departed
+  (2006) won him the Academy Award. In 1990 he started The Film Foundation, which works to preserve and
+  restore old films, and he was a Kennedy Center honoree in 2007.
+timeline:
+- date: "1942-11-17"
+  text: "Born in Queens, New York"
+- date: "1973"
+  text: "Mean Streets"
+- date: "1976"
+  text: "Taxi Driver wins the Palme d'Or"
+- date: "1985"
+  text: "After Hours"
+- date: "1990"
+  text: "Goodfellas; founds The Film Foundation"
+- date: "2006"
+  text: "The Departed, and an Academy Award"
+- date: "2010"
+  text: "Shutter Island"
 sources:
 - title: Martin Scorsese - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Scorsese
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 10 Great Twilight Zone Style Movies - Flickering Myth
   url: https://www.flickeringmyth.com/10-great-twilight-zone-style-movies/
 - title: "Wikidata: Martin Scorsese"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

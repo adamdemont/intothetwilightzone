@@ -6,17 +6,37 @@ died_place: "Los Angeles, California"
 roles:
 - actor
 - singer
-bio: >-
-  Mel Tormé played the browbeaten brother of Mickey Rooney's monstrous TV comic in The Comedian (1957), Rod Serling's
-  Emmy-winning Playhouse 90 adaptation. The jazz singer known as "the Velvet Fog" co-wrote "The Christmas Song"
-  and won two Grammys.
 relevance: related
 ids:
   wikidata: Q470848
   imdb: nm0868123
+bio: >-
+  Mel Tormé was Lester Hogarth in "The Comedian" (1957), which Rod Serling adapted for Playhouse 90 from a
+  story by Ernest Lehman. Lester is the brother, and the target, of a cruel television star played by Mickey
+  Rooney. John Frankenheimer directed it, and it won Serling his third Emmy. Tormé was better known as a
+  jazz singer. Born in Chicago, he wrote the music of "The Christmas Song" with Bob Wells, who shared the
+  lyrics. "Careless Hands" (1949) was his only number one record, and his California Suite was the first
+  12-inch LP that Capitol made. He won two Grammys from 14 nominations, and the Grammys' lifetime award in
+  1999. He also wrote books, among them It Wasn't All Velvet (1988) and Traps, the Drum Wonder.
+timeline:
+- date: "1925-09-13"
+  text: "Born in Chicago, Illinois"
+- date: "1946"
+  text: "\"The Christmas Song\""
+- date: "1949"
+  text: "\"Careless Hands\""
+- date: "1957-02-14"
+  text: "\"The Comedian,\" Playhouse 90, as Lester Hogarth"
+- date: "1988"
+  text: "It Wasn't All Velvet"
+- date: "1999"
+  text: "Grammy Lifetime Achievement Award"
+- date: "1999-06-05"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Mel Tormé - Wikipedia
   url: https://en.wikipedia.org/wiki/Mel_Torm%C3%A9
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Comedian (Playhouse 90) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Comedian_(Playhouse_90)
 - title: "Wikidata: Mel Tormé"
@@ -24,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

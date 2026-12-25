@@ -4,17 +4,36 @@ roles:
 - voice actor
 born: '1928-02-22'
 born_place: "Parkersburg, West Virginia"
-bio: >-
-  Paul Dooley voiced a role in The Twilight Zone Radio Dramas adaptation of "The Mighty Casey," Rod Serling's baseball
-  fantasy about a robot pitcher. He played the father in Breaking Away and Sixteen Candles, was a frequent member
-  of Robert Altman's and Christopher Guest's ensembles, and voiced Sarge in Pixar's Cars.
 relevance: related
 ids:
   wikidata: Q708097
   imdb: nm0233209
+bio: >-
+  Paul Dooley is in the radio version of "The Mighty Casey," Rod Serling's story of a last-place baseball
+  team and its robot pitcher, in The Twilight Zone Radio Dramas. Born Paul Brown in Parkersburg, West
+  Virginia, he graduated from West Virginia State University in 1952 and performed in New York with The
+  Second City. He was the understudy to Art Carney in The Odd Couple on Broadway in 1965, and later took
+  over as Felix. In films he has often been somebody's father, as in Breaking Away (1979) and Sixteen
+  Candles (1984). He was Wimpy in Popeye (1980), and is the voice of Sarge in the Cars films. He was one of
+  the creators of The Electric Company, the reading show for children, and had an Emmy nomination in 2000
+  for The Practice.
+timeline:
+- date: "1928-02-22"
+  text: "Born in Parkersburg, West Virginia"
+- date: "1965"
+  text: "The Odd Couple, on Broadway"
+- date: "1979"
+  text: "Breaking Away"
+- date: "1980"
+  text: "Popeye, as Wimpy"
+- date: "1984"
+  text: "Sixteen Candles"
+- date: "2000"
+  text: "Emmy nomination for The Practice"
 sources:
 - title: Paul Dooley - Wikipedia
   url: https://en.wikipedia.org/wiki/Paul_Dooley
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Paul Dooley"
@@ -22,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - radio-dramas
 categories:

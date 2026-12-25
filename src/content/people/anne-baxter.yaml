@@ -5,22 +5,45 @@ born_place: "Michigan City, Indiana"
 died_place: "New York City, New York"
 roles:
 - actor
-bio: >-
-  Anne Baxter guest-starred on Rod Serling's western The Loner in "One of the Wounded" (1965). She won the Academy
-  Award for The Razor's Edge, was nominated for All About Eve, and played Nefretiri in The Ten Commandments; on
-  television she was Batman's Zelda and Olga and, at the end of her life, a lead on Hotel.
 relevance: related
 ids:
   wikidata: Q228906
   imdb: nm0000879
+bio: >-
+  Anne Baxter was the guest star of "One of the Wounded" (1965), written by Rod Serling for his western The
+  Loner and directed by the actor Paul Henreid. Born in Michigan City, Indiana, she studied with Maria
+  Ouspenskaya and was on Broadway as a teenager in Seen but Not Heard. Her first film was 20 Mule Team
+  (1940), and Orson Welles's The Magnificent Ambersons followed in 1942. She won the Academy Award and a
+  Golden Globe as best supporting actress for The Razor's Edge (1946), and was nominated again for All About
+  Eve (1950). Later films include I Confess and The Ten Commandments. On television she was Zelda the Great
+  on Batman, had an Emmy nomination in 1969, and was starring in Hotel in the 1980s.
+timeline:
+- date: "1923-05-07"
+  text: "Born in Michigan City, Indiana"
+- date: "1940"
+  text: "20 Mule Team, her first film"
+- date: "1942"
+  text: "The Magnificent Ambersons"
+- date: "1946"
+  text: "The Razor's Edge, and an Academy Award"
+- date: "1950"
+  text: "All About Eve"
+- date: "1965-10-16"
+  text: "The Loner, \"One of the Wounded\""
+- date: "1983"
+  text: "Hotel"
+- date: "1985-12-12"
+  text: "Dies in New York City"
 sources:
 - title: Anne Baxter - Wikipedia
   url: https://en.wikipedia.org/wiki/Anne_Baxter
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Anne Baxter"
   url: https://www.wikidata.org/wiki/Q228906
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

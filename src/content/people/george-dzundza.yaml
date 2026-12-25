@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1945-07-19'
 born_place: "Rosenheim, Germany"
-bio: >-
-  George Dzundza starred in "Red Snow" (1986), a revival episode in which a KGB colonel sent to a remote Siberian
-  gulag town finds its residents are vampires. Born in Germany to a Ukrainian family, he appeared in The Deer Hunter
-  (1978) and Basic Instinct, and was Sergeant Max Greevey in the first season of Law & Order.
 relevance: core
 ids:
   wikidata: Q164624
   imdb: nm0001169
+bio: >-
+  George Dzundza was the lead of "Red Snow" (1986), as Colonel Ilyanov of the KGB, sent to a labor-camp town
+  in Siberia to look into a string of strange deaths in the long Arctic night. Jeannot Szwarc, a regular
+  director of Night Gallery, directed it. Born in Rosenheim, Germany, Dzundza studied theater at St. John's
+  University in New York, and first acted in King Lear for the New York Shakespeare Festival in 1973. He was
+  John Welsh in The Deer Hunter (1978), and shared the acting prize of the Venice festival in 1983 with the
+  cast of Streamers. No Way Out (1987) and Basic Instinct (1992) are among his other films. On television he
+  was Sergeant Max Greevey in the first season of Law & Order (1990–91) and Harold O'Malley in Grey's
+  Anatomy (2005–07).
+timeline:
+- date: "1945-07-19"
+  text: "Born in Rosenheim, Germany"
+- date: "1973"
+  text: "King Lear, New York Shakespeare Festival"
+- date: "1978"
+  text: "The Deer Hunter"
+- date: "1983"
+  text: "Shares the acting prize at Venice for Streamers"
+- date: "1986-03-21"
+  text: "The Twilight Zone, \"Red Snow,\" as Colonel Ilyanov"
+- date: "1990"
+  text: "Law & Order, as Max Greevey"
+- date: "1992"
+  text: "Basic Instinct"
 sources:
 - title: George Dzundza - Wikipedia
   url: https://en.wikipedia.org/wiki/George_Dzundza
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: George Dzundza"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

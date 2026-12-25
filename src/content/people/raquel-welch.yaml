@@ -5,17 +5,37 @@ born: '1940-09-05'
 died: '2023-02-15'
 born_place: "Chicago, Illinois"
 died_place: "Los Angeles, California"
-bio: >-
-  Raquel Welch played technician Cora Peterson in Fantastic Voyage (1966), based on a story by Twilight Zone writer
-  Jerome Bixby ("It's a Good Life") and Otto Klement. The film and One Million Years B.C. made her an international
-  sex symbol; she later won a Golden Globe for The Three Musketeers and starred on Broadway in Woman of the Year.
 relevance: related
 ids:
   wikidata: Q229545
   imdb: nm0000079
+bio: >-
+  Raquel Welch was Cora Peterson in Fantastic Voyage (1966), about a medical crew made small enough to
+  travel through a human body. The story was by Otto Klement and Jerome Bixby, whose short story "It's a
+  Good Life" Rod Serling had made into a Twilight Zone episode. It was the film that made her known. Born Jo
+  Raquel Tejada in Chicago, she had read the weather on television in San Diego and modeled in Dallas. One
+  Million Years B.C. came in the same year, and then Bandolero!, Myra Breckinridge, Hannie Caulder and
+  Kansas City Bomber. She won a Golden Globe for The Three Musketeers (1973), and was nominated for another
+  for the television film Right to Die (1987). Her last film was How to Be a Latin Lover (2017).
+timeline:
+- date: "1940-09-05"
+  text: "Born in Chicago, Illinois"
+- date: "1966"
+  text: "Fantastic Voyage and One Million Years B.C."
+- date: "1968"
+  text: "Bandolero!"
+- date: "1973"
+  text: "The Three Musketeers, and a Golden Globe"
+- date: "1987"
+  text: "Right to Die"
+- date: "2017"
+  text: "How to Be a Latin Lover, her last film"
+- date: "2023-02-15"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Raquel Welch - Wikipedia
   url: https://en.wikipedia.org/wiki/Raquel_Welch
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Fantastic Voyage - Wikipedia
   url: https://en.wikipedia.org/wiki/Fantastic_Voyage
 - title: "Wikidata: Raquel Welch"
@@ -23,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

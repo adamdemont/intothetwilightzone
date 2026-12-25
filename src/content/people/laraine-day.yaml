@@ -5,17 +5,39 @@ born: '1920-10-13'
 died: '2007-11-10'
 born_place: "Roosevelt, Utah"
 died_place: "Ivins, Utah"
-bio: >-
-  Laraine Day guest-starred in "The Heart That Wouldn't Stay Buried" (1972), an episode of ABC's The Sixth Sense,
-  a series later folded into the syndicated Night Gallery package. She played nurse Mary Lamont in MGM's Dr. Kildare
-  films and starred in Hitchcock's Foreign Correspondent; she was married to baseball manager Leo Durocher.
 relevance: related
 ids:
   wikidata: Q466063
   imdb: nm0206478
+bio: >-
+  Laraine Day was the guest star of "The Heart That Wouldn't Stay Buried" (1972), an episode of The Sixth
+  Sense. The series was later folded into the reruns of Night Gallery. Born La Raine Johnson in Roosevelt,
+  Utah, she began with the Long Beach Players in California and took the name of her teacher there, Elias
+  Day. She was Nurse Mary Lamont in seven Dr. Kildare films, from Calling Dr. Kildare in 1939. Her other
+  films include My Son, My Son!, Foreign Correspondent (1940), Mr. Lucky, The Locket (1946) and The High and
+  the Mighty (1954). She made her stage debut in Angel Street with Gregory Peck, had a television show of
+  her own in 1951, and acted until 1986.
+timeline:
+- date: "1920-10-13"
+  text: "Born in Roosevelt, Utah"
+- date: "1939"
+  text: "Calling Dr. Kildare, as Mary Lamont"
+- date: "1940"
+  text: "Foreign Correspondent"
+- date: "1943"
+  text: "Mr. Lucky"
+- date: "1946"
+  text: "The Locket"
+- date: "1954"
+  text: "The High and the Mighty"
+- date: "1972"
+  text: "The Sixth Sense, \"The Heart That Wouldn't Stay Buried\""
+- date: "2007-11-10"
+  text: "Dies in Ivins, Utah"
 sources:
 - title: Laraine Day - Wikipedia
   url: https://en.wikipedia.org/wiki/Laraine_Day
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Sixth Sense (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Sixth_Sense_(TV_series)
 - title: "Wikidata: Laraine Day"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

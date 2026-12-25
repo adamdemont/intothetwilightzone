@@ -4,24 +4,45 @@ roles:
 - writer
 born: '1970-08-06'
 born_place: "Mahé, India"
-bio: >-
-  M. Night Shyamalan directed Old (2021), which he called more Twilight Zone than Lost and credited to the show's
-  influence, and Knock at the Cabin (2023), which reviewers described as his own Twilight Zone episode. His twist-driven
-  films, beginning with The Sixth Sense (1999), Unbreakable and Signs, are among the most frequently compared to
-  Serling's series in modern cinema.
 relevance: tangential
 ids:
   wikidata: Q51489
   imdb: nm0796117
+bio: >-
+  M. Night Shyamalan has named The Twilight Zone as an influence on Old (2021), about vacationers on a beach
+  who age at a terrifying rate, and called the film more Twilight Zone than Lost. Reviewers described Knock
+  at the Cabin (2023), where four strangers demand an impossible sacrifice from a family, as his own
+  Twilight Zone episode. Born in Mahé, India, and raised in Penn Valley, Pennsylvania, he graduated from New
+  York University's Tisch School of the Arts in 1992. The Sixth Sense (1999) brought him Academy Award
+  nominations for its direction and its screenplay. His other films include Unbreakable, Signs, The Village,
+  The Visit, Split, Glass and Trap. India gave him the Padma Shri in 2008, and he headed the jury of the
+  Berlin festival in 2022.
+timeline:
+- date: "1970-08-06"
+  text: "Born in Mahé, India"
+- date: "1999"
+  text: "The Sixth Sense"
+- date: "2000"
+  text: "Unbreakable"
+- date: "2002"
+  text: "Signs"
+- date: "2021"
+  text: "Old"
+- date: "2022"
+  text: "President of the jury at the Berlin festival"
+- date: "2023"
+  text: "Knock at the Cabin"
 sources:
 - title: M. Night Shyamalan - Wikipedia
   url: https://en.wikipedia.org/wiki/M._Night_Shyamalan
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: M. Night Shyamalan"
   url: https://www.wikidata.org/wiki/Q51489
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - homage
 categories:

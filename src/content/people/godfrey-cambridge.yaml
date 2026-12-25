@@ -5,23 +5,45 @@ born_place: "New York City, New York"
 died_place: "Burbank, California"
 roles:
 - actor
-bio: >-
-  Godfrey Cambridge starred in "Make Me Laugh" (1971), a Night Gallery segment about a failing comic who gets a
-  miracle-worker's help to make audiences laugh. A stand-up comedian and Obie-winning stage actor, he starred in
-  Watermelon Man and Cotton Comes to Harlem.
 relevance: related
 ids:
   wikidata: Q5576395
   imdb: nm0131387
+bio: >-
+  Godfrey Cambridge was the star of "Make Me Laugh" (1971), a Night Gallery story by Rod Serling that Steven
+  Spielberg directed. He plays a comedian who can't get a laugh, is granted a wish by a would-be miracle
+  worker, and finds out what he really wanted. Cambridge was a leading stand-up comedian himself, with
+  several albums and regular visits to The Tonight Show. Born in New York, he gave up medical studies at
+  Hofstra College to act. He was on Broadway from 1957, won an Obie in 1961 for Jean Genet's The Blacks, and
+  had a Tony nomination for Purlie Victorious. In films he was in The President's Analyst (1967), and in
+  1970 he led Watermelon Man and was the detective Gravedigger Jones in Cotton Comes to Harlem, a part he
+  played again in Come Back, Charleston Blue. He died at 43.
+timeline:
+- date: "1933-02-26"
+  text: "Born in New York City"
+- date: "1957"
+  text: "Nature's Way, his Broadway debut"
+- date: "1961"
+  text: "Obie Award for The Blacks"
+- date: "1967"
+  text: "The President's Analyst"
+- date: "1970"
+  text: "Watermelon Man and Cotton Comes to Harlem"
+- date: "1971-01-06"
+  text: "Night Gallery, \"Make Me Laugh\""
+- date: "1976-11-29"
+  text: "Dies in Burbank, California"
 sources:
 - title: Godfrey Cambridge - Wikipedia
   url: https://en.wikipedia.org/wiki/Godfrey_Cambridge
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Godfrey Cambridge"
   url: https://www.wikidata.org/wiki/Q5576395
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - night-gallery
 categories:

@@ -3,17 +3,38 @@ roles:
 - actor
 born: '1943-10-12'
 born_place: "Detroit, Michigan"
-bio: >-
-  Lin Shaye appeared in "Chameleon" (1985), an early segment of the 1980s revival about a shape-shifting alien aboard
-  a space shuttle. A character actress who became a horror icon, she is known for A Nightmare on Elm Street, There's
-  Something About Mary and as the psychic Elise Rainier in the Insidious films.
 relevance: core
 ids:
   wikidata: Q449822
   imdb: nm0005417
+bio: >-
+  Lin Shaye had a small part in "Chameleon" (1985), directed by Wes Craven, about a visitor without a body
+  of its own that comes home on a space shuttle and can take any shape. She is the woman seen in the tank.
+  Craven had already used her as the teacher in A Nightmare on Elm Street (1984). Born in Detroit, she
+  studied art history at the University of Michigan, worked off Broadway in New York, and moved to Los
+  Angeles in 1977. She has been in more than 100 films. The comedies include Dumb and Dumber (1994) and
+  There's Something About Mary (1998), as Magda. Horror fans know her as the medium Elise Rainier in
+  Insidious (2010) and the films that followed it, and she won a Fangoria Chainsaw Award for it. She won a
+  Daytime Emmy in 2020 for EastSiders.
+timeline:
+- date: "1943-10-12"
+  text: "Born in Detroit, Michigan"
+- date: "1984"
+  text: "A Nightmare on Elm Street"
+- date: "1985-10-04"
+  text: "The Twilight Zone, \"Chameleon\""
+- date: "1994"
+  text: "Dumb and Dumber"
+- date: "1998"
+  text: "There's Something About Mary"
+- date: "2010"
+  text: "Insidious, as Elise Rainier"
+- date: "2020"
+  text: "Daytime Emmy for EastSiders"
 sources:
 - title: Lin Shaye - Wikipedia
   url: https://en.wikipedia.org/wiki/Lin_Shaye
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Lin Shaye"
@@ -21,6 +42,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

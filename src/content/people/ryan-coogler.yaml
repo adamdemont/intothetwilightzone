@@ -5,23 +5,43 @@ roles:
 - inspired creator
 born: '1986-05-23'
 born_place: "Oakland, California"
-bio: >-
-  Ryan Coogler wrote and directed Sinners (2025), about twin brothers who open a juke joint in 1930s Mississippi
-  and face a vampiric threat; several outlets traced a key inspiration to a Twilight Zone episode. He made his name
-  with Fruitvale Station (2013) and directed Creed and Black Panther and its sequel.
 relevance: tangential
 ids:
   wikidata: Q7383978
   imdb: nm3363032
+bio: >-
+  Ryan Coogler wrote and directed Sinners (2025), about twin brothers who open a juke joint in Mississippi
+  in the 1930s and meet vampires there. He has named "The Last Rites of Jeff Myrtlebank," Montgomery
+  Pittman's Twilight Zone episode of 1962 about a young man who sits up at his own funeral, as an influence
+  on it. The film won him the Academy Award for original screenplay in 2026. Born in Oakland, California, he
+  studied finance at California State University, Sacramento, and film at the University of Southern
+  California. His first feature, Fruitvale Station, won two top prizes at the Sundance festival in 2013.
+  Creed (2015) carried on the Rocky films, and with Black Panther (2018) he was the first African American
+  to direct a film for Marvel Studios. He also made its sequel, Wakanda Forever.
+timeline:
+- date: "1986-05-23"
+  text: "Born in Oakland, California"
+- date: "2013"
+  text: "Fruitvale Station, his first feature"
+- date: "2015"
+  text: "Creed"
+- date: "2018"
+  text: "Black Panther"
+- date: "2025"
+  text: "Sinners"
+- date: "2026"
+  text: "Academy Award for the screenplay of Sinners"
 sources:
 - title: Ryan Coogler - Wikipedia
   url: https://en.wikipedia.org/wiki/Ryan_Coogler
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Ryan Coogler"
   url: https://www.wikidata.org/wiki/Q7383978
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - inspired-by
 categories:

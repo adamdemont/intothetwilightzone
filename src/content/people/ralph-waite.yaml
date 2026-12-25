@@ -5,17 +5,37 @@ born_place: "White Plains, New York"
 died_place: "Palm Desert, California"
 roles:
 - actor
-bio: >-
-  Ralph Waite played John Walton Sr. on The Waltons (1972-81), the CBS drama created and narrated by Earl Hamner
-  Jr., who had written eight episodes of the original Twilight Zone. A former minister and publishing editor who
-  came to acting in his thirties, Waite later played Jackson Gibbs on NCIS.
 relevance: related
 ids:
   wikidata: Q712450
   imdb: nm0906627
+bio: >-
+  Ralph Waite was John Walton, the father in The Waltons (1972–81), the series that Earl Hamner Jr. made
+  from his own Virginia childhood. Hamner had written eight episodes of the original Twilight Zone. Waite
+  directed 16 episodes of The Waltons and had an Emmy nomination for it, and another for Roots (1977). Born
+  in White Plains, New York, he served in the Marines, took a master's degree at Yale Divinity School, and
+  was a Presbyterian minister and a religious editor at Harper & Row before he studied acting with Lee
+  Strasberg. He was on Broadway in 1963, and in Cool Hand Luke and Five Easy Pieces. Later he was in The
+  Bodyguard and Carnivàle, and played Jackson Gibbs on NCIS and Hank Booth on Bones.
+timeline:
+- date: "1928-06-22"
+  text: "Born in White Plains, New York"
+- date: "1963"
+  text: "Marathon '33, his Broadway debut"
+- date: "1967"
+  text: "Cool Hand Luke"
+- date: "1972"
+  text: "The Waltons, as John Walton"
+- date: "1977"
+  text: "Roots"
+- date: "2008"
+  text: "NCIS, as Jackson Gibbs"
+- date: "2014-02-13"
+  text: "Dies in Palm Desert, California"
 sources:
 - title: Ralph Waite - Wikipedia
   url: https://en.wikipedia.org/wiki/Ralph_Waite
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Waltons - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Waltons
 - title: "Wikidata: Ralph Waite"
@@ -23,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

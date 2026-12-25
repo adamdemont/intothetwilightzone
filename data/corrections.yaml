@@ -7,6 +7,18 @@
 #   was, now one line each
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
+- date: "2026-12-25"
+  record: people/pat-obrien
+  kind: fact
+  was: "Pat O'Brien, the voice of the doll in \"Mr. Motivation,\" was born on March 30, 1948."
+  now: "He was born on February 14, 1948, in Sioux Falls, South Dakota."
+  source: { title: "Pat O'Brien (radio and television personality) - Wikipedia", url: "https://en.wikipedia.org/wiki/Pat_O%27Brien_(radio_and_television_personality)" }
+- date: "2026-12-25"
+  record: people/mike-wallace
+  kind: fact
+  was: "Mike Wallace died in New Haven, Connecticut."
+  now: "He died in New Canaan, Connecticut."
+  source: { title: "Mike Wallace - Wikipedia", url: "https://en.wikipedia.org/wiki/Mike_Wallace" }
 - date: 2026-12-25
   record: people/joe-haldeman
   kind: fact

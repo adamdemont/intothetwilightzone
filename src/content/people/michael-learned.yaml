@@ -3,18 +3,35 @@ born: '1939-04-09'
 born_place: "Washington, D.C., District of Columbia"
 roles:
 - actor
-bio: >-
-  Michael Learned played Olivia Walton, the family's mother, on The Waltons (1972-1981), the series created by Twilight
-  Zone writer Earl Hamner Jr. from his own Virginia childhood. She won three Emmy Awards for the role and a fourth
-  for the medical drama Nurse. A stage-trained actress, she later appeared on General Hospital and in Walton reunion
-  films.
 relevance: related
 ids:
   wikidata: Q447248
   imdb: nm0495229
+bio: >-
+  Michael Learned was Olivia Walton, the mother in The Waltons, the series that Earl Hamner Jr. made from
+  his own Virginia childhood. Hamner had written eight episodes of the original Twilight Zone. Born in
+  Washington, D.C., she trained at the Arts Educational School in Tring, England, and in the late 1960s was
+  with the American Conservatory Theater in San Francisco. She won the Emmy as best actress in a drama three
+  times for The Waltons, in 1973, 1974 and 1976, and a fourth time for Nurse (1981–82), as Mary Benjamin.
+  She had four Golden Globe nominations as Olivia. Her films include Touched by Love, Power, as a governor,
+  and Dragon: The Bruce Lee Story. In 2022 she was Catherine Dahmer in the Netflix series Dahmer.
+timeline:
+- date: "1939-04-09"
+  text: "Born in Washington, D.C."
+- date: "1972"
+  text: "The Waltons, as Olivia Walton"
+- date: "1973"
+  text: "The first of her four Emmys"
+- date: "1981"
+  text: "Nurse, as Mary Benjamin"
+- date: "1986"
+  text: "Power"
+- date: "1993"
+  text: "Dragon: The Bruce Lee Story"
 sources:
 - title: Michael Learned - Wikipedia
   url: https://en.wikipedia.org/wiki/Michael_Learned
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Waltons - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Waltons
 - title: "Wikidata: Michael Learned"
@@ -22,6 +39,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

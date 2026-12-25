@@ -3,6 +3,16 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Fifty famous names around the show
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 50 famous people whose pages were still short. Among them are guest stars of Serling's western The Loner, such as Anne Baxter, Bruce Dern, Beau Bridges and Katharine Ross; leads of Night Gallery, such as Godfrey Cambridge, Yaphet Kotto and Broderick Crawford; directors whose films echo the show, such as Martin Scorsese, David Lynch, Ryan Coogler and M. Night Shyamalan; and the Grateful Dead.
+- Read about Robert J. Serling, Rod's older brother, who advised on "The Odyssey of Flight 33."
+- See two more mistakes put right on the Corrections page: when Pat O'Brien was born, and where Mike Wallace died.
+
+Known not to work yet:
+- 603 of the 1876 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — Thirty-five well-known faces, and the other narrator
 
 Visitors can now:

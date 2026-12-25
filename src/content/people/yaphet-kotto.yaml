@@ -5,23 +5,44 @@ born_place: "New York City, New York"
 died_place: "Manila, Philippines"
 roles:
 - actor
-bio: >-
-  Yaphet Kotto played the mysterious stranger at the heart of Serling's Night Gallery segment "The Messiah on Mott
-  Street" (1971), opposite Edward G. Robinson. He is known for Live and Let Die, Alien and Midnight Run, and as
-  Lt. Al Giardello on Homicide: Life on the Street.
 relevance: related
 ids:
   wikidata: Q266270
   imdb: nm0001433
+bio: >-
+  Yaphet Kotto was Buckner in "The Messiah on Mott Street" (1971), a Night Gallery story by Rod Serling. On
+  a winter night on the Lower East Side of New York, an old man, played by Edward G. Robinson, waits for the
+  Messiah to save him for his grandson's sake, and a stranger comes. Born in New York, Kotto studied acting
+  as a teenager, made his professional debut in Othello at 19, and belonged to the Actors Studio. He was in
+  Across 110th Street (1972), was the villain of the James Bond film Live and Let Die (1973), and was Parker
+  in Alien (1979). The Running Man and Midnight Run followed. He had an Emmy nomination as Idi Amin in Raid
+  on Entebbe (1977), and was Lieutenant Al Giardello through all of Homicide: Life on the Street (1993–99).
+timeline:
+- date: "1939-11-15"
+  text: "Born in New York City"
+- date: "1971-12-15"
+  text: "Night Gallery, \"The Messiah on Mott Street,\" as Buckner"
+- date: "1973"
+  text: "Live and Let Die"
+- date: "1977"
+  text: "Raid on Entebbe, as Idi Amin"
+- date: "1979"
+  text: "Alien, as Parker"
+- date: "1993"
+  text: "Homicide: Life on the Street, as Al Giardello"
+- date: "2021-03-15"
+  text: "Dies near Manila, Philippines"
 sources:
 - title: Yaphet Kotto - Wikipedia
   url: https://en.wikipedia.org/wiki/Yaphet_Kotto
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Yaphet Kotto"
   url: https://www.wikidata.org/wiki/Q266270
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - night-gallery
 categories:

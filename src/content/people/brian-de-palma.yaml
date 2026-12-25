@@ -4,17 +4,38 @@ roles:
 - writer
 born: '1940-09-11'
 born_place: "Newark, New Jersey"
-bio: >-
-  Brian De Palma wrote and directed Phantom of the Paradise (1974), the rock-opera horror film whose opening narration
-  was spoken, uncredited, by Rod Serling. De Palma became one of the defining American directors of the 1970s and
-  1980s with Carrie, Dressed to Kill, Blow Out, Scarface and The Untouchables, and later Mission: Impossible (1996).
 relevance: related
 ids:
   wikidata: Q189526
   imdb: nm0000361
+bio: >-
+  Brian De Palma wrote and directed Phantom of the Paradise (1974), a horror film set to rock music. The
+  voice that opens it, without a credit, is Rod Serling's, introducing the story much as he introduced those
+  of The Twilight Zone. It was one of the last films Serling worked on; he died the next year. Born in
+  Newark, New Jersey, De Palma studied physics at Columbia University and then theater at Sarah Lawrence
+  College. He made documentaries in the 1960s, and Greetings (1968) won a Silver Bear at Berlin. Sisters
+  (1972) was an early thriller. Carrie (1976) earned Academy Award nominations for Sissy Spacek and Piper
+  Laurie and is now in the National Film Registry. Dressed to Kill, Blow Out, Scarface, The Untouchables and
+  Mission: Impossible are among those that followed.
+timeline:
+- date: "1940-09-11"
+  text: "Born in Newark, New Jersey"
+- date: "1968"
+  text: "Greetings"
+- date: "1972"
+  text: "Sisters"
+- date: "1974-10-31"
+  text: "Phantom of the Paradise, opened by the voice of Rod Serling"
+- date: "1976"
+  text: "Carrie"
+- date: "1987"
+  text: "The Untouchables"
+- date: "1996"
+  text: "Mission: Impossible"
 sources:
 - title: Brian De Palma - Wikipedia
   url: https://en.wikipedia.org/wiki/Brian_De_Palma
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Phantom of the Paradise - Wikipedia
   url: https://en.wikipedia.org/wiki/Phantom_of_the_Paradise
 - title: "Wikidata: Brian De Palma"
@@ -22,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

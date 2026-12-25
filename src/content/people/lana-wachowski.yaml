@@ -4,23 +4,44 @@ roles:
 - writer
 born: '1965-06-21'
 born_place: "Chicago, Illinois"
-bio: >-
-  Lana Wachowski co-wrote and co-directed The Matrix (1999) with her sister Lilly, a film critics often grouped
-  with the Twilight Zone-style false-reality stories of its era. The Wachowskis also made Bound, the Matrix sequels,
-  Cloud Atlas and the series Sense8, and Lana directed The Matrix Resurrections (2021).
 relevance: tangential
 ids:
   wikidata: Q9545711
   imdb: nm0905154
+bio: >-
+  Lana Wachowski wrote and directed The Matrix (1999) with her sister Lilly. Its hero learns that the world
+  he knows is false, and the site Flicks names it as one of the films in the style of The Twilight Zone from
+  its time. The sisters won the Saturn Award as best director for it. Born in Chicago, they wrote comic
+  books for Marvel in the early 1990s, among them Ectokid, and the script that became Assassins. Bound
+  (1996) was the first film they directed. Together they made two Matrix sequels in 2003, Speed Racer, Cloud
+  Atlas (with Tom Tykwer) and Jupiter Ascending, and wrote and produced V for Vendetta. Lana helped to
+  create the series Sense8 (2015), and directed The Matrix Resurrections (2021) without her sister.
+timeline:
+- date: "1965-06-21"
+  text: "Born in Chicago, Illinois"
+- date: "1996"
+  text: "Bound, the first film the sisters direct"
+- date: "1999"
+  text: "The Matrix"
+- date: "2003"
+  text: "The Matrix Reloaded and The Matrix Revolutions"
+- date: "2012"
+  text: "Cloud Atlas"
+- date: "2015"
+  text: "Sense8"
+- date: "2021"
+  text: "The Matrix Resurrections"
 sources:
 - title: Lana Wachowski - Wikipedia
   url: https://en.wikipedia.org/wiki/Lana_Wachowski
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Lana Wachowski"
   url: https://www.wikidata.org/wiki/Q9545711
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - homage
 categories:

@@ -5,18 +5,38 @@ born: '1914-02-17'
 died: '1990-01-05'
 born_place: "Worcester, Massachusetts"
 died_place: "Branford, Connecticut"
-bio: >-
-  Arthur Kennedy appeared opposite Charles Laughton in Rod Serling's Playhouse 90 drama "In the Presence of Mine
-  Enemies" (1960), set in the Warsaw Ghetto. A five-time Academy Award nominee (Champion, Bright Victory, Trial,
-  Peyton Place, Some Came Running), he also won a Tony for originating Biff in Death of a Salesman and appeared
-  in Lawrence of Arabia.
 relevance: related
 ids:
   wikidata: Q351838
   imdb: nm0447913
+bio: >-
+  Arthur Kennedy was in "In the Presence of Mine Enemies" (1960), Rod Serling's drama of a rabbi trying to
+  keep his faith and his family in the Warsaw Ghetto. It was one of the last live plays on Playhouse 90,
+  with Charles Laughton as the rabbi. Born in Worcester, Massachusetts, Kennedy took a drama degree at the
+  Carnegie Institute of Technology in 1934 and was on Broadway by 1937. He created parts in four plays by
+  Arthur Miller: All My Sons, Death of a Salesman, which won him a Tony in 1949, The Crucible, as John
+  Proctor, and The Price. He had five Academy Award nominations, and a Golden Globe for Trial. He made his
+  first film, City for Conquest, in 1940, and two of James Stewart's westerns with the director Anthony
+  Mann.
+timeline:
+- date: "1914-02-17"
+  text: "Born in Worcester, Massachusetts"
+- date: "1937"
+  text: "Richard II, his Broadway debut"
+- date: "1940"
+  text: "City for Conquest, his first film"
+- date: "1949"
+  text: "Tony Award for Death of a Salesman"
+- date: "1953"
+  text: "The Crucible, as John Proctor"
+- date: "1960-05-18"
+  text: "\"In the Presence of Mine Enemies,\" Playhouse 90"
+- date: "1990-01-05"
+  text: "Dies in Branford, Connecticut"
 sources:
 - title: Arthur Kennedy - Wikipedia
   url: https://en.wikipedia.org/wiki/Arthur_Kennedy
+  note: "Career, dates and places. Read 2026-12-25."
 - title: In the Presence of Mine Enemies - Wikipedia
   url: https://en.wikipedia.org/wiki/In_the_Presence_of_Mine_Enemies
 - title: "Wikidata: Arthur Kennedy"
@@ -24,6 +44,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

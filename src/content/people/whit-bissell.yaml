@@ -5,17 +5,43 @@ born: '1909-10-25'
 died: '1996-03-05'
 born_place: "New York City, New York"
 died_place: "Woodland Hills, California"
-bio: >-
-  Whit Bissell guest-starred in "An Echo of Bugles" (1965), the premiere episode of Rod Serling's western The Loner.
-  A ubiquitous character actor, he appeared in Creature from the Black Lagoon, Invasion of the Body Snatchers and
-  The Magnificent Seven and played General Kirk on The Time Tunnel.
 relevance: related
 ids:
   wikidata: Q329156
   imdb: nm0000946
+bio: >-
+  Whit Bissell was in "An Echo of Bugles" (1965), the first episode of Rod Serling's western The Loner. Born
+  in New York, he trained with the Carolina Playmakers at the University of North Carolina and was on
+  Broadway, in Winged Victory among other shows, while in the Army Air Forces. From 1943 he played doctors,
+  officers and officials in a long list of films, many of them science fiction: Dr. Thompson in Creature
+  from the Black Lagoon (1954), Dr. Brandon in I Was a Teenage Werewolf and Professor Frankenstein in I Was
+  a Teenage Frankenstein (both 1957), and Walter Kemp in George Pal's The Time Machine (1960). He was
+  General Kirk through the 30 episodes of The Time Tunnel (1966–67) and the station manager in the Star Trek
+  episode "The Trouble with Tribbles." The Academy of Science Fiction, Fantasy and Horror Films gave him an
+  award for his career in 1994.
+timeline:
+- date: "1909-10-25"
+  text: "Born in New York City"
+- date: "1943"
+  text: "Holy Matrimony, his first film"
+- date: "1954"
+  text: "Creature from the Black Lagoon"
+- date: "1957"
+  text: "I Was a Teenage Werewolf"
+- date: "1960"
+  text: "The Time Machine and The Magnificent Seven"
+- date: "1965-09-18"
+  text: "The Loner, \"An Echo of Bugles\""
+- date: "1966"
+  text: "The Time Tunnel, as General Kirk"
+- date: "1967"
+  text: "Star Trek, \"The Trouble with Tribbles\""
+- date: "1996-03-05"
+  text: "Dies in Woodland Hills, California"
 sources:
 - title: Whit Bissell - Wikipedia
   url: https://en.wikipedia.org/wiki/Whit_Bissell
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Whit Bissell"
@@ -23,6 +49,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

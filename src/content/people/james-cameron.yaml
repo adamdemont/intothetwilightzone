@@ -4,24 +4,43 @@ roles:
 - writer
 born: '1954-08-16'
 born_place: "Kapuskasing, Canada"
-bio: >-
-  James Cameron directed Terminator 2: Judgment Day (1991), whose shape-shifting T-1000, cycling through stolen
-  faces in its death throes, has been read as a nod to the Twilight Zone tradition of borrowed and changing faces.
-  He wrote and directed The Terminator, Aliens, The Abyss, Titanic and the Avatar films, and won three Academy Awards
-  for Titanic.
 relevance: tangential
 ids:
   wikidata: Q42574
   imdb: nm0000116
+bio: >-
+  James Cameron directed Terminator 2: Judgment Day (1991), whose villain can take the shape of anyone it
+  touches. When it dies it runs through all the faces it has stolen, and the site Gizmodo reads that scene
+  as a nod to "The Four of Us Are Dying," the Twilight Zone episode about a man who changes his face at
+  will. Born in Kapuskasing, Ontario, Cameron left college in California in 1974 and taught himself special
+  effects from books in the library of the University of Southern California. The Terminator (1984) and
+  Aliens (1986) made him known, and The Abyss followed. Titanic (1997) won eleven Academy Awards, among them
+  best picture and best director. He has made the Avatar films since 2009. Terminator 2 won four Oscars and
+  the first Ray Bradbury Award.
+timeline:
+- date: "1954-08-16"
+  text: "Born in Kapuskasing, Ontario, Canada"
+- date: "1984"
+  text: "The Terminator"
+- date: "1986"
+  text: "Aliens"
+- date: "1991"
+  text: "Terminator 2: Judgment Day"
+- date: "1997"
+  text: "Titanic, which wins eleven Academy Awards"
+- date: "2009"
+  text: "Avatar"
 sources:
 - title: James Cameron - Wikipedia
   url: https://en.wikipedia.org/wiki/James_Cameron
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: James Cameron"
   url: https://www.wikidata.org/wiki/Q42574
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - homage
 categories:

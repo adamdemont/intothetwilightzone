@@ -2,16 +2,47 @@ name: Robert J. Serling
 roles:
 - writer
 - family
-bio: Rod Serling's older brother, an aviation journalist and novelist. Rod followed him into the Army in 1943.
+born: "1918-03-28"
+died: "2010-05-06"
+born_place: "Cortland, New York"
+died_place: "Tucson, Arizona"
 tz_credits:
 - series: Rod Serling
   work: Brother of Rod Serling
   role: family
   ref: people/rod-serling
+bio: >-
+  Robert J. Serling, the older brother of Rod Serling, was an aviation writer. Rod called on him as
+  technical consultant for "The Odyssey of Flight 33" (1961), about an airliner lost in time, and he has a
+  credit on the screen. Born Jerome Robert Serling in Cortland, New York, he graduated from Antioch College,
+  where Rod would also study, in 1942. He joined the news agency United Press International in 1945, was its
+  aviation editor from 1960, and later advised on air safety. His books include The Probable Cause (1960)
+  and the novels The Left Seat, which won a prize in 1966, and The President's Plane Is Missing (1967). He
+  returned to his brother's world at the end of his life with "Ghost Writer," for the anthology Twilight
+  Zone: 19 Original Stories on the 50th Anniversary, and "Reversal of Fortune" (2010).
+timeline:
+- date: "1918-03-28"
+  text: "Born in Cortland, New York"
+- date: "1942"
+  text: "Graduates from Antioch College"
+- date: "1945"
+  text: "Joins United Press International"
+- date: "1960"
+  text: "The Probable Cause"
+- date: "1961-02-24"
+  text: "The Twilight Zone, \"The Odyssey of Flight 33,\" as technical consultant"
+- date: "1967"
+  text: "The President's Plane Is Missing"
+- date: "2010-05-06"
+  text: "Dies in Tucson, Arizona"
 sources:
+- title: "Robert J. Serling - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Robert_J._Serling
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Wikipedia: Rod Serling'
   url: https://en.wikipedia.org/wiki/Rod_Serling
 research_confidence: high
 relevance: related
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'
 locked: true

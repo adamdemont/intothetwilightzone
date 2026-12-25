@@ -5,17 +5,37 @@ born_place: "Chișinău, Moldova"
 died_place: "Los Angeles, California"
 roles:
 - director
-bio: >-
-  Lewis Milestone directed Ocean's 11 (1960), the Rat Pack heist film built on a story by future Twilight Zone writer
-  George Clayton Johnson and Jack Golden Russell. He won Academy Awards for directing Two Arabian Knights and All
-  Quiet on the Western Front, and also made The Front Page and Of Mice and Men.
 relevance: tangential
 ids:
   wikidata: Q285928
   imdb: nm0587277
+bio: >-
+  Lewis Milestone directed Ocean's 11 (1960), the heist film with Frank Sinatra, Dean Martin and the rest of
+  the Rat Pack. The story was by Jack Golden Russell and George Clayton Johnson, whose work The Twilight
+  Zone was using by the same year. Born in Kishinev, in the Russian Empire, now Chișinău in Moldova,
+  Milestone came to America in 1913 and served in the Army Signal Corps in the First World War. In Hollywood
+  he worked his way up from assistant editor, and directed from 1925. He won the Academy Award twice in its
+  first three years, for the comedy Two Arabian Knights and for All Quiet on the Western Front (1930). The
+  Front Page and Of Mice and Men are among his other films, and Mutiny on the Bounty (1962) was the last.
+timeline:
+- date: "1895-09-30"
+  text: "Born in Kishinev, now Chișinău, Moldova"
+- date: "1913"
+  text: "Comes to the United States"
+- date: "1925"
+  text: "Seven Sinners, the first film he directs"
+- date: "1930"
+  text: "All Quiet on the Western Front, his second Academy Award"
+- date: "1939"
+  text: "Of Mice and Men"
+- date: "1960"
+  text: "Ocean's 11"
+- date: "1980-09-25"
+  text: "Dies in Los Angeles, California"
 sources:
 - title: Lewis Milestone - Wikipedia
   url: https://en.wikipedia.org/wiki/Lewis_Milestone
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Ocean's 11 - Wikipedia
   url: https://en.wikipedia.org/wiki/Ocean%27s_11
 - title: "Wikidata: Lewis Milestone"
@@ -23,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

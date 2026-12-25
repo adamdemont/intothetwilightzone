@@ -1,16 +1,38 @@
 name: Malcolm McDowell
 roles:
 - actor
+born_place: "Horsforth, England"
 tz_credits:
 - series: The Twilight Zone Radio Dramas
   work: Another Place in Time
   role: voice cast
 born: '1943-06-13'
 bio: >-
-  English actor Malcolm McDowell made his name in if.... and as Alex in A Clockwork Orange, later becoming
-  a prolific screen villain and voice actor. He starred in "Another Place in Time," one of the later releases
-  in the radio series.
+  Malcolm McDowell is Matt Thompson in "Another Place in Time," a story by Steve Newby written for The
+  Twilight Zone Radio Dramas and released in 2013. It is one of the new stories the series added in its
+  later seasons, not taken from a television episode. Born in Horsforth, in Yorkshire, England, he trained
+  at the London Academy of Music and Dramatic Art. His first film was If.... (1968), as a school rebel. The
+  part he is best known for is Alex in Stanley Kubrick's A Clockwork Orange (1971), which brought him a
+  Golden Globe nomination. O Lucky Man! followed in 1973. He was H. G. Wells in Time After Time (1979) and
+  Dr. Soran in Star Trek Generations (1994). He has had a star on the Hollywood Walk of Fame since 2012.
+timeline:
+- date: "1943-06-13"
+  text: "Born in Horsforth, England"
+- date: "1968"
+  text: "If...., his first film"
+- date: "1971"
+  text: "A Clockwork Orange, as Alex"
+- date: "1979"
+  text: "Time After Time, as H. G. Wells"
+- date: "1994"
+  text: "Star Trek Generations"
+- date: "2013"
+  text: "\"Another Place in Time,\" The Twilight Zone Radio Dramas"
 sources:
+- title: "Malcolm McDowell - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Malcolm_McDowell
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

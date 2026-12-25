@@ -3,17 +3,38 @@ roles:
 - director
 born: '1951-05-14'
 born_place: "Chicago, Illinois"
-bio: >-
-  Robert Zemeckis directed Contact (1997), whose opening pull-back from Earth through layers of old radio and television
-  broadcasts includes a snippet of the Twilight Zone theme as the camera passes Jupiter. He directed the Back to
-  the Future trilogy and Who Framed Roger Rabbit, and won the Academy Award for Best Director for Forrest Gump (1994).
 relevance: tangential
 ids:
   wikidata: Q187364
   imdb: nm0000709
+bio: >-
+  Robert Zemeckis directed Contact (1997). In its opening shot the camera backs away from Earth through
+  older and older broadcasts, and as it passes Jupiter a few notes of the Twilight Zone theme can be heard.
+  He has worked in the anthology form himself, with episodes of Amazing Stories and Tales from the Crypt.
+  Born in Chicago, he studied film at the University of Southern California, where his short A Field of
+  Honor won a Student Academy Award. His first features were the comedies I Wanna Hold Your Hand (1978) and
+  Used Cars (1980). Romancing the Stone came in 1984, and then the three Back to the Future films and Who
+  Framed Roger Rabbit. He won the Academy Award and a Golden Globe for Forrest Gump (1994). Later films
+  include Cast Away, The Polar Express and Flight.
+timeline:
+- date: "1951-05-14"
+  text: "Born in Chicago, Illinois"
+- date: "1978"
+  text: "I Wanna Hold Your Hand, his first feature"
+- date: "1985"
+  text: "Back to the Future"
+- date: "1988"
+  text: "Who Framed Roger Rabbit"
+- date: "1994"
+  text: "Forrest Gump, and an Academy Award"
+- date: "1997"
+  text: "Contact"
+- date: "2000"
+  text: "Cast Away"
 sources:
 - title: Robert Zemeckis - Wikipedia
   url: https://en.wikipedia.org/wiki/Robert_Zemeckis
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Contact (1997 American film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Contact_(1997_American_film)
 - title: "Wikidata: Robert Zemeckis"
@@ -21,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - reference
 categories:
