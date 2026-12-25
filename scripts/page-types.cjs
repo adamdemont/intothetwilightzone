@@ -1,6 +1,6 @@
 // One page of every type, for the checks that open pages in a browser (check-a11y.cjs, check-csp.cjs).
 module.exports = [
-  '/', '/?door', '/start/', '/view/', '/view/movies/', '/view/stage/', '/view/artwork/', '/listen/', '/listen/music/', '/listen/radio/', '/listen/podcasts/', '/listen/lectures/',
+  '/', '/start/', '/view/', '/view/movies/', '/view/stage/', '/view/artwork/', '/listen/', '/listen/music/', '/listen/radio/', '/listen/podcasts/', '/listen/lectures/',
   '/read/', '/read/books/', '/read/comics/', '/read/magazines/', '/magazines/rod-serlings-the-twilight-zone-magazine/', '/magazines/the-twilight-zone-magazine-14/', '/read/short-stories/', '/discover/', '/discover/people/', '/discover/characters/', '/discover/places/', '/discover/events/', '/discover/sources/', '/discover/sources/posts/', '/discover/organizations/', '/discover/people/writers/', '/discover/organizations/in-story/', '/organizations/whipple/',
   '/legacy/', '/play/', '/collect/', '/quiz/', '/marathon/', '/guess/', '/echoes/',
   '/series/twilight-zone/', '/films/the-outer-limits-1963/', '/television/american-dad/', '/films/robot-chicken/', '/series/1959/', '/episodes/1959/time-enough-at-last/', '/people/rod-serling/',

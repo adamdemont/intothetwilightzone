@@ -3,6 +3,8 @@
 Approved by Adam on 2026-12-25 after a working preview (https://claude.ai/artifact/Pdf5qaDy5PyqqoJUEUSHsV): "Build all six".
 Decision 0027. One pull request. Cost: none (no service, database or bought file).
 
+The sound and the door were removed the same day at Adam's request (decision 0027).
+
 ## Acceptance checks
 
 - [x] Sound never starts until asked for; both switches are kept from page to page (`check:play`).

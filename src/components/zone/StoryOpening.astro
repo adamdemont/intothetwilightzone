@@ -15,7 +15,7 @@ const lines = (parse(readFileSync(resolve(process.cwd(), 'data/fan/openings.yaml
     <dialog class="tale" aria-label={`An opening to ${title}`}>
       <div class="tale-in">
         <div class="tale-lines" aria-live="polite">{[...lines, title].map((l, i, all) => <p class={i === all.length - 1 ? 'tale-title' : undefined}>{l}</p>)}</div>
-        <p class="tale-ways"><button type="button" class="cta primary" data-tale-close>Go to the story</button> <label><input type="checkbox" data-tale-voice /> Read aloud by this device</label></p>
+        <p class="tale-ways"><button type="button" class="cta primary" data-tale-close>Go to the story</button></p>
       </div>
     </dialog>
   </div>
@@ -33,19 +33,13 @@ const lines = (parse(readFileSync(resolve(process.cwd(), 'data/fan/openings.yaml
   .tale.playing .tale-lines p.now { opacity: 1; visibility: visible; transition: opacity .8s .5s; }
   .tale:not(.playing) .tale-lines { gap: var(--space-3); justify-items: center; }
   .tale-ways { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 20px; margin: 0; }
-  .tale-ways label { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
-  .tale-ways input { width: 20px; height: 20px; accent-color: var(--brass); }
 </style>
 {lines && <script is:inline>
   (() => {
     const box = document.querySelector('.zone-tale'), dlg = box.querySelector('dialog'), lines = [...dlg.querySelectorAll('.tale-lines p')];
-    const voice = dlg.querySelector('[data-tale-voice]'), talk = window.speechSynthesis;
-    if (!talk) voice.closest('label').remove();
     let timer = 0, at = 0;
-    const say = (text) => { if (!talk || !voice.checked) return; talk.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.85; u.pitch = 0.8; talk.speak(u); };
     const next = () => {
       lines.forEach((l, i) => l.classList.toggle('now', i === at));
-      say(lines[at].textContent);
       if (++at < lines.length) timer = setTimeout(next, 2200 + lines[at - 1].textContent.length * 55);
     };
     box.querySelector('[data-tale-open]').addEventListener('click', () => {
@@ -55,9 +49,7 @@ const lines = (parse(readFileSync(resolve(process.cwd(), 'data/fan/openings.yaml
       at = 0;
       if (plays) next();
     });
-    // Turned on part-way, the voice joins at the line on screen (or reads them all when they are all there).
-    voice.addEventListener('change', () => { if (!voice.checked) talk.cancel(); else say(dlg.classList.contains('playing') ? lines[at - 1].textContent : lines.map((l) => l.textContent).join(' ')); });
     dlg.querySelector('[data-tale-close]').addEventListener('click', () => dlg.close());
-    dlg.addEventListener('close', () => { clearTimeout(timer); talk?.cancel(); });
+    dlg.addEventListener('close', () => { clearTimeout(timer); });
   })();
 </script>}

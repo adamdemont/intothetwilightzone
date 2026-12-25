@@ -121,24 +121,12 @@ async function types(browser) {
   await p.close();
 }
 
-// Sights and sounds (decision 0027): the door opens the home page once and only for someone arriving from outside, the
-// switches remember, each era makes a sound that is neither silent nor too loud, the room changes when out of sight, and
-// a story opening ends on its title. A device set to reduce motion gets a still page and no door.
+// Motion (decision 0027): the switch remembers, the room changes when out of sight, a story opening ends on its title, and
+// a device set to reduce motion gets a still page.
 async function zone(browser) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 844 } });
   const p = await ctx.newPage();
-  const door = (q = p) => q.locator('#zone-door').isVisible();
   await p.goto(`${base}/`);
-  ok('door: it meets a first visit', await door());
-  ok('door: the page behind it can\'t be reached', await p.evaluate(() => document.querySelector('.site-header').inert));
-  await p.keyboard.press('Escape');
-  ok('door: Escape goes straight in', await p.locator('#zone-door').waitFor({ state: 'hidden', timeout: 5000 }).then(() => p.evaluate(() => !document.querySelector('.site-header').inert), () => false));
-  await p.goto(`${base}/`);
-  ok('door: it does not come back', !(await door()));
-  await p.goto(`${base}/?door`);
-  await p.click('[data-enter=sound]');
-  ok('door: it opens when asked for, and lets you in', await p.locator('#zone-door').waitFor({ state: 'hidden', timeout: 8000 }).then(() => true, () => false));
-  ok('sound: the door turned it on', await p.evaluate(() => window.zone.soundOn() && localStorage.getItem('tz-sound') === 'on'));
   // The room, seen for a moment and then scrolled away from.
   const step = () => p.getAttribute('[data-room]', 'data-step');
   const before = await step();
@@ -147,10 +135,9 @@ async function zone(browser) {
   ok('room: nothing changes while you look', (await step()) === before);
   await p.evaluate(() => scrollTo(0, 0));
   ok('room: it changes when you look away', await p.waitForFunction((b) => document.querySelector('[data-room]').dataset.step !== b, before, { timeout: 4000 }).then(() => true, () => false));
-  await p.click('.util-end [data-sound]');
   await p.click('.util-end [data-motion]');
   await p.goto(`${base}/episodes/1959/time-enough-at-last/`);
-  ok('switches: both choices are kept', await p.evaluate(() => !window.zone.soundOn() && !window.zone.moving() && !document.querySelector('.zone-sky')));
+  ok('switches: the choice is kept', await p.evaluate(() => document.documentElement.classList.contains('still') && !document.querySelector('.zone-sky')));
   await p.click('[data-tale-open]');
   ok('opening: with motion off every line shows at once', (await p.locator('.tale-lines p:visible').count()) === 5);
   await p.keyboard.press('Escape');
@@ -158,24 +145,11 @@ async function zone(browser) {
   ok('switches: motion comes back on', (await p.locator('.zone-sky').count()) === 1);
   await p.click('[data-tale-open]');
   ok('opening: one line at a time, the title last', (await p.locator('.tale-lines p:visible').count()) === 1 && await p.locator('.tale-title').waitFor({ state: 'visible', timeout: 25000 }).then(() => true, () => false));
-  const levels = await p.evaluate(async () => {
-    const { zoneAudio } = await import('/zone-audio.js'), out = {};
-    for (const era of ['1959', '1983', '1985', '2002', '2019']) {
-      const c = new OfflineAudioContext(1, 22050 * 10, 22050), z = zoneAudio(c);
-      z.volume(1); z.play(era, 9);
-      const d = (await c.startRendering()).getChannelData(0);
-      let peak = 0, sum = 0; for (const x of d) { peak = Math.max(peak, Math.abs(x)); sum += x * x; }
-      out[era] = [peak, Math.sqrt(sum / d.length)];
-    }
-    return out;
-  });
-  for (const [era, [peak, rms]] of Object.entries(levels)) ok(`sound: ${era} can be heard and never clips`, peak < 0.99 && rms > 0.01, `peak ${peak.toFixed(2)}, average ${rms.toFixed(3)}`);
   await ctx.close();
-  const from = async (opts, referer) => { const c = await browser.newContext(opts), q = await c.newPage(); await q.goto(`${base}/`, { referer }); const r = [await door(q), await q.evaluate(() => window.zone.moving())]; await c.close(); return r; };
-  ok('door: someone from a search engine goes straight to the page', !(await from({}, 'https://www.google.com/'))[0]);
-  ok('door: someone from another site meets it', (await from({}, 'https://example.com/'))[0]);
-  const [d, m] = await from({ reducedMotion: 'reduce' });
-  ok('motion: a device set to reduce motion gets a still page and no door', !d && !m);
+  const c = await browser.newContext({ reducedMotion: 'reduce' }), q = await c.newPage();
+  await q.goto(`${base}/`);
+  ok('motion: a device set to reduce motion gets a still page', !(await q.locator('.zone-sky').count()));
+  await c.close();
 }
 
 (async () => {
@@ -183,6 +157,6 @@ async function zone(browser) {
   await Promise.all([marathon(browser), guess(browser), echoes(browser), search(browser), pictures(browser), types(browser), zone(browser)]);
   await browser.close();
   fails.forEach((f) => console.log(`✗ ${f}`));
-  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search, the finder, the pictures table, the vote buttons, the type pages, and the sights and sounds work.');
+  console.log(fails.length ? `${fails.length} findings.` : '✓ The marathon planner, the guessing game, the echoes page, search, the finder, the pictures table, the vote buttons, the type pages, and the motion features work.');
   process.exit(fails.length ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });

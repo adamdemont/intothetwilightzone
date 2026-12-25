@@ -4,7 +4,11 @@
 like an experience into The Twilight Zone." He tried a working preview of six ideas and chose "Build all six". Details are
 ours; he can change any of them. Plan and checks: docs/plans/sights-and-sounds-2026-12-25.md.
 
-## Decision
+**Changed the same day by Adam**, after using the live site: "remove the sounds option and door option altogether. It's too
+clunky." The era sounds, the Sound switch, the read-aloud choice, the door and its button are gone. Don't propose them again. He
+asked for "a brief twilight-zone-esque animation that loads the home page when the site is visited", one per theme, instead.
+
+## Decision (the sound and door points no longer apply)
 
 - **Two switches in the header**, beside the Theme menu (in the Menu on phones). Sound is off until a visitor turns it on.
   Motion follows the device's reduced-motion setting until they choose. Both stay in the browser (`tz-sound`, `tz-volume`,
