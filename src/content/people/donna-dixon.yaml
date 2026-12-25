@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1957-07-20'
 born_place: "Alexandria, Virginia"
-bio: >-
-  Donna Dixon played the junior stewardess in George Miller's "Nightmare at 20,000 Feet" segment of Twilight Zone:
-  The Movie (1983), opposite John Lithgow's terrified passenger. She co-starred in the sitcom Bosom Buddies and
-  in Spies Like Us (1985) with Dan Aykroyd, whom she married.
 relevance: core
 ids:
   wikidata: Q452169
   imdb: nm0001146
+bio: >-
+  Donna Dixon has been in The Twilight Zone twice, 37 years apart. She was the junior stewardess in
+  "Nightmare at 20,000 Feet," the last story of Twilight Zone: The Movie (1983), trying to calm John
+  Lithgow's terrified passenger. In 2020 she was a voice in "You Might Also Like," in the second season of
+  the 2019 series. Born in Alexandria, Virginia, she began as a model, and was Miss Virginia USA in 1976.
+  She was Sonny Lumet in the sitcom Bosom Buddies, from 1980 to 1982. She was in Doctor Detroit (1983) with
+  Dan Aykroyd, whom she married, and with him again in Spies Like Us (1985). The Couch Trip and Lucky Stiff,
+  both from 1988, are among her other films.
+timeline:
+- date: "1957-07-20"
+  text: "Born in Alexandria, Virginia"
+- date: "1976"
+  text: "Miss Virginia USA"
+- date: "1980"
+  text: "Bosom Buddies, as Sonny Lumet"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie, as the junior stewardess"
+- date: "1985"
+  text: "Spies Like Us"
+- date: "1988"
+  text: "The Couch Trip"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"You Might Also Like,\" as a voice"
 sources:
 - title: Donna Dixon - Wikipedia
   url: https://en.wikipedia.org/wiki/Donna_Dixon
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Twilight Zone: The Movie - Wikipedia'
   url: https://en.wikipedia.org/wiki/Twilight_Zone:_The_Movie
 - title: "Wikidata: Donna Dixon"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

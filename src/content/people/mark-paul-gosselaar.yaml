@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1974-03-01'
 born_place: "Panorama City, California"
-bio: >-
-  Mark-Paul Gosselaar appeared as a child in "What Are Friends For?" (1986), the second-season opener of the 1985
-  revival, in which a boy's imaginary friend turns out to be the same one his father once had. He became famous
-  as Zack Morris on Saved by the Bell and later starred in NYPD Blue, Franklin & Bash, Pitch and Mixed-ish.
 relevance: core
 ids:
   wikidata: Q719330
   imdb: nm0004971
+bio: >-
+  Mark-Paul Gosselaar was in one of his first parts when he played Tim in "What Are Friends For?" (1986), in
+  the second season of the 1980s revival. A boy at a lakeside cabin finds a friend in the woods, and his
+  father realizes that he once had the same one. Born in Panorama City, California, Gosselaar started on
+  television that year, in Highway to Heaven. In 1988 he became Zack Morris, the schemer of Good Morning,
+  Miss Bliss, which turned into Saved by the Bell. He won three Young Artist Awards for it. He has gone on
+  to a long career as an adult lead, as the detective John Clark Jr. in NYPD Blue, Jerry Kellerman in
+  Raising the Bar, Peter Bash in Franklin & Bash, and Paul Johnson in Mixed-ish.
+timeline:
+- date: "1974-03-01"
+  text: "Born in Panorama City, California"
+- date: "1986-10-04"
+  text: "The Twilight Zone, \"What Are Friends For?\" as Tim"
+- date: "1988"
+  text: "Good Morning, Miss Bliss, as Zack Morris"
+- date: "1989"
+  text: "Saved by the Bell"
+- date: "2001"
+  text: "NYPD Blue, as John Clark Jr."
+- date: "2011"
+  text: "Franklin & Bash"
+- date: "2019"
+  text: "Mixed-ish"
 sources:
 - title: Mark-Paul Gosselaar - Wikipedia
   url: https://en.wikipedia.org/wiki/Mark-Paul_Gosselaar
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Mark-Paul Gosselaar"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 - child-actor

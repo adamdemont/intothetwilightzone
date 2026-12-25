@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1963-04-21'
 born_place: "El Paso, Texas"
-bio: >-
-  John Cameron Mitchell appeared early in his career in "The Last Defender of Camelot" (1986), the 1985 revival's
-  adaptation of Roger Zelazny's story about Lancelot surviving into the modern world, scripted by George R. R. Martin.
-  He later wrote, directed and starred in Hedwig and the Angry Inch, and directed Shortbus and Rabbit Hole.
 relevance: core
 ids:
   wikidata: Q443995
   imdb: nm0593463
+bio: >-
+  John Cameron Mitchell was Tom in "The Last Defender of Camelot" (1986), in which an aging Lancelot is
+  still alive in modern England. It was one of his first parts on screen. Born in El Paso, Texas, he studied
+  theater at Northwestern University from 1981 to 1985. He won an Obie Award for The Destiny of Me on the
+  New York stage. He is best known for Hedwig and the Angry Inch, his rock musical. He wrote, directed and
+  starred in the 2001 film of it, was named best director at the Sundance festival, and was given a special
+  Tony Award in 2015, after returning to the part on Broadway. He directed Shortbus (2006) and Rabbit Hole,
+  and was Andy Warhol in Vinyl (2016) and Joe Exotic in Joe vs. Carole (2022).
+timeline:
+- date: "1963-04-21"
+  text: "Born in El Paso, Texas"
+- date: "1986-04-11"
+  text: "The Twilight Zone, \"The Last Defender of Camelot,\" as Tom"
+- date: "2001"
+  text: "Hedwig and the Angry Inch"
+- date: "2006"
+  text: "Shortbus"
+- date: "2015"
+  text: "Special Tony Award"
+- date: "2016"
+  text: "Vinyl, as Andy Warhol"
+- date: "2022"
+  text: "Joe vs. Carole, as Joe Exotic"
 sources:
 - title: John Cameron Mitchell - Wikipedia
   url: https://en.wikipedia.org/wiki/John_Cameron_Mitchell
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: John Cameron Mitchell"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

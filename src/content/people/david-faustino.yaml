@@ -3,23 +3,42 @@ born: '1974-03-03'
 born_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  David Faustino appeared as a child in "The Storyteller" (1986), the 1985-revival segment about a teacher whose
-  student's great-grandfather survives on her stories. He became famous as Bud Bundy on Married... with Children
-  and voiced Mako in The Legend of Korra.
 relevance: core
 ids:
   wikidata: Q365474
   imdb: nm0004910
+bio: >-
+  David Faustino was a child actor when he played Micah Frost in "The Storyteller" (1986), in the second
+  season of the 1980s revival. Each night Micah reads aloud from a story that never ends, because it seems
+  to be all that keeps his great-great-grandfather alive. Born in Los Angeles, Faustino was in the Disney
+  television film Mr. Boogedy the same year. In 1987 he became Bud Bundy, the son in Married... with
+  Children, and he played him for ten years and 259 episodes. Since then he has worked a great deal as a
+  voice. He was Mako in The Legend of Korra, and Dagur the Deranged in DreamWorks Dragons. He played himself
+  in Star-ving, a comedy series for the web that he also wrote and directed for.
+timeline:
+- date: "1974-03-03"
+  text: "Born in Los Angeles, California"
+- date: "1986-10-11"
+  text: "The Twilight Zone, \"The Storyteller,\" as Micah Frost"
+- date: "1987"
+  text: "Married... with Children, as Bud Bundy, until 1997"
+- date: "2007"
+  text: "Star-ving"
+- date: "2012"
+  text: "The Legend of Korra, as the voice of Mako"
+- date: "2023"
+  text: "Teenage Mutant Ninja Turtles: Mutant Mayhem, as a voice"
 sources:
 - title: David Faustino - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Faustino
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: David Faustino"
   url: https://www.wikidata.org/wiki/Q365474
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

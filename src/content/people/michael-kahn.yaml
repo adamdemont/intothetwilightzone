@@ -8,16 +8,41 @@ tz_credits:
   ref: films/twilight-zone-the-movie
 born: '1930-12-08'
 born_place: "New York City, New York"
-bio: >-
-  Michael Kahn edited Steven Spielberg's Kick the Can segment of Twilight Zone: The Movie (1983). He has edited
-  nearly all of Spielberg's films since Close Encounters of the Third Kind and won Academy Awards for Raiders of
-  the Lost Ark, Schindler's List and Saving Private Ryan.
 ids:
   wikidata: Q692550
   imdb: nm0434883
+bio: >-
+  Michael Kahn edited "Kick the Can," Steven Spielberg's part of Twilight Zone: The Movie (1983). He has cut
+  nearly all of Spielberg's films since Close Encounters of the Third Kind (1977). Born in New York City, he
+  worked at an advertising agency there, then went into the editing rooms of Desilu, the television studio,
+  as an apprentice in the 1960s. He was head editor of Hogan's Heroes, and cut 131 of its 168 episodes. His
+  Academy Awards are for three Spielberg films, Raiders of the Lost Ark (1981), Schindler's List (1993) and
+  Saving Private Ryan (1998), and he has been nominated eight times. He also edited Fatal Attraction (1987)
+  and Twister (1996) for other directors. His fellow editors gave him their career achievement award in
+  2011.
+timeline:
+- date: "1930-12-08"
+  text: "Born in New York City"
+- date: "1965"
+  text: "Hogan's Heroes, as an editor"
+- date: "1977"
+  text: "Close Encounters of the Third Kind"
+- date: "1981"
+  text: "Raiders of the Lost Ark"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie, \"Kick the Can\""
+- date: "1987"
+  text: "Fatal Attraction"
+- date: "1993"
+  text: "Schindler's List and Jurassic Park"
+- date: "1998"
+  text: "Saving Private Ryan"
+- date: "2011"
+  text: "Career achievement award from the American Cinema Editors"
 sources:
 - title: 'Wikipedia: Michael Kahn (film editor)'
   url: https://en.wikipedia.org/wiki/Michael_Kahn_(film_editor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
 - title: "Wikidata: Michael Kahn (film editor)"
@@ -26,6 +51,7 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1935 to 1930-12-08: Wikidata and the Wikipedia article (revision 1388484044) agree. Read 2026-11-29."
 research_confidence: high
 relevance: core
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/crew

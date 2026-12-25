@@ -3,17 +3,36 @@ roles:
 - actor
 born: '1970-09-04'
 born_place: "Hertfordshire, United Kingdom"
-bio: >-
-  Ione Skye appeared in "Night Route" (2002), an episode of the UPN revival of The Twilight Zone. She is known for
-  River's Edge and for playing Diane Court opposite John Cusack in Say Anything... (1989). She is the daughter of
-  the singer Donovan.
 relevance: core
 ids:
   wikidata: Q271590
   imdb: nm0001746
+bio: >-
+  Ione Skye was the lead in "Night Route" (2002), one of the first episodes of the 2002 series. She is
+  Melina Kroner, an English professor who is nearly hit by a car and then sees the same strange bus wherever
+  she goes, its doors open for her. Born in Hampstead, London, the daughter of the singer Donovan, she was a
+  teenager in her first film, River's Edge (1986). Three years later she was Diane Court in Say Anything...,
+  opposite John Cusack. She was in Gas Food Lodging and Wayne's World, both in 1992, Four Rooms (1995) and
+  Zodiac (2007). She also paints, and wrote a children's book, My Yiddish Vacation (2014).
+timeline:
+- date: "1970-09-04"
+  text: "Born in London, England"
+- date: "1986"
+  text: "River's Edge, her first film"
+- date: "1989"
+  text: "Say Anything..., as Diane Court"
+- date: "1992"
+  text: "Gas Food Lodging"
+- date: "2002-10-02"
+  text: "The Twilight Zone, \"Night Route,\" as Melina Kroner"
+- date: "2007"
+  text: "Zodiac"
+- date: "2014"
+  text: "My Yiddish Vacation, a children's book"
 sources:
 - title: Ione Skye - Wikipedia
   url: https://en.wikipedia.org/wiki/Ione_Skye
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Ione Skye"
@@ -21,7 +40,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

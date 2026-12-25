@@ -3,17 +3,37 @@ roles:
 - actor
 born: '1947-05-25'
 born_place: "Sebastopol, California"
-bio: >-
-  Karen Valentine starred as a nurse facing an epidemic of people who simply stop functioning in "Many, Many Monkeys"
-  (1989), a third-season segment of the 1980s revival. She won an Emmy as the young teacher Alice Johnson on Room
-  222 and starred in many 1970s television films.
 relevance: core
 ids:
   wikidata: Q1256398
   imdb: nm0884259
+bio: >-
+  Karen Valentine was Claire Hendricks in "Many, Many Monkeys" (1989), in the third season of the 1980s
+  revival. Claire is a cold hospital nurse who thinks the victims of an epidemic of blindness must deserve
+  it. It was a sharp turn from the parts that had made her a favorite. Born in Sebastopol, California, she
+  was Miss Sonoma County in 1964. Her big success was Room 222, in which she was the young teacher Alice
+  Johnson from 1969 to 1974. She won an Emmy for it in 1970. She was Gidget in Gidget Grows Up (1969), had a
+  comedy series of her own, Karen, in 1975, and was in many television films and two Disney ones, Hot Lead
+  and Cold Feet and The North Avenue Irregulars.
+timeline:
+- date: "1947-05-25"
+  text: "Born in Sebastopol, California"
+- date: "1964"
+  text: "Miss Sonoma County"
+- date: "1969"
+  text: "Room 222, as Alice Johnson, until 1974"
+- date: "1970"
+  text: "Emmy Award for Room 222"
+- date: "1975"
+  text: "Karen, her own series"
+- date: "1979"
+  text: "The North Avenue Irregulars"
+- date: "1989-03-18"
+  text: "The Twilight Zone, \"Many, Many Monkeys,\" as Claire Hendricks"
 sources:
 - title: Karen Valentine - Wikipedia
   url: https://en.wikipedia.org/wiki/Karen_Valentine
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Karen Valentine"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

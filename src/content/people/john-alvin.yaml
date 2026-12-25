@@ -2,16 +2,40 @@ name: John Alvin
 roles:
 - artist
 - poster illustrator
+died: "2008-02-06"
 relevance: core
 research_confidence: medium
-last_verified: '2026-11-20'
-bio: >-
-  John Alvin painted poster art for Twilight Zone: The Movie (1983). He was one of the best-known movie poster artists
-  of his time, creating the posters for E.T. the Extra-Terrestrial, Blazing Saddles and many Disney films. He died
-  in 2008.
+depth: A
+last_verified: '2026-12-25'
 ids:
   wikidata: Q4355965
   imdb: nm0023570
+bio: >-
+  John Alvin painted poster art for Twilight Zone: The Movie (1983). For many people the first sight of a
+  film in the 1970s, 1980s and 1990s was his work. Born in Hyannis, Massachusetts, he is said to have been
+  drawn to posters by the film advertisements in the Sunday paper. He graduated from the Art Center College
+  of Design in Los Angeles in 1971, and was an animator when a friend asked him to design the poster for
+  Blazing Saddles (1974). E.T. the Extra-Terrestrial and Blade Runner, both from 1982, Gremlins (1984), The
+  Color Purple (1985) and Beauty and the Beast (1991) followed. His poster for Phantom of the Paradise, a
+  film narrated by Rod Serling, was chosen for a museum exhibition that toured Europe. A book, The Art of
+  John Alvin, came out in 2014.
+timeline:
+- date: "1948-11-24"
+  text: "Born in Hyannis, Massachusetts"
+- date: "1971"
+  text: "Graduates from the Art Center College of Design"
+- date: "1974"
+  text: "Posters for Blazing Saddles and Phantom of the Paradise"
+- date: "1982"
+  text: "Posters for E.T. the Extra-Terrestrial and Blade Runner"
+- date: "1983-06-24"
+  text: "Twilight Zone: The Movie"
+- date: "1991"
+  text: "Poster for Beauty and the Beast"
+- date: "2008-02-06"
+  text: "Dies in Rhinebeck, New York"
+- date: "2014"
+  text: "The Art of John Alvin"
 sources:
 - title: Wikipedia - John Alvin
   url: https://wikipedia.com/wiki/John_Alvin
@@ -22,13 +46,13 @@ sources:
     https://artofthemovies.co.uk/blogs/original-movie-posters/the-artists-the-movie-posters-of-john-alvin
 - title: 'Wikipedia: John Alvin'
   url: https://en.wikipedia.org/wiki/John_Alvin
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: Twilight Zone: The Movie (1983) credits'
   url: https://www.scifi-movies.com/en/credits/0001932/twilight-zone-the-movie-1983/
 - title: "Wikidata: John Alvin"
   url: https://www.wikidata.org/wiki/Q4355965
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-died: '2008'
 born: '1948-11-24'
 born_place: "Hyannis, Massachusetts"
 died_place: "Rhinebeck, New York"

@@ -4,17 +4,37 @@ roles:
 - director
 born: '1943-06-02'
 born_place: "San Francisco, California"
-bio: >-
-  Charles Haid appeared in "Street of Shadows" (1989), a third-season segment of the 1980s revival in which a homeless
-  man wakes in a rich man's life. He played Officer Andy Renko on Hill Street Blues and became a prolific television
-  director.
 relevance: core
 ids:
   wikidata: Q1279422
   imdb: nm0354024
+bio: >-
+  Charles Haid was Steve Cranston in "Street of Shadows" (1989), in the last season of the 1980s revival.
+  Steve is out of work and living in a shelter with his family. He breaks into a rich man's house and wakes
+  up living the owner's life. Born in San Francisco, Haid studied at the Carnegie Institute of Technology,
+  now Carnegie Mellon University. He was in The Choirboys (1977) and Altered States (1980), and then became
+  well known as Officer Andy Renko in Hill Street Blues, from 1981 to 1987. After that he turned more and
+  more to directing. He made the Disney film Iron Will (1994) and the television western Riders of the
+  Purple Sage (1996), and won a Directors Guild award for an episode of ER.
+timeline:
+- date: "1943-06-02"
+  text: "Born in San Francisco, California"
+- date: "1977"
+  text: "The Choirboys"
+- date: "1980"
+  text: "Altered States"
+- date: "1981"
+  text: "Hill Street Blues, as Andy Renko, until 1987"
+- date: "1989-01-21"
+  text: "The Twilight Zone, \"Street of Shadows,\" as Steve Cranston"
+- date: "1994"
+  text: "Iron Will, as director"
+- date: "1996"
+  text: "Riders of the Purple Sage, as director"
 sources:
 - title: Charles Haid - Wikipedia
   url: https://en.wikipedia.org/wiki/Charles_Haid
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Charles Haid"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

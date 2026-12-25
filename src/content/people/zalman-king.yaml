@@ -3,21 +3,43 @@ roles:
 - actor
 - director
 - producer
-born: '1942-05-23'
+born: "1941-05-23"
 died: '2012-02-03'
 born_place: "Trenton, New Jersey"
 died_place: "Santa Monica, California"
-bio: >-
-  Zalman King guest-starred in "To the West of Eden" (1966), an episode of Rod Serling's western The Loner, early
-  in his acting career. He later produced 9½ Weeks and directed Wild Orchid and created the cable series Red Shoe
-  Diaries.
 relevance: related
 ids:
   wikidata: Q145173
   imdb: nm0455394
+bio: >-
+  Zalman King was a guest star in "To the West of Eden" (1966), an episode of Rod Serling's western The
+  Loner shown on New Year's Day, with Ina Balin. He was 24, and at the start of a career as an actor. Born
+  Zalman King Lefkowitz in Trenton, New Jersey, he had leading parts in Some Call It Loving (1973), Trip
+  with the Teacher (1975) and The Passover Plot (1976), and was in the science fiction film Galaxy of Terror
+  (1981). He became better known on the other side of the camera, for stories about desire. He worked on 9½
+  Weeks with the director Adrian Lyne, and directed Two Moon Junction (1988), Wild Orchid and Delta of Venus
+  (1995). His film Red Shoe Diaries (1992) grew into a long-running series on Showtime.
+timeline:
+- date: "1941-05-23"
+  text: "Born in Trenton, New Jersey"
+- date: "1966-01-01"
+  text: "The Loner, \"To the West of Eden\""
+- date: "1973"
+  text: "Some Call It Loving"
+- date: "1976"
+  text: "The Passover Plot"
+- date: "1981"
+  text: "Galaxy of Terror"
+- date: "1988"
+  text: "Two Moon Junction, as director"
+- date: "1992"
+  text: "Red Shoe Diaries"
+- date: "2012-02-03"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Zalman King - Wikipedia
   url: https://en.wikipedia.org/wiki/Zalman_King
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Loner (TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Loner_(TV_series)
 - title: "Wikidata: Zalman King"
@@ -25,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/directors

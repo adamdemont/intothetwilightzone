@@ -3,22 +3,47 @@ born: '1930-12-17'
 born_place: "Sovetsk, Russia"
 roles:
 - actor
-bio: >-
-  Armin Mueller-Stahl starred in In the Presence of Mine Enemies (1997), Showtime's remake of Rod Serling's 1960
-  Playhouse 90 drama set in the Warsaw Ghetto, as the rabbi at its center. The German actor was nominated for an
-  Academy Award for Shine and starred in Avalon, Night on Earth and Eastern Promises.
 relevance: related
 ids:
   wikidata: Q164117
   imdb: nm0000090
+bio: >-
+  Armin Mueller-Stahl starred in In the Presence of Mine Enemies (1997), Showtime's new version of the play
+  Rod Serling wrote for Playhouse 90 in 1960. He is the rabbi at the center of the story, in the Warsaw
+  Ghetto. Born in Tilsit, East Prussia, now Sovetsk in Russia, he was a concert violinist as a teenager, and
+  enrolled at an East Berlin acting school in 1952. He was in Lola (1981) and Veronika Voss (1982), and
+  reached American audiences in Music Box (1989) and as Sam Krichinsky in Avalon (1990). He was nominated
+  for an Academy Award for Shine (1996), and won the best actor prize at the Berlin film festival for Utz.
+  The festival gave him an honorary Golden Bear in 2011.
+timeline:
+- date: "1930-12-17"
+  text: "Born in Tilsit, East Prussia, now Sovetsk, Russia"
+- date: "1952"
+  text: "Enters acting school in East Berlin"
+- date: "1981"
+  text: "Lola"
+- date: "1989"
+  text: "Music Box"
+- date: "1990"
+  text: "Avalon"
+- date: "1992"
+  text: "Best actor at the Berlin film festival, for Utz"
+- date: "1996"
+  text: "Shine"
+- date: "1997"
+  text: "In the Presence of Mine Enemies, from Rod Serling's script"
+- date: "2011"
+  text: "Honorary Golden Bear, Berlin"
 sources:
 - title: Armin Mueller-Stahl - Wikipedia
   url: https://en.wikipedia.org/wiki/Armin_Mueller-Stahl
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Armin Mueller-Stahl"
   url: https://www.wikidata.org/wiki/Q164117
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

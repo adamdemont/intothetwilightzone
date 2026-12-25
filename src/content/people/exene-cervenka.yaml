@@ -4,22 +4,47 @@ born_place: "Chicago, Illinois"
 roles:
 - actor
 - musician
-bio: >-
-  Exene Cervenka, singer of the Los Angeles punk band X, appeared in "Nightcrawlers" (1985), William Friedkin's
-  1985-revival episode about a Vietnam veteran whose nightmares take physical form in a roadside diner.
 relevance: core
 ids:
   wikidata: Q456922
   imdb: nm0148923
+bio: >-
+  Exene Cervenka was the waitress in "Nightcrawlers" (1985), William Friedkin's episode about a Vietnam
+  veteran whose nightmares become real in a roadside diner. By then she was famous as a singer. Born in
+  Chicago, she met the musician John Doe at a poetry workshop at Beyond Baroque, a literary center in Los
+  Angeles. He and Billy Zoom had founded the band X in 1977, and she joined as its second lead singer. She
+  and Doe wrote most of the songs. Their first albums, Los Angeles (1980), Wild Gift (1981) and Under the
+  Big Black Sun (1982), came out in three years. She has had other bands, among them Auntie Christ and the
+  Original Sinners, has published books of poetry with Lydia Lunch, and has shown her collages in museums.
+  Smoke & Fiction, another album by X, came out in 2024.
+timeline:
+- date: "1956-02-01"
+  text: "Born in Chicago, Illinois"
+- date: "1977"
+  text: "The band X is founded"
+- date: "1980"
+  text: "Los Angeles, the first X album"
+- date: "1981"
+  text: "Wild Gift"
+- date: "1982"
+  text: "Adulterers Anonymous, a book with Lydia Lunch"
+- date: "1985-10-18"
+  text: "The Twilight Zone, \"Nightcrawlers,\" as the waitress"
+- date: "2005"
+  text: "Exhibition at the Santa Monica Museum of Art"
+- date: "2024"
+  text: "Smoke & Fiction, with X"
 sources:
 - title: Exene Cervenka - Wikipedia
   url: https://en.wikipedia.org/wiki/Exene_Cervenka
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Exene Cervenka"
   url: https://www.wikidata.org/wiki/Q456922
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

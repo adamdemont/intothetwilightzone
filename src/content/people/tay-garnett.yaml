@@ -5,22 +5,48 @@ born_place: "Los Angeles, California"
 died_place: "California, United States"
 roles:
 - director
-bio: >-
-  Tay Garnett directed "Hunt the Man Down" (1965), an episode of Rod Serling's western The Loner. A studio-era
-  director, he made One Way Passage, China Seas, The Postman Always Rings Twice (1946) and Bataan, and in his later
-  years worked widely in television westerns.
 relevance: related
 ids:
   wikidata: Q1348110
   imdb: nm0307819
+bio: >-
+  Tay Garnett directed "Hunt the Man Down" (1965), an episode of Rod Serling's western The Loner with
+  Burgess Meredith as its guest star. He had been making films for nearly forty years. Born in Los Angeles,
+  he studied commercial art, ran an advertising agency, and trained Navy pilots in the First World War. He
+  then wrote gags for the comedy producers Mack Sennett and Hal Roach. The first feature he directed was
+  Celebrity (1928). His best-known films are One Way Passage (1932), China Seas (1935), the war film Bataan
+  (1943), and The Postman Always Rings Twice (1946). From the late 1950s he worked mostly in television, on
+  Wagon Train, Gunsmoke and The Untouchables. He called his memoir Light Your Torches and Pull Up Your
+  Tights.
+timeline:
+- date: "1894-06-13"
+  text: "Born in Los Angeles, California"
+- date: "1928"
+  text: "Celebrity, his first feature"
+- date: "1932"
+  text: "One Way Passage"
+- date: "1935"
+  text: "China Seas"
+- date: "1943"
+  text: "Bataan"
+- date: "1946"
+  text: "The Postman Always Rings Twice"
+- date: "1965-12-11"
+  text: "The Loner, \"Hunt the Man Down\""
+- date: "1973"
+  text: "Light Your Torches and Pull Up Your Tights"
+- date: "1977-10-03"
+  text: "Dies in Sawtelle, California"
 sources:
 - title: Tay Garnett - Wikipedia
   url: https://en.wikipedia.org/wiki/Tay_Garnett
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Tay Garnett"
   url: https://www.wikidata.org/wiki/Q1348110
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

@@ -3,22 +3,46 @@ born: '1965-07-24'
 born_place: "New York City, New York"
 roles:
 - director
-bio: >-
-  Doug Liman directed Edge of Tomorrow (2014), with Tom Cruise as an officer caught in a time loop who relives the
-  same day of an alien invasion each time he dies, a premise in the line of Twilight Zone time-loop stories. He
-  broke through with Swingers and Go, then directed The Bourne Identity and Mr. & Mrs. Smith.
 relevance: tangential
 ids:
   wikidata: Q349339
   imdb: nm0510731
+bio: >-
+  Doug Liman has directed two films with a line to The Twilight Zone. In The Bourne Identity (2002) the
+  hero, who has lost his memory, says he feels as if he is in a Twilight Zone story. In Edge of Tomorrow
+  (2014) an officer played by Tom Cruise is killed in an alien invasion and wakes to live the same day
+  again, and again, each time he dies. This site pairs it with "Shadow Play," about a man caught in a dream
+  that starts over. Born in New York City, Liman went to Brown University and then to the University of
+  Southern California. He made his name with Swingers (1996), which won him an MTV award as best new
+  filmmaker, and Go (1999), which he also photographed. Mr. & Mrs. Smith (2005), Jumper (2008), American
+  Made (2017) and Road House (2024) are his too.
+timeline:
+- date: "1965-07-24"
+  text: "Born in New York City"
+- date: "1996"
+  text: "Swingers"
+- date: "1999"
+  text: "Go"
+- date: "2002"
+  text: "The Bourne Identity"
+- date: "2005"
+  text: "Mr. & Mrs. Smith"
+- date: "2014"
+  text: "Edge of Tomorrow"
+- date: "2017"
+  text: "American Made"
+- date: "2024"
+  text: "Road House"
 sources:
 - title: Doug Liman - Wikipedia
   url: https://en.wikipedia.org/wiki/Doug_Liman
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Doug Liman"
   url: https://www.wikidata.org/wiki/Q349339
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

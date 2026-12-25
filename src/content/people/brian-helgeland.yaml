@@ -4,17 +4,40 @@ born_place: "Providence, Rhode Island"
 roles:
 - director
 - writer
-bio: >-
-  Brian Helgeland directed Payback (1999), whose booby-trapped-telephone climax has been traced by critics to the
-  original series' Martin Landau spy episode "The Jeopardy Room." He won the Academy Award for co-writing L.A.
-  Confidential and also wrote Mystic River and directed A Knight's Tale and 42.
 relevance: tangential
 ids:
   wikidata: Q912327
   imdb: nm0001338
+bio: >-
+  Brian Helgeland wrote and directed Payback (1999), a crime thriller whose ending turns on a telephone
+  wired to a bomb. A writer for Gizmodo has argued that it comes straight from the original series episode
+  "The Jeopardy Room." Born in Providence, Rhode Island, he studied English at the University of
+  Massachusetts Dartmouth and film at Loyola Marymount University. His first credits were in horror, with
+  976-EVIL and A Nightmare on Elm Street 4: The Dream Master, both in 1988. He won an Academy Award for the
+  screenplay of L.A. Confidential (1997), and was nominated again for Mystic River (2003). In the same
+  awards season as his Oscar he was given a Golden Raspberry, for The Postman. He also wrote and directed A
+  Knight's Tale (2001) and 42 (2013).
+timeline:
+- date: "1961-01-17"
+  text: "Born in Providence, Rhode Island"
+- date: "1988"
+  text: "976-EVIL, his first film as a writer"
+- date: "1997"
+  text: "L.A. Confidential"
+- date: "1998"
+  text: "Academy Award for best adapted screenplay"
+- date: "1999"
+  text: "Payback"
+- date: "2001"
+  text: "A Knight's Tale"
+- date: "2003"
+  text: "Mystic River"
+- date: "2013"
+  text: "42"
 sources:
 - title: Brian Helgeland - Wikipedia
   url: https://en.wikipedia.org/wiki/Brian_Helgeland
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Payback (1999 film) - Wikipedia
   url: https://en.wikipedia.org/wiki/Payback_(1999_film)
 - title: "Wikidata: Brian Helgeland"
@@ -22,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/writers

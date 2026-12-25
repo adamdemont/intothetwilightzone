@@ -7,21 +7,44 @@ tz_credits:
   role: editor
 born: '1947-07-15'
 born_place: "New York City, New York"
-bio: >-
-  Horror author T. E. D. Klein was the founding editor of Rod Serling's The Twilight Zone Magazine, guiding
-  the digest of new fiction, episode guides and interviews from its launch in 1981 until 1985. During
-  those years he also published his acclaimed novel The Ceremonies and the novella collection Dark Gods,
-  and he later co-wrote Dario Argento's Trauma.
 links:
   wikipedia: https://en.wikipedia.org/wiki/T._E._D._Klein
 ids:
   wikidata: Q7668220
   imdb: nm0458992
+bio: >-
+  T. E. D. Klein was the first editor of Rod Serling's The Twilight Zone Magazine, from its start in 1981
+  until 1985. He filled it with new fiction, interviews, Serling's scripts and guides to the episodes, and
+  signed off in the August 1985 issue with an editorial called "Bye!" He also wrote the introduction to a
+  1986 volume of Serling's own Twilight Zone stories. Born in New York City, he wrote a thesis on H. P.
+  Lovecraft at Brown University and studied film history at Columbia. He is a writer of horror himself. His
+  one novel is The Ceremonies (1984). Dark Gods (1985) is a collection, and one of its stories, "Nadelman's
+  God," won a World Fantasy Award. He wrote the film Trauma (1993) with its director, Dario Argento, and was
+  named a grand master by the World Horror Convention in 2012.
+timeline:
+- date: "1947-07-15"
+  text: "Born in New York City"
+- date: "1972"
+  text: "\"The Events at Poroth Farm\""
+- date: "1981"
+  text: "First editor of The Twilight Zone Magazine, until 1985"
+- date: "1984"
+  text: "The Ceremonies"
+- date: "1985"
+  text: "Dark Gods"
+- date: "1986"
+  text: "World Fantasy Award for \"Nadelman's God\""
+- date: "1993"
+  text: "Trauma, as co-writer"
+- date: "2012"
+  text: "Grand master of the World Horror Convention"
 sources:
 - title: T. E. D. Klein - Wikipedia
   url: https://en.wikipedia.org/wiki/T._E._D._Klein
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: T. E. D. Klein"
   url: https://www.wikidata.org/wiki/Q7668220
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

@@ -4,24 +4,46 @@ roles:
 - writer
 born: '1947-10-16'
 born_place: "Milwaukee, Wisconsin"
-bio: >-
-  David Zucker directed The Naked Gun 2½: The Smell of Fear (1991), which includes a gag spoofing the famous "To
-  Serve Man" cookbook reveal. With his brother Jerry Zucker and Jim Abrahams he created Kentucky Fried Movie, Airplane!
-  and the Police Squad! series behind the Naked Gun films, a style of deadpan parody that often borrowed from classic
-  television.
 relevance: tangential
 ids:
   wikidata: Q452794
   imdb: nm0001878
+bio: >-
+  David Zucker directed The Naked Gun 2½: The Smell of Fear (1991), one of whose jokes is a spoof of "To
+  Serve Man," the episode with the most famous cookbook on television. Born in Milwaukee, Wisconsin, he
+  studied at the University of Wisconsin-Madison. With his brother Jerry Zucker and Jim Abrahams he was one
+  of the comedy troupe Kentucky Fried Theater, which was on The Tonight Show in 1972. The three made their
+  first film from it, The Kentucky Fried Movie, in 1977. Then came Airplane! (1980), which is now in the
+  National Film Registry, the television series Police Squad!, and Top Secret! (1984). He directed The Naked
+  Gun (1988) and its first sequel, BASEketball (1998) and Scary Movie 3 (2003).
+timeline:
+- date: "1947-10-16"
+  text: "Born in Milwaukee, Wisconsin"
+- date: "1972"
+  text: "On The Tonight Show with Kentucky Fried Theater"
+- date: "1977"
+  text: "The Kentucky Fried Movie"
+- date: "1980"
+  text: "Airplane!"
+- date: "1984"
+  text: "Top Secret!"
+- date: "1988"
+  text: "The Naked Gun"
+- date: "1991"
+  text: "The Naked Gun 2½, with a joke on \"To Serve Man\""
+- date: "2003"
+  text: "Scary Movie 3"
 sources:
 - title: David Zucker - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Zucker
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: David Zucker"
   url: https://www.wikidata.org/wiki/Q452794
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - homage
 categories:

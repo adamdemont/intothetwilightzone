@@ -5,22 +5,45 @@ born_place: "Boston, Massachusetts"
 died_place: "Santa Monica, California"
 roles:
 - actor
-bio: >-
-  Sonny Tufts guest-starred on Rod Serling's western The Loner in "The Ordeal of Bud Windom" (1965), one of his
-  last roles. A Paramount leading man of the 1940s (So Proudly We Hail!), his career faded amid personal scandals,
-  and his name became a running gag for 1950s comedians.
 relevance: related
 ids:
   wikidata: Q3490670
   imdb: nm0876211
+bio: >-
+  Sonny Tufts was the guest star of "The Ordeal of Bud Windom" (1965), an episode of Rod Serling's western
+  The Loner shown on Christmas Day. Young Jeff Bridges was in it with his father, Lloyd, the star of the
+  series. Born Bowen Charlton Tufts III in Boston, he graduated from Yale in 1935. He trained for the opera
+  and auditioned for the Metropolitan, but sang on Broadway and in hotels and nightclubs instead. Paramount
+  made him a star with So Proudly We Hail! (1943), and he was in Here Come the Waves (1944) and Easy Come,
+  Easy Go (1947). Drinking and trouble off the screen hurt his career in the 1950s. His later films include
+  Cat-Women of the Moon (1953), now a cult favorite, and The Seven Year Itch (1955).
+timeline:
+- date: "1911-07-16"
+  text: "Born in Boston, Massachusetts"
+- date: "1935"
+  text: "Graduates from Yale"
+- date: "1943"
+  text: "So Proudly We Hail!"
+- date: "1944"
+  text: "Here Come the Waves"
+- date: "1953"
+  text: "Cat-Women of the Moon"
+- date: "1955"
+  text: "The Seven Year Itch"
+- date: "1965-12-25"
+  text: "The Loner, \"The Ordeal of Bud Windom\""
+- date: "1970-06-04"
+  text: "Dies in Santa Monica, California"
 sources:
 - title: Sonny Tufts - Wikipedia
   url: https://en.wikipedia.org/wiki/Sonny_Tufts
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Sonny Tufts"
   url: https://www.wikidata.org/wiki/Q3490670
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -2,23 +2,41 @@ name: Joe Alves
 roles:
 - art director
 - production designer
+born: "1936-05-21"
 tz_credits:
 - series: Night Gallery
   work: Night Gallery
   role: art director
   ref: films/night-gallery
-born: '1936'
 born_place: "San Leandro, California"
-bio: >-
-  Joe Alves was one of the art directors on Night Gallery at Universal. He went on to design Jaws, building the
-  mechanical shark with the effects crew, and Close Encounters of the Third Kind, which earned him an Academy Award
-  nomination. He directed Jaws 3-D.
 ids:
   wikidata: Q1691324
   imdb: nm0023469
+bio: >-
+  Joe Alves was an art director on Night Gallery, for 42 episodes from 1970 to 1973. Born in San Leandro,
+  California, he was working in films by 1969, as an assistant art director on Change of Habit. He was art
+  director of The Sugarland Express (1974), and then designed Jaws (1975), mechanical shark included, and
+  Close Encounters of the Third Kind (1977), which won him a BAFTA award and an Academy Award nomination. He
+  went on to design Escape from New York (1981). In 1983 he directed his only film, Jaws 3-D.
+timeline:
+- date: "1936-05-21"
+  text: "Born in San Leandro, California"
+- date: "1970"
+  text: "Night Gallery, as an art director, until 1973"
+- date: "1974"
+  text: "The Sugarland Express"
+- date: "1975"
+  text: "Jaws"
+- date: "1977"
+  text: "Close Encounters of the Third Kind"
+- date: "1981"
+  text: "Escape from New York"
+- date: "1983"
+  text: "Jaws 3-D, as director"
 sources:
 - title: 'Wikipedia: Joe Alves'
   url: https://en.wikipedia.org/wiki/Joe_Alves
+  note: "Career, dates and places. Read 2026-12-25."
 - title: 'Sci-Fi-Movies: Night Gallery (1970-73) series credits'
   url: https://www.scifi-movies.com/en/credits/0002782/night-gallery-1969/
 - title: "Wikidata: Joe Alves"
@@ -27,7 +45,8 @@ sources:
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
 relevance: related
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 - people/producers

@@ -4,17 +4,35 @@ born_place: "Manhasset, New York"
 roles:
 - actor
 - voice actor
-bio: >-
-  David Eigenberg voiced roles in The Twilight Zone Radio Dramas versions of "The Prime Mover" and "A Penny for
-  Your Thoughts." He is best known as Steve Brady, Miranda's bartender husband on Sex and the City, and as firefighter
-  Christopher Herrmann on Chicago Fire.
 relevance: core
 ids:
   wikidata: Q1174314
   imdb: nm0251678
+bio: >-
+  David Eigenberg starred in two of The Twilight Zone Radio Dramas. In "The Prime Mover" he is Ace Larsen,
+  the cafe owner who takes a friend who can move things with his mind to the gambling tables. In "A Penny
+  for Your Thoughts" he is Hector Poole, the bank clerk who can suddenly hear what people think. Born in
+  Manhasset, New York, he was in the Marine Corps Reserve from 1982 to 1986, after high school. In 1999 he
+  became Steve Brady, the bartender of Sex and the City. He stayed for 41 episodes, and came back to the
+  part in the 2008 film and in And Just Like That.... Since 2012 he has been the firefighter Christopher
+  Herrmann in Chicago Fire.
+timeline:
+- date: "1964-05-17"
+  text: "Born in Manhasset, New York"
+- date: "1982"
+  text: "Joins the Marine Corps Reserve"
+- date: "1999"
+  text: "Sex and the City, as Steve Brady"
+- date: "2002"
+  text: "The Mothman Prophecies"
+- date: "2008"
+  text: "Sex and the City, the film"
+- date: "2012"
+  text: "Chicago Fire, as Christopher Herrmann"
 sources:
 - title: David Eigenberg - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Eigenberg
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: David Eigenberg"
@@ -22,7 +40,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

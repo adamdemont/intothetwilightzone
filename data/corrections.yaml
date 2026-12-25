@@ -8,6 +8,14 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/zalman-king
+  kind: fact
+  was: "Zalman King was born on May 23, 1942."
+  now: "He was born on May 23, 1941, and was 70 when he died in 2012."
+  source:
+    title: "Zalman King - Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Zalman_King"
+- date: "2026-12-25"
   record: people/pat-obrien
   kind: fact
   was: "Pat O'Brien, the voice of the doll in \"Mr. Motivation,\" was born on March 30, 1948."
