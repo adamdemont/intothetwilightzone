@@ -1,0 +1,7 @@
+---
+// "Our review: Essential" on the page of a work we have reviewed.
+import { reviewOf, VERDICTS } from '../lib/reviews';
+interface Props { of: string }
+const post = await reviewOf(Astro.props.of);
+---
+{post && <p><a href={`/blog/${post.id}/`}>Our review: {VERDICTS[post.data.review!.verdict]}</a></p>}

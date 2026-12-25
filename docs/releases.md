@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — A page layout for reviews
+
+- The blog can hold reviews. Each opens with a verdict and the facts, marks where spoilers begin, and ends with every echo, toy and
+  place we have on record for that episode or film. Those lists grow by themselves.
+- An episode or film with a published review links to it.
+
+Known not to work yet:
+- No review is published; the template and the first sample wait for Adam.
+
 ## 2026-12-25 — Room for a blog, and quicker updates
 
 - The site can now have a blog of its own, with a feed for feed readers. It and its link appear with the first published post.

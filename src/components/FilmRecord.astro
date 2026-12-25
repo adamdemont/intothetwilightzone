@@ -4,6 +4,7 @@ import LinkVote from './fan/LinkVote.astro';
 // (a tv-series record), which also lists its episodes, segments and sketches in the episode explorer.
 import TrackButtons from './fan/TrackButtons.astro';
 import { trackFor } from '../lib/fan/contribute';
+import ReviewLink from './ReviewLink.astro';
 import RecordHeader from './RecordHeader.astro';
 import { recordType, recordContext } from '../lib/titles';
 import InCategories from './InCategories.astro';
@@ -85,6 +86,7 @@ const watch = WATCHABLE.has(d.kind) && !(d.tags ?? []).includes('radio-only') &&
   {d.parent_series && <p class="muted">{host ? <a href={host.href}>{d.parent_series}</a> : d.parent_series}</p>}
   {d.aka.length > 0 && <p class="muted">Also known as {d.aka.join(', ')}</p>}
   {d.summary && <p class="lead">{d.summary}</p>}
+  <ReviewLink of={`films/${f.id}`} />
   <dl class="facts">
     {d.kind === 'tv-series' && d.release_date ? <><dt>On the air</dt><dd>{formatDate(d.release_date)}{d.end_date ? ` to ${formatDate(d.end_date)}` : ''}</dd></> : d.release_date && <><dt>{firstLabel}</dt><dd>{formatDate(d.release_date)}</dd></>}
     {d.network && <><dt>Network</dt><dd>{d.network}</dd></>}
