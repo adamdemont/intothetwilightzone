@@ -202,8 +202,10 @@ async function intro(browser) {
   ok('intro: not when coming from another page of the site', !(await playing(q)));
   await c.close();
   const s = await browser.newContext({ reducedMotion: 'reduce' }), r = await s.newPage();
-  await r.goto(`${base}/?intro`, { waitUntil: 'domcontentloaded' });
-  ok('intro: never with reduced motion', !(await playing(r)));
+  await r.goto(`${base}/`, { waitUntil: 'domcontentloaded' });
+  ok('intro: never by itself with reduced motion', !(await playing(r)));
+  await r.goto(`${base}/?intro=1985`, { waitUntil: 'domcontentloaded' });
+  ok('intro: a link that asks for it plays even then', await playing(r) && await gone(8000, r));
   await s.close();
 }
 
