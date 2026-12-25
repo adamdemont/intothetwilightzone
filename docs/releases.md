@@ -7,6 +7,7 @@ known not to work yet.
 
 Visitors can now:
 - Read fuller biographies, with a dated timeline, of 42 more people. Among them are Steve De Jarnatt, who made Miracle Mile; Richard Bellis, who wrote the music for the Tower of Terror film; the actors Rosemary Dunsmore, Wayne Robson, Rekha Sharma, Sarah Carter, Sofia Milos, William Allen Young, Tawny Newsome and Zak Santiago; Ron Soble and Russ Conway of The Loner; Stephnie Weir and Wade Williams of the radio dramas; and directors such as Christina Choe, Toby Haynes, Richard Shepard, Peter Atencio, Tayarisha Poe and Risa Bramon Garcia.
+- Trust the Wikipedia button in a person's fact box. On about 300 pages it led to a show, an episode or a relative; it now appears only when there is an article about that person.
 - See twelve more mistakes put right on the Corrections page: five facts and credits, and seven source links.
 
 With these, every person on the site whose page cites an encyclopedia article about them has a full biography, apart from a few relatives of the makers.
