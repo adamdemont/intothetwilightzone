@@ -2,7 +2,8 @@
 //
 // It starts by itself, once per visit, when someone arrives at the home page from outside the site; the script at the
 // top of Base.astro decides that and covers the page with the class "at-intro" before the first paint. Any click, tap,
-// key or scroll ends it. It never plays with Motion off. /?intro replays it and /?intro=1985 plays that era's.
+// key or scroll ends it. It doesn't play by itself with Motion off. /?intro replays it and /?intro=1985 plays that era's,
+// whatever the Motion setting is, because the visitor asked for it.
 // Every picture here is our own: nothing from the shows' title sequences.
 (() => {
   const root = document.documentElement, LENGTH = 2900, NAME = 'Into the Twilight Zone', TAU = Math.PI * 2;

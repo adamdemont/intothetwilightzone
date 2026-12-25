@@ -18,8 +18,8 @@ Known not to work yet:
 
 - Arriving at the home page plays an opening of under three seconds, different in each of the five themes. It needs no click, makes
   no sound and plays once a visit. Any key, tap, click or scroll ends it.
-- It never plays with Motion off or on a device set to reduce motion.
-- To see one again: /?intro=1959, 1983, 1985, 2002 or 2019.
+- It doesn't play by itself with Motion off or on a device set to reduce motion.
+- To see one again: /?intro=1959, 1983, 1985, 2002 or 2019. These links play even with Motion off.
 
 Known not to work yet:
 - Arriving on any other page plays nothing; only the home page opens this way.

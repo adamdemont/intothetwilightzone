@@ -12,7 +12,8 @@ visited? If so, can we have a unique one for each site theme?"
   dusk, stars that begin to rise, then the night lifting; 1985 splinters gathering into an orb whose rays open the page; 2002 orbits
   swinging into line and a slit of light widening; 2019 a flight toward an eclipse, then the stars opening onto the page.
 - All of it is our own drawing in the theme's colors. Nothing copies the shows' title sequences, logos, music or narration.
-- `/?intro` replays it, and `/?intro=1985` shows one era's without changing the visitor's theme.
+- `/?intro` replays it, and `/?intro=1985` shows one era's without changing the visitor's theme. These links play even with Motion off
+  or reduced motion, because following one is asking for it (Adam followed them with motion off and saw nothing, 2026-12-25).
 
 ## Where
 
