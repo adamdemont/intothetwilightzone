@@ -1,24 +1,43 @@
 name: Mari Morrow
-born: '1974-02-18'
 born_place: "Miami, Florida"
 roles:
 - actor
-bio: >-
-  Mari Morrow appeared in "Shades of Guilt," an episode of the 2002 UPN Twilight Zone about a white man who wakes
-  up Black and discovers the racism he once dismissed. Her film work includes Def Jam's How to Be a Player, Dead
-  Man on Campus and Children of the Corn III, and she has made many television guest appearances.
+born: "1968-07-21"
 relevance: core
 ids:
   wikidata: Q1719161
   imdb: nm0005248
+bio: >-
+  Mari Morrow was Clare Woodrell, the widow of a murdered professor, in "Shades of Guilt" (2002). It is she
+  who asks a white man whether he would have stopped to help if her husband had been white. Born in Miami,
+  Florida, she began on the stage as a child, in shows that raised money to send poor students to college.
+  She was first on television in 1992, in Baywatch. She was Oneisha in Family Matters, Rachel Gannon in the
+  daytime serial One Life to Live (1995 to 1996), and Desiree in The Parkers. She was a guest in The Fresh
+  Prince of Bel-Air, Living Single and Soul Food. Her films include How to Be a Player (1997), Uninvited
+  Guest and Traci Townsend.
+timeline:
+- date: "1968-07-21"
+  text: "Born in Miami, Florida"
+- date: "1992"
+  text: "Baywatch, her first television part"
+- date: "1995"
+  text: "One Life to Live, as Rachel Gannon"
+- date: "1997"
+  text: "How to Be a Player"
+- date: "1999"
+  text: "The Parkers"
+- date: "2002-09-25"
+  text: "The Twilight Zone, \"Shades of Guilt,\" as Clare Woodrell"
 sources:
 - title: Mari Morrow - Wikipedia
   url: https://en.wikipedia.org/wiki/Mari_Morrow
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Mari Morrow"
   url: https://www.wikidata.org/wiki/Q1719161
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

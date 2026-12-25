@@ -4,23 +4,42 @@ born_place: "Mexico City, Mexico"
 roles:
 - director
 - writer
-bio: >-
-  Isaac Ezban wrote and directed The Similars (Los parecidos, 2015), a black-and-white-styled Mexican film about
-  bus passengers stranded in a storm in 1968 who begin to change, which critics described as a tribute to Rod Serling's
-  series. His earlier feature The Incident (El incidente, 2014) also used a Twilight Zone-like loop structure.
 relevance: tangential
 ids:
   wikidata: Q60609251
   imdb: nm3533685
+bio: >-
+  Isaac Ezban wrote and directed The Similars (2015), in which strangers at a Mexican bus station in 1968
+  begin to change while a storm rages outside. Critics have called it a tribute to Rod Serling's series.
+  Born in Mexico City, he wrote four short novels before he worked in film, and studied there, in London and
+  at the New York Film Academy. His first feature was The Incident (2014), which Guillermo del Toro praised,
+  and which won the prize for best screenplay at the Expresión en Corto festival. The Similars was named
+  best Latin American film at the Sitges festival. Since then he has made Parallel (2018), Mal de Ojo (2021)
+  and Párvulos (2024).
+timeline:
+- date: "1986-04-15"
+  text: "Born in Mexico City, Mexico"
+- date: "2014"
+  text: "The Incident, his first feature"
+- date: "2015"
+  text: "The Similars"
+- date: "2018"
+  text: "Parallel"
+- date: "2021"
+  text: "Mal de Ojo"
+- date: "2024"
+  text: "Párvulos: Children of the Apocalypse"
 sources:
 - title: Isaac Ezban - Wikipedia
   url: https://en.wikipedia.org/wiki/Isaac_Ezban
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Isaac Ezban"
   url: https://www.wikidata.org/wiki/Q60609251
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - homage
 categories:

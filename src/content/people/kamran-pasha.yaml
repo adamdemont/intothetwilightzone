@@ -5,18 +5,35 @@ roles:
 - novelist
 born: '1972'
 born_place: "Karachi, Pakistan"
-bio: >-
-  Kamran Pasha wrote two episodes of the 2002 UPN revival, "Cradle of Darkness," in which a time traveler goes back
-  to kill the infant Adolf Hitler, and "To Protect and Serve." The Pakistani-born, Dartmouth-educated writer later
-  worked on Sleeper Cell, Kings and Bionic Woman and wrote the historical novels Mother of the Believers and Shadow
-  of the Swords.
 relevance: core
 ids:
   wikidata: Q4014504
   imdb: nm1245501
+bio: >-
+  Kamran Pasha had his first job in television on the 2002 series, as a staff writer. He wrote "Cradle of
+  Darkness," in which a woman goes back to 1889 to kill the infant Hitler, and "To Protect and Serve." Born
+  in Karachi, Pakistan, he came to the United States at three. He studied religion at Dartmouth College,
+  took degrees in law and business, and worked as a journalist and briefly as a lawyer before he went to
+  film school at UCLA. He was a writer and producer of Sleeper Cell, which was nominated for a Golden Globe
+  and an Emmy, and has also written for Kings, Nikita and Reign. His novels are Mother of the Believers and
+  Shadow of the Swords, both historical.
+timeline:
+- date: "2000"
+  text: "Takes degrees in law and business"
+- date: "2002-10-02"
+  text: "The Twilight Zone, \"Cradle of Darkness,\" as writer"
+- date: "2002-11-06"
+  text: "The Twilight Zone, \"To Protect and Serve,\" as writer"
+- date: "2003"
+  text: "Graduates in film from UCLA"
+- date: "2005"
+  text: "Sleeper Cell, as writer and co-producer"
+- date: "2007"
+  text: "Bionic Woman, as producer"
 sources:
 - title: Kamran Pasha - Wikipedia
   url: https://en.wikipedia.org/wiki/Kamran_Pasha
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (2002 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(2002_TV_series)_episodes
 - title: "Wikidata: Kamran Pasha"
@@ -24,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/writers
 - people/producers

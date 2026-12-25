@@ -3,26 +3,42 @@ born: '1974'
 roles:
 - writer
 - producer
-bio: >-
-  Aron Eli Coleite was one of the writers Warner Bros. hired, around 2014, during its long attempt to develop a
-  new Twilight Zone feature film, a project that has passed through several directors and writers since 2011 without
-  going into production. A television writer-producer, he worked on Heroes and later co-developed Netflix's Locke
-  & Key.
 relevance: core
 ids:
   wikidata: Q4795532
   imdb: nm1847815
+bio: >-
+  Aron Eli Coleite was hired around 2014 to write the Twilight Zone feature film that Warner Bros. had been
+  trying to make. It passed through several writers and directors, and has not been filmed. He made his name
+  on Heroes, where he stayed for all four seasons, from 2006, and wrote ten episodes. In 2008 and 2009 he
+  also wrote Marvel's comic Ultimate X-Men. He was a writer and producer of The River (2012), and joined the
+  first writers of Star Trek: Discovery in 2016. For Netflix he was one of the creators of Daybreak (2019),
+  of which he was also the showrunner, and helped to develop Locke & Key. He has also developed The
+  Spiderwick Chronicles for television.
+timeline:
+- date: "2006"
+  text: "Heroes, as writer and producer"
+- date: "2008"
+  text: "Ultimate X-Men, as writer"
+- date: "2012"
+  text: "The River"
+- date: "2016"
+  text: "Joins the writers of Star Trek: Discovery"
+- date: "2019"
+  text: "Daybreak, as co-creator"
 sources:
 - title: Twilight Zone movie gets Heroes writer - SciFiNow
   url: https://www.scifinow.co.uk/news/twilight-zone-movie-gets-heroes-writer/
 - title: Aron Eli Coleite - Wikipedia
   url: https://en.wikipedia.org/wiki/Aron_Eli_Coleite
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Aron Eli Coleite"
   url: https://www.wikidata.org/wiki/Q4795532
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - unproduced
 categories:

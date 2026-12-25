@@ -5,21 +5,47 @@ born_place: "Montreal, Canada"
 died_place: "Yonkers, New York"
 roles:
 - actor
-bio: >-
-  Canadian-born actor Joby Baker guest-starred on Rod Serling's western The Loner in "The Oath" (1965). He appeared
-  in Gidget and much 1960s film and television, and later became a painter.
 relevance: related
 ids:
   wikidata: Q4454611
   imdb: nm0048587
+bio: >-
+  Joby Baker was Billy Ford in "The Oath" (1965), an episode of The Loner written by Rod Serling. Born in
+  Montreal, Canada, he was on television with Red Skelton by 1952, and entertained troops while he was in
+  the Army. He was Stinky in Gidget (1959), was in The Wackiest Ship in the Army (1960), and was with Elvis
+  Presley in Girl Happy (1965). In 1967 he had the lead in the comedy series Good Morning World. For Disney
+  he was in Blackbeard's Ghost (1968) and Superdad. He gave up acting in 1984, when he married the
+  songwriter Dory Previn, and became a painter and sculptor. His pictures are in The Dory Previn Songbook
+  (1995).
+timeline:
+- date: "1934-03-26"
+  text: "Born in Montreal, Canada"
+- date: "1952"
+  text: "The Red Skelton Hour"
+- date: "1959"
+  text: "Gidget, as Stinky"
+- date: "1960"
+  text: "The Wackiest Ship in the Army"
+- date: "1965"
+  text: "Girl Happy"
+- date: "1965-12-04"
+  text: "The Loner, \"The Oath,\" as Billy Ford"
+- date: "1967"
+  text: "Good Morning World"
+- date: "1984"
+  text: "Leaves acting for painting"
+- date: "2026-06-22"
+  text: "Dies in Yonkers, New York, aged 92"
 sources:
 - title: Joby Baker - Wikipedia
   url: https://en.wikipedia.org/wiki/Joby_Baker
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Joby Baker"
   url: https://www.wikidata.org/wiki/Q4454611
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

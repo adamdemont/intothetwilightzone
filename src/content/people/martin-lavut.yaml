@@ -3,20 +3,37 @@ roles:
 - director
 - writer
 - actor
+died_place: "Toronto, Canada"
 born: '1934-12-18'
 died: '2016-01-26'
 born_place: "Montreal, Canada"
-bio: >-
-  Martin Lavut was a Montreal-born Canadian filmmaker who directed "The Cold Equations" in the Toronto-made
-  third season of the 1980s revival. He wrote and directed television dramas such as War Brides and Charlie
-  Grant's War, made documentaries including Remembering Arthur, about Arthur Lipsett, and voiced characters in
-  early Nelvana animation such as Rock and Rule.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Martin_Lavut
 relevance: core
 ids:
   wikidata: Q6775972
   imdb: nm0492275
+bio: >-
+  Martin Lavut directed "The Cold Equations" (1989), from Tom Godwin's story of a pilot who has fuel for
+  himself but not for a stowaway. Born in Montreal, Canada, he studied acting in California and New York,
+  and was in the St. Louis company of Compass and The Second City. He acted in the film The Mask (1961), and
+  later was a voice in Heavy Metal (1981), Rock & Rule (1983) and Pippi Longstocking (1997). As a director
+  he made dramas for television, among them War Brides and Charlie Grant's War, and documentaries. Two of
+  the last were portraits of other artists: Remembering Arthur (2006), about the film-maker Arthur Lipsett,
+  and one about the photographer Mike Disfarmer.
+timeline:
+- date: "1934-12-18"
+  text: "Born in Montreal, Canada"
+- date: "1961"
+  text: "The Mask, as an actor"
+- date: "1981"
+  text: "Heavy Metal, as a voice"
+- date: "1989-01-07"
+  text: "The Twilight Zone, \"The Cold Equations,\" as director"
+- date: "2006"
+  text: "Remembering Arthur"
+- date: "2016-01-26"
+  text: "Dies in Toronto, Canada, aged 81"
 sources:
 - title: Martin Lavut - Wikipedia
   url: https://en.wikipedia.org/wiki/Martin_Lavut
@@ -29,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors
 tags:

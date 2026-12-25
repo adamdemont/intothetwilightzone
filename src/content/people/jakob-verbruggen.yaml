@@ -3,23 +3,45 @@ born: '1980'
 born_place: "Merksem, Belgium"
 roles:
 - director
-bio: >-
-  Belgian director Jakob Verbruggen directed "Six Degrees of Freedom" (2019), the 2019 revival episode about a crew
-  launching for Mars as nuclear war breaks out on Earth. He has directed episodes of Black Mirror, The Alienist
-  and House of Cards, and the miniseries London Spy.
 relevance: core
 ids:
   wikidata: Q4584624
   imdb: nm1347708
+bio: >-
+  Jakob Verbruggen directed "Six Degrees of Freedom" (2019), in which a crew sets out for Mars as nuclear
+  war breaks out on Earth. It was his second anthology of this kind, as he had directed "Men Against Fire,"
+  an episode of Black Mirror, three years before. Born in Merksem, Belgium, he studied at the RITCS film and
+  theater school, and won the Joseph Plateau Award in 2002. He went on to British drama, with five episodes
+  of The Fall (2013), and London Spy (2015). He has since directed for House of Cards, the first three
+  episodes of The Alienist, Invasion (2021) and Dark Matter (2024).
+timeline:
+- date: "1980"
+  text: "Born in Merksem, Belgium"
+- date: "2002"
+  text: "Wins the Joseph Plateau Award"
+- date: "2013"
+  text: "The Fall"
+- date: "2015"
+  text: "London Spy"
+- date: "2016"
+  text: "Black Mirror, \"Men Against Fire,\" and House of Cards"
+- date: "2019-05-02"
+  text: "The Twilight Zone, \"Six Degrees of Freedom,\" as director"
+- date: "2021"
+  text: "Invasion"
+- date: "2024"
+  text: "Dark Matter"
 sources:
 - title: Jakob Verbruggen - Wikipedia
   url: https://en.wikipedia.org/wiki/Jakob_Verbruggen
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Jakob Verbruggen"
   url: https://www.wikidata.org/wiki/Q4584624
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

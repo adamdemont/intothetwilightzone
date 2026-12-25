@@ -5,22 +5,48 @@ born_place: "Dallas, Texas"
 died_place: "Los Angeles, California"
 roles:
 - actor
-bio: >-
-  Larry Poindexter appeared in "Cold Reading" (1986), the 1985-revival segment about a 1940s radio drama whose sound
-  effects come to life. He starred in American Ninja 2 and had many television roles.
 relevance: core
 ids:
   wikidata: Q1806102
   imdb: nm0223315
+bio: >-
+  Larry Poindexter was Milo Trent, one of the cast of a radio serial whose script comes true, in "Cold
+  Reading" (1986). Born in Dallas, Texas, he began in summer musicals there and in St. Louis, and was first
+  on television in 1982. He was in Invaders from Mars (1986), and in JAG he was the lawyer Dalton Lowne. He
+  is best known as Captain Fuller, the officer who is at odds with Samuel L. Jackson's character, in
+  S.W.A.T. (2003). He was also Father Louis in Days of Our Lives and Asher Thomas in General Hospital. In
+  the 1990s he was the singer of a country band, The High Lonesome, and he was one of the producers of The
+  Cher Show on Broadway. He died in November 2026, after he was hit by a car.
+timeline:
+- date: "1959-12-16"
+  text: "Born in Dallas, Texas"
+- date: "1982"
+  text: "A New Day in Eden, his first screen part"
+- date: "1986"
+  text: "Invaders from Mars"
+- date: "1986-02-14"
+  text: "The Twilight Zone, \"Cold Reading,\" as Milo Trent"
+- date: "1995"
+  text: "Feel Free to Do So, an album with The High Lonesome"
+- date: "1997"
+  text: "JAG, as Dalton Lowne"
+- date: "2003"
+  text: "S.W.A.T., as Captain Fuller"
+- date: "2018"
+  text: "The Cher Show, as a producer"
+- date: "2026-11-18"
+  text: "Dies in Los Angeles, California, aged 66"
 sources:
 - title: Larry Poindexter - Wikipedia
   url: https://en.wikipedia.org/wiki/Larry_Poindexter
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Larry Poindexter"
   url: https://www.wikidata.org/wiki/Q1806102
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, died, born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

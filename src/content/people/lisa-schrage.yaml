@@ -1,24 +1,42 @@
 name: Lisa Schrage
 born: '1963-03-02'
-born_place: "Vancouver, Canada"
 roles:
 - actor
-bio: >-
-  Lisa Schrage appeared in "The Trunk," an episode from the Toronto-produced final season of the first Twilight
-  Zone revival. The Canadian actress is best known to horror audiences as Mary Lou Maloney, the vengeful prom queen
-  of Hello Mary Lou: Prom Night II (1987).
+born_place: "Toronto, Canada"
 relevance: core
 ids:
   wikidata: Q139971161
   imdb: nm0775076
+bio: >-
+  Lisa Schrage was Candy in "The Trunk" (1988), about the awkward owner of a small motel and a trunk that
+  grants his wishes. Born in Toronto, Canada, she studied acting there and appeared in commercials, and was
+  in her first film, The Amateur, in 1981. She is best known as Mary Lou Maloney, a villainous ghost, in
+  Hello Mary Lou: Prom Night II (1987), which has found a loyal following. She was also in Food of the Gods
+  II (1989) and in China White (1989), made in Hong Kong by Ronny Yu. On television she was in Night Heat,
+  Alfred Hitchcock Presents and The Sentinel. She has since left acting, and works as a movement therapist.
+timeline:
+- date: "1963-03-02"
+  text: "Born in Toronto, Canada"
+- date: "1981"
+  text: "The Amateur"
+- date: "1987"
+  text: "Hello Mary Lou: Prom Night II, as Mary Lou Maloney"
+- date: "1988-12-24"
+  text: "The Twilight Zone, \"The Trunk,\" as Candy"
+- date: "1989"
+  text: "China White"
+- date: "1998"
+  text: "The Sentinel"
 sources:
 - title: Lisa Schrage - Wikipedia
   url: https://en.wikipedia.org/wiki/Lisa_Schrage
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Lisa Schrage"
   url: https://www.wikidata.org/wiki/Q139971161
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -3,17 +3,37 @@ born: '1983-02-10'
 born_place: "Makurdi, Nigeria"
 roles:
 - director
-bio: >-
-  Julius Onah directed The Cloverfield Paradox (2018), an entry in the loosely linked Cloverfield franchise that
-  producer J.J. Abrams has described as conceived in the spirit of The Twilight Zone. He also directed Luce and
-  Captain America: Brave New World.
 relevance: tangential
 ids:
   wikidata: Q6309998
   imdb: nm1564809
+bio: >-
+  Julius Onah directed The Cloverfield Paradox (2018), one of a loose series of films that its producer, J.
+  J. Abrams, has said was conceived in the spirit of The Twilight Zone. Born in Makurdi, Nigeria, he studied
+  theater at Wesleyan University and took a master's degree in film at New York University. His short films
+  won prizes, among them one at the Camerimage festival, and in 2010 the magazine Filmmaker named him one of
+  its new faces of independent film. His first feature was The Girl Is in Trouble (2015). After the
+  Cloverfield film he made Luce (2019), and he directed Captain America: Brave New World (2025). He was also
+  a writer of Bad Genius (2024).
+timeline:
+- date: "1983-02-10"
+  text: "Born in Makurdi, Nigeria"
+- date: "2010"
+  text: "Named one of the new faces of independent film"
+- date: "2015"
+  text: "The Girl Is in Trouble, his first feature"
+- date: "2018"
+  text: "The Cloverfield Paradox"
+- date: "2019"
+  text: "Luce"
+- date: "2024"
+  text: "Bad Genius, as co-writer"
+- date: "2025"
+  text: "Captain America: Brave New World"
 sources:
 - title: Julius Onah - Wikipedia
   url: https://en.wikipedia.org/wiki/Julius_Onah
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Cloverfield Paradox - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Cloverfield_Paradox
 - title: "Wikidata: Julius Onah"
@@ -21,6 +41,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

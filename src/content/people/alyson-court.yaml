@@ -1,26 +1,49 @@
 name: Alyson Court
-born: '1973'
 born_place: "Toronto, Canada"
 roles:
 - actor
 - voice actor
-bio: >-
-  Alyson Court appeared in "The Mind of Simon Foster" (1989), one of the final episodes of the 1985 revival. The
-  Canadian performer is known as Loonette the Clown on The Big Comfy Couch, as the voice of Jubilee on X-Men: The
-  Animated Series and as Claire Redfield in the Resident Evil games.
+born: "1973-11-09"
 relevance: core
 ids:
   wikidata: Q2840683
   imdb: nm0183750
+bio: >-
+  Alyson Court was Beverly in "The Mind of Simon Foster" (1989), about a man so poor that he sells his
+  memories. Born in Toronto, Canada, she was a child actress, and was first seen on the children's program
+  Mr. Dressup. Her first film was the Sesame Street story Follow That Bird (1985). Canadian children knew
+  her best as Loonette the Clown, the star of The Big Comfy Couch from 1993. Others know her voice. She was
+  Lydia in the cartoon of Beetlejuice, Jubilee in X-Men: The Animated Series, and the first Claire Redfield
+  in the Resident Evil games, from 1998 to 2012. She came back to the X-Men in X-Men '97 (2024), in another
+  part.
+timeline:
+- date: "1973-11-09"
+  text: "Born in Toronto, Canada"
+- date: "1985"
+  text: "Follow That Bird, her first film"
+- date: "1989"
+  text: "Beetlejuice, as the voice of Lydia"
+- date: "1989-02-18"
+  text: "The Twilight Zone, \"The Mind of Simon Foster,\" as Beverly"
+- date: "1992"
+  text: "X-Men: The Animated Series, as the voice of Jubilee"
+- date: "1993"
+  text: "The Big Comfy Couch, as Loonette"
+- date: "1998"
+  text: "Resident Evil 2, as the voice of Claire Redfield"
+- date: "2024"
+  text: "X-Men '97"
 sources:
 - title: Alyson Court - Wikipedia
   url: https://en.wikipedia.org/wiki/Alyson_Court
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Alyson Court"
   url: https://www.wikidata.org/wiki/Q2840683
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:
