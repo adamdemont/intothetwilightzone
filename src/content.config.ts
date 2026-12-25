@@ -665,7 +665,23 @@ const characters = defineCollection({
   }),
 });
 
+// The site's own blog: one Markdown file a post. A draft shows on previews only (src/lib/blog.ts).
+const blog = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    author: z.string(),
+    summary: z.string().max(300),
+    about: z.array(ref).default([]), // the records it is about, linked under the post
+    sources: z.array(source).default([]),
+    draft: z.boolean().default(true),
+  }).strict(),
+});
+
 export const collections = {
+  blog,
   characters,
   organizations,
   essays,

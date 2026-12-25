@@ -38,6 +38,9 @@ work: a changed expectation goes in the charter at once, a finished step in the 
   (`data/fan/watch.yaml`, `WhereToWatch`; decision 0003). **Links** to other sites open in a new tab, links within the
   site in the same tab (applied at build by integrations/external-links.mjs, enforced by `npm run check:site`).
 - New categories may be added but are flagged `new` so Adam can remove them.
+- **Adding pages:** `npm run new -- records.yaml` writes a record, its publish decision and its reason; `npm run new -- blog "Title"`
+  starts a draft post in `src/content/blog/` (`draft: false` publishes it, only on Adam's word). A pull request that changes only
+  records, posts, review data or documents skips the browser checks; they still run on `main`.
 - Records start **pending**; only Adam's decisions in `data/review/decisions.json` publish them
   (docs/REVIEW.md). Renaming a record id orphans its decision: carry the key over.
 

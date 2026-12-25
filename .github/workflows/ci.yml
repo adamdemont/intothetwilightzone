@@ -1,6 +1,8 @@
 name: Checks
 
 # Runs on every pull request and on main. Each step is a pass/fail check from CLAUDE.md.
+# A pull request that changes only records, posts or documents ("words only") skips the browser checks and the second
+# build, because no template, style or script changed. Everything still runs on main once it is merged.
 on:
   pull_request:
   push:
@@ -17,10 +19,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+      - name: Words only?
+        id: scope
+        if: github.event_name == 'pull_request'
+        run: |
+          changed=$(git diff --name-only HEAD^1 HEAD)
+          echo "$changed" | head -50
+          if [ -n "$changed" ] && ! echo "$changed" | grep -qvE '^(src/content/.+\.(yaml|md)|data/(review|corrections)[^ ]*|docs/.+\.md)$'; then echo "words=yes" >> "$GITHUB_OUTPUT"; fi
       - run: npm ci
       - name: Data (records and review ledger)
         run: npm run check:data
@@ -33,16 +43,21 @@ jobs:
       - name: Site (links, duplicate titles, page structure, roles, page weight), public mode
         run: npm run check:site
       - name: Build, preview mode (what the preview site serves)
+        if: steps.scope.outputs.words != 'yes'
         run: npm run build:preview
       - name: Site, preview mode
+        if: steps.scope.outputs.words != 'yes'
         run: npm run check:site
       - name: Install Chromium for accessibility checks
+        if: steps.scope.outputs.words != 'yes'
         run: npm i --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
       - name: Accessibility and phone layout (axe, 320 px)
+        if: steps.scope.outputs.words != 'yes'
         run: |
           npx astro preview --port 4321 &
           for i in $(seq 1 30); do curl -sf http://localhost:4321/ > /dev/null && break; sleep 2; done
           npm run check:a11y
           npm run check:play
       - name: Security policy (nothing on the site is blocked, an injected script is)
+        if: steps.scope.outputs.words != 'yes'
         run: npm run check:csp

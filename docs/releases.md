@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — Room for a blog, and quicker updates
+
+- The site can now have a blog of its own, with a feed for feed readers. It and its link appear with the first published post.
+- Moderators can copy every accepted suggestion as one to-do list.
+- Behind the scenes: one command adds a page with its reason and source, and changes to words alone go live sooner.
+
+Known not to work yet:
+- No post is published; the first is a draft for Adam to approve.
+
 ## 2026-12-25 — Safer sign-in
 
 - Signing in with Google or Microsoft now only finishes in the browser that started it.

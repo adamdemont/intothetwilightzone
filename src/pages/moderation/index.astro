@@ -29,6 +29,11 @@ import Base from '../../layouts/Base.astro';
     }
     const who = (x: any) => x.handle ? `<a href='/members/?h=${encodeURIComponent(x.handle)}'>@${esc(x.handle)}</a>` : '<span class="muted">deleted member</span>';
 
+    /** Accepted suggestions as plain text for the project chat. It names who to credit only when they asked for it. */
+    const todoList = (items: any[]) => ['Fan suggestions I accepted. Check each against a source, then add it to the site:', ...items.map((x, i) => [
+      `${i + 1}. ${x.title} (${x.kind})`, x.page_url && `   Page: ${x.page_url}`, `   ${x.body.replace(/\n+/g, '\n   ')}`, x.sources && `   Sources: ${x.sources.replace(/\n+/g, ', ')}`,
+      x.review_note && `   Note: ${x.review_note}`, x.credit && x.handle && `   Credit: @${x.handle}`].filter(Boolean).join('\n'))].join('\n\n');
+
     async function render() {
       tabs();
       location.hash = `q=${tab}`;
@@ -76,7 +81,12 @@ import Base from '../../layouts/Base.astro';
           }
           return '';
         }));
-        list.innerHTML = html.join('');
+        const accepted = tab === 'suggestions' ? r.items.filter((x: any) => x.status === 'accepted') : [];
+        list.innerHTML = (accepted.length ? `<p><button class="btn" id="copy-accepted">Copy the ${accepted.length} accepted as a to-do list</button> <span class="small muted" id="copied" role="status">Paste it into the project chat and each one becomes work.</span></p>` : '') + html.join('');
+        document.getElementById('copy-accepted')?.addEventListener('click', async () => {
+          await navigator.clipboard.writeText(todoList(accepted));
+          $('copied').textContent = 'Copied. Paste it into the project chat.';
+        });
       } catch (e: any) { list.innerHTML = `<p class="form-error">${esc(e.message)}</p>`; }
     }
 
