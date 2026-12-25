@@ -1,21 +1,40 @@
 name: Brooke McCarter
 roles:
 - actor
-born: '1963'
-died: '2015'
-born_place: "Philadelphia, Pennsylvania"
+born: "1963-04-22"
+died: "2015-12-22"
+born_place: "Bryn Mawr, Pennsylvania"
 died_place: "Tampa, Florida"
-bio: >-
-  Brooke McCarter appeared in "Joy Ride" (1987), a second-season segment of the 1985 revival in which teenagers
-  who take a joyride in a stolen car are pulled into a decades-old crime. He is best known as Paul, one of Kiefer
-  Sutherland's vampire gang in The Lost Boys (1987), and later worked as a musician and band manager.
 relevance: core
 ids:
   wikidata: Q4974458
   imdb: nm0565029
+bio: >-
+  Brooke McCarter was Greg, one of four teenagers who take a dead man's car, in "Joy Ride" (1987). Born in
+  Bryn Mawr, Pennsylvania, he was a model with the Ford agency, studied with Stella Adler, and was in the
+  film Thrashin' (1986). In the year of his Twilight Zone episode he was Paul, one of the young vampires, in
+  The Lost Boys, the part he is remembered for. He was a musician too. He wrote the music for the film Fast
+  Getaway (1991), and directed the documentary Leaves of Green (2002). He left Hollywood in 1998 to work in
+  telecommunications, and later came back to films.
+timeline:
+- date: "1963-04-22"
+  text: "Born in Bryn Mawr, Pennsylvania"
+- date: "1986"
+  text: "Thrashin'"
+- date: "1987"
+  text: "The Lost Boys, as Paul"
+- date: "1987-05-21"
+  text: "The Twilight Zone, \"Joy Ride\""
+- date: "1991"
+  text: "Fast Getaway, as composer"
+- date: "2009"
+  text: "The Uh-Oh! Show"
+- date: "2015-12-22"
+  text: "Dies in Tampa, Florida, aged 52"
 sources:
 - title: Brooke McCarter - Wikipedia
   url: https://en.wikipedia.org/wiki/Brooke_McCarter
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Brooke McCarter"
@@ -23,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

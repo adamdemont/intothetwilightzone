@@ -4,17 +4,36 @@ born_place: "Vancouver, Canada"
 roles:
 - actor
 - voice actor
-bio: >-
-  Andrew Francis is a Canadian actor from Vancouver, credited in the 2002 revival episode "Into the Light",
-  where scifi-movies lists him as Brian. He is best known for voice work, including Shining Armor in My Little
-  Pony: Friendship Is Magic and MegaMan.EXE in MegaMan NT Warrior, and played Connor O'Brien on Chesapeake
-  Shores.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Andrew_Francis
 relevance: core
 ids:
   wikidata: Q3183170
   imdb: nm0290075
+bio: >-
+  Andrew Francis was Brian in "Into the Light" (2003), about a teacher who can see in people's faces that
+  they are going to die. Born in Vancouver, Canada, he has been a voice actor since he was nine, and is
+  heard far more often than he is seen. He was the hero of MegaMan NT Warrior, Iceman in X-Men: Evolution,
+  Gil in Johnny Test, Max McGrath in Max Steel, Ty Rux in Dinotrux, and Shining Armor in My Little Pony:
+  Friendship Is Magic. He has also been Cole in Ninjago. On screen he has been in Dark Angel, Smallville and
+  Final Destination 3 (2006), and was Connor O'Brien in Chesapeake Shores.
+timeline:
+- date: "1985-05-27"
+  text: "Born in Vancouver, Canada"
+- date: "2001"
+  text: "MegaMan NT Warrior, and X-Men: Evolution, as the voice of Iceman"
+- date: "2003-02-12"
+  text: "The Twilight Zone, \"Into the Light,\" as Brian"
+- date: "2005"
+  text: "Johnny Test, as the voice of Gil"
+- date: "2006"
+  text: "Final Destination 3"
+- date: "2012"
+  text: "My Little Pony: Friendship Is Magic, as the voice of Shining Armor"
+- date: "2013"
+  text: "Max Steel"
+- date: "2015"
+  text: "Dinotrux"
 sources:
 - title: "Andrew Francis - Wikipedia"
   url: https://en.wikipedia.org/wiki/Andrew_Francis
@@ -26,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

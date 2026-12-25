@@ -3,16 +3,36 @@ roles:
 - actor
 born: '1972-08-07'
 born_place: "Brooklyn, New York"
-bio: >-
-  Greg Serano is an American actor from Brooklyn who played Marco Flores, the friend who takes a dying man for
-  one last ride, in the 2002 revival episode "Last Lap". He is known for Enrique Salvatore in Legally Blonde,
-  Pablo Betart on Wildfire and Agent Juan Julio Medina on Power.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Greg_Serano
 relevance: core
 ids:
   wikidata: Q360671
   imdb: nm0784833
+bio: >-
+  Greg Serano was Marco Flores, who takes his dying friend for one last fast drive, in "Last Lap" (2002).
+  Born in Brooklyn, New York, he was on screen by 1996, in the film The Rich Man's Wife and as a regular in
+  the school drama Dangerous Minds. He was Enrique Salvatore in Legally Blonde (2001). He was Pablo Betart
+  in Wildfire (2005 to 2008). His longest part is the federal agent Juan Julio Medina, whom he has played in
+  Power, from 2014, and in two of the series that grew from it. His films include In the Valley of Elah
+  (2007) and Terminator Salvation (2009).
+timeline:
+- date: "1972-08-07"
+  text: "Born in Brooklyn, New York"
+- date: "1996"
+  text: "Dangerous Minds"
+- date: "2001"
+  text: "Legally Blonde, as Enrique Salvatore"
+- date: "2002-12-11"
+  text: "The Twilight Zone, \"Last Lap,\" as Marco Flores"
+- date: "2005"
+  text: "Wildfire, as Pablo Betart"
+- date: "2007"
+  text: "In the Valley of Elah"
+- date: "2009"
+  text: "Terminator Salvation"
+- date: "2014"
+  text: "Power, as Agent Medina"
 sources:
 - title: "Greg Serano - Wikipedia"
   url: https://en.wikipedia.org/wiki/Greg_Serano
@@ -24,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

@@ -3,16 +3,36 @@ roles:
 - actor
 born: '1957-10-11'
 born_place: "St. Stephen, Canada"
-bio: >-
-  Eric Keenleyside is a Canadian actor from St. Stephen, New Brunswick, who played a bartender in the 1989
-  episode "Love Is Blind" of the 1980s revival. He is known for Moe French on Once Upon a Time, Father Michael
-  on Loudermilk and George Dean on Superman and Lois.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Eric_Keenleyside
 relevance: core
 ids:
   wikidata: Q3731491
   imdb: nm0444776
+bio: >-
+  Eric Keenleyside has been in two versions of The Twilight Zone, thirty years apart. He was the bartender
+  in "Love Is Blind" (1989), and Mayor Matheson, who shares his name with the writer Richard Matheson, in "A
+  Traveler" (2019). Born in St. Stephen, Canada, he grew up in London, Ontario. He took a degree in acting
+  at the University of Windsor in 1980, and served an apprenticeship at the Stratford festival. He was in
+  Prefontaine (1997), Walking Tall (2004) and The Interpreter (2005). On television he was Moe French in
+  Once Upon a Time (2012 to 2016), and Father Michael in Loudermilk (2017 to 2020).
+timeline:
+- date: "1957-10-11"
+  text: "Born in St. Stephen, Canada"
+- date: "1980"
+  text: "Graduates from the University of Windsor"
+- date: "1989-03-25"
+  text: "The Twilight Zone, \"Love Is Blind,\" as the bartender"
+- date: "1997"
+  text: "Prefontaine"
+- date: "2004"
+  text: "Walking Tall"
+- date: "2012"
+  text: "Once Upon a Time, as Moe French"
+- date: "2017"
+  text: "Loudermilk, as Father Michael"
+- date: "2019-04-18"
+  text: "The Twilight Zone, \"A Traveler,\" as Mayor Matheson"
 sources:
 - title: "Eric Keenleyside - Wikipedia"
   url: https://en.wikipedia.org/wiki/Eric_Keenleyside
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

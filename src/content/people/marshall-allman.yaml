@@ -1,20 +1,39 @@
 name: Marshall Allman
-born: '1984'
 born_place: "Austin, Texas"
 roles:
 - actor
 - voice actor
-bio: >-
-  Marshall Allman is a recurring voice in the Twilight Zone Radio Dramas, with roles in adaptations of "Nothing
-  in the Dark," "Nick of Time," "Black Leather Jackets" and "He's Alive." On screen he played L.J. Burrows on Prison
-  Break and Tommy Mickens on True Blood.
+born: "1984-04-05"
 relevance: related
 ids:
   wikidata: Q297348
   imdb: nm1483867
+bio: >-
+  Marshall Allman had parts in four of The Twilight Zone Radio Dramas. He is Harold Beldon in "Nothing in
+  the Dark," Don Carter in "Nick of Time," and Peter Vollmer, the young neo-Nazi leader, in Rod Serling's
+  "He's Alive." The fourth is "Black Leather Jackets." Born in Texas, he left high school in Austin in 2002
+  and chose acting in Los Angeles over art school in New York. He is best known as L. J. Burrows in Prison
+  Break (2005 to 2009), and as Tommy Mickens in True Blood (2010 to 2011). He had the lead in the film Blue
+  Like Jazz (2012), and has since been in Bates Motel, Humans and the film Thunder Road (2018).
+timeline:
+- date: "1984-04-05"
+  text: "Born in Texas"
+- date: "2004"
+  text: "Shallow Ground, his first film"
+- date: "2005"
+  text: "Prison Break, as L. J. Burrows"
+- date: "2010"
+  text: "True Blood, as Tommy Mickens"
+- date: "2012"
+  text: "Blue Like Jazz, as Donald Miller"
+- date: "2016"
+  text: "Humans and Bates Motel"
+- date: "2018"
+  text: "Thunder Road"
 sources:
 - title: Marshall Allman - Wikipedia
   url: https://en.wikipedia.org/wiki/Marshall_Allman
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Marshall Allman"
@@ -22,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

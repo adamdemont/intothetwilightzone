@@ -3,23 +3,43 @@ born: '1951-12-03'
 born_place: "Tampa, Florida"
 roles:
 - actor
-bio: >-
-  Eugene Clark appeared in "The Wall," the Atom Egoyan-directed segment of the 1985 revival's Canadian-produced
-  final season. He worked extensively in Toronto-based film and television, including the science-fiction series
-  TekWar. Horror fans know him best as Big Daddy, the zombie who leads the dead against the city in George A. Romero's
-  Land of the Dead (2005).
 relevance: core
 ids:
   wikidata: Q5407123
   imdb: nm0163925
+bio: >-
+  Eugene Clark was Kincaid, an officer who has gone through a doorway to another world and chosen to stay
+  there, in "The Wall" (1989). Born in Tampa, Florida, he was an athlete first. He played football at UCLA,
+  where he took a degree in psychology, was chosen by the Pittsburgh Steelers in 1975, and played two
+  seasons in Canada for the Toronto Argonauts. Canadian television then became his field. As Detective Colby
+  Burns in Night Heat he won a Gemini Award in 1987, and he was Sid Gomez in TekWar. On the stage he was
+  Mufasa in The Lion King for two years. Horror films gave him his best known part, Big Daddy, the leader of
+  the dead in George A. Romero's Land of the Dead (2005).
+timeline:
+- date: "1951-12-03"
+  text: "Born in Tampa, Florida"
+- date: "1977"
+  text: "Plays for the Toronto Argonauts"
+- date: "1985"
+  text: "Night Heat, as Detective Colby Burns"
+- date: "1987"
+  text: "Wins a Gemini Award"
+- date: "1989-02-25"
+  text: "The Twilight Zone, \"The Wall,\" as Kincaid"
+- date: "1994"
+  text: "TekWar, as Sid Gomez"
+- date: "2005"
+  text: "Land of the Dead, as Big Daddy"
 sources:
 - title: Eugene Clark (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Eugene_Clark_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Eugene Clark (actor)"
   url: https://www.wikidata.org/wiki/Q5407123
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1955 to 1951-12-03: Wikidata and the Wikipedia article (revision 1386752583) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

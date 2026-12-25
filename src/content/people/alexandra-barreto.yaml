@@ -3,16 +3,36 @@ roles:
 - actor
 born: '1975-10-14'
 born_place: "Staten Island, New York"
-bio: >-
-  Alexandra Barreto is a Puerto Rican actress who played Maria Hernandez in the 2002 revival episode "Time
-  Lapse". She is known for Ana Gutierrez on The Fosters and Antonia Pena on Mayans M.C., and earlier for The
-  District and Pepper Dennis.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Alexandra_Barreto
 relevance: core
 ids:
   wikidata: Q4720585
   imdb: nm0056987
+bio: >-
+  Alexandra Barreto was Maria Hernandez in "Time Lapse" (2002), about a hospital orderly whose body is
+  borrowed by a police officer on a mission. She has been on screen since 2000, when she had small parts in
+  Disney's The Kid and the series V.I.P. She was Maria Rodriguez in The District (2003 to 2004) and Blanca
+  Martinez in Pepper Dennis (2006), and was in Justified as Pilar. She was Ana Gutierrez in The Fosters
+  (2013 to 2018), Antonia Pena in Mayans M.C. (2018 to 2021), and Coach Montes in All American (2021 to
+  2024).
+timeline:
+- date: "1975-10-14"
+  text: "Born"
+- date: "2000"
+  text: "The Kid, and V.I.P."
+- date: "2002-10-09"
+  text: "The Twilight Zone, \"Time Lapse,\" as Maria Hernandez"
+- date: "2003"
+  text: "The District, as Maria Rodriguez"
+- date: "2006"
+  text: "Pepper Dennis"
+- date: "2013"
+  text: "The Fosters, as Ana Gutierrez"
+- date: "2018"
+  text: "Mayans M.C., as Antonia Pena"
+- date: "2021"
+  text: "All American, as Coach Montes"
 sources:
 - title: "Alexandra Barreto - Wikipedia"
   url: https://en.wikipedia.org/wiki/Alexandra_Barreto
@@ -24,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

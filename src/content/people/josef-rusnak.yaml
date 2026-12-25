@@ -1,18 +1,41 @@
 name: Josef Rusnak
 born: '1958-11-25'
-born_place: "Germany"
 roles:
 - director
-bio: >-
-  German director Josef Rusnak made The Thirteenth Floor (1999), a simulated-reality thriller produced by Roland
-  Emmerich that critics group among films carrying The Twilight Zone's reality-questioning spirit.
+born_place: "Vakhshstroy, Tajikistan"
 relevance: tangential
 ids:
   wikidata: Q89331
   imdb: nm0750857
+bio: >-
+  Josef Rusnak wrote and directed The Thirteenth Floor (1999), a thriller about a simulated reality. It is a
+  new version of the German film World on a Wire, and critics have placed it among films that ask the
+  questions The Twilight Zone asked. Born in what is now Tajikistan, he grew up in Pforzheim, Germany, and
+  studied at the film school in Munich. His first film, Cold Fever (1984), won him the German film prize for
+  best director. Hilary Swank starred in his Quiet Days in Hollywood (1997). He directed the second unit of
+  Roland Emmerich's Godzilla (1998). His later films include It's Alive (2009), from Larry Cohen's story,
+  and Valerie (2010), with Franka Potente.
+timeline:
+- date: "1958-11-25"
+  text: "Born in Vakhshstroy, in what is now Tajikistan"
+- date: "1984"
+  text: "Cold Fever, his first film"
+- date: "1997"
+  text: "Quiet Days in Hollywood"
+- date: "1998"
+  text: "Godzilla, as second unit director"
+- date: "1999"
+  text: "The Thirteenth Floor"
+- date: "2007"
+  text: "The Contractor"
+- date: "2010"
+  text: "Valerie"
+- date: "2012"
+  text: "Beyond"
 sources:
 - title: Josef Rusnak - Wikipedia
   url: https://en.wikipedia.org/wiki/Josef_Rusnak
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Thirteenth Floor - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Thirteenth_Floor
 - title: "Wikidata: Josef Rusnak"
@@ -20,6 +43,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/directors

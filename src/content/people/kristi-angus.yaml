@@ -3,16 +3,35 @@ roles:
 - actor
 born: '1971-08-21'
 born_place: "Kelowna, Canada"
-bio: >-
-  Kristi Angus is a Canadian actress and model from Kelowna, British Columbia, who played Holly Marshall in the
-  2002 revival's remake "The Monsters Are on Maple Street". Her credits include Earth: Final Conflict, Jason X
-  and Orphan Black. She later left acting to become a midwife.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Kristi_Angus
 relevance: core
 ids:
   wikidata: Q4531808
   imdb: nm0029981
+bio: >-
+  Kristi Angus was Holly Marshall in "The Monsters Are on Maple Street" (2003), the new version of Rod
+  Serling's story of neighbors who turn on each other when the power fails. Born in Kelowna, Canada, she was
+  an actress and a model, and was on television by 1992, in The Commish. She was in three episodes of Earth:
+  Final Conflict, and was Adrienne in the horror film Jason X (2001). She also worked in comedy, on stage
+  with the troupes Face Full of Theatre and the Chesterfields, and in the film White Chicks (2004). She was
+  Mischa Martin in ten episodes of XIII: The Series, and was in Orphan Black. In 2021 she said that she had
+  left acting to become a midwife.
+timeline:
+- date: "1971-08-21"
+  text: "Born in Kelowna, Canada"
+- date: "1992"
+  text: "The Commish"
+- date: "1999"
+  text: "Earth: Final Conflict"
+- date: "2001"
+  text: "Jason X, as Adrienne"
+- date: "2003-02-19"
+  text: "The Twilight Zone, \"The Monsters Are on Maple Street,\" as Holly Marshall"
+- date: "2004"
+  text: "White Chicks"
+- date: "2010"
+  text: "Harriet the Spy: Blog Wars"
 sources:
 - title: "Kristi Angus - Wikipedia"
   url: https://en.wikipedia.org/wiki/Kristi_Angus
@@ -24,7 +43,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

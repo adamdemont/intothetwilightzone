@@ -1,24 +1,37 @@
 name: Anthony Peckham
 roles:
 - writer
-bio: >-
-  Anthony Peckham is one of the screenwriters attached during the long, unfinished effort by Warner Bros. and Leonardo
-  DiCaprio's Appian Way to develop a new Twilight Zone feature film in the 2010s. A South African-born screenwriter,
-  he wrote Invictus (2009), Clint Eastwood's film about Nelson Mandela and the 1995 Rugby World Cup, and co-wrote
-  Guy Ritchie's Sherlock Holmes (2009).
 relevance: core
 ids:
   wikidata: Q770330
   imdb: nm0669756
+bio: >-
+  Anthony Peckham is one of the writers who worked on the Twilight Zone feature film that Warner Bros. and
+  Leonardo DiCaprio's company tried to make for more than a decade. It has not been made. Born in South
+  Africa, he works in the United States, and has been a screenwriter since 1990, when his first script was
+  filmed as The Assassin. He was also a writer of the thriller Don't Say a Word (2001). In 2009 he had two
+  films in the cinemas: Invictus, about Nelson Mandela and the Rugby World Cup, which Clint Eastwood
+  directed, and Sherlock Holmes. He also rewrote the script of The Book of Eli.
+timeline:
+- date: "1990"
+  text: "The Assassin, his first filmed script"
+- date: "2001"
+  text: "Don't Say a Word"
+- date: "2009"
+  text: "Invictus and Sherlock Holmes"
+- date: "2010"
+  text: "The Book of Eli"
 sources:
 - title: Anthony Peckham - Wikipedia
   url: https://en.wikipedia.org/wiki/Anthony_Peckham
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Anthony Peckham"
   url: https://www.wikidata.org/wiki/Q770330
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - unproduced
 categories:

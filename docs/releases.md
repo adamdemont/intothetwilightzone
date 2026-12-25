@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — From Land of the Dead to Treme
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 38 more people. Among them are the actors Jennifer Dale, Lally Cadeau, Eugene Clark, Alyson Court, Eric Keenleyside, Lance E. Nichols, Jefferson White and Kim Hawthorne; Joby Baker of The Loner; Christian Stolte and Marshall Allman of the radio dramas; directors such as Brad Turner, Martin Lavut, Jakob Verbruggen and Kevin Bray; and the writers Ashley Edward Miller, Carter Scholz, Kamran Pasha and David Weil.
+- See seven more mistakes put right on the Corrections page: five facts and two source links.
+
+Known not to work yet:
+- 293 of the 1872 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — From Rookie Blue to the Ghost Army
 
 Visitors can now:

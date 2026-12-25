@@ -3,16 +3,36 @@ born: '1968-04-19'
 born_place: "Jersey City, New Jersey"
 roles:
 - actor
-bio: >-
-  Kim Hawthorne is an American actress from Jersey City, New Jersey, who played Muriel, one of the two angelic
-  evangelists, in the 2002 revival episode "Chosen". She is known for Det. Rose Williams on Da Vinci's Inquest
-  and Kerissa Greenleaf on Greenleaf, after early work on the soaps All My Children and Another World.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Kim_Hawthorne
 relevance: core
 ids:
   wikidata: Q6408708
   imdb: nm0370422
+bio: >-
+  Kim Hawthorne was Muriel, one of a pair of traveling evangelists who are more than they seem, in "Chosen"
+  (2002). Born in Jersey City, New Jersey, she went to a high school for the arts in Newark, took a degree
+  in musical theater in Alabama, and began on the stage in Atlanta. She was in the daytime serials All My
+  Children and Another World, and then in the Broadway musical The Life (1997 to 1998). She was Detective
+  Rose Williams in Da Vinci's Inquest from 2000 to 2005, and was in the comedy Lucky Louie. She is best
+  known as Kerissa Greenleaf in Greenleaf (2016 to 2020).
+timeline:
+- date: "1968-04-19"
+  text: "Born in Jersey City, New Jersey"
+- date: "1992"
+  text: "I'll Fly Away"
+- date: "1995"
+  text: "All My Children, as Belinda Keefer"
+- date: "1997"
+  text: "The Life, on Broadway"
+- date: "2000"
+  text: "Da Vinci's Inquest, as Detective Rose Williams"
+- date: "2002-11-06"
+  text: "The Twilight Zone, \"Chosen,\" as Muriel"
+- date: "2006"
+  text: "Lucky Louie"
+- date: "2016"
+  text: "Greenleaf, as Kerissa Greenleaf"
 sources:
 - title: "Kim Hawthorne - Wikipedia"
   url: https://en.wikipedia.org/wiki/Kim_Hawthorne
@@ -24,7 +44,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

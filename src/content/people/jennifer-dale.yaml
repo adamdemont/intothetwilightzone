@@ -3,23 +3,46 @@ born: '1956-01-16'
 born_place: "Toronto, Canada"
 roles:
 - actor
-bio: >-
-  Jennifer Dale appeared in "Our Selena Is Dying" (1988), a third-season episode of the 1985 revival that J. Michael
-  Straczynski scripted from an unproduced Rod Serling story about a young woman who fades as her bedridden aunt
-  grows stronger. The Canadian actress has had a long career in film and television.
 relevance: core
 ids:
   wikidata: Q3177047
   imdb: nm0197714
+bio: >-
+  Jennifer Dale was Diane in "Our Selena Is Dying" (1988), from a story that Rod Serling left unproduced,
+  about a young woman who fades as her old aunt grows stronger. Born in Toronto, Canada, she has been acting
+  since 1971. She was Jacqueline Kennedy in the miniseries Hoover vs. the Kennedys (1987), and had parts in
+  Night Heat and in the film Whale Music (1994). She was the Director in the series Once a Thief (1996 to
+  1998). As a voice she was Mystique in the X-Men cartoons of the 1990s, and Annette Birkin in the game
+  Resident Evil 2 (1998). She was given the Earle Grey Award in 2003, for her life's work in Canadian
+  entertainment, and was later Victoria Roman in SurrealEstate.
+timeline:
+- date: "1956-01-16"
+  text: "Born in Toronto, Canada"
+- date: "1987"
+  text: "Hoover vs. the Kennedys, as Jacqueline Kennedy"
+- date: "1988-11-12"
+  text: "The Twilight Zone, \"Our Selena Is Dying,\" as Diane"
+- date: "1992"
+  text: "X-Men: The Animated Series, as the voice of Mystique"
+- date: "1994"
+  text: "Whale Music"
+- date: "1996"
+  text: "Once a Thief, as the Director"
+- date: "2003"
+  text: "Receives the Earle Grey Award"
+- date: "2021"
+  text: "SurrealEstate"
 sources:
 - title: Jennifer Dale - Wikipedia
   url: https://en.wikipedia.org/wiki/Jennifer_Dale
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Jennifer Dale"
   url: https://www.wikidata.org/wiki/Q3177047
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Corrects born from 1955 to 1956-01-16: Wikidata and the Wikipedia article (revision 1375553364) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

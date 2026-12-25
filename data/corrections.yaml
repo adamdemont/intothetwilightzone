@@ -8,6 +8,48 @@
 #   source   title and url that settle it
 #   reported_by  optional display name, only when the person asked to be named
 - date: "2026-12-25"
+  record: people/kevin-bray
+  kind: link
+  was: "Kevin Bray's source link led to a list of people with his name."
+  now: "It now leads to the article about him."
+  source: { title: "Kevin Bray (director) - Wikipedia", url: "https://en.wikipedia.org/wiki/Kevin_Bray_(director)" }
+- date: "2026-12-25"
+  record: people/annette-mccarthy
+  kind: fact
+  was: "Annette McCarthy died on January 9, 2023."
+  now: "She died on January 6, 2023."
+  source: { title: "Annette McCarthy - Wikipedia", url: "https://en.wikipedia.org/wiki/Annette_McCarthy" }
+- date: "2026-12-25"
+  record: people/brooke-mccarter
+  kind: fact
+  was: "Brooke McCarter was born in Philadelphia, Pennsylvania."
+  now: "He was born in Bryn Mawr, Pennsylvania."
+  source: { title: "Brooke McCarter - Wikipedia", url: "https://en.wikipedia.org/wiki/Brooke_McCarter" }
+- date: "2026-12-25"
+  record: people/josef-rusnak
+  kind: fact
+  was: "Josef Rusnak was born in Germany."
+  now: "He was born in Vakhshstroy, in what is now Tajikistan, and grew up in Germany."
+  source: { title: "Josef Rusnak - Wikipedia", url: "https://en.wikipedia.org/wiki/Josef_Rusnak" }
+- date: "2026-12-25"
+  record: people/lisa-schrage
+  kind: fact
+  was: "Lisa Schrage was born in Vancouver, Canada."
+  now: "She was born in Toronto, Canada."
+  source: { title: "Lisa Schrage - Wikipedia", url: "https://en.wikipedia.org/wiki/Lisa_Schrage" }
+- date: "2026-12-25"
+  record: people/mari-morrow
+  kind: fact
+  was: "Mari Morrow was born on February 18, 1974."
+  now: "She was born on July 21, 1968."
+  source: { title: "Mari Morrow - Wikipedia", url: "https://en.wikipedia.org/wiki/Mari_Morrow" }
+- date: "2026-12-25"
+  record: people/david-weil
+  kind: link
+  was: "David Weil's source link led to a list of people with his name."
+  now: "It now leads to the article about him."
+  source: { title: "David Weil (filmmaker) - Wikipedia", url: "https://en.wikipedia.org/wiki/David_Weil_(filmmaker)" }
+- date: "2026-12-25"
   record: people/barbara-stock
   kind: fact
   was: "Barbara Stock was born in Los Angeles, California."

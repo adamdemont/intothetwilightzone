@@ -3,17 +3,37 @@ born: '1957-12-05'
 born_place: "Montreal, Canada"
 roles:
 - actor
-bio: >-
-  Julie Khaner appeared in two Toronto-filmed third-season segments of the 1985 revival: "The Hellgramite Method"
-  (1988) and "The Call" (1988). A Canadian actress, she is best known as a regular on the CBC legal drama Street
-  Legal.
 relevance: core
 ids:
   wikidata: Q6308308
   imdb: nm0451364
+bio: >-
+  Julie Khaner was in two episodes shown two weeks apart in 1988. In "The Hellgramite Method" she is
+  Frannie, in the story of a man whose drinking is wrecking his family, and in "The Call" she is only a
+  voice on the telephone, that of Mary Ann, who becomes the friend of a lonely man. Born in Montreal,
+  Canada, she was in David Cronenberg's Videodrome in 1983. She is best known as Alana Newman Robinovitch in
+  85 episodes of Street Legal (1989 to 1994), which brought her a nomination for a Gemini Award. She had
+  another for the film Justice in 1999. She was also in Jake and the Kid, The Newsroom and the science
+  fiction series Mission Genesis (1997).
+timeline:
+- date: "1957-12-05"
+  text: "Born in Montreal, Canada"
+- date: "1983"
+  text: "Videodrome, as Bridey"
+- date: "1988-11-05"
+  text: "The Twilight Zone, \"The Hellgramite Method,\" as Frannie"
+- date: "1988-11-19"
+  text: "The Twilight Zone, \"The Call,\" as the voice of Mary Ann"
+- date: "1989"
+  text: "Street Legal, as Alana Newman Robinovitch"
+- date: "1996"
+  text: "The Newsroom"
+- date: "1997"
+  text: "Mission Genesis"
 sources:
 - title: Julie Khaner - Wikipedia
   url: https://en.wikipedia.org/wiki/Julie_Khaner
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Julie Khaner"
@@ -21,7 +41,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: low
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

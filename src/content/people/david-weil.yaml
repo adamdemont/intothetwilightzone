@@ -2,18 +2,32 @@ name: David Weil
 roles:
 - writer
 - producer
-bio: >-
-  David Weil co-wrote "Ovation" (2020), a second-season episode of Jordan Peele's revival about a struggling singer
-  who becomes famous through a mysterious coin. He created the Amazon series Hunters, starring Al Pacino, and later
-  became showrunner of Citadel and created Solos.
 relevance: core
+bio: >-
+  David Weil wrote the story of "Ovation" (2020), in which a street singer is handed a strange medallion,
+  and with it applause that never stops. It came out in the year that made his name. He grew up in Great
+  Neck, New York, and in 2020 his series Hunters, with Al Pacino, began on Amazon. He wrote nine of its
+  episodes and directed one. He then created Solos (2021), and directed three of them. With Simon Kinberg he
+  created Invasion, which began in 2021, and he is the writer in charge of the spy series Citadel (from
+  2023).
+timeline:
+- date: "2020"
+  text: "Hunters, as creator"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"Ovation,\" story"
+- date: "2021"
+  text: "Solos and Invasion, as creator"
+- date: "2023"
+  text: "Citadel"
 sources:
-- title: David Weil - Wikipedia
-  url: https://en.wikipedia.org/wiki/David_Weil
+- title: "David Weil (filmmaker) - Wikipedia"
+  url: https://en.wikipedia.org/wiki/David_Weil_(filmmaker)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2019 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2019_TV_series)
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

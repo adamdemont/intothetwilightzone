@@ -1,24 +1,46 @@
 name: Lally Cadeau
-born: '1948'
 born_place: "Burlington, Canada"
 roles:
 - actor
-bio: >-
-  Lally Cadeau appeared in "Something in the Walls" (1989), a third-season episode of the 1985 revival. The Canadian
-  actress won awards for the TV film You've Come a Long Way, Katie and played Janet King on Road to Avonlea.
+born: "1948-01-10"
 relevance: core
 ids:
   wikidata: Q6480502
   imdb: nm0128119
+bio: >-
+  Lally Cadeau was Rebecca Robb, a patient who sees faces in every pattern, in "Something in the Walls"
+  (1989). Born in Burlington, Canada, she was on the stage at ten, as Queen Elizabeth, and studied with Dora
+  Mavor Moore. She became one of the most honored actresses in Canada, with two Gemini Awards, two Dora
+  Awards and a Genie. Harvest and You've Come a Long Way, Katie (both 1980) brought her to notice. On
+  television she was Kate Brown in the comedy Hangin' In (1981 to 1987) and Janet King in Road to Avonlea
+  (1990 to 1996). She was also in David Cronenberg's Videodrome (1983). Since 1997 she has often been at the
+  Stratford festival, where her parts have included the Nurse, the Duchess of York and Jean Brodie.
+timeline:
+- date: "1948-01-10"
+  text: "Born in Burlington, Canada"
+- date: "1980"
+  text: "Harvest, and You've Come a Long Way, Katie"
+- date: "1981"
+  text: "Hangin' In, as Kate Brown"
+- date: "1983"
+  text: "Videodrome"
+- date: "1989-01-28"
+  text: "The Twilight Zone, \"Something in the Walls,\" as Rebecca Robb"
+- date: "1990"
+  text: "Road to Avonlea, as Janet King"
+- date: "1997"
+  text: "Joins the Stratford festival"
 sources:
 - title: Lally Cadeau - Wikipedia
   url: https://en.wikipedia.org/wiki/Lally_Cadeau
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Lally Cadeau"
   url: https://www.wikidata.org/wiki/Q6480502
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

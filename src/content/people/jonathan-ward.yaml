@@ -3,22 +3,38 @@ born: '1970'
 born_place: "Elkridge, Maryland"
 roles:
 - actor
-bio: >-
-  Jonathan Ward starred in "The Shadow Man," a 1985 revival segment in which a teenager learns the creature under
-  his bed will never harm him and abuses that knowledge. He played Douglas Powell on the sitcom Charles in Charge
-  and starred in the film Mac and Me.
 relevance: core
 ids:
   wikidata: Q3183493
   imdb: nm0911644
+bio: >-
+  Jonathan Ward was Danny in "The Shadow Man" (1985), a timid boy who finds out that the monster under his
+  bed has promised never to harm him. He had been Michael in Peter Pan on Broadway, and was in his first
+  television film, Maid in America, at 12. He was in the series Charles in Charge, Heart of the City and The
+  New Adventures of Beans Baxter, and in films he was in Mac and Me (1988), and was in Steel Magnolias
+  (1989). He was also in FernGully: The Last Rainforest. He stopped acting at 28, and has since written
+  documentaries and produced the series Great Books.
+timeline:
+- date: "1982"
+  text: "Maid in America, his first screen part"
+- date: "1985-11-29"
+  text: "The Twilight Zone, \"The Shadow Man,\" as Danny"
+- date: "1988"
+  text: "Mac and Me"
+- date: "1989"
+  text: "Steel Magnolias"
+- date: "1998"
+  text: "About this time, retires from acting at 28"
 sources:
 - title: Jonathan Ward (actor) - Wikipedia
   url: https://en.wikipedia.org/wiki/Jonathan_Ward_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Jonathan Ward (actor)"
   url: https://www.wikidata.org/wiki/Q3183493
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

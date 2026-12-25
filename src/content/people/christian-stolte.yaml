@@ -4,17 +4,33 @@ born_place: "St. Louis, Missouri"
 roles:
 - actor
 - voice actor
-bio: >-
-  Chicago actor Christian Stolte voiced roles in the Twilight Zone Radio Dramas adaptations of "An Occurrence at
-  Owl Creek Bridge" and "Two Thousand-Twelve." He is known as Randall McHolland on Chicago Fire and for Public Enemies
-  and Prison Break.
 relevance: related
 ids:
   wikidata: Q2965651
   imdb: nm0831601
+bio: >-
+  Christian Stolte was one of the regular players of The Twilight Zone Radio Dramas. He had the lead twice,
+  as Peyton Farquhar in "An Occurrence at Owl Creek Bridge" and as Brett Hanson in "Two Thousand-Twelve,"
+  and had smaller parts in more than a dozen others, among them "To Serve Man," "The Howling Man" and "Kick
+  the Can." Born in St. Louis, Missouri, he has been acting since 1992. He is best known as Randall
+  McHolland, called Mouch, who has been on Chicago Fire since it began in 2012. In Prison Break he was a
+  guard who had his own surname. His films include Public Enemies (2009), as the bank robber Charles Makley,
+  Law Abiding Citizen (2009) and A Nightmare on Elm Street (2010).
+timeline:
+- date: "1962-10-16"
+  text: "Born in St. Louis, Missouri"
+- date: "2005"
+  text: "Prison Break, as Keith Stolte"
+- date: "2009"
+  text: "Public Enemies, as Charles Makley"
+- date: "2010"
+  text: "A Nightmare on Elm Street"
+- date: "2012"
+  text: "Chicago Fire, as Randall \"Mouch\" McHolland"
 sources:
 - title: Christian Stolte - Wikipedia
   url: https://en.wikipedia.org/wiki/Christian_Stolte
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Christian Stolte"
@@ -22,7 +38,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

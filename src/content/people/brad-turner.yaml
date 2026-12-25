@@ -23,15 +23,36 @@ tz_credits:
   work: Last Lap
   role: director
   ref: 2002/last-lap
-bio: >-
-  Canadian director Brad Turner directed Acts of Terror for the 1985 revival's third season and returned
-  for the 2002 series with The Pool Guy, Azoth the Avenger Is a Friend of Mine, Harsh Mistress and Last
-  Lap. He later became a principal director of the thriller series 24.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Brad_Turner_(director)
 ids:
   wikidata: Q747905
   imdb: nm0877427
+bio: >-
+  Brad Turner directed for two versions of The Twilight Zone. In 1988 he made "Acts of Terror," in which a
+  frightened wife is watched over by a statuette of a dog. In 2002 he made four episodes of the new series:
+  "The Pool Guy," "Azoth the Avenger Is a Friend of Mine," "Harsh Mistress" and "Last Lap." Born in
+  Bayfield, Canada, he studied television at school in London, Ontario, and has worked in it since 1979. He
+  won a Gemini Award for the miniseries Human Cargo (2004). On 24 he rose from producer to executive
+  producer, shared an Emmy Award in 2006, and directed the last episode of the series. He has also directed
+  for Stargate SG-1, Smallville, Homeland and Daredevil. He owns an art gallery in Bayfield.
+timeline:
+- date: "1979"
+  text: "Begins his career"
+- date: "1987"
+  text: "Goofballs"
+- date: "1988-12-03"
+  text: "The Twilight Zone, \"Acts of Terror,\" as director"
+- date: "2002-10-16"
+  text: "The Twilight Zone, \"The Pool Guy\" and \"Azoth the Avenger Is a Friend of Mine,\" as director"
+- date: "2002-10-30"
+  text: "The Twilight Zone, \"Harsh Mistress,\" as director"
+- date: "2002-12-11"
+  text: "The Twilight Zone, \"Last Lap,\" as director"
+- date: "2004"
+  text: "Human Cargo"
+- date: "2006"
+  text: "Shares an Emmy Award for 24"
 sources:
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
@@ -39,8 +60,10 @@ sources:
   url: https://en.wikipedia.org/wiki/Brad_Turner
 - title: Brad Turner (director) - Wikipedia
   url: https://en.wikipedia.org/wiki/Brad_Turner_(director)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Brad Turner (director)"
   url: https://www.wikidata.org/wiki/Q747905
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
-last_verified: '2026-11-19'
+depth: A
+last_verified: '2026-12-25'

@@ -1,16 +1,44 @@
 name: Ashley Edward Miller
 roles:
 - writer
-bio: >-
-  Ashley Edward Miller co-wrote "Cold Fusion," an episode of the 2002 UPN Twilight Zone. With his writing partner
-  Zack Stentz he worked on Andromeda and Fringe and co-wrote the screenplays for Thor (2011) and X-Men: First Class
-  (2011).
+born: "1971-03-16"
+born_place: "Windber, Pennsylvania"
 relevance: core
+bio: >-
+  Ashley Edward Miller was a writer and consulting producer of the 2002 series, and wrote "Cold Fusion"
+  (2003) with Zack Stentz. The episode is about a physicist, a source of endless energy and a deadly
+  rivalry. Born in Windber, Pennsylvania, he was a school English teacher, and then worked for the United
+  States Navy as a contractor. In 2000 he was hired as a writer for Andromeda, where he met Stentz, who
+  became his writing partner. For films they wrote Agent Cody Banks (2003), Thor and X-Men: First Class
+  (both 2011), and for television Terminator: The Sarah Connor Chronicles and Fringe. Their novel for young
+  readers, Colin Fischer, came out in 2012. Miller later made the animated series Dota: Dragon's Blood (2021
+  to 2022).
+timeline:
+- date: "1971-03-16"
+  text: "Born in Windber, Pennsylvania"
+- date: "2000"
+  text: "Andromeda, his first work in television"
+- date: "2003"
+  text: "Agent Cody Banks"
+- date: "2003-04-02"
+  text: "The Twilight Zone, \"Cold Fusion,\" as co-writer"
+- date: "2008"
+  text: "Terminator: The Sarah Connor Chronicles"
+- date: "2009"
+  text: "Fringe"
+- date: "2011"
+  text: "Thor and X-Men: First Class"
+- date: "2012"
+  text: "Colin Fischer, a novel"
+- date: "2021"
+  text: "Dota: Dragon's Blood"
 sources:
 - title: Ashley Edward Miller - Wikipedia
   url: https://en.wikipedia.org/wiki/Ashley_Edward_Miller
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tz_credits:
 - series: The Twilight Zone (2002)
   work: series

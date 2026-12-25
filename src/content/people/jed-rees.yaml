@@ -3,16 +3,38 @@ born: '1970-03-08'
 born_place: "Vancouver, Canada"
 roles:
 - actor
-bio: >-
-  Jed Rees appeared in "Gabe's Story" (2002), an episode of the UPN revival filmed in Vancouver. The Canadian actor
-  played Teb in Galaxy Quest and Mr. Greg in Deadpool.
 relevance: core
 ids:
   wikidata: Q6172620
   imdb: nm0715915
+bio: >-
+  Jed Rees was Luke in "Gabe's Story" (2002), about an unlucky delivery man who learns what lies behind his
+  misfortunes. Born in Vancouver, Canada, he studied music and then business at college. In his last year
+  there he discovered acting, moved to New York, and studied for the theater for two years. His face was
+  soon well known to followers of science fiction, for he was Teb in Galaxy Quest (1999). He was Glen in the
+  comedy The Ringer (2005), the recruiter in Deadpool (2016), and was in American Made (2017). He won a
+  prize for best actor at the WorldFest in Houston for the film Garbage.
+timeline:
+- date: "1970-03-08"
+  text: "Born in Vancouver, Canada"
+- date: "1990"
+  text: "Neon Rider"
+- date: "1999"
+  text: "Galaxy Quest, as Teb"
+- date: "2002"
+  text: "Men with Brooms"
+- date: "2002-12-11"
+  text: "The Twilight Zone, \"Gabe's Story,\" as Luke"
+- date: "2005"
+  text: "The Ringer, as Glen"
+- date: "2016"
+  text: "Deadpool"
+- date: "2017"
+  text: "American Made"
 sources:
 - title: Jed Rees - Wikipedia
   url: https://en.wikipedia.org/wiki/Jed_Rees
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Jed Rees"
@@ -20,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:
