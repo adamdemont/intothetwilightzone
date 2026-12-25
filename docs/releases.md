@@ -3,6 +3,15 @@
 What a visitor can do after each change, in plain words. Newest first. Every entry ends with what is
 known not to work yet.
 
+## 2026-12-25 — From Rookie Blue to the Ghost Army
+
+Visitors can now:
+- Read fuller biographies, with a dated timeline, of 40 more people. Among them are George Wilson, who painted the covers of the Twilight Zone comics; guest stars of the revivals, such as Ken Lerner, Kandyse McClure, Lindy Booth, Kylie Bunbury and Nigel Bennett; the radio stars David Pasquesi and Frank John Hughes; writers and directors such as Lan O'Kun, Hans Beimler, Joe Chappelle and Justin Benson; Edward Faulkner of The Loner; the cast of Tower of Terror; and Richard P. Rubinstein, who made Tales from the Darkside.
+- See nine more mistakes put right on the Corrections page: seven facts and credits, and two source links.
+
+Known not to work yet:
+- 331 of the 1872 people on the site still have a page under 60 words.
+
 ## 2026-12-25 — Directors of the revivals, and heroes of cult films
 
 Visitors can now:

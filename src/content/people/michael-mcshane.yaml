@@ -2,16 +2,42 @@ name: Michael McShane
 born: '1955'
 roles:
 - actor
-bio: >-
-  Michael McShane appeared in Tower of Terror (1997), Disney's TV film based on The Twilight Zone Tower of Terror
-  theme-park ride. He is known for the British improv show Whose Line Is It Anyway?, for playing Friar Tuck in Robin
-  Hood: Prince of Thieves and for The Adventures of Brisco County, Jr.
+born_place: "Boston, Massachusetts"
 relevance: core
+bio: >-
+  Michael McShane was Chris Todd, called Q, in Disney's film Tower of Terror (1997), made from the Twilight
+  Zone ride. Born in Boston, Massachusetts, he trained in California, and acted with the San Francisco
+  Shakespeare Festival and other companies there. British viewers knew him first. From 1988 he was for about
+  ten years one of the improvisers on Whose Line Is It Anyway? In films he was Friar Tuck in Robin Hood:
+  Prince of Thieves (1991), Professor Keenbean in Richie Rich (1994) and Dr. Swanson in Office Space (1999),
+  and he was the voice of both Tuck and Roll in A Bug's Life (1998). On the London stage he was the voice of
+  Audrey II, the plant, in Little Shop of Horrors, and he has toured with Paul Merton's Impro Chums.
+timeline:
+- date: "1988"
+  text: "Whose Line Is It Anyway?, and Tucker: The Man and His Dream"
+- date: "1991"
+  text: "Robin Hood: Prince of Thieves, as Friar Tuck"
+- date: "1994"
+  text: "Richie Rich"
+- date: "1995"
+  text: "Brotherly Love, as Lloyd Burwell"
+- date: "1997-10-26"
+  text: "Tower of Terror, as Chris Todd"
+- date: "1998"
+  text: "A Bug's Life, as the voices of Tuck and Roll"
+- date: "1999"
+  text: "Office Space"
+- date: "2006"
+  text: "Little Shop of Horrors, in London"
+- date: "2012"
+  text: "Doctor Who"
 sources:
-- title: Michael McShane - Wikipedia
-  url: https://en.wikipedia.org/wiki/Michael_McShane
+- title: "Mike McShane - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Mike_McShane
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - tower-of-terror
 categories:

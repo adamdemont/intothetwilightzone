@@ -1,26 +1,47 @@
 name: Cork Hubbert
-born: '1952'
-died: '2003'
 born_place: "Pendleton, Oregon"
 died_place: "Venice, California"
 roles:
 - actor
-bio: >-
-  Cork Hubbert played the leprechaun captured by three boys in "The Leprechaun-Artist" (1986), a comic segment of
-  the 1985 revival. The actor of short stature also appeared in Legend, Under the Rainbow and Caveman.
+born: "1952-07-03"
+died: "2003-09-28"
 relevance: core
 ids:
   wikidata: Q5170792
   imdb: nm0399155
+bio: >-
+  Cork Hubbert was the leprechaun in "The Leprechaun-Artist" (1986), captured by three boys who are not
+  careful enough with their wishes. His character is named Shawn McGool. Born Carl Hubbert in Pendleton,
+  Oregon, he was in films by 1979. He was in Where the Buffalo Roam (1980), and in 1981 he was Ta in the
+  comedy Caveman and Rollo Sweet in Under the Rainbow. He was Brown Tom in the fantasy Legend (1985), and
+  Luther in the television comedy The Charmings. He was also Cousin Lymon in the film of The Ballad of the
+  Sad Café (1991). He was also a guest in Magnum, P.I. and The Fall Guy.
+timeline:
+- date: "1952-07-03"
+  text: "Born in Pendleton, Oregon"
+- date: "1980"
+  text: "Where the Buffalo Roam"
+- date: "1981"
+  text: "Caveman and Under the Rainbow"
+- date: "1985"
+  text: "Legend, as Brown Tom"
+- date: "1986-02-21"
+  text: "The Twilight Zone, \"The Leprechaun-Artist,\" as the leprechaun"
+- date: "1991"
+  text: "The Ballad of the Sad Café, as Cousin Lymon"
+- date: "2003-09-28"
+  text: "Dies in Venice, California, aged 51"
 sources:
 - title: Cork Hubbert - Wikipedia
   url: https://en.wikipedia.org/wiki/Cork_Hubbert
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Cork Hubbert"
   url: https://www.wikidata.org/wiki/Q5170792
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

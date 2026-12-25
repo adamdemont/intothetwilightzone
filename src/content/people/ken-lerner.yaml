@@ -3,22 +3,45 @@ born: '1948-05-27'
 born_place: "Brooklyn, New York"
 roles:
 - actor
-bio: >-
-  Ken Lerner appeared in "The Card," a 1988 episode of the revival's final season about a credit card company with
-  supernatural collection powers. He is known as Principal Bob Flutie in the first season of Buffy the Vampire Slayer,
-  and has played many supporting roles in film and television.
 relevance: core
 ids:
   wikidata: Q2944669
   imdb: nm0503624
+bio: >-
+  Ken Lerner was a salesman in "The Card" (1987), about a shopper whose new credit card takes far more than
+  money. Born in Brooklyn, New York, he studied acting with Roy London, and stayed with him until London's
+  death in 1993. He was one of the Malachi brothers in Happy Days in 1975, and his first film was Hot
+  Tomorrows (1977). He was in The Running Man (1987) with Arnold Schwarzenegger, RoboCop 2 and The Exorcist
+  III (both 1990). He is best known as Bob Flutie, the first principal of Sunnydale High School, in Buffy
+  the Vampire Slayer (1997), and from 2017 to 2023 he was Lou Schwartz in The Goldbergs. He is a teacher as
+  well, and runs his own acting studio.
+timeline:
+- date: "1948-05-27"
+  text: "Born in Brooklyn, New York"
+- date: "1975"
+  text: "Happy Days"
+- date: "1977"
+  text: "Hot Tomorrows, his first film"
+- date: "1987"
+  text: "The Running Man"
+- date: "1987-02-21"
+  text: "The Twilight Zone, \"The Card,\" as a salesman"
+- date: "1990"
+  text: "RoboCop 2 and The Exorcist III"
+- date: "1997"
+  text: "Buffy the Vampire Slayer, as Principal Flutie"
+- date: "2017"
+  text: "The Goldbergs, as Lou Schwartz"
 sources:
 - title: Ken Lerner - Wikipedia
   url: https://en.wikipedia.org/wiki/Ken_Lerner
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Ken Lerner"
   url: https://www.wikidata.org/wiki/Q2944669
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

@@ -1,25 +1,45 @@
 name: Paula Newsome
-born: '1961-01-15'
 born_place: "United States"
 roles:
 - actor
-bio: >-
-  Paula Newsome appeared in "A Small Town" (2020), the 2019 revival episode about a widowed handyman who finds he
-  can change his town by changing a scale model of it. She is known as Captain Maxine Roby on CSI: Vegas and for
-  Chicago Hope and Little Miss Sunshine.
+born: "1961-10-07"
 relevance: core
 ids:
   wikidata: Q11836448
   imdb: nm0628420
+bio: >-
+  Paula Newsome was Pastor Nichelle Del Rio in "A Small Town" (2020), about a church handyman who finds that
+  he can change his town by changing a model of it. She grew up on the South Side of Chicago, and was in
+  community theater as a child. She moved to New York, where she was in several Broadway productions, and
+  her first film was Straight Talk (1992). On television she was Dr. Claire Washburn in Women's Murder Club
+  (2007 to 2008), Jackie Vance in NCIS and Detective Janice Moss in Barry (2018 to 2019). From 2021 to 2024
+  she led the cast of CSI: Vegas, as Maxine Roby. She was also in Spider-Man: No Way Home (2021).
+timeline:
+- date: "1961-10-07"
+  text: "Born"
+- date: "1992"
+  text: "Straight Talk, her first film"
+- date: "2007"
+  text: "Women's Murder Club, as Dr. Claire Washburn"
+- date: "2009"
+  text: "NCIS, as Jackie Vance"
+- date: "2018"
+  text: "Barry, as Detective Janice Moss"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"A Small Town,\" as Pastor Del Rio"
+- date: "2021"
+  text: "CSI: Vegas, as Maxine Roby, and Spider-Man: No Way Home"
 sources:
 - title: Paula Newsome - Wikipedia
   url: https://en.wikipedia.org/wiki/Paula_Newsome
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Paula Newsome"
   url: https://www.wikidata.org/wiki/Q11836448
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

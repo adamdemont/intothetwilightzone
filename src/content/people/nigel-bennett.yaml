@@ -1,25 +1,45 @@
 name: Nigel Bennett
-born: '1949'
 born_place: "Wolverhampton, United Kingdom"
 roles:
 - actor
-bio: >-
-  Nigel Bennett appeared in "Memories" (1988), a third-season episode of the 1985 revival about a woman who can
-  make people remember their past lives. The English-born actor is best known as the vampire LaCroix on Forever
-  Knight.
+born: "1949-11-19"
 relevance: core
 ids:
   wikidata: Q715606
   imdb: nm0000911
+bio: >-
+  Nigel Bennett was Jim Sinclair in "Memories" (1988), about a therapist in a world where everyone remembers
+  their past lives. Born in Wolverhampton, England, he began at 11, in a school production of Antony and
+  Cleopatra. He took a degree in theater at the University of Wales, taught for a while, and had fifteen
+  years on the British stage before he moved to Canada. He is best known as the vampire LaCroix in Forever
+  Knight (1992 to 1996), which won him a Gemini Award, and he went on with vampires on paper, in novels
+  written with P. N. Elrod. He was the villain Prince in Lexx (2000 to 2002), and was in the films Murder at
+  1600 (1997) and The Skulls (2000). In 2006 and 2007 he was artistic director of the Atlantic Theatre
+  Festival in Nova Scotia.
+timeline:
+- date: "1949-11-19"
+  text: "Born in Wolverhampton, England"
+- date: "1988-10-29"
+  text: "The Twilight Zone, \"Memories,\" as Jim Sinclair"
+- date: "1992"
+  text: "Forever Knight, as LaCroix"
+- date: "1997"
+  text: "Murder at 1600"
+- date: "2000"
+  text: "Lexx, as Prince"
+- date: "2006"
+  text: "Becomes artistic director of the Atlantic Theatre Festival"
 sources:
 - title: Nigel Bennett - Wikipedia
   url: https://en.wikipedia.org/wiki/Nigel_Bennett
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Nigel Bennett"
   url: https://www.wikidata.org/wiki/Q715606
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

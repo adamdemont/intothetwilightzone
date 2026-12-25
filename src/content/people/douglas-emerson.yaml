@@ -1,24 +1,43 @@
 name: Douglas Emerson
-born: '1974'
 born_place: "Glendale, California"
 roles:
 - actor
-bio: >-
-  Douglas Emerson was one of the two young brothers who sneak into a sinister research facility in "The Elevator,"
-  a 1986 revival segment based on a Ray Bradbury story. As a teenager he played Scott Scanlon, Brandon Walsh's ill-fated
-  friend, in the first season of Beverly Hills, 90210, and appeared in films including The Blob (1988).
+born: "1974-10-04"
 relevance: core
 ids:
   wikidata: Q1252255
   imdb: nm0256197
+bio: >-
+  Douglas Emerson was the young Roger, one of two brothers who search their father's abandoned factory, in
+  Ray Bradbury's "The Elevator" (1986). Born in Glendale, California, he was a child actor from the age of
+  four. He was in five episodes of Herbie, the Love Bug (1982), was a guest in Highway to Heaven, and was in
+  the film The Blob (1988). He is best known as Scott Scanlon in Beverly Hills, 90210, whose death in an
+  accident with a gun came in the second season. He studied for a time at Pepperdine University, and
+  in 1996 he joined the United States Air Force. He worked in intelligence, reached the rank of staff
+  sergeant, and earned a dozen awards before he left in 2003.
+timeline:
+- date: "1974-10-04"
+  text: "Born in Glendale, California"
+- date: "1982"
+  text: "Herbie, the Love Bug"
+- date: "1986-01-31"
+  text: "The Twilight Zone, \"The Elevator,\" as young Roger"
+- date: "1988"
+  text: "The Blob, as Eddie Beckner"
+- date: "1990"
+  text: "Beverly Hills, 90210, as Scott Scanlon"
+- date: "1996"
+  text: "Joins the United States Air Force"
 sources:
 - title: Douglas Emerson - Wikipedia
   url: https://en.wikipedia.org/wiki/Douglas_Emerson
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Douglas Emerson"
   url: https://www.wikidata.org/wiki/Q1252255
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

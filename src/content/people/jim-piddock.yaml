@@ -4,17 +4,42 @@ roles:
 - writer
 born: '1956-04-08'
 born_place: "Rochester, United Kingdom"
-bio: >-
-  Jim Piddock appeared in "Devil's Alphabet" (1986), the 1985 revival's Victorian ghost story about Cambridge friends
-  who swear an oath to meet every year, alive or dead. The English actor and writer is a regular in Christopher
-  Guest's ensemble comedies, including Best in Show and A Mighty Wind, and has done extensive voice work.
 relevance: core
 ids:
   wikidata: Q10306924
   imdb: nm0682063
+bio: >-
+  Jim Piddock was Brian in "Devil's Alphabet" (1986), about a circle of Cambridge friends in Victorian
+  England who swear to meet every year for ever. Born in Rochester, England, he studied English at King's
+  College London, and trained at the Drama Studio there. He began his American career in 1981 with a one-man
+  show in San Francisco, which won him a critics' award, and was on Broadway the next year in Present
+  Laughter. He was also in Noises Off there. He belongs to the company of players in the comedies of
+  Christopher Guest: he is Trevor Beckwith in Best in Show (2000), and the two of them created the series
+  Family Tree (2013). He has written for films, including the story of Tooth Fairy (2010), and published his
+  memoirs in 2022.
+timeline:
+- date: "1956-04-08"
+  text: "Born in Rochester, England"
+- date: "1981"
+  text: "The Boy's Own Story, a one-man show in San Francisco"
+- date: "1982"
+  text: "Present Laughter, on Broadway"
+- date: "1986-03-28"
+  text: "The Twilight Zone, \"Devil's Alphabet,\" as Brian"
+- date: "1989"
+  text: "Lethal Weapon 2"
+- date: "2000"
+  text: "Best in Show, as Trevor Beckwith"
+- date: "2003"
+  text: "A Mighty Wind"
+- date: "2013"
+  text: "Family Tree, as co-creator"
+- date: "2022"
+  text: "Publishes Caught with My Pants Down, his memoir"
 sources:
 - title: Jim Piddock - Wikipedia
   url: https://en.wikipedia.org/wiki/Jim_Piddock
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Jim Piddock"
@@ -22,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 1985-series
 categories:

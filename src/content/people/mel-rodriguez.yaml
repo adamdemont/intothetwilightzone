@@ -3,22 +3,46 @@ born: '1973-06-12'
 born_place: "Miami, Florida"
 roles:
 - actor
-bio: >-
-  Mel Rodriguez appeared in "The Who of You" (2020), the 2019 revival episode about a struggling actor who can jump
-  into other people's bodies. He is known for The Last Man on Earth, Better Call Saul and Getting On.
 relevance: core
 ids:
   wikidata: Q28717
   imdb: nm0735440
+bio: >-
+  Mel Rodriguez was in "The Who of You" (2020), about an actor who robs a bank and finds that he can jump
+  from body to body. Born in Miami, Florida, he was a boxer who had left high school when a teacher steered
+  him toward acting at 17. He won a scholarship to the state university at Purchase, New York, and took a
+  degree in fine arts. His first screen part was in Law & Order in 1999. He was in the film Panic Room
+  (2002), and five episodes of George Lopez brought him to notice. He was Patsy De La Serda in Getting On
+  (2013 to 2015), Marco Pasternak in Better Call Saul, and Todd in The Last Man on Earth (2015 to 2018). He
+  has since been in CSI: Vegas and The Residence (2025).
+timeline:
+- date: "1973-06-12"
+  text: "Born in Miami, Florida"
+- date: "1999"
+  text: "Law & Order"
+- date: "2002"
+  text: "Panic Room"
+- date: "2013"
+  text: "Getting On, as Patsy De La Serda"
+- date: "2015"
+  text: "The Last Man on Earth, as Todd, and Better Call Saul, as Marco"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"The Who of You\""
+- date: "2021"
+  text: "CSI: Vegas"
+- date: "2025"
+  text: "The Residence"
 sources:
 - title: Mel Rodriguez - Wikipedia
   url: https://en.wikipedia.org/wiki/Mel_Rodriguez
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Mel Rodriguez"
   url: https://www.wikidata.org/wiki/Q28717
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

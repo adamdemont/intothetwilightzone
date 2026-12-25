@@ -3,15 +3,40 @@ born: '1948-09-22'
 roles:
 - actor
 - musician
-bio: >-
-  Jim Byrnes appeared in "Harsh Mistress" (2002), an episode of the 2002 Twilight Zone revival. A Canadian blues
-  musician as well as an actor, he played Joe Dunn on Wiseguy and the Watcher Joe Dawson on Highlander: The Series.
+born_place: "St. Louis, Missouri"
 relevance: core
+bio: >-
+  Jim Byrnes was Dion in "Harsh Mistress" (2002), about a musician and a guitar that asks too much of him.
+  It was a fitting part, as he is a noted blues singer and guitarist. Born in St. Louis, Missouri, he was
+  singing the blues at 13. He has won the Juno Award for the blues album of the year three times, for That
+  River, House of Refuge and Everywhere West. As an actor he is best known as the agent called Lifeguard in
+  Wiseguy (1987 to 1990) and as Joe Dawson in Highlander: The Series and two of the films that followed it.
+  His first film was Dennis Hopper's Out of the Blue (1980). In cartoons he has been the voice of Inferno in
+  Beast Wars, Dr. Light in Mega Man and Nick Fury in X-Men: Evolution.
+timeline:
+- date: "1948-09-22"
+  text: "Born in St. Louis, Missouri"
+- date: "1980"
+  text: "Out of the Blue, his first film"
+- date: "1987"
+  text: "Wiseguy, as Lifeguard"
+- date: "1993"
+  text: "Highlander: The Series, as Joe Dawson"
+- date: "1996"
+  text: "Wins his first Juno Award, for That River"
+- date: "2002-10-30"
+  text: "The Twilight Zone, \"Harsh Mistress,\" as Dion"
+- date: "2007"
+  text: "Highlander: The Source"
+- date: "2011"
+  text: "Wins his third Juno Award, for Everywhere West"
 sources:
-- title: Jim Byrnes - Wikipedia
-  url: https://en.wikipedia.org/wiki/Jim_Byrnes
+- title: "Jim Byrnes (actor) - Wikipedia"
+  url: https://en.wikipedia.org/wiki/Jim_Byrnes_(actor)
+  note: "Career, dates and places. Read 2026-12-25."
 research_confidence: high
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

@@ -3,19 +3,41 @@ roles:
 - actor
 - producer
 - host
-born: '1968'
+born: "1968-04-20"
 born_place: "Cherry Hill, New Jersey"
-bio: >-
-  J.D. Roth appeared as a young actor in "Time and Teresa Golowitz" (1987), a 1980s-revival segment about a composer
-  who bargains with the devil to relive his youth. He later hosted children's game shows such as Fun House and became
-  a reality-television producer, co-creating The Biggest Loser.
 relevance: core
 ids:
   wikidata: Q6104048
   imdb: nm0744870
+bio: >-
+  J. D. Roth was one of the boys at the party in "Time and Teresa Golowitz" (1987), in which a composer goes
+  back to one night of his youth. Born James David Weinroth in Cherry Hill, New Jersey, he had been in more
+  than 200 commercials by the time he left high school in 1986. In 1987 he was a candidate for the part of
+  Wesley Crusher in Star Trek: The Next Generation, and lost it to Wil Wheaton. He found his place as a host
+  instead. At 20 he was put in charge of the children's game show Fun House, and was said to be the youngest
+  person to host a game show. He was the voice of Jonny in The Real Adventures of Jonny Quest (1996). As a
+  producer he has made Endurance and Bar Rescue, and he narrated The Biggest Loser.
+timeline:
+- date: "1968-04-20"
+  text: "Born in Cherry Hill, New Jersey"
+- date: "1980"
+  text: "Wonderama"
+- date: "1986"
+  text: "Tales from the Darkside, \"Seymourlama\""
+- date: "1987-07-10"
+  text: "The Twilight Zone, \"Time and Teresa Golowitz\""
+- date: "1988"
+  text: "Fun House, as host"
+- date: "1996"
+  text: "The Real Adventures of Jonny Quest"
+- date: "2001"
+  text: "Forms the company 3Ball Productions"
+- date: "2011"
+  text: "Bar Rescue, as producer"
 sources:
 - title: J. D. Roth - Wikipedia
   url: https://en.wikipedia.org/wiki/J._D._Roth
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: J. D. Roth"
@@ -23,7 +45,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/producers

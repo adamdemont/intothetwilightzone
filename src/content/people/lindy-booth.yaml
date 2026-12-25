@@ -3,16 +3,39 @@ roles:
 - actor
 born: '1979-04-02'
 born_place: "Oakville, Canada"
-bio: >-
-  Lindy Booth is a Canadian actress from Oakville, Ontario, who played Shannon, the young wife of an aging
-  magician, in the 2002 revival episode "The Pharaoh's Curse". She is best known as Cassandra Cillian on The
-  Librarians, and her other credits include Relic Hunter, Dawn of the Dead and Cry Wolf.
 links:
   wikipedia: https://en.wikipedia.org/wiki/Lindy_Booth
 relevance: core
 ids:
   wikidata: Q260490
   imdb: nm0095751
+bio: >-
+  Lindy Booth was Shannon, the young wife and stage partner of an old magician, in "The Pharaoh's Curse"
+  (2003). Born in Oakville, Canada, she has been acting on screen since 1998, and began as a regular in
+  Eerie, Indiana: The Other Dimension. She was Claudia in the first two seasons of Relic Hunter, and Agent
+  Hawk in The Famous Jett Jackson. The year of her Twilight Zone episode she was in the horror film Wrong
+  Turn, and Dawn of the Dead (2004) and Cry Wolf (2005) came next. She was also in the series October Road
+  and The Philanthropist, and in the film Kick-Ass 2 (2013). She is best known as Cassandra Cillian in The
+  Librarians, from 2014 to 2018.
+timeline:
+- date: "1979-04-02"
+  text: "Born in Oakville, Canada"
+- date: "1998"
+  text: "Eerie, Indiana: The Other Dimension"
+- date: "1999"
+  text: "Relic Hunter, as Claudia"
+- date: "2003"
+  text: "Wrong Turn"
+- date: "2003-04-23"
+  text: "The Twilight Zone, \"The Pharaoh's Curse,\" as Shannon"
+- date: "2004"
+  text: "Dawn of the Dead, as Nicole"
+- date: "2007"
+  text: "October Road"
+- date: "2013"
+  text: "Kick-Ass 2"
+- date: "2014"
+  text: "The Librarians, as Cassandra Cillian"
 sources:
 - title: "Lindy Booth - Wikipedia"
   url: https://en.wikipedia.org/wiki/Lindy_Booth
@@ -24,7 +47,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: high
-last_verified: '2026-11-21'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 tags:

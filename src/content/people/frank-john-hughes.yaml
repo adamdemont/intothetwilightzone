@@ -1,20 +1,40 @@
 name: Frank John Hughes
-born: '1967'
 born_place: "The Bronx, New York"
 roles:
 - actor
 - voice actor
-bio: >-
-  Frank John Hughes voiced roles in the Twilight Zone Radio Dramas versions of "Mirror Image" and "The Monsters
-  Are Due on Maple Street." On screen he is known as Sgt. William "Wild Bill" Guarnere in Band of Brothers and as
-  Tom Baker on 24.
+born: "1967-11-11"
 relevance: related
 ids:
   wikidata: Q933662
   imdb: nm0400606
+bio: >-
+  Frank John Hughes starred in the radio dramas of two of Rod Serling's best known scripts. In "Mirror
+  Image" he is Paul Grinstead, the stranger in the bus station, with Morgan Brittany, and he is also in "The
+  Monsters Are Due on Maple Street." He began on the stage, and then worked in independent films in New
+  York. He is best known as "Wild Bill" Guarnere in Band of Brothers (2001). He was also in Steven
+  Spielberg's Catch Me If You Can, in The Sopranos (2007), in 24, as Tim Woods, and in The Offer (2022), as
+  Frank Sinatra. He writes for films too. He wrote and acted in Leave (2011), and his script Pox Americana
+  was in the top ten of the Black List in 2013.
+timeline:
+- date: "1967-11-11"
+  text: "Born"
+- date: "1997"
+  text: "Players, as Charley O'Banion"
+- date: "2001"
+  text: "Band of Brothers, as Bill Guarnere"
+- date: "2007"
+  text: "The Sopranos, as Walden Belfiore"
+- date: "2009"
+  text: "24, as Tim Woods"
+- date: "2011"
+  text: "Leave, as writer and actor"
+- date: "2022"
+  text: "The Offer, as Frank Sinatra"
 sources:
 - title: Frank John Hughes - Wikipedia
   url: https://en.wikipedia.org/wiki/Frank_John_Hughes
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (radio series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(radio_series)
 - title: "Wikidata: Frank John Hughes"
@@ -22,7 +42,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

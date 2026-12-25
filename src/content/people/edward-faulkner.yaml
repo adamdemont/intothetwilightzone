@@ -5,21 +5,47 @@ born_place: "Lexington, Kentucky"
 died_place: "Vista, California"
 roles:
 - actor
-bio: >-
-  Edward Faulkner guest-starred on Rod Serling's western The Loner in "The Lonely Calico Queen" (1965). He was a
-  member of John Wayne's stock company, appearing in McLintock!, The Green Berets and Rio Lobo.
 relevance: related
 ids:
   wikidata: Q5342872
   imdb: nm0269067
+bio: >-
+  Edward Faulkner was a guest in "The Lonely Calico Queen" (1965), an episode of The Loner that Rod Serling
+  wrote. He was at home in westerns. He was in Have Gun – Will Travel 13 times, Rawhide seven times and
+  Gunsmoke six. Born in Lexington, Kentucky, he had a comedy song-and-dance act at high school there,
+  graduated from the University of Kentucky in 1954, and flew fighters in the Air Force for two years. He is
+  best remembered for six films with John Wayne: McLintock! (1963), The Green Berets and Hellfighters (both
+  1968), The Undefeated (1969), Chisum and Rio Lobo (both 1970). He also worked with Elvis Presley, in
+  Tickle Me (1965). He was born on a leap day, and lived to be 93.
+timeline:
+- date: "1932-02-29"
+  text: "Born in Lexington, Kentucky"
+- date: "1954"
+  text: "Graduates from the University of Kentucky"
+- date: "1958"
+  text: "Have Gun – Will Travel"
+- date: "1963"
+  text: "McLintock!, his first film with John Wayne"
+- date: "1965"
+  text: "Tickle Me"
+- date: "1965-10-02"
+  text: "The Loner, \"The Lonely Calico Queen\""
+- date: "1968"
+  text: "The Green Berets"
+- date: "1970"
+  text: "Rio Lobo"
+- date: "2025-08-26"
+  text: "Dies in Vista, California, aged 93"
 sources:
 - title: Edward Faulkner - Wikipedia
   url: https://en.wikipedia.org/wiki/Edward_Faulkner
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: Edward Faulkner"
   url: https://www.wikidata.org/wiki/Q5342872
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: died, born place, died place, identifiers (Wikidata, IMDb). Corrects born from 1932-02-09 to 1932-02-29: Wikidata and the Wikipedia article (revision 1382464443) agree. Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

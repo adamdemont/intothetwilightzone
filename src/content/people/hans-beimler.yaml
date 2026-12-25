@@ -4,17 +4,35 @@ born_place: "Mexico City, Mexico"
 roles:
 - writer
 - producer
-bio: >-
-  Hans Beimler wrote "The Pool Guy" (2002), an episode of the UPN revival of The Twilight Zone. A long-time writing
-  partner of Ira Steven Behr, he wrote for Star Trek: The Next Generation and was a writer-producer on Star Trek:
-  Deep Space Nine.
 relevance: core
 ids:
   wikidata: Q5649804
   imdb: nm0067234
+bio: >-
+  Hans Beimler wrote "The Pool Guy" (2002), about a man who keeps dreaming that a stranger shoots him and
+  tells him to wake up. Born in Mexico City, he graduated in film production from the University of Southern
+  California in 1977, and was a documentary cameraman for about eight years. He worked as an assistant
+  director on films such as Splash and Cocoon before he joined the staff of Fame as a writer. With his
+  partner Richard Manning he wrote for Star Trek: The Next Generation from 1988 to 1990, and he was both a
+  story editor and a co-producer of it. He was with Star Trek: Deep Space Nine from 1995 to 1999, and can be
+  seen, without a credit, in its last episode. He also wrote, directed and helped to produce TekWar.
+timeline:
+- date: "1953-07-10"
+  text: "Born in Mexico City, Mexico"
+- date: "1977"
+  text: "Graduates from the University of Southern California"
+- date: "1988"
+  text: "Star Trek: The Next Generation, as writer"
+- date: "1995"
+  text: "Star Trek: Deep Space Nine, as writer and producer"
+- date: "2002-10-16"
+  text: "The Twilight Zone, \"The Pool Guy,\" as writer"
+- date: "2005"
+  text: "Develops the pilot Scarlett"
 sources:
 - title: Hans Beimler (screenwriter) - Wikipedia
   url: https://en.wikipedia.org/wiki/Hans_Beimler_(screenwriter)
+  note: "Career, dates and places. Read 2026-12-25."
 - title: The Twilight Zone (2002 TV series) - Wikipedia
   url: https://en.wikipedia.org/wiki/The_Twilight_Zone_(2002_TV_series)
 - title: "Wikidata: Hans Beimler (screenwriter)"
@@ -22,7 +40,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2002-series
 categories:

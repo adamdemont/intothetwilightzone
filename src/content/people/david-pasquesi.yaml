@@ -1,26 +1,49 @@
 name: David Pasquesi
-born: '1960'
 born_place: "Chicago, Illinois"
 roles:
 - actor
 - voice actor
-bio: >-
-  David Pasquesi voiced a role in "Nanobots," one of the original stories written for The Twilight Zone Radio Dramas.
-  A veteran Chicago improviser and Second City alumnus, he performs the long-running improv show TJ & Dave and played
-  Andrew Meyer, Selina's ex-husband, on Veep.
+born: "1960-12-22"
 relevance: core
 ids:
   wikidata: Q5238419
   imdb: nm0664727
+bio: >-
+  David Pasquesi starred in "Nanobots," one of the original stories written for The Twilight Zone Radio
+  Dramas, and had parts in others, among them "Passage on the Lady Anne" and "I Sing the Body Electric."
+  Born in Chicago, Illinois, he is one of the city's best known improvisers. He studied with Del Close in
+  the early 1980s, was in Baron's Barracudas, the first team at iO to perform the long form called the
+  Harold, and worked at The Second City. Since 2002 he and T. J. Jagodowski have made up a new play on stage
+  each time they perform as TJ and Dave. On screen he was the caterer Hanck in Father of the Bride (1991),
+  Stew in Strangers with Candy, Andrew Meyer in Veep (2013 to 2019) and Blaise St. John in Lodge 49.
+timeline:
+- date: "1960-12-22"
+  text: "Born in Chicago, Illinois"
+- date: "1987"
+  text: "Light of Day, his first film"
+- date: "1991"
+  text: "Father of the Bride"
+- date: "1999"
+  text: "Strangers with Candy"
+- date: "2002"
+  text: "Begins performing as TJ and Dave"
+- date: "2011"
+  text: "Boss"
+- date: "2013"
+  text: "Veep, as Andrew Meyer"
+- date: "2018"
+  text: "Lodge 49, as Blaise St. John"
 sources:
 - title: David Pasquesi - Wikipedia
   url: https://en.wikipedia.org/wiki/David_Pasquesi
+  note: "Career, dates and places. Read 2026-12-25."
 - title: "Wikidata: David Pasquesi"
   url: https://www.wikidata.org/wiki/Q5238419
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors
 - people/voice-actors

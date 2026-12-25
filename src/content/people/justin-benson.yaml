@@ -3,19 +3,46 @@ roles:
 - director
 - writer
 - actor
-bio: >-
-  Justin Benson co-directed "8" (2020), the second-season episode of the 2019 Twilight Zone revival about an Arctic
-  research team menaced by an intelligent octopus, with his longtime filmmaking partner Aaron Moorhead. The duo
-  made the low-budget genre films Resolution, Spring, The Endless and Something in the Dirt, and directed episodes
-  of Moon Knight and Loki.
+born: "1983-06-09"
+born_place: "San Diego, California"
 relevance: core
+bio: >-
+  Justin Benson directed "8" (2020), about a cunning octopus under the Antarctic ice, with his film-making
+  partner Aaron Moorhead. Born in San Diego, California, he made short films and commercials before the two
+  of them made their first feature, Resolution (2012), which was shown at the Tribeca festival. Spring
+  (2014), a horror romance, was praised by Richard Linklater and Guillermo del Toro. The Endless (2017) and
+  Synchronic (2019) followed. During the pandemic they made Something in the Dirt in Benson's own apartment,
+  with themselves as the actors. As a boy he was a fan of Marvel's Daredevil, and since 2025 he and Moorhead
+  have directed five episodes of Daredevil: Born Again. For Marvel they had already worked on Moon Knight
+  (2022) and led the directing of the second season of Loki (2023).
+timeline:
+- date: "1983-06-09"
+  text: "Born in San Diego, California"
+- date: "2012"
+  text: "Resolution, his first feature with Aaron Moorhead"
+- date: "2014"
+  text: "Spring"
+- date: "2017"
+  text: "The Endless, and co-founds Rustic Films"
+- date: "2019"
+  text: "Synchronic"
+- date: "2020-06-25"
+  text: "The Twilight Zone, \"8,\" as co-director"
+- date: "2022"
+  text: "Moon Knight"
+- date: "2023"
+  text: "Loki, second season"
+- date: "2025"
+  text: "Daredevil: Born Again"
 sources:
 - title: Justin Benson and Aaron Moorhead - Wikipedia
   url: https://en.wikipedia.org/wiki/Justin_Benson_and_Aaron_Moorhead
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Twilight Zone season 2 episode 8 review - The A.V. Club
   url: https://www.avclub.com/it-s-humanity-versus-cephalopods-in-an-eerie-but-soggy-1844228034
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - 2019-series
 categories:

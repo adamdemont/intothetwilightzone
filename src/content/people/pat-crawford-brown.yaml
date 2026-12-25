@@ -1,21 +1,43 @@
 name: Pat Crawford Brown
 roles:
 - actor
+died_place: "Woodland Hills, California"
 born: '1929-06-29'
 died: '2019-07-02'
 born_place: "New York City, New York"
-died_place: "Corona, California"
-bio: >-
-  Pat Crawford Brown appeared in "The Little People of Killany Woods" (1986), the 1980s revival's Irish fairy tale
-  with a science-fiction twist. A late-blooming character actress, she played Ida Greenberg on Desperate Housewives
-  and appeared in Sister Act and Coach.
 relevance: core
 ids:
   wikidata: Q433138
   imdb: nm0114390
+bio: >-
+  Pat Crawford Brown was Mrs. Finnegan in "The Little People of Killany Woods" (1986), about an Irishman
+  whose village does not believe what he has seen. It was one of her first parts. Born in New York City, she
+  had taught English at Carson High School in California, and became an actress only when she had retired.
+  Her first screen part was in the television film Do You Remember Love (1985). She was in Elvira: Mistress
+  of the Dark (1988) and The Rocketeer (1991), and was one of the nuns in the choir in both Sister Act
+  films. On television she was Alma Thorkelson in Coach, and she is best known as Ida Greenberg, in
+  Desperate Housewives (2004 to 2007). She died three days after her 90th birthday.
+timeline:
+- date: "1929-06-29"
+  text: "Born in New York City"
+- date: "1985"
+  text: "Do You Remember Love, her first screen part"
+- date: "1986-01-03"
+  text: "The Twilight Zone, \"The Little People of Killany Woods,\" as Mrs. Finnegan"
+- date: "1988"
+  text: "Elvira: Mistress of the Dark"
+- date: "1989"
+  text: "Coach, as Alma Thorkelson"
+- date: "1992"
+  text: "Sister Act"
+- date: "2004"
+  text: "Desperate Housewives, as Ida Greenberg"
+- date: "2019-07-02"
+  text: "Dies in Woodland Hills, California, aged 90"
 sources:
 - title: Pat Crawford Brown - Wikipedia
   url: https://en.wikipedia.org/wiki/Pat_Crawford_Brown
+  note: "Career, dates and places. Read 2026-12-25."
 - title: List of The Twilight Zone (1985 TV series) episodes - Wikipedia
   url: https://en.wikipedia.org/wiki/List_of_The_Twilight_Zone_(1985_TV_series)_episodes
 - title: "Wikidata: Pat Crawford Brown"
@@ -23,6 +45,7 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born place, died place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 categories:
 - people/actors

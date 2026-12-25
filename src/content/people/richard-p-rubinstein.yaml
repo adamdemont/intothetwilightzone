@@ -5,18 +5,40 @@ roles:
 - producer
 - executive producer
 - inspired creator
-bio: >-
-  Richard P. Rubinstein was executive producer of Tales from the Darkside (1983–88), the Twilight Zone-style anthology
-  he made with George A. Romero through their company Laurel Entertainment. He also produced Romero's Dawn of the
-  Dead and the anthology film Creepshow. His later productions include Pet Sematary (1989) and the miniseries Frank
-  Herbert's Dune (2000).
 relevance: tangential
 ids:
   wikidata: Q734155
   imdb: nm0748283
+bio: >-
+  Richard P. Rubinstein was the executive producer of Tales from the Darkside (1983 to 1988), a horror
+  anthology for television in the years of the Twilight Zone revival. Its makers went on to Monsters, in
+  1988. Born in Brooklyn, New York, he took a degree in business at Columbia University and began as a
+  production assistant on commercials. In the mid-1970s he and the director George A. Romero founded the
+  company Laurel Entertainment, and together they made Dawn of the Dead (1978) and Day of the Dead (1985).
+  He then produced several films from the books of Stephen King, among them Pet Sematary (1989) and The
+  Stand (1994). From 1996 he held the screen rights to Dune, and he was an executive producer of the films
+  of 2021 and 2024.
+timeline:
+- date: "1973"
+  text: "The Winners, as producer"
+- date: "1978"
+  text: "Dawn of the Dead"
+- date: "1983"
+  text: "Tales from the Darkside begins"
+- date: "1985"
+  text: "Day of the Dead"
+- date: "1989"
+  text: "Pet Sematary"
+- date: "1994"
+  text: "The Stand"
+- date: "2000"
+  text: "Frank Herbert's Dune, a miniseries"
+- date: "2021"
+  text: "Dune, as executive producer"
 sources:
 - title: Richard P. Rubinstein - Wikipedia
   url: https://en.wikipedia.org/wiki/Richard_P._Rubinstein
+  note: "Career, dates and places. Read 2026-12-25."
 - title: Tales from the Darkside - Wikipedia
   url: https://en.wikipedia.org/wiki/Tales_from_the_Darkside
 - title: "Wikidata: Richard P. Rubinstein"
@@ -24,7 +46,8 @@ sources:
   publisher: Wikidata
   note: "Wikidata item for the person, reached through the Wikipedia article this record cites (CC0). Gives: born, born place, identifiers (Wikidata, IMDb). Read 2026-11-29."
 research_confidence: medium
-last_verified: '2026-11-20'
+depth: A
+last_verified: '2026-12-25'
 tags:
 - Inspired creators
 categories:
