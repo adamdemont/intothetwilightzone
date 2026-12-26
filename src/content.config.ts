@@ -72,7 +72,7 @@ const common = {
   last_verified: z.string().optional(),
   // How sure the researcher is about the record as a whole (connections use their own `confidence`).
   research_confidence: z.enum(['high', 'medium', 'low']).optional(),
-  // People only: how much the page can honestly say, set once it has been researched (docs/plan.md, D1). A: a full
+  // People only: how much the page can honestly say, set once it has been researched (docs/archive/plan-2026-12-24.md, D1). A: a full
   // account; B: short, because little is published; C: role, episode and source only. Never shown to visitors.
   depth: z.enum(['A', 'B', 'C']).optional(),
   // How closely the item relates to the franchise: core (about The Twilight Zone itself),

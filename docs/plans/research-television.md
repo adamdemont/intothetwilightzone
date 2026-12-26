@@ -1,6 +1,6 @@
 # Content plan: Television
 
-**Date:** 2026-11-21 · **Status:** revision 3, for Adam's approval (checklist box 1 of 4) · **Checklist:** docs/RESEARCH_CHECKLIST.md, item 1
+**Date:** 2026-11-21 · **Status:** revision 3, for Adam's approval (checklist box 1 of 4) · **Checklist:** docs/archive/RESEARCH_CHECKLIST.md, item 1
 **Decisions so far:** docs/decisions/0002-television-structure.md (Adam, 2026-11-21 09:15 UTC)
 
 **What Adam set.**

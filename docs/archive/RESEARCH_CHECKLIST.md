@@ -1,3 +1,5 @@
+> **Archived 2026-12-26.** Every category here has been researched and built. What is open is in [plan.md](../plan.md); the process for a new category is in [CLAUDE.md](../../CLAUDE.md).
+
 # Research checklist: every category, one at a time
 
 **Started:** 2026-11-21. **Owner:** Adam decides; Claude researches and builds.

@@ -18,6 +18,8 @@
 // 10. A credited name has one spelling ("H.M. Wynant" and "H. M. Wynant" would make two people pages).
 // 11. Our own prose uses American spelling (quoted words, capitalized names and source titles keep theirs),
 //     and dates put the month first (October 2, 1959).
+// 13. Every record has a decision, so nothing waits hidden by accident; a duplicate stands for a record that is shown;
+//     no connection starts or ends at a duplicate, where nobody would see it.
 // 12. A published review follows docs/REVIEW_TEMPLATE.md: its sections in order, its length, a short plot, a spoiler
 //     line, sources, and no note to Adam left in it. A draft gets the same as a warning.
 import fs from 'node:fs';
@@ -114,6 +116,15 @@ if (fs.existsSync(ledgerFile)) {
     const col = key.split('/')[0];
     if (derived.has(col)) continue; // people and organizations can be derived from credits
     if (!records.has(key)) findings.push(`decisions.json: ${key} has no record (renamed or deleted?)`);
+  }
+  // Two stage productions sat hidden for a month because their decision was never written (found 2026-12-26).
+  for (const [key, d] of records) {
+    if (key.startsWith('blog/')) continue;
+    if (!ledger[key]) findings.push(`${key}: no decision in decisions.json, so the site does not show it (write include, exclude or pending)`);
+    if (d.duplicate_of && ledger[key]?.status === 'include' && ledger[d.duplicate_of]?.status !== 'include') findings.push(`${key}: stands for ${d.duplicate_of}, which is not shown`);
+    if (key.startsWith('connections/') && ledger[key]?.status === 'include') {
+      for (const end of [d.from, d.to]) if (records.get(end)?.duplicate_of) findings.push(`${key}: ${end} is a duplicate, so this link never shows; point it at ${records.get(end).duplicate_of}`);
+    }
   }
 }
 

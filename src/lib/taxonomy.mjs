@@ -509,7 +509,7 @@ export function sortKey(title) {
 export const CATEGORY = Object.fromEntries(TAXONOMY.map((c) => [c.slug, c]));
 const byTitle = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title));
 /**
- * The nine verbs (Adam, 2026-11-21; site/INFORMATION_ARCHITECTURE.md): what a visitor wants to do. Each
+ * The seven groups (Adam, 2026-11-28; docs/INFORMATION_ARCHITECTURE.md): what a visitor wants to do. Each
  * holds categories, A-Z; Discover opens the directories. Pages at /<verb>/; the old /explore/<group>/
  * pages redirect (OLD_GROUPS).
  */

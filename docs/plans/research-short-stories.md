@@ -3,7 +3,7 @@
 **Date:** 2026-12-02 · **Status:** self-approved for Adam. Adam (2026-12-02 00:50 UTC): "Work autonomously on A, B, C,
 and D until you have completed each. I won't be back online until 4am tomorrow." Short stories is one of the four.
 Every structural call below uses the recommended answer and is listed under *Decided here (Adam reviews later)*.
-**Checklist:** docs/RESEARCH_CHECKLIST.md, Read. **Follows:** docs/plans/research-read.md (the first pass, 2026-11-24,
+**Checklist:** docs/archive/RESEARCH_CHECKLIST.md, Read. **Follows:** docs/plans/research-read.md (the first pass, 2026-11-24,
 which made the 99 "stories behind the episodes"), docs/plans/research-books.md (anthology contents, Q4), decision 0005
 (records with sources are included), the Serling rule (anything he touched is in), "media are never categories",
 and the copyright rule (stories are linked and described in our own words, never copied).

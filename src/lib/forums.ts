@@ -1,4 +1,4 @@
-// The forums the site shows (docs/plan.md, T4). The database holds ten; three are shown, under the names below, until
+// The forums the site shows (docs/archive/plan-2026-12-24.md, T4). The database holds ten; three are shown, under the names below, until
 // their topics need more room. The other seven keep their addresses and their topics.
 export const FORUMS = [
   { id: 'original-series', title: 'The original series', about: 'Rod Serling, the 156 episodes, and the people who wrote, acted in and filmed them.' },

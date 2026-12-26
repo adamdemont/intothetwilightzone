@@ -1,12 +1,13 @@
 # Reviewing records
 
 Research documents everything even remotely related to *The Twilight Zone*. Adam then decides,
-record by record, what the public site shows. Every record starts **pending**.
+what the public site shows. Since 2026-11-23 a record with a source and a reason goes in without a record-by-record review, and only
+Adam removes one. `npm run check:data` fails on a record with no decision, so nothing waits hidden by accident.
 
 | Status | Public site (`main`) | Preview builds and `npm run dev` |
 |---|---|---|
 | `include` | shown | shown |
-| `pending` (default) | hidden | shown |
+| `pending` (or no entry, which the check refuses) | hidden | shown |
 | `exclude` | hidden | hidden (still listed on `/review/`) |
 
 ## Where decisions live

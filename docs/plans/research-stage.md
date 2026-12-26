@@ -1,6 +1,6 @@
 # Content plan: Stage
 
-**Date:** 2026-11-24 · **Status:** approved by Adam 2026-11-24 01:14 UTC ("good job", then "yeah" when asked whether that approves the plan with the suggested answers); Q1 to Q6 as suggested · **Checklist:** docs/RESEARCH_CHECKLIST.md, Watch > Stage
+**Date:** 2026-11-24 · **Status:** approved by Adam 2026-11-24 01:14 UTC ("good job", then "yeah" when asked whether that approves the plan with the suggested answers); Q1 to Q6 as suggested · **Checklist:** docs/archive/RESEARCH_CHECKLIST.md, Watch > Stage
 **Order:** Adam, 2026-11-24 01:07 UTC: finish the Watch group (Stage), then Listen (Music, then Podcasts).
 **Follows:** decision 0005 (records are included without item-by-item review; visitors' votes flag doubtful ones),
 decision 0006 (a likeness is "Compared to", never "Inspired by") and the Serling rule (anything Serling touched is

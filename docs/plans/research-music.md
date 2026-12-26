@@ -1,6 +1,6 @@
 # Content plan: Music
 
-**Date:** 2026-11-24 · **Status:** approved by Adam 2026-11-24 02:05 UTC ("approved"), with Q1 to Q6 as suggested (checklist complete) · **Checklist:** docs/RESEARCH_CHECKLIST.md, Listen > Music
+**Date:** 2026-11-24 · **Status:** approved by Adam 2026-11-24 02:05 UTC ("approved"), with Q1 to Q6 as suggested (checklist complete) · **Checklist:** docs/archive/RESEARCH_CHECKLIST.md, Listen > Music
 **Order:** Adam, 2026-11-24 01:07 UTC: finish Watch (Stage, done in PRs #55 and #56), then Listen: Music, then Podcasts.
 **Follows:** decision 0005 (records are included without item-by-item review; visitors' votes flag doubtful ones),
 decision 0006 (a likeness is "Compared to", never "Inspired by"), the Serling rule, and Adam's Movies answer Q3

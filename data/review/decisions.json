@@ -5764,11 +5764,6 @@
   "notes": "Approved by Adam 2026-11-20 (whole sheet)",
   "date": "2026-11-20"
  },
- "connections/alan-wake-series-remedy-entertainment-night-springs-show-within-a-game-alan-wake-ii-night---1959": {
-  "status": "include",
-  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
-  "date": "2026-11-20"
- },
  "connections/alf-dont-it-make-my-brown-eyes-blue--twilight-zone-1959": {
   "status": "include",
   "notes": "Approved by Adam 2026-11-20 (whole sheet)",
@@ -5815,11 +5810,6 @@
   "date": "2026-11-20"
  },
  "connections/are-you-afraid-of-the-dark--twilight-zone-1959": {
-  "status": "include",
-  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
-  "date": "2026-11-20"
- },
- "connections/asemblance--1959": {
   "status": "include",
   "notes": "Approved by Adam 2026-11-20 (whole sheet)",
   "date": "2026-11-20"
@@ -6435,9 +6425,9 @@
   "date": "2026-11-20"
  },
  "connections/fallout-3-bethesda-tranquility-lane--its-a-good-life": {
-  "status": "include",
-  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
-  "date": "2026-11-20"
+  "status": "exclude",
+  "notes": "The same link as connections/fallout-3-tranquility-lane-homage--its-a-good-life, which is shown.",
+  "date": "2026-12-26"
  },
  "connections/fallout-3-tranquility-lane-homage--its-a-good-life": {
   "status": "include",
@@ -7345,9 +7335,9 @@
   "date": "2026-11-20"
  },
  "connections/red-teds-road-show-twilight-zone-invaders--1959": {
-  "status": "include",
-  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
-  "date": "2026-11-20"
+  "status": "exclude",
+  "notes": "Replaced by connections/red-and-teds-road-show-pinball-1994-homage--the-invaders, which is shown and better sourced.",
+  "date": "2026-12-26"
  },
  "connections/robot-chicken--twilight-zone-1959": {
   "status": "include",
@@ -7969,11 +7959,6 @@
   "notes": "Approved by Adam 2026-11-20 (whole sheet)",
   "date": "2026-11-20"
  },
- "connections/the-simpsons-pinball-party-professor-frink-callout--1959": {
-  "status": "include",
-  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
-  "date": "2026-11-20"
- },
  "connections/the-simpsons-stop-the-world-i-want-to-goof-off--a-kind-of-a-stopwatch": {
   "status": "include",
   "notes": "Approved by Adam 2026-11-20 (whole sheet)",
@@ -8485,9 +8470,9 @@
   "date": "2026-11-20"
  },
  "connections/willy-wonka-the-chocolate-factory-pinball-time-enough-at-last-achievement--time-enough-at-last": {
-  "status": "include",
-  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
-  "date": "2026-11-20"
+  "status": "exclude",
+  "notes": "The same link as connections/willy-wonka-pinball-2019-homage--time-enough-at-last, which is shown.",
+  "date": "2026-12-26"
  },
  "connections/x-men-evolution-middleverse--twilight-zone-1959": {
   "status": "include",
@@ -36517,5 +36502,35 @@
   "status": "include",
   "notes": "Included 2026-12-25 on Adam's ask for fictional organizations and places beside the real ones.",
   "date": "2026-12-25"
+ },
+ "works/hole-in-the-wall-of-shadows-and-substance-2008": {
+  "status": "include",
+  "notes": "Included 2026-12-26: recommended include since November (the approved Stage plan covers it) but its decision was never written, so the site never showed it.",
+  "date": "2026-12-26"
+ },
+ "works/binghamton-university-twilight-zone-stage-2014": {
+  "status": "include",
+  "notes": "Included 2026-12-26: recommended include since November (the approved Stage plan covers it) but its decision was never written, so the site never showed it.",
+  "date": "2026-12-26"
+ },
+ "works/suny-oswego-serling-100th-lecture-screening-2024": {
+  "status": "exclude",
+  "notes": "Duplicate of works/everson-museum-rod-serling-before-the-twilight-zone, which is shown.",
+  "date": "2026-12-26"
+ },
+ "connections/alan-wake-night-springs-homage--1959": {
+  "status": "include",
+  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
+  "date": "2026-11-20"
+ },
+ "connections/asemblance-2016--1959": {
+  "status": "include",
+  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
+  "date": "2026-11-20"
+ },
+ "connections/simpsons-pinball-party-2003-homage--1959": {
+  "status": "include",
+  "notes": "Approved by Adam 2026-11-20 (whole sheet)",
+  "date": "2026-11-20"
  }
 }

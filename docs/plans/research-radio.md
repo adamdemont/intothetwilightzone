@@ -1,6 +1,6 @@
 # Content plan: Radio dramas
 
-**Date:** 2026-11-23 · **Status:** approved by Adam 2026-11-23 23:36 UTC (checklist box 1 of 4) · **Checklist:** docs/RESEARCH_CHECKLIST.md, item 3
+**Date:** 2026-11-23 · **Status:** approved by Adam 2026-11-23 23:36 UTC (checklist box 1 of 4) · **Checklist:** docs/archive/RESEARCH_CHECKLIST.md, item 3
 **Follows:** decision 0005 (records are included without item-by-item review; visitors' votes flag doubtful ones) and
 decision 0006 (a likeness is "Compared to", never "Inspired by").
 

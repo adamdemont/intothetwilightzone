@@ -1,6 +1,6 @@
 # Content plan: Movies
 
-**Date:** 2026-11-23 · **Status:** approved by Adam, 2026-11-23 19:35 UTC (revision 2, with his answers to Q1 to Q5) (checklist box 1 of 4) · **Checklist:** docs/RESEARCH_CHECKLIST.md, item 2
+**Date:** 2026-11-23 · **Status:** approved by Adam, 2026-11-23 19:35 UTC (revision 2, with his answers to Q1 to Q5) (checklist box 1 of 4) · **Checklist:** docs/archive/RESEARCH_CHECKLIST.md, item 2
 **Follows:** decision 0002 (Television), which already settled four things for Movies:
 - TV films live here.
 - A series' own feature-length documentary is listed here as well as on its series page.

@@ -1,6 +1,6 @@
 # Expert rounds
 
-What each round of the plan (docs/plan.md, R1 to R6) looked at, found and changed, in order. Times are when the work really
+What each round of the plan (docs/archive/plan-2026-12-24.md, R1 to R6) looked at, found and changed, in order. Times are when the work really
 happened. The experts are viewpoints taken on in turn, not real people.
 
 ## R1 The franchise

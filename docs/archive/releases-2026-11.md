@@ -1,0 +1,1804 @@
+# Release notes, November 2026
+
+The launch month and everything before it. Newer notes: [releases.md](../releases.md).
+
+## 2026-11-30 — 36 more pictures, and more festival and marathon history
+
+Visitors can now:
+- See a free-licensed picture on 12 more place pages (London's Ambassadors Theatre, Antioch Hall, the Vancouver,
+  Victoria, Toronto and Steveston filming cities, the California Tower of Terror, UCLA, the Vancouver Aquarium and
+  Leyte in 1944), 23 more organization pages (ABC, NBC, the Television Academy, the FCC, the sponsors' headquarters
+  and others) and two event pages. Each names its photographer, license and Wikimedia Commons page and opens in the
+  picture viewer.
+- Read about five more events: UCLA's 2024 "A Town Has Turned to Dust" and 2025 "The Big Tall Wish" screenings, the
+  Hancock Historical Museum's 2024 Serling lecture, Decades' 2022 and H&I's 2024 "Rod, White and Blue" marathons.
+- See second sources on the KTLA marathon records and the UCLA screening of The Loner.
+
+Known not to work yet:
+- Pictures of the Tower of Terror buildings in Florida, Paris and Tokyo, and of several filming locations, were left
+  out because the free files found showed a different place.
+
+## 2026-11-30 — Official theme music, clips and interviews play on the page
+
+Visitors can now:
+- Play 51 more videos and recordings on the pages they belong to, each posted by its rights holder and named on its
+  play button: Bernard Herrmann's Twilight Zone theme cues and his "Where Is Everybody?" and "Walking Distance" cues,
+  the Boston Pops' arrangement of the Constant theme, Jerry Goldsmith's movie overture, and the official releases of
+  the Manhattan Transfer, Golden Earring and Ventures songs.
+- Watch the official trailers for the 1983 movie and both seasons of the 2019 series, official clips on 9 classic
+  episode pages, Saturday Night Live's "Nightmare at 20,000 Feet" sketch, CBS Sunday Morning's look back, two Paley
+  Center panel clips, and the Disney parks' own Tower of Terror videos.
+- Hear Earl Hamner, Richard Matheson, Del Reisman, Burt Metcalfe, Shelley Berman, Robert Butler, Maxine Stuart, Lynn
+  Stalmaster, Jack Klugman and Kim Hunter talk about the show in the Television Academy Foundation's interviews, and
+  Rod Serling himself on the Library of Congress's and The Dick Cavett Show's channels.
+- Nothing loads from YouTube until the visitor presses Play (decision 0019).
+
+Known not to work yet:
+- No upload of the original Marius Constant recording by its rights holder was found, so the famous theme itself is
+  still a link, not a player.
+- The Herrmann cues name no album on YouTube; the pages give the track titles as YouTube lists them.
+
+## 2026-11-30 — Places and events say when, where and what is nearby
+
+Visitors can now:
+- See on every real place page where it is, what it is like today in plain words ("Open to visitors", "Still
+  standing", "Demolished"), its tie to the show as its own line, the events held there, and other places on the site
+  within 25 km (Rod Serling's statue lists the gazebo and carousel 200 m away).
+- Find 23 more places on the map: 13 positioned from OpenStreetMap (credited on each page) and 10 from the place's
+  own Wikipedia article, which is now cited too, as are 13 more second sources.
+- Read the same When, Where and Organiser lines on every event, festival, convention and lecture, with the venue
+  linked to its place page ("September 19–21, 2025" instead of "2025-09-19 to 2025-09-21").
+- Read about H&I's "A Toast to Twilight" New Year's marathon (its eighth run was 2025-26) and the Everson Museum's
+  2025 "Requiem for a Writer" evening in Syracuse; Syfy's New Year's marathon cites its 2025-26 schedule.
+
+Known not to work yet:
+- 20 real places still have only a town-level position: demolished backlot sets, private homes, whole cities and
+  archives inside larger buildings.
+- SerlingFest and the Rod Serling Film Festival were filed twice, as a place and as an event; the place pages now
+  forward to the event pages.
+
+## 2026-11-29 — 784 more credited pictures and 20 players
+
+Visitors can now:
+- See a picture on 784 more pages: 778 people (actors, writers, directors and crew) and 6 organizations
+  that had none. Each opens in the picture viewer and names its photographer or publisher, its license and its
+  Wikimedia Commons page; all are listed on the picture credits page.
+- Watch or listen right on the page to 20 videos and recordings posted by their own makers or keepers: Rod Serling's
+  UCLA talks (1966, 1971) and his 1969 Cal State Fullerton lecture, Anne Serling's 2025 Great Lives talk, the 1968
+  Smokey Bear PSA, Key & Peele's "Airplane Continental", the Late Show's "Just the Twists", The Carousel, official music
+  videos (2 Unlimited, 311, Ministry, Rage, Rockwell, Rush), and songs and a podcast episode from their own releases. Nothing loads from YouTube, Vimeo, Spotify or the Internet Archive until
+  Play is pressed.
+
+Known not to work yet:
+- Many people still have no picture: their Wikipedia article has no freely licensed lead photo, or the only one was a
+  frame from a film or episode, a cover, or showed someone else, and those were left out on purpose.
+- The picture credits page is long and slow to load on a phone.
+- No theme music plays yet: every upload of the Twilight Zone themes found so far is a fan's, so they stay links.
+
+## 2026-11-29 — Citations to a private copy of Wikipedia now go to Wikipedia; Discover counts fixed
+
+Visitors can now:
+- Follow 22 citations (awards, rankings and early reviews of the 1959 series) to the Wikipedia article itself. They
+  pointed to a copy of Wikipedia on a private server, some labelled with a magazine's name; each now says
+  "The Twilight Zone (1959 TV series) - Wikipedia". The copy no longer appears in Sources.
+- See the right counts for People (2,466) and Characters (922) on the home page and in the Discover menu. Characters
+  read 0 and People counted the characters too.
+
+**Known not to work yet:** nothing new.
+
+## 2026-11-29 — Where people were born and died, and links to IMDb and Wikidata
+
+Visitors can now:
+- See where 1,261 people were born and 771 died (city, then state for the United States or country elsewhere) in
+  the "At a glance" panel of their page, beside the date.
+- Follow links from 1,284 person pages to the person's IMDb page and Wikidata item.
+- Read 99 birth dates and 70 death dates that were missing before.
+- See the right date for 85 people whose date was wrong before: each disagreed with the Wikipedia article the record already cited, and
+  Wikidata agreed with Wikipedia. The record's sources now include the Wikidata item, with a note saying what changed.
+
+Every new fact comes from the Wikidata item of the Wikipedia article named for that person that the record already
+cited, never from a search by name, so a namesake cannot slip in.
+
+**Known not to work yet:** 16 people whose record and Wikidata disagree with no date in Wikipedia to settle it, and
+7 whose record seems to cite a namesake's article, got nothing new; neither did 70 people whose Wikipedia source is a
+disambiguation page, a film or a missing article, nor about 450 with no Wikipedia article cited. They are listed in
+the plan's "Found, for later".
+
+## 2026-11-29 — Design pass: home page, tables and record pages
+
+Visitors can now:
+- Jump straight to a section of a long episode, film or record page from the "On this page" bar under its facts
+  (Synopsis, How it ends, Legacy, Sources and the rest). It lists only the sections that page has. The series
+  pages' section bar now wraps the same way instead of scrolling sideways.
+- See the seven groups on the home page as four over three, each with the same icon as the menu.
+- Read every column of a table at the same size: short columns such as Series or Official were set in the tiny grey
+  used for counts. On wide screens the title column has more room, so titles wrap less.
+- See all of a group's toggles on a phone (Organizations, People, Characters...): they wrap onto a second line instead
+  of running off the edge.
+- Read "Did you know" and other running lists at a comfortable line length on wide screens.
+
+**Known not to work yet:** person pages use their own "On this page" list in the facts panel, not the bar.
+
+## 2026-11-29 — Picture viewer, play buttons and podcast audio
+
+Visitors can now:
+- Press any picture on a record page to open it large, move through all of that page's pictures with the arrows (or
+  the arrow keys, or a swipe on a phone), zoom in and out with the buttons (or + and -, 0 to fit), and read each
+  picture's full credit underneath. Pages with more than four pictures get a "View all" button.
+- Play a podcast episode right on the page: Play buttons on each podcast's page, in the podcast episode table and on
+  each Twilight Zone episode's "Podcasts" line open a player bar at the bottom of the screen. The audio streams from
+  the podcast's own feed.
+- Play videos and audio that their rights holders offer for embedding, with a play button that loads the host's
+  player only when pressed (decision 0019). The first ones are switched on in the next change.
+
+**Known not to work yet:** 169 of the 3,599 podcast episodes have no Play button, because their podcast's feed can't
+be read or lists no audio file; they still link to the episode's own page.
+
+## 2026-11-29 — Person pages rebuilt, and icons across the site
+
+Visitors can now:
+- Read a person's page as one story: who they are, then their facts at a glance beside the text (born, died and age,
+  the years of their Twilight Zone work, how many works on each series, links to Wikipedia, IMDb and Wikidata where
+  known), then their credits grouped by where they happened: each Twilight Zone series, the 1983 film, Night
+  Gallery, other film and television, radio, print. Each work is one row with every role and character on it, so
+  nothing is listed twice.
+- See who a person worked with most often: the people who share at least two credits with them on this site.
+- Find their way by icon: the seven menu groups, Search and Menu, and the outside-link icons now use Font Awesome Free
+  icons, hosted on this site (decision 0020). Typefaces and icons are credited on About.
+
+**Known not to work yet:** pictures on person pages still repeat in "Media and content" (the media work is changing
+how pictures are shown); people with no record of their own show credits only.
+
+## 2026-11-29 — Characters in Discover, and one row per site in Sources
+
+Visitors can now:
+- Open Characters in Discover, after People: all 922 characters in one table, with what kind of being each is, who
+  played them, the episodes or films they appear in, the series, and how many appearances. People now lists real
+  people and fans only.
+- See each site once in Sources: a site that answers at several addresses (Wikipedia, IMDb, YouTube, the Internet
+  Archive and about 35 more) is one row, its addresses listed under its name and its citations counted together.
+  1,100 rows become 1,051, and the feed download lists each site's feed once.
+
+**Known not to work yet:** nothing new.
+
+## 2026-11-29 — Television strictly A to Z, and what each pinball nod refers to
+
+Visitors can now:
+- Find the four Twilight Zone series under T in the Television table, like every other row (Adam: A to Z everywhere).
+  The 27 titles the series aired under abroad are no longer rows of their own; they stay on each series page.
+- Read what each of six pinball nods in Play refers to: the episode ("The Invaders", "Time Enough at Last"), the
+  original series' black-and-white look, or the 1993 Twilight Zone table, each from TV Tropes. Jack*Bot is marked
+  "Tie unconfirmed", because its source names no episode.
+
+**Known not to work yet:** nothing new.
+
+## 2026-11-29 — GitHub links follow the new account name
+
+Visitors can now:
+- Use the "open an issue on GitHub" link on About and the contribute links, which point straight to
+  github.com/adamdemont/intothetwilightzone after the GitHub account was renamed from fortechsupport.
+
+**Known not to work yet:** nothing new; the old addresses still redirect while nobody else claims the old name.
+
+## 2026-11-28 — Wikipedia citations and show names in titles
+
+Visitors can now:
+- Follow citations to Wikipedia itself: 9 links that went to copies of Wikipedia on IPFS now go to the article, with
+  labels that say so; four character pages lose a duplicate copy-link beside the real one.
+- Read sketch and segment titles that already end in brackets with the show after a colon ("Twilight Zone sketch
+  (Ariana Grande episode): Saturday Night Live, season 50 episode 3").
+
+**Known not to work yet:** four pinball rows in Play still say a nod to "The Twilight Zone or its 1993 pinball
+adaptation"; which one each means needs sources this environment cannot reach.
+
+## 2026-11-28 — Fixes from the review of the live site
+
+Visitors can now:
+- Sign in on a 320 px phone without the page scrolling sideways: the "I am human" check is the compact one on screens
+  narrower than 380 px.
+- Trust the "Show 100 more" and "Show all" buttons: they no longer show on tables with 100 rows or fewer, or when a
+  search finds nothing. A search or filter that finds nothing now says so in the table, with the way back.
+- Filter Television by Type and get what they asked for: the 27 titles the series aired under abroad are "Title abroad",
+  no longer "Series", and the movie's titles abroad are on the movie's page instead of the Television table.
+- Read shows' titles without doubled brackets ("Back to the Nursery (Muppet Babies, 1984)", "Patterns (Kraft
+  Television Theatre)").
+- See each thing to collect once in Collect: a boxed set listed on two episodes, or a release that also has its own
+  page, is one row. Film posters are named for their film.
+- See each post once in Posts (the Twilight Zone Museum answers at two addresses), with links free of tracking tags.
+- Read 21 source names as the sites call themselves, not their cut-off page titles ("Aquarium Drunkard", "WNYC").
+- On phones, the Official column reads "Official", not "Official: Official".
+
+**Known not to work yet:** the questions in the review (one row per site in Sources, titles abroad as table rows, the
+four series at the top of Television) wait on Adam.
+
+## 2026-11-28 — 70 more endings, from the Twilight Zone Wiki
+
+Visitors can now:
+- Reveal how 70 more episodes end: 41 from the 1985 series and 29 from the 2002 series.
+  Adam allowed the Twilight Zone Wiki as the source where no published review tells an ending; each is in our own
+  words, checked against the episode's synopsis, and links to the wiki page it came from. 266 endings in all.
+
+**Known not to work yet:** 64 episodes still have no ending (47 from 1985, 14 from 2002, 3 from 2019), because neither
+a review nor the wiki tells it; the list is in docs/plans/explore-framework-2026-11-28.md, section 7.
+
+## 2026-11-28 — Sources with feeds and posts, More to explore, and spoilers
+
+Visitors can now:
+- Browse every site this site cites (1,063) in Discover > Sources, with what kind of site it is, who runs it, how many
+  records cite it and its feed, and download every feed (or the filtered ones) as an OPML file for a feed reader.
+- Read Posts: the newest headlines from those feeds, with source, author, date and type, each linking to the original.
+  It refreshes every 6 hours; general news sites contribute only their posts about the show.
+- Find "More to explore" on episode and record pages: more with each person in the credits, related items by theme,
+  and Branches (what the episode came from and what came after it).
+- Read how an episode ends, hidden until a click opens the panel: every 1959 episode, 22 from 1985, 17 from 2019 and
+  Twilight Zone: The Movie, each in our own words and citing the published reviews it was written from. The same
+  reveal shows the answer in the Trivia quiz.
+- See Quotations, Fan art and In their own words in Legacy as kinds of their own.
+- Find the site's sourcing policy at /policy/.
+
+**Known not to work yet:** the 2002 series, 88 episodes of the 1985 series and three of the 2019 series have no ending
+yet, because no published review tells it. Posts holds the podcast episodes until the first feed run after this change adds the other sites' posts. (Later the same day:
+Adam published the 32 Easter eggs in the 2019 series, so Easter eggs now lists 11 works with 33 links.)
+
+## 2026-11-28 — Group pages with toggles, and a table made for each category
+
+Visitors can now:
+- Open Discover, View, Listen or Read and switch between its categories with one tap; each has its own address to
+  share (/view/movies/, /read/books/), and the group page reopens on the last one chosen.
+- Use a table made for each category: Television sorts by season and episode in air order and says where to watch;
+  Movies by year and running time; People by surname, birth, death and credits; Events by date; Comics and
+  Magazines by issue; and so on, with filters chosen for each.
+- Mark rows as watched, read, heard, owned or wanted, straight from the table, into My Zone.
+- Narrow Play, Collect and Legacy with one tap on a category, or let Surprise me pick something.
+- See every kind of link in Legacy on its own (adaptations apart from remakes, covers apart from samples...), and
+  every Collect item once, marked physical, digital or both.
+- Browse Sources: every site this site cites, how often, and its feed where one is known.
+- Get one of ten Twilight Zone-flavoured "page not found" messages.
+
+**Known not to work yet:** the Posts reader and feed export in Sources, the record pages' "More to explore",
+spoilers and the reveal animation (later steps of the plan). Sources' kinds and feeds are known for podcasts,
+website records and organizations only. Quotations, Easter eggs, Fan art and In their own words have no records yet.
+
+## 2026-11-28 — Discover first, and every category as one table
+
+Visitors can now:
+- Find the menu as Discover, View, Listen, Read, Play, Collect, Legacy. Discover holds Organizations, People, Places
+  and Events (it was called Meet; old /meet/ links still work).
+- See every entry of a category in one table, on its page: Organizations, People, Places, Events, Television,
+  Movies, Stage, Artwork, Music, Radio, Podcasts, Lectures, and each Read format. Search it, filter it by any column
+  (shelf, group, type, the episode a work points to, evidence, decade, official or not, relevance; for People,
+  Places and Organizations also where they appear), sort it by any column, and share the address of a filtered view.
+- Do the same on Play (every game, nods in other games, fan-made games and the games on this site), Collect
+  (everything to own, with physical or digital) and Legacy (every inspired work, by kind of link and category).
+- Read Short stories, which now also lists Rod Serling's own short story "First Squad, First Platoon".
+- Find the websites and fan sites under Legacy (old /reading/websites/ links still work).
+
+**Known not to work yet:**
+- Without JavaScript a table shows its first 100 rows only; the shelf pages list everything.
+- Physical or digital is "Not stated" for one item, the 2004 Tower of Terror promotional PC game: its only source
+  names no disc or download.
+- Physical or digital is "Not stated" for 25 items whose records do not say.
+
+## 2026-11-28 — Post-launch check: dead links replaced, three accessibility fixes
+
+Visitors can now:
+- Follow working links where 46 sources and listings had gone dead: podcast episodes of The Fifth Dimension and
+  Imagine if you Will open on Apple Podcasts, magazine cover credits point at ISFDB, and moved pages (Coast to
+  Coast AM, The Score, PBS American Masters and others) are linked at their new addresses. Where a page is gone
+  with no archived copy, the source is still credited and says so instead of leading to an error.
+- Hear the search box named "Search the site" in a screen reader, and move through the home page's Episode of the
+  day under a proper heading.
+- Use a "Connections" tab on series pages (it was "More").
+
+**Known not to work yet:**
+- 24 source entries point at pages that are gone with no archived copy anywhere; they keep their credit without a
+  link, and 8 of them now have a working source beside them.
+- About 3,100 outbound links could not be checked automatically because the sites refuse robots; they are not
+  known to be broken.
+
+## 2026-11-28 — Sign in with a Microsoft account
+
+Visitors can now:
+- Sign in or create an account with a personal Microsoft account (Outlook.com, Hotmail, Xbox) or a work or school
+  account, from the account page, once the site's Microsoft app registration is added (docs/ACCOUNTS_SETUP.md).
+- Link or unlink Microsoft sign-in on their account page, as with Google.
+
+**Known not to work yet:**
+- Some workplaces only let staff sign in to apps from verified publishers; people there may see a "needs admin
+  approval" page until the app's publisher is verified in Microsoft Entra.
+
+## 2026-11-28 — "Continue with Google" and "Download my data" work
+
+Visitors can now:
+- Sign in with Google from the account page. The build had turned the button into plain text because it
+  points at the accounts API rather than a page; links into /api/ are now kept, and the site check accepts them
+  only when the API has that route.
+- Download their data from the account page (the same fault had turned that button into text).
+
+**Known not to work yet:**
+- Nothing new.
+
+## 2026-11-28 — Launch check: every page answers, two dead mirror links fixed
+
+Visitors can now:
+- Follow the Wikipedia sources on the S.E.S., Van Morrison and L.A. Style "Twilight Zone" songs and the 1987 Writers
+  Guild award page; they pointed at an offline Wikipedia mirror and now go to Wikipedia itself.
+- Read two /Film articles that were taken down (Futurama's "Scary Door" parodies and the Forbidden Planet saucer)
+  through their Wayback Machine copies, on the six records that cite them.
+- Rely on the launch: all 6,949 pages in the sitemap answer, robots.txt allows search engines and names the sitemap,
+  and every page's canonical address is on intothetwilightzone.com.
+
+**Known not to work yet:**
+- About 50 links to other websites are dead and have no archived copy (the weekly link check lists them); they stay as
+  sources until a new address is found.
+
+## 2026-11-28 — The site is live at intothetwilightzone.com
+
+Visitors can now:
+- Open the site at https://intothetwilightzone.com. www.intothetwilightzone.com and preview.intothetwilightzone.com
+  redirect there, and every address uses HTTPS.
+
+**Known not to work yet:**
+- Networks that looked up the domain before the switch can show the old Bluehost page for up to an hour.
+- Members signed in on preview.intothetwilightzone.com sign in once more on the main address (passkeys still work).
+
+## 2026-11-28 — Email address for copyright notices
+
+Visitors can now:
+- Email copyright notices to dmca@intothetwilightzone.com, listed with the designated agent on /copyright/#agent.
+
+**Known not to work yet:**
+- The Copyright Office directory still lists the agent's original email; Adam can amend it to the dmca@ address.
+
+## 2026-11-28 — The last 14 checked photos
+
+Visitors can now:
+- See credited photos on 14 more people's pages: Charles Aidman, Jack Albertson, Theodore Bikel, Edward Binns,
+  Larry Blyden, Fred Clark, Robert Cummings, Joan Hackett, Jim Hutton, Cloris Leachman, Ross Martin, Martin Milner,
+  Howard Morris and Nehemiah Persoff. Each names its creator, license and Wikimedia Commons page. That finishes the
+  list of checked Commons pictures: 211 credited pictures are now on the site.
+
+**Known not to work yet:**
+- People and records without a free-to-use picture on Commons still show no photo; new pictures need a new
+  research round.
+
+## 2026-11-28 — Donations open on the Support hosting page
+
+Visitors can now:
+- Chip in for hosting with the "Donate through Ko-fi" button on the Support hosting page (/support/), which goes to
+  the site's Ko-fi page (ko-fi.com/intothetwilightzone). Ko-fi takes the payment on its own site, so this site never
+  sees payment details. The page's promises stand: no ads, donations only for running the site, and giving buys no
+  say over what it covers.
+
+**Known not to work yet:**
+- Nothing new.
+
+## 2026-11-27 — The 1985 theme in purple and black; easier small headings
+
+Visitors can now:
+- See the 1985 series theme as black with violet light glowing in from the sides and through the middle, closer to
+  the series' key art, instead of all shades of purple.
+- Read section titles below the main headings (h3 and smaller) in the same clean typeface in every theme; page
+  titles and main section headings keep each era's typeface.
+
+**Known not to work yet:**
+- The typefaces Adam named (Bernhard Modern, Venus Extended, Caslon Antique) are still free look-alikes.
+
+## 2026-11-27 — Ready to launch on intothetwilightzone.com; designated DMCA agent
+
+Visitors can now:
+- Read on the copyright page (/copyright/#agent) that the site has a designated agent registered with the U.S.
+  Copyright Office (effective November 25, 2026), with a link to the Copyright Office's directory entry.
+
+Behind the scenes: docs/DEPLOY.md now launches the public site from the existing Cloudflare project, which keeps
+fan accounts, votes and uploads working on the bare domain (decision 0016).
+
+**Known not to work yet:**
+- intothetwilightzone.com still shows Bluehost until Adam moves the nameservers (steps in docs/DEPLOY.md).
+
+## 2026-11-27 — Nightly photos: 41 more pictures
+
+Visitors can now:
+- See 27 more credited portraits on people's pages, among them Buster Keaton, Martin Balsam, Julie Newmar, Mickey
+  Rooney, Telly Savalas, Earl Hamner, Jerome Bixby, Lucille Fletcher, Damon Knight, Gladys Cooper, Jack Warden and
+  Gail Kobe, plus second pictures of Art Carney, Vic Morrow and Ida Lupino.
+- See 14 more pictures of places and studios: the Tower of Terror at Disney's Hollywood Studios, the Recreation Park carousel and
+  the Forum Theatre in Binghamton, Sage Chapel at Cornell, the Westport library, Point Dume, Lone Pine and the
+  Alabama Hills, Desolation Canyon in Death Valley, Universal's Courthouse Square, the UCLA library that holds the
+  Serling papers, the Directors Guild of America and the Paramount gate. Each picture names its photographer, its
+  license and where it came from, and is listed on the picture credits page.
+
+**Known not to work yet:**
+- 14 checked pictures are still waiting for the next nightly run (Edward Binns's failed to download tonight).
+- Three pictures were left out after a look: a Lone Pine Creek stream gauge (doesn't show the Alabama Hills location),
+  a Warner Bros. parking lot (nothing identifies the studio) and a Peter Falk premiere photo (his face is hidden).
+
+## 2026-11-27 — Collect and Legacy span every category
+
+Visitors can now:
+- Open Collect to find everything a fan can own, category by category: merchandise and home video; books, comics,
+  magazines and published scripts; score and soundtrack albums; and pinball, video, board and trivia games.
+- Open Legacy to browse what the show inspired two ways: by kind of link (homages, parodies, references,
+  adaptations, fan-made) or by category. Each category has its own page of unofficial and inspired works, from
+  Television (/legacy/series/) to Merchandise.
+
+**Known not to work yet:**
+- Legacy's category pages list works without the search filters' extra facets (type, decade) that some shelf pages
+  have; each shelf heading links to the full shelf.
+
+## 2026-11-27 — History joins Events
+
+Visitors can now:
+- Find the show's history under Events, beside the gatherings: honors and awards, premieres, production and
+  broadcast history, Rod Serling's life, and the trials, lawsuits and rights.
+- Reach the Timeline from the Events menu.
+- Keep using old links: /history/ and each History shelf open the same shelf under Events.
+
+**Known not to work yet:**
+- Nothing new.
+
+## 2026-11-27 — People in one place
+
+Visitors can now:
+- Switch between Real people, Characters and Fans on the People page. Fans gathers the community forums, fan
+  contributions, fan clubs, fan-made work and the well-known fans who have spoken about the show.
+- Search everyone, characters included, in one A to Z below the tabs.
+
+**Known not to work yet:**
+- Without JavaScript the three panels show one after another instead of as tabs.
+
+## 2026-11-27 — The new menu
+
+Visitors can now:
+- Use the menu Adam laid out: Meet, View, Listen, Read, Play, Collect and Legacy, each with its items in his order.
+- Find organizations, people, places and events together under Meet, and Artwork beside Television, Movies and
+  Stage under View. Lectures sit under Listen.
+- Pick a kind of game straight from Play: pinball, video games, board games, card games, mini golf, trivia (the
+  site's quiz and the published trivia games) and Six Degrees, plus the Episode finder and Episode of the day.
+- Keep using old links: /watch/ now opens View and /discover/ opens Legacy.
+
+**Known not to work yet:**
+
+## 2026-11-26 — Five era themes
+
+Visitors can now:
+- Pick one of five themes, each drawn from the key art of its era: 1959 series (black and white with rings receding
+  into the dark), 1983 movie (a starry night sky over a dusk horizon), 1985 series (violet dark, stars, worn antique
+  type), 2002 series (deep blue light and gold capitals) and 2019 series (a black starfield with a blue haze and
+  white titles).
+- See the 1959 series by default.
+
+**Known not to work yet:**
+- The site no longer follows a device's light or dark setting, and every theme is dark. A visitor who had chosen
+  Midnight or Paper now sees the 1959 series; one who chose an era theme keeps it under its new name.
+- The typefaces Adam named (Bernhard Modern, Venus Extended, Caslon Antique) are commercial; free look-alikes stand
+  in until a web licence is bought.
+
+## 2026-11-26 — Play on this site, Collect's shelves, Art and design
+
+Visitors can now:
+- Take a trivia quiz: ten questions a round about who wrote, directed and starred in each episode and when it
+  first aired, for one series or all four. Every answer links to the episode page and its sources.
+- Find the site's own games under Play: the quiz, Six degrees of the Zone, the Episode finder, Episode of the day
+  and the fan-made games.
+- Browse Collect by shelf straight from the menu: home video, toys and figures, trading cards, posters and prints,
+  screen-used props and costumes, and the rest, with a link to track their own collection.
+- Find title design, make-up, Night Gallery's paintings and cover art under Discover > Art and design.
+
+**Known not to work yet:**
+- The quiz asks about credits and air years only; questions about the stories themselves would need facts the
+  records don't hold yet in a form that can be checked automatically.
+
+## 2026-11-26 — Link icons
+
+Visitors can now:
+- See at a glance what kind of site a link goes to: an encyclopedia, a film database, a podcast, an archive, a
+  shop and so on. A small icon drawn for this site sits beside each link in source lists, link lists, Where to
+  watch and Media and content. No other site's logo is used.
+- Look up what each icon means on Sources and policy.
+
+**Known not to work yet:**
+- Sites the list doesn't know yet get the plain globe icon until they are added to src/lib/link-kinds.mjs.
+
+## 2026-11-26 — Seven verbs: Attend and Visit join Discover
+
+Visitors can now:
+- Use a shorter main menu of seven verbs: Watch, Listen, Read, Play, Collect, Discover and Meet.
+- Find Television first in Watch (then Movies and Stage), Music first in Listen (then Radio and Podcasts), and
+  Read's formats in the order Articles, Books, Comics, Essays, Magazines, Scripts, the stories behind the
+  episodes, Websites.
+- Find Events, Lectures and Places in Discover, after History and Legacy.
+- Switch between Real places and Settings with two tabs on the Places page. Links to /places/#settings open the
+  Settings tab.
+- Follow old links to /attend/ and /visit/, which now lead to Discover and Places.
+
+**Known not to work yet:**
+- On the home page, Meet sits alone on the last row of the verb tiles at desktop width.
+
+## 2026-11-26 — Cycle 20: four more story dates
+
+Visitors can now:
+- See when four more stories were first published, from ISFDB: Phyllis Eisenstein's "Lost and Found" (Analog,
+  October 1978), David Ely's "The Academy" (Playboy, June 1965), Richard Matheson's "The Funeral" (The Magazine
+  of Fantasy and Science Fiction, April 1955) and Christianna Brand's "The Sins of the Fathers" (The Fifth Pan
+  Book of Horror Stories, 1964). The lookup now checks every same-titled record and keeps only the right author's.
+
+**Known not to work yet:**
+- 10 stories are still undated. ISFDB has no record of nine of them ("A Question of Fear", "I'll Never Leave You
+  – Ever", "Soft, Sweet Sleep", "Stop Killing Me", "The Depository", "The Hitch-Hiker", "The Ring with the Red
+  Velvet Ropes", "The Witch" and "Tick of Time"). "All of Us Are Dying" first appears there after its episode aired.
+
+## 2026-11-26 — Cycle 19: fifteen more story dates
+
+Visitors can now:
+- See when fifteen more stories behind the episodes were first published, from ISFDB, with the ISFDB page as
+  the source. Seven of them used to say no source gave where they first appeared. Among them: John Collier's
+  "The Chaser" (The New Yorker, 28 December 1940), Davis Grubb's "The Horsehair Trunk" (Collier's, May 1946),
+  Dulcie Gray's "The Fur Brooch" (The Seventh Pan Book of Horror Stories, 1966) and two stories from More Tales
+  of Unease (1969).
+
+**Known not to work yet:**
+- 14 stories are still undated. ISFDB has no record of seven of them, the records it has for six more are by
+  other writers, and "All of Us Are Dying" first appears there after its episode aired. Those need a printed
+  source such as the authors' collections.
+
+## 2026-11-26 — Cycle 18: three more story dates
+
+Visitors can now:
+- See when three more Night Gallery source stories were first published, from ISFDB: Everil Worrell's "The
+  Canal" (Weird Tales, December 1927), August Derleth's "The Dark Boy" (The Magazine of Fantasy and Science
+  Fiction, February 1957) and Alice-Mary Schnirring's "The Dear Departed" (Weird Tales, May 1944).
+
+**Known not to work yet:**
+- 28 stories are still undated: ISFDB had no match for 3, and it timed out on the other 25 on 2026-11-26. The lookup now waits up to a
+  minute per page and will be run again when ISFDB answers faster.
+
+## 2026-11-26 — Cycle 17: when twelve episode stories were first published
+
+Visitors can now:
+- See a "First published" date on twelve more of the stories behind the episodes, taken from the Internet
+  Speculative Fiction Database (ISFDB), with the ISFDB page linked as the source. Six of them used to say no source
+  gave where they first appeared. Price Day's "Four O'Clock" is now shown in Alfred Hitchcock's Mystery Magazine
+  (April 1958), and R. Chetwynd-Hayes's "Housebound" in The Third Fontana Book of Great Horror Stories (1968).
+  Stephen Hall's "By One, By Two and By Three" (Night Gallery's "There Aren't Any More MacBanes") is shown in
+  Temple Bar (December 1887), and Jeffry Scott's "Out of the Country" in Tales of Unease (1966).
+
+**Known not to work yet:**
+- ISFDB answers slowly, so the first run read only 16 of the 44 undated stories before it was stopped. A second
+  run with time limits is reading the rest. For three stories ISFDB had no match ("A Question of Fear", "I'll Never
+  Leave You – Ever" and Phyllis Eisenstein's "Lost and Found"). "All of Us Are Dying" stays undated, because ISFDB's
+  only printing (Rogue, October 1961) came after the episode aired.
+
+## 2026-11-26 — Cycle 16: three more archived copies, one podcast link repaired
+
+Visitors can now:
+- Open the Musicnotes sheet-music listing, the Downpour audiobook page for The Twilight Zone Companion and the
+  student essay "Thirty Minute Reality Check" through their Internet Archive copies; the live pages are gone.
+- Follow the Entering the Fifth Dimension episode link: its feed glued the site address onto the front of the
+  link, so it led nowhere. The weekly feed reader now repairs links like that on its own.
+
+**Known not to work yet:**
+- The weekly link check (2026-11-26) now reports 51 broken links, down from 127. The rest have no archived copy;
+  most are podcast episode pages the podcasters removed, shop listings, and sites that may be turning away
+  automated readers. They stay on the report for a person to check.
+
+## 2026-11-26 — Cycle 14: sources point at the real Wikipedia pages, no repeated sources
+
+Visitors can now:
+- Follow the season sources on about 150 episode and story pages to Wikipedia itself. They used to go through two
+  copy sites (goodoldtv.com and gilligansisland.org) that have since dropped those pages.
+- Read source lists without repeats: 54 pages listed the same Wikipedia season page twice (once directly, once
+  through a copy site), and 44 others (the Gold Key comics, two essays, two podcasts, two Night Gallery theme
+  pages, Mark Snow and the subreddit) listed one link twice.
+
+**Known not to work yet:**
+- About 45 links answer "page not found" to the weekly check and have no archived copy. Several of those sites
+  (authorwars.com, hakes.com, aol.com, yahoo.com, the Television Academy) still list the pages in web search, so they
+  may be turning away automated readers rather than gone; they stay on the report for a person to check.
+
+## 2026-11-26 — Cycle 13: search results first on phones
+
+Visitors can now:
+- Search on a phone and see the results straight away. The five filters (decade, series, theme, type, writer) used to
+  fill the first screen above the results; on narrow screens they now fold behind a "Filters" button. On wider
+  screens they stay beside the results as before.
+
+**Known not to work yet:**
+- Nothing new.
+
+## 2026-11-26 — Cycle 12: five more sources fixed, cleaner search results
+
+Visitors can now:
+- Follow the source links on five pages that pointed at Wikipedia articles that don't exist: Logan's Run and What
+  Dreams May Come (Matheson's novel) now reach their articles, Are You Afraid of the Dark? reaches the series
+  article, Editorial Novaro reaches the Spanish Wikipedia article (there is no English one), and Gauntlet Press now
+  cites the publisher's own page for its Serling script volumes.
+
+- Read cleaner search results. Excerpts no longer run the page's buttons and picture credits into the text
+  ("Willoughby. DiscussFan contributions James Daly…"), facts read "First aired May 6, 1960" instead of "First
+  airedMay 6, 1960Runtime25 minutes", and the search term is marked in the theme's own colours instead of bright
+  yellow.
+
+**Known not to work yet:**
+- The dead links with no archived copy listed under Cycle 11 are unchanged.
+
+## 2026-11-26 — Cycle 11: dead links fixed or swapped for archived copies
+
+Visitors can now:
+- Follow sources that had gone dead. 67 pages that no longer exist (MeTV stories, the Twilight Zone Museum's old
+  pages, the Pacifica Radio Archives, convention and festival pages, closed podcast hosts and more) now open the
+  Wayback Machine's saved copy instead, on about 220 links across the site.
+- Follow links that used to go through mirror or proxy sites (45worlds, Cambridge Core, Rotten Tomatoes, Wikipedia
+  copies, Reddit and others); they now go straight to the original site. Four Wikipedia links that were cut off at a
+  comma now reach the right article.
+- See Event venues on the map: their colour was near-white and vanished on the map tiles; it is now dark teal.
+
+**Known not to work yet:**
+- About 60 dead links have no archived copy and no known new address (for example the authorwars.com magazine
+  covers, TwilightZonePod.com episodes, several fifthdimension.libsyn.com episodes, chartable.com and two Audible
+  pages). They stay listed in the weekly link report until a replacement is found.
+- Five English Wikipedia links point at articles that don't exist (Editorial Novaro, Gauntlet Press, Logan's Run
+  (novel), What Dreams May Come (novel), Are You Afraid of the Dark? (1990 TV series)); the right titles still need
+  checking from a network that reaches Wikipedia.
+- About 3,100 links couldn't be checked because those sites turn away automated readers.
+
+## 2026-11-26 — Nightly photos: 27 more portraits
+
+Visitors can now:
+- See a credited photograph on 27 more people's pages, among them Agnes Moorehead, Burgess Meredith, Jack Klugman,
+  Cliff Robertson, Inger Stevens, Anne Francis, Martin Landau, Richard Matheson, George Clayton Johnson, Jonathan
+  Winters, Robert Duvall and William Shatner, plus a second picture of Bill Mumy as an adult. Each names its
+  photographer, its license and where it came from, and is listed on the picture credits page.
+
+**Known not to work yet:**
+- 58 checked pictures are still waiting; the nightly run adds the next batch, as Wikimedia allows only a few
+  downloads an hour.
+
+## 2026-11-26 — Cycle 10: printing and home-screen icons
+
+Visitors can now:
+- Print any page, or save it as a PDF, and get dark text on light paper whatever theme they read in (the dark and era
+  themes used to print pale text that almost vanished on white paper). Facts tables and pictures no longer split
+  across pages.
+- Add the site to an iPhone or iPad home screen and see its own icon, and see the icon in browsers that can't show
+  the drawn one.
+
+**Known not to work yet:**
+- Nothing new.
+
+## 2026-11-26 — A "Support hosting" page, and a weekly check for dead links
+
+Visitors can now:
+- Read how the site is kept free of ads and money, and how to help: corrections, photographs, the community, and
+  (soon) a donation towards hosting. It's linked from the footer under "This site".
+
+Behind the scenes, a weekly check now lists links to other websites that have gone (404, 410 or a vanished site),
+so they can be fixed or swapped for an archived copy.
+
+**Known not to work yet:**
+- The donate button is hidden until the site's Ko-fi page exists; until then the page says donations aren't open yet.
+
+## 2026-11-26 — Cycle 7: easier with a screen reader, a keyboard or larger text spacing
+
+Visitors can now:
+- Move through every page by headings with a screen reader without gaps: the nine section pages, Viewing paths and
+  125 television and film pages used to jump from the title straight to smaller headings.
+- Hear how many results a search found once they stop typing.
+- Read the site at 320 px with wider letter, word and line spacing (as some readers set for dyslexia) without the
+  Menu button being pushed off the screen.
+
+Checked and already fine: the skip link, a visible focus ring on everything reachable by keyboard, Escape closing the
+menus and returning focus, no looping animation for visitors who ask for reduced motion, and a "opens in a new tab"
+note on every link to another site.
+
+**Known not to work yet:**
+- The map's pins can't be reached by keyboard; the list of places beside the map (with "Show on the map" buttons)
+  is the keyboard route.
+
+## 2026-11-25 — 37 more credited photographs: filmmakers, actors and filming locations
+
+Visitors can now:
+- See credited photographs of Bernard Herrmann, Jerry Goldsmith, Jordan Peele, John Landis, Joe Dante, Wes Craven,
+  Harlan Ellison, Ray Bradbury, Leonard Nimoy, George Takei, Ron Howard, Carol Burnett, Robert Redford, Dennis Hopper,
+  Charles Bronson, Don Rickles, Dean Stockwell, Lee Marvin, Telly Savalas, Elizabeth Montgomery and Ida Lupino.
+- See Ford's Theatre (outside today, in the 1860s, and the Lincoln box), Death Valley (Zabriskie Point, Mesquite Flat
+  dunes, Badwater), Piru, Gastown, the Fairmont Empress, Rogers Arena, the Dachau gate, SUNY Broome, Elmira College in
+  1909, the CBS Building, Paramount's gate and the American Heritage Center.
+
+**Known not to work yet:**
+- 85 more checked pictures are still to come in the nightly runs. Two were left out because the person shown could
+  not be told apart from others in the frame (a Spielberg masterclass stage and a Lanigan's Rabbi still).
+- When fan votes can't load (offline, or a copy of the site without the accounts service), the buttons bar keeps
+  an empty space where the vote buttons would go. Giving the space back made pages jump, so it stays for now.
+
+## 2026-11-25 — Cycle 6: pages that hold still, faster repeat visits, better search listings
+
+Visitors can now:
+- Read a record page on a phone without it jumping as it loads: the Favorite, Later and vote buttons, the search box
+  and the web fonts all arrive into space kept for them (layout shift fell from up to 0.38 to about 0.001).
+- Load fonts and photographs from their browser's cache on later visits.
+- Find the site's pages more easily in search engines once it launches: a sitemap lists all 6,937 public pages, and
+  books, songs, radio plays, essays, magazines, podcasts, quotes, archive holdings and organizations now describe
+  themselves to search engines the way episodes, films, people and places already did.
+
+**Known not to work yet:**
+- The sitemap is only offered to search engines by the public build (preview builds ask them to stay away).
+
+## 2026-11-25 — 8 more filming-location and studio photographs
+
+Visitors can now:
+- See credited photographs of MGM's Culver City studio (today and as the Triangle studio in 1916), Pacific Ocean Park in
+  two period postcards, the Olancha Dunes, Moorpark College, Mirabito Stadium in Binghamton and Ithaca College.
+
+**Known not to work yet:**
+- About 120 more checked pictures wait on Wikimedia's download limit (roughly 8 an hour from this site's tools).
+
+## 2026-11-25 — Cycle 5: more photographs, a friendlier 404, era themes checked on phones
+
+Visitors can now:
+- See 8 more credited photographs: Eileen Ryan, Pat Hingle and Pippa Scott, CBS Television City, Elmira College's gate,
+  Bastion Square in Victoria (a 2019 series location) and Currahee Mountain.
+- See a record's main picture first on a phone, with its smaller pictures after it.
+- Land on a "page not found" that carries the same illustrated header as the rest of the site.
+- Use each era theme on a phone with the same guarantees as Midnight and Paper: the automated check now confirms no
+  sideways scrolling and the title in the top third at 320 px in all four era themes.
+
+**Known not to work yet:**
+- About 130 more checked pictures are still downloading at the pace Wikimedia allows; they follow in small batches.
+
+## 2026-11-25 — 76 credited photographs
+
+Visitors can now:
+- See 76 public-domain and Creative Commons photographs across 105 records: 35 episodes of the 1959 series in their
+  CBS press photographs, 12 photographs of Rod Serling from 1943 to the 1970s, cast portraits, the Night Gallery pilot,
+  Serling's grave, Walk of Fame star and Binghamton marker, Antioch College, the Almeida Theatre and the 1986-87 trial.
+  Each is credited under the picture and in full on the Image credits page.
+
+**Known not to work yet:**
+- About 140 more checked pictures (composers, writers, revival-era people, filming locations, CBS Television City)
+  are still downloading: Wikimedia limits how fast this site's tools may fetch.
+
+## 2026-11-25 — Photo strip on the home page, and fixes from a second read
+
+Visitors can now:
+- Browse a strip of credited photographs on the home page, each opening the record it shows.
+- Read a record with many pictures without scrolling past them: three show under the title and "All N pictures"
+  opens them on the Image credits page, filtered to that record.
+- Hear each picture's own description with a screen reader (the picture is no longer a link that replaced it), and
+  reach its full credit from the "Credit" link under it.
+- Clear a search and get the starting suggestions back, with the address cleared too.
+- See record titles, not file names, in the Image credits page's "Shown on" links.
+- Keep the browser's toolbar in the chosen theme's color. The 1959 film grain now settles after a few seconds.
+
+**Known not to work yet:**
+- Link previews use the record's WebP picture; a few older preview services only read JPEG or PNG.
+
+## 2026-11-25 — A picture on every page
+
+Visitors can now:
+- See a photograph beside the title of records that have a public-domain or Creative Commons one: so far Rod Serling
+  and 31 publicity photographs of the 1959 series and its cast, each with its maker, license and source under it and
+  in full on the Image credits page. A record with several pictures shows the rest beneath its title.
+- See an illustration drawn for this site on every other record page (a television for episodes, a reel for films,
+  a record for songs, a pin for places, a monogram for people...) and on every Watch, Listen, Read... page and
+  category page, in the colors of the chosen theme (decision 0009).
+- Find the pictures in the Media Library and on the records they show, and see a record's own photograph when its
+  page is shared in a message or post.
+- Search with suggestions to start from and every section to browse, see pictures beside results, and share a
+  search by its address.
+
+**Known not to work yet:**
+- Most people, places and later series have no free picture yet; more are being added.
+- Phones skip the illustration on Watch, Listen and category pages to keep lists near the top.
+
+## 2026-11-25 — Choose a theme from the show's eras
+
+Visitors can now:
+- Pick a theme from the new Theme menu at the top of every page (in the Menu on phones): 1959 Original (black and
+  white with film grain, photographs in grey), 1985 Neon, 2002 Steel and 2019 Crimson, as well as Midnight, Paper or
+  whatever their device prefers. The site remembers the choice (decision 0010).
+- See pages cross-fade as they move between them, cards lift under the pointer and menus unfold. Devices set to
+  reduce motion get none of it.
+
+**Known not to work yet:**
+- The browser's own toolbar color stays Midnight or Paper whatever the theme.
+
+## 2026-11-25 — Community in the menu, a fixed phone home page, credited pictures
+
+Visitors can now:
+- Find the forums from the main menu: Meet has a Community column (Forums, Fan contributions, Community
+  guidelines), and Community is in the bar at the top of every page.
+- Read the whole home page on a phone: the headline, search box and buttons ran past the right edge of narrow
+  screens and were cut off. The accessibility check now fails on any content cut off like that.
+- Reach every "Also listed in" link on a phone: they scroll sideways instead of being hidden behind "…".
+- See a credited picture beside a record's title when a public-domain or Creative Commons one exists, with every
+  picture's maker, license and source on the new Image credits page (decision 0009).
+
+**Known not to work yet:**
+- Pictures arrive in the next change; until then the Image credits page is empty.
+
+## 2026-11-25 — Fan accounts switched on
+
+Visitors can now:
+- Create an account with a passkey on preview.intothetwilightzone.com, keep Favorite, Later and checklist lists
+  in it, vote thumbs up or down, post in the ten forums, suggest additions and share files for review. The
+  database, uploads bucket and "I am human" check are now connected in Cloudflare.
+- See the current site at preview.intothetwilightzone.com again: from 2026-11-21 until today it kept showing an
+  older build (docs/DEPLOY.md now says how to spot that).
+- Whoever sets the database up again pastes one ready-made line into the D1 console
+  (migrations/console/all-in-one-line.sql, kept in step with the migrations by `npm run check:server` in CI).
+
+**Known not to work yet:**
+- Email sign-in links and Google sign-in are off; passkeys only.
+- Vote alerts appear only on the Moderation page; no email yet.
+
+## 2026-11-24 — Every Gold Key issue credited
+
+Visitors can now:
+- See the creators of Gold Key's Twilight Zone #78-88 (1977-1978), among them Frank Bolle, Mike Roy, Luis Dominguez,
+  Jack Sparling, Stanley and Reginald Pitt and Frank Miller, from the Grand Comics Database's credits. Every
+  regular Gold Key issue now lists its creators.
+- See, on Dan Curtis Giveaways #3, the Star Trek Comics Checklist's account of the 1974 set of nine vending-machine
+  mini-comics it belongs to.
+
+**Known not to work yet:**
+- Five comics still have no creators because no page read names them: Dan Curtis Giveaways #3, the three Cayuga
+  mini-comics and the Whitman-logo editions (which share the Gold Key issues' credits). The Midnight Sun has no
+  illustrator named.
+
+## 2026-11-24 — Gold Key #65-77 credited
+
+Visitors can now:
+- See the creators of Gold Key's Twilight Zone #65-77 (1975-1977), among them Jose Luis Garcia-Lopez, Alex Niño,
+  Don Glut, Bob McLeod, Steve Skeates and Jesse Santos, from the Grand Comics Database's credits.
+
+**Known not to work yet:**
+- 11 Gold Key issues (#78-88) are still being read in paced rounds.
+
+## 2026-11-24 — Twelve more Gold Key issues credited
+
+Visitors can now:
+- See the creators of Gold Key's Twilight Zone #52-56 and #58-64 (1973-1975), including Walter Simonson, Arnold Drake,
+  Himilce Novas, Ricardo Villamonte and Adolpho Buylla, from the Grand Comics Database's credits.
+
+**Known not to work yet:**
+- 24 Gold Key issues (#65-88) are still being read in paced rounds.
+
+## 2026-11-24 — Credits for the Walker graphic novels, the Dell comics and more Gold Key issues
+
+Visitors can now:
+- See who adapted and drew each of Walker & Company's eight Twilight Zone graphic novels (2008-2009): Mark Kneece with
+  Dove McHargue, Rebekah Isaacs, Robert Grabe, Rich Ellis and Chris Lie.
+- See who wrote and drew Dell's four Twilight Zone comics (1961-1962), as identified by comics historian Martin
+  O'Hearn: Leo Dorfman's stories with art by Reed Crandall, George Evans, Mike Sekowsky and Frank Frazetta.
+- See the team behind BOOM! Studios' *Planet of the Apes: Visionaries*, drawn from Serling's unfilmed screenplay.
+- See the creators of six more Gold Key issues (#34-38 and #51), including Len Wein's scripts and Al Williamson's art.
+
+**Known not to work yet:**
+- 36 Gold Key issues (#52-56, #58-88) are still being read in paced rounds.
+- *The Midnight Sun* has no illustrator yet, and the Dan Curtis giveaway and the three Cayuga mini-comics have no
+  credits: no page read names them.
+
+## 2026-11-24 — Article bylines finished, more Gold Key credits
+
+Visitors can now:
+- Read the author and date of 52 more articles, essays and interviews (111 in this pass, every article with a page of
+  its own), from J. W. McCormack's "The Twilight Zone from A to Z" (New York Review of Books) to Arlen Schumer's essay
+  on "Where Is Everybody?" (Den of Geek).
+- See where the Rod Serling Memorial Foundation's reprints first appeared, such as Christopher Conlon's essays in
+  Filmfax and Simian Scrolls and Gene Grey's 1994 Binghamton Press & Sun-Bulletin article.
+- See the creators of six more Gold Key Twilight Zone issues (#28-33, 34 in all), including George Evans, Jose Delbo,
+  Mike Sekowsky and Frank Bolle.
+
+**Known not to work yet:**
+- 60 comics have no creators yet; the Gold Key issues are still being read in paced rounds.
+- 84 articles have no author and 35 no date: their pages name none, or the site refuses automated reading (the plan
+  lists each reason).
+- 31 books still have no date.
+
+## 2026-11-24 — More Gold Key credits and article bylines
+
+Visitors can now:
+- See the creators of 10 more Gold Key Twilight Zone issues (28 in all), including stories inked by Frank Frazetta
+  and Al Williamson's layouts for Reed Crandall.
+- Read the author and date of 32 more articles and interviews (59 in this pass), from Grantland's "Requiem for Rod
+  Serling" to the Village Voice's review of Arlen Schumer's book.
+- Find "Congress Remains in the Twilight Zone" credited correctly to columnist David Rossie (2000), not to Serling.
+- See publication years for Sci Fi TV (1995), The Gospel According to Science Fiction (2007) and Beyond Peyton Place
+  (2008).
+
+**Known not to work yet:**
+- 66 comics, 118 essays (author), 63 essays (date) and 31 books (date) are still being filled in, in paced rounds.
+
+## 2026-11-24 — More cover artists, Gold Key comic credits, essay bylines
+
+Visitors can now:
+- See who made the cover of 40 of the 60 issues of The Twilight Zone Magazine (23 more than before), among them Ralph
+  Mercer, Clayton Campbell, Malcolm McNeill, Walter Velez, Carl Wesley, Richard Newton and Hajime Sorayama, each read
+  from the issue's own contents page, a review of the issue or a catalogue record, and linked to the artist's page.
+- See who wrote, drew, inked and lettered 18 issues of Gold Key's Twilight Zone comic (1962-1974), such as Dick Wood,
+  Leo Dorfman, Frank Thorne, Reed Crandall, Alex Toth and the painted covers of George Wilson, from the Grand Comics
+  Database's credits.
+- Read the author and date of 27 more articles, essays and interviews, from each article's own page.
+- Learn that Rod Serling wrote the foreword to Johnny Hart's B.C. Strikes Back, and when Patterns (1957) and the Night
+  Gallery Reader (1987) were published.
+
+**Known not to work yet:**
+- 8 magazine covers have no credit in any source we can read.
+- 76 comics, 135 essays (author) and 77 essays (date), and 34 books (date) are still being filled in, in paced rounds.
+
+## 2026-11-24 — Magazine cover artists, more first printings, three reference sites
+
+Visitors can now:
+- See who painted or photographed the cover of 17 issues of The Twilight Zone Magazine, from Jim Warren's first issue
+  (April 1981) and Magritte's "The Pleasure Principle" (May 1981) to Gahan Wilson, J. K. Potter and Gottfried Helnwein,
+  each linked to the artist's page and listed under Artwork, Cover and comic art. Eleven more issues say what their
+  cover shows (a film still, a photograph of Stephen King, a book cover reused).
+- Read where sixteen more source stories first appeared or the earliest printing we found, such as "Button, Button" in
+  Playboy (June 1970) and "The Valley Was Still" in Weird Tales (August 1939).
+- Find three more reference sites: The Classic TV Archive's episode guide and TVmaze's guide (on the 1959 series page)
+  and NightGallery.net (Read, Websites).
+- See the publication dates of the four Japanese "Mysteri Zone" volumes and the two Italian story collections.
+
+**Known not to work yet:**
+- 41 Twilight Zone Magazine issues have no cover credit: their catalogue pages name no artist.
+- 25 source stories have no date and 14 a year only; 38 books still have no publication date.
+- Comic creators are missing on 94 issues, because the Grand Comics Database cannot be read automatically.
+
+## 2026-11-24 — The stories behind the episodes, and a tidier Read shelf
+
+Visitors can now:
+- Browse **The stories behind the episodes** (Read): a page for each published story, radio play or book an episode
+  of The Twilight Zone or a Night Gallery segment adapts, from Damon Knight's "To Serve Man" to H. P. Lovecraft's
+  "Pickman's Model", grouped by show. Each says who wrote it, who wrote the teleplay and, where a source we read says
+  so, the magazine or book it first appeared in.
+- See on every episode page the story it is **based on**, linked, and an **In print** list of the books, comics,
+  magazines and essays that reprint, adapt or discuss that episode. Night Gallery segments link their stories too.
+- Find every book on one shelf only: script books now sit on Scripts and teleplays alone, every book has a group, and
+  Matheson's and Bradbury's novels sit under "Books by the show's writers" instead of under Night Gallery.
+- Find Rod Serling's own books (his story collections, the Night Gallery books, Patterns and the Gauntlet script
+  volumes) in "Rod Serling's own writing", beside his articles and talks.
+- Read twenty more reviews, from the New York Times on Patterns (1955) to AudioFile on the radio dramas (2005).
+
+**Known not to work yet:**
+- Some stories have no first publication yet: each page says so. Ten episodes credited only "from a story by" someone
+  have no story page, because no source names the story.
+- Three AudioFile reviews now redirect to another site, so their verdicts could not be read.
+
+## 2026-11-24 — Every show's discs beside Where to watch
+
+Visitors can now:
+- See, beside "Where to watch" on 149 of the 155 show pages, which DVD, Blu-ray, VHS or LaserDisc sets hold the show,
+  with the label, region and date, or a plain line saying Wikipedia lists none, or that the episodes were lost or
+  wiped. Each line links to the Wikipedia article it came from and says when it was read.
+- Find, on 28 episode pages, the set that holds that very episode (for example Star Trek's "The Man Trap" on the
+  remastered Season 1 set, or Northern Exposure's episode on The Complete First Season).
+
+**Known not to work yet:**
+- The Simpsons, Futurama, WandaVision, The Catholic Hour and Tales of the Unusual have no disc line yet, and Lights
+  Out's page is the radio series, which has no Where to watch box.
+- Where an episode's air year spans two seasons, its page has no release row; the show's line gives the complete set.
+
+## 2026-11-24 — Night Gallery's characters and Serling's films on disc
+
+Visitors can now:
+- Meet 105 more Night Gallery characters, from Jacob Bauman in "Room with a View" to Irene Evans in "Whisper": every
+  episode, the pilot and the unaired segments now list who is in them and who played them (140 characters in all).
+- See where ten of Serling's films came out on DVD, Blu-ray or VHS (Patterns, Requiem for a Heavyweight, The Rack,
+  Saddle the Wind, Seven Days in May, Assault on a Queen, The Doomsday Flight, the Night Gallery pilot, Phantom of the
+  Paradise and The Salamander), with the label, date, region and extras.
+- Follow links to the posters of Phantom of the Paradise (by John Alvin), Planet of the Apes and Encounter with the
+  Unknown, and to a 35mm print of The Yellow Canary's trailer.
+- Browse References in three groups: confirmed by the makers, documented, and noted by fans.
+
+**Known not to work yet:**
+- Disc releases for each of the 155 shows are being read now (next release).
+- Eleven Night Gallery segments have no characters yet, and no official trailer or home video was found online for
+  several of Serling's films (listed in docs/plans/three-research-rounds-2026-11-24.md).
+
+## 2026-11-24 — The open items of every category but Read, finished or explained
+
+Visitors can now:
+- Open a page for 21 more shows (Playhouse 90, Studio One, Kraft, The U.S. Steel Hour, The Simpsons, Futurama,
+  Saturday Night Live, Sesame Street and others) with network, years and creators beside their episodes.
+- Find "Suspense" as two shows, the radio series and the CBS television series where Serling's play aired.
+- See when 56 radio dramas were broadcast in 2003-04, the series' awards and its director, and, on 465 character
+  pages, the radio drama that remade the character's episode.
+- Hear seven Coast to Coast AM shows with Marc Zicree (one with Anne Serling, Bill Mumy and Earl Hamner Jr.).
+- Plan a walk through Serling's Binghamton and Syracuse from the map, with street addresses and a zoom to each city.
+- Read the 2004 and 2006 conventions' dates and places, the Citadel production's dates and director, the 1980s home
+  video of Twilight Zone: The Movie, filming cities for the 2002 and 1985 series, and new records for Entertainment
+  Earth, Stern Pinball and two Twilight Zone records in Music.
+- Follow home video rows to their full records; see a "Coming up" shelf in Events whenever a dated event lies ahead;
+  never land on an empty shelf.
+
+**Known not to work yet:**
+- Night Gallery's characters, Serling's film posters and trailers, and disc releases for each show are not
+  researched yet. Each item that cannot be done (a source that refuses automated reading, a book in print only) is
+  listed with its reason in docs/plans/finish-open-items-2026-11-24.md.
+
+## 2026-11-24 — Places in the stories of every series
+
+Visitors can now:
+- Visit 33 more places from the stories of the 1985, 2002 and 2019 series, Night Gallery, Twilight Zone: The Movie
+  and Lost Classics, among them the Kentucky Rye, Beaumont, Memphis in 2002's "Memphis", Northern Goldstar Airlines
+  Flight 1015, Saint Mary's Boarding School, Glendalough Military Academy and Pickman's Victorian Boston. Each cites
+  the Wikipedia page it was read from; places known only from an episode's title say so.
+
+**Known not to work yet:**
+- The open items of the other categories are being finished; docs/plans/finish-open-items-2026-11-24.md lists each.
+
+## 2026-11-24 — Second pass, part 6: the last story settings of the 1959 series
+
+Visitors can now:
+- Visit six more places in the stories: London Flats, Maine; Howardsville, Virginia; Maynard, Kansas; the Little
+  Bighorn battlefield; Pip's Vietnam; and the New York apartment of What's in the Box. Every 1959 episode's Wikipedia
+  article has now been read for the places it names; Young Man's Fancy has no article to read.
+
+**Known not to work yet:**
+- The 1985, 2002 and 2019 series have not been read for their settings.
+
+## 2026-11-24 — Second pass, part 5: twenty-six more story settings
+
+Visitors can now:
+- Visit twenty-six more places in the stories, each from its episode's Wikipedia article, among them the Führerbunker
+  of The Man in the Bottle, Throckmorton's Curio Shop, Pitchville Flats, Facsimile Ltd., Harmony, New York, Coeurville,
+  Homeville, Indiana, Ferguson's Wax Museum and Eternity Road.
+
+**Known not to work yet:**
+- About 26 episodes of the 1959 series are still to be read for the places they name.
+
+## 2026-11-24 — Second pass, part 4: seven more story settings and nine fan videos
+
+Visitors can now:
+- Visit seven more places in the stories, each from its episode's Wikipedia article: Space Cruiser E-89, the Lady
+  Anne, the sunken submarine off Guadalcanal, the X-20's Mojave crash site, the Philippine Islands of A Quality of
+  Mercy, the Virginia valley of Still Valley and U.S. Air Force Space Probe No. 1.
+- Watch nine tributes and parodies that the Rod Serling Memorial Foundation links, from the 1959 series' page, Rod
+  Serling's page and Planet of the Apes.
+
+**Known not to work yet:**
+- About 90 episodes of the 1959 series are still to be read for the places they name.
+
+## 2026-11-24 — Second pass, part 3: every overnight fact checked
+
+Visitors can now:
+- Rely on the rest of the overnight additions: every remaining fact was read against its cited page, and 14 were
+  corrected (for example, AtGames' table pack carries CBS's trademark notice rather than a stated licence; two art
+  records are no longer marked official because no page states a licence; KTLA's 1980 marathon is its first, not
+  "the first known").
+- See the date of the 2019 PaleyFest panel (24 March 2019).
+- Read record pages without internal research labels such as "research 2026 11 21".
+
+**Known not to work yet:**
+- Rittenhouse's Twilight Zone card sets are recorded as licensed, but no page read says so.
+
+## 2026-11-24 — Second pass, part 2: settings, audio dramas and Foundation videos
+
+Visitors can now:
+- Visit nine more places in the stories, from the 1959 series' own Wikipedia articles: Oakwood, the King Nine's crash
+  site, the Kanamit ship, Norma's New York building, Flight 107, the Hoboken Zephyrs' ballpark, Lister's Pool Room,
+  Mason's Pool Hall and Henry Bemis's ruined library. Each is linked from its episode.
+- Find three audio dramas that compare themselves (or are compared) to the show: Earbud Theater, The Veil and The
+  Other Stories.
+- Watch three videos the Rod Serling Memorial Foundation links, on the places they are about (the Binghamton
+  carousel, Death Valley, Ithaca College), and its 2025 talk on Serling's legacy with Nick Parisi, Mark Olshaker and
+  Mark Dawidziak.
+- Read the Fresh Air tribute's date (member stations, 7 October 2025) and why Night Zone is listed.
+
+**Known not to work yet:**
+- Settings are added for 9 of 14 episodes checked; the other five name no place. Most of the 1959 series' episodes
+  are still to be checked.
+
+## 2026-11-24 — Second pass: overnight work checked against its sources
+
+Visitors can now:
+- Trust the overnight records more: about 60 new facts were read against their sources and 20 were corrected (for
+  example, the Matheson and Landau script lots were sold by Profiles in History, not Heritage; the 2019 promo
+  campaign was shortlisted for a Clio, not a winner; the Landau lot's Twilight Zone script is "The Beacon").
+- Hear James Gunn's 1970 Serling interview again: its Internet Archive audio, dropped overnight, is restored.
+- See which records name each new organization (the 1985, 2002 and 2019 production companies, the radio dramas'
+  producer, Pioneer, Kino Lorber, Sideshow, Profiles in History), and four more: Pepsi-Cola, Spirit Dance
+  Entertainment, Joshmax Productions Services and New Line Television.
+- Read five more interviews with Anne Serling (WUWF 2026, WYSO 2024, WBUR Here & Now 2024, WVXU 2020, HuffPost).
+- Find seven Muppet and Sesame Street moments that hum or play the theme, the 2019 pop-up at The Grove, and the
+  Walk of Fame star's date (7 October 1988).
+- No longer see a "Where to watch" shelf of two dated records; each series page's watch panel is the one place.
+
+**Known not to work yet:**
+- Award records filed under Reviews > Awards and citations (such as Harlan Ellison's 1987 WGA Award) move to History
+  in the Read round.
+- Heritage Auctions' page names no records yet: the site's records cite its lot pages as sources only.
+
+## 2026-11-24 — Media Library: every interview attached
+
+Visitors can now:
+- Find 16 more interviews and reviews on the pages they are about: Serling's own interviews on his page, Carol,
+  Anne and Jodi Serling's interviews on theirs, the 2002 producers' interviews on the 2002 series, and reviews of
+  Rod Serling's Lost Classics on that film.
+- Watch for one more Serling interview (The Dick Cavett Show, 1972), and read more about James Gunn's unfinished
+  1970 film.
+- See the 1961 Unity Award and the 2006 Gold Marcum Award with the other honors in History.
+
+**Known not to work yet:**
+- 20 reviews still wait for a decision; they are part of the Read round.
+- Quotes and archival holdings are still thin.
+
+## 2026-11-24 — Visit: each place once, filming locations by show
+
+Visitors can now:
+- Find each place once: the Tower of Terror rides, the Serling statue, the carousel and bandstand, his grave, the
+  Bundy Museum and Forum Theatre exhibits and the Antioch markers were listed twice and are now one page each.
+- Browse filming locations by show (the 1959 series, the 1983 film, the 1985, 2002 and 2019 series, other films) and
+  attractions as the Tower of Terror and other experiences.
+- See a newly reported 2002 location (the Vancouver Aquarium, marked unconfirmed) and the 1985 revival's production
+  companies (Persistence of Vision, London Films, Atlantis Films).
+
+**Known not to work yet:**
+- The 1985 series' CBS-era filming locations are not documented yet.
+- Settings (places inside the stories) cover 35 places; many episodes' towns and planets are not yet listed.
+
+## 2026-11-24 — Meet: 90 hidden people and characters shown, 19 organizations added
+
+Visitors can now:
+- Open the pages of 21 more people credited on episodes and 69 characters from 2002 and 1985 episodes that had none,
+  so those episodes' casts link through.
+- Meet the team that made the 1993 Twilight Zone pinball machine on a new Game makers shelf, each linked to the game.
+- Find the original series' sponsors (General Foods, Kimberly-Clark, Colgate-Palmolive, Johnson & Johnson, Procter &
+  Gamble), the companies that made the 2002 and 2019 series and the radio dramas, and the makers of licensed masks,
+  figures, prints, pinball and home video, each listing the records that name it.
+
+**Known not to work yet:**
+- Night Gallery and the radio dramas' original stories have no characters yet.
+- Three people are linked to credits with an identity that is likely but not fully confirmed; their pages say so.
+
+## 2026-11-24 — Discover: History grouped, Legacy cleaned up
+
+Visitors can now:
+- Browse History's production and broadcast milestones by show (1959, 1985, 2019, around the world, the Tower of
+  Terror), honors by kind (Emmys, Hugos, other awards, halls of fame and rankings, memorials), and premieres in the
+  order they happened.
+- See exact dates for Seven Days in May (1964), Planet of the Apes (1968) and the Mike Wallace interview (1959).
+- Find the remakes the 1985, 2002 and 2019 series made of original episodes on the official side of Adaptations and
+  remakes, and fan films, edits, audio dramas and games together under Fan-made.
+- See each Legacy item once: duplicates of the Time Element, the holiday marathons, Cayuga Productions and the 2013
+  TV Guide and WGA rankings were merged.
+
+**Known not to work yet:**
+- About 200 Legacy links rest on fan wikis alone; they are labelled and can be filtered, not yet confirmed.
+- Award nominations and season ratings are incomplete.
+
+## 2026-11-24 — Attend: Events and Lectures sorted, 66 hidden records shown
+
+Visitors can now:
+- Find gatherings on four Events shelves: anniversaries and festivals (SerlingFest, film festivals), screenings and
+  marathons, conventions and conferences, and exhibitions, each grouped, with official events (CBS's 2019 panels,
+  Fathom's 60th-anniversary screenings, Disney's Tower of Terror anniversaries, network marathons) apart from fan ones.
+- Read Rod Serling's own lectures and his teaching at Antioch and Ithaca on one shelf, apart from talks about him.
+- See 64 records that were hidden for lack of a decision, most of them dated events in Serling's life, now under
+  History > Rod Serling's life, and two new events: Alan Sepinwall's Serling talk at the ATX TV Festival (2026) and
+  UCLA's screening of The Loner (January 2026).
+
+**Known not to work yet:**
+- Upcoming events are listed only when someone adds them; there is no yearly calendar yet.
+- Serling's Elmira and Library of Congress lectures each appear twice, as an event and as a text.
+
+## 2026-11-24 — Collect: Artwork and Merchandise, each item in one place
+
+Visitors can now:
+- Browse Merchandise by kind with each item in one place: toys and figures by maker (Bif Bang Pow!, Sideshow, Funko),
+  prop replicas, trading cards, masks, clothing and homeware, collectibles and Tower of Terror souvenirs.
+- See every VHS, laserdisc, DVD and Blu-ray release of the series, Night Gallery and the 1983 film on one shelf,
+  grouped by show, with a link to each show's release table and its sources (60 entries).
+- Tell licensed products and prints from unlicensed ones: an item is official only where the rights holders made it
+  or a source states a licence, and the others say "No source read states a licence".
+- Find art prints apart from studio posters, surviving props, make-up pieces and scripts on one shelf with their
+  auctions, and art shows under Events > Exhibitions.
+- Hear and read about the theme where it belongs: radio segments, a podcast episode and song lists are now attached
+  to the theme and the series in the Media Library instead of filed as merchandise.
+
+**Known not to work yet:**
+- Only eight Night Gallery paintings have records; the show had one for nearly every story.
+- A few releases appear twice on Home video: once as a record and once from their show's release table.
+
+## 2026-11-24 — Games: five shelves, each game in one place
+
+Visitors can now:
+- Find the licensed games first: the 1993 pinball table with its four licensed digital versions and the slot machine,
+  six computer, console and VR games (released, unreleased and unmade, and the Tower of Terror tie-in), and the board,
+  card and party games.
+- Browse 25 nods in other games (Fallout 3's Tranquility Lane, Alan Wake's Night Springs, the callouts on other pinball
+  tables, fan-made games) on one unofficial shelf, instead of seeing them mixed into the licensed games.
+- See one page per game: five duplicates now lead to the fuller record.
+- Read corrected facts: Pinball FX VR's table came out on 3 April 2025; the 2014 game was developed by Spark Plug Games;
+  the 1988 game's two credited developers are both shown, with the disagreement stated.
+
+**Known not to work yet:**
+- Who licensed Clue: The Twilight Zone Tower of Terror is not stated.
+- Game pages do not yet say where to play each game now.
+
+## 2026-11-24 — Podcasts: four shelves and every episode in one searchable table
+
+Visitors can now:
+- Browse podcasts on three shelves: podcasts about the show (grouped by what they cover), single episodes of other
+  podcasts (grouped by subject), and fiction inspired by the show (new).
+- Search 3,323 podcast episodes from 56 podcasts at /podcasts/episodes/, filter them by podcast, series, episode of
+  the show and year, sort them, and share a filtered list by its address. Every row links to the podcaster's page.
+- See, on an episode's page, the podcast episodes about it (Walking Distance has 16), matched by title.
+- See each podcast's newest episodes on its page, with when its feed was read.
+
+**Known not to work yet:**
+- New episodes reach the site only with a podcast change until Adam picks how the weekly refresh is published.
+- Matches come from titles only: puns and episodes with other titles are missed, and a shared title such as
+  "Shadow Play" goes to the original series unless the podcast says otherwise.
+- The Night Gallery page does not list podcast episodes yet; the table does.
+- On a phone the table scrolls sideways inside its frame.
+
+## 2026-11-24 — Podcasts research round 1: every podcast re-checked
+
+Visitors can now:
+- Find 17 more podcasts and episodes: the 12 that never showed, two fiction podcasts inspired by the show (Night Zone
+  Anthology, Strange Little Realms), and three episodes about Rod Serling (Nation of Writers, Jace Sits with the
+  Rod Serling Memorial Foundation, NPR's Fresh Air).
+- See, on 33 podcasts, an episode count, first-episode date and status read from the podcast's own feed on
+  24 November 2026, with the feed linked as the source.
+
+**Known not to work yet:**
+- The shelves are still the old two; the four new shelves and the searchable episode table come in step 3.
+- Eight podcasts have no feed address yet.
+- No official podcast exists that we could find, so there is no Official shelf.
+
+## 2026-11-24 — Music: six shelves, episode music and music videos
+
+Music now has six shelves:
+- **The themes:** every main title in date order, grouped by show, with a short history at the top.
+- **Scores and soundtrack albums:** grouped by series or film, with compilations last.
+- **Covers and samples:** each sample is marked by how it is known.
+- **Songs about the show.**
+- **Songs that mention it:** "Names the show", "Uses the phrase" and "Not yet confirmed".
+- **Music videos.**
+
+Visitors can now also:
+- See who wrote the music on 34 episode pages, with sources.
+- Read the track lists of Varèse's score LPs.
+- Go between a song and its music video.
+
+Each song page says in plain words how the song connects. Six song records that repeated a theme record now point to it.
+
+**Known not to work yet:**
+- Most episodes have no music line yet.
+- Five music videos have no separate song page.
+- No "Rod Serling on record" group yet.
+
+## 2026-11-24 — Music research round 2: who scored the episodes
+
+Episodes can now say who wrote their music:
+- 27 episodes have an original score with its composer and sources, among them Herrmann's "Walking Distance", Goldsmith's "The Invaders", Van Cleave's "Perchance to Dream" and Waxman's "The Sixteen-Millimeter Shrine". The sources are Varèse Sarabande's LPs, Silva Screen's 40th Anniversary set and Bill Wrobel's rundowns of the scores held at UCLA.
+- Seven episodes are marked as stock music from the CBS library. Three of them list the library composers from their cue sheets.
+
+Four of Varèse Sarabande's original-score LPs now list their tracks. The Night Gallery themes have a second source, and the record of the pilot's theme now says its score was never released.
+
+**Known not to work yet:**
+- The music line doesn't show on episode pages until the structure step.
+- About 120 original-series episodes still have no music information.
+- No record by Rod Serling himself has been found.
+
+## 2026-11-24 — Music research round 1: the unchecked songs, checked
+
+Of the 62 songs listed as "Connection not yet confirmed", eight now say how they connect to the show, with a link to the page we read:
+- Billy Creepshow's "In The Twilight Zone" and Rise From Your Grave's "The Twilight Zone" are songs about the show. Billy Creepshow's lyrics name six episodes, and those episodes now link back to the song.
+- "Twilight Zone" turns out to be a cover of Golden Earring's song on Seeking Major Tom (2011), the album by William Shatner, who starred in two episodes.
+- The Gubs name the show in their lyrics.
+- Four songs use only the everyday phrase.
+
+Fourteen more songs are confirmed to exist, with their albums and years. The other 38 are marked with what was searched. Six songs found along the way are added:
+- the great Luke Ski's parody about the 1959 series.
+- S.G. Smitty's album built from the series' own sound.
+- Covert Flops' "The Midnight Sun", based on the episode.
+- Ivan Campo's "And When the Sky Was Opened".
+- Two songs that use only the phrase.
+
+The Music plan (six shelves, six questions) is approved and is in docs/plans/research-music.md.
+
+**Known not to work yet:**
+- The songs still sit on the old shelves until the structure step.
+- 52 songs are still unconfirmed.
+- The full list of covers of the theme is still missing, because SecondHandSongs could not be read.
+
+## 2026-11-24 — Stage: five shelves, a page for Washburn's play, and "On stage" on the episodes
+
+Stage now has the five shelves of its plan. **The Twilight Zone, the play** opens with Anne Washburn's play, whose page
+now lists the eight episodes it adapts (each linked by its title) and its productions in date order, then links the
+Citadel production's own page. **Stagings of the episodes** holds 13 productions, **Rod Serling's work on stage** (new)
+groups Requiem for a Heavyweight and Patterns, **Live readings and radio-style shows** separates readings from
+radio-style shows, and **Parodies and tributes on stage** gathers the comic and improvised shows (the parodies are also
+in Legacy). The Stage page now explains who holds the rights, from the Rod Serling Memorial Foundation's own answers.
+Every episode that has been staged now says so in its Legacy section, under "On stage". The old Theatre address leads
+to Stagings of the episodes.
+
+**Known not to work yet:** Five productions found only in listings still wait for a second source. The Citadel
+production has no cast or review yet.
+
+## 2026-11-24 — Stage research: Washburn's play in full, Serling's plays, and who holds the rights
+
+Anne Washburn's The Twilight Zone now names the eight episodes it adapts, each linked, and lists its three productions
+with dates and creative teams: the Almeida premiere (2017-18), the West End run (2019) and the North American premiere
+at Edmonton's Citadel Theatre (May 2025). It links the published script and two more named reviews. Stage gains 11
+records: four productions of Serling's own plays (Requiem for a Heavyweight on Broadway in 1985 with John Lithgow, and in
+Chicago and Norwalk; Patterns in Beverly Hills), three more stagings of the episodes (Boston 2006, Carrboro 2014, Orange
+County 2012), a 2023 audio performance of "The Monsters Are Due on Maple Street" given with CBS/Paramount's permission,
+a 2012 live radio play, a 2025 reading of Serling's unmade pilot "The Happy Place", and Salt Lake Acting Company's 2026
+parody The Gaslight Zone. Seven existing stagings gain their episodes, directors, reviews and the words their sources use
+about permission. Seven of Serling's films gain their DVD and Blu-ray releases and, for Requiem for a Heavyweight, TCM's
+trailer.
+
+**Known not to work yet:** Stage still has its two old shelves; the five shelves of the plan come in the next step.
+Five productions found only in listings wait for a second source. Nothing staged was found for Night Gallery or the
+revival series.
+
+## 2026-11-24 — Writers' pages list the radio versions of their episodes
+
+Every writer's page in People now lists the radio dramas made from the episodes they wrote, as "Original writer":
+Richard Matheson's page shows 14, Charles Beaumont's 21 and Rod Serling's 95. Serling's page also lists his
+own radio work by his part in it: radio writer, cast, host, and scripts never produced. Louis Gossett Jr., who also
+had a second page as "Lou Gossett Jr.", now has one page with both radio dramas; the old address leads to it.
+
+**Known not to work yet:** Most radio drama episodes still name only their star, so most actors' pages show one radio
+credit.
+
+## 2026-11-24 — Radio: five shelves, a series page for the radio dramas, and where to listen
+
+Radio now has the shelves of its approved plan. **Radio dramas** opens with a series page for The Twilight Zone Radio
+Dramas: all 176 episodes season by season, each with its star and a link to the television episode it adapts, the
+whole cast with their number of episodes, the broadcast and release history, and where to listen. **Rod Serling's
+radio work** groups his radio years by his part: written, acted, hosted or narrated, and never produced. **Other radio
+and audio adaptations**, **Fellow radio anthologies** (Lights Out and Suspense, each with its sourced tie) and **Fan
+and independent audio** sit beside them, the last three marked unofficial. Every radio drama episode page now names its
+season and episode, links the series and the episode it adapts, credits Stacy Keach as narrator, says where the full
+cast is not yet sourced, and says where to listen: Audible (single episodes), producer Carl Amari's Hollywood 360 Radio
+store, public libraries through OverDrive, and the Blu-ray and DVD sets of the original series, each with the page we
+read. The old Radio series and Radio episodes addresses lead to Radio dramas. Inner Sanctum, which has no sourced tie
+to Serling, is now with the fellow anthologies in Television.
+
+**Known not to work yet:** Each outlet carries only some episodes, and which ones is not yet recorded per episode, so
+most episode pages list them as "some episodes". 152 episodes still list only their star. Two actors appear twice in
+the cast list under slightly different names.
+
+## 2026-11-24 — Radio: Rod Serling's radio years, and the first fan audio drama
+
+Radio now holds Rod Serling's whole radio career as far as sources record it, each with its source. A visitor can
+hear the young Serling acting in WNYC's "Toward Return to Society" (11 December 1946), streamed by WNYC from the
+New York City Municipal Archives, and read about his student station at Antioch College, his scripts for Party Line,
+Grand Central Station, Dr. Christian, Leave It to Kathy, Our America and Builders of Destiny, and the plays he
+could not sell. "To Live a Dream", "Hop Off the Express and Grab a Local", Adventure Express and The Zero Hour have
+fuller, sourced pages. Lights Out and Suspense now say how they connect: both turned down Serling's "The Keeper of
+the Chair", and Suspense's former director Elliott Lewis directed The Zero Hour. Two new kinds of radio record
+appear: the 2020 WVXU radio play of Serling's "O'Toole from Moscow", narrated by his daughter Anne Serling, and
+Dylan Vance's fan-made audio drama of "Escape Clause", which is marked unofficial and also listed under Fan-made.
+
+**Known not to work yet:** These still sit on the old radio shelves under group headings; the five shelves come in
+the structure step. No Night Gallery or revival story on audio was found. The radio drama episodes still list only
+their star except six.
+
+## 2026-11-23 — Radio: the category's new name, and every radio drama checked against Wikipedia
+
+The Listen category is now called **Radio** (Adam's choice); "Radio dramas" will be the name of the shelf for The
+Twilight Zone Radio Dramas narrated by Stacy Keach. All 176 radio drama episodes now cite Wikipedia's episode list,
+read directly, in place of a copy of it on another site; every episode's season, place in the season and star match it.
+"Original radio stories" now lists the 16 stories written for radio, as the series' own description says: "Free Dirt"
+is a radio version of a Charles Beaumont short story, and "The Time Element" was a filmed play (1958), so it is no
+longer listed as an unmade script. "Nothing in the Dark" now credits its radio adapter, M. J. Elliott. Six episodes
+show their full cast from BBC Radio 4 Extra's listings. The series page now says what Radio World reported in 2002:
+the series was licensed from CBS, syndicated to commercial stations and the American Forces Radio and Television
+Service, and used the original Twilight Zone scores for its music.
+
+**Known not to work yet:** The other 170 episodes still list only their star and Stacy Keach. The episode pages have
+no "Where to listen" yet. The radio shelves are still the old ones until the structure step.
+
+## 2026-11-23 — Serling's films checked against the AFI Catalog, and three trailers
+
+Eight of Rod Serling's feature films now cite the American Film Institute's Catalog of Feature Films as well as
+Wikipedia, and link to their AFI entries: Patterns, The Rack, Saddle the Wind, Incident in an Alley, Seven Days in May,
+Assault on a Queen, Planet of the Apes and Phantom of the Paradise. Where AFI differs from Wikipedia, the source note
+says so (opening dates for Seven Days in May and Incident in an Alley, and the script writers of Incident in an Alley).
+The Rack now credits its screenplay to Stewart Stern, as AFI does, with Serling's teleplay as its source. Planet of the
+Apes, Seven Days in May and Duel link to Trailers From Hell, where a filmmaker comments on each trailer, credited by name.
+Seven Days in May also links Glenn Erickson's CineSavant review of its Blu-ray and the Warner Bros. page for the film.
+Rod Serling: Beyond the Twilight Zone (2000) now gives its season and episode of E! True Hollywood Story, and
+two listings for it beyond IMDb.
+
+**Known not to work yet:** The AFI pages for Requiem for a Heavyweight, The Yellow Canary and The Salamander could not
+be read from here, and The Man (1972) was not found in the catalog. No posters are attached yet: none of these films'
+posters was found on a public-domain or openly licensed page.
+
+## 2026-11-23 — Lighter series pages; fan decision records renumbered
+
+Series pages load faster: `/series/1959/` is back under the 300 KB target (289 KB, from 327 KB). Homages on a
+series page show their label without thumbs; fans vote on each of those links from the record page it belongs to.
+The episode table sorts and filters by writer and director as before. The fan account and fan vote decision records
+are now numbered 0007 and 0008, so they no longer share numbers with the Television (0002) and "Compared to" (0006)
+records.
+
+**Known not to work yet:** One link that was listed only on a series page can't be voted on.
+
+## 2026-11-23 — Fuller credits on the documentaries, and two named reviews of the 1983 film
+
+Five documentaries Serling narrated now show their release date, network or distributor, director, writers and makers,
+each from its own source: UFOs: Past, Present, and Future (1974), In Search of Ancient Astronauts (1973), In Search of
+Ancient Mysteries (1974), The Outer Space Connection (1975) and Monsters! Mysteries or Myths? (1974). The 2019
+documentary The Twilight Zone 60th: Remembering Rod Serling now names its makers (CBS Home Entertainment and Fathom
+Events) and the people interviewed, from The Hollywood Reporter and the Fathom Events press release. Twilight Zone: The
+Movie now links two reviews, each credited to its critic and publication: Richard Corliss in TIME (20 June 1983) and
+Roger Ebert on RogerEbert.com. Both are linked, never copied.
+
+**Known not to work yet:** The composer of Lost Classics of the Twilight Zone is not in any source read. Beyond the
+Twilight Zone (2000) still rests on IMDb and Moviefone alone. Posters and official trailers are not yet attached to most
+films. The Ebert review's page shows no date, so none is given.
+
+## 2026-11-23 — Fan votes: thumbs up and down on every record (switch on with fan accounts)
+
+**Fans can vote on anything on the site.** Once fan accounts are switched on (docs/ACCOUNTS_SETUP.md):
+- Every record page (people, characters, places, organizations, episodes, films, books, songs and the rest: 6,045
+  pages) shows a **thumbs up** and a **thumbs down** with their counts, next to Favorite and Later.
+- So does every single link between records (566 homages, parodies, references and adaptations), wherever it is
+  listed, so fans can vote on one tie, such as a film link noted only by fans.
+- A signed-in member votes once per record, and can switch or withdraw their vote. Anyone can see the counts.
+- When a record's score (ups minus downs) falls below zero, Adam sees it on the Moderation page under **Votes below
+  zero** and decides: **Keep it** or **Mark for removal**. Nothing is removed automatically.
+
+**Known not to work yet**
+- Nothing shows until the Cloudflare setup is done; the buttons stay hidden until then.
+- No alert emails until email sending is set up; the Moderation page is the alert until then.
+- Reviews, quotes and clips in the Media Library that aren't records of their own can't be voted on yet.
+- Lists don't show counts and can't be sorted by score.
+
+## 2026-11-23 — Clearer labels and plain-words evidence on older links
+
+Thirteen links from TV episodes that were labelled "Homage" now say what they are: five passing references (a theme cue,
+a buzzer, a line of dialogue), seven parodies (a spoofed narration, a Serling-style epilogue, a sketch) and one comparison.
+Visitors no longer see research shorthand such as "consider removing" or "low priority for further digging" in a link's
+evidence: about 40 links now say in plain words what was checked and what was found.
+
+**Known not to work yet:** Most links from other TV shows still rest on the fan-run Twilight Zone Wiki alone, and say so.
+
+## 2026-11-23 — "Compared to" for links that are only likenesses
+
+A visitor now sees "Compared to" instead of "Inspired by" wherever the only source for a link is a critic's or fan's
+comparison: among them Groundhog Day and "Shadow Play", The Truman Show, The Matrix and Liar Liar, 53 links in all. These are gathered on a
+new Legacy shelf, Discover > Legacy > Compared to the show (new). "Inspired by" now means the makers, or a published
+source, say the episode inspired the work. Adam chose this on 2026-11-23 (decision 0006).
+
+**Known not to work yet:** Some fan-noted TV "homages" are really passing references or parodies and still carry the
+wrong label. About 26 older links still show research shorthand in their evidence.
+
+## 2026-11-23 — Fans' film links checked
+
+Adam asked that links fans have noted be verified. Every film link marked "Noted by fans" has now been checked, and 26 of
+them were read again against the makers' own interviews. A visitor now sees, in each film's "Why it's here" box, what the
+makers actually said:
+- Triangle is now **confirmed by its makers**: writer-director Christopher Smith calls it "that classic Twilight Zone
+  thing of running into yourself".
+- Devil is now **documented**: Film Stories reports Shyamalan planned its trilogy "in the vein of The Twilight Zone".
+- The Truman Show's two links say that writer Andrew Niccol denies a Twilight Zone source ("No. Goes to show you can't
+  believe everything you read.").
+- The rest stay "Noted by fans", and each now names the interviews that were read and what the makers named instead.
+
+**Known not to work yet:** Many fan-noted links are still labelled "Inspired by" when the only source is a comparison;
+a "compared to" label is proposed for Adam. About 28 older links still show research shorthand in their evidence.
+
+## 2026-11-23 — Movies on six shelves
+
+A visitor opening Watch > Movies now finds six shelves, A to Z, each split into official and unofficial items:
+- **Twilight Zone films**: the 1983 film, Rod Serling's Lost Classics and the two 60th anniversary specials.
+- **Rod Serling's films**, grouped by his part: written by him, made from his work, narrated by him, and his Playhouse 90
+  plays (Adam: TV plays of 70 minutes or more are also listed in Movies). Planet of the Apes is here now.
+- **Documentaries**, about Serling and the show, plus the ones he narrated.
+- **Films linked to the show**, which also holds the short films and TV films that point to an episode.
+- **Films by Twilight Zone makers** (new): Duel, the one film by the show's writers with a source tying it to the show.
+- **Unmade and lost projects**: the Warner Bros. feature and Serling's unproduced scripts.
+
+The Movies page lists every film in one list a visitor can filter by section, type, decade, the episode a film points to,
+and how sure the link is. Each film page's "Why it's here" box now names the episode, the mark (confirmed, documented or
+noted by fans) and the source for each link, and Serling's part where he had one. Film pages can show the story a film is
+based on and its composer.
+
+Moved out of Movies: the music videos to Listen > Music > Music videos (new), the two fan edits to Discover > Legacy >
+Fan-made (new), the holiday marathons to Screenings and marathons, The Happy Place to Television's pilots, and the
+SpongeBob "Tidal Zone" special to the SpongeBob page in Television. Old shelf addresses redirect.
+
+Following Adam's rule that films need a tie to the show, its episodes or Serling, 16 films by the show's writers with no
+such tie (among them Somewhere in Time, The Night Stalker and Logan's Run) no longer have pages. Their records are kept,
+and each writer's page lists them under "Other films", linking out to the film's own source and the writer's Wikipedia
+article. Their old addresses go to the writer's page.
+
+The search and filter bar on every list page was not filtering, because it ran before the list loaded. It works now.
+
+**Known not to work yet:** The seven music videos are on their own shelf, not yet on their songs' pages. Composers and source
+stories are filled in for 13 films so far; the rest come with the next research rounds.
+
+## 2026-11-23 — Rod Serling's films checked one by one
+
+Every film Serling wrote or narrated now shows its exact release date, running time, director, writers, main cast and
+studio, taken from the film's own page and listed first among its sources. All 13 films on the Rod Serling Memorial
+Foundation's filmography are on the site. Two credits were wrong and are fixed: The Rack's screenplay is by Stewart
+Stern, and Incident in an Alley's is by Harry Medford and Orville H. Hampton. Both are from Serling's teleplays, and the
+page now says so.
+
+**Known not to work yet:** The Oath: The Sad and Lonely Sundays and In Search of Ancient Astronauts have no page to check
+against yet. Serling's 1975 interview about an unmade "It's a Good Life" feature is a scan that can't be read here.
+
+## 2026-11-23 — Movies research: a wide sweep for films that reference the show
+
+Adam asked for a real search for films that reference or pay homage to episodes, with Truth or Consequences, N.M. as his
+example. Every original-series episode article on Wikipedia (156) and ten critics' lists were read. The results wait in the
+review queue (new records start pending), and the research notes are in `data/research/movies-2026-11-23/`.
+- 8 new films linked to an episode or the show: Truth or Consequences, N.M. ("A Penny for Your Thoughts", on Adam's note),
+  Marnie, Everybody Wants Some!!, The Brown Bunny, Day of the Evil Gun, Click, The Rewrite and Wild Tales.
+- 2 new links for films already on file: Planet of the Apes to "I Shot an Arrow into the Air", and Magic to "Caesar and Me".
+- Raised to confirmed by the filmmaker: Urban Legends: Final Cut (John Ottman's DVD commentary), Sinners (Ryan Coogler,
+  The Atlantic) and Coherence (James Ward Byrkit). Cube, The Brown Bunny and Wild Tales are now documented.
+- 18 more links gained the critics' articles that name them, with their marks unchanged: one critic saying a film "copied"
+  an episode keeps it fan-noted.
+
+**Known not to work yet:** IMDb's connection lists refuse automated reads, so they could not be searched. The films are not
+yet on the new Movies shelves, which come in the structure step. "What's in the Box" links to the wrong Wikipedia article.
+
+## 2026-11-23 — The Twilight Zone on television: one parent page for the four series
+
+A visitor can now open The Twilight Zone (Watch > Television > The Twilight Zone, `/series/twilight-zone/`). It is one page
+for the show on television as a whole, as Adam asked:
+- a card for each of the four series (1959, 1985, 2002, 2019) with its years, network, host, seasons, episode count and
+  where to watch, linking to the series page and to its list of episodes
+- the four runs drawn on one 1959 to 2020 line, from the first and last broadcast dates
+- the 10 later episodes that remake or rework an original one
+- who wrote and directed the most episodes, and the most common themes, across all four series
+
+The navigation trail now runs through it: Television › The Twilight Zone › 1985 series › Season 3 › the episode.
+
+**Known not to work yet:** the page counts from the records and has no history text of its own yet; the series pages
+carry each run's sourced history.
+
+## 2026-11-23 — Adam's Television review: 61 records published
+
+Adam marked every record in the two Television review sheets "include", with no notes:
+- 52 of Rod Serling's television plays (review-television-round-1), each now listed on the page of the series it aired on
+  (Kraft, Lux Video Theatre, the U.S. Steel Hour, Playhouse 90 and the rest) and on Serling's page.
+- 9 organizations (review-television-round-2): NBC, ABC, Universal Television, Kraft, United States Steel, the Theatre Guild,
+  Armstrong World Industries, Hallmark Cards and Lux, each with its own page in Organizations.
+
+**Known not to work yet:** nothing new.
+
+## 2026-11-23 — Three of Serling's plays settled, and credit notes on film pages
+
+A visitor can now see:
+- "The Director" (1955) with its air date, 13 September 1955, its director and star, and a note that the anthology it aired on
+  was Fireside Theatre, billed then as Jane Wyman Presents The Fireside Theatre.
+- The 1953 Suspense "Nightmare at Ground Zero" with its date and director, and the 1958 Playhouse 90 play of the same name
+  marked unverified, with Paul Monash as co-writer and the cast.
+- "Old MacDonald Had a Curve" dated 5 August 1953, with "Old MacDonald Has a Curve" shown as another title.
+- Writing credit notes ("Teleplay by … from the book by …") and other titles on every film and television-play page. They were
+  in 48 records but not shown.
+
+**Known not to work yet:** the 1958 "Nightmare at Ground Zero" stays unverified until the Paley Center's entry or a 1958
+newspaper is read.
+
+## 2026-11-21 — Television research round 4: home video
+
+The Night Gallery page now lists its home releases: Universal's DVD season sets (2004, 2008, 2012), Kino Lorber's
+Season One Blu-ray (2021) and Imprint's ten-disc Complete Collection Blu-ray (2026), each with its source. The 2002
+series' DVD now names its label, New Line Home Entertainment, and its date, 7 September 2004.
+
+**Known not to work yet:** the Season Two and Three DVD dates rest on a fan site; Kino Lorber's later Night Gallery
+Blu-rays were not checked; the 1985 series' early DVD dates still rest on a forum list.
+
+## 2026-11-21 — Television research round 3: stronger sources for homages
+
+Two Simpsons homages now carry their makers' or the official guide's word instead of a fan wiki's: "Bart's Comet" (the
+producer's DVD commentary names "The Shelter" and "The Monsters Are Due on Maple Street") and "El Viaje Misterioso de
+Nuestro Jomer" ("The Old Man in the Cave"). Two more gained a Wikipedia source.
+
+**Known not to work yet:** 16 of the 20 homages checked have no mention on Wikipedia and stay fan-noted; the notes are in
+data/research/television-2026-11-21/homages-round-3.md.
+
+## 2026-11-21 — Television research round 2: networks, studios and sponsors (no change for visitors yet)
+
+Nine organizations are on file pending Adam's review, each with what ties it to Serling's work and a source: NBC (Night
+Gallery and many 1950s anthologies), ABC, Universal Television (Night Gallery's studio), the Theatre Guild, and the
+sponsors Kraft, United States Steel, Armstrong World Industries, Hallmark Cards and Lux. Review sheet: review-television-round-2.
+
+**Known not to work yet:** Matinee Theater and the Chrysler Theatre networks were not checked; Lux's maker (Lever Brothers)
+is not named on the source read, so it is not recorded.
+
+## 2026-11-21 — Television research: 47 more of Rod Serling's plays (no change for visitors yet)
+
+Forty-seven more television plays by Serling, from 1952 to 1966, are on file pending Adam's review, each sourced to the Rod
+Serling Memorial Foundation's filmography: seven on Lux Video Theatre, four more on Kraft, plays on Armstrong Circle Theatre,
+Medallion Theatre, The Doctor, Danger, Ford Theatre, Climax!, Matinee Theater, the Chrysler Theatre and more. Once included,
+each sits on its series' page and on Serling's page. Review sheet: review-television-round-1.
+
+**Known not to work yet:** three conflicts between sources are listed for Adam in
+data/research/television-2026-11-21/teleplays.md (The Director, Nightmare at Ground Zero, Old MacDonald). (Corrected
+2026-11-23: The Loner's 26 episodes were already on its page; an earlier note here said they were missing.)
+
+## 2026-11-21 — Themes across Television
+
+**Browse by theme.** /themes/ lists 41 themes in eight families (The unknown, Time and memory, Society...), each with a
+page holding every Twilight Zone episode by series, every Night Gallery segment and every homage or work that points to one
+of those episodes, with a search and series filter. Themes link from the footer, the Television page and every page that
+shows them.
+
+**Themes everywhere in Television.** Episode pages list their themes; series and show pages list their most common themes
+with counts; each Night Gallery segment and each homage shows its themes. Series episode tables, the episode explorer
+(Night Gallery, The Simpsons and every show page) and the homages page have a Theme filter, kept in the address so a
+filtered view can be shared. The episode finder's theme chips use the same 41 themes.
+
+**Known not to work yet:** themes are our editors' reading and Adam has not reviewed the list; Serling's other plays
+(Playhouse 90, Studio One...) have no themes yet; homages to a whole series rather than one episode have none.
+
+## 2026-11-21 — Television research round 1: Rod Serling's plays (no change for visitors yet)
+
+Five more of Serling's television plays are on file, pending Adam's review: Buffalo Bill Is Dead and U.F.O. (Studio One,
+1953 and 1954), Horace Mann's Miracle and Man Against Pain (Hallmark Hall of Fame, 1953), and Nightmare at Ground Zero
+(Playhouse 90, 1958, with Paul Monash). Each is dated, has its director and a source, and will sit on its series' page and
+Serling's page once included. Review sheet: review-television-round-1 in the project's review folder.
+
+**Known not to work yet:** Wikipedia has no episode lists for Kraft, The U.S. Steel Hour or Lux, so plays on those are
+still missing; directors and dates for the Playhouse 90 plays already on file are noted in
+data/research/television-2026-11-21/teleplays.md but not added, because those records are locked.
+
+## 2026-11-21 — Television, step 1: one category, show pages and every homage
+
+**Watch > Television is one category with clear shelves.** The Twilight Zone (the four series), Every Twilight
+Zone episode, Rod Serling's series, Fellow anthology series, Homages in other shows, Pilots and unmade projects
+(new) and International titles. Old Episodes and TV series links land in the right place.
+
+**Every other show has one page with an episode explorer.** Night Gallery (`/night-gallery/`) lists all 43
+episodes and their segments by season, with the 1969 pilot at the top; filter by season, person or text, sort by
+air date or A to Z, and link straight to any episode (`/night-gallery/#night-gallery-s1e01`). The same explorer
+is on every show with a Twilight Zone homage (The Simpsons, Futurama, Saturday Night Live...) and on the
+anthologies Rod Serling wrote plays for (Playhouse 90, Kraft Television Theatre...). Old episode addresses
+redirect to the entry.
+
+**Every homage, on both pages.** Each homage shows on its show's page and on the Twilight Zone episode it points
+to; homages to a series as a whole show on that series' page. `/television/homages/` lists all of them, filterable
+by type, show, Twilight Zone series and how sure we are: "Confirmed by its makers", "Documented" or "Noted by fans".
+
+**Credit.** Sources can now name their author and publication, and media can name the rights holder.
+
+**Search, sort and filter everywhere (second pass, after Adam's review).** Every subcategory page on the site now
+has search, shelf, group and relevance filters and A to Z, Z to A, newest and oldest sorting. The Television page
+leads with the four series and Night Gallery, has one box to find any show or episode, and ranks the most-homaged
+episodes and shows. Series pages gain run dates, runtime, top writers and directors, a People and Characters
+section, page tabs, and one episode table you can search, filter by season, writer or director, and sort. Episode
+pages group their legacy by medium with filters. 24 anthology and Serling series pages now show their network, run,
+episode count, creators, hosts and sourced Twilight Zone ties. Link text is shorter throughout.
+
+**Where to watch, and links that open in a new tab (third pass, after Adam's second review).** Every series, show,
+film and episode page now says where to watch it in the US near the top: stream, free with ads, and buy or rent,
+with the date JustWatch last checked and plain links to JustWatch and Reelgood. Lists name it once beside each
+show (the four series cards, Night Gallery, the anthology shelves, the homage shelf's show headings, the
+most-homaged shows), and picking a show on the homages page shows where to watch it above its entries. 112 shows
+and series are checked; the 20 or so JustWatch doesn't list show search links instead. Every link to another website now opens in a new
+tab, marked with ↗ and announced to screen readers; links within the site open in the same tab, and the site check
+fails any page that breaks the rule.
+
+**Known not to work yet:** the 2002 revival and about 20 older or non-US shows that JustWatch doesn't list have no where to
+watch yet; films other than TV series only have search links; research rounds 1 to 4 (Serling's other plays, the anthologies' own sources, homage
+sources, home video) come next; fans cannot yet second a homage (needs fan accounts); most
+sources do not yet carry an author or publisher.
+
+## 2026-11-21 — Research checklist (no change for visitors)
+
+**Nothing changes on the site.** `docs/archive/RESEARCH_CHECKLIST.md` lists every category and subcategory under the
+nine verbs, with today's record counts, Official and Unofficial shelves, how deeply each is researched, known
+gaps, and a recommended order. Adam works through it one category at a time: content plan, research, his
+decisions, then the pages.
+
+**Known not to work yet:** nothing new; the checklist's "Found, for later" list names four placement issues.
+
+## 2026-11-21 — Fan accounts (switch on after Cloudflare setup)
+
+**Free member accounts.** Once switched on (docs/ACCOUNTS_SETUP.md), a visitor can:
+- Create an account with a passkey (face, fingerprint or screen lock; no password) and sign in on any device.
+- Keep **Favorites** and **Watch, listen, read or play later** lists, alongside Watched, I own it and Want it,
+  on every device. Anything marked before signing up comes with them. My Zone shows all five lists.
+- Join the **forums** (/community/): ten forums, a Discuss link on record pages, replies, editing and deleting
+  their own posts, and reporting.
+- **Suggest** a correction, something new or an idea, privately, and follow its review status.
+- **Share their work**: images, audio, video, PDFs, written pieces or links, shown in Fan contributions
+  once approved.
+- Download all their data, or delete their account.
+
+The editor gets a **Moderation** page for suggestions, uploads, held posts, reports and copyright notices.
+New pages: Terms of use, Privacy notice, Copyright (with a notice form), Community guidelines.
+
+**Known not to work yet**
+- Nothing member-related works until the Cloudflare setup is done; until then those pages say "being set up".
+- Email sign-in links and Google sign-in are off until their settings are added.
+- No email notifications (replies, approvals); members see statuses on their account page.
+- Photos are not resized and their location data is not removed automatically (the upload form says so).
+- Forum posts are not in site search.
+
+## 2026-11-21 (later) — Faster long pages and a polish pass
+
+**The three heaviest pages now open quickly.**
+- **People** shows the 60 people in the most records, with A to Z letters at the top. Every person is on a
+  letter page ("People: S", filed by surname). Filtering or searching on the People page still covers all
+  2,979 entries; it loads the full index only when you use it. The page went from 1.1 MB to 50 KB.
+- **Timeline** opens on the franchise's own milestones (premieres, finales, films, production and legal
+  history) with a card for each decade. Each decade has its own page with every dated entry and the same
+  show/hide filter. 1.4 MB became 67 KB, and the largest decade page is 185 KB.
+- **Media Library** opens on an overview of the types, each with its own sortable page ("Reviews",
+  "Interviews"...). Old links (`/media/?type=review`, `/media/#item`) still land in the right place.
+  607 KB became 56 KB.
+
+**Polish.**
+- On phones, the Media Library and index tables show each row as a card with every column, instead of hiding
+  columns.
+- The small label above a record's title no longer starts a wrapped line with a stray dot.
+- Dates in record facts read as dates ("November 21, 2026", not "2026 11 21"), and hyphenated words keep their
+  hyphens. Outside links say what they are ("Read it online", "Official site", "Apple Podcasts") instead of
+  showing a field name.
+- The "page not found" page offers a search (filled in from the missing address) and the nine ways in.
+- Map colors moved into the design tokens, and a few leftover raw colors were removed.
+
+**Sources.** The 14 organizations that had none now cite the archive finding aids, catalogue pages and press
+the site already relies on for their holdings. `check:data` now fails any record without a source.
+
+**Checked:** data, tokens, both builds, links and titles (6,272 public pages), accessibility on 34 page types
+in both themes at 320 px. Load times on a simulated slow 4G phone with a slowed processor: 0.7 to 1.4 s to
+fully loaded for the home, record, index, timeline, Media Library, map and search pages.
+
+**Known not to work yet**
+- Without JavaScript, the People page's filters do nothing; the letter pages list everyone.
+- Sorting index tables is not available on phones (the column headers are hidden there).
+- Map marker colors are the same in both themes and are not part of the contrast check.
+
+## 2026-11-21 — The redesign
+
+**Everything is on `main`.** The fan features, the nine-verb navigation and the structure document, which
+had been waiting in a stack of 23 pull requests, are now one site on `main`.
+
+**A new look.** The site now has a design of its own, in the spirit of the 1959 series: midnight black, warm
+brass, a serif headline face and a clean mid-century sans for reading.
+
+- A light theme ("Paper") beside the dark one ("Midnight"). The site follows the visitor's system setting,
+  and a switch in the header remembers a choice.
+- A new home page: a search box, the four series, episode of the day, the nine ways in, the features, the
+  Media Library and what the site is.
+- Every record page opens the same way: what kind of thing it is and its context ("Song · by Iron Maiden ·
+  1981"), then the title. Facts read like a spec sheet. A share image appears when a page is posted to social
+  media.
+- A footer with the site's sections and tools, and the fan-site notice.
+- Fonts are served from the site itself (no calls to outside font services).
+
+**Fixes a reader would notice.**
+- No page repeats a role any more ("Writer · ... · writer" on 372 people pages).
+- No two pages share a title. 84 titles were shared by 2 to 37 pages each ("Twilight Zone" was the title
+  of 37 song pages). Record pages now say what they are in the browser tab: "Twilight Zone (song, by Iron
+  Maiden · 1981)".
+- Seven actors with accented names (E. J. André, Mel Tormé, Michael Peña, Miguel A. Núñez Jr., René
+  Auberjonois, Richard Yñiguez, Rudy Vallée) each had two pages with their credits split between them. Each
+  now has one.
+- Six records that were entered twice now point at one page, and the old address redirects: Asemblance,
+  Duel (1971), Monsters (1988), Persona 2: Eternal Punishment, The Adventures of Willy Beamish, and Moses P's
+  "Twilight Zone".
+- "On this day" no longer reads "Joseph Campanella was born · Born".
+
+**Adam's review decisions.** The 28 records Adam chose to exclude on November 21 (10 books, 17 songs and
+one game) are hidden from the public site. They stay in the data and the review queue with their reasons.
+
+**Checks on every change.** A pull request now has to pass: the data check, the design-token contrast test
+in both themes, a build in public and preview mode, a sweep of every page for broken links, duplicate titles,
+missing headings or descriptions, repeated roles and page weight, and an accessibility pass (axe-core, WCAG
+2.2 AA) on one page of every type in both themes, with a 320-pixel phone check. The working standards are
+in CLAUDE.md.
+
+**Known not to work yet**
+- Three pages are heavier than the 300 KB target: the Timeline (1.4 MB), the People index (1.1 MB) and the
+  Media Library (0.6 MB). They need splitting by decade or letter.
+- Share images are one image for the whole site, not one per record.
+- 14 organizations created from names in other records have no sources yet (listed as warnings by
+  `npm run check:data`).
+- Accounts (favorites, watch later, forums, uploads) are being built separately; the header shows My Zone,
+  which keeps lists in the browser, until then.

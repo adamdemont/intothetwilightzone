@@ -1,7 +1,7 @@
 # Content plan: Read > Books
 
 **Date:** 2026-12-01 · **Status:** approved by Adam 2026-12-01 18:44 UTC (card: "Approve all seven"), Q1 to Q7 as recommended. · **Approved so far:** Adam chose Books as the next category (card, 2026-12-01).
-**Checklist:** docs/RESEARCH_CHECKLIST.md, Read. **Follows:** docs/plans/research-read.md (2026-11-24, the first
+**Checklist:** docs/archive/RESEARCH_CHECKLIST.md, Read. **Follows:** docs/plans/research-read.md (2026-11-24, the first
 Read pass), decision 0005 (records with sources are included; fan votes flag doubtful ones), decision 0009 (book
 covers are never hosted), the Serling rule (anything he touched is in), and "media are never categories".
 

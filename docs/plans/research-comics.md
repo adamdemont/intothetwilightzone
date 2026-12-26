@@ -3,7 +3,7 @@
 **Date:** 2026-12-02 · **Status:** self-approved overnight. Adam (2026-12-02 00:50 UTC): "Work autonomously on A, B,
 C, and D until you have completed each. I won't be back online until 4am tomorrow." Comics is one of the four. Every
 structural choice below takes the recommended answer and is logged under *Decided here* for Adam to review.
-**Checklist:** docs/RESEARCH_CHECKLIST.md, Read. **Follows:** docs/plans/research-read.md (the first Read pass,
+**Checklist:** docs/archive/RESEARCH_CHECKLIST.md, Read. **Follows:** docs/plans/research-read.md (the first Read pass,
 2026-11-24, which credited every Gold Key issue), docs/plans/research-books.md (the model for this second pass),
 decision 0005 (records with sources are included; fan votes flag doubtful ones), decision 0009 (covers are never
 hosted), the Serling rule, and "media are never categories".

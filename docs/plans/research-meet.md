@@ -3,7 +3,7 @@
 **Date:** 2026-11-24 · **Status:** approved on Adam's behalf overnight. Adam's note (03:23 UTC): "act autonomously for the
 next 6 hours, approving things by your best judgement rather than waiting for my approval. Be thorough." Every
 choice below is in *Decided here* for him to review in the morning.
-**Checklist:** docs/RESEARCH_CHECKLIST.md, Meet
+**Checklist:** docs/archive/RESEARCH_CHECKLIST.md, Meet
 **Follows:** Adam's inclusion rule of 2026-11-23 (include everything with sources), "credit where credit is due", and
 the official/unofficial split for organizations.
 

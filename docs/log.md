@@ -7,9 +7,13 @@ What visitors gained is in [releases.md](releases.md).
 
 | Date | Decision | Why |
 |---|---|---|
+| 2026-12-26 | Adam asked to regroup and clean up the project with his updated planning process, keeping everything he chose to include. The charter, plan and structure were rewritten to match the site as it is; finished plans moved to `archive/`; [INCLUDED.md](INCLUDED.md) lists what is included, and two checks guard it. | Notes had drifted: the structure document described nine verbs, and one 47 KB plan was all finished work. |
+| 2026-12-26 | Two stage productions (Binghamton University, 2014; Hole in the Wall Theater, 2008) are shown. Three game links that pointed at second copies now point at the pages visitors see. | They were recommended for inclusion in November and hidden only because no decision was written, or because the copy was hidden. |
+| 2026-12-26 | The privacy page names the map's background and the outside players. | A look at what each page loads found the map asks OpenStreetMap, which the page didn't say. |
+| 2026-12-26 | A new look, brand change or moved menu is previewed first; smaller layouts are shown when they land. | Two rules in the charter disagreed. This keeps both of Adam's wishes: December 1 and December 24. |
 | 2026-12-24 | Adam accepted all six recommendations, on condition that no unnecessary expense follows. GitHub Actions is fine; he has set a budget. | Working freely; Dec 4 and Dec 11 workbook presets approved; order of work; people tiers; three forums (mockup first); outreach waits for the exit checks. |
 | 2026-12-24 | Six expert rounds added to the plan (R1 to R6): coverage first, then interaction and clarity. | Adam asked whether the plan covers the whole franchise and all it influenced. The categories do; no step looked for what is missing altogether. |
-| 2026-12-24 | Left undecided: the single Community page, and saying on "How we source" that an AI tool helps. Neither is built. | Adam skipped both cards. They are not to be asked again unless he raises them. |
+| 2026-12-24 | Left undecided: saying on "How we source" that an AI tool helps. Not built. | Adam skipped the card. Not to be asked again unless he raises it. (The single Community page, skipped the same day, was built later: see below.) |
 | 2026-12-24 | December 4 and December 11 workbook presets applied. All but eight rows were "keep as it is". Each of the eight was read against a source first: Morgan, Laird, Andrews, Becker, Cole, Carradine and the Time Element actress changed; Kathleen Kennedy's segment was confirmed. | Adam accepted every preset. |
 | 2026-12-24 | The corrections log lists only changes whose old wording is known. | An entry that can't say what was wrong helps nobody and could mislead. |
 | 2026-12-24 | The charter, plan and log are the starting point for every new thread. | Adam ran the project-plan process; the expectations were spread over 25 decisions, 45 plans and chat. |
@@ -42,24 +46,27 @@ vote request, cached for signed-out readers for 60 seconds and looked up by inde
 
 ## Waiting on Adam
 
-| # | Task | Blocks |
+| # | Task | Needed for |
 |---|---|---|
-| 6 | The other setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | Nothing; do them when convenient |
-| 5 | Radio casts and newspaper articles that open only in his browser | 83 radio casts; LA Times and NY Times articles |
+| 1 | Try the site on one real iPhone and one real Android phone (plan H2) | Ready for people |
+| 2 | Invite five fans who haven't seen it (plan R1); Claude writes their tasks | Ready for people |
+| 3 | The other setup checks (sheet 3 of the December 11 tasks workbook), **skipping GH-2** | Nothing; when convenient |
+| 4 | Radio casts and newspaper articles that open only in his browser | Nothing; 83 radio casts, LA Times and NY Times articles |
 
 ## Finished by Adam (never ask again)
 
 - Domain on Cloudflare, launch, redirects, Always Use HTTPS (2026-11-28)
-- DMCA agent registration, DMCA-1087440 (2026-11-25, renew by November 2029; $6). Adam decided on 2026-12-25 to spend nothing more on it: no mailbox and no change to the listing, and his address and phone stay off the site, so the copyright page gives dmca@ and the form. Don't raise it again; shared mailboxes admin@, privacy@, help@ (2026-12-10)
+- Copyright agent registration (2026-11-25, renew by November 2029). He decided on 2026-12-25 to spend nothing more on it; the copyright page gives dmca@ and the form. Don't raise it again
+- Shared mailboxes for help and privacy (2026-12-10)
 - Google, Microsoft and email sign-in; DMARC record; sitemap sent to Google and Bing (2026-11-28)
 - Ko-fi page (confirmed 2026-12-01)
 - Reviews of the December 2 and December 10 workbooks; the presets of the December 4 and December 11 ones (2026-12-24)
 - The six questions of 2026-12-24
 - Database migrations 0003 to 0008 pasted and confirmed (2026-12-15)
 - Cloudflare Web Analytics turned off (2026-12-24)
-- The four hardening settings (2026-12-25): rate limit on `/api/`, Dependabot alerts and security updates, the "Protect main" ruleset, and the one-time admin code removed (admin access now comes from `ADMIN_EMAILS`, by signing in with that address)
-- The old admin account @AdamdeMont deleted by Adam in the database console (2026-12-25); @IntoTheTwilightZone is the site's admin
+- The four hardening settings (2026-12-25): rate limit on `/api/`, Dependabot alerts and security updates, the "Protect main" ruleset, and the one-time setup code removed
+- The old test account deleted by Adam (2026-12-25); one account remains, his
 - The review template, `docs/REVIEW_TEMPLATE.md`, approved; he will write about ten reviews a month himself once the site is fully developed, and wants no drafts kept (2026-12-25)
 - Cloudflare budget alert: an email when usage charges reach $1 (2026-12-24). The new billing period began 2026-12-25 at $0, no rows written
-- The five priority setup checks: Bluehost auto-renew, card and lock (domain paid to 2027-04-13); Cloudflare two-factor and backup codes; GitHub two-factor and recovery codes; Microsoft sign-in methods; secret scanning and push protection, read as on from the repository settings (2026-12-24)
+- The five priority setup checks: domain renewal and lock, two-step sign-in and recovery codes on the main accounts, secret scanning (2026-12-24)
 - Vote alerts to help@ (`VOTE_ALERT_EMAIL`), added in Cloudflare (2026-12-24)

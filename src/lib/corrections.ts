@@ -1,4 +1,4 @@
-// The public corrections log (data/corrections.yaml; docs/plan.md, T3): what the site had wrong, what replaced it and the
+// The public corrections log (data/corrections.yaml; docs/archive/plan-2026-12-24.md, T3): what the site had wrong, what replaced it and the
 // source that settled it. /corrections/ lists every entry, and a record's own page shows its entries above its sources.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
