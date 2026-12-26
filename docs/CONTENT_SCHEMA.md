@@ -119,28 +119,9 @@ There are four layers:
   has a sortable, filterable index (`/people/`, `/places/`, `/organizations/`) that shows every page an
   entry appears on, and every category and record page lists its relevant people, places and
   organizations, linking both ways. They sit at the top of the main navigation.
-- **Verbs** (Adam, 2026-11-21; full spec in `site/INFORMATION_ARCHITECTURE.md`): the main navigation is
-  nine verbs, each a page at `/<verb>/` and a menu of its categories and subcategories with counts
-  (`VERBS` in `taxonomy.mjs`, menu model in `src/lib/nav.ts`). Old `/explore/<group>/` pages redirect.
-
-  | Verb | Categories |
-  |---|---|
-  | Watch | Movies, Stage, TV episodes, TV series |
-  | Listen | Music, Podcasts, Radio dramas |
-  | Read | the Reading formats (Articles, Books, Comics, Essays, Magazines, Scripts, Websites), plus topic collections |
-  | Play | Games |
-  | Collect | Artwork, Merchandise |
-  | Attend | Events, Lectures |
-  | Discover | History *(new: honors, premieres, production history, trials and rights, Serling's life)*, Legacy (`/homages/`) |
-  | Meet | People, Characters (`/people/characters/`), Organizations |
-  | Visit | Real places (attractions, filming locations, memorials and exhibits, Serling's places, sets and backlots, venues), Settings (`/places/in-story/`) |
-
-  Moves (`MOVES` in `taxonomy.mjs`, applied to every placement; old addresses redirect): Events'
-  milestone subcategories → `history/*`; `stage/attractions` → `places/attractions`; `music/composers` →
-  `people/composers`; `places/lecture-event-venues` → `places/venues`; `merchandise/ornaments` →
-  household-apparel; `games/slot-and-casino-games` → pinball-arcade. Real places get their subcategory
-  from `locations.kind`. The utility bar holds Search, Media Library, Timeline, Rod Serling, Night
-  Gallery, Everything A to Z and About.
+- **Groups**: the seven menu groups and their categories (`VERBS` in `taxonomy.mjs`, menu model in `src/lib/nav.ts`). The structure and
+  the rules for placing a record are in [INFORMATION_ARCHITECTURE.md](INFORMATION_ARCHITECTURE.md). Old subcategory addresses are mapped by
+  `MOVES` and `ALIASES` in `taxonomy.mjs`; a real place gets its subcategory from `locations.kind`.
 
 - **Categories**: the things themselves. Every category is split into **Official** (made, broadcast,
   licensed or published by the franchise's makers and rights holders, or by Rod Serling himself) and

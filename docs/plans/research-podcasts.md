@@ -1,6 +1,6 @@
 # Content plan: Podcasts
 
-**Date:** 2026-11-24 · **Status:** approved by Adam 2026-11-24 03:12 UTC ("approved"), with Q1 to Q9 as suggested; revised before approval after Adam's idea ("display all the Podcast series, then have a table of aggregated posts (episodes) from each series feed", searchable, filterable and sortable) · **Checklist:** docs/RESEARCH_CHECKLIST.md, Listen > Podcasts
+**Date:** 2026-11-24 · **Status:** approved by Adam 2026-11-24 03:12 UTC ("approved"), with Q1 to Q9 as suggested; revised before approval after Adam's idea ("display all the Podcast series, then have a table of aggregated posts (episodes) from each series feed", searchable, filterable and sortable) · **Checklist:** docs/archive/RESEARCH_CHECKLIST.md, Listen > Podcasts
 **Order:** Adam, 2026-11-24 01:07 UTC: finish Watch (done), then Listen: Music (done in PRs #57 to #60), then Podcasts.
 **Follows:** decision 0005 (records with sources are included; visitors' votes flag doubtful ones), decision 0006 (a
 likeness is "Compared to", never "Inspired by"), the Serling rule, and the Music plan's "where to listen" answer (Q5).

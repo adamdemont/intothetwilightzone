@@ -20,8 +20,7 @@ accounts' D1 database, R2 bucket, Turnstile keys and secrets (docs/ACCOUNTS_SETU
 keeps them by staying in it. A second project, as first planned, would have needed all of that set up twice.
 
 Production deploys of `main` build in **public** mode: the project's Production variable `REVIEW_MODE` is
-`public` from launch (it was `preview` before). Public mode shows every record marked include (6,619 of 6,651
-on 2026-11-27; the 32 excluded and a handful of pending ones stay hidden), has no `/review/` page and no
+`public` from launch (it was `preview` before). Public mode shows every record marked include (docs/INCLUDED.md), has no `/review/` page and no
 preview banner, and its robots.txt lets crawlers in and points to the sitemap. Branch deploys still build in
 preview mode (`CF_PAGES_BRANCH` is not `main`), so `/review/` stays available on any branch address.
 
@@ -41,7 +40,7 @@ Search engines are kept off preview builds three ways: a `noindex` meta tag on e
 | Node version | from `.node-version` (22) |
 | Environment variable (Production) | `REVIEW_MODE` = `public` (was `preview` until launch) |
 
-A build takes about a minute and produces about 10,750 files (17,859 before search entries were bundled with
+A build takes about a minute and produces about 12,450 files (2026-12-26) (17,859 before search entries were bundled with
 Pagefind's `--max-fragments`, 2026-12-24). Pages allows 20,000 on the free plan and can't deploy more, so
 `npm run check:site` warns at 18,000 and fails at 19,500.
 

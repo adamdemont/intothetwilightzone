@@ -1,4 +1,4 @@
-// After a build, write the content security policy into dist/_headers (docs/plan.md, T2). It names the only places a
+// After a build, write the content security policy into dist/_headers (docs/archive/plan-2026-12-24.md, T2). It names the only places a
 // page may load code, players and pictures from, so a script slipped into a page doesn't run.
 //
 // Inline scripts are allowed by fingerprint. A header line may hold 2,000 characters, so only the scripts found on

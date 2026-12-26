@@ -6,6 +6,11 @@ person, and the films, songs, books and stories the show inspired. The site earn
 Built with [Astro](https://astro.build) from YAML records in `src/content/`, with static search by
 [Pagefind](https://pagefind.app). Designed to deploy free on Cloudflare Pages.
 
+## Start here
+
+[docs/charter.md](docs/charter.md) (what the owner expects), [docs/plan.md](docs/plan.md) (where it stands and what is next),
+[docs/log.md](docs/log.md) (decisions and tasks). How pages are organized: [docs/INFORMATION_ARCHITECTURE.md](docs/INFORMATION_ARCHITECTURE.md).
+
 ## Working on the site
 
 ```sh
@@ -22,16 +27,15 @@ npm run build:preview  # every record not excluded, with the /review/ page
 - `data/source/*.xlsx` are the original research spreadsheets. `npm run import` regenerates
   records from them; any record with `locked: true` is never overwritten, so mark hand-edited
   records as locked.
-- Nothing is public until Adam includes it. Every record starts pending; decisions live in
-  `data/review/decisions.json`. See [docs/REVIEW.md](docs/REVIEW.md) for the spreadsheet and the
-  `/review/` page on preview builds.
+- A record shows once it has a decision in `data/review/decisions.json`; `npm run new` writes both. What is included, and
+  the rules behind it: [docs/INCLUDED.md](docs/INCLUDED.md). The review page and spreadsheet: [docs/REVIEW.md](docs/REVIEW.md).
 - Every record carries `sources`. Influence links (`connections`) carry a confidence level:
   `confirmed-by-creator`, `documented` (needs a source URL) or `fan-noted`.
 
 ## Copyright and sourcing
 
 Facts, original writing and short attributed excerpts only. Video, audio, scripts, scans, full
-lyrics and publisher blurbs are linked, never hosted. See `src/pages/sources.astro` for the public
+lyrics and publisher blurbs are linked, never hosted. See `src/pages/policy.astro` for the public
 policy and the footer disclaimer in `src/layouts/Base.astro`.
 
 ## Deploying (Cloudflare Pages)

@@ -4,7 +4,7 @@
 next 6 hours, approving things by your best judgement rather than waiting for my approval. Be thorough." Every
 choice below is in *Decided here* for him to review in the morning. Adam's note (03:24 UTC): the Read categories wait
 for him, so reviews (a Read category as well as content) are left for that round.
-**Checklist:** docs/RESEARCH_CHECKLIST.md, section 10
+**Checklist:** docs/archive/RESEARCH_CHECKLIST.md, section 10
 **Follows:** "media and content are never categories": each item attaches to the records it is about and is gathered
 in the Media Library (/media/).
 

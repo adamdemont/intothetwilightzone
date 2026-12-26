@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-24 · **Status:** approved on Adam's behalf overnight. Adam's note (03:23 UTC): "act autonomously for the
 next 6 hours, approving things by your best judgement rather than waiting for my approval. Be thorough." Every
-choice below is in *Decided here* for him to review in the morning. · **Checklist:** docs/RESEARCH_CHECKLIST.md,
+choice below is in *Decided here* for him to review in the morning. · **Checklist:** docs/archive/RESEARCH_CHECKLIST.md,
 Collect > Artwork and Merchandise
 **Follows:** "media are never categories" (an interview, a radio segment or an advertisement attaches to its record),
 "official vs unofficial" (a record's `official:` wins), decision 0005 (records with sources are included), and the

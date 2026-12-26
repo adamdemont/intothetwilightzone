@@ -446,6 +446,7 @@ table.gt .cell-label { display: none; }
 table.gt td.n { font-size: inherit; color: var(--text-soft); }
 table.gt td:not(:first-child) { color: var(--text-soft); }
 table.gt td:first-child > a { font-weight: 500; }
+td.small > .muted { margin-top: 4px; } /* two links in one cell sit at least 24 px apart (WCAG 2.2 target size) */
 .gt-more { display: flex; flex-wrap: wrap; gap: var(--space-3); }
 .gt-more [hidden] { display: none; } /* .btn sets display, which would otherwise show "Show all 30" on a 30-row table */
 .gt-filters .gt-reset { align-self: end; }

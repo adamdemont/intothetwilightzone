@@ -7,9 +7,10 @@ to every change, by every person or Claude thread. They come from how Adam's Sey
 
 ## Start here
 
-Read `docs/charter.md` (what Adam expects, who decides what), then `docs/plan.md` (the map, what is done, what is next) and
-`docs/log.md` (decisions, money, tasks waiting on Adam and tasks he has finished). Update them in the same pull request as the
-work: a changed expectation goes in the charter at once, a finished step in the plan, a decision or a task in the log.
+Read `docs/charter.md` (what Adam expects, who decides what), then `docs/plan.md` (the map, what is next) and `docs/log.md`
+(decisions, money, tasks; never ask again for a finished one). `docs/INCLUDED.md` is everything he chose to include: none of it leaves
+without his word. Update them in the same pull request as the work: a changed expectation goes in the charter at once, a finished step
+in the plan, a decision or a task in the log. `docs/archive/` is history, not instructions. This repository is public: no private detail about Adam goes in it.
 
 ## Adam's rules for the content
 
@@ -21,10 +22,8 @@ work: a changed expectation goes in the charter at once, a finished step in the 
   verify something, leave it out and say so.
 - **Media and content are never categories.** Reviews, interviews, ads, archival holdings, quotes, links,
   documents and clips attach to the records they are about and are gathered in the Media Library (/media/).
-- **Directories:** People, Characters, Organizations, Places. **Navigation:** Adam's menu sheet, seven groups in
-  this order: Discover (Meet until 2026-11-28), View, Listen, Read, Play, Collect, Legacy (decisions 0015, 0018 and 0022;
-  docs/INFORMATION_ARCHITECTURE.md is the spec). People, Characters, Places and Organizations have a page per type, real and
-  from the stories (decision 0026, `src/lib/types.mjs`).
+- **Navigation:** Adam's menu, seven groups in this order: Discover, View, Listen, Read, Play, Collect, Legacy.
+  docs/INFORMATION_ARCHITECTURE.md is the spec: what each holds, and where a record goes.
 - **Official vs unofficial:** each category shows official items and "unofficial and inspired" ones on
   separate shelves (`isOfficial()` in src/lib/taxonomy.mjs; a record's `official:` overrides).
 - **A to Z everywhere**, ignoring a leading The, A or An. Chronological only where order is the point.
@@ -41,8 +40,9 @@ work: a changed expectation goes in the charter at once, a finished step in the 
 - **Adding pages:** `npm run new -- records.yaml` writes a record, its publish decision and its reason; `npm run new -- blog "Title"`
   starts a draft post in `src/content/blog/` (`draft: false` publishes it, only on Adam's word); `npm run new -- review 1959/walking-distance` starts a review (docs/REVIEW_TEMPLATE.md). A pull request that changes only
   records, posts, review data or documents skips the browser checks; they still run on `main`.
-- Records start **pending**; only Adam's decisions in `data/review/decisions.json` publish them
-  (docs/REVIEW.md). Renaming a record id orphans its decision: carry the key over.
+- A record shows only when `data/review/decisions.json` says `include`. Claude includes anything with a source and a reason (Adam,
+  2026-11-23); only Adam removes. Renaming a record id orphans its decision: carry the key over. Marking a record `duplicate_of` hides
+  its links: point them at the record that stays.
 
 ## How we work
 
@@ -50,12 +50,12 @@ work: a changed expectation goes in the charter at once, a finished step in the 
    Adam approved, the steps (one pull request each), pass/fail acceptance checks, and three running lists:
    *Decided here (Adam reviews later)*, *Waiting on Adam*, *Found, for later*. Anything found mid-work goes
    on the last list instead of being slipped in.
-2. **Show before building anything visual.** New layouts go to Adam as screenshots or a clickable preview
-   first, unless he has asked for the build itself.
+2. **Show it.** A new look, a brand change or a moved menu goes to Adam as a clickable preview before it is built. Smaller layouts
+   are shown with pictures when they land (charter, working rule 2).
 3. **Verify before replying.** A reply about finished work says what was checked and how: the CI result,
    which pages were viewed, screenshots at 320 px and 1440 px. If something wasn't checked, say so.
 4. **Review before asking for a merge.** Self-review against the plan's acceptance checks; larger changes
-   get an independent second read. Adam's go-ahead merges, except where he asked for the work to ship.
+   get an independent second read. Merge once every check passes; what needs his yes first is in the charter, "Stop and ask".
 5. **Write it up.** Every merge adds a plain-words entry to `docs/releases.md`: what a visitor can now do,
    then "Known not to work yet". New decisions get a numbered record in `docs/decisions/`.
 6. **One source of truth per topic.** Structure: docs/INFORMATION_ARCHITECTURE.md. Rules: docs/decisions/.
@@ -68,10 +68,10 @@ work: a changed expectation goes in the charter at once, a finished step in the 
 
 | Command | What must be true |
 |---|---|
-| `npm run check:data` | People files are named for their slug; every decision key has a record; duplicate_of targets exist; no two records share a title, year and maker; every record has a source; our own prose uses American spelling and month-first dates |
+| `npm run check:data` | People files are named for their slug; every record has a decision and every decision a record; no link points at a duplicate; duplicate_of targets exist; no two records share a title, year and maker; every record has a source; our own prose uses American spelling and month-first dates |
 | `npm run tokens -- --check` | Every text color pair meets 4.5:1 contrast and every control border 3:1, in every theme |
 | `npm run build` and `npm run build:preview` | The schema accepts every record (public and preview modes) |
-| `npm run check:site` | External links open in a new tab and internal ones do not; no broken internal links, no duplicate page titles, one h1 and a description per page, headings that never skip a level, no repeated roles, no computer-style dates (2026-12-24) in the text, no page over 1.5 MB (300 KB is the target); every style and script file is named with its current fingerprint |
+| `npm run check:site` | External links open in a new tab and internal ones do not; every included record shows; no broken internal links, no duplicate page titles, one h1 and a description per page, headings that never skip a level, no repeated roles, no computer-style dates (2026-12-24) in the text, no page over 1.5 MB (300 KB is the target); every style and script file is named with its current fingerprint |
 | `npm run check:a11y` | axe-core finds no WCAG 2.2 AA violations on one page of every type in the 1959 and 2019 themes, and on a sample in the other three; at 320 x 640 nothing scrolls sideways or runs past the right edge and the h1 starts in the top third, also with wider text spacing on a sample; on a slow phone connection no sample page shifts its layout by more than 0.1 |
 | `npm run check:play` | The marathon planner ends its chosen episode at midnight and its link reopens the same program; the guessing game scores and keeps the day; the echoes page shows every work with a reason; search puts the episode or person itself first; the pictures table loads all its rows; a person links to each kind of work and a type's table names the parts; the vote buttons show before their counts; the Motion switch, the changing room, the story openings and the five opening animations work |
 | `npm run check:csp` | Under the enforced security policy, one page of every type, search and the players work, and an injected script is blocked. New outside players or services must be added in `integrations/security-policy.mjs`; no inline event attributes (`onclick="..."`) |

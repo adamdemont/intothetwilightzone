@@ -24,7 +24,7 @@ const dist = path.resolve(process.argv[2] ?? 'dist');
 const MAX_HTML = 1536 * 1024;
 const WARN_HTML = 300 * 1024;
 const warnings = [];
-// Cloudflare Pages can't deploy more than 20,000 files on the free plan (docs/plan.md, T1).
+// Cloudflare Pages can't deploy more than 20,000 files on the free plan (docs/archive/plan-2026-12-24.md, T1).
 const MAX_FILES = Number(process.env.MAX_FILES ?? 19500);
 const WARN_FILES = 18000;
 const WEIGHT_EXEMPT = new Set(['/review/']);
@@ -42,6 +42,7 @@ const files = walk(dist);
 const fileSet = new Set(files.map((f) => '/' + path.relative(dist, f).split(path.sep).join('/')));
 const htmlFiles = files.filter((f) => f.endsWith('.html'));
 
+const shownKeys = new Set();
 const redirects = new Set();
 const redirectsFile = path.join(dist, '_redirects');
 if (fs.existsSync(redirectsFile)) {
@@ -132,6 +133,8 @@ for (const file of htmlFiles) {
     }
   }
 
+  for (const m of html.matchAll(/data-vote-key="(connections\/[^"]+)"/g)) shownKeys.add(m[1]);
+
   const size = Buffer.byteLength(html);
   if (WEIGHT_EXEMPT.has(pageUrl)) continue;
   if (size > MAX_HTML) findings.weight.push(`${pageUrl}: ${(size / 1024).toFixed(0)} KB`);
@@ -151,11 +154,24 @@ if (fs.existsSync(imagesYaml)) {
   }
 }
 
+// Everything Adam included must be reachable: a page of its own, or for a connection its row on another page.
+findings.included = [];
+const ledgerPath = path.resolve('data/review/decisions.json');
+if (fs.existsSync(ledgerPath)) {
+  const isDuplicate = (key) => /^duplicate_of:/m.test(fs.readFileSync(path.resolve('src/content', `${key}.yaml`), 'utf8'));
+  for (const [key, d] of Object.entries(JSON.parse(fs.readFileSync(ledgerPath, 'utf8')))) {
+    if (d.status !== 'include') continue;
+    const shown = key.startsWith('connections/') ? shownKeys.has(key) : fileSet.has(`/${key.replace(/^locations\//, 'places/')}/index.html`);
+    if (shown || !fs.existsSync(path.resolve('src/content', `${key}.yaml`)) || isDuplicate(key)) continue;
+    findings.included.push(`${key}: included, but no page shows it`);
+  }
+}
+
 findings.files = files.length > MAX_FILES ? [`${files.length} files; the host takes 20,000 at most (limit here ${MAX_FILES})`] : [];
 if (files.length > WARN_FILES) console.log(`! ${files.length} files: close to the host's limit of 20,000`);
 
 let failed = 0;
-const LABELS = { files: 'Too many files to deploy', pictures: 'Pictures filed under records with no page', links: 'Broken internal links', titles: 'Duplicate page titles', structure: 'Page structure', roles: 'Repeated roles', weight: 'Pages over the size budget', tabs: 'Link rule (external new tab, internal same tab)', fresh: 'Style and script addresses that would stay old after an update' };
+const LABELS = { included: 'Included records that no page shows', files: 'Too many files to deploy', pictures: 'Pictures filed under records with no page', links: 'Broken internal links', titles: 'Duplicate page titles', structure: 'Page structure', roles: 'Repeated roles', weight: 'Pages over the size budget', tabs: 'Link rule (external new tab, internal same tab)', fresh: 'Style and script addresses that would stay old after an update' };
 for (const [k, list] of Object.entries(findings)) {
   const uniq = [...new Set(list)];
   console.log(`${uniq.length ? '✗' : '✓'} ${LABELS[k]}: ${uniq.length}`);

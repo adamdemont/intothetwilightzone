@@ -3,7 +3,7 @@
 **Date:** 2026-11-24 · **Status:** approved on Adam's behalf. Adam (14:19 UTC): "You have permission to work on the
 Read grouping categories to build them out according to the quality-level we've built out other categories on the
 site. Be thorough in your research and development. Impress me." He is away until about 17:20 UTC and will review
-later, so every call below is in *Decided here*. · **Checklist:** docs/RESEARCH_CHECKLIST.md, rows 4-6 and section 3.
+later, so every call below is in *Decided here*. · **Checklist:** docs/archive/RESEARCH_CHECKLIST.md, rows 4-6 and section 3.
 **Follows:** "media are never categories", "official vs unofficial" (a record's `official:` wins), decision 0005
 (records with sources are included), the copyright rule (covers and texts are linked, never copied), and the
 second-pass rule (every new fact is checked against its source before merging).
